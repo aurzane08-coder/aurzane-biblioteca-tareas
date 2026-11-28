@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-11-28",
+  "id": "pmc-PMC13814353",
+  "tipo": "estudio",
+  "titulo": "Beyond Anti-aging: A Resilience-Centered Framework for Skin Longevity and the Emerging Role of Topical Adaptogens",
+  "url": "https://europepmc.org/article/PMC/PMC13814353",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13814353.1/PMC13814353.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "id": "ia-trilogia-del-tentador_20261128",
+  "tipo": "libro",
+  "titulo": "Trilogía del Tentador",
+  "url": "https://archive.org/details/trilogia-del-tentador_20261128",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13814353.1/PMC13814353.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
   "id": "ia-learn-trading-hisham-ramadan",
   "tipo": "libro",
   "titulo": "Learn Trading",
@@ -3253,28 +3275,6 @@
   "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-5-151",
-  "tipo": "libro",
-  "titulo": "How the Desensitization of Police Violence, Stereotyped Language, and Racial Bias Impact Black Communities",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-5-151",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-151/10.17140_pcsoj-5-151.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-5-e012",
-  "tipo": "libro",
-  "titulo": "Addressing the Model Minority Myth from a Cognitive Perspective",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-5-e012",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-e012/10.17140_pcsoj-5-e012.pdf"
   ]
  }
 ]
