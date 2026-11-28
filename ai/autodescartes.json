@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-11-28",
+  "id": "ia-aurzane-bib-album-ilustrado-desarrollo-lenguaje-educacion-literaria",
+  "tipo": "libro",
+  "titulo": "Álbum ilustrado: desarrollo del lenguaje y educación literaria en la primera infancia",
+  "url": "https://archive.org/details/aurzane-bib-album-ilustrado-desarrollo-lenguaje-educacion-literaria",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-deporte-valores-comportamientos-filosofia-psicologia-sociolo/deporte-"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "id": "ia-aurzane-bib-muerte-perinatal-ciclon-devastador",
+  "tipo": "libro",
+  "titulo": "La muerte perinatal, un ciclón devastador",
+  "url": "https://archive.org/details/aurzane-bib-muerte-perinatal-ciclon-devastador",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 4 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-muerte-perinatal-ciclon-devastador/muerte-perinatal-ciclon-devastador"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "id": "ia-aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021",
+  "tipo": "libro",
+  "titulo": "Psicología del aprendizaje y la motivación, septiembre 2021",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021/psicologia-aprendiz"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "id": "ia-aurzane-bib-psicologia-aprendizaje-motivacion",
+  "tipo": "libro",
+  "titulo": "Los procesos de aprendizaje y motivación",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-aprendizaje-motivacion",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion/psicologia-aprendizaje-motivacion.p"
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
   "id": "pmc-PMC13814353",
   "tipo": "estudio",
   "titulo": "Beyond Anti-aging: A Resilience-Centered Framework for Skin Longevity and the Emerging Role of Topical Adaptogens",
@@ -3229,50 +3273,6 @@
   "titulo": "Posttraumatic symptoms and religious/spiritual struggles in Russian Orthodox women: a network analysis",
   "url": "https://europepmc.org/article/PMC/PMC13757884",
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13757849",
-  "tipo": "estudio",
-  "titulo": "How social media-induced secondary traumatic stress affects depression: a moderated mediation model of self-compassion and problematic social media use in colle",
-  "url": "https://europepmc.org/article/PMC/PMC13757849",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13757900",
-  "tipo": "estudio",
-  "titulo": "Childhood trauma, post-traumatic stress disorder, and age at onset in adult separation anxiety disorder: a cross-sectional outpatient study",
-  "url": "https://europepmc.org/article/PMC/PMC13757900",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13757823",
-  "tipo": "estudio",
-  "titulo": "Young people's experiences of receiving therapist-supported online cognitive therapy for post-traumatic stress disorder",
-  "url": "https://europepmc.org/article/PMC/PMC13757823",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "oa-W7234075909",
-  "tipo": "libro",
-  "titulo": "Gamificación en la educación: estrategias para incrementar la motivación, participación y compromiso estudiantil",
-  "url": "https://doi.org/10.64245/eanean59",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
   ]
