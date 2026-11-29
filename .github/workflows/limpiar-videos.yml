@@ -1,0 +1,35 @@
+name: Limpiar vídeos de redes
+# Autorizado por Adrián (29/11/2026): borra del servidor los vídeos de versiones antiguas (m1 a m4, ya no los usa nada)
+# y los de la versión actual con más de 30 días (ya publicados; si hiciera falta uno, el flujo de marketing lo vuelve a generar).
+# Las redes guardan su propia copia, así que no se pierde nada publicado. Semanal, y se puede lanzar a mano.
+on:
+  schedule:
+    - cron: '43 4 * * 2'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/limpiar-videos.yml']
+permissions:
+  contents: read
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+    steps:
+      - name: Borrar vídeos antiguos
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          R=$($SSH 'cd ~/www/aurzane.com/public_html/marketing/video || exit 0
+            antes=$(du -sm . | cut -f1); n1=$(ls m[1-4]-*.mp4 2>/dev/null | wc -l)
+            rm -f m[1-4]-*.mp4
+            n2=$(find . -maxdepth 1 -name "m5-*.mp4" -mtime +30 | wc -l); find . -maxdepth 1 -name "m5-*.mp4" -mtime +30 -delete
+            despues=$(du -sm . | cut -f1)
+            echo "borrados $n1 vídeos de versiones antiguas y $n2 de más de 30 días; la carpeta pasa de $antes MB a $despues MB; quedan $(ls *.mp4 2>/dev/null | wc -l) vídeos"')
+          echo "::notice title=Vídeos::$R"
