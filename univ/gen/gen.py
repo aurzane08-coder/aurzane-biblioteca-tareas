@@ -951,7 +951,7 @@ def sobre_uni(u, clave):
                       for l, n in (('es', 'Español'), ('en', 'English')) if x.get('wiki_' + l))
     datos_h = '<dl class="datos">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in filas) + '</dl>' if filas else ''
     fuente = 'Fuentes: ' + ', '.join(z for z in (f'<a href="https://www.wikidata.org/wiki/{e(x["q"])}" target="_blank" rel="noopener">Wikidata</a>',
-                                               'Wikipedia (texto con licencia CC BY-SA 4.0)' if x.get('txt_es') else '') if z) + '.'
+                                               ('traducción del resumen de Wikipedia en inglés (texto con licencia CC BY-SA 4.0)' if x.get('txt_es_trad') else 'Wikipedia (texto con licencia CC BY-SA 4.0)') if x.get('txt_es') else '') if z) + '.'
     return (f'<section class="card sobre-uni"><h2>Sobre {e(u["nombre"])}</h2>' + (f'<p>{e(x["txt_es"])}</p>' if x.get('txt_es') else '') + datos_h
             + (f'<p class="sub">Leer más: {leer}</p>' if leer else '') + f'<p class="sub">{fuente}</p></section>')
 

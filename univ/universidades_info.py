@@ -141,5 +141,31 @@ for a in range(0, len(pend), 40):
     guardar(); print(f'  {n} revisadas', flush=True)
     time.sleep(0.5)
 guardar()
+
+# 2) traducción al español de los resúmenes que solo existen en inglés (29/11/2026, decisión de Adrian). Licencia CC BY-SA:
+# se permite adaptar citando; la ficha dice «Traducción del resumen de Wikipedia en inglés». Por tandas de 10 con la IA de respaldo.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ai'))
+try: from ia_respaldo import generar
+except Exception: generar = None
+TRAD = int(os.environ.get('MAX_TRADUCIR') or 600)
+falta = [k for k, x in info.items() if x.get('txt_en') and not x.get('txt_es') and not x.get('trad_no')][:TRAD]
+hechas = 0
+if generar and os.environ.get('GEMINI_API_KEY') and falta:
+    for a in range(0, len(falta), 10):
+        if time.time() > HASTA + 900: break
+        lote = falta[a:a + 10]
+        pedido = {k: info[k]['txt_en'] for k in lote}
+        r = generar('Traduce al español neutro (sin regionalismos) cada texto de este JSON, que son resúmenes de Wikipedia sobre universidades. '
+                    'Traducción fiel: no añadas ni quites datos, conserva nombres propios y cifras, y deja los nombres oficiales de las instituciones '
+                    'como están (puedes añadir la traducción entre paréntesis solo si es muy habitual). Devuelve un JSON con las mismas claves y el texto traducido.\n\n'
+                    + json.dumps(pedido, ensure_ascii=False), json_mode=True, temp=0.1)
+        try: res = json.loads(r) if r else {}
+        except Exception: res = {}
+        for k in lote:
+            t = (res.get(k) or '').strip() if isinstance(res, dict) else ''
+            if 40 <= len(t) <= 1500 and len(t) > 0.6 * len(info[k]['txt_en']):
+                info[k]['txt_es'] = t; info[k]['txt_es_trad'] = 'en'; hechas += 1
+        guardar(); time.sleep(1)
+print(f'Traducciones nuevas del inglés: {hechas} (quedaban {len(falta)} en esta tanda)')
 con = sum(1 for x in info.values() if x.get('q')); txt = sum(1 for x in info.values() if x.get('txt_es'))
 print(f'Universidades: {n} revisadas en esta pasada; {con} de {len(info)} con Wikidata; {txt} con resumen en español; fichas: {len(paginas)}')

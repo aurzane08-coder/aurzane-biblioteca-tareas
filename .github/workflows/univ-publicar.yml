@@ -36,7 +36,8 @@ jobs:
       - name: Vivir en cada ciudad (Wikidata, Wikipedia y Banco Mundial)
         run: MAX_CIUDADES=1500 timeout 1500 python3 -u univ/ciudades.py univ/data || true
       - name: Sobre cada universidad (Wikidata y Wikipedia)
-        run: MAX_UNIVERSIDADES=4000 SEGUNDOS=1200 timeout 1350 python3 -u univ/universidades_info.py univ/data || true
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+        run: MAX_UNIVERSIDADES=4000 SEGUNDOS=1200 timeout 2400 python3 -u univ/universidades_info.py univ/data || true
       - name: Patrocinios aprobados (servidor) y avisos de fin
         if: env.SG_KEY != ''
         run: |
