@@ -29,6 +29,19 @@ V = hashlib.md5(open(os.path.join(AQUI, 'univ.css'), 'rb').read() + open(os.path
 SITIO = 'https://nexus.aurzane.com'
 BASE = '/universidades/'
 ADS = 'ca-pub-8763758728010451'
+# Anuncios por tandas (29/11/2026, auditoría AdSense): las fichas, ciudades y listados de NEXUS salen SIN anuncios hasta que
+# estén ampliadas. Se reactivan en univ/data/anuncios.json: "todas": true, o por prefijos/URLs concretas en "con".
+try: ANUNCIOS = json.load(open(os.path.join(os.path.dirname(AQUI), 'data', 'anuncios.json'), encoding='utf-8'))
+except Exception: ANUNCIOS = {'todas': False, 'con': []}
+
+
+def con_anuncios(canon):
+    return bool(ANUNCIOS.get('todas')) or any(canon.startswith(x) for x in ANUNCIOS.get('con') or [])
+
+
+def script_ads(canon):
+    return (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS}" crossorigin="anonymous"></script>'
+            if con_anuncios(canon) else '<meta name="az-sin-anuncios" content="por ampliar">')
 
 # ---------------------------------------------------------------- países
 PAISES = {  # nombre: (iso, continente)
@@ -585,7 +598,7 @@ def cabeza(titulo_pag, desc, canon, og_img=None, jsonld=None, robots=None, preca
 {FUENTES}
 <link rel="stylesheet" href="{BASE}assets/univ.css?v={V}">
 <meta name="google-adsense-account" content="{ADS}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS}" crossorigin="anonymous"></script>
+{script_ads(canon)}
 </head>
 <body>
 <div class="utility"><div class="wrap"><div class="eco"><a href="https://aurzane.com/">AURZANE</a><a href="https://mind.aurzane.com/">MIND</a><a href="https://ovp.aurzane.com/">OVP</a><a class="activo" href="https://nexus.aurzane.com/">NEXUS</a><a href="https://live.aurzane.com/">LIVE</a><a href="https://learn.aurzane.com/">LEARN</a><a href="https://build.aurzane.com/">BUILD</a></div><button type="button" id="btnTema">🌓 Tema</button></div></div>

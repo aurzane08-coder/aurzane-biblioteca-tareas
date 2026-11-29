@@ -4,6 +4,9 @@
   sí llevan anuncios. Se quita el script de AdSense y los bloques <ins>; se deja la verificación de la cuenta.
 - Los tests de salud de MIND SÍ llevan anuncios y socios (público general), con buena experiencia: la mañana del 17/11
   se les quitaron y aquí se les devuelven desde la copia que se guardó en eliminar/sin-anuncios-*.
+- (29/11/2026, auditoría AdSense) Sin anuncios en páginas que muestran material BY-NC (Research Hub y las bibliotecas de
+  cada mundo) y en los listados cortos (temas y temas de la biblioteca) hasta que estén ampliados. Las fichas y ciudades
+  de NEXUS las deja sin anuncios su generador (univ/data/anuncios.json). Para devolverlos: quitar la ruta de POCO_VALOR.
 Corre cada día y tras cada despliegue. Copia previa de cada página cambiada en <web>/eliminar/."""
 import os, re, sys, glob, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
@@ -52,4 +55,20 @@ for p in glob.glob(os.path.join(raiz_m, '**', 'index.html'), recursive=True):
     nuevo = open(copias[-1], encoding='utf-8').read()   # la página tal como estaba antes de quitarle los anuncios
     if 'az-sin-anuncios' in nuevo: continue   # (en inglés y portugués nunca hubo anuncios: solo se quita la marca)
     guardar('mind.aurzane.com', raiz_m, p, nuevo); dev += 1
+# 3) BY-NC y listados cortos (marca propia, se puede revertir desde la copia de eliminar/)
+POCO_VALOR = {'aurzane.com': ['research.html', 'en/research.html', 'temas/**/index.html', 'biblioteca/tema/*.html'],
+              'mind.aurzane.com': ['mind-biblioteca.html'], 'nexus.aurzane.com': ['nexus-biblioteca.html'], 'live.aurzane.com': ['live-biblioteca.html'],
+              'learn.aurzane.com': ['learn-biblioteca.html'], 'build.aurzane.com': ['build-biblioteca.html']}
+MARCA3 = '<meta name="az-sin-anuncios" content="poco valor o BY-NC">\n'
+n3 = 0
+for web, pats in POCO_VALOR.items():
+    r = os.path.join(base, web, 'public_html')
+    for pat in pats:
+        for p in glob.glob(os.path.join(r, pat), recursive=True):
+            if '/eliminar/' in p: continue
+            t = open(p, encoding='utf-8').read()
+            nuevo = INS.sub('', ADS.sub('', t))
+            if 'name="az-sin-anuncios"' not in nuevo and '</head>' in nuevo: nuevo = nuevo.replace('</head>', MARCA3 + '</head>', 1)
+            if nuevo != t: guardar(web, r, p, nuevo); n3 += 1
+print(f'::notice::BY-NC y listados cortos: {n3} páginas sin anuncios')
 print(f'::notice::OVP: {n} páginas sensibles sin anuncios, {dev_o} públicas con anuncios de nuevo. Tests de MIND con anuncios de nuevo: {dev}')

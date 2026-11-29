@@ -111,7 +111,7 @@ def generar(G):
 {G['FUENTES']}
 <link rel="stylesheet" href="{BASE}assets/univ.css?v={V}">
 <meta name="google-adsense-account" content="{G['ADS']}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={G['ADS']}" crossorigin="anonymous"></script>
+{G['script_ads'](canon)}
 </head>
 <body class="nexus-en">
 <div class="utility"><div class="wrap"><div class="eco"><a href="https://aurzane.com/">AURZANE</a><a href="https://mind.aurzane.com/en/">MIND</a><a class="activo" href="{EN_BASE}">NEXUS</a></div><button type="button" id="btnTema">🌓 Theme</button></div></div>
