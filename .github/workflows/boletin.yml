@@ -33,7 +33,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Componer
-        if: github.event.schedule != '23 9-20 * * 0'
         run: python3 boletin/componer.py
       - name: Muestra del boletín (para revisarla)
         if: github.event.schedule != '23 9-20 * * 0'
@@ -54,8 +53,17 @@ jobs:
             R=$($SSH "$SG_USER@$SG_HOST" "cd www/aurzane.com/public_html/boletin && php secuencia.php")
             echo "::notice title=Bienvenida::$R"
           elif [ "${{ github.event.schedule }}" = "23 9-20 * * 0" ]; then
+            # Respaldo (29/11/2026): GitHub retrasa a veces horas el envío de las 9:17. Si esta semana aún no ha empezado
+            # ningún envío, la primera tanda que llegue sube el boletín recién compuesto y hace el envío principal.
+            SEM=$($SSH "$SG_USER@$SG_HOST" "php -r '\$e=json_decode(@file_get_contents(\"www/aurzane.com/privado-boletin/envio-estado.json\"),true)?:[];echo \$e[\"semana\"]??\"\";'" || echo "")
+            NUEVO=0; if [ "$SEM" != "$(date -u +%G-%V)" ]; then rsync -z -e "$SSH" /tmp/boletin/boletin.html /tmp/boletin/asunto.txt "$SG_USER@$SG_HOST:www/aurzane.com/privado-boletin/"; NUEVO=1; fi
             R=$($SSH "$SG_USER@$SG_HOST" "cd www/aurzane.com/public_html/boletin && php enviar.php")
-            echo "::notice title=Boletín (tanda)::$R"
+            echo "::notice title=Boletín (tanda$([ $NUEVO = 1 ] && echo ', envío principal de respaldo'))::$R"
+            if [ $NUEVO = 1 ]; then
+              python3 -c "import json;f='boletin/historial.json';h=json.load(open(f)) if __import__('os').path.exists(f) else {'envios':[]};h['envios'].append(json.load(open('/tmp/boletin/envio.json')));json.dump(h,open(f,'w'),ensure_ascii=False,indent=1)"
+              git config user.name "AURZANE bot"; git config user.email "bot@aurzane.com"
+              git add boletin/historial.json && git commit -qm "boletín: enviado $(date +%F) (respaldo)" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done || true
+            fi
           elif [ -n "$FECHA" ]; then
             cp /tmp/boletin/boletin.html boletin/muestra.html; cp /tmp/boletin/envio.json boletin/muestra.json
             git config user.name "AURZANE bot"; git config user.email "bot@aurzane.com"
