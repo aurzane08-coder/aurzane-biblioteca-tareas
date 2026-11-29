@@ -1,6 +1,105 @@
 [
  {
   "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-realidad-como-misterio-elogio-asombro-admiracion",
+  "tipo": "libro",
+  "titulo": "La realidad como misterio : elogio del asombro, la admiración, la búsqueda y la creatividad",
+  "url": "https://archive.org/details/aurzane-bib-realidad-como-misterio-elogio-asombro-admiracion",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-protocolo-deteccion-implicita-violencia-genero-mujeres/protocolo-dete"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-desarrollo-relaciones-sociales-primera-infancia-poblacion",
+  "tipo": "libro",
+  "titulo": "Desarrollo de las relaciones sociales en la primera infancia con población vulnerable",
+  "url": "https://archive.org/details/aurzane-bib-desarrollo-relaciones-sociales-primera-infancia-poblacion",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-cuerpo-salud-comida-aspectos-socioculturales-nutricion/cuerpo-salud-c"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-psicologia-educacional",
+  "tipo": "libro",
+  "titulo": "Psicología Educacional",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-educacional",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-educacional/psicologia-educacional.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-sexualidad",
+  "tipo": "libro",
+  "titulo": "La sexualidad",
+  "url": "https://archive.org/details/aurzane-bib-sexualidad",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-sexualidad/sexualidad.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada",
+  "tipo": "libro",
+  "titulo": "Salud mental comunitaria : una forma de trabajo basada en el reconocimiento",
+  "url": "https://archive.org/details/aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 29 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada/salud-mental-comunitari"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes",
+  "tipo": "libro",
+  "titulo": "El impacto de lo digital en la comunicación y las relaciones de los adolescentes",
+  "url": "https://archive.org/details/aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes/impacto-lo-di"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque",
+  "tipo": "libro",
+  "titulo": "Niñez y adolescencia: Prácticas institucionales desde el enfoque de derechos",
+  "url": "https://archive.org/details/aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque/ninez-adol"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad",
+  "tipo": "libro",
+  "titulo": "Redes de apoyo socio familiar en personas con enfermedad crónica",
+  "url": "https://archive.org/details/aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad/redes-apoyo-socio-fami"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-generalidades-cuidados-paliativos-pediatricos",
+  "tipo": "libro",
+  "titulo": "Generalidades de los cuidados paliativos pediátricos",
+  "url": "https://archive.org/details/aurzane-bib-generalidades-cuidados-paliativos-pediatricos",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-generalidades-cuidados-paliativos-pediatricos/generalidades-cuidados-"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
   "id": "pmc-PMC13797298",
   "tipo": "estudio",
   "titulo": "Digital Mindfulness as a Pedagogical Strategy for Student Engagement in Hybrid Learning: A Systematic Review",
@@ -3177,105 +3276,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf; cha https://pressbooks.library.upei.ca/curiosityandinquiry/open/download?type=print_pdf"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "ia-la-mirada-de-la-muerte",
-  "tipo": "libro",
-  "titulo": "La Mirada De La Muerte",
-  "url": "https://archive.org/details/la-mirada-de-la-muerte",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/la-mirada-de-la-muerte/La%20mirada%20de%20la%20muerte.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-9-172",
-  "tipo": "libro",
-  "titulo": "Parenting Online Education for Parents with Autism Spectrum Disorder Children: A Systematic Review",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-9-172",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-9-172/10.17140_pcsoj-9-172.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-8-165",
-  "tipo": "libro",
-  "titulo": "“The Bignetti Model”: A Review",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-8-165",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-8-165/10.17140_pcsoj-8-165.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-8-166",
-  "tipo": "libro",
-  "titulo": "Dynamic Leadership Model of Local Administration Systems",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-8-166",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-8-166/10.17140_pcsoj-8-166.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-7-159",
-  "tipo": "libro",
-  "titulo": "A Shared Information Technology-Business-Health Model: Lessons for Healthcare Leaders on Integrating Technology from Investment",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-7-159",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-7-159/10.17140_pcsoj-7-159.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-7-161",
-  "tipo": "libro",
-  "titulo": "Psychological Effects of Coronavirus Disease 2019 on Students",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-7-161",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-7-161/10.17140_pcsoj-7-161.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-7-162",
-  "tipo": "libro",
-  "titulo": "Relationship between Academic Stress and Emotional Intelligence in High School Students",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-7-162",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-7-162/10.17140_pcsoj-7-162.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-7-163",
-  "tipo": "libro",
-  "titulo": "Feeling Angry at Coronavirus Disease-2019",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-7-163",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-7-163/10.17140_pcsoj-7-163.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-157",
-  "tipo": "libro",
-  "titulo": "The Effect of Internal Locus of Control and Social-Emotional Learning on Life and Relationship Satisfaction",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-157",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-157/10.17140_pcsoj-6-157.pdf"
   ]
  }
 ]
