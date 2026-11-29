@@ -777,3 +777,12 @@ html.az-ds-ovp .ovp-plan>img.v4-foto{display:block;width:calc(100% + 56px);max-w
 .og-r{overflow:hidden}
 .og-r>img.v4-foto{display:block;width:calc(100% + 36px);max-width:none;margin:-18px -18px 14px;aspect-ratio:16/8;object-fit:cover;background:#183D32}
 html.az-ds-ovp .v4-cta{background:linear-gradient(90deg,rgba(18,37,31,.94),rgba(18,37,31,.78)),var(--v4-portada) center/cover no-repeat #12251F!important}
+
+/* Admin, AURZANE AI en tema claro (29/11/2026): la tabla de errores salía sobre verde oscuro con texto gris, casi ilegible */
+html.az-v4:not([data-tema="oscuro"]) #page-ai{--ai-card:#FFFFFF}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card{background:#FFFFFF!important;color:#252724}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card :is(table,thead,tbody,tr,.table-scroll){background:transparent!important}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card :is(td,th){color:#252724!important;opacity:1!important;border-color:rgba(37,39,36,.12)!important}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card th{color:#5E605A!important;font-weight:600;background:#F6F5F0!important}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card td :is(small,.sub,code){color:#5E605A!important}
+html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card tbody tr:hover td{background:#F6F5F0!important}
