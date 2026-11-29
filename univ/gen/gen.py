@@ -861,7 +861,7 @@ def estudiar_en(p, us):
 
 
 # eSIM de viaje de Simbye (Awin 107814, código propio AURZANE15, 24/11/2026): para quien se va a estudiar fuera.
-SIMBYE_ES = {'gb': 'uk-data-esim', 'de': 'esim-germany', 'fr': 'esim-france', 'it': 'esim-italy', 'ca': 'esim-canada', 'au': 'esim-australia', 'us': 'usa-data-esim'}
+SIMBYE_ES = {'es': 'esim-spain', 'gb': 'uk-data-esim', 'de': 'esim-germany', 'fr': 'esim-france', 'it': 'esim-italy', 'ca': 'esim-canada', 'au': 'esim-australia', 'us': 'usa-data-esim'}
 
 
 def esim(p):
