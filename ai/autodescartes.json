@@ -1,5 +1,27 @@
 [
  {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-tiempo-elegir-sin-miedo-memorias-astrobiologa",
+  "tipo": "libro",
+  "titulo": "Tiempo de elegir sin miedo. Memorias de una astrobióloga",
+  "url": "https://archive.org/details/aurzane-bib-tiempo-elegir-sin-miedo-memorias-astrobiologa",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13587543.1/PMC13587543.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-cuestion-sexo-que-dice-biologia-acerca",
+  "tipo": "libro",
+  "titulo": "Cuestión de sexo. Qué dice la biología acerca de la determinación sexual en humanos. Lección Inaugural del Aula de la Experiencia de la Universidad de Sevilla. ",
+  "url": "https://archive.org/details/aurzane-bib-cuestion-sexo-que-dice-biologia-acerca",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-cuestion-sexo-que-dice-biologia-acerca/cuestion-sexo-que-dice-biologi"
+  ]
+ },
+ {
   "fecha": "2026-11-28",
   "id": "ia-aurzane-bib-album-ilustrado-desarrollo-lenguaje-educacion-literaria",
   "tipo": "libro",
@@ -3251,28 +3273,6 @@
   "titulo": "Effects of mindfulness-based interventions on sleep quality in university students: a meta-analysis of randomized controlled trials",
   "url": "https://europepmc.org/article/PMC/PMC13754653",
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13754879",
-  "tipo": "estudio",
-  "titulo": "Prevalence of burnout in physiotherapists during the COVID-19 pandemic: systematic review and meta-analysis",
-  "url": "https://europepmc.org/article/PMC/PMC13754879",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13757884",
-  "tipo": "estudio",
-  "titulo": "Posttraumatic symptoms and religious/spiritual struggles in Russian Orthodox women: a network analysis",
-  "url": "https://europepmc.org/article/PMC/PMC13757884",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
   ]
