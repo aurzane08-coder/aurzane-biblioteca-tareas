@@ -58,5 +58,9 @@
  "red_fallos|reintentar_flujo": [
   0,
   1
+ ],
+ "red_fallos|relanzar_enlaces": [
+  1,
+  0
  ]
 }

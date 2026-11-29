@@ -120,8 +120,8 @@
   13
  ],
  "ed:Internet Archive": [
-  38,
-  179
+  39,
+  180
  ],
  "ed:": [
   54,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  238,
+  240,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  205,
+  207,
   0
  ],
  "ed:The Open University": [
@@ -616,7 +616,7 @@
   8
  ],
  "ed:Editorial UOC": [
-  45,
+  46,
   12
  ],
  "ed:Universidad Andina Simón Bolívar, Sede Ecuador; Corporación Editora Nacional": [
@@ -717,7 +717,7 @@
  ],
  "ed:Dykinson": [
   1,
-  12
+  14
  ],
  "ed:UOC": [
   4,
@@ -1214,5 +1214,9 @@
  "ed:Universidad Andina Simón Bolívar, Sede Ecuador": [
   1,
   0
+ ],
+ "ed:Universidad de Valencia": [
+  0,
+  1
  ]
 }

@@ -1,6 +1,48 @@
 [
  {
   "fecha": "2026-11-29",
+  "id": "ia-Don-a-erundina_202611",
+  "tipo": "libro",
+  "titulo": "DOÑ A ERUNDINA",
+  "url": "https://archive.org/details/Don-a-erundina_202611",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-tdah-hablar-cuerpo/tdah-hablar-cuerpo.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-aprendizaje-basado-juegos",
+  "tipo": "libro",
+  "titulo": "Aprendizaje basado en juegos",
+  "url": "https://archive.org/details/aurzane-bib-aprendizaje-basado-juegos",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-aprendizaje-basado-juegos/aprendizaje-basado-juegos.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva",
+  "tipo": "libro",
+  "titulo": "Educación y diversidad: Aportes de la psicología para una docencia inclusiva",
+  "url": "https://archive.org/details/aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 22 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva/educacion-"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-guia-intervenciones-eficaces-personas-demencia-moderada",
+  "tipo": "libro",
+  "titulo": "Guia intervenciones eficaces en personas con demencia moderada a grave que viven en residencias",
+  "url": "https://archive.org/details/aurzane-bib-guia-intervenciones-eficaces-personas-demencia-moderada",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-11-29",
   "id": "ia-rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo",
   "tipo": "libro",
   "titulo": "The Haunted 1st Edition By Rumoro Yatzu Hugo [Readable Word]",
@@ -3240,50 +3282,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13769279",
-  "tipo": "estudio",
-  "titulo": "Resilience-A Concept Toward an Actionable Clinical Approach to Aging",
-  "url": "https://europepmc.org/article/PMC/PMC13769279",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13761042",
-  "tipo": "estudio",
-  "titulo": "Written exposure therapy for post-traumatic stress disorder in individuals with emergent psychosis: a case series",
-  "url": "https://europepmc.org/article/PMC/PMC13761042",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13766658.1/PMC13766658.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13772362",
-  "tipo": "estudio",
-  "titulo": "Prevalence of temporomandibular disorder symptoms, anxiety and depression in military police officers",
-  "url": "https://europepmc.org/article/PMC/PMC13772362",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13770452.1/PMC13770452.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-sapcraa-cr-2024-1-05",
-  "tipo": "libro",
-  "titulo": "After Brentano, beyond Husserl: critical realism and the ontological status of the intentional object in theoretical psychology",
-  "url": "https://archive.org/details/sapcraa-cr-2024-1-05",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/sapcraa-cr-2024-1-05/CR-2024-1-05_Shala_84-100.pdf"
   ]
  }
 ]
