@@ -1237,7 +1237,8 @@ def pagina_recientes():
         '<div class="h"><div class="w"><a href="https://aurzane.com/biblioteca/">Biblioteca AURZANE</a><h1>Libros abiertos y estudios recientes</h1>'
         '<p>Psicología en acceso abierto: libros con licencia libre y revisiones científicas recién publicadas, para leer aquí mismo. Todo es legal y gratuito. <a href="https://aurzane.com/novedades/">Ver todas las novedades</a>.</p></div></div>'
         f'<main class="w">{cuerpo}</main></body></html>')
-    mapa = ''.join(f'<url><loc>https://aurzane.com/biblioteca/recientes/{p["id"]}/</loc><lastmod>{p.get("publicado", HOY)}</lastmod></url>' for p in aprob[:400])
+    mapa = ''   # 29/11/2026: las fichas van con noindex, así que no entran en el sitemap
+    _mapa_antes = ''.join(f'<url><loc>https://aurzane.com/biblioteca/recientes/{p["id"]}/</loc><lastmod>{p.get("publicado", HOY)}</lastmod></url>' for p in aprob[:400])
     open(REC + '/sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aurzane.com/biblioteca/recientes/</loc></url>' + mapa + '</urlset>')
     # 29/11/2026 (AdSense): son trabajos de otros autores con su resumen; se pueden leer aquí, pero fuera de Google (noindex)
     _NOINDEX_REC = lambda h: h.replace('</head>', '<meta name="robots" content="noindex, follow" data-az="contenido ajeno">\n</head>', 1) if 'data-az="contenido ajeno"' not in h else h
