@@ -1,5 +1,5 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><title>¿Cómo afrontar mi depresión?</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
    capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
 :root{
@@ -12,14 +12,17 @@
   --linea:#DCD8EA;
 }
 @page{size:A4;margin:22mm 20mm 24mm 22mm;
-  @bottom-left{content:"Guía práctica · Depresión · AURZANE MIND";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-left{content:"Guía práctica · Depresión · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
   @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
 @page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
 @page limpia{@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;font-family:'Manrope',sans-serif;font-size:10.4pt;line-height:1.62;color:var(--tinta);font-feature-settings:"kern","liga"}
-h1,h2,h3,.serif{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
 p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
 a{color:inherit;text-decoration:none}
 
@@ -31,18 +34,19 @@ a{color:inherit;text-decoration:none}
 /* 1. portada */
 .portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
 .portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
-.portada .arriba{position:absolute;top:18mm;left:20mm;right:20mm;display:flex;justify-content:space-between;color:#fff;font-size:8.5pt;font-weight:600;letter-spacing:.04em}
-.portada .marca b{font-weight:800;letter-spacing:.18em}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
 .portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
-.portada .tipo{display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
-.portada h1{font-size:58pt;line-height:.98;margin:0 0 6mm;max-width:160mm}
-.portada .sub{font-size:13pt;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
-.portada .autor{border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
 .portada .autor strong{display:block;font-size:12pt;font-weight:700}
 .portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
 
 /* 2. créditos (página de derechos) */
-.creditos{display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
 .creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
 .creditos .der{color:var(--tinta);font-weight:700}
 .muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
@@ -50,21 +54,21 @@ a{color:inherit;text-decoration:none}
 /* 3. índice */
 .indice h2{font-size:34pt;margin:0 0 12mm}
 .indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
-.indice li{display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
-.indice li span{font-family:'Instrument Serif',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
 .indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
 .indice li.extra span{font-size:13pt}
 
 /* 4. introducción: página propia, texto en pizarra */
 .intro{padding-top:30mm}
-.intro .eti{color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
 .intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
 .intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
-.intro p:first-of-type::first-letter{font-family:'Instrument Serif',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
 
 /* 5. capítulos */
 .cap{break-before:page}
-.cap .num{font-family:'Instrument Serif',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
 .cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
 .cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
 .cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
@@ -76,36 +80,36 @@ ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-ins
 ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
 ol.pasos li strong{display:block}
 .nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
-.nota h4{font-family:'Instrument Serif',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
 .nota p:last-child{margin:0}
-.cita{font-family:'Instrument Serif',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
 .caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
-.caso .eti{font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
 .caso p{font-style:italic}
 .mitos{margin:4mm 0}
 .mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
 .mito .m{color:var(--gris)}
-.mito .m b,.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
 .mito .m b{color:#A63D3D}
 .mito .r b{color:#2D6A4F}
 
 /* 6. pausa: foto grande, frase y dato */
 .pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
 .pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
-.pausa .frase{font-family:'Instrument Serif',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
 .pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
 .pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
-.pausa .dato .cifra{font-family:'Instrument Serif',serif;font-size:46pt;line-height:1;color:var(--violeta)}
-.pausa .dato p{font-size:9.5pt;margin:2mm 0}
-.pausa .dato small{font-size:7.5pt;color:var(--gris)}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
 .pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
 
 /* 7. pedir ayuda */
 .ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
-.ayuda h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
 .ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
-.ayuda .tel{flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
-.ayuda .tel b{display:block;font-family:'Instrument Serif',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
 
 /* 8. conclusión */
 .llevar{list-style:none;padding:0;margin:4mm 0}
@@ -113,33 +117,33 @@ ol.pasos li strong{display:block}
 .llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
 
 /* 9. fuentes y 10. autor */
-.fuentes ol{padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
 .fuentes li{margin-bottom:2mm}
 .autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
-.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:30pt}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
 .autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
 .autor-ficha h3{font-size:20pt;margin:0}
-.autor-ficha .rol{color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
 
 /* 11. contraportada */
 .contra{background:var(--tinta);color:#fff}
 .contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
-.contra .resumen{font-family:'Instrument Serif',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
-.contra .marca{font-weight:800;letter-spacing:.18em;font-size:12pt}
-.contra .web{color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
 .contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
 </style></head><body>
-<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1536890274788-51861e124205?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca"><b>AURZANE</b> MIND</span><span>Colección Guías</span></div><div class="bloque"><span class="tipo">Guía práctica</span><h1>¿Cómo afrontar mi depresión?</h1><p class="sub">Qué te está pasando, qué puedes hacer desde hoy y cuándo pedir ayuda.</p><div class="autor"><div><strong>Adrián Sánchez Samaniego</strong>Psicólogo clínico</div><div>29 de noviembre de 2026</div></div></div><div class="credito">Foto: Unsplash</div></section>
-<section class="hoja limpia"><div class="creditos"><div class="muestra">Texto de muestra para revisar el diseño. Se sustituye por el texto del autor.</div><p class="der">© 2026 Adrián Sánchez Samaniego y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Samaniego, A. (2026). ¿Cómo afrontar mi depresión?. AURZANE MIND. https://mind.aurzane.com/guias/muestra-depresion/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 29 de noviembre de 2026. Revisado por Adrián Sánchez Samaniego, psicólogo clínico.<br>Fotografías: Unsplash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1536890274788-51861e124205?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>¿Cómo afrontar mi depresión?</h1><p class="sub">Qué te está pasando, qué puedes hacer desde hoy y cuándo pedir ayuda.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>29 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><div class="muestra">Texto de muestra para revisar el diseño. Se sustituye por el texto del autor.</div><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). ¿Cómo afron­tar mi de­pre­sión?. AURZANE. https://mind.aurzane.com/guias/muestra-de­pre­sion/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 29 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
 <section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes hacer esta semana</li><li class="extra"><span>·</span>Cuándo pedir ayuda</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
-<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Texto de muestra. Si estás leyendo esta guía, puede que lleves un tiempo sintiéndote sin fuerzas, sin ganas o con una tristeza que no se va. Lo primero que conviene saber es que no estás solo ni sola, y que lo que te pasa tiene nombre y tiene salida.</p><p>Esta guía no sustituye a una consulta, pero sí te ayuda a entender mejor lo que sientes, a dar pequeños pasos desde hoy y a reconocer cuándo es el momento de pedir ayuda profesional.</p><p>Puedes leerla de principio a fin o ir directamente al capítulo que más te sirva ahora.</p></section>
-<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Una puntuación no es un diagnóstico: es una foto de cómo te has sentido en las últimas dos semanas.</p><p>Texto de muestra. El cuestionario mide con qué frecuencia aparecen síntomas como el desánimo, la falta de interés o el cansancio. Cuanto más alta es la puntuación, más presentes están en tu día a día.</p><div class="nota"><h4>Antes de seguir</h4><p>Si en algún momento has pensado que estarías mejor muerto o has pensado en hacerte daño, no esperes: habla hoy con alguien de confianza o llama al 024.</p></div><h3>Lo que suele notar una persona con esta puntuación</h3><ul class="lista"><li>Cuesta empezar el día y todo parece un esfuerzo.</li><li>Las cosas que antes gustaban ya no apetecen.</li><li>El sueño y el apetito cambian.</li><li>Aparece la sensación de no valer o de ser una carga.</li></ul><p class="cita">Sentirte así no es un fallo de carácter. Es un estado que se puede tratar.</p></section>
-<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1739057632617-6151cc85afa5?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Unsplash</div><div class="texto"><p class="frase">En el corazón de todos los inviernos vive una primavera palpitante, y detrás de cada noche, viene una aurora sonriente.<small>Khalil Gibran (1883-1931)</small></p><div class="dato"><div class="cifra">280 millones</div><p>de personas en el mundo viven con depresión. Es una de las principales causas de discapacidad.</p><small>Fuente: Organización Mundial de la Salud, 2023</small></div></div></section>
-<section class="cap"><div class="num">02</div><h2>Qué puedes hacer esta semana</h2><p class="entrada">Pasos pequeños y concretos. No tienes que hacerlos todos a la vez.</p><ol class="pasos"><li><strong>Elige una actividad pequeña al día</strong>Algo que puedas terminar en diez minutos: ducharte, salir a la puerta, ordenar un cajón.</li><li><strong>Mantén un horario de sueño</strong>Levántate a la misma hora aunque hayas dormido mal.</li><li><strong>Muévete un poco</strong>Un paseo corto ya cuenta. El movimiento ayuda al estado de ánimo.</li><li><strong>Cuéntaselo a una persona</strong>No hace falta explicarlo todo. Basta con decir que no estás bien.</li></ol><div class="caso"><div class="eti">Un caso frecuente</div><p>Texto de muestra. Laura, de 34 años, dejó de quedar con sus amigas porque «no tenía nada que contar». Empezó por un mensaje al día y, tres semanas después, volvió a un café de los jueves.</p></div><h3>Errores frecuentes</h3><div class="mitos"><div class="mito"><div class="m"><b>Se suele creer</b>Es cuestión de fuerza de voluntad.</div><div class="r"><b>En realidad</b>La depresión no se supera solo con querer. Necesita tiempo, apoyo y, a veces, tratamiento.</div></div><div class="mito"><div class="m"><b>Se suele creer</b>Si pido ayuda, es que soy débil.</div><div class="r"><b>En realidad</b>Pedir ayuda es una de las decisiones que más protegen.</div></div></div></section>
-<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1768656341888-d0ebf8df18ce?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Unsplash</div><div class="texto"><p class="frase">Mientras hay vida hay esperanza.<small>Refrán</small></p><div class="dato"><div class="cifra">2 semanas</div><p>es el tiempo a partir del cual conviene consultar si los síntomas no mejoran.</p><small>Fuente: Criterios DSM-5-TR</small></div></div></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Texto de muestra. Si estás leyendo esta guía, puede que lleves un tiempo sin­tién­do­te sin fuerzas, sin ganas o con una tris­te­za que no se va. Lo primero que con­vie­ne saber es que no estás solo ni sola, y que lo que te pasa tiene nombre y tiene salida.</p><p>Esta guía no sus­ti­tu­ye a una con­sul­ta, pero sí te ayuda a en­ten­der mejor lo que sientes, a dar pe­que­ños pasos desde hoy y a re­co­no­cer cuándo es el momento de pedir ayuda pro­fe­sio­nal.</p><p>Puedes leerla de prin­ci­pio a fin o ir di­rec­ta­men­te al ca­pí­tu­lo que más te sirva ahora.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Una pun­tua­ción no es un diag­nós­ti­co: es una foto de cómo te has sentido en las últimas dos semanas.</p><p>Texto de muestra. El cues­tio­na­rio mide con qué fre­cuen­cia apa­re­cen sín­to­mas como el des­áni­mo, la falta de interés o el can­san­cio. Cuanto más alta es la pun­tua­ción, más pre­sen­tes están en tu día a día.</p><div class="nota"><h4>Antes de seguir</h4><p>Si en algún momento has pensado que es­ta­rías mejor muerto o has pensado en hacerte daño, no esperes: habla hoy con alguien de con­fian­za o llama al 024.</p></div><h3>Lo que suele notar una persona con esta puntuación</h3><ul class="lista"><li>Cuesta empezar el día y todo parece un es­fuer­zo.</li><li>Las cosas que antes gus­ta­ban ya no ape­te­cen.</li><li>El sueño y el apetito cambian.</li><li>Aparece la sen­sa­ción de no valer o de ser una carga.</li></ul><p class="cita">Sen­tir­te así no es un fallo de ca­rác­ter. Es un estado que se puede tratar.</p></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1739057632617-6151cc85afa5?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto"><p class="frase">En el corazón de todos los in­vier­nos vive una pri­ma­ve­ra pal­pi­tan­te, y detrás de cada noche, viene una aurora son­rien­te.<small>Khalil Gibran (1883-1931)</small></p><div class="dato"><div class="cifra">280 mi­llo­nes</div><p>de per­so­nas en el mundo viven con de­pre­sión. Es una de las prin­ci­pa­les causas de dis­ca­pa­ci­dad.</p><small>Fuente: Or­ga­ni­za­ción Mundial de la Salud, 2023</small></div></div></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes hacer esta semana</h2><p class="entrada">Pasos pe­que­ños y con­cre­tos. No tienes que ha­cer­los todos a la vez.</p><ol class="pasos"><li><strong>Elige una ac­ti­vi­dad pequeña al día</strong>Algo que puedas ter­mi­nar en diez minutos: du­char­te, salir a la puerta, ordenar un cajón.</li><li><strong>Mantén un horario de sueño</strong>Le­ván­ta­te a la misma hora aunque hayas dormido mal.</li><li><strong>Muévete un poco</strong>Un paseo corto ya cuenta. El mo­vi­mien­to ayuda al estado de ánimo.</li><li><strong>Cuén­ta­se­lo a una persona</strong>No hace falta ex­pli­car­lo todo. Basta con decir que no estás bien.</li></ol><div class="caso"><div class="eti">Un caso frecuente</div><p>Texto de muestra. Laura, de 34 años, dejó de quedar con sus amigas porque «no tenía nada que contar». Empezó por un mensaje al día y, tres semanas después, volvió a un café de los jueves.</p></div><h3>Errores frecuentes</h3><div class="mitos"><div class="mito"><div class="m"><b>Se suele creer</b>Es cues­tión de fuerza de vo­lun­tad.</div><div class="r"><b>En realidad</b>La de­pre­sión no se supera solo con querer. Ne­ce­si­ta tiempo, apoyo y, a veces, tra­ta­mien­to.</div></div><div class="mito"><div class="m"><b>Se suele creer</b>Si pido ayuda, es que soy débil.</div><div class="r"><b>En realidad</b>Pedir ayuda es una de las de­ci­sio­nes que más pro­te­gen.</div></div></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1768656341888-d0ebf8df18ce?w=1800&amp;q=75&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto"><p class="frase">Mien­tras hay vida hay es­pe­ran­za.<small>Refrán</small></p><div class="dato"><div class="cifra">2 semanas</div><p>es el tiempo a partir del cual con­vie­ne con­sul­tar si los sín­to­mas no mejoran.</p><small>Fuente: Cri­te­rios DSM-5-TR</small></div></div></section>
 <section class="cap">
 <h2>Cuándo pedir ayuda</h2><p>Pide ayuda profesional si los síntomas duran más de dos semanas, si te cuesta cada vez más hacer tu vida normal o si aparecen pensamientos de muerte o de hacerte daño. No tienes que esperar a estar peor.</p><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Estos teléfonos son gratuitos y atienden a cualquier hora en España.</p><div class="tels"><div class="tel"><b>024</b>Atención a la conducta suicida</div><div class="tel"><b>112</b>Emergencias</div></div></div>
-<h2>Para llevarte</h2><ul class="llevar"><li>Tu puntuación describe cómo estás ahora, no quién eres.</li><li>Los pasos pequeños cuentan más de lo que parece.</li><li>Hablarlo con alguien ya es empezar a salir.</li><li>Si los síntomas duran más de dos semanas, consulta con un profesional.</li></ul>
-</section><section class="cap fuentes"><h2>Fuentes</h2><ol><li>Organización Mundial de la Salud (2023). Depresión. Nota descriptiva.</li><li>Kroenke, K., Spitzer, R. L. y Williams, J. B. (2001). The PHQ-9: validity of a brief depression severity measure. Journal of General Internal Medicine, 16(9), 606-613.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psicólogo clínico</div><p>Psicólogo clínico con experiencia en adolescentes, adultos y personas mayores, en evaluación psicológica y en orientación. Creador de AURZANE, un proyecto de psicología y aprendizaje con base científica.</p></div></div></section>
-<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía clara y cercana para entender la depresión y dar los primeros pasos para salir de ella.</p><div class="marca">AURZANE MIND</div><div class="web">Tests, guías y ejercicios de psicología con base científica · mind.aurzane.com</div></div></section>
+<h2>Para llevarte</h2><ul class="llevar"><li>Tu pun­tua­ción des­cri­be cómo estás ahora, no quién eres.</li><li>Los pasos pe­que­ños cuentan más de lo que parece.</li><li>Ha­blar­lo con alguien ya es empezar a salir.</li><li>Si los sín­to­mas duran más de dos semanas, con­sul­ta con un pro­fe­sio­nal.</li></ul>
+</section><section class="cap fuentes"><h2>Fuentes</h2><ol><li>Or­ga­ni­za­ción Mundial de la Salud (2023). De­pre­sión. Nota des­crip­ti­va.</li><li>Kroenke, K., Spitzer, R. L. y Wi­lliams, J. B. (2001). The PHQ-9: va­li­dity of a brief de­pres­sion se­ve­rity measure. Journal of General In­ter­nal Me­di­ci­ne, 16(9), 606-613.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Sa­ma­nie­go</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía clara y cercana para en­ten­der la de­pre­sión y dar los pri­me­ros pasos para salir de ella.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
 </body></html>
