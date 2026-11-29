@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-metodologias-narrativas-educacion",
+  "tipo": "libro",
+  "titulo": "Metodologías narrativas en educación",
+  "url": "https://archive.org/details/aurzane-bib-metodologias-narrativas-educacion",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-justicia-intercultural-bienestar-emocional-restableciendo-vi",
+  "tipo": "libro",
+  "titulo": "Justicia intercultural y bienestar emocional : restableciendo vínculos",
+  "url": "https://archive.org/details/aurzane-bib-justicia-intercultural-bienestar-emocional-restableciendo-vi",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-jornada-comunicacion-pragmatica-neurodiversidad-evidencia-in",
+  "tipo": "libro",
+  "titulo": "Jornada de Comunicación, Pragmática y Neurodiversidad. Evidencia informada para la atención psicoeducativa. Libro de textos completos de las comunicaciones oral",
+  "url": "https://archive.org/details/aurzane-bib-jornada-comunicacion-pragmatica-neurodiversidad-evidencia-in",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion",
+  "tipo": "libro",
+  "titulo": "La salud mental en el Perú: progresos hacia la desinstitucionalización",
+  "url": "https://archive.org/details/aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion/salud-menta"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
   "id": "ia-aurzane-bib-tiempo-elegir-sin-miedo-memorias-astrobiologa",
   "tipo": "libro",
   "titulo": "Tiempo de elegir sin miedo. Memorias de una astrobióloga",
@@ -3231,50 +3275,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-149/10.17140_pcsoj-5-149.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-5-150",
-  "tipo": "libro",
-  "titulo": "Exploring the Notion of Performance in Branch Sales Managers: A Narrative Approach",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-5-150",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-150/10.17140_pcsoj-5-150.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-el-vinculo-elegido-y-el-sentido-del-amor-v-2-1",
-  "tipo": "libro",
-  "titulo": "El vinculo elegido y el sentido del amor",
-  "url": "https://archive.org/details/el-vinculo-elegido-y-el-sentido-del-amor-v-2-1",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-vinculo-elegido-y-el-sentido-del-amor-v-2-1/El_vinculo_elegido_y_el_sentido_de"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13755324",
-  "tipo": "estudio",
-  "titulo": "Effects of caffeine intake on depressive and anxiety symptoms: a systematic review and meta-analysis of randomized controlled trials",
-  "url": "https://europepmc.org/article/PMC/PMC13755324",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755279.1/PMC13755279.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "pmc-PMC13754653",
-  "tipo": "estudio",
-  "titulo": "Effects of mindfulness-based interventions on sleep quality in university students: a meta-analysis of randomized controlled trials",
-  "url": "https://europepmc.org/article/PMC/PMC13754653",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13755324.1/PMC13755324.1.pdf"
   ]
  }
 ]
