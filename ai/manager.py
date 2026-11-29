@@ -1239,6 +1239,8 @@ def pagina_recientes():
         f'<main class="w">{cuerpo}</main></body></html>')
     mapa = ''.join(f'<url><loc>https://aurzane.com/biblioteca/recientes/{p["id"]}/</loc><lastmod>{p.get("publicado", HOY)}</lastmod></url>' for p in aprob[:400])
     open(REC + '/sitemap.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aurzane.com/biblioteca/recientes/</loc></url>' + mapa + '</urlset>')
+    # 29/11/2026 (AdSense): son trabajos de otros autores con su resumen; se pueden leer aquí, pero fuera de Google (noindex)
+    _NOINDEX_REC = lambda h: h.replace('</head>', '<meta name="robots" content="noindex, follow" data-az="contenido ajeno">\n</head>', 1) if 'data-az="contenido ajeno"' not in h else h
     for p in aprob[:400]:
         d = f'{REC}/{p["id"]}'; os.makedirs(d, exist_ok=True)
         lic = p.get('lic', ''); lt = LIC_TXT.get(lic, lic.upper())
@@ -1264,14 +1266,14 @@ def pagina_recientes():
         desc = (p.get('resumen') or f'{p["titulo"]}. {datos(p)}. Gratis y en acceso abierto.')
         ld = json.dumps({'@context': 'https://schema.org', '@type': 'Book' if p['tipo'] == 'libro' else 'ScholarlyArticle', 'name': p['titulo'], 'author': [{'@type': 'Person', 'name': a} for a in (p.get('autores') or '').split(', ') if a and a != 'y otros'],
                          'datePublished': str(p.get('anio') or ''), 'publisher': p.get('editorial') or None, 'license': LIC_URL(lic) if lic.startswith('cc') else None, 'isAccessibleForFree': True, 'image': p.get('portada') or None, 'url': f'https://aurzane.com/biblioteca/recientes/{p["id"]}/'}, ensure_ascii=False)
-        open(d + '/index.html', 'w', encoding='utf-8').write(CAB(f'{SIN_ETQ(p["titulo"])[:90]} | Leer gratis en AURZANE', desc, f'https://aurzane.com/biblioteca/recientes/{p["id"]}/', p.get('portada', '')) +
+        open(d + '/index.html', 'w', encoding='utf-8').write(_NOINDEX_REC(CAB(f'{SIN_ETQ(p["titulo"])[:90]} | Leer gratis en AURZANE', desc, f'https://aurzane.com/biblioteca/recientes/{p["id"]}/', p.get('portada', '')) +
             f'<script type="application/ld+json">{ld}</script>'
             f'<div class="h fh"><div class="w ficha"><div class="rp">{portada_html(p)}</div><div><a class="miga" href="/biblioteca/recientes/">Libros abiertos y estudios recientes</a>'
             f'<div class="k">{"Libro abierto" if p["tipo"] == "libro" else "Estudio reciente"} · {E(lt)}' + (f' · {p["paginas"]} páginas' if p.get('paginas') else '') + ('' if p.get('idioma') == 'es' else '<span class="i">En inglés</span>') + '</div>'
             f'<h1 style="color:inherit">{T(p["titulo"])}</h1><p class="a">{E(datos(p))}</p><p class="b"><a class="lee" href="#lector">Empezar a leer</a></p></div></div></div>'
             f'<main class="w"><div class="fcuerpo"><div>' + (f'<h2>De qué trata</h2><p class="r2">{E(CORTA(p["resumen"]))}</p>' if p.get('resumen') else f'<h2>De qué trata</h2><p class="r2">{E(desc)}</p>') + '</div>'
             f'<aside class="cred"><b>Licencia y autoría</b><br>Obra de {E(p.get("autores") or "sus autores")}' + (f', publicada por {E(p["editorial"])}' if p.get('editorial') else '') + f' con licencia <a href="{LIC_URL(lic)}" target="_blank" rel="noopener license">{E(lt)}</a>. '
-            f'AURZANE la ofrece sin modificaciones. <a href="{E(p["url"])}" target="_blank" rel="noopener">Ficha original</a>.</aside></div>{lector}</main></body></html>')
+            f'AURZANE la ofrece sin modificaciones. <a href="{E(p["url"])}" target="_blank" rel="noopener">Ficha original</a>.</aside></div>{lector}</main></body></html>'))
 pagina_recientes()
 
 # ---------- 13. IndexNow: avisa a Bing, Yandex y otros buscadores de las páginas nuevas (gratis) ----------

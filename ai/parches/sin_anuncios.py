@@ -71,4 +71,14 @@ for web, pats in POCO_VALOR.items():
             if 'name="az-sin-anuncios"' not in nuevo and '</head>' in nuevo: nuevo = nuevo.replace('</head>', MARCA3 + '</head>', 1)
             if nuevo != t: guardar(web, r, p, nuevo); n3 += 1
 print(f'::notice::BY-NC y listados cortos: {n3} páginas sin anuncios')
+# 4) estudios recientes (resumen en inglés de trabajos de otros autores): visibles en la web pero fuera de Google (noindex,
+# y mapas.py los saca del sitemap). Para volver a indexarlos: quitar este bloque y la meta az-noindex de cada página.
+NOINDEX = '<meta name="robots" content="noindex, follow" data-az="contenido ajeno">\n'
+n4 = 0; r = os.path.join(base, 'aurzane.com', 'public_html')
+for p in glob.glob(os.path.join(r, 'biblioteca', 'recientes', '*', 'index.html')):
+    t = open(p, encoding='utf-8').read()
+    if 'data-az="contenido ajeno"' in t or '</head>' not in t: continue
+    t2 = re.sub(r'<meta[^>]+name=["\']robots["\'][^>]*>\s*', '', t, flags=re.I).replace('</head>', NOINDEX + '</head>', 1)
+    guardar('aurzane.com', r, p, t2); n4 += 1
+print(f'::notice::Estudios recientes: {n4} páginas pasan a noindex')
 print(f'::notice::OVP: {n} páginas sensibles sin anuncios, {dev_o} públicas con anuncios de nuevo. Tests de MIND con anuncios de nuevo: {dev}')
