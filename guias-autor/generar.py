@@ -15,6 +15,76 @@ En el texto, **así** pone negrita."""
 import html, json, os, re, sys, datetime
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(AQUI)
+
+# Estilo propio por tema (29/11/2026, idea de Adrian): paleta, fotos (banco de fotos de AURZANE, reales y citadas) y frases
+# (ai/frases_web.json, frases reales con autor y fuente). acento, tinta, claro (recuadros), pizarra (introducción).
+# portada/pausas = temas del banco (mind/<tema>); frases = temas de frases_web.json. Si el texto maestro trae foto o frase, manda el texto.
+TEMAS = {
+    'depresion':   {'acento': '#5468D4', 'tinta': '#1B2040', 'claro': '#E9ECFB', 'pizarra': '#4A5878', 'portada': ['esperanza', 'tristeza'], 'pausas': ['meditacion', 'esperanza', 'calma'], 'frases': ['esperanza', 'adversidad', 'dolor']},
+    'ansiedad':    {'acento': '#2B8A86', 'tinta': '#10302F', 'claro': '#E2F2F0', 'pizarra': '#3E6461', 'portada': ['calma', 'ansiedad'], 'pausas': ['calma', 'meditacion'], 'frases': ['miedo', 'paciencia', 'valor']},
+    'estres':      {'acento': '#4F8A3C', 'tinta': '#1A2914', 'claro': '#EAF2E3', 'pizarra': '#4C5F45', 'portada': ['estres', 'calma'], 'pausas': ['meditacion', 'calma'], 'frases': ['paciencia', 'tiempo', 'naturaleza']},
+    'burnout':     {'acento': '#B04A3E', 'tinta': '#2B1512', 'claro': '#F7E7E3', 'pizarra': '#6A4F4A', 'portada': ['estres'], 'pausas': ['calma', 'meditacion'], 'frases': ['trabajo', 'tiempo', 'paciencia']},
+    'autoestima':  {'acento': '#B7801C', 'tinta': '#2C2210', 'claro': '#FAF0DC', 'pizarra': '#6A5B3E', 'portada': ['autoestima'], 'pausas': ['autoestima', 'esperanza'], 'frases': ['confianza', 'caracter', 'valor']},
+    'sueno':       {'acento': '#3D4AA0', 'tinta': '#111532', 'claro': '#E6E8F6', 'pizarra': '#4A5078', 'portada': ['sueno'], 'pausas': ['sueno', 'calma'], 'frases': ['naturaleza', 'tiempo', 'paciencia']},
+    'tdah':        {'acento': '#C9632A', 'tinta': '#2A170A', 'claro': '#FBE9DC', 'pizarra': '#6A5444', 'portada': ['emociones'], 'pausas': ['calma', 'esperanza'], 'frases': ['perseverancia', 'conocimiento', 'paciencia']},
+    'soledad':     {'acento': '#41779E', 'tinta': '#13243A', 'claro': '#E3EDF5', 'pizarra': '#4A6075', 'portada': ['soledad'], 'pausas': ['amistad', 'esperanza'], 'frases': ['soledad', 'amistad']},
+    'personalidad': {'acento': '#8A4FB0', 'tinta': '#24143A', 'claro': '#F1E7F8', 'pizarra': '#5D4E70', 'portada': ['emociones'], 'pausas': ['amistad', 'calma'], 'frases': ['caracter', 'pensamiento']},
+    'resiliencia': {'acento': '#2F7A5A', 'tinta': '#102A1F', 'claro': '#E2F1EA', 'pizarra': '#45614F', 'portada': ['resiliencia'], 'pausas': ['resiliencia', 'esperanza'], 'frases': ['perseverancia', 'adversidad', 'valor']},
+    'bienestar':   {'acento': '#2F8F6F', 'tinta': '#0F2A22', 'claro': '#E2F3EC', 'pizarra': '#456156', 'portada': ['calma'], 'pausas': ['meditacion', 'esperanza'], 'frases': ['felicidad', 'alegria', 'gratitud']},
+    'mind':        {'acento': '#6A55C2', 'tinta': '#1F1B33', 'claro': '#EEEAFB', 'pizarra': '#4A5878', 'portada': ['calma'], 'pausas': ['meditacion', 'esperanza'], 'frases': ['esperanza', 'vida']},
+}
+SIN_TILDES = str.maketrans('áéíóúñü', 'aeiounu')
+
+
+def estilo(g):
+    clave = (g.get('estilo') or g.get('tema') or '').lower().translate(SIN_TILDES).split()[0] if (g.get('estilo') or g.get('tema')) else 'mind'
+    return TEMAS.get(clave) or next((v for k, v in TEMAS.items() if clave.startswith(k[:5])), TEMAS['mind'])
+
+
+def _fotos(temas, semilla, usadas):
+    import hashlib
+    try: banco = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8')).get('mind', {})
+    except Exception: banco = {}
+    veto = re.compile(r'\b(text|words?|quote|sign|poster|blood|cigar|alcohol|beer|wine|weapon|screaming|window frame)', re.I)
+    for tema in temas:
+        lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
+        n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
+        for k in range(len(lista)):
+            x = lista[(n + k) % len(lista)]
+            if (x.get('r') or x.get('p')) in usadas: continue
+            usadas.add(x.get('r') or x.get('p'))
+            if x.get('r'): return x['r'] + '?w=1800&q=75&fit=crop&auto=format', 'Unsplash'
+            return f'https://images.pexels.com/photos/{x["p"]}/pexels-photo-{x["p"]}.jpeg?auto=compress&cs=tinysrgb&w=1800', 'Pexels'
+    return '', ''
+
+
+def _frase(temas, semilla, usadas):
+    import hashlib
+    try: fr = json.load(open(os.path.join(RAIZ, 'ai', 'frases_web.json'), encoding='utf-8'))
+    except Exception: return None
+    for tema in temas:
+        lista = [f for f in fr if f.get('tema') == tema and f.get('ok') and (f.get('nota') or 0) >= 6 and len(f.get('texto', '')) <= 150 and f['id'] not in usadas]
+        if lista:
+            f = lista[int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16) % len(lista)]; usadas.add(f['id'])
+            return f
+    return None
+
+
+def completar(g):
+    """Pone lo que falte: fotos del tema en portada y pausas, y frases reales con autor en las pausas sin frase."""
+    e = estilo(g); usadas, fus = set(), set()
+    po = g.setdefault('portada', {})
+    if not po.get('foto'): po['foto'], po['credito'] = _fotos(e['portada'], g['slug'], usadas)
+    else: usadas.add(po['foto'])
+    for i, s in enumerate(g.get('secciones') or []):
+        p = s.get('pausa')
+        if p is None: continue
+        if not p.get('foto'): p['foto'], p['credito'] = _fotos(e['pausas'], g['slug'] + str(i), usadas)
+        if not p.get('frase'):
+            f = _frase(e['frases'], g['slug'] + str(i), fus)
+            if f: p['frase'], p['autor_frase'] = f['texto'], f['autor'] + (f' ({f["vida"]})' if f.get('vida') else '')
+    return g, e
 SAL = os.path.join(AQUI, 'salida')
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 
@@ -57,7 +127,10 @@ def guia(g):
     a = g['autor']; fecha = g.get('fecha') or str(datetime.date.today()); anio = fecha[:4]
     tema = g.get('tema') or g['titulo']
     ini = ''.join(w[0] for w in a['nombre'].split()[:2]).upper()
+    g, e = completar(g)
     css = open(os.path.join(AQUI, 'plantilla.css'), encoding='utf-8').read()
+    css = css.replace('--tinta:#1F1B33', '--tinta:' + e['tinta']).replace('--violeta:#6A55C2', '--violeta:' + e['acento']) \
+             .replace('--lavanda:#EEEAFB', '--lavanda:' + e['claro']).replace('--pizarra:#4A5878', '--pizarra:' + e['pizarra'])
     css = css.replace('var(--pie, "")', json.dumps(f'{g.get("tipo", "Guía práctica")} · {tema} · AURZANE MIND', ensure_ascii=False))
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE MIND. https://mind.aurzane.com/guias/{g["slug"]}/'

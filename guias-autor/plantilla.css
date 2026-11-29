@@ -28,13 +28,13 @@ a{color:inherit;text-decoration:none}
 
 /* 1. portada */
 .portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
-.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,27,51,.55) 0%,rgba(31,27,51,.05) 30%,rgba(31,27,51,.25) 55%,rgba(31,27,51,.92) 100%)}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
 .portada .arriba{position:absolute;top:18mm;left:20mm;right:20mm;display:flex;justify-content:space-between;color:#fff;font-size:8.5pt;font-weight:600;letter-spacing:.04em}
 .portada .marca b{font-weight:800;letter-spacing:.18em}
 .portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
 .portada .tipo{display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
 .portada h1{font-size:58pt;line-height:.98;margin:0 0 6mm;max-width:160mm}
-.portada .sub{font-size:13pt;line-height:1.45;max-width:135mm;color:#E9E6F5;margin:0 0 12mm}
+.portada .sub{font-size:13pt;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
 .portada .autor{border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
 .portada .autor strong{display:block;font-size:12pt;font-weight:700}
 .portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
@@ -103,7 +103,7 @@ ol.pasos li strong{display:block}
 .ayuda h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
 .ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
 .ayuda .tel{flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
-.ayuda .tel b{display:block;font-family:'Instrument Serif',serif;font-size:30pt;font-weight:400;line-height:1;color:#CFC6F5}
+.ayuda .tel b{display:block;font-family:'Instrument Serif',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
 
 /* 8. conclusión */
 .llevar{list-style:none;padding:0;margin:4mm 0}
@@ -124,5 +124,5 @@ ol.pasos li strong{display:block}
 .contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
 .contra .resumen{font-family:'Instrument Serif',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
 .contra .marca{font-weight:800;letter-spacing:.18em;font-size:12pt}
-.contra .web{color:#CFC6F5;font-size:9pt;margin-top:2mm}
+.contra .web{color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
 .contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
