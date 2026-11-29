@@ -22,7 +22,7 @@ RAIZ = os.path.dirname(AQUI)
 # portada/pausas = temas del banco (mind/<tema>); frases = temas de frases_web.json. Si el texto maestro trae foto o frase, manda el texto.
 TEMAS = {
     'depresion':   {'acento': '#5468D4', 'tinta': '#1B2040', 'claro': '#E9ECFB', 'pizarra': '#4A5878', 'portada': ['esperanza', 'tristeza'], 'pausas': ['meditacion', 'esperanza', 'calma'], 'frases': ['esperanza', 'adversidad', 'dolor']},
-    'ansiedad':    {'acento': '#2B8A86', 'tinta': '#10302F', 'claro': '#E2F2F0', 'pizarra': '#3E6461', 'portada': ['calma', 'ansiedad'], 'pausas': ['calma', 'meditacion'], 'frases': ['miedo', 'paciencia', 'valor']},
+    'ansiedad':    {'acento': '#2B8A86', 'tinta': '#10302F', 'claro': '#E2F2F0', 'pizarra': '#3E6461', 'portada': ['calma', 'ansiedad'], 'pausas': ['calma', 'meditacion'], 'frases': ['paciencia', 'esperanza', 'valor']},
     'estres':      {'acento': '#4F8A3C', 'tinta': '#1A2914', 'claro': '#EAF2E3', 'pizarra': '#4C5F45', 'portada': ['estres', 'calma'], 'pausas': ['meditacion', 'calma'], 'frases': ['paciencia', 'tiempo', 'naturaleza']},
     'burnout':     {'acento': '#B04A3E', 'tinta': '#2B1512', 'claro': '#F7E7E3', 'pizarra': '#6A4F4A', 'portada': ['estres'], 'pausas': ['calma', 'meditacion'], 'frases': ['trabajo', 'tiempo', 'paciencia']},
     'autoestima':  {'acento': '#B7801C', 'tinta': '#2C2210', 'claro': '#FAF0DC', 'pizarra': '#6A5B3E', 'portada': ['autoestima'], 'pausas': ['autoestima', 'esperanza'], 'frases': ['confianza', 'caracter', 'valor']},
