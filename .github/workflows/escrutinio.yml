@@ -1,0 +1,21 @@
+name: Escrutinio completo (todas las páginas)
+# Recorre TODAS las URL de los sitemaps de los siete dominios y guarda una fila por página en auditoria/escrutinio/.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['auditoria/escrutinio.py', '.github/workflows/escrutinio.yml']
+permissions:
+  contents: write
+concurrency: { group: escrutinio, cancel-in-progress: true }
+jobs:
+  escrutar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recorrer todo
+        run: HILOS=10 python3 -u auditoria/escrutinio.py
+      - name: Guardar
+        run: |
+          git config user.name "AURZANE bot"; git config user.email "bot@aurzane.com"
+          git add auditoria/escrutinio && git commit -qm "Escrutinio completo $(date +%F)" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done || true
