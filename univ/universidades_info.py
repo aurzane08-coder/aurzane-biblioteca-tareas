@@ -107,7 +107,7 @@ def resumen(lengua, titulo):
 
 
 # 1) pendientes, primero las que tienen Wikidata por OpenAlex
-pend = [x for x in paginas if not vigente(info.get(x[0]) or {})]
+pend = [x for x in paginas if not vigente(info.get(x[0]) or {}) or (x[3] and (info.get(x[0]) or {}).get('q') != x[3])]   # OpenAlex trae un Wikidata nuevo: se rehace
 pend.sort(key=lambda x: not x[3])
 print(f'Fichas: {len(paginas)}; pendientes: {len(pend)}', flush=True)
 n = 0
