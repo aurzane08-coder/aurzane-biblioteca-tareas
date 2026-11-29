@@ -536,6 +536,8 @@
   var h = l.hostname, p = l.pathname;
   if (/\/(admin|mi-aurzane)(\.html)?/.test(p) || (/^ovp\./.test(h) && p !== '/' && !/^\/(index\.html)?$/.test(p)) || (/^learn\./.test(h) && /^\/(aula|curso\/[^/]+\/leccion)/.test(p))) return;
   if (w.__azGtm) return; w.__azGtm = 1;
+  // robots y navegadores automáticos (centros de datos de EE. UU.) no se cuentan: eran el 90 % de las «visitas» de la primera semana
+  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|python|curl|wget|phantom|selenium|puppeteer|playwright/i.test(navigator.userAgent || '')) return;
   w.dataLayer = w.dataLayer || [];
   function gtag() { w.dataLayer.push(arguments); }
   w.gtag = w.gtag || gtag;
