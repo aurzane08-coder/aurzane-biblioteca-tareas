@@ -1647,5 +1647,92 @@
   "pais_nombre": "Honduras",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-11-28"
+ },
+ {
+  "consulta": "efecto lucifer",
+  "titulo": "El Efecto Lucifer: qué es y cómo la situación influye en la conducta",
+  "mundo": "mind",
+  "test": "personalidad",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "grado en empresa y tecnología nota de corte",
+  "titulo": "Grado en Empresa y Tecnología: notas de corte y salidas profesionales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "calcular presupuesto reforma",
+  "titulo": "Cómo calcular el presupuesto para una reforma paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "relajacion progresiva",
+  "titulo": "Técnica de relajación progresiva de Jacobson en España",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "universidad en canarias",
+  "titulo": "Estudiar en universidades de Canarias: oferta y grados en España",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "cuantas universidades hay en santa cruz",
+  "titulo": "Universidades en Santa Cruz de la Sierra: Guía y opciones",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "un grito desesperado carlos cuauhtémoc sánchez",
+  "titulo": "Cómo superar las crisis de la juventud según Carlos Cuauhtémoc",
+  "mundo": "learn",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "carreras de universidad",
+  "titulo": "Orientación vocacional en Nicaragua: cómo elegir tu carrera universitaria",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "ansiedad",
+  "titulo": "Cómo superar el estrés y la ansiedad ante los exámenes en Nicaragua",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-29"
  }
 ]
