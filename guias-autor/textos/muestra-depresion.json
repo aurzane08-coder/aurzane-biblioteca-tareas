@@ -1,0 +1,45 @@
+{
+ "slug": "muestra-depresion",
+ "muestra": true,
+ "tipo": "Guía práctica",
+ "tema": "Depresión",
+ "titulo": "¿Cómo afrontar mi depresión?",
+ "subtitulo": "Qué te está pasando, qué puedes hacer desde hoy y cuándo pedir ayuda.",
+ "fecha": "2026-11-29",
+ "autor": {"nombre": "Adrián Sánchez Samaniego", "rol": "Psicólogo clínico",
+           "bio": "Psicólogo clínico con experiencia en adolescentes, adultos y personas mayores, en evaluación psicológica y en orientación. Creador de AURZANE, un proyecto de psicología y aprendizaje con base científica."},
+ "portada": {"foto": "https://images.unsplash.com/photo-1473830394358-91588751b241?w=1800&q=75&fit=crop&auto=format", "credito": "Unsplash"},
+ "introduccion": [
+  "Texto de muestra. Si estás leyendo esta guía, puede que lleves un tiempo sintiéndote sin fuerzas, sin ganas o con una tristeza que no se va. Lo primero que conviene saber es que no estás solo ni sola, y que lo que te pasa tiene nombre y tiene salida.",
+  "Esta guía no sustituye a una consulta, pero sí te ayuda a entender mejor lo que sientes, a dar pequeños pasos desde hoy y a reconocer cuándo es el momento de pedir ayuda profesional.",
+  "Puedes leerla de principio a fin o ir directamente al capítulo que más te sirva ahora."
+ ],
+ "secciones": [
+  {"titulo": "Qué significa tu resultado", "entrada": "Una puntuación no es un diagnóstico: es una foto de cómo te has sentido en las últimas dos semanas.",
+   "bloques": [
+    {"p": "Texto de muestra. El cuestionario mide con qué frecuencia aparecen síntomas como el desánimo, la falta de interés o el cansancio. Cuanto más alta es la puntuación, más presentes están en tu día a día."},
+    {"nota": ["Antes de seguir", "Si en algún momento has pensado que estarías mejor muerto o has pensado en hacerte daño, no esperes: habla hoy con alguien de confianza o llama al 024."]},
+    {"h": "Lo que suele notar una persona con esta puntuación"},
+    {"lista": ["Cuesta empezar el día y todo parece un esfuerzo.", "Las cosas que antes gustaban ya no apetecen.", "El sueño y el apetito cambian.", "Aparece la sensación de no valer o de ser una carga."]},
+    {"cita": "Sentirte así no es un fallo de carácter. Es un estado que se puede tratar."}
+   ],
+   "pausa": {"foto": "https://images.unsplash.com/photo-1526779259212-939e64788e3c?w=1800&q=75&fit=crop&auto=format", "credito": "Unsplash",
+             "frase": "No hace falta tener fuerzas para todo. Basta con tenerlas para el siguiente paso.",
+             "dato": {"cifra": "280 millones", "texto": "de personas en el mundo viven con depresión. Es una de las principales causas de discapacidad.", "fuente": "Organización Mundial de la Salud, 2023"}}},
+  {"titulo": "Qué puedes hacer esta semana", "entrada": "Pasos pequeños y concretos. No tienes que hacerlos todos a la vez.",
+   "bloques": [
+    {"pasos": [["Elige una actividad pequeña al día", "Algo que puedas terminar en diez minutos: ducharte, salir a la puerta, ordenar un cajón."],
+               ["Mantén un horario de sueño", "Levántate a la misma hora aunque hayas dormido mal."],
+               ["Muévete un poco", "Un paseo corto ya cuenta. El movimiento ayuda al estado de ánimo."],
+               ["Cuéntaselo a una persona", "No hace falta explicarlo todo. Basta con decir que no estás bien."]]},
+    {"caso": "Texto de muestra. Laura, de 34 años, dejó de quedar con sus amigas porque «no tenía nada que contar». Empezó por un mensaje al día y, tres semanas después, volvió a un café de los jueves."},
+    {"h": "Errores frecuentes"},
+    {"mitos": [["Es cuestión de fuerza de voluntad.", "La depresión no se supera solo con querer. Necesita tiempo, apoyo y, a veces, tratamiento."],
+               ["Si pido ayuda, es que soy débil.", "Pedir ayuda es una de las decisiones que más protegen."]]}
+   ]}
+ ],
+ "ayuda": true,
+ "conclusion": ["Tu puntuación describe cómo estás ahora, no quién eres.", "Los pasos pequeños cuentan más de lo que parece.", "Hablarlo con alguien ya es empezar a salir.", "Si los síntomas duran más de dos semanas, consulta con un profesional."],
+ "fuentes": ["Organización Mundial de la Salud (2023). Depresión. Nota descriptiva.", "Kroenke, K., Spitzer, R. L. y Williams, J. B. (2001). The PHQ-9: validity of a brief depression severity measure. Journal of General Internal Medicine, 16(9), 606-613."],
+ "contra": "Una guía clara y cercana para entender la depresión y dar los primeros pasos para salir de ella."
+}

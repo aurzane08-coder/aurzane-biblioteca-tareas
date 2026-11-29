@@ -1,0 +1,128 @@
+/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#1F1B33;      /* texto y fondos oscuros */
+  --violeta:#6A55C2;    /* color de MIND */
+  --lavanda:#EEEAFB;    /* recuadros */
+  --pizarra:#4A5878;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:var(--pie, "");font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Manrope',sans-serif;font-size:10.4pt;line-height:1.62;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,h3,.serif{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.01em}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,27,51,.55) 0%,rgba(31,27,51,.05) 30%,rgba(31,27,51,.25) 55%,rgba(31,27,51,.92) 100%)}
+.portada .arriba{position:absolute;top:18mm;left:20mm;right:20mm;display:flex;justify-content:space-between;color:#fff;font-size:8.5pt;font-weight:600;letter-spacing:.04em}
+.portada .marca b{font-weight:800;letter-spacing:.18em}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:58pt;line-height:.98;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:13pt;line-height:1.45;max-width:135mm;color:#E9E6F5;margin:0 0 12mm}
+.portada .autor{border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Instrument Serif',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Instrument Serif',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-family:'Instrument Serif',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Instrument Serif',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Instrument Serif',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Instrument Serif',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Instrument Serif',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Instrument Serif',serif;font-size:30pt;font-weight:400;line-height:1;color:#CFC6F5}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Instrument Serif',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-weight:800;letter-spacing:.18em;font-size:12pt}
+.contra .web{color:#CFC6F5;font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}

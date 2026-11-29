@@ -1,0 +1,27 @@
+name: Guías de autor (PDF)
+# Genera el PDF de cada guía de autor (guias-autor/textos/*.json) con la plantilla de marca y deja una vista previa en PNG.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['guias-autor/textos/**', 'guias-autor/plantilla.css', 'guias-autor/generar.py']
+permissions:
+  contents: write
+concurrency: guias-autor
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Herramientas
+        run: |
+          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Generar PDF
+        run: python3 -u guias-autor/generar.py --png
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add -A guias-autor/salida
+          git commit -m "Guías de autor: PDF generados" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; done

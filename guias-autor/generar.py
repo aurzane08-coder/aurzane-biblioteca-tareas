@@ -1,0 +1,139 @@
+"""Guías de autor de AURZANE (29/11/2026): un texto maestro por guía (guias-autor/textos/<slug>.json) y de ahí salen
+el PDF con la plantilla de marca (y más adelante la web, el EPUB y el contenido de las apps).
+Uso: python3 guias-autor/generar.py [slug ...]   → guias-autor/salida/<slug>.html y <slug>.pdf (+ PNG de muestra con --png)
+El PDF lo imprime Chromium (Playwright). Las fotos son reales (Unsplash o Pexels, del banco de fotos) y se citan.
+
+Formato del texto maestro (todo opcional salvo titulo, autor e introduccion):
+{"slug", "titulo", "subtitulo", "tipo": "Guía práctica", "tema": "Depresión", "mundo": "mind", "fecha": "2026-11-29",
+ "autor": {"nombre", "rol", "bio", "foto"}, "portada": {"foto", "credito"}, "muestra": true,
+ "introduccion": ["párrafo", ...],
+ "secciones": [{"titulo", "entrada", "bloques": [{"p": "texto"} | {"h": "subtítulo"} | {"lista": [...]} | {"pasos": [["título", "texto"], ...]}
+                | {"nota": ["título", "texto"]} | {"cita": "frase"} | {"caso": "texto"} | {"mitos": [["mito", "realidad"], ...]}],
+                "pausa": {"foto", "credito", "frase", "autor_frase", "dato": {"cifra", "texto", "fuente"}}}],
+ "ayuda": true, "conclusion": ["idea para llevarte", ...], "fuentes": ["referencia", ...], "contra": "frase de contraportada"}
+En el texto, **así** pone negrita."""
+import html, json, os, re, sys, datetime
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+SAL = os.path.join(AQUI, 'salida')
+MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+
+
+def t(s):
+    """Texto seguro con **negrita**."""
+    return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', html.escape(str(s or ''), quote=False))
+
+
+def fecha_larga(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
+
+
+def bloque(b):
+    if 'p' in b: return f'<p>{t(b["p"])}</p>'
+    if 'h' in b: return f'<h3>{t(b["h"])}</h3>'
+    if 'lista' in b: return '<ul class="lista">' + ''.join(f'<li>{t(x)}</li>' for x in b['lista']) + '</ul>'
+    if 'pasos' in b: return '<ol class="pasos">' + ''.join(f'<li><strong>{t(a)}</strong>{t(c)}</li>' for a, c in b['pasos']) + '</ol>'
+    if 'nota' in b: return f'<div class="nota"><h4>{t(b["nota"][0])}</h4><p>{t(b["nota"][1])}</p></div>'
+    if 'cita' in b: return f'<p class="cita">{t(b["cita"])}</p>'
+    if 'caso' in b: return f'<div class="caso"><div class="eti">Un caso frecuente</div><p>{t(b["caso"])}</p></div>'
+    if 'mitos' in b:
+        return '<div class="mitos">' + ''.join(f'<div class="mito"><div class="m"><b>Se suele creer</b>{t(m)}</div><div class="r"><b>En realidad</b>{t(r)}</div></div>'
+                                              for m, r in b['mitos']) + '</div>'
+    return ''
+
+
+def pausa(p):
+    d = p.get('dato') or {}
+    dato = (f'<div class="dato"><div class="cifra">{t(d.get("cifra"))}</div><p>{t(d.get("texto"))}</p>'
+            + (f'<small>Fuente: {t(d["fuente"])}</small>' if d.get('fuente') else '') + '</div>') if d else '<div></div>'
+    return (f'<section class="completa pausa"><div class="foto" style="background-image:url(\'{html.escape(p["foto"])}\')"></div>'
+            + (f'<div class="credito">Foto: {t(p["credito"])}</div>' if p.get('credito') else '')
+            + f'<div class="texto"><p class="frase">{t(p["frase"])}' + (f'<small>{t(p["autor_frase"])}</small>' if p.get('autor_frase') else '')
+            + f'</p>{dato}</div></section>')
+
+
+def guia(g):
+    a = g['autor']; fecha = g.get('fecha') or str(datetime.date.today()); anio = fecha[:4]
+    tema = g.get('tema') or g['titulo']
+    ini = ''.join(w[0] for w in a['nombre'].split()[:2]).upper()
+    css = open(os.path.join(AQUI, 'plantilla.css'), encoding='utf-8').read()
+    css = css.replace('var(--pie, "")', json.dumps(f'{g.get("tipo", "Guía práctica")} · {tema} · AURZANE MIND', ensure_ascii=False))
+    _n = a['nombre'].split()
+    cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE MIND. https://mind.aurzane.com/guias/{g["slug"]}/'
+    secs = g.get('secciones') or []
+    h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(g["titulo"])}</title>',
+         '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
+         f'<style>{css}</style></head><body>']
+    # 1. portada
+    po = g.get('portada') or {}
+    h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po.get("foto", ""))}\')"></div><div class="velo"></div>'
+             f'<div class="arriba"><span class="marca"><b>AURZANE</b> MIND</span><span>Colección Guías</span></div>'
+             f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"])}</h1>'
+             + (f'<p class="sub">{t(g["subtitulo"])}</p>' if g.get('subtitulo') else '')
+             + f'<div class="autor"><div><strong>{t(a["nombre"])}</strong>{t(a.get("rol", ""))}</div><div>{fecha_larga(fecha)}</div></div></div>'
+             + (f'<div class="credito">Foto: {t(po["credito"])}</div>' if po.get('credito') else '') + '</section>')
+    # 2. créditos y derechos
+    h.append('<section class="hoja limpia"><div class="creditos">'
+             + ('<div class="muestra">Texto de muestra para revisar el diseño. Se sustituye por el texto del autor.</div>' if g.get('muestra') else '')
+             + f'<p class="der">© {anio} {t(a["nombre"])} y AURZANE. Todos los derechos reservados.</p>'
+             '<p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p>'
+             f'<h4>Cómo citar esta guía</h4><p>{t(cita)}</p>'
+             '<h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. '
+             'Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p>'
+             + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] if x})) or "AURZANE")}.</p>'
+             '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
+    # 3. índice
+    h.append('<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li>'
+             + ''.join(f'<li><span>{i:02d}</span>{t(s["titulo"])}</li>' for i, s in enumerate(secs, 1))
+             + ('<li class="extra"><span>·</span>Cuándo pedir ayuda</li>' if g.get('ayuda') else '')
+             + ('<li class="extra"><span>·</span>Para llevarte</li>' if g.get('conclusion') else '')
+             + '<li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>')
+    # 4. introducción
+    h.append('<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2>'
+             + ''.join(f'<p>{t(p)}</p>' for p in g['introduccion']) + '</section>')
+    # 5. capítulos (y 6. pausas)
+    for i, s in enumerate(secs, 1):
+        h.append(f'<section class="cap"><div class="num">{i:02d}</div><h2>{t(s["titulo"])}</h2>'
+                 + (f'<p class="entrada">{t(s["entrada"])}</p>' if s.get('entrada') else '')
+                 + ''.join(bloque(b) for b in s.get('bloques') or []) + '</section>')
+        if s.get('pausa'): h.append(pausa(s['pausa']))
+    # 7. ayuda, 8. conclusión, 9. fuentes, 10. autor
+    fin = ['<section class="cap">']
+    if g.get('ayuda'):
+        fin.append('<h2>Cuándo pedir ayuda</h2><p>Pide ayuda profesional si los síntomas duran más de dos semanas, si te cuesta cada vez más hacer tu vida normal '
+                   'o si aparecen pensamientos de muerte o de hacerte daño. No tienes que esperar a estar peor.</p>'
+                   '<div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Estos teléfonos son gratuitos y atienden a cualquier hora en España.</p>'
+                   '<div class="tels"><div class="tel"><b>024</b>Atención a la conducta suicida</div><div class="tel"><b>112</b>Emergencias</div></div></div>')
+    if g.get('conclusion'):
+        fin.append('<h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in g['conclusion']) + '</ul>')
+    fin.append('</section><section class="cap fuentes"><h2>Fuentes</h2><ol>' + ''.join(f'<li>{t(x)}</li>' for x in g.get('fuentes') or []) + '</ol>'
+               + f'<div class="autor-ficha"><div class="ini">' + (f'<img src="{html.escape(a["foto"])}" alt="">' if a.get('foto') else ini)
+               + f'</div><div><h3>{t(a["nombre"])}</h3><div class="rol">{t(a.get("rol", ""))}</div><p>{t(a.get("bio", ""))}</p></div></div></section>')
+    h += fin
+    # 11. contraportada
+    h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"])}</p>'
+             '<div class="marca">AURZANE MIND</div><div class="web">Tests, guías y ejercicios de psicología con base científica · mind.aurzane.com</div></div></section>')
+    h.append('</body></html>')
+    return '\n'.join(h)
+
+
+def main(slugs, png=False):
+    os.makedirs(SAL, exist_ok=True)
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        nav = pw.chromium.launch(); pag = nav.new_page()
+        for slug in slugs:
+            g = json.load(open(os.path.join(AQUI, 'textos', slug + '.json'), encoding='utf-8'))
+            f = os.path.join(SAL, slug + '.html'); open(f, 'w', encoding='utf-8').write(guia(g))
+            pag.goto('file://' + f, wait_until='networkidle'); pag.evaluate('document.fonts.ready')
+            pdf = os.path.join(SAL, slug + '.pdf')
+            pag.pdf(path=pdf, format='A4', print_background=True, prefer_css_page_size=True)
+            print('PDF:', pdf, os.path.getsize(pdf) // 1024, 'KB')
+            if png: os.system(f'pdftoppm -r 45 -png "{pdf}" "{os.path.join(SAL, slug)}"')
+        nav.close()
+
+
+if __name__ == '__main__':
+    args = [x for x in sys.argv[1:] if not x.startswith('--')]
+    main(args or [f[:-5] for f in sorted(os.listdir(os.path.join(AQUI, 'textos'))) if f.endswith('.json')], png='--png' in sys.argv)
