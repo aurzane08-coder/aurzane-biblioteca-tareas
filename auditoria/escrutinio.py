@@ -8,7 +8,7 @@ import re, os, csv, gzip, json, time, hashlib, datetime, collections, urllib.req
 from html.parser import HTMLParser
 
 DOM = ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com']
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; AURZANE-escrutinio/1.0; +https://aurzane.com/)', 'Accept-Encoding': 'gzip'}
+UA = {'User-Agent': 'Mozilla/5.0 (AURZANE auditoria)'}
 HILOS = int(os.environ.get('HILOS') or 10)
 HOY = datetime.date.today().isoformat()
 SAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'escrutinio')
@@ -29,6 +29,7 @@ def get(u, t=40, cuerpo=True):
 def sitemaps(dom):
     st, _, _, t, _ = get(f'https://{dom}/robots.txt')
     t = t.decode('utf-8', 'replace')
+    print(f'  robots de {dom}: estado {st}, {len(t)} caracteres', flush=True)
     sm = re.findall(r'(?im)^sitemap:\s*(\S+)', t) or [f'https://{dom}/sitemap.xml']
     urls, vistos = [], set()
     while sm:
