@@ -376,5 +376,14 @@
   "fallo": 1,
   "fecha": "2026-11-29",
   "ejemplo": "tiktok: todas las publicaciones de las últimas 24 h han fallado. Último error: 500 null"
+ },
+ "red_fallos|tiktok: todas las publicaciones de las últimas # h han fallado. último error: vídeo sin generar y sin sustituto": {
+  "receta": "relanzar_enlaces",
+  "motivo": "Los errores 404 indican que las URLs de los recursos multimedia para TikTok no son accesibles.",
+  "explicacion": "Causa probable: el script de GitHub Actions intenta subir un archivo de vídeo que no se ha generado correctamente o cuya ruta temporal ha expirado en el servidor. Para arreglarlo a mano: revisa el generador de vídeos en PHP, comprueba que FFmpeg funcione bien en el entorno o verifica los permisos de escritura en la carpeta temporal de SiteGround antes de volver a ejecutar el workflow.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-11-29",
+  "ejemplo": "tiktok: todas las publicaciones de las últimas 24 h han fallado. Último error: vídeo sin generar y sin sustituto"
  }
 }

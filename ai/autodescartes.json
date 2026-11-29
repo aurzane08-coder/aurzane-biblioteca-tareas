@@ -1,6 +1,127 @@
 [
  {
   "fecha": "2026-11-29",
+  "id": "ia-rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo",
+  "tipo": "libro",
+  "titulo": "The Haunted 1st Edition By Rumoro Yatzu Hugo [Readable Word]",
+  "url": "https://archive.org/details/rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-manual-neurodivergencias-adaptaciones-razonables-guia-educac/manual-n"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-infancia-bajo-amenazade-muerte-ninos-situacion",
+  "tipo": "libro",
+  "titulo": "Una infancia bajo amenazade muerte : los niños en situación de calle en las grandes urbes Colombianas",
+  "url": "https://archive.org/details/aurzane-bib-infancia-bajo-amenazade-muerte-ninos-situacion",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-efectos-psicosociales-victimas-directas-terrorismo-estado/efectos-psi"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-competencia-emocional-alumnado-magisterio-materiales-formaci",
+  "tipo": "libro",
+  "titulo": "Competencia emocional del alumnado de Magisterio: Materiales para la formación inicial desde el practicum. Experiencias de su puesta en práctica",
+  "url": "https://archive.org/details/aurzane-bib-competencia-emocional-alumnado-magisterio-materiales-formaci",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-mente-menor-delincuente-casos-psicologia-forense/mente-menor-delincue"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-version-colombiana-escala-inico-feaps-evaluacion",
+  "tipo": "libro",
+  "titulo": "Versión colombiana de la Escala INICO-FEAPS para la evaluación de la calidad de vida en personas con discapacidad intelectual",
+  "url": "https://archive.org/details/aurzane-bib-version-colombiana-escala-inico-feaps-evaluacion",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-mente-menor-delincuente-casos-psicologia-forense/mente-menor-delincue"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-escenas-educacion-social",
+  "tipo": "libro",
+  "titulo": "Escenas de educación social",
+  "url": "https://archive.org/details/aurzane-bib-escenas-educacion-social",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo/The%20Haunted%20%201st"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical",
+  "tipo": "libro",
+  "titulo": "Repercusiones neuronales y cognitivas de la formación musical",
+  "url": "https://archive.org/details/aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical/repercusiones-n"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando",
+  "tipo": "libro",
+  "titulo": "Taller. Desarrollando mis competencias emocionales. Caminando hacia la resiliencia",
+  "url": "https://archive.org/details/aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando/taller-de"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-modalidades-intervencion-apoyo-familias",
+  "tipo": "libro",
+  "titulo": "Modalidades de intervención y apoyo a las familias",
+  "url": "https://archive.org/details/aurzane-bib-modalidades-intervencion-apoyo-familias",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 48 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-modalidades-intervencion-apoyo-familias/modalidades-intervencion-apoy"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-creatividad-mindfulness",
+  "tipo": "libro",
+  "titulo": "Creatividad y Mindfulness",
+  "url": "https://archive.org/details/aurzane-bib-creatividad-mindfulness",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-creatividad-mindfulness/creatividad-mindfulness.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019",
+  "tipo": "libro",
+  "titulo": "Psicología comunitaria y problemas sociales, febrero 2019",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 42 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019/psicologia-com"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer",
+  "tipo": "libro",
+  "titulo": "Habilidades directivas, liderazgo y formación de portavoces, febrero 2021",
+  "url": "https://archive.org/details/aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer/habilida"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
   "id": "ia-aurzane-bib-realidad-como-misterio-elogio-asombro-admiracion",
   "tipo": "libro",
   "titulo": "La realidad como misterio : elogio del asombro, la admiración, la búsqueda y la creatividad",
@@ -3163,119 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/sapcraa-cr-2024-1-05/CR-2024-1-05_Shala_84-100.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-boat-387-excuses-and-pointing-the-blame",
-  "tipo": "libro",
-  "titulo": "BOAT 387 EXCUSES AND POINTING THE BLAME",
-  "url": "https://archive.org/details/boat-387-excuses-and-pointing-the-blame",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/boat-387-excuses-and-pointing-the-blame/BOAT%20387%20EXCUSES%20AND%20POINTING%20T"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-the-atlantis-codex-english-deluxe-final",
-  "tipo": "libro",
-  "titulo": "The Atlantis Codex English Deluxe Final",
-  "url": "https://archive.org/details/the-atlantis-codex-english-deluxe-final",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/the-atlantis-codex-english-deluxe-final/The_Atlantis_Codex_English_Deluxe_Final.p"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-el-claustro-de-las-siete-virtudes",
-  "tipo": "libro",
-  "titulo": "EL CLAUSTRO DE LAS SIETE VIRTUDES",
-  "url": "https://archive.org/details/el-claustro-de-las-siete-virtudes",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-claustro-de-las-siete-virtudes/EL%20CLAUSTRO%20DE%20LAS%20SIETE%20VIRTUDES.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "ia-boat-386-creatures-of-hypocrisy",
-  "tipo": "libro",
-  "titulo": "BOAT 386 CREATURES OF HYPOCRISY",
-  "url": "https://archive.org/details/boat-386-creatures-of-hypocrisy",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/boat-386-creatures-of-hypocrisy/BOAT%20386%20CREATURES%20OF%20HYPOCRISY.pdf",
-   "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/oa-W7215130536.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "cita-bf154b76d7",
-  "tipo": "cita",
-  "titulo": "Su trabajo implica observar, interpretar, acompañar y ajustar el nivel de ayuda sin controlar completamente la actividad.",
-  "url": "https://aurzane.com/biblioteca/recientes/oa-W7215130536/",
-  "motivo": "Gemini le dio 2/10: no tiene fuerza suficiente para redes"
- },
- {
-  "fecha": "2026-11-19",
-  "id": "cita-d00ff84a7c",
-  "tipo": "cita",
-  "titulo": "Un movimiento o una vocalización pueden estar relacionados con alegría, malestar, cansancio o deseo de continuar, y no siempre es fácil diferenciarlos.",
-  "url": "https://aurzane.com/biblioteca/recientes/oa-W7215130536/",
-  "motivo": "Gemini le dio 2/10: no tiene fuerza suficiente para redes"
- },
- {
-  "fecha": "2026-11-19",
-  "id": "pmc-PMC13759127",
-  "tipo": "estudio",
-  "titulo": "Sleep duration and risk of post-stroke depression: a systematic review and meta-analysis",
-  "url": "https://europepmc.org/article/PMC/PMC13759127",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://cidproseditorial.com/index.php/file/catalog/download/42/44/151"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "cita-0f74324f8e",
-  "tipo": "cita",
-  "titulo": "El pensamiento aplicado requiere transferir conocimientos aprendidos a situaciones distintas de aquellas en las que fueron enseñados inicialmente.",
-  "url": "https://aurzane.com/biblioteca/recientes/oa-W7214443598/",
-  "motivo": "Gemini le dio 2/10: no tiene fuerza suficiente para redes"
- },
- {
-  "fecha": "2026-11-19",
-  "id": "ia-el-imperio-de-la-publicidad",
-  "tipo": "libro",
-  "titulo": "El imperio de la publicidad",
-  "url": "https://archive.org/details/el-imperio-de-la-publicidad",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-imperio-de-la-publicidad/El%20imperio%20de%20la%20publicidad%20.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "oa-W7220851852",
-  "tipo": "libro",
-  "titulo": "Making the Shift from Student to Learner: Reigniting Your Curiosity and Inquiry",
-  "url": "https://doi.org/10.32393/mssl",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf; cha https://pressbooks.library.upei.ca/curiosityandinquiry/open/download?type=print_pdf"
-  ]
- },
- {
-  "fecha": "2026-11-19",
-  "id": "oa-W7214443598",
-  "tipo": "libro",
-  "titulo": "Desarrollo de competencias a lo largo de la escolaridad",
-  "url": "https://doi.org/10.70577/ktbhs616",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf; cha https://pressbooks.library.upei.ca/curiosityandinquiry/open/download?type=print_pdf"
   ]
  }
 ]
