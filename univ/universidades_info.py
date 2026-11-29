@@ -147,7 +147,7 @@ guardar()
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ai'))
 try: from ia_respaldo import generar
 except Exception: generar = None
-TRAD = int(os.environ.get('MAX_TRADUCIR') or 600)
+TRAD = int(os.environ.get('MAX_TRADUCIR') or 300)
 falta = [k for k, x in info.items() if x.get('txt_en') and not x.get('txt_es') and not x.get('trad_no')][:TRAD]
 hechas = 0
 if generar and os.environ.get('GEMINI_API_KEY') and falta:
