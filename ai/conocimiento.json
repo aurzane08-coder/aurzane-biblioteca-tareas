@@ -367,5 +367,14 @@
   "fallo": 0,
   "fecha": "2026-11-28",
   "ejemplo": "tiktok: todas las publicaciones de las últimas 24 h han fallado. Último error: HTTP Error 404: Not Found"
+ },
+ "red_fallos|tiktok: todas las publicaciones de las últimas # h han fallado. último error: # null": {
+  "receta": "reintentar_flujo",
+  "motivo": "Los errores 404 previos combinados con fallos 500 null sugieren un problema temporal de ruta en la API de TikTok o un recurso no disponible transitoriamente.",
+  "explicacion": "El error 500 null junto a errores 404 indica que el endpoint de la API de TikTok no pudo localizar el recurso multimedia o sufrió un fallo interno momentáneo en el servidor. Si el reintento automático no funciona, revisa manualmente los scripts de GitHub Actions encargados de subir el contenido, verifica que las credenciales o tokens de acceso de la API de TikTok no hayan expirado y comprueba que las rutas de los archivos de video o imagen generados por PHP sean accesibles públicamente.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-11-29",
+  "ejemplo": "tiktok: todas las publicaciones de las últimas 24 h han fallado. Último error: 500 null"
  }
 }

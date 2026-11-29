@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-ad9fc0989a",
+  "tipo": "curiosidad",
+  "titulo": "¿Qué situación produce el pico de estrés más alto en laboratorio?",
+  "dato": "La combinación de evaluación social y falta de control dispara el cortisol más que casi cualquier otra tarea estresante.",
+  "resumen": "La combinación de evaluación social y falta de control dispara el cortisol más que casi cualquier otra tarea estresante. En el Test de Estrés Social de Trier, los investigadores descubrieron que hablar ante jueces que no muestran ninguna emoción provoca una respuesta de amenaza extrema. El cerebro humano tolera peor la incertidumbre social que el cansancio físico.",
+  "fuente": "Kirschbaum, Pirke y Hellhammer, 1993",
+  "hashtags": [
+   "estres",
+   "psicologia",
+   "aurzane",
+   "ciencia"
+  ],
+  "fuente_id": "tema-333-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Kirschbaum, Pirke y Hellhammer, 1993",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-11-29",
+  "fecha": "2026-11-29",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada empíricamente por el Trier Social Stress Test y la literatura sobre cortisol."
+ },
+ {
   "id": "cur-0cc6fd5acb",
   "tipo": "curiosidad",
   "titulo": "¿Por qué duele tanto pensar en el 'y si...?'?",
