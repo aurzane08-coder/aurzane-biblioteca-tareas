@@ -1114,3 +1114,8 @@
 2026-11-28,4,facebook,frase-c67fef61,error,400 {"error":{"message":"Unable to fetch video file from URL." "type":"OAuthException" "code":389 "error_subcode":1363057 "is_transient":false "error_
 2026-11-28,4,youtube,frase-67a13b50,ok,https://youtu.be/89eRGWIhAJU
 2026-11-28,4,telegram,frase-a73873eb,ok,177
+2026-11-29,1,telegram,curso-neuro,ok,178
+2026-11-29,1,bluesky,test-satisfaccion,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n3gsw5dr5x25
+2026-11-29,1,mastodon,calc-hipoteca,ok,https://mastodon.social/@auzane/117698823652983018
+2026-11-29,1,instagram,ovp,ok,17916069063475768
+2026-11-29,1,facebook,test-autocompasion,ok,1411384405395087_122113225761526868
