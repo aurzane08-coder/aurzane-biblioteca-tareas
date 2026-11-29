@@ -50,3 +50,15 @@ jobs:
             echo "== dentro de cada sitio (nivel 1 y 2)"; for d in aurzane.com nexus.aurzane.com; do du -sh $d/* 2>/dev/null | sort -rh | head -8; du -sh $d/public_html/* 2>/dev/null | sort -rh | head -12; done
             echo "== lo más grande de nexus"; du -sh nexus.aurzane.com/public_html/* 2>/dev/null | sort -rh | head -12
             echo "== restauracion y copias-supabase"; ls -la ~/restauracion-2026-11-19-1409 | head; ls ~/copias-supabase | tail -5; ls ~/copias-supabase | wc -l'
+      - name: Detalle de vídeos y archivos pesados (solo lectura)
+        run: |
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          $SSH 'set +e; cd ~
+          echo "== total"; du -sh ~ 2>/dev/null; echo "archivos: $(find ~ -type f 2>/dev/null | wc -l)"
+          echo "== carpetas mayores (nivel 3)"; du -h --max-depth=3 ~/www 2>/dev/null | sort -rh | head -25
+          echo "== vídeos por carpeta"; find ~ -type f \( -iname "*.mp4" -o -iname "*.mov" -o -iname "*.webm" -o -iname "*.mkv" \) -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -30
+          echo "== tamaño de vídeos por carpeta"; for d in $(find ~ -type f \( -iname "*.mp4" -o -iname "*.mov" -o -iname "*.webm" \) -printf "%h\n" 2>/dev/null | sort -u); do echo "$(du -ch $d/*.mp4 $d/*.mov $d/*.webm 2>/dev/null | tail -1 | cut -f1) $d"; done | sort -rh | head -30
+          echo "== ejemplos de nombres de vídeo"; find ~ -type f -iname "*.mp4" -printf "%TY-%Tm-%Td %k KB %p\n" 2>/dev/null | sort -r | head -40
+          echo "== audio"; find ~ -type f \( -iname "*.mp3" -o -iname "*.m4a" -o -iname "*.wav" \) -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -10
+          echo "== 40 archivos más grandes"; find ~ -type f -size +5M -printf "%k KB %TY-%Tm-%Td %p\n" 2>/dev/null | sort -rn | head -40
+          echo "== pdf"; find ~ -type f -iname "*.pdf" -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -10; du -ch $(find ~ -type f -iname "*.pdf" 2>/dev/null) 2>/dev/null | tail -1'
