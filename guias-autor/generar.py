@@ -89,8 +89,20 @@ SAL = os.path.join(AQUI, 'salida')
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 
 
-def t(s):
-    """Texto seguro con **negrita**."""
+try:
+    import pyphen; _DIC = pyphen.Pyphen(lang='es')
+except Exception: _DIC = None
+
+
+def _partir(texto):
+    """Guiones de partición invisibles (&shy;) en palabras largas, para que el texto justificado no deje huecos."""
+    if not _DIC: return texto
+    return re.sub(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{8,}', lambda m: _DIC.inserted(m.group(0), hyphen='\u00ad'), texto)
+
+
+def t(s, partir=True):
+    """Texto seguro con **negrita** y partición silábica en español."""
+    s = _partir(str(s or '')) if partir else str(s or '')
     return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', html.escape(str(s or ''), quote=False))
 
 
@@ -101,7 +113,7 @@ def fecha_larga(iso):
 
 def bloque(b):
     if 'p' in b: return f'<p>{t(b["p"])}</p>'
-    if 'h' in b: return f'<h3>{t(b["h"])}</h3>'
+    if 'h' in b: return f'<h3>{t(b["h"], False)}</h3>'
     if 'lista' in b: return '<ul class="lista">' + ''.join(f'<li>{t(x)}</li>' for x in b['lista']) + '</ul>'
     if 'pasos' in b: return '<ol class="pasos">' + ''.join(f'<li><strong>{t(a)}</strong>{t(c)}</li>' for a, c in b['pasos']) + '</ol>'
     if 'nota' in b: return f'<div class="nota"><h4>{t(b["nota"][0])}</h4><p>{t(b["nota"][1])}</p></div>'
@@ -131,18 +143,18 @@ def guia(g):
     css = open(os.path.join(AQUI, 'plantilla.css'), encoding='utf-8').read()
     css = css.replace('--tinta:#1F1B33', '--tinta:' + e['tinta']).replace('--violeta:#6A55C2', '--violeta:' + e['acento']) \
              .replace('--lavanda:#EEEAFB', '--lavanda:' + e['claro']).replace('--pizarra:#4A5878', '--pizarra:' + e['pizarra'])
-    css = css.replace('var(--pie, "")', json.dumps(f'{g.get("tipo", "Guía práctica")} · {tema} · AURZANE MIND', ensure_ascii=False))
+    css = css.replace('var(--pie, "")', json.dumps(f'{g.get("tipo", "Guía práctica")} · {tema} · AURZANE', ensure_ascii=False))
     _n = a['nombre'].split()
-    cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE MIND. https://mind.aurzane.com/guias/{g["slug"]}/'
+    cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE. https://mind.aurzane.com/guias/{g["slug"]}/'
     secs = g.get('secciones') or []
-    h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(g["titulo"])}</title>',
-         '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
+    h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(g["titulo"], False)}</title>',
+         '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
          f'<style>{css}</style></head><body>']
     # 1. portada
     po = g.get('portada') or {}
     h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po.get("foto", ""))}\')"></div><div class="velo"></div>'
-             f'<div class="arriba"><span class="marca"><b>AURZANE</b> MIND</span><span>Colección Guías</span></div>'
-             f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"])}</h1>'
+             f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
+             f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"], False)}</h1>'
              + (f'<p class="sub">{t(g["subtitulo"])}</p>' if g.get('subtitulo') else '')
              + f'<div class="autor"><div><strong>{t(a["nombre"])}</strong>{t(a.get("rol", ""))}</div><div>{fecha_larga(fecha)}</div></div></div>'
              + (f'<div class="credito">Foto: {t(po["credito"])}</div>' if po.get('credito') else '') + '</section>')
@@ -158,7 +170,7 @@ def guia(g):
              '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
     # 3. índice
     h.append('<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li>'
-             + ''.join(f'<li><span>{i:02d}</span>{t(s["titulo"])}</li>' for i, s in enumerate(secs, 1))
+             + ''.join(f'<li><span>{i:02d}</span>{t(s["titulo"], False)}</li>' for i, s in enumerate(secs, 1))
              + ('<li class="extra"><span>·</span>Cuándo pedir ayuda</li>' if g.get('ayuda') else '')
              + ('<li class="extra"><span>·</span>Para llevarte</li>' if g.get('conclusion') else '')
              + '<li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>')
@@ -167,7 +179,7 @@ def guia(g):
              + ''.join(f'<p>{t(p)}</p>' for p in g['introduccion']) + '</section>')
     # 5. capítulos (y 6. pausas)
     for i, s in enumerate(secs, 1):
-        h.append(f'<section class="cap"><div class="num">{i:02d}</div><h2>{t(s["titulo"])}</h2>'
+        h.append(f'<section class="cap"><div class="num">{i:02d}</div><h2>{t(s["titulo"], False)}</h2>'
                  + (f'<p class="entrada">{t(s["entrada"])}</p>' if s.get('entrada') else '')
                  + ''.join(bloque(b) for b in s.get('bloques') or []) + '</section>')
         if s.get('pausa'): h.append(pausa(s['pausa']))
@@ -186,7 +198,7 @@ def guia(g):
     h += fin
     # 11. contraportada
     h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"])}</p>'
-             '<div class="marca">AURZANE MIND</div><div class="web">Tests, guías y ejercicios de psicología con base científica · mind.aurzane.com</div></div></section>')
+             '<div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>')
     h.append('</body></html>')
     return '\n'.join(h)
 

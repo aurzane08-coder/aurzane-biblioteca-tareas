@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Herramientas
         run: |
-          pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright pyphen && python3 -m playwright install --with-deps chromium >/dev/null
           sudo apt-get install -y -q poppler-utils >/dev/null
       - name: Generar PDF
         run: python3 -u guias-autor/generar.py --png
