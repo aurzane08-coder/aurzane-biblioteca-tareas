@@ -59,6 +59,7 @@ jobs:
           echo "== vídeos por carpeta"; find ~/ -type f \( -iname "*.mp4" -o -iname "*.mov" -o -iname "*.webm" -o -iname "*.mkv" \) -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -30
           echo "== tamaño de vídeos por carpeta"; for d in $(find ~/ -type f \( -iname "*.mp4" -o -iname "*.mov" -o -iname "*.webm" \) -printf "%h\n" 2>/dev/null | sort -u); do echo "$(du -ch $d/*.mp4 $d/*.mov $d/*.webm 2>/dev/null | tail -1 | cut -f1) $d"; done | sort -rh | head -30
           echo "== ejemplos de nombres de vídeo"; find ~/ -type f -iname "*.mp4" -printf "%TY-%Tm-%Td %k KB %p\n" 2>/dev/null | sort -r | head -40
+          echo "== vídeos por versión"; cd ~/www/aurzane.com/public_html/marketing/video && for v in m1 m2 m3 m4 m5; do n=$(ls $v-*.mp4 2>/dev/null | wc -l); t=$(du -ch $v-*.mp4 2>/dev/null | tail -1 | cut -f1); echo "$v: $n vídeos, $t"; done; cd ~
           echo "== audio"; find ~/ -type f \( -iname "*.mp3" -o -iname "*.m4a" -o -iname "*.wav" \) -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -10
           echo "== 40 archivos más grandes"; find ~/ -type f -size +5M -printf "%k KB %TY-%Tm-%Td %p\n" 2>/dev/null | sort -rn | head -40
           echo "== pdf"; find ~/ -type f -iname "*.pdf" -printf "%h\n" 2>/dev/null | sort | uniq -c | sort -rn | head -10; du -ch $(find ~/ -type f -iname "*.pdf" 2>/dev/null) 2>/dev/null | tail -1'
