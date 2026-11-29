@@ -127,6 +127,8 @@ RANK = cargar_json('ranking.json') or {'dom': {}, 'nom': {}}
 # patrocinios (17/11/2026, etapa 4, tarea 46): solo los vigentes hoy; caducan solos
 PRECIO = (cargar_json('patrocinios.json') or {}).get('precio') or {}
 PINFO = cargar_json('paises_info.json') or {}
+UINFO = cargar_json('universidades_info.json') or {}   # «Sobre la universidad»: Wikidata y Wikipedia (univ/universidades_info.py, 29/11/2026)
+PAG_UNI = []
 CIU = cargar_json('ciudades_info.json') or {}   # «Vivir en [ciudad]»: Wikidata, Wikipedia y Banco Mundial (univ/ciudades.py)
 PAG_CIU = []   # idiomas, moneda y capital (univ/paises_info.py)
 PATRO = {x['id']: x for x in ((cargar_json('patrocinios.json') or {}).get('lista') or [])
@@ -937,6 +939,23 @@ def vivir_en(p, c, iso):
             + f'<p class="sub">{fuente}</p></section>')
 
 
+def sobre_uni(u, clave):
+    """Sobre la universidad (29/11/2026): resumen de Wikipedia en español, año de fundación y estudiantes (Wikidata). Sin datos, nada."""
+    x = UINFO.get(clave) or {}
+    if not x.get('q'): return ''
+    filas = []
+    if x.get('fund'): filas.append(('Fundada en', str(x['fund'])))
+    if x.get('est'): filas.append(('Estudiantes', 'más de ' + fmt(_abajo(x['est'])) if x['est'] >= 1000 else fmt(x['est'])))
+    if not (x.get('txt_es') or filas): return ''
+    leer = ' · '.join(f'<a href="https://{l}.wikipedia.org/wiki/{urllib.parse.quote(x["wiki_" + l].replace(" ", "_"))}" hreflang="{l}" lang="{l}" target="_blank" rel="noopener">{n}</a>'
+                      for l, n in (('es', 'Español'), ('en', 'English')) if x.get('wiki_' + l))
+    datos_h = '<dl class="datos">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in filas) + '</dl>' if filas else ''
+    fuente = 'Fuentes: ' + ', '.join(z for z in (f'<a href="https://www.wikidata.org/wiki/{e(x["q"])}" target="_blank" rel="noopener">Wikidata</a>',
+                                               'Wikipedia (texto con licencia CC BY-SA 4.0)' if x.get('txt_es') else '') if z) + '.'
+    return (f'<section class="card sobre-uni"><h2>Sobre {e(u["nombre"])}</h2>' + (f'<p>{e(x["txt_es"])}</p>' if x.get('txt_es') else '') + datos_h
+            + (f'<p class="sub">Leer más: {leer}</p>' if leer else '') + f'<p class="sub">{fuente}</p></section>')
+
+
 def pagina_ciudad(p, c, us):
     iso = PAISES[p][0]
     PAG_CIU.append([iso.lower(), c])
@@ -1091,7 +1110,10 @@ def ficha(u, vecinas):
     # ficha casi vacía (sin carreras, descripción ni foto): visible para quien llega, pero fuera de Google y del sitemap
     # hasta que tenga contenido propio (auditoría 16/11/2026: 2.395 páginas «descubiertas, sin indexar» por contenido escaso)
     bloque_sc = bloque_scorecard(u) if p == 'Estados Unidos' else ''
-    fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc
+    _clave = f'{ps}/{u["slug"]}'; _rk = rank_de(u) or []
+    PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or ''])
+    bloque_sobre = sobre_uni(u, _clave)
+    fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if fina: FINAS.append(url)
     h = cabeza(tit, desc_meta, url, og_img=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 1280, local=False) if (u.get('foto_archivo') or u.get('foto_ciudad')) else None, jsonld=jl, robots='noindex,follow' if fina else None, precarga=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 960) or None) + topbar('espana' if es_es else 'paises') + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{ps}/"), *([(u["ciudad"], f"{BASE}{ps}/ciudad/{slug(u['ciudad'])}/")] if u["ciudad"] and vecinas and p != "Estados Unidos" else []), (u["nombre"], ""))}
@@ -1099,7 +1121,7 @@ def ficha(u, vecinas):
 <ul class="meta">{''.join(meta)}</ul>{f'<p class="lead" style="margin-top:14px">{e(u["descripcion"])}</p>' if u["descripcion"] else ''}
 <div class="acc">{f'<a class="btn btn-luz" href="{e(u["web"])}" target="_blank" rel="noopener nofollow">Web oficial ↗</a>' if u["web"] else ''}<button type="button" class="btn btn-claro" data-guardar data-id="{ps}/{u["slug"]}" data-n="{e(u["nombre"])}" data-url="{BASE}{ps}/{u["slug"]}/" aria-pressed="false">☆ Guardar</button>{'<a class="btn btn-claro" href="#carreras">Ver ' + palabra + '</a>' if n else ''}<a class="btn btn-claro" href="{BASE}comparar/?u={ps}/{u["slug"]}">Comparar con otra</a>{f'<a class="btn btn-claro" href="/en/universities/{u["slug"]}/" hreflang="en" lang="en">English</a>' if es_es and u["slug"] in ES_CON_EN else ''}</div>
 {cred}</div></section>
-<div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_c}{bloque_ia(url) or bloque_auto(u, orden_g, grupos)}</div>
+<div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_sobre}{bloque_c}{bloque_ia(url) or bloque_auto(u, orden_g, grupos)}</div>
 <aside><section class="card"><h2>Datos</h2>{datos_html}</section>{cta}{cerca}</aside></div>
 <p class="fuente">{fuente_pais(p)} </p>
 <div class="reportar"><span>¿Algún dato no es correcto o un enlace no funciona?</span><button type="button" class="btn btn-borde" data-reportar data-tipo="dato" data-ref="{e(u["nombre"] + " (" + p + ")")}">⚑ Reportar un error</button></div>{destaca}</div>
@@ -1436,4 +1458,5 @@ sys.path.insert(0, AQUI)
 import en as _en   # versión en inglés «Study in Spain» (nexus.aurzane.com/en/)
 _en.generar(globals())
 print(f'OK {TOTAL_U} universidades, {TOTAL_C} carreras, {len(ORDEN_P)} países, {len(URLS)} URLs')
+json.dump(PAG_UNI, open(os.path.join(DATOS, 'universidades_paginas.json'), 'w', encoding='utf-8'), ensure_ascii=False)   # para univ/universidades_info.py
 json.dump(PAG_CIU, open(os.path.join(DATOS, 'ciudades_paginas.json'), 'w', encoding='utf-8'), ensure_ascii=False)   # para univ/ciudades.py

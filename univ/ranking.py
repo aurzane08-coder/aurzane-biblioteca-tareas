@@ -64,7 +64,7 @@ for k in claves:
         try: o = json.loads(ln)
         except Exception: continue
         if o.get('type') != 'education': por_id.pop(o.get('id'), None); continue
-        por_id[o['id']] = {c: o.get(c) for c in ('id', 'display_name', 'display_name_alternatives', 'homepage_url', 'country_code', 'works_count', 'cited_by_count', 'summary_stats')}
+        por_id[o['id']] = {c: o.get(c) for c in ('id', 'display_name', 'display_name_alternatives', 'homepage_url', 'country_code', 'works_count', 'cited_by_count', 'summary_stats', 'ids')}
 inst = list(por_id.values())
 print('OpenAlex:', len(inst), 'instituciones educativas')
 if len(inst) < 5000: raise SystemExit('Respuesta incompleta de OpenAlex: se deja el ranking anterior')
@@ -78,7 +78,8 @@ dom, nom = {}, {}
 for x in inst:
     if not x.get('works_count'): continue
     ss = x.get('summary_stats') or {}
-    r = [pos[x['id']], pos_pais[x['id']], ss.get('h_index'), x.get('works_count'), x.get('cited_by_count'), x['id'].rsplit('/', 1)[-1]]
+    r = [pos[x['id']], pos_pais[x['id']], ss.get('h_index'), x.get('works_count'), x.get('cited_by_count'), x['id'].rsplit('/', 1)[-1],
+         ((x.get('ids') or {}).get('wikidata') or '').rsplit('/', 1)[-1]]   # 7.º: elemento de Wikidata (29/11/2026, univ/universidades_info.py)
     d = dominio(x.get('homepage_url'))
     if d: dom.setdefault(d, r)
     for nm in [x.get('display_name')] + (x.get('display_name_alternatives') or []):
@@ -88,7 +89,7 @@ U = json.load(gzip.open(os.path.join(D, 'sb_universidades.json.gz')))
 casan = sum(1 for u in U if dominio(u.get('sitio_web')) in dom)
 print(f'Catálogo: {len(U)} universidades de Supabase; {casan} casan por web (más las del RUCT y las principales, que se buscan al generar)')
 if casan < 1000: raise SystemExit('Muy pocas coincidencias: se deja el ranking anterior')
-out = {'_fuente': 'OpenAlex (CC0)', '_fecha': time.strftime('%Y-%m-%d'), '_total': len(inst), '_campos': ['pos', 'pos_pais', 'h', 'publicaciones', 'citas', 'openalex'],
+out = {'_fuente': 'OpenAlex (CC0)', '_fecha': time.strftime('%Y-%m-%d'), '_total': len(inst), '_campos': ['pos', 'pos_pais', 'h', 'publicaciones', 'citas', 'openalex', 'wikidata'],
        'dom': dom, 'nom': nom}
 json.dump(out, open(os.path.join(D, 'ranking.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print('ranking.json:', len(dom), 'dominios,', len(nom), 'nombres')
