@@ -1,6 +1,106 @@
 [
  {
   "fecha": "2026-11-29",
+  "id": "pmc-PMC13797298",
+  "tipo": "estudio",
+  "titulo": "Digital Mindfulness as a Pedagogical Strategy for Student Engagement in Hybrid Learning: A Systematic Review",
+  "url": "https://europepmc.org/article/PMC/PMC13797298",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "pmc-PMC13815750",
+  "tipo": "estudio",
+  "titulo": "Effectiveness of Conversational Agents for Depression and Anxiety: Systematic Review and Network Dose-Response Meta-Analysis of Agent Types, Dose, and Human Sup",
+  "url": "https://europepmc.org/article/PMC/PMC13815750",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "oa-W7238782039",
+  "tipo": "libro",
+  "titulo": "Desata tu imaginación GAMER",
+  "url": "https://doi.org/10.33324/d9c4s718",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "oa-W7240208705",
+  "tipo": "libro",
+  "titulo": "Raíces del Saber: Explorando el mundo mágico de la inteligencia naturalista",
+  "url": "https://doi.org/10.63803/prismalibrary.book004",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-psicologia-odontologos-parte-iv-v-personalidad",
+  "tipo": "libro",
+  "titulo": "Psicología para odontólogos. Parte IV y V: personalidad y enfermedad",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-odontologos-parte-iv-v-personalidad",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13812938.1/PMC13812938.1.pdf",
+   "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/ia-aurzane-bib-inteligencia-emocional-entornos-educativos-evidenc"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-psicologia-genetica",
+  "tipo": "libro",
+  "titulo": "Psicología Genética",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-genetica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-genetica/psicologia-genetica.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso",
+  "tipo": "libro",
+  "titulo": "Bienestar subjetivo a los 15 años y repetición de curso",
+  "url": "https://archive.org/details/aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso/bienestar-subjetivo-15-a"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "oa-W7239758941",
+  "tipo": "libro",
+  "titulo": "Inteligencia emocional para la investigación",
+  "url": "https://pablosancheznunez.com/inteligencia-emocional/",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://pablosancheznunez.com/inteligencia-emocional/pdf/inteligencia-emocional.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "ia-aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia",
+  "tipo": "libro",
+  "titulo": "La demencia en América Latina y el Caribe: prevalencia, incidencia, repercusiones y tendencias a lo largo del tiempo",
+  "url": "https://archive.org/details/aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia/demencia-americ"
+  ]
+ },
+ {
+  "fecha": "2026-11-29",
   "id": "ia-aurzane-bib-metodologias-narrativas-educacion",
   "tipo": "libro",
   "titulo": "Metodologías narrativas en educación",
@@ -3176,105 +3276,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-157/10.17140_pcsoj-6-157.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-7-160",
-  "tipo": "libro",
-  "titulo": "My 84-Year-Old Mother Lost Her Wedding Ring?",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-7-160",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-7-160/10.17140_pcsoj-7-160.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-158",
-  "tipo": "libro",
-  "titulo": "Design and Validation of the Quality of Work Life Scale for Call Center Workers of a Private Company in Downtown of Lima, 2019",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-158",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-158/10.17140_pcsoj-6-158.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-152",
-  "tipo": "libro",
-  "titulo": "A Case Study Exploring Pre-Service Teachers’ Programming Difficulties and Strategies when Learning Programming Languages",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-152",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-152/10.17140_pcsoj-6-152.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-153",
-  "tipo": "libro",
-  "titulo": "Looking Back, Moving Forward: Reflection on Race and Racism",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-153",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-153/10.17140_pcsoj-6-153.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-154",
-  "tipo": "libro",
-  "titulo": "How Self-Reflection Influences Use of Cognitive and Analytical Language",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-154",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-154/10.17140_pcsoj-6-154.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-155",
-  "tipo": "libro",
-  "titulo": "The Tale of Two Schools: Investigating the Understanding of Mental Health by Students, Parents and Teachers in Rural and City Bangladesh",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-155",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-155/10.17140_pcsoj-6-155.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-6-156",
-  "tipo": "libro",
-  "titulo": "Call for a ‘Live Third’: The Impact of Institutional and Psychiatric Racism on Adebayo’s Physical and Mental Health",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-6-156",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-6-156/10.17140_pcsoj-6-156.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-5-148",
-  "tipo": "libro",
-  "titulo": "Building Resilience in Children to Prevent Social Aggression: The Principles of Behavioral Sciences",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-5-148",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-148/10.17140_pcsoj-5-148.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-18",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-5-149",
-  "tipo": "libro",
-  "titulo": "An Urgent Request for Evidence-Based Mental Health Intervention Research in Low-Income and Middle-Income Countries",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-5-149",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-5-149/10.17140_pcsoj-5-149.pdf"
   ]
  }
 ]

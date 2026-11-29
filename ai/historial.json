@@ -2746,5 +2746,17 @@
   "publicados": 302,
   "pruebas_ok": 57,
   "pruebas_total": 57
+ },
+ {
+  "fecha": "2026-11-29T14:23",
+  "estado": "mal",
+  "avisos": 1,
+  "arreglos": 5,
+  "errores_24h": 0,
+  "redes_ok_24h": 35,
+  "cola": 0,
+  "publicados": 306,
+  "pruebas_ok": 57,
+  "pruebas_total": 57
  }
 ]

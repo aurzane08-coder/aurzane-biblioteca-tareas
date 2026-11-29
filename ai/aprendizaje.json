@@ -112,7 +112,7 @@
   1
  ],
  "ed:Depression and anxiety": [
-  1,
+  2,
   2
  ],
  "ed:PhilPapers (PhilPapers Foundation)": [
@@ -125,7 +125,7 @@
  ],
  "ed:": [
   54,
-  39
+  41
  ],
  "ed:undefined": [
   0,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  222,
+  224,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  50,
+  52,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  80,
+  82,
   33
  ],
  "ed:Stress biology": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  189,
+  191,
   0
  ],
  "ed:The Open University": [
@@ -433,7 +433,7 @@
  ],
  "ed:Journal of medical Internet research": [
   2,
-  0
+  1
  ],
  "ed:Journal of multidisciplinary healthcare": [
   1,
@@ -593,7 +593,7 @@
  ],
  "ed:Universidad de Buenos Aires. Facultad de Filosofía y Letras. Departamento de Ciencias de la Educación": [
   0,
-  5
+  6
  ],
  "ed:Universitat de Lleida. Universitat de Barcelona. Fundación \"la Caixa\"": [
   0,
@@ -612,8 +612,8 @@
   2
  ],
  "ed:OPS": [
-  11,
-  6
+  12,
+  7
  ],
  "ed:Editorial UOC": [
   42,
@@ -717,7 +717,7 @@
  ],
  "ed:Dykinson": [
   1,
-  10
+  11
  ],
  "ed:UOC": [
   4,
@@ -741,7 +741,7 @@
  ],
  "ed:Asociación de Psicopatología y Psicoanálisis de Sevilla": [
   1,
-  0
+  1
  ],
  "ed:Asire Educación": [
   0,
@@ -1162,5 +1162,21 @@
  "ed:Jornada de Comunicación, Pragmática y Neurodiversidad. Evidencia informada para la atención psicoeducativa.": [
   0,
   1
+ ],
+ "ed:European Organization for Nuclear Research": [
+  0,
+  1
+ ],
+ "ed:Publicacions URV": [
+  1,
+  0
+ ],
+ "ed:F1000Research": [
+  0,
+  1
+ ],
+ "ed:Journal of mood and anxiety disorders": [
+  1,
+  0
  ]
 }
