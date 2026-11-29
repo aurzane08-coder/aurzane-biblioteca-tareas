@@ -1016,7 +1016,11 @@ _ah = {HOY: _ah.get(HOY, {'hechos': 0, 'intentos': 0})}; ESTADO['art_dia'] = _ah
 # menos y mejores (auditoría, fase 3, tarea 54): 1 artículo al día y 1 más solo si hay un tema pendiente de lo que la gente busca en Google
 _usados_prev = {a.get('fuente_id') for a in art_hechos} | {a.get('fuente_id') for a in autodesc if a.get('tipo') == 'articulo'}
 LIMITE_A = 1 + min(1, sum(1 for t in _temas_seo if 'guia-' + hashlib.md5(t['titulo'].encode()).hexdigest()[:8] not in _usados_prev))
-if (os.environ.get('GEMINI_API_KEY') or os.environ.get('GITHUB_TOKEN')) and _ah[HOY]['hechos'] < LIMITE_A and _ah[HOY]['intentos'] < LIMITE_A * 3:
+# Pausa (29/11/2026, decisión de Adrian para la revisión de AdSense): no se crean artículos nuevos automáticos mientras exista
+# ai/pausa_articulos.txt. Se publicarán solo guías y artículos revisados. Para reanudar: mover ese archivo a eliminar/.
+PAUSA_A = os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pausa_articulos.txt'))
+if PAUSA_A: print('Artículos automáticos en pausa (ai/pausa_articulos.txt)')
+if not PAUSA_A and (os.environ.get('GEMINI_API_KEY') or os.environ.get('GITHUB_TOKEN')) and _ah[HOY]['hechos'] < LIMITE_A and _ah[HOY]['intentos'] < LIMITE_A * 3:
     usados_a = {a.get('fuente_id') for a in art_hechos} | {a.get('fuente_id') for a in autodesc if a.get('tipo') == 'articulo'}
     guias_libres = [('guia', {'id': 'guia-' + hashlib.md5(t.encode()).hexdigest()[:8], 'titulo': t, 'test': k, 'mundo': m}) for t, k, m in GUIAS_A
                     if 'guia-' + hashlib.md5(t.encode()).hexdigest()[:8] not in usados_a]
