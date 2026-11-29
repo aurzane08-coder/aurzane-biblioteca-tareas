@@ -116,8 +116,8 @@ def bloque(b):
     if 'h' in b: return f'<h3>{t(b["h"], False)}</h3>'
     if 'lista' in b: return '<ul class="lista">' + ''.join(f'<li>{t(x)}</li>' for x in b['lista']) + '</ul>'
     if 'pasos' in b: return '<ol class="pasos">' + ''.join(f'<li><strong>{t(a)}</strong>{t(c)}</li>' for a, c in b['pasos']) + '</ol>'
-    if 'nota' in b: return f'<div class="nota"><h4>{t(b["nota"][0])}</h4><p>{t(b["nota"][1])}</p></div>'
-    if 'cita' in b: return f'<p class="cita">{t(b["cita"])}</p>'
+    if 'nota' in b: return f'<div class="nota"><h4>{t(b["nota"][0], False)}</h4><p>{t(b["nota"][1])}</p></div>'
+    if 'cita' in b: return f'<p class="cita">{t(b["cita"], False)}</p>'
     if 'caso' in b: return f'<div class="caso"><div class="eti">Un caso frecuente</div><p>{t(b["caso"])}</p></div>'
     if 'mitos' in b:
         return '<div class="mitos">' + ''.join(f'<div class="mito"><div class="m"><b>Se suele creer</b>{t(m)}</div><div class="r"><b>En realidad</b>{t(r)}</div></div>'
@@ -127,11 +127,11 @@ def bloque(b):
 
 def pausa(p):
     d = p.get('dato') or {}
-    dato = (f'<div class="dato"><div class="cifra">{t(d.get("cifra"))}</div><p>{t(d.get("texto"))}</p>'
+    dato = (f'<div class="dato"><div class="cifra">{t(d.get("cifra"), False)}</div><p>{t(d.get("texto"))}</p>'
             + (f'<small>Fuente: {t(d["fuente"])}</small>' if d.get('fuente') else '') + '</div>') if d else '<div></div>'
     return (f'<section class="completa pausa"><div class="foto" style="background-image:url(\'{html.escape(p["foto"])}\')"></div>'
             + (f'<div class="credito">Foto: {t(p["credito"])}</div>' if p.get('credito') else '')
-            + f'<div class="texto"><p class="frase">{t(p["frase"])}' + (f'<small>{t(p["autor_frase"])}</small>' if p.get('autor_frase') else '')
+            + f'<div class="texto"><p class="frase">{t(p["frase"], False)}' + (f'<small>{t(p["autor_frase"])}</small>' if p.get('autor_frase') else '')
             + f'</p>{dato}</div></section>')
 
 
@@ -155,7 +155,7 @@ def guia(g):
     h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po.get("foto", ""))}\')"></div><div class="velo"></div>'
              f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
              f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"], False)}</h1>'
-             + (f'<p class="sub">{t(g["subtitulo"])}</p>' if g.get('subtitulo') else '')
+             + (f'<p class="sub">{t(g["subtitulo"], False)}</p>' if g.get('subtitulo') else '')
              + f'<div class="autor"><div><strong>{t(a["nombre"])}</strong>{t(a.get("rol", ""))}</div><div>{fecha_larga(fecha)}</div></div></div>'
              + (f'<div class="credito">Foto: {t(po["credito"])}</div>' if po.get('credito') else '') + '</section>')
     # 2. créditos y derechos
@@ -197,7 +197,7 @@ def guia(g):
                + f'</div><div><h3>{t(a["nombre"])}</h3><div class="rol">{t(a.get("rol", ""))}</div><p>{t(a.get("bio", ""))}</p></div></div></section>')
     h += fin
     # 11. contraportada
-    h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"])}</p>'
+    h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"], False)}</p>'
              '<div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>')
     h.append('</body></html>')
     return '\n'.join(h)
