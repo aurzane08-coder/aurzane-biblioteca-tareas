@@ -544,6 +544,30 @@
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500,
     region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'] });
   gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  // elección guardada (cookie común a todos los mundos): «todas», «medicion» o «necesarias»
+  var elegido = (d.cookie.match(/(?:^|; )az_consent=([a-z]+)/) || [])[1];
+  function aplicar(v) {
+    var med = v === 'todas' || v === 'medicion' ? 'granted' : 'denied', pub = v === 'todas' ? 'granted' : 'denied';
+    gtag('consent', 'update', { analytics_storage: med, ad_storage: pub, ad_user_data: pub, ad_personalization: pub });
+  }
+  if (elegido) aplicar(elegido);
+  w.AurzaneCookies = { abrir: function () { banner(true); } };
+  function banner(forzar) {
+    if (d.getElementById('azCk')) return;
+    var b = d.createElement('div'); b.id = 'azCk'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookies');
+    b.innerHTML = '<style>#azCk{position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:560px;margin-left:auto;background:#12251F;color:#F6F5F0;border-radius:18px;padding:18px 20px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);font:15px/1.5 "Instrument Sans",system-ui,sans-serif}'
+      + '#azCk p{margin:0 0 12px}#azCk a{color:#E2D6BC}#azCk .f{display:flex;flex-wrap:wrap;gap:8px}#azCk button{border:0;border-radius:99px;padding:10px 16px;font:600 14px inherit;cursor:pointer}'
+      + '#azCk .si{background:#E2D6BC;color:#12251F}#azCk .med{background:rgba(246,245,240,.14);color:#F6F5F0}#azCk .no{background:transparent;color:#F6F5F0;border:1px solid rgba(246,245,240,.35)}</style>'
+      + '<p><b>Cookies en AURZANE.</b> Usamos las necesarias para que la web funcione y, si aceptas, cookies para saber qué páginas sirven (Google Analytics) y para anuncios. <a href="https://aurzane.com/cookies.html">Más información</a></p>'
+      + '<div class="f"><button class="si" data-v="todas">Aceptar todas</button><button class="med" data-v="medicion">Solo medición</button><button class="no" data-v="necesarias">Solo necesarias</button></div>';
+    b.addEventListener('click', function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute('data-v'); if (!v) return;
+      d.cookie = 'az_consent=' + v + ';path=/;max-age=' + 60 * 60 * 24 * 180 + ';domain=.aurzane.com;SameSite=Lax;Secure';
+      aplicar(v); b.remove();
+    });
+    (d.body || d.documentElement).appendChild(b);
+  }
+  if (!elegido) { if (d.body) banner(); else d.addEventListener('DOMContentLoaded', function () { banner(); }); }
   w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
   var s = d.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TKTFZ28N';
   (d.head || d.documentElement).appendChild(s);
