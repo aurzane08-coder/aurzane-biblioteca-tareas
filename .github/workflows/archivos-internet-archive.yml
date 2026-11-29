@@ -68,7 +68,7 @@ jobs:
       - name: Subir y comprobar
         if: env.SIN != '1'
         run: |
-          $S 'cd ~/www/aurzane.com/public_html && find biblioteca/pdf biblioteca/recientes/pdf marketing/video marketing/musica -type f -printf "%p\t%s\t%Ts\n" 2>/dev/null' | awk -F'\t' -v now=$(date +%s) '{printf "%s\t%s\t%d\n",$1,$2,(now-$3)/86400}' > lista.tsv
+          $S 'cd ~/www/aurzane.com/public_html && find biblioteca/pdf biblioteca/recientes/pdf -type f -printf "%p\t%s\t%Ts\n" 2>/dev/null' | awk -F'\t' -v now=$(date +%s) '{printf "%s\t%s\t%d\n",$1,$2,(now-$3)/86400}' > lista.tsv
           $S 'cat ~/www/aurzane.com/public_html/biblioteca/catalogo.js' > catalogo.js
           $S 'cat ~/www/.ia-archivos.tsv 2>/dev/null' > manifiesto.tsv || true
           echo "Archivos candidatos en el servidor: $(wc -l < lista.tsv)"

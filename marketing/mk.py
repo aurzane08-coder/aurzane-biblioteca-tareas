@@ -5,7 +5,7 @@
 #   python3 marketing/mk.py clics LOG    -> suma los clics del registro del servidor a clics.csv
 # Reglas: cada red recibe un producto distinto en cada franja y recorre todo el catálogo antes de repetir;
 # los productos nuevos salen primero; nada se publica en grupos ni comunidades de terceros.
-import socket; socket.setdefaulttimeout(90)   # ninguna descarga puede colgar la ejecución
+import random, socket; socket.setdefaulttimeout(90)   # ninguna descarga puede colgar la ejecución
 import time
 import json, os, re, sys, hashlib, datetime, collections, urllib.request, urllib.parse, html, csv
 
@@ -555,8 +555,19 @@ def publicar_video(franja='4'):
         if not i or i not in cat or not redes.configurada(r): continue
         if bloqueada(r): print('Pausada (bloqueo de Meta):', r); continue
         if any(f == hoy and x == i for f, x in hist.get(h, [])): continue
-        p = cat[i]
         import video as _v
+        if not os.path.exists(os.path.join(D, 'salida', 'video', _v.V + i + '.mp4')) and not _v.existe_en_web(i):
+            # 29/11/2026: si el vídeo planificado no llegó a generarse (p. ej. sin fondo de Pexels), se usa otro del mismo tipo que ya
+            # exista y no se haya publicado en esta red, en vez de fallar cada hora con un 404.
+            ya = {x for _, x in hist.get(h, [])}
+            cands = [c for c in cat if c != i and cat[c].get('tipo') == cat[i].get('tipo') and c not in ya]
+            random.Random(hoy + r + franja).shuffle(cands)
+            sust = next((c for c in cands[:25] if _v.existe_en_web(c)), None)
+            if not sust:
+                reg.write(f'{hoy},{franja},{r},{i},error,vídeo sin generar y sin sustituto\n'); print('Sin vídeo para', r, i); continue
+            print('Vídeo sin generar', i, '→ se usa', sust); i = sust; plan[r] = sust
+            if any(f == hoy and x == i for f, x in hist.get(h, [])): continue
+        p = cat[i]
         url = SITIO_IMG + f'video/{_v.V}{i}.mp4'
         local = os.path.join(D, 'salida', 'video', _v.V + i + '.mp4')
         try:
