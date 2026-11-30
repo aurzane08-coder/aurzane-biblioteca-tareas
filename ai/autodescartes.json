@@ -1,6 +1,72 @@
 [
  {
   "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-psicologia-medica-parte-iii-personalidad-psicologia",
+  "tipo": "libro",
+  "titulo": "Psicología médica. Parte III: personalidad y psicología del desarrollo",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-medica-parte-iii-personalidad-psicologia",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-interruptores-capacidad-atencion/interruptores-capacidad-atencion.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-interruptores-capacidad-atencion",
+  "tipo": "libro",
+  "titulo": "Interruptores y capacidad de atención",
+  "url": "https://archive.org/details/aurzane-bib-interruptores-capacidad-atencion",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 31 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-interruptores-capacidad-atencion/interruptores-capacidad-atencion.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-habilidades-comunicacion-practica-medica",
+  "tipo": "libro",
+  "titulo": "Habilidades de comunicación en la práctica médica",
+  "url": "https://archive.org/details/aurzane-bib-habilidades-comunicacion-practica-medica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-habilidades-comunicacion-practica-medica/habilidades-comunicacion-pra"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-intervencion-mujeres-victimas-violencia-genero-sus",
+  "tipo": "libro",
+  "titulo": "La intervención con mujeres víctimas de violencia de género y con sus hijos e hijas",
+  "url": "https://archive.org/details/aurzane-bib-intervencion-mujeres-victimas-violencia-genero-sus",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 32 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-intervencion-mujeres-victimas-violencia-genero-sus/intervencion-mujer"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-psicolinguistica-ii-produccion-percepcion-lenguaje",
+  "tipo": "libro",
+  "titulo": "Psicolingüística II. Producción y percepción del lenguaje.",
+  "url": "https://archive.org/details/aurzane-bib-psicolinguistica-ii-produccion-percepcion-lenguaje",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicolinguistica-ii-produccion-percepcion-lenguaje/psicolinguistica-i"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-prediccion-prevencion-tratamiento-conducta-delictiva-septiem-2",
+  "tipo": "libro",
+  "titulo": "Predicción, prevención y tratamiento conducta delictiva, septiembre 2019",
+  "url": "https://archive.org/details/aurzane-bib-prediccion-prevencion-tratamiento-conducta-delictiva-septiem-2",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prediccion-prevencion-tratamiento-conducta-delictiva-septiem-2/predic"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
   "id": "ia-el-bautizo-de-las-brujas_202611",
   "tipo": "libro",
   "titulo": "EL BAUTIZO DE LAS BRUJAS",
@@ -3216,72 +3282,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/el-vinculo-elegido-y-el-sentido-del-amor/El%20vinculo%20elegido%20y%20el%20sentid"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-el-imperio-de-la-publicidad_202611",
-  "tipo": "libro",
-  "titulo": "El imperio de la publicidad",
-  "url": "https://archive.org/details/el-imperio-de-la-publicidad_202611",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-imperio-de-la-publicidad_202611/El%20imperio%20de%20la%20publicidad.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13771100",
-  "tipo": "estudio",
-  "titulo": "Research trends and thematic evolution in uric acid and depression: a bibliometric analysis from 2000 to 2025",
-  "url": "https://europepmc.org/article/PMC/PMC13771100",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13763885",
-  "tipo": "estudio",
-  "titulo": "Dextromethorphan-Bupropion-Esketamine Triadic Pharmacology: Molecular Targets, Enzymatic Interactions, and Risk-Benefit Assessment of a Three-Agent Combination ",
-  "url": "https://europepmc.org/article/PMC/PMC13763885",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13763637",
-  "tipo": "estudio",
-  "titulo": "Compartment-Specific Amino Acid Dysregulation in Depression: Integrating Non-Targeted Metabolomics with Brain Barrier Biology",
-  "url": "https://europepmc.org/article/PMC/PMC13763637",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13764608",
-  "tipo": "estudio",
-  "titulo": "The Multidimensional Pathogenesis of Susceptibility to Depression in Sjögren's Syndrome: An Integrated Approach from Immune-Inflammatory to Psychosocial Factors",
-  "url": "https://europepmc.org/article/PMC/PMC13764608",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13761500",
-  "tipo": "estudio",
-  "titulo": "Phytoliths as Structural, Physiological Integrators of Multifunctional Defense and Climate Resilience in Grasses",
-  "url": "https://europepmc.org/article/PMC/PMC13761500",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
   ]
  }
 ]
