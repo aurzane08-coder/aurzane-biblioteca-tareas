@@ -9,9 +9,9 @@ AQUI = G.AQUI
 SAL = os.path.join(G.SAL, 'ebooks')
 ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI']
 
-# paleta propia de los ebooks de cuidadores: verde azulado sereno, fotos de familia y personas mayores sin retratos
+# paleta propia de los ebooks de cuidadores: verde azulado sereno; solo paisajes (a Adrian no le gustan los retratos)
 G.TEMAS.setdefault('cuidadores', {'acento': '#2F7A6E', 'tinta': '#10292A', 'claro': '#E3F1EE', 'pizarra': '#46605B',
-                                  'portada': ['familia', 'mayores', 'calma'], 'pausas': ['mayores', 'familia', 'esperanza'],
+                                  'portada': ['calma', 'esperanza'], 'pausas': ['calma', 'esperanza', 'meditacion'],
                                   'frases': ['bondad', 'paciencia', 'amor']})
 G.TEMA_NOMBRE.setdefault('cuidadores', 'personas cuidadoras')
 
