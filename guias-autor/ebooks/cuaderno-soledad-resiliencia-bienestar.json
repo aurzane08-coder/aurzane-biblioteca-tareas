@@ -1,0 +1,36 @@
+{
+ "slug": "vivir-con-sentido",
+ "titulo": "Vivir con sentido",
+ "tema": "bienestar",
+ "subtitulo": "Técnicas psicológicas para la soledad, la resiliencia y el bienestar",
+ "introduccion": [
+  "Este cuaderno reúne, en un solo lugar, las técnicas psicológicas y de autorregulación con más respaldo científico para la soledad no deseada, la resiliencia y el bienestar. Cada técnica se explica con su fundamento, el procedimiento paso a paso y, cuando ayuda, un caso que muestra cómo se aplica en la práctica.",
+  "Está pensado para profesionales y estudiantes de psicología que buscan una referencia clara y ordenada, y también para personas que quieren entender y practicar por su cuenta lo que se trabaja en consulta. La última parte recoge técnicas para la satisfacción vital, la autocompasión y la autoeficacia.",
+  "Las técnicas están agrupadas por bloques. Puedes leerlo de principio a fin o usarlo como manual de consulta: el índice te lleva directamente a cada una.",
+  "Este cuaderno es informativo y educativo. No sustituye una evaluación ni un tratamiento profesional. Si los síntomas son intensos, duran semanas o interfieren en tu vida diaria, busca la ayuda de un profesional de la salud mental."
+ ],
+ "partes": [
+  {
+   "guia": "extra/compendio-10-recopilatoria-completa-de-tecnicas-psicologicas-y",
+   "titulo": "Soledad no deseada",
+   "tema": "soledad",
+   "entrada": "Técnicas para reducir el miedo al contacto, cambiar los sesgos sociales y reconstruir vínculos."
+  },
+  {
+   "guia": "extra/compendio-11-recopilatoria-completa-de-tecnicas-psicologicas-y",
+   "titulo": "Resiliencia",
+   "tema": "resiliencia",
+   "entrada": "Técnicas para flexibilizar el pensamiento, activarse y afrontar la adversidad."
+  },
+  {
+   "guia": "extra/compendio-12-clinico-de-tecnicas-psicologicas-y-de-autorregulac",
+   "titulo": "Bienestar y fortalezas",
+   "tema": "bienestar",
+   "entrada": "Técnicas para la satisfacción vital, la autocompasión, la autoeficacia y la conexión con los demás."
+  }
+ ],
+ "contra": "Técnicas probadas para sentirte menos solo, recuperarte de los golpes de la vida y cuidar tu bienestar.",
+ "tipo": "Cuaderno de técnicas",
+ "etiqueta": "Cuaderno de técnicas psicológicas",
+ "fecha": "2026-11-30"
+}

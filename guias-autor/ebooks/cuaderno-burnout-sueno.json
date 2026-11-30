@@ -1,0 +1,30 @@
+{
+ "slug": "descansar-de-verdad",
+ "titulo": "Descansar de verdad",
+ "tema": "sueno",
+ "subtitulo": "Técnicas psicológicas para el burnout y el insomnio",
+ "introduccion": [
+  "Este cuaderno reúne, en un solo lugar, las técnicas psicológicas y de autorregulación con más respaldo científico para el agotamiento laboral (burnout) y los problemas de sueño. Cada técnica se explica con su fundamento, el procedimiento paso a paso y, cuando ayuda, un caso que muestra cómo se aplica en la práctica.",
+  "Está pensado para profesionales y estudiantes de psicología que buscan una referencia clara y ordenada, y también para personas que quieren entender y practicar por su cuenta lo que se trabaja en consulta. La parte de sueño se basa en la terapia cognitivo-conductual para el insomnio, el tratamiento de primera elección.",
+  "Las técnicas están agrupadas por bloques. Puedes leerlo de principio a fin o usarlo como manual de consulta: el índice te lleva directamente a cada una.",
+  "Este cuaderno es informativo y educativo. No sustituye una evaluación ni un tratamiento profesional. Si los síntomas son intensos, duran semanas o interfieren en tu vida diaria, busca la ayuda de un profesional de la salud mental."
+ ],
+ "partes": [
+  {
+   "guia": "extra/compendio-07-clinica-completa-y-recopilacion-de-tecnicas-psicol",
+   "titulo": "Burnout",
+   "tema": "burnout",
+   "entrada": "Técnicas para desconectar, poner límites y rediseñar el trabajo antes de que el agotamiento se cronifique."
+  },
+  {
+   "guia": "extra/compendio-08-recopilatoria-completa-de-tecnicas-psicologicas-co",
+   "titulo": "Sueño e insomnio",
+   "tema": "sueno",
+   "entrada": "Técnicas conductuales, de higiene del sueño y de desactivación para volver a dormir bien."
+  }
+ ],
+ "contra": "Técnicas probadas para salir del agotamiento laboral y recuperar el sueño, explicadas paso a paso.",
+ "tipo": "Cuaderno de técnicas",
+ "etiqueta": "Cuaderno de técnicas psicológicas",
+ "fecha": "2026-11-30"
+}

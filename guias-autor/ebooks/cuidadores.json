@@ -5,7 +5,9 @@
  "tipo": "Ebook",
  "tema": "cuidadores",
  "fecha": "2026-11-30",
- "renombrar": {"Qué significa tu resultado": "Qué significa estar en este punto"},
+ "renombrar": {
+  "Qué significa tu resultado": "Qué significa estar en este punto"
+ },
  "introduccion": [
   "Cuidar de un familiar que depende de ti es una de las tareas más exigentes que existen. Se hace cada día, muchas veces sin horario, sin vacaciones y sin que nadie pregunte cómo está quien cuida. En consulta es frecuente escuchar a personas cuidadoras que llegan agotadas, con culpa por sentirse así y con la idea de que pedir ayuda sería fallar a quien quieren.",
   "La psicología llama sobrecarga del cuidador al desgaste físico, emocional y social que aparece cuando las demandas del cuidado superan los recursos de quien cuida. No llega de golpe, avanza por etapas. La herramienta más usada para medirla es la Escala de Sobrecarga del Cuidador de Zarit, que en su adaptación española distingue tres niveles: sin sobrecarga (hasta 46 puntos), sobrecarga moderada (de 47 a 55) y sobrecarga severa (56 o más).",
@@ -14,15 +16,36 @@
   "Una idea antes de empezar: cuidarte no es egoísmo ni un lujo, es la condición para poder seguir cuidando. Este libro no sustituye la atención de un profesional, pero quiere ser un primer apoyo y un recordatorio de que no tienes que hacerlo todo tú solo o tú sola."
  ],
  "partes": [
-  {"guia": "extra/cuidadores-sin-sobrecarga", "titulo": "Cuando el cuidado aún es sostenible",
+  {
+   "guia": "extra/cuidadores-sin-sobrecarga",
+   "titulo": "Cuando el cuidado aún es sostenible",
    "entrada": "Cuidas y a veces te cansas, pero todavía duermes razonablemente, conservas parte de tu vida y sientes que puedes con ello. Esta parte te ayuda a proteger ese equilibrio antes de que se rompa.",
-   "senales": ["Descansas la mayoría de las noches", "Mantienes algún espacio propio cada semana", "Puedes pedir un favor sin sentirte culpable"]},
-  {"guia": "extra/cuidadores-sobrecarga-moderada", "titulo": "Cuando el cuidado empieza a pesar",
+   "senales": [
+    "Descansas la mayoría de las noches",
+    "Mantienes algún espacio propio cada semana",
+    "Puedes pedir un favor sin sentirte culpable"
+   ]
+  },
+  {
+   "guia": "extra/cuidadores-sobrecarga-moderada",
+   "titulo": "Cuando el cuidado empieza a pesar",
    "entrada": "Ya no descansas como antes, has ido dejando aficiones o amistades por el camino y aparecen la irritabilidad, la culpa o los dolores. Esta parte te ayuda a repartir la carga y a recuperar espacios propios.",
-   "senales": ["Duermes peor y te levantas cansado o cansada", "Has abandonado cosas que te importaban", "Te irritas con más facilidad y luego te sientes culpable"]},
-  {"guia": "extra/cuidadores-sobrecarga-severa", "titulo": "Cuando ya no puedes más",
+   "senales": [
+    "Duermes peor y te levantas cansado o cansada",
+    "Has abandonado cosas que te importaban",
+    "Te irritas con más facilidad y luego te sientes culpable"
+   ]
+  },
+  {
+   "guia": "extra/cuidadores-sobrecarga-severa",
+   "titulo": "Cuando ya no puedes más",
    "entrada": "Sientes un agotamiento que no se va al dormir, pierdes la paciencia a menudo, tu salud se resiente o piensas que no puedes seguir. Esta parte es para actuar ya y para pedir ayuda sin culpa.",
-   "senales": ["El cansancio no mejora aunque descanses", "Tu salud física o emocional se está resintiendo", "Sientes que no podrás seguir cuidando así"]}
+   "senales": [
+    "El cansancio no mejora aunque descanses",
+    "Tu salud física o emocional se está resintiendo",
+    "Sientes que no podrás seguir cuidando así"
+   ]
+  }
  ],
  "conclusion": [
   "La sobrecarga no es un fallo personal: es lo que ocurre cuando una sola persona sostiene demasiado durante demasiado tiempo.",
@@ -36,5 +59,6 @@
   "Martín, M., Salvadó, I., Nadal, S., Miji, L. C., Rico, J. M., Lanz, P. y Taussig, M. I. (1996). Adaptación para nuestro medio de la Escala de Sobrecarga del Cuidador (Caregiver Burden Interview) de Zarit. Revista de Gerontología, 6, 338-346.",
   "Pinquart, M. y Sörensen, S. (2003). Differences between caregivers and noncaregivers in psychological health and physical health: A meta-analysis. Psychology and Aging, 18(2), 250-267."
  ],
- "contra": "Cuidar de alguien que quieres no debería costarte la salud. Una guía clara, escrita desde la consulta, para reconocer la sobrecarga a tiempo y saber qué hacer en cada etapa."
+ "contra": "Cuidar de alguien que quieres no debería costarte la salud. Una guía clara, escrita desde la consulta, para reconocer la sobrecarga a tiempo y saber qué hacer en cada etapa.",
+ "etiqueta": "Guía práctica para personas cuidadoras"
 }

@@ -1,0 +1,36 @@
+{
+ "slug": "conocerte-y-valorarte",
+ "titulo": "Conocerte y valorarte",
+ "tema": "autoestima",
+ "subtitulo": "Técnicas psicológicas para la autoestima, la personalidad y el TDAH",
+ "introduccion": [
+  "Este cuaderno reúne, en un solo lugar, las técnicas psicológicas y de autorregulación con más respaldo científico para la autoestima, la personalidad y el TDAH. Cada técnica se explica con su fundamento, el procedimiento paso a paso y, cuando ayuda, un caso que muestra cómo se aplica en la práctica.",
+  "Está pensado para profesionales y estudiantes de psicología que buscan una referencia clara y ordenada, y también para personas que quieren entender y practicar por su cuenta lo que se trabaja en consulta. La parte de personalidad sigue el modelo de los Cinco Grandes, con técnicas para cada rasgo alto o bajo.",
+  "Las técnicas están agrupadas por bloques. Puedes leerlo de principio a fin o usarlo como manual de consulta: el índice te lleva directamente a cada una.",
+  "Este cuaderno es informativo y educativo. No sustituye una evaluación ni un tratamiento profesional. Si los síntomas son intensos, duran semanas o interfieren en tu vida diaria, busca la ayuda de un profesional de la salud mental."
+ ],
+ "partes": [
+  {
+   "guia": "extra/compendio-05-recopilatoria-completa-de-tecnicas-psicologicas-y",
+   "titulo": "Autoestima",
+   "tema": "autoestima",
+   "entrada": "Técnicas para desactivar la voz crítica, poner a prueba creencias y construir una valía estable."
+  },
+  {
+   "guia": "extra/compendio-09-recopilatoria-completa-de-tecnicas-de-personalidad",
+   "titulo": "Personalidad: los Cinco Grandes",
+   "tema": "personalidad",
+   "entrada": "Técnicas para aprovechar y equilibrar cada rasgo de personalidad."
+  },
+  {
+   "guia": "extra/compendio-06-recopilatoria-completa-de-tecnicas-psicologicas-co",
+   "titulo": "TDAH",
+   "tema": "tdah",
+   "entrada": "Técnicas de organización, gestión del tiempo y autorregulación para el día a día con TDAH."
+  }
+ ],
+ "contra": "Técnicas claras y probadas para fortalecer la autoestima, conocer tu personalidad y organizar el día a día con TDAH.",
+ "tipo": "Cuaderno de técnicas",
+ "etiqueta": "Cuaderno de técnicas psicológicas",
+ "fecha": "2026-11-30"
+}

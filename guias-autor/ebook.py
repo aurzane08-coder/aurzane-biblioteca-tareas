@@ -8,6 +8,7 @@ import generar as G
 AQUI = G.AQUI
 SAL = os.path.join(G.SAL, 'ebooks')
 ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI']
+AUTOR = {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}
 
 # paleta propia de los ebooks de cuidadores: verde azulado sereno; solo paisajes (a Adrian no le gustan los retratos)
 G.TEMAS.setdefault('cuidadores', {'acento': '#2F7A6E', 'tinta': '#10292A', 'claro': '#E3F1EE', 'pizarra': '#46605B',
@@ -30,13 +31,37 @@ CSS_EXTRA = '''
 '''
 
 
+def frase(tit):
+    """«Técnicas Cognitivas y de Manejo» → «Técnicas cognitivas y de manejo» (mayúscula solo al inicio, como se escribe en español).
+    Se respetan siglas, palabras con números y lo que va entre paréntesis (nombres propios de escalas y autores)."""
+    out, par = [], 0
+    for i, w in enumerate(tit.split(' ')):
+        if i and not par and re.fullmatch(r'[A-ZÁÉÍÓÚÑ][a-záéíóúüñ]+[,:]?', w): w = w.lower()
+        par += w.count('(') - w.count(')')
+        out.append(w)
+    r = ' '.join(out)
+    return r[:1].upper() + r[1:]
+
+
 def libro(cfg):
     g = {'slug': cfg['slug'], 'titulo': cfg['titulo'], 'subtitulo': cfg.get('subtitulo'), 'tema': cfg['tema'], 'tipo': cfg.get('tipo', 'Ebook')}
     partes = []
     for p in cfg['partes']:
         x = json.load(open(os.path.join(AQUI, 'textos', p['guia'] + '.json'), encoding='utf-8'))
-        caps = [{'titulo': cfg.get('renombrar', {}).get(c['titulo'], c['titulo']), 'html': c['html'], 'orig': c['titulo']} for c in x['capitulos']]
-        partes.append(dict(p, caps=caps, autor=x['autor']))
+        if x.get('capitulos'):
+            caps = [{'titulo': cfg.get('renombrar', {}).get(c['titulo'], c['titulo']), 'html': c['html'], 'orig': c['titulo']} for c in x['capitulos']]
+        else:   # compendio: un solo HTML, se parte en capítulos por cada <h2>
+            caps = []
+            for trozo in re.split(r'(?=<h2[\s>])', x['html'].replace('\uec02', '')):
+                m = re.match(r'<h2[^>]*>(.*?)</h2>', trozo, re.S)
+                if not m:
+                    if re.sub(r'<[^>]+>|\s', '', trozo) and caps: caps[-1]['html'] += trozo
+                    continue
+                tit = re.sub(r'<[^>]+>', '', m.group(1)).strip()
+                tit = re.sub(r'^\d+(\.\d+)*\.?\s*', '', tit)
+                tit = re.sub(r'^(Bloque|Módulo)( de Intervención)?\s+[IVX\d]+\s*:\s*', '', tit, flags=re.I).strip()
+                caps.append({'titulo': frase(tit), 'html': trozo[m.end():], 'orig': tit})
+        partes.append(dict(p, caps=caps, autor=x.get('autor') or AUTOR))
     a = partes[0]['autor']; fecha = cfg['fecha']; anio = fecha[:4]
     e = G.estilo(g); usadas = G.USADAS.setdefault('todas', set()); fus = set()
     po = {}
@@ -63,7 +88,7 @@ def libro(cfg):
          f'<style>{css}</style></head><body>']
     h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po["foto"])}\')"></div><div class="velo"></div>'
              f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
-             f'<div class="bloque"><span class="tipo">Guía práctica para personas cuidadoras</span><h1>{t(cfg["titulo"], False)}</h1>'
+             f'<div class="bloque"><span class="tipo">{t(cfg.get("etiqueta", "Guía práctica"), False)}</span><h1>{t(cfg["titulo"], False)}</h1>'
              f'<p class="sub">{t(cfg.get("subtitulo"), False)}</p>'
              f'<div class="autor"><div><strong>{t(a["nombre"])}</strong>{t(a.get("rol", ""))}</div><div>{G.fecha_larga(fecha)}</div></div></div>'
              + (f'<div class="credito">Foto: {t(po["credito"])}</div>' if po.get('credito') else '') + '</section>')
@@ -80,7 +105,7 @@ def libro(cfg):
         ind.append(f'<li class="parte-i">Parte {ROMANOS[i]}. {t(p["titulo"], False)}</li>')
         for c in p['caps']:
             k += 1; ind.append(f'<li><span>{k:02d}</span>{t(c["titulo"], False)}</li>')
-    ind += ['<li class="extra"><span>·</span>Para llevarte</li>', '<li class="extra"><span>·</span>Fuentes</li>']
+    ind += (['<li class="extra"><span>·</span>Para llevarte</li>'] if cfg.get('conclusion') else []) + ['<li class="extra"><span>·</span>Fuentes</li>']
     h.append('<section class="hoja limpia indice"><h2>Contenido</h2><ol>' + ''.join(ind) + '</ol></section>')
     h.append('<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2>' + ''.join(f'<p>{t(x)}</p>' for x in cfg['introduccion']) + '</section>')
     k = 0
@@ -97,7 +122,11 @@ def libro(cfg):
             clase = ' mitos-cap' if c['orig'].startswith('Mitos') else ''
             h.append(f'<section class="cap{clase}"><div class="num">{k:02d}</div><h2>{t(c["titulo"], False)}</h2>' + cuerpo + ayuda + '</section>')
             if j == 3 and p.get('pausa'): h.append(G.pausa(p['pausa']))
-    h.append('<section class="cap"><h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in cfg['conclusion']) + '</ul></section>')
+    if not any(c['orig'].startswith('Cuándo pedir ayuda') for c in partes[-1]['caps']):
+        h.append('<section class="cap"><h2>Si lo necesitas ahora</h2>' + G.AYUDA + '</section>')
+    if cfg.get('conclusion'):
+        h.append('<section class="cap"><h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in cfg['conclusion']) + '</ul></section>')
+    cfg['fuentes'] = cfg.get('fuentes') or list(dict.fromkeys(x for p in cfg['partes'] for x in G.FUENTES.get(p.get('tema', ''), [])))
     h.append('<section class="cap fuentes"><h2>Fuentes</h2><ol>' + ''.join(f'<li>{t(x)}</li>' for x in cfg['fuentes']) + '</ol></section>')
     h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(cfg["contra"], False)}</p>'
              '<div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>')
@@ -118,7 +147,8 @@ def epub(cfg, partes, a, portada_jpg):
             if c['orig'].startswith('Cuándo pedir ayuda') and i == len(partes) - 1:
                 cuerpo += lim(G.AYUDA)
             md.append(f'<h2>{html.escape(c["titulo"])}</h2>' + cuerpo)
-    md.append('<h1>Para llevarte</h1><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in cfg['conclusion']) + '</ul>')
+    if not any(c['orig'].startswith('Cuándo pedir ayuda') for c in partes[-1]['caps']): md.append('<h1>Si lo necesitas ahora</h1>' + lim(G.AYUDA))
+    if cfg.get('conclusion'): md.append('<h1>Para llevarte</h1><ul>' + ''.join(f'<li>{html.escape(x)}</li>' for x in cfg['conclusion']) + '</ul>')
     md.append('<h1>Fuentes</h1><ol>' + ''.join(f'<li>{html.escape(x)}</li>' for x in cfg['fuentes']) + '</ol>')
     anio = cfg['fecha'][:4]
     md.append(f'<h1>Derechos</h1><p>© {anio} {html.escape(a["nombre"])} y AURZANE. Todos los derechos reservados. Queda prohibida la reproducción total o parcial de este libro sin permiso escrito del autor.</p>'

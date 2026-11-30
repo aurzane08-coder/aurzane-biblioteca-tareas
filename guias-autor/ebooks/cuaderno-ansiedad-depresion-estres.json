@@ -1,0 +1,42 @@
+{
+ "slug": "calmar-la-mente",
+ "titulo": "Calmar la mente",
+ "tema": "ansiedad",
+ "subtitulo": "Técnicas psicológicas y de autorregulación para la ansiedad, la depresión y el estrés",
+ "introduccion": [
+  "Este cuaderno reúne, en un solo lugar, las técnicas psicológicas y de autorregulación con más respaldo científico para la ansiedad, la depresión y el estrés. Cada técnica se explica con su fundamento, el procedimiento paso a paso y, cuando ayuda, un caso que muestra cómo se aplica en la práctica.",
+  "Está pensado para profesionales y estudiantes de psicología que buscan una referencia clara y ordenada, y también para personas que quieren entender y practicar por su cuenta lo que se trabaja en consulta. Incluye además una guía escalonada para el estrés según la subescala del DASS-21.",
+  "Las técnicas están agrupadas por bloques. Puedes leerlo de principio a fin o usarlo como manual de consulta: el índice te lleva directamente a cada una.",
+  "Este cuaderno es informativo y educativo. No sustituye una evaluación ni un tratamiento profesional. Si los síntomas son intensos, duran semanas o interfieren en tu vida diaria, busca la ayuda de un profesional de la salud mental."
+ ],
+ "partes": [
+  {
+   "guia": "extra/compendio-01-clinica-completa-y-recopilacion-de-tecnicas-psicol",
+   "titulo": "Ansiedad y depresión",
+   "tema": "ansiedad",
+   "entrada": "Técnicas fisiológicas, cognitivas y conductuales para regular la activación y frenar la rumiación."
+  },
+  {
+   "guia": "extra/compendio-02-completa-y-protocolo-de-intervencion-de-tecnicas-p",
+   "titulo": "Depresión",
+   "tema": "depresion",
+   "entrada": "Un protocolo de intervención escalonado, desde la activación conductual hasta la prevención de recaídas."
+  },
+  {
+   "guia": "extra/compendio-03-recopilatoria-completa-de-tecnicas-psicologicas-y",
+   "titulo": "Estrés",
+   "tema": "estres",
+   "entrada": "Técnicas para desactivar el cuerpo, anclar la atención y manejar la preocupación."
+  },
+  {
+   "guia": "extra/compendio-04-master-y-compendio-clinico-completo-de-la-subescal",
+   "titulo": "El estrés paso a paso con el DASS-21",
+   "tema": "estres",
+   "entrada": "Qué significa cada nivel de la subescala de estrés y cómo intervenir en cada uno."
+  }
+ ],
+ "contra": "Las técnicas con más respaldo científico para la ansiedad, la depresión y el estrés, explicadas paso a paso y ordenadas para usarlas en consulta o en casa.",
+ "tipo": "Cuaderno de técnicas",
+ "etiqueta": "Cuaderno de técnicas psicológicas",
+ "fecha": "2026-11-30"
+}
