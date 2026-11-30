@@ -1,0 +1,281 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Al límite, y con salida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#1A2914;      /* texto y fondos oscuros */
+  --violeta:#4F8A3C;    /* color de MIND */
+  --lavanda:#EAF2E3;    /* recuadros */
+  --pizarra:#4C5F45;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · estres · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1758874383583-59c39da93e40?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Al límite, y con salida</h1><p class="sub">Un estrés muy alto necesita frenar y apoyarse en otros. Pasos para protegerte hoy y buscar acompañamiento.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Al límite, y con salida. AURZANE. https://mind.aurzane.com/guias/estres-muy-alto/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Has llegado a un punto en el que tu cuerpo y tu mente te piden parar de forma urgente. Es to­tal­men­te com­pren­si­ble que sientas que ya no puedes más y que el ago­ta­mien­to te des­bor­de por com­ple­to en este momento de tu vida.</p><p>Este espacio busca ofre­cer­te un refugio seguro para en­ten­der qué te pasa sin juz­gar­te. No estás solo en esto y, aunque ahora todo parezca oscuro, existen caminos claros para volver a res­pi­rar con tran­qui­li­dad.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Com­pren­de qué sig­ni­fi­ca este nivel de estrés tan elevado y cómo afecta a tus re­ser­vas de energía vital.</p><p>Obtener una pun­tua­ción entre <strong>34 y 42 puntos</strong> en la subes­ca­la de Estrés de la Escala de De­pre­sión, An­sie­dad y Estrés (<em>De­pres­sion Anxiety Stress Scales</em> - DASS-21) situará tu re­sul­ta­do en la ca­te­go­ría de <strong>estrés muy alto o rango de se­ve­ri­dad máxima</strong>.</p>
+<p>El DASS-21 es una escala psi­co­mé­tri­ca au­to­ad­mi­nis­tra­da de cribado cuan­ti­ta­ti­vo va­li­da­da in­ter­na­cio­nal­men­te. En la versión abre­via­da DASS-21, la suma de las 7 pre­gun­tas de la subes­ca­la de estrés (eva­lua­das de 0 a 3 según la vi­ven­cia de los últimos 7 días) se mul­ti­pli­ca por 2 para obtener la pun­tua­ción total co­rre­gi­da, la cual oscila entre 0 y 42 puntos.</p>
+<p>En con­sul­ta te ex­pli­ca­ría este re­sul­ta­do en tres claves fun­da­men­ta­les:</p>
+<ol>
+<li><p><strong>Colapso por so­bre­car­ga y agotar bio­ló­gi­co de re­ser­vas:</strong> Una pun­tua­ción de 34 a 42 puntos indica que tu sistema ner­vio­so au­tó­no­mo sim­pá­ti­co se en­cuen­tra en un estado de <strong>hi­per­aler­ta extrema y con­ti­nua­da que ha des­bor­da­do por com­ple­to la ca­pa­ci­dad de au­to­rre­gu­la­ción del or­ga­nis­mo</strong>. Re­pre­sen­ta la fase de ago­ta­mien­to del sín­dro­me general de adap­ta­ción y suele coin­ci­dir con cuadros severos de <em>burnout</em> (sín­dro­me del tra­ba­ja­dor quemado) o so­bre­car­ga exis­ten­cial masiva.</p></li>
+<li><p><strong>Pun­tua­cio­nes máximas en la escala:</strong> Para al­can­zar esta franja es ha­bi­tual haber res­pon­di­do <em>“casi todos los días”</em> (3 puntos) en la prác­ti­ca to­ta­li­dad de las 7 pre­gun­tas sobre im­po­si­bi­li­dad de re­la­jar­se, agi­ta­ción ner­vio­sa cons­tan­te, in­to­le­ran­cia ab­so­lu­ta a las in­te­rrup­cio­nes, consumo des­pro­por­cio­na­do de energía mental e hi­per­reac­ti­vi­dad ante cual­quier demanda.</p></li>
+<li><p><strong>In­di­ca­ción in­elu­di­ble de aten­ción sa­ni­ta­ria e in­ter­ven­ción in­ten­si­va:</strong> Las guías clí­ni­cas ofi­cia­les señalan que una pun­tua­ción de estrés muy alto re­quie­re una <strong>ac­tua­ción médica y psi­co­ló­gi­ca prio­ri­ta­ria</strong>. En este nivel, in­ten­tar “seguir ade­lan­te” sin apoyo pro­fe­sio­nal ni reposo bio­ló­gi­co in­cre­men­ta de forma severa el riesgo de colapso so­má­ti­co, crisis de pánico o des­en­ca­de­na­mien­to de epi­so­dios de­pre­si­vos mayores se­cun­da­rios.</p></li>
+</ol></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Revisa las señales físicas, men­ta­les y emo­cio­na­les que notas cada día en tu rutina y que avisan de un colapso.</p><p>La vi­ven­cia co­ti­dia­na de una persona con entre 34 y 42 puntos en la subes­ca­la de Estrés del DASS-21 se des­cri­be ha­bi­tual­men­te como un <strong>“colapso vital o pa­rá­li­sis por so­bre­car­ga extrema”</strong>. La persona siente que ha tocado fondo y que su cuerpo y su mente se han negado a seguir res­pon­dien­do al nivel de exi­gen­cia.</p>
+<p>A nivel clínico, las ma­ni­fes­ta­cio­nes se pre­sen­tan de forma masiva en cuatro di­men­sio­nes:</p>
+<ul>
+<li><p><strong>A nivel emo­cio­nal e in­ter­per­so­nal (des­bor­da­mien­to e irri­ta­bi­li­dad extrema):</strong></p>
+<ul>
+<li><p><strong>La­bi­li­dad emo­cio­nal y llanto fre­cuen­te:</strong> Pasos bruscos de la irri­ta­bi­li­dad o la rabia al llanto des­con­so­la­do por ago­ta­mien­to ante cual­quier con­tra­tiem­po mínimo.</p></li>
+<li><p><strong>In­to­le­ran­cia ab­so­lu­ta al con­tac­to o de­man­das ex­ter­nas:</strong> Sen­sa­ción de que cual­quier pre­gun­ta, llamada o pe­ti­ción de fa­mi­lia­res o com­pa­ñe­ros re­pre­sen­ta una agre­sión o una carga in­so­por­ta­ble.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co y fi­sio­ló­gi­co (cuerpo en colapso):</strong></p>
+<ul>
+<li><p><strong>Dolor mus­cu­lar in­ca­pa­ci­tan­te y astenia severa:</strong> Con­trac­tu­ras agudas en espalda, cuello y man­dí­bu­la (bru­xis­mo severo), acom­pa­ña­das de una sen­sa­ción de pesadez cor­po­ral tan intensa que le­van­tar­se de la silla o vestir exige un es­fuer­zo ti­tá­ni­co.</p></li>
+<li><p><strong>Sin­to­ma­to­lo­gía di­ges­ti­va y car­dio­vas­cu­lar aguda:</strong> Ta­qui­car­dias es­pon­tá­neas, opre­sión to­rá­ci­ca, mareos, mi­gra­ñas fre­cuen­tes, náuseas, vómitos ten­sio­na­les o dis­fun­ción gas­tro­in­tes­ti­nal severa.</p></li>
+<li><p><strong>In­som­nio total o de man­te­ni­mien­to frag­men­ta­do:</strong> In­ca­pa­ci­dad para con­ci­liar el sueño por hi­per­vi­gi­lan­cia, o des­per­ta­res con­ti­nuos con su­do­ra­ción fría y sen­sa­ción de pánico de ma­dru­ga­da.</p></li>
+</ul></li>
+<li><p><strong>A nivel cog­ni­ti­vo y mental (bloqueo y niebla ce­re­bral):</strong></p>
+<ul>
+<li><p><strong>Niebla mental (<em>brain fog</em>) y len­ti­tud de pro­ce­sa­mien­to:</strong> Di­fi­cul­tad extrema para tomar de­ci­sio­nes sen­ci­llas, len­ti­tud del habla o pen­sa­mien­to (<em>bra­di­psi­quia</em>), des­pis­tes graves y fallos con­ti­nuos de la memoria de trabajo.</p></li>
+<li><p><strong>In­ca­pa­ci­dad total para con­cen­trar­se:</strong> Im­po­si­bi­li­dad para leer un párrafo, re­dac­tar un correo breve o seguir el hilo de una con­ver­sa­ción.</p></li>
+</ul></li>
+<li><p><strong>A nivel con­duc­tual e in­ca­pa­ci­dad fun­cio­nal:</strong></p>
+<ul>
+<li><strong>Pa­rá­li­sis eje­cu­ti­va e in­ca­pa­ci­dad laboral/do­més­ti­ca:</strong> Im­po­si­bi­li­dad real para cumplir con las res­pon­sa­bi­li­da­des del trabajo o del hogar, con ten­den­cia a que­dar­se inmóvil en el sofá o en la cama por ago­ta­mien­to neu­ro­quí­mi­co.</li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1631277877896-4ce2b6770da5?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">A camino largo, paso corto.<small>Refrán</small></p><div></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Des­cu­bre los pasos esen­cia­les que puedes dar esta semana para frenar el des­gas­te y cuidar de ti.</p><p>Ante una pun­tua­ción de estrés muy alto (34 a 42 puntos), el ob­je­ti­vo clínico de esta semana no es re­sol­ver pro­ble­mas pos­ter­ga­dos, sino <strong>pro­te­ger la in­te­gri­dad física y mental de la persona me­dian­te la con­ten­ción médica, el reposo y la sus­pen­sión de la so­bre­car­ga</strong>.</p>
+<p>A con­ti­nua­ción se de­ta­llan 5 pasos clí­ni­cos es­truc­tu­ra­dos para poner en marcha de in­me­dia­to:</p>
+<h4 id="paso-1.-consulta-médica-prioritaria-y-valoración-de-incapacidad-temporal-baja-médica"><strong>Paso 1. Con­sul­ta médica prio­ri­ta­ria y va­lo­ra­ción de In­ca­pa­ci­dad Tem­po­ral (Baja Médica)</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> Las Guías de Prác­ti­ca Clínica señalan que cuando el estrés alcanza niveles de ago­ta­mien­to severo o <em>burnout</em> co­lap­san­te, el primer paso te­ra­péu­ti­co in­dis­pen­sa­ble es la <strong>re­ti­ra­da in­me­dia­ta de los es­tre­so­res prin­ci­pa­les</strong>. El cuerpo ne­ce­si­ta una pausa bio­ló­gi­ca para re­es­truc­tu­rar el eje hi­po­tá­la­mo-hi­pó­fi­sis-adrenal.</p></li>
+<li><p><strong>Acción con­cre­ta:</strong> Acude a tu médico de aten­ción pri­ma­ria o al ser­vi­cio de salud mental. Pre­sen­ta tu re­sul­ta­do del DASS-21 (≥34) para que el fa­cul­ta­ti­vo valore la pres­crip­ción de una baja médica tem­po­ral de con­ten­ción y pro­gra­me una eva­lua­ción psi­co­pa­to­ló­gi­ca com­ple­ta.</p></li>
+</ul>
+<h4 id="paso-2.-parada-de-actividades-no-esenciales-y-delegación-masiva"><strong>Paso 2. Parada de Ac­ti­vi­da­des no Esen­cia­les y De­le­ga­ción Masiva</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> Man­te­ner la exi­gen­cia estando en rango de estrés muy alto sólo agrava la des­re­gu­la­ción neu­ro­en­do­cri­na. Se re­quie­re un pro­to­co­lo de “re­duc­ción de daños y man­te­ni­mien­to básico”.</p></li>
+<li><p><strong>Acción con­cre­ta esta semana:</strong></p>
+<ul>
+<li><p>Cancela o pospone in­de­fi­ni­da­men­te cual­quier com­pro­mi­so, reunión, trámite o pro­yec­to que no sea es­tric­ta­men­te in­dis­pen­sa­ble para la su­per­vi­ven­cia bio­ló­gi­ca básica.</p></li>
+<li><p>Pide a un fa­mi­liar o persona de con­fian­za que asuma de forma tem­po­ral la gestión de las tareas do­més­ti­cas, la pre­pa­ra­ción de ali­men­tos y la aten­ción de lla­ma­das o trá­mi­tes.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-3.-protocolo-de-desactivación-autónoma-básica-respiración-con-exhalación-prolongada"><strong>Paso 3. Pro­to­co­lo de Des­ac­ti­va­ción Au­tó­no­ma Básica (Res­pi­ra­ción con Exha­la­ción Pro­lon­ga­da)</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> En estados de hi­per­aler­ta extrema, dis­cu­tir con los pen­sa­mien­tos es in­efi­caz. Reducir la fre­cuen­cia res­pi­ra­to­ria me­dian­te la exha­la­ción lenta es­ti­mu­la el nervio vago y dis­mi­nu­ye el tono sim­pá­ti­co.</p></li>
+<li><p><strong>Guía de eje­cu­ción (3 a 4 veces al día en po­si­ción cómoda o re­cos­ta­da):</strong></p>
+<ol>
+<li><p>Re­cués­ta­te en un lugar tran­qui­lo con una manta ligera sobre el cuerpo.</p></li>
+<li><p><strong>Inhala len­ta­men­te por la nariz en 4 se­gun­dos</strong>.</p></li>
+<li><p><strong>Exhala muy des­pa­cio por la boca en 7 a 8 se­gun­dos</strong>, sin­tien­do cómo el cuerpo se apoya sobre la su­per­fi­cie.</p></li>
+<li><p>Realiza esta se­cuen­cia durante 5 a 10 minutos para enviar señales físicas de se­gu­ri­dad al cerebro.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-4.-construcción-de-una-red-de-protección-y-supervisión-delegada"><strong>Paso 4. Cons­truc­ción de una Red de Pro­tec­ción y Su­per­vi­sión De­le­ga­da</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> La persona en estrés muy alto pre­sen­ta una elevada fatiga cog­ni­ti­va que di­fi­cul­ta el au­to­cui­da­do. Contar con acom­pa­ña­mien­to cercano reduce la sen­sa­ción de des­am­pa­ro y ga­ran­ti­za el cum­pli­mien­to de las in­di­ca­cio­nes médicas.</p></li>
+<li><p><strong>Acción con­cre­ta:</strong></p>
+<ul>
+<li><p>Informa a tu entorno más cercano (pareja, familia, amigos íntimos) del re­sul­ta­do del test y de tu estado de ago­ta­mien­to.</p></li>
+<li><p>Permite que un alle­ga­do te acom­pa­ñe a las con­sul­tas médicas y te ayude a man­te­ner ho­ra­rios re­gu­la­res de comida e hi­dra­ta­ción.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-5.-inicio-de-psicoterapia-cognitivo-conductual-estructurada"><strong>Paso 5. Inicio de Psi­co­te­ra­pia Cog­ni­ti­vo-Con­duc­tual Es­truc­tu­ra­da</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> Una vez lograda la con­ten­ción inicial y el reposo so­má­ti­co, el tra­ta­mien­to de elec­ción para re­es­truc­tu­rar los pa­tro­nes de au­to­exi­gen­cia, per­fec­cio­nis­mo y gestión de límites es la <strong>psi­co­te­ra­pia cog­ni­ti­vo-con­duc­tual (TCC)</strong> de alta in­ten­si­dad.</p></li>
+<li><p><strong>Acción:</strong> Progra se­sio­nes in­di­vi­dua­les con un pro­fe­sio­nal de la psi­co­lo­gía clínica es­pe­cia­li­za­do en estrés y <em>burnout</em>.</p></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Aprende a re­co­no­cer el momento exacto en el que debes delegar res­pon­sa­bi­li­da­des y buscar apoyo pro­fe­sio­nal urgente.</p><p>Una pun­tua­ción entre <strong>34 y 42 puntos en la subes­ca­la de Estrés del DASS-21 cons­ti­tu­ye por sí sola una in­di­ca­ción de aten­ción médica pre­fe­ren­te o urgente</strong>. Existen además <strong>señales de alarma de gra­ve­dad crítica que exigen acudir in­me­dia­ta­men­te a un ser­vi­cio de Ur­gen­cias Hos­pi­ta­la­rias o llamar a los ser­vi­cios de emer­gen­cia (112 / 061)</strong>:</p>
+<ol>
+<li><p><strong>Co­mor­bi­li­dad con Idea­ción Suicida o de Muerte (PHQ-9 Ítem 9 po­si­ti­vo):</strong> Apa­ri­ción de pen­sa­mien­tos de querer des­apa­re­cer, desear no des­per­tar o for­mu­la­ción de ideas au­to­le­si­vas como vía de escape al ago­ta­mien­to in­so­por­ta­ble.</p></li>
+<li><p><strong>Crisis de An­gus­tia o Pánico Con­ti­nua­das:</strong> Epi­so­dios agudos re­pe­ti­dos de miedo extremo con sen­sa­ción in­mi­nen­te de infarto, asfixia o pérdida de control que no ceden tras el reposo.</p></li>
+<li><p><strong>Emer­gen­cia So­má­ti­ca o Car­dio­vas­cu­lar:</strong> Picos hi­per­ten­si­vos ele­va­dos pro­vo­ca­dos por estrés, dolor to­rá­ci­co agudo, arrit­mias severas o ce­fa­leas mi­gra­ño­sas in­ca­pa­ci­tan­tes con al­te­ra­ción visual.</p></li>
+<li><p><strong>Des­rea­li­za­ción o Des­per­so­na­li­za­ción Severa:</strong> Sentir que el entorno es irreal, dis­tan­te o no re­co­no­cer­se a uno/a mismo/a debido al em­bo­ta­mien­to neu­ro­bio­ló­gi­co.</p></li>
+<li><p><strong>In­ca­pa­ci­dad Total para las Fun­cio­nes Bio­ló­gi­cas Básicas:</strong> Ne­ga­ti­va o im­po­si­bi­li­dad para comer, beber lí­qui­dos o le­van­tar­se de la cama durante más de 24–48 horas.</p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1574783797576-a5b10b105e4c?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Alégrate de la vida porque ella te da la oportunidad de amar, de trabajar, de jugar y de mirar a las estrellas.<small>Henry Van Dyke (1852-1933)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Lee un caso real de con­sul­ta para ver cómo otras per­so­nas lo­gra­ron salir de una si­tua­ción límite similar.</p><blockquote class="caso">
+<p><strong>El caso de Marcos (50 años, di­rec­tor fi­nan­cie­ro):</strong> Marcos es acom­pa­ña­do a la con­sul­ta de ur­gen­cias de su centro de salud por su esposa tras sufrir un epi­so­dio de des­orien­ta­ción, tem­blo­res e in­ca­pa­ci­dad para ar­ti­cu­lar palabra en su vehícu­lo antes de entrar a la oficina. Al cum­pli­men­tar el cues­tio­na­rio DASS-21 (con apoyo de su esposa por la extrema len­ti­tud de pro­ce­sa­mien­to de Marcos), obtiene una pun­tua­ción de <strong>38 puntos</strong> en la subes­ca­la de Estrés (pun­tuan­do 3 en prác­ti­ca­men­te todas las pre­gun­tas).</p>
+<p>En la ex­plo­ra­ción médica y psi­co­pa­to­ló­gi­ca, Marcos pre­sen­ta facies de ago­ta­mien­to pro­fun­do, tensión mus­cu­lar extrema en cuello y man­dí­bu­la, temblor fino en las manos y llanto in­con­tro­la­ble al in­ten­tar ex­pli­car su si­tua­ción. Relata que lleva 8 meses tras la re­es­truc­tu­ra­ción de su empresa tra­ba­jan­do 15 horas diarias sin fines de semana, dur­mien­do menos de 3 horas por noche y sin­tien­do una presión in­sos­te­ni­ble en el pecho. Refiere que <em>“ya no puede más, que su cuerpo ha dicho basta y que no es capaz de tomar ni la de­ci­sión más tonta”</em>.</p>
+<p>El caso de Marcos re­pre­sen­ta un cuadro clásico de <strong>estrés muy alto en fase de colapso so­má­ti­co por <em>burnout</em></strong>. El médico de aten­ción pri­ma­ria tramitó de in­me­dia­to una baja laboral por in­ca­pa­ci­dad tem­po­ral, pautó un tra­ta­mien­to de con­ten­ción sin­to­má­ti­ca inicial e inició la de­ri­va­ción prio­ri­ta­ria a psi­co­lo­gía clínica. Tras dos meses de des­can­so bio­ló­gi­co, re­es­truc­tu­ra­ción de hábitos de sueño, ejer­ci­cio adap­ta­do e in­ter­ven­ción psi­co­te­ra­péu­ti­ca cen­tra­da en la gestión de límites y la re­es­truc­tu­ra­ción cog­ni­ti­va, Marcos logró reducir su pun­tua­ción en la subes­ca­la de Estrés a 10 puntos (rango normal), ini­cian­do pos­te­rior­men­te una re­in­cor­po­ra­ción laboral pro­gre­si­va con pautas pro­tec­to­ras de salud.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Des­mon­ta los mitos más comunes sobre el estrés y des­cu­bre qué fun­cio­na de verdad para re­cu­pe­rar la salud.</p><ul>
+<li><p><strong>Mito 1: “Si me cojo la baja médica o me detengo ahora, habré fra­ca­sa­do y mi carrera pro­fe­sio­nal habrá ter­mi­na­do para siempre.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Coger una baja médica en estado de estrés muy alto no es un fracaso, sino una <strong>medida sa­ni­ta­ria de pro­tec­ción in­dis­pen­sa­ble</strong>. In­ten­tar tra­ba­jar en estado de colapso bio­ló­gi­co solo conduce a errores graves, ac­ci­den­tes la­bo­ra­les o le­sio­nes so­má­ti­cas mayores. Re­cu­pe­rar la salud es la con­di­ción previa para poder rendir de nuevo en el futuro.</li>
+</ul></li>
+<li><p><strong>Mito 2: “El estrés muy alto se cura en un fin de semana dur­mien­do muchas horas.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El ago­ta­mien­to neu­ro­en­do­crino y la des­re­gu­la­ción del cor­ti­sol en el rango de 34–42 puntos han tardado meses en ges­tar­se. La re­cu­pe­ra­ción re­quie­re semanas de in­ter­ven­ción es­truc­tu­ra­da, des­can­so de calidad, psi­co­te­ra­pia y re­acon­di­cio­na­mien­to pro­gre­si­vo de los ritmos bio­ló­gi­cos.</li>
+</ul></li>
+<li><p><strong>Mito 3: “La culpa de llegar a este estado es úni­ca­men­te mía por no haber sabido ges­tio­nar mejor las cosas.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El estrés muy alto es el re­sul­ta­do de la in­ter­ac­ción entre en­tor­nos de hi­per­exi­gen­cia des­pro­por­cio­na­da y la vul­ne­ra­bi­li­dad in­di­vi­dual. Cul­par­se a uno/a mismo/a sólo in­cre­men­ta la carga emo­cio­nal. La prio­ri­dad clínica es es­ta­bi­li­zar el sistema ner­vio­so y apren­der he­rra­mien­tas aser­ti­vas de pro­tec­ción.</li>
+</ul></li>
+<li><p><strong>Mito 4: “Si tomo me­di­ca­ción para dormir o cal­mar­me, re­sol­ve­ré el pro­ble­ma sin tener que cambiar mi estilo de vida.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La far­ma­co­te­ra­pia puede actuar como un apoyo tem­po­ral valioso para per­mi­tir el des­can­so inicial en si­tua­cio­nes de crisis, pero no mo­di­fi­ca los fac­to­res or­ga­ni­za­ti­vos ni los pa­tro­nes de pen­sa­mien­to que pro­vo­ca­ron la so­bre­car­ga. El tra­ta­mien­to de­fi­ni­ti­vo re­quie­re psi­co­te­ra­pia e in­ter­ven­cio­nes de cambio de hábitos.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Tu sistema ner­vio­so está en hi­per­aler­ta y ne­ce­si­ta una pausa ab­so­lu­ta para re­cu­pe­rar­se.</li><li>Pide una baja médica si lo ne­ce­si­tas; tu salud es ahora la prio­ri­dad ab­so­lu­ta.</li><li>Delega todas las tareas que no sean esen­cia­les y con­cén­tra­te úni­ca­men­te en des­can­sar.</li><li>Prac­ti­ca la res­pi­ra­ción con exha­la­ción pro­lon­ga­da para activar la calma en tu cuerpo.</li><li>Busca apoyo psi­co­ló­gi­co y rodéate de per­so­nas que cuiden de ti en este proceso.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Lo­vi­bond, S. H. y Lo­vi­bond, P. F. (1995). Manual for the De­pres­sion Anxiety Stress Scales (2.ª ed.). Psy­cho­logy Foun­da­tion of Aus­tra­lia.</li><li>Barlow, D. H. et al. (s. f.). El Pro­to­co­lo Uni­fi­ca­do para el Tra­ta­mien­to Trans­diag­nós­ti­co de los Tras­tor­nos Emo­cio­na­les. Fa­cul­tad de Psi­co­lo­gía, Uni­ver­si­dad de Buenos Aires.</li><li>Fer­nán­dez Seco, B. (s. f.). Guía prác­ti­ca de la terapia cog­ni­ti­vo con­duc­tual: lo que ne­ce­si­tas saber.</li><li>Es­mi­psi­có­lo­ga. (s. f.). Dossier de re­es­truc­tu­ra­ción cog­ni­ti­va.</li><li>Psi­co­on­có­lo­gos. (s. f.). Téc­ni­cas de des­ac­ti­va­ción.</li><li>Uni­ver­sity of Exeter, CEDAR. (s. f.). Ges­tio­nar sus preo­cu­pa­cio­nes. Centre for Cli­ni­cal Neu­ropsy­cho­logy Re­search.</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía cálida y práctica para entender el estrés severo, aprender a poner límites y recuperar poco a poco el bienestar y la calma.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>

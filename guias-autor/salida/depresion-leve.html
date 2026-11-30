@@ -1,0 +1,303 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Cuando el ánimo empieza a apagarse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#1B2040;      /* texto y fondos oscuros */
+  --violeta:#5468D4;    /* color de MIND */
+  --lavanda:#E9ECFB;    /* recuadros */
+  --pizarra:#4A5878;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · depresion · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1618707588897-f39b1d11556e?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Cuando el ánimo empieza a apagarse</h1><p class="sub">Qué significa una puntuación leve, qué señales conviene vigilar y qué pequeños pasos te devuelven la energía.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Cuando el ánimo empieza a apa­gar­se. AURZANE. https://mind.aurzane.com/guias/de­pre­sion-leve/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>A veces la vida pesa un poco más de lo ha­bi­tual y nos sen­ti­mos con la batería a medio gas. Si has com­ple­ta­do el test y notas que tu ánimo está algo apagado, es to­tal­men­te normal que te hagas pre­gun­tas sobre lo que te ocurre por dentro.</p><p>No se trata de alar­mar­se ni de buscar eti­que­tas com­ple­jas, sino de es­cu­char a tu cuerpo y a tu mente cuando piden un respiro. Este espacio está pensado para acom­pa­ñar­te a en­ten­der este momento sin exi­gen­cias ab­sur­das.</p><p>Aquí en­con­tra­rás una guía cercana y prác­ti­ca, basada en la evi­den­cia, para cuidar de ti poco a poco. Pe­que­ños cambios cons­cien­tes pueden marcar una gran di­fe­ren­cia en cómo te sientes cada día.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Des­cu­bre qué nos dice real­men­te esta pun­tua­ción en el cues­tio­na­rio sobre tu estado de ánimo actual.</p><p>Obtener una pun­tua­ción de <strong>5 a 9 puntos</strong> en el Cues­tio­na­rio sobre la Salud del Pa­cien­te (<em>Patient Health Ques­tion­nai­re-9</em> o PHQ-9) sitúa tu re­sul­ta­do en la ca­te­go­ría de <strong>sin­to­ma­to­lo­gía de­pre­si­va leve o sub-clínica</strong>.</p>
+<p>El PHQ-9 es un ins­tru­men­to de cribado va­li­da­do in­ter­na­cio­nal­men­te com­pues­to por 9 ítems ali­nea­dos con los cri­te­rios diag­nós­ti­cos del DSM para el epi­so­dio de­pre­si­vo mayor. Cada síntoma se evalúa en una escala Likert de 4 puntos (de 0 = “Nunca” a 3 = “Casi todos los días”) según la fre­cuen­cia ex­pe­ri­men­ta­da durante las últimas dos semanas, ge­ne­ran­do una pun­tua­ción global que oscila entre 0 y 27 puntos.</p>
+<p>En la prác­ti­ca clínica, la franja de 5 a 9 puntos no diag­nos­ti­ca un tras­torno de­pre­si­vo mayor con­so­li­da­do, sino que actúa como una <strong>señal de ad­ver­ten­cia bio­ló­gi­ca y emo­cio­nal</strong>. Indica que estás ex­pe­ri­men­tan­do una acu­mu­la­ción de sín­to­mas afec­ti­vos, cog­ni­ti­vos y so­má­ti­cos que em­pie­zan a des­gas­tar tu nivel de energía ha­bi­tual.</p>
+<p>Al revisar tu cues­tio­na­rio en con­sul­ta, esta pun­tua­ción suele res­pon­der a una de dos con­fi­gu­ra­cio­nes típicas de res­pues­ta:</p>
+<ol>
+<li><p><strong>Sín­to­mas de in­ten­si­dad baja dis­tri­bui­dos en varios ítems:</strong> Haber marcado <em>“varios días”</em> (1 punto) en 5, 6 o 7 de las pre­gun­tas del test (por ejemplo, can­san­cio, ligera di­fi­cul­tad para dormir, bajo ánimo, pro­ble­mas leves de con­cen­tra­ción o cambios en el apetito).</p></li>
+<li><p><strong>Sín­to­mas de mayor fre­cuen­cia en áreas es­pe­cí­fi­cas:</strong> Haber res­pon­di­do <em>“más de la mitad de los días”</em> (2 puntos) a 2 o 3 ítems clave (como la pérdida de interés/placer, la fatiga y la ru­mia­ción).</p></li>
+</ol>
+<p>En el <strong>Modelo de Aten­ción Es­ca­lo­na­da (<em>Stepped Care</em>)</strong> adop­ta­do por las guías clí­ni­cas in­ter­na­cio­na­les y del Sistema Na­cio­nal de Salud (como Guía­Sa­lud, NICE y las guías del Ser­vi­cio Vasco de Salud - Euskadi), la de­pre­sión leve se ubica en el <strong>Paso 1 o Nivel Sub-clínico</strong>. En este nivel, la evi­den­cia de­mues­tra que los es­tre­so­res am­bien­ta­les o emo­cio­na­les están des­bor­dan­do tem­po­ral­men­te los re­cur­sos de afron­ta­mien­to del in­di­vi­duo.</p>
+<p>Las guías de prác­ti­ca clínica es­ta­ble­cen de forma ex­plí­ci­ta que para la de­pre­sión leve <strong>no se re­co­mien­da el uso ru­ti­na­rio de fár­ma­cos an­ti­de­pre­si­vos</strong>, ya que el balance entre be­ne­fi­cios y efectos ad­ver­sos no es fa­vo­ra­ble. Por el con­tra­rio, este es el <strong>momento pre­ven­ti­vo ideal</strong> para in­ter­ve­nir con es­tra­te­gias psi­co­ló­gi­cas de baja in­ten­si­dad (como la <em>Ac­ti­va­ción Con­duc­tual</em>, la <em>Terapia de So­lu­ción de Pro­ble­mas</em>, la <em>Au­to­ayu­da Guiada</em> y el <em>Ejer­ci­cio Físico Es­truc­tu­ra­do</em>), im­pi­dien­do que el cuadro pro­gre­se hacia el umbral de acción clínica mo­de­ra­da (10 o más puntos).</p></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Iden­ti­fi­ca esas pe­que­ñas señales en el cuerpo y la mente que notas al afron­tar tus jor­na­das.</p><p>La vi­ven­cia co­ti­dia­na de alguien con una pun­tua­ción entre 5 y 9 en el PHQ-9 se des­cri­be a menudo como vivir con la <strong>“batería emo­cio­nal a medio gas”</strong> o con un can­san­cio per­sis­ten­te que no se alivia com­ple­ta­men­te con el sueño. Aunque la persona con­ti­núa cum­plien­do con sus res­pon­sa­bi­li­da­des la­bo­ra­les y fa­mi­lia­res, nota que cada tarea re­quie­re un es­fuer­zo vo­li­ti­vo sig­ni­fi­ca­ti­va­men­te mayor.</p>
+<p>A nivel clínico y con­duc­tual, los sín­to­mas se ma­ni­fies­tan en cuatro esferas prin­ci­pa­les:</p>
+<ul>
+<li><p><strong>A nivel afec­ti­vo y mo­ti­va­cio­nal (ánimo y ca­pa­ci­dad de dis­fru­te):</strong></p>
+<ul>
+<li><p><strong>Anhe­do­nia leve o apatía social:</strong> Re­duc­ción del interés o del placer al rea­li­zar ac­ti­vi­da­des ha­bi­tua­les que antes re­sul­ta­ban gra­ti­fi­can­tes (hobbies, reunio­nes con amigos, ejer­ci­cio). La persona no ha perdido to­tal­men­te la ca­pa­ci­dad de dis­fru­tar, pero siente una gran inercia o “pereza” para iniciar cual­quier ac­ti­vi­dad pla­cen­te­ra.</p></li>
+<li><p><strong>Tono anímico decaído o dis­fo­ria:</strong> Sen­sa­ción sub­je­ti­va de estar “plano/a”, triste, me­lan­có­li­co/a o iras­ci­ble durante varios días a la semana sin una causa única apa­ren­te.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co y fi­sio­ló­gi­co (cuerpo, energía y ritmos):</strong></p>
+<ul>
+<li><p><strong>Astenia y fatiga tem­pra­na:</strong> Can­san­cio físico pesado y pérdida de vi­ta­li­dad desde pri­me­ras horas del día o tras rea­li­zar tareas sen­ci­llas.</p></li>
+<li><p><strong>Al­te­ra­cio­nes del patrón de sueño:</strong> In­som­nio de con­ci­lia­ción (tardar más de 45 minutos en dor­mir­se debido a pen­sa­mien­tos sobre pen­dien­tes) o des­per­ta­res noc­tur­nos ligeros.</p></li>
+<li><p><strong>Fluc­tua­cio­nes del apetito:</strong> Ligera dis­mi­nu­ción del apetito o, por el con­tra­rio, ingesta com­pul­si­va de car­bohi­dra­tos/dulces aso­cia­da a la an­sie­dad.</p></li>
+</ul></li>
+<li><p><strong>A nivel cog­ni­ti­vo y de au­to­va­lo­ra­ción (pro­ce­sa­mien­to mental):</strong></p>
+<ul>
+<li><p><strong>Di­fi­cul­ta­des leves de con­cen­tra­ción y len­ti­tud:</strong> Des­pis­tes fre­cuen­tes en el trabajo o en la lectura, ne­ce­si­dad de releer pá­rra­fos o fatiga mental ace­le­ra­da al tomar de­ci­sio­nes co­ti­dia­nas.</p></li>
+<li><p><strong>Pen­sa­mien­tos de au­to­crí­ti­ca y culpa leve:</strong> Pen­sa­mien­tos re­pe­ti­ti­vos del tipo <em>“debería rendir más”</em>, <em>“no estoy a la altura”</em> o <em>“me estoy vol­vien­do una persona abu­rri­da”</em>.</p></li>
+</ul></li>
+<li><p><strong>A nivel con­duc­tual e in­ter­per­so­nal:</strong></p>
+<ul>
+<li><strong>Ten­den­cia al ais­la­mien­to y evi­ta­ción:</strong> Pre­fe­ren­cia por que­dar­se en casa na­ve­gan­do en pan­ta­llas o viendo la te­le­vi­sión en lugar de in­ter­ac­tuar so­cial­men­te, mo­ti­va­da por la falta de energía y el deseo de evitar es­fuer­zos.</li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1487499648633-2ade40e0f769?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">La paciencia es la más heroica de las virtudes, precisamente porque carece de toda apariencia de heroísmo.<small>Giacomo Leo­par­di (1798-1837)</small></p><div></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Explora he­rra­mien­tas sen­ci­llas y prác­ti­cas para poner en marcha desde hoy mismo en tu rutina.</p><p>Las guías de prác­ti­ca clínica de la de­pre­sión (Guía­Sa­lud, NICE, OMS) señalan que el abor­da­je de la de­pre­sión leve debe basarse en <strong>in­ter­ven­cio­nes psi­co­ló­gi­cas es­truc­tu­ra­das de baja in­ten­si­dad</strong>. Estas téc­ni­cas enseñan a la persona a mo­di­fi­car sus pa­tro­nes con­duc­tua­les y cog­ni­ti­vos para res­ta­ble­cer el equi­li­brio neu­ro­bio­ló­gi­co de mo­no­ami­nas y neu­ro­tro­fi­nas (como el BDNF) en el cerebro.</p>
+<p>A con­ti­nua­ción se de­sa­rro­llan 5 pautas clí­ni­cas de­ta­lla­das paso a paso para eje­cu­tar esta semana:</p>
+<h4 id="paso-1.-programa-de-activación-conductual-ac-mediante-el-registro-de-actividades-de-dominio-y-placer"><strong>Paso 1. Pro­gra­ma de Ac­ti­va­ción Con­duc­tual (AC) me­dian­te el Re­gis­tro de Ac­ti­vi­da­des de Dominio y Placer</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> El modelo con­tex­tual de la Ac­ti­va­ción Con­duc­tual (Martell et al., 2013; Ferster; Le­win­sohn) de­mues­tra que la de­pre­sión se man­tie­ne cuando la persona res­pon­de al des­áni­mo ais­lán­do­se o re­du­cien­do sus ac­ti­vi­da­des. Esto elimina el con­tac­to con los “re­for­za­do­res po­si­ti­vos” del entorno, creando un bucle donde a menor ac­ti­vi­dad, menor energía y mayor tris­te­za. La AC de­mues­tra que <strong>la acción debe pre­ce­der a la mo­ti­va­ción</strong>: actuar según un plan y no según el estado de ánimo altera la química ce­re­bral y reac­ti­va los cir­cui­tos do­pa­mi­nér­gi­cos de re­com­pen­sa.</p></li>
+<li><p><strong>Guía paso a paso para la prác­ti­ca esta semana:</strong></p>
+<ol>
+<li><p><strong>Con­fec­cio­na un re­gis­tro semanal de ac­ti­vi­da­des:</strong> Diseña una tabla de 7 días di­vi­di­da en franjas ho­ra­rias (mañana, tarde y noche).</p></li>
+<li><p><strong>Ca­te­go­ri­za tus ac­ti­vi­da­des en dos grupos:</strong></p>
+<ul>
+<li><p><strong>Ac­ti­vi­da­des de Placer (P):</strong> Ac­cio­nes que te aporten dis­fru­te, des­co­ne­xión o bien­es­tar emo­cio­nal (es­cu­char música, pasear por la na­tu­ra­le­za, leer, llamar a un amigo/a).</p></li>
+<li><p><strong>Ac­ti­vi­da­des de Dominio/Efi­ca­cia (D):</strong> Ac­cio­nes que te generen sen­sa­ción de logro, control o re­so­lu­ción de pen­dien­tes (ordenar el es­cri­to­rio, pagar una factura, pre­pa­rar una comida sa­lu­da­ble, res­pon­der un correo).</p></li>
+</ul></li>
+<li><p><strong>Pla­ni­fi­ca y gra­dua­li­za (Micro-metas):</strong> Pro­gra­ma en tu agenda <strong>una ac­ti­vi­dad de Placer y una de Dominio al día</strong>. <em>Regla de oro:</em> Trocea las tareas en pasos tan pe­que­ños que la re­sis­ten­cia mental sea mínima (p. ej., si ordenar la ha­bi­ta­ción te abruma, pro­gra­ma úni­ca­men­te “ordenar el primer cajón durante 10 minutos”).</p></li>
+<li><p><strong>Auto-re­gis­tro pre y post (0 a 10):</strong> Evalúa tu estado de ánimo de 0 a 10 justo <em>antes</em> de iniciar la ac­ti­vi­dad y vuelve a eva­luar­lo <em>después</em> de com­ple­tar­la. Com­pro­ba­rás ex­pe­ri­men­tal­men­te cómo la ac­ti­va­ción in­cre­men­ta la vi­ta­li­dad per­ce­bi­da.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-2.-terapia-de-solución-de-problemas-tsp-en-5-pasos"><strong>Paso 2. Terapia de So­lu­ción de Pro­ble­mas (TSP) en 5 Pasos</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> Múl­ti­ples ensayos clí­ni­cos alea­to­ri­za­dos (Mynors-Wallis et al.; Nezu; D’Zurilla) res­pal­dan la Terapia de So­lu­ción de Pro­ble­mas como un tra­ta­mien­to de primera línea al­ta­men­te eficaz para la de­pre­sión en aten­ción pri­ma­ria. La de­pre­sión leve suele ser la con­se­cuen­cia de la acu­mu­la­ción de pe­que­ñas di­fi­cul­ta­des co­ti­dia­nas que la persona pospone debido a la fatiga cog­ni­ti­va, pro­vo­can­do bloqueo y ru­mia­ción.</p></li>
+<li><p><strong>Guía paso a paso para aplicar la TSP esta semana:</strong></p>
+<ol>
+<li><p><strong>Fase 1: De­fi­ni­ción con­cre­ta del pro­ble­ma:</strong> Elige un es­tre­sor es­pe­cí­fi­co y es­crí­be­lo en papel con pre­ci­sión ob­je­ti­va (p. ej., sus­ti­tu­ye <em>“mi trabajo es in­so­por­ta­ble”</em> por <em>“tengo acu­mu­la­dos 15 correos ur­gen­tes sin res­pon­der”</em>).</p></li>
+<li><p><strong>Fase 2: Tor­men­ta de ideas (<em>Brains­tor­ming</em>):</strong> Escribe al menos 5 o 6 po­si­bles so­lu­cio­nes sin juzgar su calidad ni fil­trar­las. Generar al­ter­na­ti­vas rompe la rigidez cog­ni­ti­va de­pre­si­va.</p></li>
+<li><p><strong>Fase 3: Eva­lua­ción de al­ter­na­ti­vas y toma de de­ci­sio­nes:</strong> Analiza bre­ve­men­te los pros y contras de las 2 mejores op­cio­nes con­si­de­ran­do el es­fuer­zo re­que­ri­do y la efi­ca­cia es­pe­ra­da.</p></li>
+<li><p><strong>Fase 4: Diseño del plan de acción eje­cu­ta­ti­vo:</strong> Define los pasos con­cre­tos, el día y la hora exacta en que lle­va­rás a cabo la so­lu­ción elegida.</p></li>
+<li><p><strong>Fase 5: Eje­cu­ción y ve­ri­fi­ca­ción:</strong> Pon en prác­ti­ca la so­lu­ción y evalúa el re­sul­ta­do. Si el pro­ble­ma no se re­sol­vió por com­ple­to, ajusta el plan o se­lec­cio­na otra al­ter­na­ti­va de tu lista.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-3.-reestructuración-cognitiva-detección-y-cuestionamiento-de-sesgos-depresivos-dtr"><strong>Paso 3. Re­es­truc­tu­ra­ción Cog­ni­ti­va: De­tec­ción y Cues­tio­na­mien­to de Sesgos De­pre­si­vos (DTR)</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> La Terapia Cog­ni­ti­vo-Con­duc­tual (Beck et al.) de­mues­tra que la caída del estado de ánimo activa “es­que­mas cog­ni­ti­vos ne­ga­ti­vos” que filtran la reali­dad me­dian­te dis­tor­sio­nes sis­te­má­ti­cas. Las dos dis­tor­sio­nes más fre­cuen­tes en la de­pre­sión leve son la <em>Ma­xi­mi­za­ción de lo ne­ga­ti­vo/Mi­ni­mi­za­ción de lo po­si­ti­vo</em> y la <em>Ge­ne­ra­li­za­ción ex­ce­si­va</em> (<em>“todo me sale mal”</em>, <em>“nada tiene sentido”</em>).</p></li>
+<li><p><strong>Ejer­ci­cio de Re­gis­tro Diario de Pen­sa­mien­tos (DTR de 3 Co­lum­nas):</strong></p>
+<ul>
+<li><p>Cada vez que sientas un chis­pa­zo de des­áni­mo, culpa o inuti­li­dad, anota en una libreta:</p>
+<ul>
+<li><p><strong>Columna 1 (Si­tua­ción y Pen­sa­mien­to Au­to­má­ti­co):</strong> <em>“Cometí un fallo en el informe. Soy un de­sas­tre en mi trabajo”</em>.</p></li>
+<li><p><strong>Columna 2 (Iden­ti­fi­ca­ción de la Dis­tor­sión):</strong> Eti­que­ta­do y so­bre­ge­ne­ra­li­za­ción.</p></li>
+<li><p><strong>Columna 3 (Res­pues­ta Al­ter­na­ti­va Ra­cio­nal):</strong> <em>“Un error en un informe no define mi ca­pa­ci­dad pro­fe­sio­nal general. He com­ple­ta­do con éxito decenas de en­tre­gas este mes y puedo co­rre­gir este fallo en 15 minutos”</em>.</p></li>
+</ul></li>
+</ul></li>
+</ul>
+<h4 id="paso-4.-prescripción-estructurada-de-ejercicio-físico-evidencia-cochrane-y-guíasalud"><strong>Paso 4. Pres­crip­ción Es­truc­tu­ra­da de Ejer­ci­cio Físico (Evi­den­cia Co­chra­ne y Guía­Sa­lud)</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> La re­vi­sión sis­te­má­ti­ca Co­chra­ne más re­cien­te (Clegg et al., 2026, sobre 73 ensayos clí­ni­cos y casi 5.000 par­ti­ci­pan­tes) y la Guía de Prác­ti­ca Clínica sobre la De­pre­sión (Guía­Sa­lud) con­fir­man con nivel de evi­den­cia 1+ que el ejer­ci­cio físico es­truc­tu­ra­do reduce los sín­to­mas de­pre­si­vos con una efi­ca­cia equi­va­len­te a la psi­co­te­ra­pia y los fár­ma­cos en cuadros leves. El ejer­ci­cio es­ti­mu­la la li­be­ra­ción de en­dor­fi­nas, regula la no­ra­dre­na­li­na y la se­ro­to­ni­na, y fomenta la neu­ro­plas­ti­ci­dad ce­re­bral.</p></li>
+<li><p><strong>Pauta semanal re­co­men­da­da:</strong></p>
+<ul>
+<li><p><strong>Fre­cuen­cia e in­ten­si­dad:</strong> Realiza entre <strong>13 y 36 se­sio­nes</strong> dis­tri­bui­das en pro­gra­mas de <strong>3 a 4 días por semana</strong>, con una du­ra­ción de <strong>30 a 45 minutos por sesión</strong> a in­ten­si­dad leve o mo­de­ra­da.</p></li>
+<li><p><strong>Mo­da­li­dad óptima:</strong> La evi­den­cia Co­chra­ne señala que los <strong>pro­gra­mas de ejer­ci­cio mixto</strong> (que com­bi­nan en­tre­na­mien­to de fuerza/re­sis­ten­cia mus­cu­lar con ac­ti­vi­dad ae­ró­bi­ca como caminar a paso ligero, nadar o andar en bi­ci­cle­ta) mues­tran mayor efec­ti­vi­dad que el ejer­ci­cio ae­ró­bi­co aislado.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-5.-protocolo-de-higiene-circadiana-del-sueño-y-ventana-de-desconexión-digital"><strong>Paso 5. Pro­to­co­lo de Higiene Cir­ca­dia­na, del Sueño y Ventana de Des­co­ne­xión Digital</strong></h4>
+<ul>
+<li><p><strong>Fun­da­men­to clínico:</strong> El ritmo cir­ca­diano y la se­cre­ción de me­la­to­ni­na y cor­ti­sol están es­tre­cha­men­te vin­cu­la­dos al núcleo su­pra­quias­má­ti­co del hi­po­tá­la­mo. La al­te­ra­ción del sueño en la de­pre­sión leve es tanto un síntoma como un factor de man­te­ni­mien­to del des­gas­te neu­ro­quí­mi­co.</p></li>
+<li><p><strong>Ac­cio­nes con­cre­tas para esta semana:</strong></p>
+<ul>
+<li><p><strong>Ex­po­si­ción solar ma­tu­ti­na:</strong> Exponte a la luz natural durante 15 minutos al le­van­tar­te para anclar los ritmos bio­ló­gi­cos.</p></li>
+<li><p><strong>Digital Sunset:</strong> Apaga pan­ta­llas móviles, ta­ble­tas y or­de­na­do­res 60 minutos antes de acos­tar­te para per­mi­tir la pro­duc­ción natural de me­la­to­ni­na.</p></li>
+<li><p><strong>Re­gu­la­ri­dad de ho­ra­rios:</strong> Mantén una hora fija para le­van­tar­te por la mañana (incluso los fines de semana), evi­tan­do pro­lon­gar la es­tan­cia en la cama en estado de ru­mia­ción.</p></li>
+</ul></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Aprende a re­co­no­cer el momento ade­cua­do en el que contar con un apoyo pro­fe­sio­nal externo.</p><p>Aunque la de­pre­sión leve se aborda ha­bi­tual­men­te me­dian­te in­ter­ven­cio­nes psi­co­ló­gi­cas de baja in­ten­si­dad y cambios en el estilo de vida, es in­dis­pen­sa­ble conocer cuáles son las señales de cambio que acon­se­jan con­sul­tar con un pro­fe­sio­nal de la salud mental (psi­có­lo­go/a clínico/a o psi­quia­tra) o con tu médico de aten­ción pri­ma­ria:</p>
+<ol>
+<li><p><strong>Su­pera­ción del punto de corte clínico es­tán­dar (PHQ-9 ≥ 10):</strong> Si en un au­to­che­queo pos­te­rior ob­tie­nes <strong>10 puntos o más</strong>, se alcanza el umbral de acción clínica va­li­da­do. Este re­sul­ta­do indica la con­ve­nien­cia de rea­li­zar una eva­lua­ción psi­co­pa­to­ló­gi­ca es­truc­tu­ra­da.</p></li>
+<li><p><strong>Cual­quier pun­tua­ción po­si­ti­va en el Ítem 9 (Pen­sa­mien­tos de Muerte o Au­to­le­sión):</strong> Res­pon­der <strong>1, 2 o 3 en el ítem 9</strong> (<em>“Pen­sa­mien­tos sobre estar muerto/a o hacerse daño”</em>) es una <strong>señal de alerta prio­ri­ta­ria e in­me­dia­ta</strong>. Re­quie­re va­lo­ra­ción clínica por parte de un pro­fe­sio­nal sa­ni­ta­rio para evaluar la se­gu­ri­dad, in­de­pen­dien­te­men­te de que la pun­tua­ción total sea baja.</p></li>
+<li><p><strong>Cri­te­rio de per­sis­ten­cia tem­po­ral (más de 6 a 8 semanas):</strong> Si los sín­to­mas de apatía, can­san­cio e in­som­nio se man­tie­nen de forma con­ti­nua durante más de dos meses sin mejoría a pesar de haber apli­ca­do la <em>Ac­ti­va­ción Con­duc­tual</em> y el ejer­ci­cio.</p></li>
+<li><p><strong>In­ter­fe­ren­cia e in­ca­pa­ci­dad fun­cio­nal en aumento:</strong> Si notas que la falta de con­cen­tra­ción, la fatiga o el des­áni­mo di­fi­cul­tan se­ria­men­te tu ren­di­mien­to en el trabajo, la aten­ción a tu hogar o generan con­flic­tos severos en la con­vi­ven­cia fa­mi­liar (eva­lua­do en la pre­gun­ta de impacto del PHQ-9).</p></li>
+<li><p><strong>Co­mor­bi­li­dad con an­sie­dad elevada (GAD-7 ≥ 10):</strong> Apa­ri­ción con­jun­ta de picos de an­gus­tia, preo­cu­pa­ción in­con­tro­la­ble o sín­to­mas de pánico.</p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1574783797574-e7fc2348caf8?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Por muy larga que sea la tormenta, el sol siempre vuelve a brillar entre las nubes.<small>Khalil Gibran (1883-1931)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Lee un caso cercano de con­sul­ta para ver cómo otras per­so­nas tran­si­tan por esta misma si­tua­ción.</p><blockquote class="caso">
+<p><strong>El caso de Andrés (45 años, ad­mi­nis­tra­ti­vo):</strong> Andrés realiza la prueba en la pla­ta­for­ma web tras notar que lleva un mes sin­tién­do­se “apático, cansado y sin ga­so­li­na”. En el cues­tio­na­rio PHQ-9 obtiene una pun­tua­ción total de <strong>7 puntos</strong> (ha marcado 2 en <em>“Poco interés o placer en hacer las cosas”</em>, 2 en <em>“Sen­tir­se cansado o con poca energía”</em>, 1 en <em>“Di­fi­cul­tad para dormir”</em>, 1 en <em>“Sen­tir­se des­ani­ma­do/a”</em> y 1 en <em>“Di­fi­cul­tad para con­cen­trar­se”</em>, siendo 0 el resto de ítems in­clu­yen­do el ítem 9).</p>
+<p>En la ex­plo­ra­ción verbal de con­sul­ta, Andrés explica que tras una re­es­truc­tu­ra­ción de de­par­ta­men­tos en su empresa asumió nuevas tareas que le re­sul­tan mo­nó­to­nas y es­tre­san­tes. Pro­gre­si­va­men­te dejó de ir al gim­na­sio por las tardes, comenzó a re­cha­zar las in­vi­ta­cio­nes de fin de semana de sus amigos para que­dar­se en el sofá viendo series y notó que tardaba casi una hora en dor­mir­se dando vueltas a los pen­dien­tes del día si­guien­te.</p>
+<p>El caso de Andrés ilustra un cuadro clásico de <strong>de­pre­sión leve por pérdida de re­for­za­do­res am­bien­ta­les y so­bre­car­ga</strong>. Si­guien­do el modelo es­ca­lo­na­do, se le pautó un pro­gra­ma de <em>Ac­ti­va­ción Con­duc­tual de baja in­ten­si­dad</em> (con micro-metas diarias de 15 minutos para ordenar sus car­pe­tas de trabajo y retomar el con­tac­to con un amigo) junto con un pro­gra­ma de ejer­ci­cio físico mo­de­ra­do 3 días por semana. A las 4 semanas de se­gui­mien­to, Andrés re­cu­pe­ró su nivel ha­bi­tual de vi­ta­li­dad y con­cen­tra­ción, re­du­cien­do su pun­tua­ción en el PHQ-9 a 2 puntos y evi­tan­do la pro­gre­sión hacia un epi­so­dio de­pre­si­vo mayor.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Despeja dudas ha­bi­tua­les y separa los mitos de la reali­dad en torno al bien­es­tar emo­cio­nal.</p><ul>
+<li><p><strong>Mito 1: “Tengo de­pre­sión leve (5–9 puntos), así que ne­ce­si­to que el médico me recete an­ti­de­pre­si­vos in­me­dia­ta­men­te.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Las guías clí­ni­cas ofi­cia­les (NICE, Guía­Sa­lud, Euskadi.eus) <strong>des­acon­se­jan el uso ru­ti­na­rio de fár­ma­cos an­ti­de­pre­si­vos para la de­pre­sión leve o sin­to­ma­to­lo­gía sub-clínica</strong>. Las in­ter­ven­cio­nes de primera elec­ción son las te­ra­pias psi­co­ló­gi­cas de baja in­ten­si­dad (Ac­ti­va­ción Con­duc­tual, So­lu­ción de Pro­ble­mas) y el ejer­ci­cio físico es­truc­tu­ra­do.</li>
+</ul></li>
+<li><p><strong>Mito 2: “Es solo falta de vo­lun­tad; si me es­fuer­zo más y le echo ‘fuerza de vo­lun­tad’, se me pasará.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> In­ten­tar superar la de­pre­sión leve úni­ca­men­te con “fuerza de vo­lun­tad” suele au­men­tar la frus­tra­ción, la culpa y el ago­ta­mien­to. La Ac­ti­va­ción Con­duc­tual de­mues­tra que no se trata de “for­zar­se”, sino de aplicar un método es­truc­tu­ra­do de micro-metas paso a paso para mo­di­fi­car la química ce­re­bral.</li>
+</ul></li>
+<li><p><strong>Mito 3: “Como sigo yendo a tra­ba­jar y no lloro en público, mi ma­les­tar no importa y puedo ig­no­rar­lo.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La de­pre­sión leve es la <strong>ventana de opor­tu­ni­dad pre­ven­ti­va por ex­ce­len­cia</strong>. Ignorar la pérdida pro­gre­si­va de placer y el can­san­cio con­ti­nuo suele con­du­cir al ago­ta­mien­to del sistema ner­vio­so, ha­cien­do que la pun­tua­ción escale hacia niveles mo­de­ra­dos o graves (≥10) con el paso de los meses.</li>
+</ul></li>
+<li><p><strong>Mito 4: “Si una persona saca una pun­tua­ción baja en el PHQ-9, no hace falta mirar la pre­gun­ta de au­to­le­sión o sui­ci­dio.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El manual de co­rrec­ción del PHQ-9 en­fa­ti­za que <strong>el ítem 9 debe re­vi­sar­se siempre de forma in­de­pen­dien­te</strong>. Una pun­tua­ción total baja (p. ej., 5 o 6 puntos) puede incluir una res­pues­ta po­si­ti­va en la pre­gun­ta de pen­sa­res au­to­le­si­vos, lo cual re­quie­re eva­lua­ción clínica in­me­dia­ta.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Una pun­tua­ción leve indica que tus re­cur­sos ac­tua­les están des­bor­da­dos tem­po­ral­men­te por el estrés.</li><li>La de­pre­sión leve no re­quie­re fár­ma­cos, sino pre­ven­ción y au­to­cui­da­do guiado.</li><li>La ac­ti­va­ción con­duc­tual ayuda a re­cu­pe­rar la energía me­dian­te pe­que­ñas ac­ti­vi­da­des pla­cen­te­ras.</li><li>Cuidar el sueño y el mo­vi­mien­to físico es clave para mejorar tu bien­es­tar diario.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Kroenke, K., Spitzer, R. L. y Wi­lliams, J. B. W. (2001). The PHQ-9: Va­li­dity of a brief de­pres­sion se­ve­rity measure. Journal of General In­ter­nal Me­di­ci­ne, 16(9), 606-613.</li><li>Guía­Sa­lud. (s. f.). Guía de prác­ti­ca clínica sobre el manejo de la de­pre­sión en el adulto. Mi­nis­te­rio de Sanidad, Ser­vi­cios So­cia­les e Igual­dad.</li><li>Or­ga­ni­za­ción Mundial de la Salud. (s. f.). Tras­torno de­pre­si­vo (de­pre­sión). Centro de prensa de la OMS.</li><li>De­par­ta­men­to de Salud del Go­bierno Vasco. (s. f.). Tra­ta­mien­to de la de­pre­sión en aten­ción pri­ma­ria: cuándo y con qué. Euskadi.eus.</li><li>Martell, C. R. (s. f.). Ac­ti­va­ción con­duc­tual para la de­pre­sión. Centro de Terapia Cog­ni­ti­va Beck Perú.</li><li>Dialnet. (s. f.). Terapia cog­ni­ti­vo con­duc­tual para los tras­tor­nos de­pre­si­vos: una re­vi­sión sis­te­má­ti­ca.</li><li>Co­chra­ne Ibe­ro­amé­ri­ca. (s. f.). El ejer­ci­cio para tratar la de­pre­sión muestra re­sul­ta­dos si­mi­la­res a la psi­co­te­ra­pia y los an­ti­de­pre­si­vos. Bi­blio­te­ca Co­chra­ne.</li><li>1aria. (s. f.). Neu­ro­bio­lo­gía de la de­pre­sión. Portal de Aten­ción Pri­ma­ria.</li><li>Mayo Clinic. (s. f.). De­pre­sión o tras­torno de­pre­si­vo mayor: sín­to­mas y causas.</li><li>Help­Gui­de.org. (s. f.). Me siento de­pri­mi­do: 9 maneras de lidiar con la de­pre­sión.</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía cálida y práctica para comprender los síntomas leves de tristeza, recuperar tu energía vital y cuidar de ti sin exigencias.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>

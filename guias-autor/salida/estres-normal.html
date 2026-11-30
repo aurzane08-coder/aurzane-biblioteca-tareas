@@ -1,0 +1,287 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tu estrés está bajo control</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#1A2914;      /* texto y fondos oscuros */
+  --violeta:#4F8A3C;    /* color de MIND */
+  --lavanda:#EAF2E3;    /* recuadros */
+  --pizarra:#4C5F45;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · estres · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1771149977244-b320768b9371?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Tu estrés está bajo control</h1><p class="sub">Tu nivel de estrés es saludable. Aprende a mantenerlo así y a detectar las primeras señales de sobrecarga.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Tu estrés está bajo control. AURZANE. https://mind.aurzane.com/guias/estres-normal/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Has com­ple­ta­do la eva­lua­ción y tus re­sul­ta­dos mues­tran que te en­cuen­tras en un rango de estrés com­ple­ta­men­te normal y sa­lu­da­ble. Este equi­li­brio de­mues­tra que tus re­cur­sos ac­tua­les fun­cio­nan de ma­ra­vi­lla frente a las exi­gen­cias co­ti­dia­nas.</p><p>Estar en este nivel no sig­ni­fi­ca que tu vida esté libre de im­pre­vis­tos o prisas, sino que posees una ex­ce­len­te ca­pa­ci­dad de au­to­rre­gu­la­ción. Tu cuerpo y tu mente saben ac­ti­var­se cuando es ne­ce­sa­rio y re­gre­sar a la calma con fa­ci­li­dad.</p><p>Esta guía te acom­pa­ña­rá a en­ten­der mejor este estado de bien­es­tar y te ofre­ce­rá he­rra­mien­tas prác­ti­cas para cui­dar­lo. Man­te­ner tu tran­qui­li­dad actual es la mejor in­ver­sión para tu salud física y mental a largo plazo.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Com­pren­de qué dice exac­ta­men­te tu pun­tua­ción actual sobre tu ca­pa­ci­dad de adap­ta­ción y tu equi­li­brio emo­cio­nal diario.</p><p>Obtener una pun­tua­ción entre <strong>0 y 14 puntos</strong> en la subes­ca­la de Estrés de la Escala de De­pre­sión, An­sie­dad y Estrés (<em>De­pres­sion Anxiety Stress Scales</em> - DASS-21) ubica tu re­sul­ta­do dentro de la ca­te­go­ría de <strong>estrés dentro del rango normal o fi­sio­ló­gi­co/adap­ta­ti­vo</strong>.</p>
+<p>El DASS-21 es una escala cuan­ti­ta­ti­va au­to­ad­mi­nis­tra­da de amplia va­li­da­ción clínica e in­ter­na­cio­nal que evalúa los tres estados emo­cio­na­les ne­ga­ti­vos de la di­men­sión in­ter­na­li­zan­te. Es­pe­cí­fi­ca­men­te, la <strong>subes­ca­la de Estrés</strong> mide la pre­sen­cia de ac­ti­va­ción e hi­per­aler­ta no es­pe­cí­fi­ca con­ti­nua, ca­rac­te­ri­za­da por la di­fi­cul­tad para re­la­jar­se, la ex­ci­ta­ción ner­vio­sa, la fa­ci­li­dad para agi­tar­se o mo­les­tar­le las in­te­rrup­cio­nes, la im­pa­cien­cia y la ten­den­cia a reac­cio­nar de forma exa­ge­ra­da ante los im­pre­vis­tos. En la versión abre­via­da DASS-21, la suma directa de los 7 ítems de estrés (pun­tua­dos de 0 a 3 según la última semana) se mul­ti­pli­ca por 2 para equi­pa­rar­la a la versión ori­gi­nal de 42 ítems, ofre­cien­do un rango de 0 a 42 puntos.</p>
+<p>En con­sul­ta te ex­pli­ca­ría este re­sul­ta­do en tres claves fun­da­men­ta­les:</p>
+<ol>
+<li><p><strong>Estado de eustrés o estrés adap­ta­ti­vo:</strong> Una pun­tua­ción de 0 a 14 con­fir­ma que tus niveles ac­tua­les de ac­ti­va­ción so­má­ti­ca y tensión mental se en­cuen­tran equi­li­bra­dos. El or­ga­nis­mo humano ne­ce­si­ta cierto nivel de ac­ti­va­ción (eustrés) para res­pon­der con efi­ca­cia a las de­man­das la­bo­ra­les, fa­mi­lia­res y aca­dé­mi­cas co­ti­dia­nas.</p></li>
+<li><p><strong>Ca­pa­ci­dad de au­to­rre­gu­la­ción y retorno a la calma:</strong> Estar en el rango normal no implica la au­sen­cia ab­so­lu­ta de mo­men­tos de prisa o tensión. Sig­ni­fi­ca que cuando surge un es­tre­sor (un plazo de entrega, un im­pre­vis­to do­més­ti­co), tu sistema ner­vio­so sim­pá­ti­co se activa ade­cua­da­men­te y, una vez re­suel­ta la demanda, re­cu­pe­ras de forma es­pon­tá­nea el tono vagal y la calma cor­po­ral.</p></li>
+<li><p><strong>In­di­ca­dor de salud y pre­ven­ción:</strong> Este re­sul­ta­do es una fo­to­gra­fía del estado de so­bre­car­ga de los últimos 7 días. Muestra que tus re­cur­sos ac­tua­les de afron­ta­mien­to y tu re­si­lien­cia ante los es­tre­so­res am­bien­ta­les son ade­cua­dos.</p></li>
+</ol></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Iden­ti­fi­ca cómo se refleja esta tran­qui­li­dad en tu cuerpo, en tu des­can­so y en tus re­la­cio­nes per­so­na­les co­ti­dia­nas.</p><p>La vi­ven­cia co­ti­dia­na de una persona con entre 0 y 14 puntos en la subes­ca­la de Estrés del DASS-21 se ca­rac­te­ri­za por una <strong>sen­sa­ción general de fluidez, to­le­ran­cia a la frus­tra­ción y fle­xi­bi­li­dad vital</strong>.</p>
+<p>A nivel prác­ti­co y clínico, se ob­ser­van las si­guien­tes vi­ven­cias en su rutina ha­bi­tual:</p>
+<ul>
+<li><p><strong>A nivel cog­ni­ti­vo y emo­cio­nal (control y pa­cien­cia):</strong></p>
+<ul>
+<li><p><strong>To­le­ran­cia ade­cua­da a las in­te­rrup­cio­nes:</strong> Si surge un cambio de planes o una in­te­rrup­ción im­pre­vis­ta, la persona puede adap­tar­se sin ex­pe­ri­men­tar arran­ques de ira, agi­ta­ción brusca o sen­sa­ción de “estar al límite”.</p></li>
+<li><p><strong>Pa­cien­cia y mo­du­la­ción de la ur­gen­cia:</strong> Ca­pa­ci­dad para esperar su turno, tolerar re­tra­sos y man­te­ner la calma sin sentir la ne­ce­si­dad im­pe­rio­sa de correr o ace­le­rar todas las tareas.</p></li>
+<li><p><strong>Ca­pa­ci­dad para “apagar” la mente:</strong> Al fi­na­li­zar la jornada laboral o de com­pro­mi­sos, puede des­co­nec­tar los pen­sa­mien­tos re­la­cio­na­dos con el trabajo o los pen­dien­tes.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co y fi­sio­ló­gi­co (cuerpo y des­can­sos):</strong></p>
+<ul>
+<li><p><strong>Au­sen­cia de tensión mus­cu­lar crónica:</strong> El cuerpo no acumula rigidez do­lo­ro­sa con­ti­nua en la zona cer­vi­cal, tra­pe­cios o ar­ti­cu­la­ción tem­po­ro­man­di­bu­lar (bru­xis­mo).</p></li>
+<li><p><strong>Res­pi­ra­ción y ritmo car­dia­co es­ta­bles:</strong> Res­pi­ra­ción fluida y au­sen­cia de sen­sa­ción de ahogo, ta­qui­car­dia o nudo es­to­ma­cal pro­vo­ca­do por la prisa.</p></li>
+<li><p><strong>Sueño re­pa­ra­dor:</strong> Fa­ci­li­dad para con­ci­liar el sueño en menos de 20-30 minutos y ca­pa­ci­dad para des­per­tar­se con sen­sa­ción de des­can­so físico.</p></li>
+</ul></li>
+<li><p><strong>A nivel con­duc­tual y re­la­cio­nal:</strong></p>
+<ul>
+<li><p><strong>Com­por­ta­mien­to no apre­su­ra­do:</strong> Ca­pa­ci­dad para comer des­pa­cio, caminar sin prisas in­ne­ce­sa­rias y dis­fru­tar de los mo­men­tos de pausa o con­ver­sa­ción sin mirar el reloj com­pul­si­va­men­te.</p></li>
+<li><p><strong>Re­la­cio­nes in­ter­per­so­na­les serenas:</strong> Au­sen­cia de brus­que­dad, irri­ta­bi­li­dad o res­pues­tas cor­tan­tes hacia com­pa­ñe­ros de trabajo, pareja o hijos.</p></li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1522075782449-e45a34f1ddfb?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Afortunado es el hombre que tiene tiempo para esperar.<small>Pedro Cal­de­rón de la Barca (1600-1681)</small></p><div></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Des­cu­bre sen­ci­llos ejer­ci­cios y hábitos prác­ti­cos que puedes aplicar esta misma semana para pro­te­ger tu bien­es­tar.</p><p>Aunque tu nivel de estrés esté dentro del rango normal, la salud emo­cio­nal re­quie­re un cuidado proac­ti­vo para pre­ve­nir la acu­mu­la­ción si­len­cio­sa de so­bre­car­ga. El ob­je­ti­vo de esta semana es <strong>afian­zar tus hábitos de au­to­rre­gu­la­ción y for­ta­le­cer la reserva de re­si­lien­cia</strong>.</p>
+<p>A con­ti­nua­ción se de­ta­llan 5 pautas clí­ni­cas es­truc­tu­ra­das paso a paso para poner en marcha:</p>
+<h4 id="paso-1.-practica-la-pausa-de-anclaje-sensorial-con-la-técnica-5-4-3-2-1"><strong>Paso 1. Prac­ti­ca la “Pausa de Anclaje Sen­so­rial” con la Técnica 5-4-3-2-1</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> En días de mucha ac­ti­vi­dad, la mente tiende a ace­le­rar­se. Rea­li­zar breves pausas de anclaje sen­so­rial evita que la ac­ti­va­ción fi­sio­ló­gi­ca dis­cre­ta se acumule a lo largo del día.</p></li>
+<li><p><strong>Guía de eje­cu­ción paso a paso:</strong></p>
+<ul>
+<li><p>Detén tu ac­ti­vi­dad durante 2 minutos a mitad de la mañana y a mitad de la tarde.</p></li>
+<li><p>Nombra en voz alta o men­tal­men­te:</p>
+<ul>
+<li><p><strong>5 cosas</strong> que veas a tu al­re­de­dor (fíjate en colores, tex­tu­ras o formas).</p></li>
+<li><p><strong>4 cosas</strong> que puedas sentir fí­si­ca­men­te (el con­tac­to de los pies en el suelo, la textura de tu ropa, la tem­pe­ra­tu­ra de tus manos).</p></li>
+<li><p><strong>3 sonidos</strong> am­bien­ta­les (el zumbido del aire, el tráfico lejano, tu propia res­pi­ra­ción).</p></li>
+<li><p><strong>2 olores</strong> pre­sen­tes.</p></li>
+<li><p><strong>1 sabor</strong> en tu boca.</p></li>
+</ul></li>
+<li><p><em>Efecto es­pe­ra­do:</em> Re­duc­ción in­me­dia­ta del tono sim­pá­ti­co y sen­sa­ción de pre­sen­cia serena.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-2.-entrena-la-respiración-diafragmática-acompasada-ritmo-4-2-6"><strong>Paso 2. Entrena la Res­pi­ra­ción Dia­frag­má­ti­ca Acom­pa­sa­da (Ritmo 4-2-6)</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Alargar la fase de exha­la­ción es­ti­mu­la di­rec­ta­men­te el nervio vago, re­du­cien­do la fre­cuen­cia car­dia­ca y en­vian­do al cerebro la señal bio­ló­gi­ca de que el entorno es seguro.</p></li>
+<li><p><strong>Guía de prác­ti­ca diaria (5 a 10 minutos):</strong></p>
+<ol>
+<li><p>Adopta una postura cómoda sentado/a con la espalda recta y coloca una mano sobre el abdomen.</p></li>
+<li><p><strong>Inhala por la nariz en 4 se­gun­dos</strong>, ha­cien­do que se eleve la mano del abdomen.</p></li>
+<li><p><strong>Mantén el aire sua­ve­men­te durante 2 se­gun­dos</strong>.</p></li>
+<li><p><strong>Exhala len­ta­men­te por la boca en 6 se­gun­dos</strong>, sin­tien­do cómo el abdomen se des­in­fla.</p></li>
+<li><p>Repite de 8 a 10 ciclos com­ple­tos antes de empezar a tra­ba­jar o antes de dormir.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-3.-aplica-la-higiene-de-micro-pausas-y-la-regla-del-bloqueo-de-agenda"><strong>Paso 3. Aplica la “Higiene de Micro-pausas” y la Regla del Bloqueo de Agenda</strong></h4>
+<ul>
+<li><p><strong>¿Por me sirve?</strong> Tra­ba­jar durante horas sin des­can­sos degrada la aten­ción y eleva la se­cre­ción de cor­ti­sol de forma acu­mu­la­ti­va.</p></li>
+<li><p><strong>Acción con­cre­ta esta semana:</strong></p>
+<ul>
+<li><p>Im­ple­men­ta la <strong>Técnica Po­mo­do­ro mo­di­fi­ca­da</strong>: por cada 50-60 minutos de trabajo en­fo­ca­do, realiza una micro-pausa obli­ga­to­ria de 5 minutos en la que te le­van­tes de la silla, camines, bebas agua y estires los hombros.</p></li>
+<li><p>Protege al menos 30 minutos al día para una ac­ti­vi­dad no pro­duc­ti­va y pla­cen­te­ra (leer, es­cu­char un podcast, pasear sin rumbo).</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-4.-cuidado-de-ritmos-circadianos-y-desconexión-digital-nocturna"><strong>Paso 4. Cuidado de Ritmos Cir­ca­dia­nos y Des­co­ne­xión Digital Noc­tur­na</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> La luz azul de las pan­ta­llas a última hora inhibe la me­la­to­ni­na y man­tie­ne la corteza pre­fron­tal en estado de alerta pro­ce­san­do in­for­ma­ción.</p></li>
+<li><p><strong>Acción con­cre­ta:</strong> Apaga móviles, ta­ble­tas u or­de­na­do­res 45-60 minutos antes de irte a la cama. Sus­ti­tu­ye la pan­ta­lla por un libro impreso, música suave o es­ti­ra­mien­tos ligeros para fa­ci­li­tar la tran­si­ción hacia el sueño pro­fun­do.</p></li>
+</ul>
+<h4 id="paso-5.-monitorización-periódica-de-autochequeo"><strong>Paso 5. Mo­ni­to­ri­za­ción pe­rió­di­ca de au­to­che­queo</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Evaluar pe­rió­di­ca­men­te tus niveles de so­bre­car­ga te permite de­tec­tar si un cambio laboral, per­so­nal o fa­mi­liar empieza a elevar tu nivel de estrés antes de que se vuelva in­ca­pa­ci­tan­te.</p></li>
+<li><p><strong>Acción:</strong> Pásate de nuevo la subes­ca­la de Estrés del DASS-21 dentro de 1 a 3 meses para con­fir­mar que tus pun­tua­cio­nes se man­tie­nen en el rango normal (0–14).</p></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Aprende a re­co­no­cer las señales de alerta por si en el futuro tus niveles de exi­gen­cia superan lo sa­lu­da­ble.</p><p>Un re­sul­ta­do entre 0 y 14 refleja un ade­cua­do equi­li­brio actual. Sin embargo, es fun­da­men­tal conocer los puntos de corte de la escala y las señales que indican la ne­ce­si­dad de con­sul­tar con un pro­fe­sio­nal sa­ni­ta­rio:</p>
+<ol>
+<li><p><strong>In­cre­men­to de pun­tua­ción a niveles mo­de­ra­dos o altos:</strong></p>
+<ul>
+<li><p><strong>15 a 18 puntos en DASS-21 Estrés:</strong> Estrés leve. Re­quie­re ajustar la agenda y re­for­zar el au­to­cui­da­do.</p></li>
+<li><p><strong>19 a 25 puntos en DASS-21 Estrés:</strong> <strong>Estrés mo­de­ra­do</strong>. Indica so­bre­car­ga clínica que acon­se­ja orien­ta­ción o in­ter­ven­ción psi­co­ló­gi­ca.</p></li>
+<li><p><strong>26 a 33 puntos (Estrés alto) o 34 a 42 puntos (Estrés muy alto):</strong> Re­fle­jan estados de ago­ta­mien­to o <em>burnout</em> severos que exigen abor­da­je te­ra­péu­ti­co pro­fe­sio­nal prio­ri­ta­rio.</p></li>
+</ul></li>
+<li><p><strong>Sin­to­ma­to­lo­gía so­má­ti­ca per­sis­ten­te:</strong> Apa­ri­ción de dolores de cabeza ten­sio­na­les diarios, bru­xis­mo severo, pro­ble­mas gas­tro­in­tes­ti­na­les o in­som­nio con­ti­nuo de con­ci­lia­ción.</p></li>
+<li><p><strong>Irri­ta­bi­li­dad o des­con­trol emo­cio­nal cons­tan­te:</strong> Sentir que salta con brus­que­dad ante cual­quier co­men­ta­rio o que ha perdido la ca­pa­ci­dad de dis­fru­tar del tiempo libre.</p></li>
+<li><p><strong>Co­mor­bi­li­dad con sin­to­ma­to­lo­gía ansiosa (GAD-7 ≥ 10) o de­pre­si­va (PHQ-9 ≥ 10):</strong> Pre­sen­cia con­jun­ta de preo­cu­pa­ción in­con­tro­la­ble, ataques de pánico o apatía pro­fun­da.</p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1787724779287-34bbd61c2280?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">La paciencia es la más heroica de las virtudes, precisamente porque carece de toda apariencia de heroísmo.<small>Giacomo Leo­par­di (1798-1837)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Conoce un ejemplo real de con­sul­ta para ver cómo otras per­so­nas man­tie­nen este equi­li­brio en sus rutinas.</p><blockquote class="caso">
+<p><strong>El caso de Sergio (34 años, ar­qui­tec­to):</strong> Sergio realiza el test en la pla­ta­for­ma mo­ti­va­do por la cu­rio­si­dad al ver a sus com­pa­ñe­ros de estudio que­jar­se de so­bre­car­ga. En la subes­ca­la de Estrés del DASS-21 obtiene una pun­tua­ción de <strong>8 puntos</strong> (ha marcado 1 en <em>“Me costó mucho re­la­jar­me”</em> y 1 en <em>“Sentí que estaba gas­tan­do una gran can­ti­dad de energía ner­vio­sa”</em>, siendo 0 el resto de ítems).</p>
+<p>En la con­ver­sa­ción de ex­plo­ra­ción, Sergio relata que la semana pasada tuvo que coor­di­nar la entrega de un plano im­por­tan­te. Durante los dos días previos al plazo sintió cierta tensión en los hombros y aceleró su ritmo de trabajo. Sin embargo, en cuanto entregó los do­cu­men­tos, salió a cenar con su pareja, durmió 8 horas se­gui­das el fin de semana y volvió el lunes a su oficina con ganas y tran­qui­li­dad.</p>
+<p>El caso de Sergio ilustra una <strong>pun­tua­ción de 8 en DASS-21 Estrés co­rres­pon­dien­te a una ac­ti­va­ción fi­sio­ló­gi­ca adap­ta­ti­va y bien re­suel­ta</strong>, sin re­per­cu­sión ne­ga­ti­va en su salud ni en su fun­cio­na­mien­to co­ti­diano.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Despeja dudas ha­bi­tua­les y des­cu­bre la di­fe­ren­cia entre un ritmo de vida activo y la so­bre­car­ga per­ju­di­cial.</p><ul>
+<li><p><strong>Mito 1: “Una persona ver­da­de­ra­men­te sana o fuerte nunca debe sentir estrés ni tensión.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El “estrés cero” no existe ni es de­sea­ble. La res­pues­ta de estrés es un me­ca­nis­mo evo­lu­ti­vo in­dis­pen­sa­ble para mo­vi­li­zar energía ante los retos. Lo sa­lu­da­ble no es no sentir estrés, sino que la ac­ti­va­ción sea pro­por­cio­nal al evento y des­apa­rez­ca al fi­na­li­zar este.</li>
+</ul></li>
+<li><p><strong>Mito 2: “Como mi nivel de estrés es bajo hoy, puedo car­gar­me de todos los com­pro­mi­sos que me pidan sin límite.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El DASS-21 evalúa la <strong>última semana</strong>. Asumir so­bre­car­gas de forma con­ti­nua­da sin pro­te­ger los tiempos de des­can­so acabará des­gas­tan­do tu sistema ner­vio­so, pu­dien­do elevar la pun­tua­ción hacia rangos mo­de­ra­dos o altos en pocos meses.</li>
+</ul></li>
+<li><p><strong>Mito 3: “Las téc­ni­cas de res­pi­ra­ción o re­la­ja­ción solo se hacen cuando estás te­nien­do un ataque de pánico o un colapso.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La des­ac­ti­va­ción fi­sio­ló­gi­ca es más eficaz cuando se entrena en mo­men­tos de calma. Prac­ti­car la res­pi­ra­ción dia­frag­má­ti­ca con niveles nor­ma­les de estrés enseña a tu cuerpo el camino de regreso a la re­la­ja­ción para cuando surjan mo­men­tos de alta exi­gen­cia.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Un nivel de estrés entre 0 y 14 puntos indica que tus niveles de ac­ti­va­ción y tensión mental están equi­li­bra­dos.</li><li>Tu or­ga­nis­mo ne­ce­si­ta cierta dosis de eustrés para res­pon­der con efi­ca­cia a las de­man­das co­ti­dia­nas.</li><li>La ver­da­de­ra re­si­lien­cia se nota cuando, tras un im­pre­vis­to, tu sistema ner­vio­so re­cu­pe­ra la calma de forma es­pon­tá­nea.</li><li>Dis­fru­tar de una res­pi­ra­ción estable y de un sueño re­pa­ra­dor son claras señales de una salud mental ade­cua­da.</li><li>Cuidar tus hábitos diarios y prac­ti­car pe­que­ñas pausas te ayudará a pre­ser­var esta valiosa sen­sa­ción de fluidez vital.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Lo­vi­bond, S. H. y Lo­vi­bond, P. F. (1995). Manual for the De­pres­sion Anxiety Stress Scales (2.ª ed.). Psy­cho­logy Foun­da­tion of Aus­tra­lia.</li><li>Barlow, D. H. et al. (s. f.). El Pro­to­co­lo Uni­fi­ca­do para el Tra­ta­mien­to Trans­diag­nós­ti­co de los Tras­tor­nos Emo­cio­na­les. Fa­cul­tad de Psi­co­lo­gía, Uni­ver­si­dad de Buenos Aires.</li><li>Fer­nán­dez Seco, B. (s. f.). Guía prác­ti­ca de la terapia cog­ni­ti­vo con­duc­tual: lo que ne­ce­si­tas saber.</li><li>Es­mi­psi­có­lo­ga. (s. f.). Dossier de re­es­truc­tu­ra­ción cog­ni­ti­va.</li><li>Psi­co­on­có­lo­gos. (s. f.). Téc­ni­cas de des­ac­ti­va­ción.</li><li>Uni­ver­sity of Exeter, CEDAR. (s. f.). Ges­tio­nar sus preo­cu­pa­cio­nes. Centre for Cli­ni­cal Neu­ropsy­cho­logy Re­search.</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Aprende a valorar tu equilibrio actual, protege tu tranquilidad con sencillos hábitos diarios y mantén el estrés bajo control de forma natural.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>

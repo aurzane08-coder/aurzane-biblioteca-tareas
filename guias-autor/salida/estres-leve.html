@@ -1,0 +1,287 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Antes de que la presión se acumule</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#1A2914;      /* texto y fondos oscuros */
+  --violeta:#4F8A3C;    /* color de MIND */
+  --lavanda:#EAF2E3;    /* recuadros */
+  --pizarra:#4C5F45;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · estres · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1758598305369-4cab4c1bc364?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Antes de que la presión se acumule</h1><p class="sub">Qué significa un estrés leve y qué ajustes sencillos te ayudan a recuperar el equilibrio esta misma semana.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Antes de que la presión se acumule. AURZANE. https://mind.aurzane.com/guias/estres-leve/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Obtener un re­sul­ta­do de estrés leve en el test DASS-21 sig­ni­fi­ca que tus me­ca­nis­mos de afron­ta­mien­to están fun­cio­nan­do en reserva, como un motor que marcha pasado de re­vo­lu­cio­nes. No se trata de un tras­torno severo, sino de una señal de aviso muy clara de que la so­bre­car­ga diaria empieza a pasar factura a tu or­ga­nis­mo.</p><p>Esta franja es el momento pre­ven­ti­vo ideal para actuar. Al hacer pe­que­ños ajustes en tu ritmo diario y en la agenda antes de que la tensión avance hacia niveles mo­de­ra­dos o altos, logras cortar la inercia y de­vuel­ves a tu cuerpo la calma que ne­ce­si­ta para fun­cio­nar bien.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Des­cu­bre qué sig­ni­fi­ca exac­ta­men­te haber ob­te­ni­do una pun­tua­ción de estrés leve y por qué este aviso es tu mejor opor­tu­ni­dad.</p><p>Obtener una pun­tua­ción entre <strong>15 y 18 puntos</strong> en la subes­ca­la de Estrés de la Escala de De­pre­sión, An­sie­dad y Estrés (<em>De­pres­sion Anxiety Stress Scales</em> - DASS-21) sitúa tu re­sul­ta­do en la ca­te­go­ría de <strong>estrés leve o hi­per­reac­ti­vi­dad in­ci­pien­te</strong>.</p>
+<p>El DASS-21 es un ins­tru­men­to psi­co­mé­tri­co de cribado va­li­da­do in­ter­na­cio­nal­men­te. La <strong>subes­ca­la de Estrés</strong> evalúa la pre­sen­cia sos­te­ni­da de una ac­ti­va­ción no es­pe­cí­fi­ca del sistema ner­vio­so ca­rac­te­ri­za­da por la di­fi­cul­tad para re­la­jar­se, la ex­ci­ta­ción ner­vio­sa, la agi­ta­ción o mo­les­tia ante las in­te­rrup­cio­nes, la im­pa­cien­cia y la ten­den­cia a sobre-reac­cio­nar ante los im­pre­vis­tos del entorno. Re­cuer­da que en la versión DASS-21 la suma directa de las 7 pre­gun­tas de esta subes­ca­la (pun­tua­das de 0 a 3 según lo ex­pe­ri­men­ta­do en los últimos 7 días) se mul­ti­pli­ca por 2 para obtener la pun­tua­ción final (rango 0 a 42).</p>
+<p>En con­sul­ta te ex­pli­ca­ría este re­sul­ta­do a partir de tres puntos fun­da­men­ta­les:</p>
+<ol>
+<li><p><strong>Señal de alarma sub-clínica o so­bre­car­ga in­ci­pien­te:</strong> Un re­sul­ta­do entre 15 y 18 puntos no indica la pre­sen­cia de un tras­torno psi­co­ló­gi­co con­so­li­da­do o severo, pero sí con­fir­ma que tus me­ca­nis­mos fi­sio­ló­gi­cos y emo­cio­na­les de afron­ta­mien­to están fun­cio­nan­do “en reserva”. Estás ex­pe­ri­men­tan­do un nivel de so­bre­car­ga por encima de tu ba­se­li­ne ha­bi­tual.</p></li>
+<li><p><strong>Corte de la inercia diaria:</strong> En este rango es común haber marcado <em>“me ocurrió en cierto grado o durante algún tiempo”</em> (1 punto) o <em>“me ocurrió en un grado con­si­de­ra­ble”</em> (2 puntos) en la mayoría de las pre­gun­tas sobre im­pa­cien­cia, rigidez o di­fi­cul­tad para aflojar la tensión mus­cu­lar.</p></li>
+<li><p><strong>Momento pre­ven­ti­vo ideal:</strong> La franja de estrés leve re­pre­sen­ta el <strong>punto de in­fle­xión per­fec­to para in­ter­ve­nir</strong>. Im­ple­men­tar pe­que­ños ajustes en el ritmo diario, la agenda y las téc­ni­cas de des­ac­ti­va­ción en esta fase evita que la so­bre­car­ga con­ti­núe acu­mu­lán­do­se y escale hacia niveles de estrés mo­de­ra­do (19–25 puntos) o alto (26–33 puntos).</p></li>
+</ol></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Re­co­no­ce en qué notas esta tensión difusa en tu día a día, desde la rigidez mus­cu­lar hasta la ne­ce­si­dad cons­tan­te de ir co­rrien­do.</p><p>La vi­ven­cia co­ti­dia­na de una persona con entre 15 y 18 puntos en la subes­ca­la de Estrés del DASS-21 se des­cri­be ha­bi­tual­men­te como vivir con el <strong>“motor pasado de re­vo­lu­cio­nes”</strong> o con una prisa interna difusa pero cons­tan­te.</p>
+<p>A nivel prác­ti­co y clínico, la so­bre­car­ga leve se ma­ni­fies­ta en cuatro di­men­sio­nes prin­ci­pa­les:</p>
+<ul>
+<li><p><strong>A nivel emo­cio­nal e in­ter­per­so­nal (irri­ta­bi­li­dad y reac­ti­vi­dad):</strong></p>
+<ul>
+<li><p><strong>Menor margen de to­le­ran­cia y pa­cien­cia:</strong> Ten­den­cia a mo­les­tar­se o reac­cio­nar con brus­que­dad ante in­te­rrup­cio­nes, re­tra­sos en el tráfico, colas o pe­que­ñas de­man­das co­ti­dia­nas.</p></li>
+<li><p><strong>Sen­sa­ción de prisa o ur­gen­cia interna:</strong> Sentir que siempre “hay que ir rápido” y que el tiempo no alcanza para cumplir con la lista de pen­dien­tes.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co y fi­sio­ló­gi­co (tensión mus­cu­lar y des­can­sos):</strong></p>
+<ul>
+<li><p><strong>Tensión física acu­mu­la­da:</strong> Rigidez cons­tan­te en hombros, zona cer­vi­cal o man­dí­bu­la (apretar los dientes in­vo­lun­ta­ria­men­te durante el día o al dormir).</p></li>
+<li><p><strong>Res­pi­ra­ción su­per­fi­cial y can­san­cio al final del día:</strong> Ligera sen­sa­ción de opre­sión o ten­den­cia a dar sus­pi­ros pro­fun­dos para “re­cu­pe­rar el aire”. Llegar al final de la jornada con una sen­sa­ción de fatiga pesada.</p></li>
+<li><p><strong>Inicio de al­te­ra­cio­nes del sueño:</strong> Tardar más de lo normal en con­ci­liar el sueño (entre 30 y 45 minutos) re­pa­san­do men­tal­men­te los com­pro­mi­sos del día si­guien­te.</p></li>
+</ul></li>
+<li><p><strong>A nivel cog­ni­ti­vo y aten­cio­nal:</strong></p>
+<ul>
+<li><p><strong>Di­fi­cul­tad leve para des­co­nec­tar:</strong> Al llegar a casa o en mo­men­tos de ocio, la mente con­ti­núa girando en torno a las tareas pen­dien­tes o a lo que no dio tiempo a ter­mi­nar.</p></li>
+<li><p><strong>Sen­sa­ción de hi­per­reac­ti­vi­dad:</strong> Sentir que las emo­cio­nes están a “flor de piel” y que los im­pre­vis­tos menores des­co­lo­can el plan del día más de lo ra­zo­na­ble.</p></li>
+</ul></li>
+<li><p><strong>A nivel con­duc­tual:</strong></p>
+<ul>
+<li><strong>Re­duc­ción del tiempo de au­to­cui­da­do:</strong> Ten­den­cia a re­cor­tar o pos­po­ner mo­men­tos de des­can­so, afi­cio­nes o ejer­ci­cio físico con la excusa de “llegar a todo”.</li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1792436287899-90c7d7a29ae0?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Ten paciencia con todas las cosas, pero sobre todo contigo mismo.<small>San Fran­cis­co de Sales (1567-1622)</small></p><div></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Aprende qué pasos sen­ci­llos puedes dar esta semana para re­or­ga­ni­zar tu agenda y relajar tu cuerpo de forma natural.</p><p>En esta fase de estrés leve, las es­tra­te­gias cog­ni­ti­vo-con­duc­tua­les de baja in­ten­si­dad y los ajustes de hábitos son al­ta­men­te efec­ti­vos para res­tau­rar el tono vagal y bajar la ac­ti­va­ción del sistema sim­pá­ti­co.</p>
+<p>A con­ti­nua­ción se de­sa­rro­llan 5 pautas clí­ni­cas es­truc­tu­ra­das paso a paso para eje­cu­tar esta semana:</p>
+<h4 id="paso-1.-reorganización-de-la-agenda-mediante-la-regla-del-20-de-margen"><strong>Paso 1. Re­or­ga­ni­za­ción de la Agenda me­dian­te la “Regla del 20% de Margen”</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> El estrés leve suele estar ali­men­ta­do por una so­bre­pla­ni­fi­ca­ción irreal en la que no se con­tem­plan pausas ni im­pre­vis­tos, man­te­nien­do al cerebro en cons­tan­te estado de carrera contra el reloj.</p></li>
+<li><p><strong>Guía de prác­ti­ca paso a paso:</strong></p>
+<ol>
+<li><p>Revisa tu agenda diaria y calcula el tiempo es­ti­ma­do para cada tarea.</p></li>
+<li><p>Añade un <strong>margen de se­gu­ri­dad del 20%</strong> a cada bloque (p. ej., si cal­cu­las 45 minutos para una tarea, blo­quéa­la durante 55 minutos).</p></li>
+<li><p><strong>Es­ta­ble­ce 2 “micro-pausas in­ne­go­cia­bles”:</strong> Pro­gra­ma 10 minutos a mitad de la mañana y 10 minutos a mitad de la tarde para le­van­tar­te de la silla, caminar y tomar aire sin mirar el móvil.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-2.-entrenamiento-en-desactivación-fisiológica-mediante-respiración-diafragmática-ritmo-4-4-6"><strong>Paso 2. En­tre­na­mien­to en Des­ac­ti­va­ción Fi­sio­ló­gi­ca me­dian­te Res­pi­ra­ción Dia­frag­má­ti­ca (Ritmo 4-4-6)</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> La res­pi­ra­ción es el puente directo para regular el sistema ner­vio­so au­tó­no­mo. La exha­la­ción pro­lon­ga­da es­ti­mu­la el nervio vago y dis­mi­nu­ye la pro­duc­ción de adre­na­li­na.</p></li>
+<li><p><strong>Guía de prác­ti­ca diaria (5 a 10 minutos):</strong></p>
+<ol>
+<li><p>Sién­ta­te có­mo­da­men­te con los pies apo­ya­dos en el suelo y la espalda recta.</p></li>
+<li><p><strong>Inhala por la nariz en 4 se­gun­dos</strong>, di­ri­gien­do el aire hacia el abdomen.</p></li>
+<li><p><strong>Mantén el aire durante 4 se­gun­dos</strong> en pausa suave.</p></li>
+<li><p><strong>Exhala len­ta­men­te por la boca en 6 se­gun­dos</strong>, sin­tien­do cómo los hombros se aflojan.</p></li>
+<li><p>Repite de 8 a 10 ciclos com­ple­tos al salir del trabajo o antes de cenar.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-3.-práctica-de-la-técnica-del-tiempo-de-descarga-mental"><strong>Paso 3. Prác­ti­ca de la “Técnica del Tiempo de Des­car­ga Mental”</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> La rumia de pen­dien­tes en la cabeza man­tie­ne en­cen­di­do el cir­cui­to de alerta. Es­cri­bir los com­pro­mi­sos ex­ter­na­li­za la memoria de trabajo y reduce el ruido mental.</p></li>
+<li><p><strong>Ejer­ci­cio eje­cu­ti­vo diario (15 minutos antes de ter­mi­nar la jornada):</strong></p>
+<ul>
+<li><p>Escribe en una libreta dos listas breves:</p>
+<ol>
+<li><p><em>Lo que sí he com­ple­ta­do hoy:</em> (Para dar al cerebro la sen­sa­ción de cierre).</p></li>
+<li><p><em>Los 3 únicos ob­je­ti­vos prio­ri­ta­rios de mañana:</em> (Para evitar repasar la lista en la cama).</p></li>
+</ol></li>
+<li><p>Cierra la libreta y com­pro­mé­te­te a no revisar temas la­bo­ra­les hasta el día si­guien­te.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-4.-limpieza-de-estimulantes-y-ventana-de-desconexión-nocturna"><strong>Paso 4. Lim­pie­za de Es­ti­mu­lan­tes y Ventana de Des­co­ne­xión Noc­tur­na</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> La cafeína y las pan­ta­llas a última hora actúan como am­pli­fi­ca­do­res bio­ló­gi­cos de la alerta ner­vio­sa.</p></li>
+<li><p><strong>Pautas de higiene para esta semana:</strong></p>
+<ul>
+<li><p><strong>Corte de cafeína:</strong> Elimina el consumo de café, tés con­cen­tra­dos o bebidas ener­gé­ti­cas a partir de las 14:00 h.</p></li>
+<li><p><strong>Digital Sunset:</strong> Apaga pan­ta­llas de móviles, or­de­na­do­res y ta­ble­tas 45-60 minutos antes de acos­tar­te. Sus­ti­tú­ye­las por lectura en libro impreso o música de ritmo pausado.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-5.-prescripción-de-movimiento-físico-aeróbico-moderado"><strong>Paso 5. Pres­crip­ción de Mo­vi­mien­to Físico Ae­ró­bi­co Mo­de­ra­do</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> El ejer­ci­cio físico quema el exceso de cor­ti­sol y adre­na­li­na cir­cu­lan­tes acu­mu­la­dos durante el día, fa­vo­re­cien­do la li­be­ra­ción de en­dor­fi­nas y el des­can­so pro­fun­do.</p></li>
+<li><p><strong>Acción con­cre­ta:</strong> Realiza 30 minutos de ca­mi­na­ta a paso ligero, bi­ci­cle­ta o na­ta­ción al menos <strong>3 a 4 días esta semana</strong>, pre­fe­ri­ble­men­te por la tarde para des­car­gar la tensión acu­mu­la­da.</p></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Iden­ti­fi­ca cuándo esta so­bre­car­ga deja de ser leve y qué señales indican que es momento de con­sul­tar con un pro­fe­sio­nal.</p><p>Aunque el estrés leve suele ca­na­li­zar­se ade­cua­da­men­te con ajustes de hábitos y téc­ni­cas de au­to­rre­gu­la­ción, es im­por­tan­te conocer las señales de pro­gre­sión para con­sul­tar a un pro­fe­sio­nal de la salud mental o de aten­ción pri­ma­ria:</p>
+<ol>
+<li><p><strong>Subida de pun­tua­ción al rango mo­de­ra­do o alto (DASS-21 Estrés ≥ 19):</strong> Si en au­to­che­queos pos­te­rio­res ob­tie­nes <strong>19 puntos o más</strong>, se alcanza el nivel de estrés mo­de­ra­do que jus­ti­fi­ca una va­lo­ra­ción clínica o psi­co­te­ra­péu­ti­ca es­truc­tu­ra­da.</p></li>
+<li><p><strong>So­ma­ti­za­ción física en aumento:</strong> Dolores de cabeza ten­sio­na­les fre­cuen­tes, bru­xis­mo severo con dolor man­di­bu­lar, gas­tral­gias o al­te­ra­ción gas­tro­in­tes­ti­nal con­ti­nua­da.</p></li>
+<li><p><strong>In­som­nio per­sis­ten­te:</strong> Di­fi­cul­tad para con­ci­liar el sueño que se pro­lon­ga más de 3 o 4 semanas sin mejoría.</p></li>
+<li><p><strong>Irri­ta­bi­li­dad o des­bor­da­mien­to en las re­la­cio­nes fa­mi­lia­res/la­bo­ra­les:</strong> Sentir que se pierde el control de las reac­cio­nes emo­cio­na­les de forma re­pe­ti­da.</p></li>
+<li><p><strong>Co­mor­bi­li­dad con sin­to­ma­to­lo­gía ansiosa (GAD-7 ≥ 10) o de­pre­si­va (PHQ-9 ≥ 10).</strong></p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1634192813753-9d81dd680fa7?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Si he hecho descubrimientos invaluables ha sido más por tener paciencia que cualquier otro talento.<small>Isaac Newton (1642-1727)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Lee un caso prác­ti­co de con­sul­ta para ver cómo otras per­so­nas logran frenar esta prisa interna y re­cu­pe­rar su bien­es­tar.</p><blockquote class="caso">
+<p><strong>El caso de Pa­tri­cia (39 años, res­pon­sa­ble de co­mu­ni­ca­ción):</strong> Pa­tri­cia com­ple­ta la prueba en línea tras notar que lleva dos semanas “sal­tan­do a la mínima” en el trabajo y con una con­trac­tu­ra per­sis­ten­te en el cuello. En la subes­ca­la de Estrés del DASS-21 obtiene una pun­tua­ción de <strong>17 puntos</strong> (ha pun­tua­do 2 en <em>“Me costó mucho re­la­jar­me”</em>, 2 en <em>“Noté que me agitaba con fa­ci­li­dad”</em>, 2 en <em>“Sentí que estaba gas­tan­do mucha energía ner­vio­sa”</em> y 1 o 2 en el resto de ítems).</p>
+<p>En la con­sul­ta, Pa­tri­cia explica que asumió la or­ga­ni­za­ción de un evento cor­po­ra­ti­vo y que, para cumplir con los plazos, comenzó a sal­tar­se la hora de la comida, a res­pon­der correos hasta las 23:00 h y a sus­pen­der sus clases de pilates. Aunque logra en­tre­gar todos los in­for­mes a tiempo, siente que su cabeza no “des­co­nec­ta” por las noches y que con­tes­ta de mala gana a su pareja cuando le hace alguna pre­gun­ta.</p>
+<p>El caso de Pa­tri­cia re­pre­sen­ta un cuadro típico de <strong>estrés leve por des­ajus­te de límites y so­bre­car­ga tem­po­ral</strong>. Tras res­ta­ble­cer el horario de cierre digital noc­turno, in­cor­po­rar la res­pi­ra­ción dia­frag­má­ti­ca 4-4-6 tras la jornada y aplicar la regla del 20% de margen en su agenda, Pa­tri­cia logra reducir su pun­tua­ción a 8 puntos (estrés normal) en 3 semanas, re­cu­pe­ran­do el des­can­so y la pa­cien­cia.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Despeja dudas ha­bi­tua­les se­pa­ran­do los mitos sobre el estrés de la reali­dad clínica basada en la evi­den­cia cien­tí­fi­ca.</p><ul>
+<li><p><strong>Mito 1: “Como es solo estrés leve y sigo sacando el trabajo ade­lan­te, no hace falta que cambie nada.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El estrés leve es la <strong>ventana de opor­tu­ni­dad pre­ven­ti­va ideal</strong>. Ignorar la tensión mus­cu­lar y la im­pa­cien­cia suele llevar a que el sistema ner­vio­so se agote, ha­cien­do que la pun­tua­ción escale hacia niveles mo­de­ra­dos o altos en pocos meses.</li>
+</ul></li>
+<li><p><strong>Mito 2: “Tener 16 o 17 puntos en estrés sig­ni­fi­ca que ne­ce­si­to tomar tran­qui­li­zan­tes o an­sio­lí­ti­cos.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Las guías clí­ni­cas ofi­cia­les des­acon­se­jan el uso de psi­co­fár­ma­cos para niveles leves o sub­clí­ni­cos de estrés. La primera línea de abor­da­je se basa en téc­ni­cas cog­ni­ti­vo-con­duc­tua­les, ajuste de agenda y ejer­ci­cio físico.</li>
+</ul></li>
+<li><p><strong>Mito 3: “Para qui­tar­me el estrés ne­ce­si­to irme un mes de va­ca­cio­nes a una isla de­sier­ta.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Las va­ca­cio­nes pueden dar un respiro tem­po­ral, pero si al volver se man­tie­nen los mismos pa­tro­nes de so­bre­pla­ni­fi­ca­ción e in­ca­pa­ci­dad para decir no, el estrés re­apa­re­ce­rá de in­me­dia­to. La clave está en apren­der a au­to­rre­gu­lar­se <em>dentro</em> de la rutina diaria.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Un re­sul­ta­do de estrés leve indica so­bre­car­ga in­ci­pien­te, no un tras­torno grave.</li><li>Actuar ahora evita que la tensión escale hacia niveles mo­de­ra­dos o altos.</li><li>Pe­que­ños már­ge­nes en la agenda reducen la prisa interna y la irri­ta­bi­li­dad.</li><li>La des­ac­ti­va­ción fi­sio­ló­gi­ca diaria ayuda a soltar la tensión acu­mu­la­da en el cuerpo.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Lo­vi­bond, S. H. y Lo­vi­bond, P. F. (1995). Manual for the De­pres­sion Anxiety Stress Scales (2.ª ed.). Psy­cho­logy Foun­da­tion of Aus­tra­lia.</li><li>Barlow, D. H. et al. (s. f.). El Pro­to­co­lo Uni­fi­ca­do para el Tra­ta­mien­to Trans­diag­nós­ti­co de los Tras­tor­nos Emo­cio­na­les. Fa­cul­tad de Psi­co­lo­gía, Uni­ver­si­dad de Buenos Aires.</li><li>Fer­nán­dez Seco, B. (s. f.). Guía prác­ti­ca de la terapia cog­ni­ti­vo con­duc­tual: lo que ne­ce­si­tas saber.</li><li>Es­mi­psi­có­lo­ga. (s. f.). Dossier de re­es­truc­tu­ra­ción cog­ni­ti­va.</li><li>Psi­co­on­có­lo­gos. (s. f.). Téc­ni­cas de des­ac­ti­va­ción.</li><li>Uni­ver­sity of Exeter, CEDAR. (s. f.). Ges­tio­nar sus preo­cu­pa­cio­nes. Centre for Cli­ni­cal Neu­ropsy­cho­logy Re­search.</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Aprende a identificar las señales de alarma del estrés leve, frena la prisa interna y descubre herramientas sencillas para recuperar tu tranquilidad.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>
