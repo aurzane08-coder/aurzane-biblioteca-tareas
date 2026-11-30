@@ -14,25 +14,62 @@
  "capitulos": [
   {
    "titulo": "Reestructuración Cognitiva y Registro de Pensamientos (Modelo A-B-C)",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Utiliza una hoja con tres columnas: anota la <strong>Situación estresante (A)</strong>, el <strong>Pensamiento automático (B)</strong> (lo que te dijiste mentalmente) y la <strong>Emoción/Reacción (C)</strong>. Cuestiona ese pensamiento automático haciéndote preguntas socráticas: <em>¿Tengo evidencia 100% cierta de esto? ¿Hay otra interpretación más realista?</em>. Finalmente, escribe un pensamiento alternativo equilibrado.</p></li>\n<li><p><strong>Explicación:</strong> Modifica las distorsiones cognitivas e interpretaciones catastróficas que intensifican y prolongan la respuesta de estrés.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Utiliza una hoja con tres columnas: anota la <strong>Situación estresante (A)</strong>, el <strong>Pensamiento automático (B)</strong> (lo que te dijiste mentalmente) y la <strong>Emoción/Reacción (C)</strong>. Cuestiona ese pensamiento automático haciéndote preguntas socráticas: <em>¿Tengo evidencia 100% cierta de esto? ¿Hay otra interpretación más realista?</em>. Finalmente, escribe un pensamiento alternativo equilibrado.</p></li>\n<li><p><strong>Explicación:</strong> Modifica las distorsiones cognitivas e interpretaciones catastróficas que intensifican y prolongan la respuesta de estrés.</p></li>\n</ul>",
+   "entrada": "Aprende a identificar tus pensamientos automáticos y a cuestionar esas interpretaciones que intensifican y prolongan tu malestar diario.",
+   "uso": "Utiliza este registro siempre que notes que una situación te desborda, dedicando unos minutos a analizar tus pensamientos con calma."
   },
   {
    "titulo": "Atención a la Experiencia Sensorial Presente (Mindfulness Informal)",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> En medio de una tarea cotidiana o laboral estresante (como lavar los platos, caminar o preparar una comida), enfoca el 100% de tu atención en la experiencia sensorial directa: observa los colores, siente las texturas, percibe los olores y escucha los sonidos. Si la mente se desvía hacia rumiaciones sobre el pasado o el futuro, nótalo sin juzgar y reorienta suavemente la atención a los sentidos en el presente.</p></li>\n<li><p><strong>Explicación:</strong> Fomenta la “repercepción”, desidentificando a la persona de sus pensamientos estresantes y reduciendo la reactividad emocional.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> En medio de una tarea cotidiana o laboral estresante (como lavar los platos, caminar o preparar una comida), enfoca el 100% de tu atención en la experiencia sensorial directa: observa los colores, siente las texturas, percibe los olores y escucha los sonidos. Si la mente se desvía hacia rumiaciones sobre el pasado o el futuro, nótalo sin juzgar y reorienta suavemente la atención a los sentidos en el presente.</p></li>\n<li><p><strong>Explicación:</strong> Fomenta la “repercepción”, desidentificando a la persona de sus pensamientos estresantes y reduciendo la reactividad emocional.</p></li>\n</ul>",
+   "entrada": "Lleva tu atención al momento presente a través de los sentidos y descubre cómo soltar las rumiaciones del pasado o del futuro.",
+   "uso": "Practica esta atención sensorial en medio de cualquier tarea cotidiana o laboral, tantas veces al día como lo necesites para centrarte."
   },
   {
    "titulo": "Resolución Estructurada de Problemas (Técnica de 7 Pasos)",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong></p>\n<ol>\n<li><p>Define y describe el problema práctico con claridad.</p></li>\n<li><p>Genera una lista con todas las soluciones posibles sin juzgarlas.</p></li>\n<li><p>Evalúa los pros y contras de cada alternativa.</p></li>\n<li><p>Selecciona la opción más viable.</p></li>\n<li><p>Diseña un plan de acción descompuesto en micro-pasos de bajo esfuerzo (tareas graduadas).</p></li>\n<li><p>Pon en marcha el plan.</p></li>\n<li><p>Revisa los resultados obtenidos y ajusta si es necesario.</p></li>\n</ol></li>\n<li><p><strong>Explicación:</strong> Transforma la sensación de abrumamiento en un plan de acción concreto, devolviendo el sentido de control y la autoeficacia.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong></p>\n<ol>\n<li><p>Define y describe el problema práctico con claridad.</p></li>\n<li><p>Genera una lista con todas las soluciones posibles sin juzgarlas.</p></li>\n<li><p>Evalúa los pros y contras de cada alternativa.</p></li>\n<li><p>Selecciona la opción más viable.</p></li>\n<li><p>Diseña un plan de acción descompuesto en micro-pasos de bajo esfuerzo (tareas graduadas).</p></li>\n<li><p>Pon en marcha el plan.</p></li>\n<li><p>Revisa los resultados obtenidos y ajusta si es necesario.</p></li>\n</ol></li>\n<li><p><strong>Explicación:</strong> Transforma la sensación de abrumamiento en un plan de acción concreto, devolviendo el sentido de control y la autoeficacia.</p></li>\n</ul>",
+   "entrada": "Utiliza un método estructurado de siete pasos para abordar los problemas cotidianos con mayor claridad, calma y eficacia.",
+   "uso": "Aplica esta técnica estructurada cuando te enfrentes a un problema complejo que requiera un plan de acción claro y ordenado."
   },
   {
    "titulo": "Chequeo de Tres Puntos y Respiración de Anclaje",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ante una situación de sobrecarga o estrés emocional, realiza una respiración profunda como señal de anclaje y haz un chequeo de tres preguntas internas exprés: <em>¿Qué emociones estoy sintiendo ahora?</em>, <em>¿Qué sensaciones físicas tengo en mi cuerpo?</em> y <em>¿Qué pensamientos o deseos de actuar tengo en este momento?</em>.</p></li>\n<li><p><strong>Explicación:</strong> Permite observar el malestar con objetividad y distancia, impidiendo que el estrés desencadene respuestas impulsivas o patrones de evitación desadaptativos.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ante una situación de sobrecarga o estrés emocional, realiza una respiración profunda como señal de anclaje y haz un chequeo de tres preguntas internas exprés: <em>¿Qué emociones estoy sintiendo ahora?</em>, <em>¿Qué sensaciones físicas tengo en mi cuerpo?</em> y <em>¿Qué pensamientos o deseos de actuar tengo en este momento?</em>.</p></li>\n<li><p><strong>Explicación:</strong> Permite observar el malestar con objetividad y distancia, impidiendo que el estrés desencadene respuestas impulsivas o patrones de evitación desadaptativos.</p></li>\n</ul>",
+   "entrada": "Realiza un chequeo breve de tres puntos en tu cuerpo y utiliza la respiración como un ancla para recuperar la estabilidad.",
+   "uso": "Realiza este chequeo corporal varias veces al día para detectar tensiones a tiempo y relajar tu cuerpo mediante la respiración."
   },
   {
    "titulo": "Programación de Actividades Saludables y Ejercicio Físico",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Programa en tu agenda diaria bloques fijos de ejercicio físico adaptado (caminar 15 a 30 minutos a paso ligero al aire libre, andar en bicicleta, estiramientos) y planifica al menos una actividad gratificante o placentera al día.</p></li>\n<li><p><strong>Explicación:</strong> El ejercicio físico libera monoaminas y endorfinas, reduce la inflamación sistémica y proporciona una potente vía de autorregulación del estado de ánimo frente al estrés.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Programa en tu agenda diaria bloques fijos de ejercicio físico adaptado (caminar 15 a 30 minutos a paso ligero al aire libre, andar en bicicleta, estiramientos) y planifica al menos una actividad gratificante o placentera al día.</p></li>\n<li><p><strong>Explicación:</strong> El ejercicio físico libera monoaminas y endorfinas, reduce la inflamación sistémica y proporciona una potente vía de autorregulación del estado de ánimo frente al estrés.</p></li>\n</ul>",
+   "entrada": "Introduce de forma gradual actividades saludables y ejercicio físico en tu rutina para cuidar tu bienestar integral.",
+   "uso": "Programa estas actividades saludables en tu agenda semanal de manera constante para mantener niveles óptimos de bienestar."
   }
  ],
- "titulo": "Ejercicios para el estrés",
- "fecha": "2026-11-30"
+ "titulo": "Cinco ejercicios para soltar el estrés",
+ "fecha": "2026-11-30",
+ "subtitulo": "Herramientas prácticas para ordenar tu mente, recuperar el control y bajar la tensión del día a día.",
+ "introduccion": [
+  "El ritmo del día a día a veces nos desborda y el cuerpo empieza a acumular tensiones que se convierten en estrés constante. En esta guía encontrarás herramientas claras y basadas en la evidencia clínica para detener esa inercia y volver a conectar con la calma.",
+  "No se trata de cambiar tu vida de la noche a la mañana, sino de incorporar pequeños hábitos diarios que transformen tu manera de responder ante la presión. Cada ejercicio está pensado para ofrecerte un alivio real y sostenible sin promesas vacías.",
+  "Tómate tu tiempo para explorar estas páginas a tu propio ritmo. Lee con atención, prueba los ejercicios cuando lo necesites y observa cómo cambia poco a poco tu relación con los pensamientos y las emociones difíciles."
+ ],
+ "conclusion": [
+  "Modifica tus distorsiones cognitivas cuestionando los pensamientos automáticos negativos.",
+  "Fomenta la repercepción para desidentificarte de tus preocupaciones.",
+  "Enfoca tu atención en la experiencia sensorial directa del presente.",
+  "Sigue un método paso a paso para resolver problemas cotidianos.",
+  "Integra el movimiento y el autocuidado en tu rutina diaria."
+ ],
+ "contra": "Una guía práctica de psicología clínica para aprender a soltar el estrés diario mediante ejercicios sencillos que devuelven la calma y el equilibrio a tu vida.",
+ "pausas": [
+  {
+   "tras": 2,
+   "frase": "Nunca será tarde para buscar un mundo mejor y más nuevo, si en el empeño ponemos coraje y esperanza.",
+   "autor_frase": "Alfred Tennyson (1809-1892)"
+  },
+  {
+   "tras": 4,
+   "frase": "No se tome la vida demasiado en serio; nunca saldrá usted vivo de ella.",
+   "autor_frase": "Elbert Hubbard (1856-1915)"
+  }
+ ],
+ "enriquecida": true
 }

@@ -14,25 +14,61 @@
  "capitulos": [
   {
    "titulo": "Control de Estímulos y Regla de los 15-20 Minutos",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ve a la cama únicamente cuando tengas somnolencia real. Si tras 15 a 20 minutos en la cama no logras conciliar el sueño o sientes inquietud, levántate, ve a otra habitación con luz tenue y realiza una actividad relajante (como leer un libro físico o escuchar música suave) hasta que reaparezca el sueño; solo entonces regresa a la cama.</p></li>\n<li><p><strong>Explicación:</strong> Rompe la asociación aprendida entre la cama y la ansiedad, la rumiación o la frustración por no poder dormir.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ve a la cama únicamente cuando tengas somnolencia real. Si tras 15 a 20 minutos en la cama no logras conciliar el sueño o sientes inquietud, levántate, ve a otra habitación con luz tenue y realiza una actividad relajante (como leer un libro físico o escuchar música suave) hasta que reaparezca el sueño; solo entonces regresa a la cama.</p></li>\n<li><p><strong>Explicación:</strong> Rompe la asociación aprendida entre la cama y la ansiedad, la rumiación o la frustración por no poder dormir.</p></li>\n</ul>",
+   "entrada": "Aprende a salir de la cama cuando no llega el sueño para romper el ciclo de frustración y ansiedad nocturna.",
+   "uso": "Utiliza esta pauta cada vez que pases entre 15 y 20 minutos en la cama sin lograr dormir, saliendo a otra estancia hasta que notes somnolencia real."
   },
   {
    "titulo": "Registro Nocturno de Preocupaciones junto a la Cama",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén una libreta y un bolígrafo en la mesita de noche. Si al acostarte o al despertarte en la noche surgen pensamientos intrusivos o tareas pendientes, escríbelos en el papel y déjalos ir conscientemente, recordándote que los revisarás al día siguiente.</p></li>\n<li><p><strong>Explicación:</strong> Descarga la memoria de trabajo y desactiva el estrés psicofisiológico provocado por intentar recordar o resolver problemas en la oscuridad.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén una libreta y un bolígrafo en la mesita de noche. Si al acostarte o al despertarte en la noche surgen pensamientos intrusivos o tareas pendientes, escríbelos en el papel y déjalos ir conscientemente, recordándote que los revisarás al día siguiente.</p></li>\n<li><p><strong>Explicación:</strong> Descarga la memoria de trabajo y desactiva el estrés psicofisiológico provocado por intentar recordar o resolver problemas en la oscuridad.</p></li>\n</ul>",
+   "entrada": "Usa papel y boli junto a tu mesita para vaciar la mente de pendientes antes de cerrar los ojos.",
+   "uso": "Emplea este registro en el momento exacto en que surjan pensamientos intrusivos al acostarte o al despertarte en medio de la noche."
   },
   {
    "titulo": "Distracción Cognitiva para la Conciliación del Sueño (Juego del Alfabeto)",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Si tu mente entra en bucles de rumiación al intentar dormir, realiza un ejercicio mental neutro: recorre el alfabeto de la A a la Z buscando una palabra o elemento de una categoría específica (por ejemplo, nombres de animales, países o frutas que empiecen por cada letra), o enfoca toda tu atención en la sensación del peso de la cobija sobre los pies o el ritmo suave de la respiración.</p></li>\n<li><p><strong>Explicación:</strong> Ocupa los canales atencionales impidiendo que las rumiaciones emocionales negativas mantengan la hiperactivación cerebral previa al sueño.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Si tu mente entra en bucles de rumiación al intentar dormir, realiza un ejercicio mental neutro: recorre el alfabeto de la A a la Z buscando una palabra o elemento de una categoría específica (por ejemplo, nombres de animales, países o frutas que empiecen por cada letra), o enfoca toda tu atención en la sensación del peso de la cobija sobre los pies o el ritmo suave de la respiración.</p></li>\n<li><p><strong>Explicación:</strong> Ocupa los canales atencionales impidiendo que las rumiaciones emocionales negativas mantengan la hiperactivación cerebral previa al sueño.</p></li>\n</ul>",
+   "entrada": "Canaliza tus pensamientos dando un suave paseo mental por el alfabeto que distraiga a tu cerebro con calma.",
+   "uso": "Pon en práctica este juego mental en cuanto notes que tu mente da vueltas a preocupaciones y necesitas desconectar para dormir."
   },
   {
    "titulo": "Higiene del Ritmo Circadiano y Exposición a la Luz Sol",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén horarios regulares para acostarte y levantarte, incluso los fines de semana. Exponte a la luz solar natural durante la mañana y elimina la exposición a pantallas luminosas (móviles, tablets, televisión) o luces brillantes entre 45 minutos y 1 hora antes de acostarte. Evita las siestas largas superiores a 20 minutos.</p></li>\n<li><p><strong>Explicación:</strong> Regula el reloj biológico central (ritmo circadiano) y promueve la secreción natural de melatonina para un descanso reparador.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén horarios regulares para acostarte y levantarte, incluso los fines de semana. Exponte a la luz solar natural durante la mañana y elimina la exposición a pantallas luminosas (móviles, tablets, televisión) o luces brillantes entre 45 minutos y 1 hora antes de acostarte. Evita las siestas largas superiores a 20 minutos.</p></li>\n<li><p><strong>Explicación:</strong> Regula el reloj biológico central (ritmo circadiano) y promueve la secreción natural de melatonina para un descanso reparador.</p></li>\n</ul>",
+   "entrada": "Cuida tus horarios de luz y descanso para alinear tus ritmos internos con el ciclo natural del día.",
+   "uso": "Aplica esta rutina de exposición a la luz cada mañana para ayudar a tu reloj biológico a regular el sueño diario."
   },
   {
    "titulo": "Control de Sustancias Estimulantes y Cenas Ligeras",
-   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Evita el consumo de cafeína, teína, refrescos de cola, alcohol y nicotina, especialmente durante la tarde y la noche. Cena de forma ligera entre 1 y 2 horas antes de ir a dormir.</p></li>\n<li><p><strong>Explicación:</strong> Previene la fragmentación del sueño, los despertares nocturnos frecuentes y la alteración de la arquitectura de las fases de sueño profundo.</p></li>\n</ul>"
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Evita el consumo de cafeína, teína, refrescos de cola, alcohol y nicotina, especialmente durante la tarde y la noche. Cena de forma ligera entre 1 y 2 horas antes de ir a dormir.</p></li>\n<li><p><strong>Explicación:</strong> Previene la fragmentación del sueño, los despertares nocturnos frecuentes y la alteración de la arquitectura de las fases de sueño profundo.</p></li>\n</ul>",
+   "entrada": "Vigila lo que cenas y consumes para evitar que tu cuerpo se active cuando más necesita relajarse.",
+   "uso": "Revisa tus hábitos de consumo y cenas cada tarde y noche para favorecer una digestión ligera y un sueño sin interrupciones."
   }
  ],
- "titulo": "Ejercicios para dormir mejor",
- "fecha": "2026-11-30"
+ "titulo": "Cinco claves para dormir mejor esta noche",
+ "fecha": "2026-11-30",
+ "subtitulo": "Ejercicios y hábitos para conciliar el sueño, dejar de dar vueltas en la cama y despertar descansado.",
+ "introduccion": [
+  "A veces, conciliar el sueño parece un desafío imposible. Las horas avanzan y las vueltas en la cama solo generan frustración y un cansancio mayor al despertar.",
+  "Esta guía te ofrece herramientas prácticas y directas para transformar tus noches. No se trata de hacer grandes esfuerzos, sino de aplicar pequeños cambios que le indiquen a tu cuerpo que es momento de descansar.",
+  "Lee con calma, prueba los ejercicios a tu ritmo y permite que estas pautas te acompañen hacia un descanso más profundo y reparador."
+ ],
+ "conclusion": [
+  "Ve a la cama únicamente cuando sientas somnolencia real.",
+  "Levántate si pasan veinte minutos sin dormir.",
+  "Escribe tus pendientes para vaciar la mente.",
+  "Deja ir las preocupaciones sabiendo que las revisarás mañana."
+ ],
+ "contra": "Un recorrido práctico por cinco claves esenciales para calmar la mente nocturna, reducir la rumiación y recuperar el hábito de dormir bien.",
+ "pausas": [
+  {
+   "tras": 2,
+   "frase": "En el corazón de todos los inviernos vive una primavera palpitante, y detrás de cada noche, viene una aurora sonriente.",
+   "autor_frase": "Khalil Gibran (1883-1931)"
+  },
+  {
+   "tras": 4,
+   "frase": "Por muy larga que sea la tormenta, el sol siempre vuelve a brillar entre las nubes.",
+   "autor_frase": "Khalil Gibran (1883-1931)"
+  }
+ ],
+ "enriquecida": true
 }
