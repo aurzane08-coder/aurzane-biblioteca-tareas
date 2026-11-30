@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-865df2e226",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué olvidamos casi todo lo que estudiamos?",
+  "dato": "La curva del olvido de Ebbinghaus muestra que olvidamos más del 50 por ciento de lo aprendido en apenas una hora.",
+  "resumen": "La curva del olvido de Ebbinghaus muestra que olvidamos más del 50 por ciento de lo aprendido en apenas una hora. Herman Ebbinghaus demostró en 1885 que nuestra memoria decae rápidamente tras el aprendizaje inicial. La mejor forma de frenar este proceso es repasar el contenido de forma espaciada en el tiempo.",
+  "fuente": "Ebbinghaus, 1885",
+  "hashtags": [
+   "psicologia",
+   "memoria",
+   "aprendizaje",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-334-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Ebbinghaus, 1885",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-11-30",
+  "fecha": "2026-11-30",
+  "auto": true,
+  "verificacion": "Los datos sobre la curva del olvido de Ebbinghaus son históricamente precisos y la recomendación del repaso espaciado está científicamente respaldada."
+ },
+ {
   "id": "cur-024367d24c",
   "tipo": "curiosidad",
   "titulo": "¿Por qué tu cerebro empeora el estrés?",
