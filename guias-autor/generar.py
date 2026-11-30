@@ -60,7 +60,7 @@ def _rosa(url):
     except Exception: return False
 
 
-def _fotos(temas, semilla, usadas, sin_rosa=True):
+def _fotos(temas, semilla, usadas, sin_rosa=True, solo_paisaje=False):
     import hashlib
     try: banco = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8')).get('mind', {})
     except Exception: banco = {}
@@ -68,9 +68,11 @@ def _fotos(temas, semilla, usadas, sin_rosa=True):
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
         bueno = re.compile(r'(sea|ocean|lake|river|mountain|forest|tree|sky|cloud|sunrise|dawn|morning|field|beach|shore|water|nature|landscape|flower|leaf|leaves|light|path|road|horizon|mist|fog|silhouette|window|bed|sleep|night|stars|garden|meadow|hill|valley)', re.I)
+        gente = re.compile(r'(portrait|business|suit|model|posing|close-up|face|selfie|blonde|smiling)', re.I)
         malo = re.compile(r'(office|laptop|computer|desk|meeting|phone|screen|headphone|keyboard|paper|document|stock)', re.I)
         lista.sort(key=lambda x: (bool(malo.search(x.get('t', ''))), not bueno.search(x.get('t', ''))))
-        lista = lista[:max(6, len(lista) // 2)]   # solo la mitad mejor puntuada
+        if solo_paisaje: lista = [x for x in lista if bueno.search(x.get('t', '')) and not malo.search(x.get('t', '')) and not gente.search(x.get('t', ''))]
+        else: lista = lista[:max(6, len(lista) // 2)]   # solo la mitad mejor puntuada
         n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
         for k in range(len(lista)):
             x = lista[(n + k) % len(lista)]
@@ -135,7 +137,9 @@ def completar(g):
     e = estilo(g); fus = set()
     usadas = USADAS.setdefault(g.get('tema') or 'mind', set())
     po = g.setdefault('portada', {})
-    if not po.get('foto'): po['foto'], po['credito'] = _fotos(e['portada'], g['slug'], usadas)
+    if not po.get('foto'):   # portada: paisaje o escena sin retratos ni oficinas; si el tema no tiene, se busca en calma y esperanza
+        po['foto'], po['credito'] = _fotos(e['portada'] + ['esperanza', 'calma', 'meditacion', 'resiliencia'], g['slug'], usadas, solo_paisaje=True)
+        if not po['foto']: po['foto'], po['credito'] = _fotos(e['portada'], g['slug'], usadas)
     else: usadas.add(po['foto'])
     lista = [s.get('pausa') for s in g.get('secciones') or []] + list(g.get('pausas') or [])
     for i, p in enumerate(lista):
