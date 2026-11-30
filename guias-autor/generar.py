@@ -49,7 +49,7 @@ def _fotos(temas, semilla, usadas):
     import hashlib
     try: banco = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8')).get('mind', {})
     except Exception: banco = {}
-    veto = re.compile(r'\b(text|words?|quote|sign|poster|blood|cigar|alcohol|beer|wine|weapon|screaming|window frame)', re.I)
+    veto = re.compile(r'(text|words?|quote|sign|poster|blood|cigar|alcohol|beer|wine|weapon|scream|window frame|buddha|statue|religio|church|cross|temple|smil|laugh|selfie|praying|candle)', re.I)
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
         n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
