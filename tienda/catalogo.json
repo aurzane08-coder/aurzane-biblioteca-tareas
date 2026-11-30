@@ -1,5 +1,62 @@
 [
  {
+  "id": "y-julia-reto-a-los-dioses-santiago-posteguillo",
+  "titulo": "Y Julia retó a los dioses",
+  "autor": "Santiago Posteguillo",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-30",
+  "isbn": "9788408224693",
+  "portada": "https://covers.openlibrary.org/b/id/10127841-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Editorial Planeta",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Novela histórica muy esperada en el inicio de la temporada de otoño y compras navideñas.",
+  "tendencia_fecha": "2026-11-30",
+  "porque": "Es para quienes disfrutan de las grandes novelas históricas sobre mujeres inolvidables. Aporta un relato detallado sobre la Roma imperial y la lucha de la emperatriz Julia Domna."
+ },
+ {
+  "id": "las-hijas-de-la-criada-sonsoles-onega",
+  "titulo": "Las hijas de la criada",
+  "autor": "Sonsoles Ónega",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-30",
+  "isbn": "9788408280194",
+  "portada": "https://covers.openlibrary.org/b/id/15150801-M.jpg?default=false",
+  "anio": "2023",
+  "editorial": "Editorial Planeta, S. A.",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Obra galardonada ideal para regalar durante las festividades de noviembre y diciembre.",
+  "tendencia_fecha": "2026-11-30",
+  "porque": "Es para los amantes de las sagas familiares marcadas por secretos y ambientaciones costeras. Aporta un recorrido por la Galicia de principios del siglo XX y la evolución de varias generaciones."
+ },
+ {
+  "id": "el-viento-conoce-mi-nombre-isabel-allende",
+  "titulo": "El viento conoce mi nombre",
+  "autor": "Isabel Allende",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-30",
+  "isbn": "9788401032004",
+  "portada": "https://covers.openlibrary.org/b/id/13490995-M.jpg?default=false",
+  "anio": "2023",
+  "editorial": "Bloomsbury Publishing Plc",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Lectura conmovedora muy demandada para los meses de lectura pausada junto al calor del hogar.",
+  "tendencia_fecha": "2026-11-30",
+  "porque": "Es para lectores con sensibilidad hacia las historias de desarraigo, infancia y esperanza. Aporta una mirada humana sobre la migración y la memoria a través de varias épocas."
+ },
+ {
   "id": "la-libreria-del-senor-livingstone-monica-gutierrez",
   "titulo": "La librería del señor Livingstone",
   "autor": "Mónica Gutiérrez",
@@ -871,6 +928,24 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "cerebro-de-pan-david-perlmutter",
+  "titulo": "Cerebro de pan",
+  "autor": "David Perlmutter",
+  "temas": [
+   "tdah",
+   "ansiedad"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-11-30",
+  "isbn": "9789502809007",
+  "portada": "https://covers.openlibrary.org/b/id/12340556-M.jpg?default=false",
+  "anio": "2014",
+  "editorial": "Grijalbo",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para quienes buscan cuidar su salud y bienestar a través de la nutrición. Aporta una explicación médica sobre el impacto negativo del trigo y los carbohidratos en la función cerebral."
  },
  {
   "id": "el-elemento-lou-aronica",
