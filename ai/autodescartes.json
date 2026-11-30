@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-11-30",
+  "id": "ia-el-bautizo-de-las-brujas_202611",
+  "tipo": "libro",
+  "titulo": "EL BAUTIZO DE LAS BRUJAS",
+  "url": "https://archive.org/details/el-bautizo-de-las-brujas_202611",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/el-bautizo-de-las-brujas_202611/EL%20BAUTIZO%20DE%20LAS%20BRUJAS.pdf"
+  ]
+ },
+ {
   "fecha": "2026-11-29",
   "id": "ia-Don-a-erundina_202611",
   "tipo": "libro",
@@ -3269,17 +3280,6 @@
   "titulo": "Phytoliths as Structural, Physiological Integrators of Multifunctional Defense and Climate Resilience in Grasses",
   "url": "https://europepmc.org/article/PMC/PMC13761500",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13766135",
-  "tipo": "estudio",
-  "titulo": "Cannabinol for Sleep and Insomnia: A Critical Narrative Review and an Olive-Derived Polyphenol Combination Hypothesis",
-  "url": "https://europepmc.org/article/PMC/PMC13766135",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13759840.1/PMC13759840.1.pdf"
   ]

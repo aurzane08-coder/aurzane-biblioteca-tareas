@@ -21,7 +21,8 @@
   "fw-f8a012095e",
   "fw-c9f4921bbe",
   "fw-d61ef67e58",
-  "fw-6294f086eb"
+  "fw-6294f086eb",
+  "fw-596da3c219"
  ],
  "dias": {
   "2026-11-08": {
@@ -654,6 +655,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/875005.mp3",
     "credito": "«look up», This Public Life (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-11-30": {
+   "fecha": "2026-11-30",
+   "frase": {
+    "texto": "Hay dolores que matan: pero los hay más crueles, los que nos dejan la vida sin permitirnos jamás gozar de ellas.",
+    "autor": "Antonie L. Apollinarie Fée",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-596da3c219",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Tu móvil sabe si tienes depresión?",
+    "texto": "La forma en que usas tus dispositivos digitales ayuda a estudiar la depresión de forma continua en tu día a día. Un estudio revisó cómo ciertas interacciones online pueden reflejar cambios de comportamiento asociados a la depresión. Esto abre nuevas vías para comprender mejor la salud mental en entornos naturales.",
+    "fuente": "Journal of Medical Internet Research",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13735187/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración cuadrada (box breathing) guiada",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-cuadrada/"
+   },
+   "test": {
+    "titulo": "Test de ansiedad GAD-7 gratis y online",
+    "url": "https://mind.aurzane.com/test-de-ansiedad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2148072.mp3",
+    "credito": "«Missing The Heat», Sevennotes (Jamendo), CC BY"
    }
   }
  }
