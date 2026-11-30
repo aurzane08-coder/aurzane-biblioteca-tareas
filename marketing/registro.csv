@@ -1214,3 +1214,8 @@
 2026-11-29,4,facebook,cur-114709696a,ok,924107374025308
 2026-11-29,4,youtube,frase-76e98079,ok,https://youtu.be/luSceMiJ1g0
 2026-11-29,4,telegram,frase-7c565d26,ok,183
+2026-11-30,1,telegram,calc-calorias,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-11-30,1,bluesky,test-tdah,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n3jfsmk5bn26
+2026-11-30,1,mastodon,curso-neuro,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-11-30,1,instagram,test-autocompasion,ok,18016301717766164
+2026-11-30,1,facebook,calc-reforma,ok,1178012834625283
