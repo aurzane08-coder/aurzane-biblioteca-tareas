@@ -125,7 +125,7 @@
  ],
  "ed:": [
   54,
-  41
+  47
  ],
  "ed:undefined": [
   0,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  240,
+  242,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  207,
+  209,
   0
  ],
  "ed:The Open University": [
@@ -609,7 +609,7 @@
  ],
  "ed:Editorial Universidad de Sevilla": [
   1,
-  5
+  6
  ],
  "ed:OPS": [
   12,
@@ -708,7 +708,7 @@
   2
  ],
  "ed:Universitat Oberta de Catalunya": [
-  9,
+  10,
   2
  ],
  "ed:Universidad de Salamanca (España). Instituto Universitario de Integración en la Comunidad": [
@@ -717,7 +717,7 @@
  ],
  "ed:Dykinson": [
   1,
-  15
+  16
  ],
  "ed:UOC": [
   4,
@@ -741,7 +741,7 @@
  ],
  "ed:Asociación de Psicopatología y Psicoanálisis de Sevilla": [
   2,
-  2
+  3
  ],
  "ed:Asire Educación": [
   0,
@@ -1181,7 +1181,7 @@
  ],
  "ed:Asociación Universitaria de Educación y Psicología": [
   0,
-  1
+  2
  ],
  "ed:Universidad de Buenos Aires. Facultad de Filosofía y Letras. Departamento de Ciencias Antropológicas": [
   0,
@@ -1222,5 +1222,13 @@
  "ed:Universidad de Buenos Aires. Facultad de Filosofía y Letras. Departamento de Letras.": [
   0,
   1
+ ],
+ "ed:Dublin City University": [
+  0,
+  1
+ ],
+ "ed:Junta de Andalucía, Consejería de Salud y Bienestar Social": [
+  1,
+  0
  ]
 }

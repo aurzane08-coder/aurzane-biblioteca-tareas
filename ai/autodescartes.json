@@ -1,6 +1,127 @@
 [
  {
   "fecha": "2026-11-30",
+  "id": "oa-W7240936666",
+  "tipo": "libro",
+  "titulo": "The Ephemeral Group Process Explained: Group Communication, Governance Design, and Community Practice",
+  "url": "https://doi.org/10.67291/oxpi6851",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7240932756",
+  "tipo": "libro",
+  "titulo": "Core Theory and Design: The Architecture of the Ephemeral Group Process",
+  "url": "https://doi.org/10.67291/vcev4856",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7240932374",
+  "tipo": "libro",
+  "titulo": "The Art of Inquiry: Questions, Coaching and Conversation in the Ephemeral Group Process",
+  "url": "https://doi.org/10.67291/qcir5896",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7240928917",
+  "tipo": "libro",
+  "titulo": "Running EGP: A Handbook for Organizers of Ephemeral Group Process Events",
+  "url": "https://doi.org/10.67291/vsiw8350",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7240935117",
+  "tipo": "libro",
+  "titulo": "Community Inquiry: Ephemeral Group Process for Communities",
+  "url": "https://doi.org/10.67291/dtit7255",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7240934658",
+  "tipo": "libro",
+  "titulo": "The Inquiry Coach Study Guide: A Workbook for the Ephemeral Group Process, Studies One through Four",
+  "url": "https://doi.org/10.67291/fpgv6093",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-propuestas-promocion-desarrollo-positivo-adolescente/propuestas-promo"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-intervencion-promocion-resiliencia-docentes-estudiantes-univ",
+  "tipo": "libro",
+  "titulo": "Intervención para la promoción de resiliencia en docentes y estudiantes universitarios: Fundamentación y protocolo de investigación del proyecto Resuperes",
+  "url": "https://archive.org/details/aurzane-bib-intervencion-promocion-resiliencia-docentes-estudiantes-univ",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-intervencion-promocion-resiliencia-docentes-estudiantes-univ/interven"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-intervencion-familiar-proteccion-infancia-adolescencia-adopc",
+  "tipo": "libro",
+  "titulo": "Intervención familiar en protección a la infancia y la adolescencia: la adopción como medida de protección",
+  "url": "https://archive.org/details/aurzane-bib-intervencion-familiar-proteccion-infancia-adolescencia-adopc",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 29 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-intervencion-familiar-proteccion-infancia-adolescencia-adopc/interven"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-cuidadores-hombres",
+  "tipo": "libro",
+  "titulo": "Cuidadores hombres",
+  "url": "https://archive.org/details/aurzane-bib-cuidadores-hombres",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-cuidadores-hombres/cuidadores-hombres.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "oa-W7241295508",
+  "tipo": "libro",
+  "titulo": "Literacy Education in Ireland: Current Trends,Challenges and Opportunities. Report from the National Literacy Summit 2026",
+  "url": "https://doras.dcu.ie/33703/",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://doras.dcu.ie/33703/1/Literacy%20Education%20in%20Ireland%20Current%20Trends%2C%20Challenges%20and%20Op"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "ia-aurzane-bib-comunicacion-asistencial-medicos-i-parte-aspectos",
+  "tipo": "libro",
+  "titulo": "Comunicación asistencial para médicos. I parte: aspectos generales",
+  "url": "https://archive.org/details/aurzane-bib-comunicacion-asistencial-medicos-i-parte-aspectos",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-comunicacion-asistencial-medicos-i-parte-aspectos/comunicacion-asiste"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
   "id": "ia-the-place-i-speak-from",
   "tipo": "libro",
   "titulo": "The Place I Speak From",
@@ -3163,125 +3284,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13777642.1/PMC13777642.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-21",
-  "id": "pmc-PMC13777672",
-  "tipo": "estudio",
-  "titulo": "A multi-database bibliometric study of cancer-related depression: hotspots and emerging trends",
-  "url": "https://europepmc.org/article/PMC/PMC13777672",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13777642.1/PMC13777642.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-21",
-  "id": "oa-W7237320338",
-  "tipo": "libro",
-  "titulo": "Actas de los Premios de Investigación e Innovación de Educación Secundaria Obligatoria, Bachillerato y Formación Profesional de Castilla y León 2026 (PIIECYL 20",
-  "url": "https://hdl.handle.net/10366/241786",
-  "motivo": "el título indica actas, resúmenes o material que no es un libro",
-  "probados": []
- },
- {
-  "fecha": "2026-11-21",
-  "id": "pmc-PMC13780396",
-  "tipo": "estudio",
-  "titulo": "New Insights and Effectiveness of Digital Interventions for Health Anxiety: Systematic Review and Meta-Analysis",
-  "url": "https://europepmc.org/article/PMC/PMC13780396",
-  "motivo": "El PDF solo tiene 2 páginas",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13780396.1/mhealth-v14-e91108-s003.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-21",
-  "id": "ia-shape-and-choice-inevitability-companions-3",
-  "tipo": "libro",
-  "titulo": "Shape and Choice: Everyday Geometry, Calm Presence, and the Science of a Choosing Mind",
-  "url": "https://archive.org/details/shape-and-choice-inevitability-companions-3",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/shape-and-choice-inevitability-companions-3/Shape-and-Choice.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-sombras-en-el-papel-y-luz-en-el-celuloide-otto-crut",
-  "tipo": "libro",
-  "titulo": "Sombras en el papel y luz en el celuloide",
-  "url": "https://archive.org/details/sombras-en-el-papel-y-luz-en-el-celuloide-otto-crut",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/sombras-en-el-papel-y-luz-en-el-celuloide-otto-crut/Sombras_en_el_Papel_y_Luz_en_"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13760335",
-  "tipo": "estudio",
-  "titulo": "Postoperative opioid-induced respiratory depression monitoring in the context of supplemental oxygen: current limitations and emerging machine-learning approach",
-  "url": "https://europepmc.org/article/PMC/PMC13760335",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13768738.1/PMC13768738.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13769020",
-  "tipo": "estudio",
-  "titulo": "ISR addiction: Co-opting a stress sentinel to fuel tumor resilience and therapy resistance",
-  "url": "https://europepmc.org/article/PMC/PMC13769020",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13770370.1/PMC13770370.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "pmc-PMC13774879",
-  "tipo": "estudio",
-  "titulo": "Reframing pathogenesis-related proteins: from plant immune drivers to stress resilience integration nodes",
-  "url": "https://europepmc.org/article/PMC/PMC13774879",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13764040.1/PMC13764040.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "oa-W7235937684",
-  "tipo": "libro",
-  "titulo": "AIJUVI 1.0 Aprende inglés jugando videojuegos: Un modelo didáctico innovador en tecnología educativa",
-  "url": "https://doi.org/10.52501/cc.465",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13764040.1/PMC13764040.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-vacuum-fluctuations-spacetime-curvature-and-game-faceted-deterrence-kdp",
-  "tipo": "libro",
-  "titulo": "Vacuum Fluctuations Spacetime Curvature And Game Faceted Deterrence KDP",
-  "url": "https://archive.org/details/vacuum-fluctuations-spacetime-curvature-and-game-faceted-deterrence-kdp",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 3 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/vacuum-fluctuations-spacetime-curvature-and-game-faceted-deterrence-kdp/Vacuum_Fl"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-the-vampire-matrix-comprehensive-treatise-on-singularity-mechanics-system-theo",
-  "tipo": "libro",
-  "titulo": "The Vampire Matrix Comprehensive Treatise On Singularity Mechanics System Theory by Dr. Shane Amour Fulton CNA,MD",
-  "url": "https://archive.org/details/the-vampire-matrix-comprehensive-treatise-on-singularity-mechanics-system-theo",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/the-vampire-matrix-comprehensive-treatise-on-singularity-mechanics-system-theo/Th"
   ]
  }
 ]
