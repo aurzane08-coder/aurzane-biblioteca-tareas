@@ -703,6 +703,40 @@ def datos():
             escribir(f'datos/{PSLUG[p]}-carreras.json', json.dumps({'c': carr}, ensure_ascii=False, separators=(',', ':')))
 
 
+# ---------------------------------------------------------------- catálogo para las apps (30/11/2026)
+# AURZANE Carreras lee el mismo catálogo que la web: un índice con versiones y un archivo por país (ISO) en
+# nexus.aurzane.com/universidades/datos/app/. La app solo vuelve a bajar un país si cambió su versión.
+# No incluye las instituciones sin licencia, cerradas ni duplicadas (EXCLUIDAS).
+def apps_catalogo():
+    paises = []
+    for p in ORDEN_P:
+        iso = PAISES[p][0]
+        if not iso: continue
+        us = []
+        for u in por_pais[p]:
+            rk = rank_de(u) or []
+            foto = u.get('foto') or ''
+            us.append({
+                'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'region': u['region'], 'tipo': u['tipo'], 'ies': u['tipo_ies'],
+                'web': u['web'], 'logo': u.get('logo') or '', 'foto': foto,
+                'credito': 'Wikimedia Commons' if u.get('foto_archivo') else ('Unsplash' if foto else ''),
+                'ranking': rk[0] if rk else None, 'acreditacion': u['extra'].get('acreditacion', ''), 'estado': u.get('estado', ''),
+                'anio': u['extra'].get('anio', ''), 'siglas': u['extra'].get('acronimo', ''),
+                'nivel': u['nivel'], 'carreras': u['n'] - u.get('n_pos', 0), 'posgrados': u.get('n_pos', 0),
+                'oferta': [[c['n'], c.get('grupo') or '', ambito(c), c.get('mod') or [], c.get('titulo') or '', c.get('cred') or '']
+                           for c in u['carreras']] if u['nivel'] == 'programas' else [],
+            })
+        cuerpo = json.dumps({'pais': p, 'iso': iso, 'u': us}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        version = hashlib.md5(cuerpo.encode()).hexdigest()[:10]
+        escribir(f'datos/app/{iso}.json', cuerpo)
+        paises.append({'iso': iso, 'nombre': p, 'slug': PSLUG[p], 'version': version, 'instituciones': len(us),
+                       'opciones': sum(len(x['oferta']) or (x['carreras'] + x['posgrados']) for x in us)})
+    indice = {'generado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+              'instituciones': TOTAL_U, 'opciones': TOTAL_C, 'paises': paises}
+    escribir('datos/app/indice.json', json.dumps(indice, ensure_ascii=False, separators=(',', ':')))
+    print('Catálogo para apps:', len(paises), 'países')
+
+
 # ---------------------------------------------------------------- tarjeta estática (SEO, antes del JS)
 def hero_foto(archivo, tipo_txt):
     if not archivo: return '', ''
@@ -1473,6 +1507,7 @@ shutil.copy(os.path.join(AQUI, 'simbye', 'horizontal-big.webp'), os.path.join(SA
 if os.path.exists(os.path.join(AQUI, 'og.jpg')):
     shutil.copy(os.path.join(AQUI, 'og.jpg'), os.path.join(SALIDA, 'og.jpg'))
 datos()
+apps_catalogo()
 portada()
 paises()
 for p in ORDEN_P:
