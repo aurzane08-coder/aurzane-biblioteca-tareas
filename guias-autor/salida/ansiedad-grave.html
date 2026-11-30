@@ -1,0 +1,284 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Cuando la ansiedad supera tus límites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#10302F;      /* texto y fondos oscuros */
+  --violeta:#2B8A86;    /* color de MIND */
+  --lavanda:#E2F2F0;    /* recuadros */
+  --pizarra:#3E6461;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · ansiedad · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1788121649378-242bf4036bec?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Cuando la ansiedad supera tus límites</h1><p class="sub">Comprende qué significa obtener una puntuación de ansiedad grave en el GAD-7 y descubre pasos prácticos para recuperar tu bienestar.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Cuando la an­sie­dad supera tus límites. AURZANE. https://mind.aurzane.com/guias/an­sie­dad-grave/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Recibir un re­sul­ta­do de an­sie­dad grave puede asustar al prin­ci­pio, pero es sobre todo una señal clara de que tu cuerpo y tu mente llevan de­ma­sia­do tiempo ha­cien­do un es­fuer­zo ti­tá­ni­co. No estás exa­ge­ran­do ni te está pasando nada malo de forma irre­ver­si­ble; sim­ple­men­te tus re­cur­sos ac­tua­les se han des­bor­da­do por com­ple­to.</p><p>Este espacio busca acom­pa­ñar­te con respeto y sin juicios en este momento de alta in­ten­si­dad. Aquí en­con­tra­rás una ex­pli­ca­ción clara de lo que te ocurre y he­rra­mien­tas muy con­cre­tas para empezar a cuidar de ti desde hoy mismo, re­du­cien­do la exi­gen­cia y bus­can­do el apoyo que mereces.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Qué sig­ni­fi­ca exac­ta­men­te este re­sul­ta­do en la escala y cómo in­ter­pre­ta la psi­co­lo­gía clínica tu nivel actual de ac­ti­va­ción.</p><p>Obtener una pun­tua­ción entre <strong>15 y 21 puntos</strong> en la escala GAD-7 (<em>Ge­ne­ra­li­zed Anxiety Di­sor­der 7-item</em>) sitúa el re­sul­ta­do en la ca­te­go­ría de <strong>an­sie­dad grave</strong>.</p>
+<p>En la prác­ti­ca clínica, este rango re­pre­sen­ta la franja de mayor in­ten­si­dad de la escala. Indica que tu sistema ner­vio­so au­tó­no­mo se en­cuen­tra en un estado de <strong>hi­per­aler­ta y so­bre­ac­ti­va­ción fi­sio­ló­gi­ca extrema y con­ti­nua­da</strong>.</p>
+<p>En con­sul­ta te ex­pli­ca­ría este re­sul­ta­do en tres claves fun­da­men­ta­les:</p>
+<ol>
+<li><p><strong>In­ten­si­dad y fre­cuen­cia máxima de los sín­to­mas:</strong> Para al­can­zar una pun­tua­ción igual o su­pe­rior a 15, es ha­bi­tual haber res­pon­di­do <em>“casi todos los días”</em> (3 puntos) o <em>“más de la mitad de los días”</em> (2 puntos) a la prác­ti­ca to­ta­li­dad de los 7 ítems de la escala. Esto sig­ni­fi­ca que el ner­vio­sis­mo, la in­ca­pa­ci­dad para con­tro­lar la preo­cu­pa­ción, la tensión mus­cu­lar, la in­quie­tud motora y el miedo a que suceda algo te­rri­ble no son epi­so­dios ais­la­dos, sino la vi­ven­cia do­mi­nan­te de tus últimas dos semanas.</p></li>
+<li><p><strong>Des­bor­da­mien­to de los me­ca­nis­mos ha­bi­tua­les de afron­ta­mien­to:</strong> En el rango grave, las es­tra­te­gias in­di­vi­dua­les de au­to­cui­da­do o de “in­ten­tar tran­qui­li­zar­se” suelen re­sul­tar in­su­fi­cien­tes porque la carga de cor­ti­sol y la ac­ti­va­ción del sistema ner­vio­so sim­pá­ti­co han su­pe­ra­do la ca­pa­ci­dad de au­to­rre­gu­la­ción es­pon­tá­nea.</p></li>
+<li><p><strong>In­di­ca­ción in­elu­di­ble de tra­ta­mien­to pro­fe­sio­nal activo:</strong> Las guías de prác­ti­ca clínica de re­fe­ren­cia (como NICE o las Guías del Sistema Na­cio­nal de Salud) es­ta­ble­cen que una pun­tua­ción de 15 a 21 re­quie­re iniciar de forma prio­ri­ta­ria un <strong>plan de tra­ta­mien­to activo y es­truc­tu­ra­do</strong>, coor­di­na­do por pro­fe­sio­na­les de la salud mental o me­di­ci­na de familia.</p></li>
+</ol></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Cómo se ma­ni­fies­ta esta in­ten­si­dad en tu mente, en tus sen­sa­cio­nes físicas y en tu día a día.</p><p>La vi­ven­cia co­ti­dia­na de una persona con entre 15 y 21 puntos en la escala GAD-7 se des­cri­be a menudo como vivir en un estado de <strong>“alerta roja” o pa­rá­li­sis por des­bor­da­mien­to emo­cio­nal</strong>. La an­sie­dad deja de ser una mo­les­tia para con­ver­tir­se en una barrera que bloquea el fun­cio­na­mien­to normal.</p>
+<p>A nivel prác­ti­co, los sín­to­mas se ma­ni­fies­tan de forma intensa en cuatro áreas prin­ci­pa­les:</p>
+<ul>
+<li><p><strong>A nivel cog­ni­ti­vo y emo­cio­nal (sa­tu­ra­ción mental):</strong></p>
+<ul>
+<li><p><strong>Sen­sa­ción de ca­tás­tro­fe in­mi­nen­te:</strong> Miedo per­sis­ten­te y vis­ce­ral a “perder el control”, “vol­ver­se loco/a” o sufrir un colapso físico o emo­cio­nal grave.</p></li>
+<li><p><strong>Ru­mia­ción in­tru­si­va e in­in­te­rrum­pi­da:</strong> Im­po­si­bi­li­dad casi ab­so­lu­ta de detener el flujo de preo­cu­pa­cio­nes. La mente salta con­ti­nua­men­te de un es­ce­na­rio ca­tas­tró­fi­co a otro sin en­con­trar des­can­so.</p></li>
+<li><p><strong>Bloqueo aten­cio­nal o “mente en blanco”:</strong> In­ca­pa­ci­dad para con­cen­trar­se en tareas sen­ci­llas, leer o seguir con­ver­sa­cio­nes, acom­pa­ña­da de des­orien­ta­ción o des­pis­tes fre­cuen­tes.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co y fi­sio­ló­gi­co (cuerpo al límite):</strong></p>
+<ul>
+<li><p><strong>Hi­per­ac­ti­va­ción au­to­nó­mi­ca cons­tan­te:</strong> Ta­qui­car­dias o pal­pi­ta­cio­nes fre­cuen­tes, sen­sa­ción de falta de aire o ahogo, opre­sión o dolor en el pecho, tem­blo­res vi­si­bles o agi­ta­ción motora que impide estarse quieto/a.</p></li>
+<li><p><strong>Al­te­ra­cio­nes di­ges­ti­vas y ten­sio­na­les severas:</strong> Náuseas, mareos, con­trac­tu­ras mus­cu­la­res do­lo­ro­sas e in­ca­pa­ci­tan­tes en espalda y man­dí­bu­la, o su­do­ra­ción fría con­ti­nua.</p></li>
+</ul></li>
+<li><p><strong>A nivel del des­can­so y energía:</strong></p>
+<ul>
+<li><p><strong>In­som­nio severo:</strong> In­ca­pa­ci­dad para con­ci­liar el sueño por hi­per­vi­gi­lan­cia, o des­per­ta­res so­bre­sal­ta­dos en mitad de la noche con ta­qui­car­dia y sen­sa­ción de pánico.</p></li>
+<li><p><strong>Ago­ta­mien­to físico extremo:</strong> Sen­sa­ción de de­bi­li­dad mus­cu­lar y can­san­cio pro­fun­do como con­se­cuen­cia del consumo cons­tan­te de energía que exige la alerta bio­ló­gi­ca.</p></li>
+</ul></li>
+<li><p><strong>A nivel fun­cio­nal y re­la­cio­nal:</strong></p>
+<ul>
+<li><p><strong>In­ter­fe­ren­cia e in­ca­pa­ci­dad fun­cio­nal alta:</strong> Severa di­fi­cul­tad o im­po­si­bi­li­dad para acudir al trabajo, atender las res­pon­sa­bi­li­da­des del hogar o cuidar de per­so­nas a cargo (eva­lua­do en la pre­gun­ta de impacto fun­cio­nal del GAD-7).</p></li>
+<li><p><strong>Ais­la­mien­to y con­duc­ta de evi­ta­ción masiva:</strong> Ten­den­cia a re­cluir­se en casa o evitar in­ter­ac­cio­nes so­cia­les por falta de energía o miedo a sufrir una crisis en público.</p></li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1572959030301-dd4042dc7fe4?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto"><p class="frase">Ten paciencia con todas las cosas, pero sobre todo contigo mismo.<small>San Fran­cis­co de Sales (1567-1622)</small></p><div class="dato"><div class="cifra">GAD-7</div><p>Escala uti­li­za­da para medir la gra­ve­dad del tras­torno de an­sie­dad ge­ne­ra­li­za­da me­dian­te siete ítems.</p><small>Fuente: GAD-7 (Ge­ne­ra­li­zed Anxiety Di­sor­der 7-item)</small></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Qué pasos sen­ci­llos y seguros puedes dar esta semana para frenar el des­gas­te y cuidar de tu des­can­so.</p><p>Ante una pun­tua­ción de an­sie­dad grave (15 a 21 puntos), el ob­je­ti­vo prio­ri­ta­rio no es re­sol­ver todos los pro­ble­mas vitales de golpe, sino <strong>lograr la es­ta­bi­li­za­ción au­to­nó­mi­ca y sin­to­má­ti­ca in­me­dia­ta</strong> con ayuda pro­fe­sio­nal.</p>
+<p>A con­ti­nua­ción se de­ta­llan 5 pasos es­truc­tu­ra­dos basados en la evi­den­cia clínica:</p>
+<h4 id="paso-1.-solicita-una-evaluación-clínica-prioritaria-medicina-de-familia-salud-mental"><strong>Paso 1. So­li­ci­ta una eva­lua­ción clínica prio­ri­ta­ria (Me­di­ci­na de Familia / Salud Mental)</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Las guías clí­ni­cas ofi­cia­les señalan que para la an­sie­dad grave el tra­ta­mien­to de elec­ción incluye <strong>terapia cog­ni­ti­vo-con­duc­tual (TCC) de alta in­ten­si­dad</strong> (12 a 15 se­sio­nes) y/o <strong>tra­ta­mien­to far­ma­co­ló­gi­co de primera línea</strong> (como los an­ti­de­pre­si­vos ISRS o IRSN).</p></li>
+<li><p><strong>Acción con­cre­ta:</strong> Pide cita con tu médico de familia o pro­fe­sio­nal de la psi­co­lo­gía/psi­quia­tría. Ex­plí­ca­le tu pun­tua­ción en el GAD-7 (≥15) para que pueda valorar el inicio del tra­ta­mien­to ade­cua­do y des­car­tar causas médicas sub­ya­cen­tes o co­mor­bi­li­da­des (como sin­to­ma­to­lo­gía de­pre­si­va en la escala PHQ-9).</p></li>
+</ul>
+<h4 id="paso-2.-practica-la-estabilización-somática-mediante-la-técnica-de-grounding-5-4-3-2-1-y-respiración-lenta"><strong>Paso 2. Prac­ti­ca la Es­ta­bi­li­za­ción So­má­ti­ca me­dian­te la Técnica de Groun­ding 5-4-3-2-1 y Res­pi­ra­ción Lenta</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Cuando la mente está des­bor­da­da por la apren­sión, dis­cu­tir con los pen­sa­mien­tos es in­efi­caz. Uti­li­zar el anclaje sen­so­rial y la res­pi­ra­ción dia­frag­má­ti­ca pausada ayuda a des­ac­ti­var la res­pues­ta de la amíg­da­la ce­re­bral y activa el tono vagal.</p></li>
+<li><p><strong>Guía de eje­cu­ción en mo­men­tos de pico alto:</strong></p>
+<ol>
+<li><p>Sién­ta­te apo­yan­do fir­me­men­te la espalda y los pies en el suelo.</p></li>
+<li><p><strong>Anclaje sen­so­rial (5-4-3-2-1):</strong> Nombra en voz alta 5 cosas que veas a tu al­re­de­dor, 4 que puedas tocar, 3 que es­cu­ches, 2 que huelas y 1 que sa­bo­rees.</p></li>
+<li><p><strong>Res­pi­ra­ción con exha­la­ción pro­lon­ga­da:</strong> Inhala len­ta­men­te por la nariz en <strong>3 se­gun­dos</strong> y exhala muy des­pa­cio por la boca en <strong>6 se­gun­dos</strong>. Repite esta se­cuen­cia durante 5 minutos para en­viar­le al cuerpo la señal bio­ló­gi­ca de que estás a salvo.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-3.-construye-un-perímetro-de-seguridad-y-reduce-la-exigencia-al-mínimo"><strong>Paso 3. Cons­tru­ye un “Pe­rí­me­tro de Se­gu­ri­dad” y reduce la exi­gen­cia al mínimo</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Man­te­ner la misma carga laboral o fa­mi­liar estando en el rango de an­sie­dad grave sólo in­cre­men­ta el riesgo de colapso. Es ne­ce­sa­rio aplicar una “baja tem­po­ral de exi­gen­cia”.</p></li>
+<li><p><strong>Ac­cio­nes de pro­tec­ción:</strong></p>
+<ul>
+<li><p><strong>Delega res­pon­sa­bi­li­da­des no esen­cia­les:</strong> Co­mu­ni­ca a tu entorno cercano o a tu médico que ne­ce­si­tas reducir tem­po­ral­men­te tus tareas.</p></li>
+<li><p><strong>Pide apoyo ex­plí­ci­to a tu red fa­mi­liar/social:</strong> Informa a alguien de con­fian­za de cómo te sientes para que pueda acom­pa­ñar­te a las citas médicas o ayu­dar­te en las tareas básicas co­ti­dia­nas.</p></li>
+<li><p><strong>Pausa las de­ci­sio­nes im­por­tan­tes:</strong> Pospone cual­quier de­ci­sión vital com­ple­ja (cambios de trabajo, mu­dan­zas, dis­cu­sio­nes de pareja) hasta que tu sistema ner­vio­so haya re­cu­pe­ra­do la es­ta­bi­li­dad.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-4.-aplica-el-protocolo-para-el-insomnio-de-alta-intensidad-sin-luchar-en-la-cama"><strong>Paso 4. Aplica el Pro­to­co­lo para el In­som­nio de Alta In­ten­si­dad (Sin Luchar en la Cama)</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Per­ma­ne­cer en la cama dando vueltas mien­tras el corazón se acelera asocia el dor­mi­to­rio con la vi­ven­cia de pánico y an­gus­tia.</p></li>
+<li><p><strong>Normas de higiene noc­tur­na:</strong></p>
+<ul>
+<li><p>Si tras 15–20 minutos en la cama no con­si­gues dor­mir­te, <strong>le­ván­ta­te de forma pausada</strong>.</p></li>
+<li><p>Ve a otra ha­bi­ta­ción con luz tenue y realiza una ac­ti­vi­dad neutra (es­cu­char un au­dio­li­bro tran­qui­lo, hacer ejer­ci­cios de res­pi­ra­ción o leer en papel).</p></li>
+<li><p>Vuelve a la cama úni­ca­men­te cuando sientas som­no­len­cia física.</p></li>
+<li><p>Mantén un horario fijo para le­van­tar­te por la mañana, in­de­pen­dien­te­men­te de las horas que hayas dormido.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-5.-adherencia-rigurosa-y-evitación-de-la-automedicación-o-sustancias"><strong>Paso 5. Adhe­ren­cia ri­gu­ro­sa y evi­ta­ción de la au­to­me­di­ca­ción o sus­tan­cias</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> El uso de alcohol, can­na­bis u otros tóxicos para “anes­te­siar” la an­sie­dad provoca un efecto rebote que agrava los sín­to­mas al día si­guien­te. Asi­mis­mo, los psi­co­fár­ma­cos in­di­ca­dos por tu médico re­quie­ren tiempo y cons­tan­cia para mostrar su efecto te­ra­péu­ti­co com­ple­to.</p></li>
+<li><p><strong>Acción:</strong> Sigue al pie de la letra la pauta pres­cri­ta por tu médico. Si se te recetan an­ti­de­pre­si­vos (ISRS/IRSN), ten en cuenta que el efecto an­sio­lí­ti­co suele tardar entre 1 y 3 semanas en con­so­li­dar­se, por lo que no debes sus­pen­der el tra­ta­mien­to de forma abrupta.</p></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Por qué es tan im­por­tan­te contar con un pro­fe­sio­nal ahora y cómo dar el paso para so­li­ci­tar esa ayuda prio­ri­ta­ria.</p><p>Una pun­tua­ción entre 15 y 21 ya exige aten­ción pro­fe­sio­nal activa. Sin embargo, existen <strong>señales de alerta que re­quie­ren acudir de forma in­me­dia­ta a un ser­vi­cio de ur­gen­cias médicas o de salud mental</strong>:</p>
+<ol>
+<li><p><strong>Idea­ción suicida o au­to­le­si­va:</strong> Apa­ri­ción de pen­sa­mien­tos de querer des­apa­re­cer, no querer des­per­tar o ideas de hacerse daño (eva­lua­do de forma es­pe­cí­fi­ca en el ítem 9 del PHQ-9).</p></li>
+<li><p><strong>In­ca­pa­ci­dad total para el au­to­cui­da­do básico:</strong> Im­po­si­bi­li­dad de ali­men­tar­se, beber agua, le­van­tar­se de la cama o man­te­ner la higiene per­so­nal básica durante más de 24-48 horas.</p></li>
+<li><p><strong>Ataques de pánico con­ti­nua­dos e in­con­tro­la­bles:</strong> Crisis agudas re­pe­ti­das con sen­sa­ción in­mi­nen­te de muerte, ahogo o desmayo que no ceden tras los ejer­ci­cios de res­pi­ra­ción.</p></li>
+<li><p><strong>Sín­to­mas de des­rea­li­za­ción o des­per­so­na­li­za­ción severa:</strong> Sentir que el entorno es irrea­les o no re­co­no­cer­se a uno/a mismo/a, ge­ne­ran­do un terror extremo.</p></li>
+<li><p><strong>Consumo pro­ble­má­ti­co agudo de sus­tan­cias:</strong> Re­cu­rrir al consumo masivo de alcohol, tran­qui­li­zan­tes sin control o drogas para in­ten­tar frenar la an­gus­tia.</p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1778559816691-bc9c948b69ae?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Por muy larga que sea la tormenta, el sol siempre vuelve a brillar entre las nubes.<small>Khalil Gibran (1883-1931)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Un vistazo a cómo se vive este proceso en la con­sul­ta y por qué la re­cu­pe­ra­ción es to­tal­men­te posible.</p><blockquote class="caso">
+<p><strong>El caso de Fer­nan­do (44 años, pro­fe­sor de se­cun­da­ria):</strong> Fer­nan­do acude a la con­sul­ta tras ser de­ri­va­do por su médico de ca­be­ce­ra al obtener <strong>18 puntos</strong> en el cues­tio­na­rio GAD-7 (pun­tuan­do 3 en casi todas las pre­gun­tas, in­clu­yen­do <em>“Sen­tir­se ex­tre­ma­da­men­te al­te­ra­do”</em>, <em>“In­ca­pa­ci­dad para con­tro­lar las preo­cu­pa­cio­nes”</em>, <em>“Tensión física in­so­por­ta­ble”</em> y <em>“Miedo a que ocurra algo te­rri­ble”</em>).</p>
+<p>En la ex­plo­ra­ción, Fer­nan­do relata que lleva un mes sin poder im­par­tir sus clases. Cada mañana, al in­ten­tar salir de casa, sufre ta­qui­car­dias in­ten­sas, tem­blo­res en las manos y sen­sa­ción de ahogo que le obligan a vol­ver­se a la cama. Lleva dos semanas dur­mien­do menos de 3 horas por noche, ha perdido 4 kilos por falta de apetito y siente un miedo cons­tan­te a “estar vol­vién­do­se loco” o sufrir un infarto.</p>
+<p>El caso de Fer­nan­do refleja una <strong>an­sie­dad grave e in­ca­pa­ci­tan­te</strong>. Tras la va­lo­ra­ción clínica inicial, su médico de familia y el equipo de salud mental es­ta­ble­cen un plan com­bi­na­do: tra­ta­mien­to far­ma­co­ló­gi­co con un ISRS (ser­tra­li­na) coor­di­na­do con pautas de apoyo inicial y de­ri­va­ción a psi­co­te­ra­pia cog­ni­ti­vo-con­duc­tual (TCC) de alta in­ten­si­dad. A las 4 semanas, la hi­per­aler­ta física dis­mi­nu­ye sen­si­ble­men­te, lo que le permite iniciar el trabajo psi­co­te­ra­péu­ti­co de re­es­truc­tu­ra­ción cog­ni­ti­va y ex­po­si­ción gradual. A los tres meses, Fer­nan­do reduce su pun­tua­ción en el GAD-7 a 7 puntos (an­sie­dad leve) y retoma pro­gre­si­va­men­te su ac­ti­vi­dad laboral y co­ti­dia­na.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Des­mon­tan­do mitos sobre la an­sie­dad grave para que dejes de luchar contra ti y em­pie­ces a en­ten­der­te mejor.</p><ul>
+<li><p><strong>Mito 1: “Tener an­sie­dad grave (15–21 puntos) sig­ni­fi­ca que mi cerebro se ha dañado para siempre o que me he vuelto loco/a.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La an­sie­dad grave no es un tras­torno psi­có­ti­co ni un daño ce­re­bral irre­ver­si­ble. Es una res­pues­ta de so­bre­ac­ti­va­ción fi­sio­ló­gi­ca extrema y re­ver­si­ble del sistema de amenaza de tu cuerpo. Con el tra­ta­mien­to ade­cua­do (terapia y/o fár­ma­cos), el sistema ner­vio­so re­cu­pe­ra su equi­li­brio.</li>
+</ul></li>
+<li><p><strong>Mito 2: “Esto se quita te­nien­do ‘fuerza de vo­lun­tad’ o to­mán­do­me unas in­fu­sio­nes tran­qui­li­zan­tes.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La an­sie­dad grave so­bre­pa­sa la “fuerza de vo­lun­tad”. Pre­ten­der su­pe­rar­la sin ayuda pro­fe­sio­nal equi­va­le a in­ten­tar curar una frac­tu­ra ósea con fuerza de vo­lun­tad. Se re­quie­re un abor­da­je te­ra­péu­ti­co basado en la evi­den­cia cien­tí­fi­ca.</li>
+</ul></li>
+<li><p><strong>Mito 3: “Si tomo la me­di­ca­ción que me pres­cri­ba el médico, me volveré adicto/a o cam­bia­rá mi per­so­na­li­dad.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Los fár­ma­cos de primera línea re­co­men­da­dos para la an­sie­dad grave (an­ti­de­pre­si­vos ISRS/IRSN) <strong>no son adic­ti­vos</strong> ni alteran la per­so­na­li­dad. Su función es regular los neu­ro­trans­mi­so­res (como la se­ro­to­ni­na) para reducir la hi­per­aler­ta bio­ló­gi­ca y per­mi­tir que la persona pueda tra­ba­jar en terapia.</li>
+</ul></li>
+<li><p><strong>Mito 4: “Tengo que re­sol­ver primero todos los pro­ble­mas de mi vida para poder curarme de esta an­sie­dad.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> En el rango grave, el orden de in­ter­ven­ción es el inverso: primero se reduce la ac­ti­va­ción sin­to­má­ti­ca y fi­sio­ló­gi­ca del cuerpo (es­ta­bi­li­za­ción) y, una vez re­cu­pe­ra­da la calma y la cla­ri­dad mental, se abordan los pro­ble­mas prác­ti­cos o per­so­na­les con ga­ran­tías de éxito.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Tu sistema ner­vio­so está en hi­per­aler­ta, lo que explica tu ago­ta­mien­to actual.</li><li>Las es­tra­te­gias ha­bi­tua­les no bastan; ne­ce­si­tas reducir la exi­gen­cia al mínimo.</li><li>So­li­ci­tar una eva­lua­ción clínica prio­ri­ta­ria es un acto clave de au­to­cui­da­do.</li><li>Prac­ti­ca la es­ta­bi­li­za­ción so­má­ti­ca y cuida tu des­can­so sin luchar contra la cama.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Spitzer, R. L., Kroenke, K., Wi­lliams, J. B. W. y Löwe, B. (2006). A brief measure for as­ses­sing ge­ne­ra­li­zed anxiety di­sor­der: The GAD-7. Ar­chi­ves of In­ter­nal Me­di­ci­ne, 166(10), 1092-1097.</li><li>Ser­vi­cio Andaluz de Salud. (s. f.). Guía de prác­ti­ca clínica: Tra­ta­mien­to del tras­torno de an­sie­dad ge­ne­ra­li­za­da. Junta de An­da­lu­cía.</li><li>UNICEF. (s. f.). Guía para manejar la an­sie­dad. Fondo de las Na­cio­nes Unidas para la In­fan­cia.</li><li>Uni­ver­sity of Exeter, CEDAR. (s. f.). Ges­tio­nar sus preo­cu­pa­cio­nes. Centre for Cli­ni­cal Neu­ropsy­cho­logy Re­search.</li><li>Barlow, D. H. et al. (s. f.). El Pro­to­co­lo Uni­fi­ca­do para el Tra­ta­mien­to Trans­diag­nós­ti­co de los Tras­tor­nos Emo­cio­na­les. Fa­cul­tad de Psi­co­lo­gía, Uni­ver­si­dad de Buenos Aires.</li><li>Círculo de Es­tu­dios para la Paz. (s. f.). La an­sie­dad ge­ne­ra­li­za­da y su tra­ta­mien­to basado en mind­ful­ness.</li><li>Psyred. (s. f.). Técnica de groun­ding 5-4-3-2-1: ejer­ci­cio guiado.</li><li>Psi­co­on­có­lo­gos. (s. f.). Téc­ni­cas de des­ac­ti­va­ción.</li><li>Mentaal. (s. f.). Escala del Tras­torno de An­sie­dad Ge­ne­ra­li­za­da (GAD-7).</li><li>Varios autores. (s. f.). Evi­den­cia psi­co­mé­tri­ca del Cues­tio­na­rio sobre la Salud del Pa­cien­te (PHQ-9) y Escala de An­sie­dad Ge­ne­ra­li­za­da (GAD-7).</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía clínica cercana y práctica para comprender la ansiedad grave, calmar tu sistema nervioso y recuperar el equilibrio paso a paso.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>

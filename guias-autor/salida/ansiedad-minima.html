@@ -1,0 +1,295 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Comprende tu ansiedad mínima y cuídate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/* Guías de autor AURZANE (29/11/2026). Plantilla de impresión A4: portada, créditos, índice, introducción,
+   capítulos, pausas con foto, ayuda, conclusión, fuentes, autor y contraportada. Chromium la imprime con Playwright. */
+:root{
+  --tinta:#10302F;      /* texto y fondos oscuros */
+  --violeta:#2B8A86;    /* color de MIND */
+  --lavanda:#E2F2F0;    /* recuadros */
+  --pizarra:#3E6461;    /* introducción */
+  --papel:#FFFFFF;
+  --gris:#6B6A75;
+  --linea:#DCD8EA;
+}
+@page{size:A4;margin:22mm 20mm 24mm 22mm;
+  @bottom-left{content:"Guía práctica · ansiedad · AURZANE";font:500 7.5pt 'Manrope',sans-serif;color:#8A879A;letter-spacing:.02em}
+  @bottom-right{content:counter(page);font:700 8pt 'Manrope',sans-serif;color:var(--violeta)}}
+@page completa{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page limpia{@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Newsreader',serif;font-size:11pt;line-height:1.55;font-optical-sizing:auto;color:var(--tinta);font-feature-settings:"kern","liga"}
+h1,h2,.serif{font-family:'Newsreader',serif;font-weight:500;letter-spacing:-.015em;hyphens:manual;text-align:left}
+/* texto corrido justificado; los guiones de partición los pone generar.py (pyphen, español) */
+p,li,.nota p,.caso p{text-align:justify;text-justify:inter-word}
+.cita,.pausa .frase,.contra .resumen,.portada .sub{text-align:left}
+p{margin:0 0 .8em;orphans:3;widows:3;hyphens:auto}
+a{color:inherit;text-decoration:none}
+
+/* páginas especiales */
+.hoja{break-after:page}
+.completa{page:completa;width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.limpia{page:limpia}
+
+/* 1. portada */
+.portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
+.portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
+.portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
+.portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
+.portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
+.portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
+.portada .autor strong{display:block;font-size:12pt;font-weight:700}
+.portada .credito{position:absolute;right:6mm;bottom:5mm;color:rgba(255,255,255,.6);font-size:6pt;writing-mode:vertical-rl;transform:rotate(180deg)}
+
+/* 2. créditos (página de derechos) */
+.creditos{font-family:'Manrope',sans-serif;display:flex;flex-direction:column;justify-content:flex-end;height:250mm;font-size:8pt;line-height:1.55;color:var(--gris)}
+.creditos h4{font:700 8pt 'Manrope',sans-serif;color:var(--tinta);margin:1.2em 0 .3em}
+.creditos .der{color:var(--tinta);font-weight:700}
+.muestra{border:1.5px dashed var(--violeta);color:var(--violeta);padding:3mm 4mm;margin-bottom:auto;font-weight:700;font-size:9pt}
+
+/* 3. índice */
+.indice h2{font-size:34pt;margin:0 0 12mm}
+.indice ol{list-style:none;padding:0;margin:0;counter-reset:c}
+.indice li{font-family:'Manrope',sans-serif;display:flex;gap:7mm;align-items:baseline;padding:4.2mm 0;border-bottom:1px solid var(--linea);font-size:12pt;font-weight:600}
+.indice li span{font-family:'Newsreader',serif;font-size:20pt;color:var(--violeta);min-width:13mm;font-weight:400}
+.indice li.extra{font-weight:500;color:var(--gris);font-size:10.5pt}
+.indice li.extra span{font-size:13pt}
+
+/* 4. introducción: página propia, texto en pizarra */
+.intro{padding-top:30mm}
+.intro .eti{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:6mm}
+.intro h2{font-size:30pt;margin:0 0 10mm;color:var(--tinta)}
+.intro p{color:var(--pizarra);font-size:12.2pt;line-height:1.7}
+.intro p:first-of-type::first-letter{font-family:'Newsreader',serif;float:left;font-size:44pt;line-height:.85;padding:2mm 3mm 0 0;color:var(--violeta)}
+
+/* 5. capítulos */
+.cap{break-before:page}
+.cap .num{font-weight:400;font-family:'Newsreader',serif;font-size:72pt;line-height:1;color:var(--violeta);margin:6mm 0 0}
+.cap h2{font-size:30pt;line-height:1.08;margin:2mm 0 4mm;max-width:150mm}
+.cap .entrada{font-size:11.5pt;color:var(--pizarra);border-left:3px solid var(--violeta);padding-left:5mm;margin:0 0 8mm}
+.cap h3{font:800 11pt 'Manrope',sans-serif;margin:7mm 0 2mm;color:var(--tinta)}
+ul.lista{padding:0;margin:0 0 1em;list-style:none}
+ul.lista li{position:relative;padding-left:6mm;margin-bottom:2mm}
+ul.lista li::before{content:"";position:absolute;left:0;top:.62em;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--violeta)}
+ol.pasos{list-style:none;padding:0;margin:3mm 0 6mm;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:0 0 4mm 13mm;break-inside:avoid}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:-.5mm;width:8.5mm;height:8.5mm;border-radius:50%;background:var(--violeta);color:#fff;font-weight:800;font-size:9.5pt;display:flex;align-items:center;justify-content:center}
+ol.pasos li strong{display:block}
+.nota{background:var(--lavanda);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.nota h4{font-family:'Newsreader',serif;font-weight:400;font-size:17pt;margin:0 0 2mm;color:var(--violeta)}
+.nota p:last-child{margin:0}
+.cita{font-family:'Newsreader',serif;font-size:20pt;line-height:1.22;color:var(--violeta);margin:9mm 6mm;text-align:center;break-inside:avoid}
+.caso{border:1px solid var(--linea);border-radius:3mm;padding:6mm 7mm;margin:6mm 0;break-inside:avoid}
+.caso .eti{font-family:'Manrope',sans-serif;font-size:8pt;font-weight:800;color:var(--violeta);margin-bottom:2mm}
+.caso p{font-style:italic}
+.mitos{margin:4mm 0}
+.mito{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:4mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.mito .m{color:var(--gris)}
+.mito .m b,font-family:'Manrope',sans-serif;.mito .r b{display:block;font-size:7.5pt;font-weight:800;margin-bottom:1mm}
+.mito .m b{color:#A63D3D}
+.mito .r b{color:#2D6A4F}
+
+/* 6. pausa: foto grande, frase y dato */
+.pausa .foto{position:absolute;left:0;right:0;top:0;height:168mm;background-size:cover;background-position:center}
+.pausa .texto{position:absolute;left:22mm;right:22mm;top:180mm;bottom:20mm;display:grid;grid-template-columns:1.35fr 1fr;gap:12mm;align-items:start}
+.pausa .frase{font-family:'Newsreader',serif;font-size:25pt;line-height:1.18;margin:0;color:var(--tinta)}
+.pausa .frase small{display:block;font-family:'Manrope',sans-serif;font-size:8.5pt;color:var(--gris);margin-top:4mm}
+.pausa .dato{border-top:3px solid var(--violeta);padding-top:4mm}
+.pausa .dato .cifra{font-family:'Newsreader',serif;font-size:46pt;line-height:1;color:var(--violeta)}
+.pausa .dato p{font-family:'Manrope',sans-serif;font-size:9.5pt;margin:2mm 0}
+.pausa .dato small{font-family:'Manrope',sans-serif;font-size:7.5pt;color:var(--gris)}
+.pausa .credito{position:absolute;right:6mm;top:160mm;color:rgba(255,255,255,.8);font-size:6pt}
+
+/* 7. pedir ayuda */
+.ayuda{background:var(--tinta);color:#fff;border-radius:3mm;padding:8mm;margin:8mm 0;break-inside:avoid}
+.ayuda h3{font-family:'Newsreader',serif;font-weight:400;font-size:22pt;margin:0 0 3mm;color:#fff}
+.ayuda .tels{display:flex;gap:6mm;margin-top:5mm}
+.ayuda .tel{font-family:'Manrope',sans-serif;flex:1;background:rgba(255,255,255,.08);border-radius:2mm;padding:4mm}
+.ayuda .tel b{display:block;font-family:'Newsreader',serif;font-size:30pt;font-weight:400;line-height:1;color:color-mix(in srgb,var(--violeta) 35%,white)}
+
+/* 8. conclusión */
+.llevar{list-style:none;padding:0;margin:4mm 0}
+.llevar li{display:flex;gap:4mm;padding:3.5mm 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.llevar li::before{content:"✓";color:var(--violeta);font-weight:800}
+
+/* 9. fuentes y 10. autor */
+.fuentes ol{font-family:'Manrope',sans-serif;padding-left:5mm;font-size:8.6pt;color:var(--gris);line-height:1.5}
+.fuentes li{margin-bottom:2mm}
+.autor-ficha{display:grid;grid-template-columns:34mm 1fr;gap:8mm;align-items:start;margin-top:14mm;padding-top:8mm;border-top:1px solid var(--linea)}
+.autor-ficha .ini{width:34mm;height:34mm;border-radius:50%;background:var(--violeta);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Newsreader',serif;font-size:30pt}
+.autor-ficha .ini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.autor-ficha h3{font-size:20pt;margin:0}
+.autor-ficha .rol{font-family:'Manrope',sans-serif;color:var(--violeta);font-weight:700;font-size:9pt;margin-bottom:3mm}
+
+/* 11. contraportada */
+.contra{background:var(--tinta);color:#fff}
+.contra .dentro{position:absolute;left:22mm;right:22mm;bottom:26mm}
+.contra .resumen{font-family:'Newsreader',serif;font-size:21pt;line-height:1.25;margin-bottom:16mm;max-width:150mm}
+.contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
+.contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
+.contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}
+</style></head><body>
+<section class="completa portada"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1785271331829-fd77d8a9c5f9?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="velo"></div><div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div><div class="bloque"><span class="tipo">Guía prác­ti­ca</span><h1>Comprende tu ansiedad mínima y cuídate</h1><p class="sub">Descubre las claves para interpretar tu bienestar emocional actual y mantén tu equilibrio cotidiano con pautas prácticas.</p><div class="autor"><div><strong>Adrián Sánchez Sa­ma­nie­go</strong>Psi­có­lo­go clínico</div><div>30 de noviembre de 2026</div></div></div><div class="credito">Foto: Uns­plash</div></section>
+<section class="hoja limpia"><div class="creditos"><p class="der">© 2026 Adrián Sánchez Sa­ma­nie­go y AURZANE. Todos los derechos reservados.</p><p>Queda prohibida la reproducción total o parcial de esta guía, por cualquier medio, sin permiso escrito del autor. Se permite citar fragmentos breves indicando la fuente.</p><h4>Cómo citar esta guía</h4><p>Sánchez Sa­ma­nie­go, A. (2026). Com­pren­de tu an­sie­dad mínima y cuídate. AURZANE. https://mind.aurzane.com/guias/an­sie­dad-minima/</p><h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p><h4>Edición</h4><p>Primera edición: 30 de noviembre de 2026. Revisado por Adrián Sánchez Sa­ma­nie­go, psi­có­lo­go clínico.<br>Fotografías: Uns­plash.</p><p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>
+<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li><li><span>01</span>Qué significa tu resultado</li><li><span>02</span>Qué puedes notar en tu día a día</li><li><span>03</span>Qué hacer esta semana</li><li><span>04</span>Cuándo pedir ayuda</li><li><span>05</span>Un caso de consulta</li><li><span>06</span>Mitos y realidades</li><li class="extra"><span>·</span>Para llevarte</li><li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>
+<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2><p>Te damos la bien­ve­ni­da a esta guía pensada para acom­pa­ñar­te a en­ten­der mejor tu bien­es­tar emo­cio­nal re­cien­te. Si has com­ple­ta­do el cues­tio­na­rio y tu re­sul­ta­do se sitúa en la franja más baja, este espacio te ayudará a des­cu­brir qué sig­ni­fi­ca exac­ta­men­te y cómo cuidar de ti.</p><p>El pro­pó­si­to de este re­co­rri­do es ofre­cer­te una mirada cercana y útil sobre tus emo­cio­nes co­ti­dia­nas. Vamos a ex­plo­rar juntos cómo fun­cio­na tu sistema ner­vio­so cuando todo marcha con calma y de qué manera puedes pre­ser­var esa es­ta­bi­li­dad sin es­fuer­zo ex­ce­si­vo.</p></section>
+<section class="cap"><div class="num">01</div><h2>Qué significa tu resultado</h2><p class="entrada">Des­cu­bre qué hay detrás de tu pun­tua­ción y por qué tu sistema ner­vio­so fun­cio­na como un ter­mos­ta­to bien ca­li­bra­do.</p><p>Obtener una pun­tua­ción total de <strong>0 a 4 puntos</strong> en la escala de Tras­torno de An­sie­dad Ge­ne­ra­li­za­da de 7 ítems (GAD-7) sitúa tu re­sul­ta­do en la ca­te­go­ría de <strong>an­sie­dad mínima o rango norma/fun­cio­nal</strong>. El GAD-7 es un cues­tio­na­rio au­to­ad­mi­nis­tra­do breve va­li­da­do in­ter­na­cio­nal­men­te que evalúa la fre­cuen­cia e in­ten­si­dad de los sín­to­mas nu­clea­res de an­sie­dad durante las últimas dos semanas.</p>
+<p>En con­sul­ta te ex­pli­ca­ría este re­sul­ta­do en tres claves fun­da­men­ta­les:</p>
+<ol>
+<li><p><strong>Au­sen­cia de hi­per­ac­ti­va­ción pa­to­ló­gi­ca:</strong> Las 7 pre­gun­tas del test ex­plo­ran as­pec­tos como el ner­vio­sis­mo, la apren­sión, la ca­pa­ci­dad para con­tro­lar o detener las preo­cu­pa­cio­nes, la di­fi­cul­tad para re­la­jar­se, la in­quie­tud motora, la irri­ta­bi­li­dad y el temor a que ocurra algo te­rri­ble. Tu pun­tua­ción indica que, en los últimos 14 días, la mayoría de estos sín­to­mas han estado com­ple­ta­men­te au­sen­tes o han apa­re­ci­do de forma muy es­po­rá­di­ca e in­sig­ni­fi­can­te.</p></li>
+<li><p><strong>La an­sie­dad como me­ca­nis­mo adap­ta­ti­vo y bio­ló­gi­co:</strong> Estar en este rango no sig­ni­fi­ca que nunca sientas miedo, tensión o estrés. La an­sie­dad en niveles bajos a mo­de­ra­dos es una señal adap­ta­ti­va del sistema ner­vio­so au­tó­no­mo que te alerta ante retos o im­pre­vis­tos. En tu caso, tu sistema de res­pues­ta al estrés fun­cio­na como un ter­mos­ta­to bien ca­li­bra­do: se activa pun­tual­men­te cuando la si­tua­ción lo re­quie­re y vuelve de forma fluida a su estado basal de reposo cuando el es­tí­mu­lo des­apa­re­ce.</p></li>
+<li><p><strong>Fo­to­gra­fía tem­po­ral, no un rasgo in­mu­ta­ble:</strong> Es im­por­tan­te re­cor­dar que el GAD-7 mide el estado sin­to­má­ti­co de los últimos 15 días. Una pun­tua­ción de 0 a 4 con­fir­ma que tu salud emo­cio­nal re­cien­te es estable, pero debe en­ten­der­se como un in­di­ca­dor di­ná­mi­co de se­gui­mien­to.</p></li>
+</ol></section>
+<section class="cap"><div class="num">02</div><h2>Qué puedes notar en tu día a día</h2><p class="entrada">Aprende a re­co­no­cer en tu día a día los signos de una mente fle­xi­ble y un cuerpo sereno.</p><p>Cuando una persona obtiene una pun­tua­ción entre 0 y 4 en el GAD-7, su vi­ven­cia co­ti­dia­na suele ca­rac­te­ri­zar­se por una marcada <strong>au­to­rre­gu­la­ción emo­cio­nal y fle­xi­bi­li­dad mental</strong>. En su rutina ha­bi­tual observa lo si­guien­te:</p>
+<ul>
+<li><p><strong>A nivel cog­ni­ti­vo (pen­sa­mien­tos y foco aten­cio­nal):</strong></p>
+<ul>
+<li><p><strong>Control sobre la aten­ción:</strong> Si surge un pro­ble­ma o un pen­sa­mien­to in­có­mo­do, la persona puede elegir abor­dar­lo o pos­po­ner­lo sin que la mente quede atra­pa­da en bucles de ru­mia­ción o en es­ce­na­rios ca­tas­tró­fi­cos.</p></li>
+<li><p><strong>Preo­cu­pa­ción re­so­lu­ti­va:</strong> Las preo­cu­pa­cio­nes son pun­tua­les, rea­lis­tas y ligadas a si­tua­cio­nes con­cre­tas (un plazo laboral cercano, un com­pro­mi­so fa­mi­liar). Se enfocan en buscar so­lu­cio­nes prác­ti­cas en lugar de an­ti­ci­par des­gra­cias hi­po­té­ti­cas e im­pro­ba­bles.</p></li>
+</ul></li>
+<li><p><strong>A nivel so­má­ti­co (cuerpo y fi­sio­lo­gía):</strong></p>
+<ul>
+<li><p><strong>Patrón res­pi­ra­to­rio y car­dia­co sereno:</strong> La res­pi­ra­ción se man­tie­ne fluida y ma­yo­ri­ta­ria­men­te ab­do­mi­nal. No hay picos es­pon­tá­neos de ta­qui­car­dia, sen­sa­ción de opre­sión en el pecho ni hi­per­ven­ti­la­ción sin causa física.</p></li>
+<li><p><strong>Tensión mus­cu­lar normal:</strong> El cuerpo no acumula con­trac­tu­ras de­fen­si­vas per­sis­ten­tes en hombros, cuello o man­dí­bu­la.</p></li>
+<li><p><strong>Sueño re­pa­ra­dor:</strong> La con­ci­lia­ción y el man­te­ni­mien­to del des­can­so ocurren sin que las preo­cu­pa­cio­nes impidan dormir o pro­vo­quen des­per­ta­res so­bre­sal­ta­dos en mitad de la noche.</p></li>
+</ul></li>
+<li><p><strong>A nivel con­duc­tual e in­ter­per­so­nal:</strong></p>
+<ul>
+<li><p><strong>Au­sen­cia de con­duc­tas de evi­ta­ción:</strong> La persona afronta sus reunio­nes, tareas diarias, viajes o com­pro­mi­sos so­cia­les con na­tu­ra­li­dad, sin ne­ce­si­dad de buscar “señales de se­gu­ri­dad” ni pos­po­ner ac­ti­vi­da­des por miedo a pasarlo mal.</p></li>
+<li><p><strong>Re­la­cio­nes in­ter­per­so­na­les fluidas:</strong> Man­tie­ne un nivel ra­zo­na­ble de pa­cien­cia y to­le­ran­cia, sin mostrar arran­ques de irri­ta­bi­li­dad o brus­que­dad cau­sa­dos por ago­ta­mien­to o so­bre­ac­ti­va­ción ner­vio­sa.</p></li>
+</ul></li>
+</ul></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1779469828066-b49f05288219?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">Por muy larga que sea la tormenta, el sol siempre vuelve a brillar entre las nubes.<small>Khalil Gibran (1883-1931)</small></p><div></div></div></section>
+<section class="cap"><div class="num">03</div><h2>Qué hacer esta semana</h2><p class="entrada">Conoce pautas sen­ci­llas y efec­ti­vas para man­te­ner tu tran­qui­li­dad y tus buenos hábitos de des­can­so y mo­vi­mien­to.</p><p>Aunque tu nivel sin­to­má­ti­co sea mínimo, la salud emo­cio­nal no es un estado es­tá­ti­co, sino un hábito que se cultiva. Esta semana el ob­je­ti­vo no es “tratar” un pro­ble­ma, sino <strong>for­ta­le­cer tu re­si­lien­cia ner­vio­sa y con­so­li­dar he­rra­mien­tas de au­to­rre­gu­la­ción</strong>.</p>
+<p>A con­ti­nua­ción se de­ta­llan 5 pautas es­truc­tu­ra­das con ejer­ci­cios prác­ti­cos para in­cor­po­rar en tu día a día:</p>
+<h4 id="paso-1.-establece-una-rutina-de-desconexión-y-pausas-conscientes-con-la-técnica-5-4-3-2-1"><strong>Paso 1. Es­ta­ble­ce una rutina de des­co­ne­xión y “pausas cons­cien­tes” con la Técnica 5-4-3-2-1</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> El estrés acu­mu­la­do a lo largo del día puede elevar si­len­cio­sa­men­te los niveles de cor­ti­sol. Rea­li­zar breves pausas de anclaje sen­so­rial o <em>groun­ding</em> ayuda a regular el nervio vago y de­vuel­ve la aten­ción al momento pre­sen­te.</p></li>
+<li><p><strong>Cómo prac­ti­car la técnica 5-4-3-2-1 paso a paso:</strong></p>
+<ul>
+<li><p><strong>Detente durante 2 minutos</strong> en mitad de tu jornada (por ejemplo, a mitad de la mañana o al ter­mi­nar de tra­ba­jar) y adopta una postura cómoda con la espalda recta.</p></li>
+<li><p><strong>Iden­ti­fi­ca 5 cosas que puedas ver a tu al­re­de­dor:</strong> Observa de­ta­lles con­cre­tos (el brillo de una taza, la textura de una mesa, una sombra en la pared).</p></li>
+<li><p><strong>Iden­ti­fi­ca 4 cosas que puedas tocar o sentir:</strong> El peso de tu cuerpo sobre la silla, la textura de tu ropa, la tem­pe­ra­tu­ra del aire en tus manos o el con­tac­to de tus pies con el suelo.</p></li>
+<li><p><strong>Iden­ti­fi­ca 3 sonidos pre­sen­tes:</strong> Escucha sonidos lejanos (el tráfico, el viento) o cer­ca­nos (el zumbido de un aparato, el ritmo de tu propia res­pi­ra­ción).</p></li>
+<li><p><strong>Iden­ti­fi­ca 2 olores a tu al­re­de­dor:</strong> El olor del café, la fra­gan­cia de tu jabón o sim­ple­men­te el aire que inhalas.</p></li>
+<li><p><strong>Iden­ti­fi­ca 1 sabor:</strong> Percibe el sabor de tu boca, da un sorbo de agua o nota el regusto de un ali­men­to.</p></li>
+<li><p><em>Re­sul­ta­do es­pe­ra­do:</em> Una sen­sa­ción in­me­dia­ta de calma mental y re­co­ne­xión cor­po­ral.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-2.-entrena-el-control-autonómico-mediante-la-respiración-diafragmática-acompasada"><strong>Paso 2. Entrena el control au­to­nó­mi­co me­dian­te la Res­pi­ra­ción Dia­frag­má­ti­ca Acom­pa­sa­da</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> La res­pi­ra­ción es el único canal del sistema ner­vio­so au­tó­no­mo sobre el cual tenemos control vo­lun­ta­rio directo. Activar el dia­frag­ma al res­pi­rar envía una señal bio­ló­gi­ca de se­gu­ri­dad al cerebro.</p></li>
+<li><p><strong>Guía de prác­ti­ca diaria (5 a 10 minutos al día):</strong></p>
+<ol>
+<li><p>Sién­ta­te o acués­ta­te en un lugar tran­qui­lo. Coloca una mano sobre tu pecho y la otra sobre tu abdomen (debajo de las cos­ti­llas).</p></li>
+<li><p>Inhala len­ta­men­te por la nariz en <strong>4 se­gun­dos</strong>, di­ri­gién­do­te a elevar la mano de la barriga mien­tras la mano del pecho se man­tie­ne lo más quieta posible.</p></li>
+<li><p>Mantén sua­ve­men­te el aire en tus pul­mo­nes durante <strong>2 a 4 se­gun­dos</strong>.</p></li>
+<li><p>Exhala des­pa­cio por la boca durante <strong>6 se­gun­dos</strong>, sin­tien­do cómo el abdomen se hunde de forma suave.</p></li>
+<li><p>Repite este ciclo de res­pi­ra­ción 4-4-6 de 8 a 10 veces. Prac­ti­car­lo al des­per­tar o antes de dormir ayuda a man­te­ner la va­ria­bi­li­dad de la fre­cuen­cia car­dia­ca en niveles óptimos.</p></li>
+</ol></li>
+</ul>
+<h4 id="paso-3.-aplica-la-higiene-de-preocupaciones-y-diferencia-problemas-reales-de-hipótesis"><strong>Paso 3. Aplica la “Higiene de Preo­cu­pa­cio­nes” y di­fe­ren­cia pro­ble­mas reales de hi­pó­te­sis</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Incluso con an­sie­dad mínima, es ha­bi­tual que de vez en cuando asome algún pen­sa­mien­to de tipo <em>“¿Y si pasa X?”</em>. Apren­der a cla­si­fi­car las preo­cu­pa­cio­nes evita que se trans­for­men en ru­mia­ción.</p></li>
+<li><p><strong>Ejer­ci­cio de triaje de pen­sa­mien­tos:</strong></p>
+<ul>
+<li><p>Cuando apa­rez­ca una in­quie­tud en tu mente, hazte dos pre­gun­tas claras:</p>
+<ol>
+<li><p><em>¿Se trata de un pro­ble­ma prác­ti­co, actual y sobre el cual puedo actuar hoy?</em></p>
+<ul>
+<li><strong>Si la res­pues­ta es SÍ:</strong> Aplica la re­so­lu­ción de pro­ble­mas en 3 pasos: define el ob­je­ti­vo con­cre­to, elige la mejor opción rea­li­za­ble y pro­gra­ma en tu agenda el momento para eje­cu­tar­la.</li>
+</ul></li>
+<li><p><em>¿Es una preo­cu­pa­ción hi­po­té­ti­ca sobre un futuro in­cier­to e in­con­tro­la­ble (un “¿Y si…?”)?</em></p>
+<ul>
+<li><strong>Si la res­pues­ta es NO PUEDO HACER NADA AHORA:</strong> Pon en prác­ti­ca la técnica del <strong>re-enfoque aten­cio­nal</strong>: toma nota mental de la idea y de­vuel­ve ac­ti­va­men­te tu aten­ción a la tarea física que estabas rea­li­zan­do uti­li­zan­do tus sen­ti­dos.</li>
+</ul></li>
+</ol></li>
+</ul></li>
+</ul>
+<h4 id="paso-4.-preserva-tus-hábitos-de-regulación-neurobiológica-ejercicio-y-descanso"><strong>Paso 4. Pre­ser­va tus hábitos de re­gu­la­ción neu­ro­bio­ló­gi­ca (Ejer­ci­cio y Des­can­so)</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> El ejer­ci­cio físico regular actúa como un an­sio­lí­ti­co natural al liberar en­dor­fi­nas y reducir las hor­mo­nas del estrés (cor­ti­sol y adre­na­li­na).</p></li>
+<li><p><strong>Pautas de op­ti­mi­za­ción semanal:</strong></p>
+<ul>
+<li><p><strong>Mo­vi­mien­to físico:</strong> Realiza al menos 150 minutos se­ma­na­les de ac­ti­vi­dad ae­ró­bi­ca mo­de­ra­da (caminar a buen ritmo, nadar, montar en bi­ci­cle­ta) o prác­ti­cas cuerpo-mente como yoga o es­ti­ra­mien­tos.</p></li>
+<li><p><strong>Higiene de es­ti­mu­lan­tes:</strong> Limita la ingesta de cafeína, bebidas ener­gé­ti­cas o teína a partir de las pri­me­ras horas de la tarde para pro­te­ger la calidad del sueño pro­fun­do.</p></li>
+<li><p><strong>Ventana de des­co­ne­xión noc­tur­na:</strong> Apaga pan­ta­llas e in­te­rrup­cio­nes di­gi­ta­les al menos 45 minutos antes de acos­tar­te. Si te cuesta dormir, lee un libro o escucha música tran­qui­la.</p></li>
+</ul></li>
+</ul>
+<h4 id="paso-5.-reevaluación-periódica-de-autochequeo"><strong>Paso 5. Re­eva­lua­ción pe­rió­di­ca de au­to­che­queo</strong></h4>
+<ul>
+<li><p><strong>¿Por qué sirve?</strong> Mo­ni­to­rear de forma pre­ven­ti­va tu nivel de bien­es­tar te permite de­tec­tar pe­que­ños cambios antes de que se con­so­li­den.</p></li>
+<li><p><strong>Acción:</strong> Pásate de nuevo el test GAD-7 dentro de 1 a 3 meses para con­fir­mar que tus pun­tua­cio­nes con­ti­núan en el rango mínimo (0–4).</p></li>
+</ul></section>
+<section class="cap"><div class="num">04</div><h2>Cuándo pedir ayuda</h2><p class="entrada">Iden­ti­fi­ca con cla­ri­dad en qué mo­men­tos con­vie­ne con­sul­tar con un es­pe­cia­lis­ta para cuidar tu salud emo­cio­nal.</p><p>Un re­sul­ta­do entre 0 y 4 es una ex­ce­len­te noticia que refleja es­ta­bi­li­dad actual. No obs­tan­te, es con­ve­nien­te conocer los um­bra­les clí­ni­cos y las señales de cambio por si en el futuro tu si­tua­ción per­so­nal, laboral o fa­mi­liar se vuelve más exi­gen­te:</p>
+<ol>
+<li><p><strong>Puntos de corte en re­eva­lua­cio­nes futuras:</strong></p>
+<ul>
+<li><p><strong>Pun­tua­ción de 5 a 9 en GAD-7:</strong> Indica el inicio de an­sie­dad leve. Re­quie­re au­men­tar las pautas de au­to­cui­da­do y mo­ni­to­ri­zar la evo­lu­ción.</p></li>
+<li><p><strong>Pun­tua­ción de 10 o más (≥10) en GAD-7:</strong> Es el <strong>punto de corte clínico es­tán­dar</strong> que indica la con­ve­nien­cia de rea­li­zar una eva­lua­ción clínica es­truc­tu­ra­da por parte de un pro­fe­sio­nal de la salud mental.</p></li>
+<li><p><strong>Pun­tua­ción de 3 o más (≥3) en el cues­tio­na­rio ul­tra­bre­ve GAD-2:</strong> Señala la ne­ce­si­dad de ad­mi­nis­trar la escala com­ple­ta e indagar más a fondo.</p></li>
+</ul></li>
+<li><p><strong>De­te­rio­ro o in­ter­fe­ren­cia en la vida diaria:</strong> Si notas que la tensión o los nervios em­pie­zan a di­fi­cul­tar tu ren­di­mien­to en el trabajo, la aten­ción a tu hogar o la calidad de tus re­la­cio­nes afec­ti­vas.</p></li>
+<li><p><strong>So­ma­ti­za­cio­nes per­sis­ten­tes:</strong> Apa­ri­ción sos­te­ni­da de mo­les­tias gas­tro­in­tes­ti­na­les, ce­fa­leas ten­sio­na­les, mareos, opre­sión en el pecho o in­som­nio con­ti­nuo de con­ci­lia­ción.</p></li>
+<li><p><strong>Picos agudos de pánico o des­con­trol:</strong> Sen­sa­ción re­pen­ti­na de miedo intenso acom­pa­ña­da de pal­pi­ta­cio­nes ace­le­ra­das, falta de aire o sen­sa­ción de irrea­li­dad.</p></li>
+</ol><div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises"><tr><td>España</td><td><b>024</b></td><td>línea de atención a la conducta suicida, 24 h</td></tr><tr><td>México</td><td><b>800 911 2000</b></td><td>Línea de la Vida, 24 h</td></tr><tr><td>Argentina</td><td><b>135</b></td><td>desde CABA y GBA; resto del país, 0800 345 1435</td></tr><tr><td>Colombia</td><td><b>106</b></td><td>línea de salud mental</td></tr><tr><td>Chile</td><td><b>*4141</b></td><td>prevención del suicidio, 24 h</td></tr><tr><td>Perú</td><td><b>113</b></td><td>opción 5, salud mental, 24 h</td></tr><tr><td>Ecuador</td><td><b>171</b></td><td>Ministerio de Salud Pública</td></tr><tr><td>Estados Unidos</td><td><b>988</b></td><td>atiende también en español, 24 h</td></tr></table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div></section>
+<section class="completa pausa"><div class="foto" style="background-image:url('https://images.unsplash.com/photo-1533061817303-fb5f0acb9248?w=1300&amp;q=60&amp;fit=crop&amp;auto=format')"></div><div class="credito">Foto: Uns­plash</div><div class="texto sin-dato"><p class="frase">En el corazón de todos los inviernos vive una primavera palpitante, y detrás de cada noche, viene una aurora sonriente.<small>Khalil Gibran (1883-1931)</small></p><div></div></div></section>
+<section class="cap"><div class="num">05</div><h2>Un caso de consulta</h2><p class="entrada">Lee un ejemplo real de con­sul­ta para ver cómo se vive este equi­li­brio en si­tua­cio­nes co­ti­dia­nas.</p><blockquote class="caso">
+<p><strong>El caso de Marcos (35 años, in­ge­nie­ro de soft­wa­re):</strong> Marcos acude a la pla­ta­for­ma tras rea­li­zar el test mo­ti­va­do por una con­ver­sa­ción con un com­pa­ñe­ro de trabajo que le sugirió eva­luar­se. En la prueba obtiene una pun­tua­ción de <strong>3 puntos</strong> (ha marcado 1 en <em>“Sen­tir­se ner­vio­so, ansioso o muy al­te­ra­do”</em> varios días y 1 en <em>“Di­fi­cul­tad para re­la­jar­se”</em> varios días, siendo 0 el resto de ítems).</p>
+<p>En la ex­plo­ra­ción verbal de con­sul­ta, Marcos explica que hace dos semanas su empresa lanzó una ac­tua­li­za­ción im­por­tan­te de soft­wa­re que le exigió hacer horas extra. Durante un par de noches le costó con­ci­liar el sueño pen­san­do en revisar el código. Sin embargo, en cuanto se com­ple­tó el lan­za­mien­to de la pla­ta­for­ma in­for­má­ti­ca, re­cu­pe­ró de in­me­dia­to sus ho­ra­rios nor­ma­les de des­can­so, volvió a salir a correr tres tardes por semana y dis­fru­tó del fin de semana sin rumiar sobre el trabajo.</p>
+<p>El caso de Marcos refleja per­fec­ta­men­te cómo una pun­tua­ción de 3 en el GAD-7 co­rres­pon­de a una <strong>an­sie­dad adap­ta­ti­va y tran­si­to­ria</strong>, ligada a una exi­gen­cia del entorno bien re­suel­ta, sin con­fi­gu­rar ninguna pa­to­lo­gía clínica.</p>
+</blockquote></section>
+<section class="cap mitos-cap"><div class="num">06</div><h2>Mitos y realidades</h2><p class="entrada">Despeja dudas ha­bi­tua­les y separa los mitos de la reali­dad sobre el fun­cio­na­mien­to de la an­sie­dad.</p><ul>
+<li><p><strong>Mito 1: “Una persona sana o psi­co­ló­gi­ca­men­te fuerte nunca debe sentir an­sie­dad, miedo ni ner­vio­sis­mo.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> La neu­ro­bio­lo­gía humana está di­se­ña­da para activar res­pues­tas de alerta ante es­tí­mu­los es­tre­san­tes. Pre­ten­der erra­di­car la an­sie­dad por com­ple­to es bio­ló­gi­ca­men­te im­po­si­ble e inade­cua­do; lo sa­lu­da­ble es que la ac­ti­va­ción sea pro­por­cio­nal al pro­ble­ma y des­apa­rez­ca al re­sol­ver­lo.</li>
+</ul></li>
+<li><p><strong>Mito 2: “Hacer ejer­ci­cios de res­pi­ra­ción o re­la­ja­ción solo sirve si ya tienes un pro­ble­ma grave de an­sie­dad.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> Las téc­ni­cas de des­ac­ti­va­ción fi­sio­ló­gi­ca (res­pi­ra­ción dia­frag­má­ti­ca, re­la­ja­ción pro­gre­si­va) son pre­ven­ti­vas y de en­tre­na­mien­to. Prac­ti­car­las en mo­men­tos de calma enseña a tu sistema ner­vio­so el camino de regreso a la re­la­ja­ción con mayor rapidez cuando surjan pe­rio­dos de estrés futuro.</li>
+</ul></li>
+<li><p><strong>Mito 3: “Si hoy saqué entre 0 y 4 puntos, sig­ni­fi­ca que mi per­so­na­li­dad es inmune al estrés y no ne­ce­si­to cui­dar­me.”</strong></p>
+<ul>
+<li><strong>Reali­dad:</strong> El GAD-7 es un ins­tru­men­to de cribado cen­tra­do en la <strong>última quin­ce­na</strong>. Es una ins­tan­tá­nea del momento actual. Si des­cui­das tus hábitos de sueño, ejer­ci­cio, nu­tri­ción o so­bre­car­gas tu agenda, tu vul­ne­ra­bi­li­dad a la an­sie­dad en los pró­xi­mos meses puede au­men­tar.</li>
+</ul></li>
+</ul></section>
+<section class="cap"><h2>Para llevarte</h2><ul class="llevar"><li>Tu pun­tua­ción actual refleja una au­sen­cia de hi­per­ac­ti­va­ción pa­to­ló­gi­ca y gran es­ta­bi­li­dad.</li><li>La an­sie­dad en niveles bajos actúa como un me­ca­nis­mo bio­ló­gi­co adap­ta­ti­vo y útil.</li><li>Este test ofrece una fo­to­gra­fía tem­po­ral de tus últimos días, no un rasgo fijo.</li><li>Dis­fru­tas de una notable au­to­rre­gu­la­ción emo­cio­nal y fle­xi­bi­li­dad mental en tu rutina.</li></ul></section>
+<section class="cap fuentes"><h2>Fuentes</h2><ol><li>Spitzer, R. L., Kroenke, K., Wi­lliams, J. B. W. y Löwe, B. (2006). A brief measure for as­ses­sing ge­ne­ra­li­zed anxiety di­sor­der: The GAD-7. Ar­chi­ves of In­ter­nal Me­di­ci­ne, 166(10), 1092-1097.</li><li>Ser­vi­cio Andaluz de Salud. (s. f.). Guía de prác­ti­ca clínica: Tra­ta­mien­to del tras­torno de an­sie­dad ge­ne­ra­li­za­da. Junta de An­da­lu­cía.</li><li>UNICEF. (s. f.). Guía para manejar la an­sie­dad. Fondo de las Na­cio­nes Unidas para la In­fan­cia.</li><li>Uni­ver­sity of Exeter, CEDAR. (s. f.). Ges­tio­nar sus preo­cu­pa­cio­nes. Centre for Cli­ni­cal Neu­ropsy­cho­logy Re­search.</li><li>Barlow, D. H. et al. (s. f.). El Pro­to­co­lo Uni­fi­ca­do para el Tra­ta­mien­to Trans­diag­nós­ti­co de los Tras­tor­nos Emo­cio­na­les. Fa­cul­tad de Psi­co­lo­gía, Uni­ver­si­dad de Buenos Aires.</li><li>Círculo de Es­tu­dios para la Paz. (s. f.). La an­sie­dad ge­ne­ra­li­za­da y su tra­ta­mien­to basado en mind­ful­ness.</li><li>Psyred. (s. f.). Técnica de groun­ding 5-4-3-2-1: ejer­ci­cio guiado.</li><li>Psi­co­on­có­lo­gos. (s. f.). Téc­ni­cas de des­ac­ti­va­ción.</li><li>Mentaal. (s. f.). Escala del Tras­torno de An­sie­dad Ge­ne­ra­li­za­da (GAD-7).</li><li>Varios autores. (s. f.). Evi­den­cia psi­co­mé­tri­ca del Cues­tio­na­rio sobre la Salud del Pa­cien­te (PHQ-9) y Escala de An­sie­dad Ge­ne­ra­li­za­da (GAD-7).</li><li>Colegio Oficial de Médicos de Segovia. (s. f.). Guía de buena prác­ti­ca clínica.</li></ol><div class="autor-ficha"><div class="ini">AS</div><div><h3>Adrián Sánchez Samaniego</h3><div class="rol">Psi­có­lo­go clínico</div><p>Psi­có­lo­go clínico con ex­pe­rien­cia en ado­les­cen­tes, adultos y per­so­nas mayores, en eva­lua­ción psi­co­ló­gi­ca y en orien­ta­ción. Creador de AURZANE, un pro­yec­to de psi­co­lo­gía y apren­di­za­je con base cien­tí­fi­ca.</p></div></div></section>
+<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">Una guía cercana para entender tu bienestar actual, mantener tu equilibrio emocional cotidiano y cuidar de tu salud mental con sencillez.</p><div class="marca">AURZANE</div><div class="web">Psicología, aprendizaje y bienestar con base científica · aurzane.com</div></div></section>
+</body></html>
