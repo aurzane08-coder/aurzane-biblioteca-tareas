@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-11-30",
+  "id": "ia-la-excelsitud-del-arte_202611",
+  "tipo": "libro",
+  "titulo": "LA EXCELSITUD DEL ARTE",
+  "url": "https://archive.org/details/la-excelsitud-del-arte_202611",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/la-excelsitud-del-arte_202611/LA%20EXCELSITUD%20DEL%20ARTE.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
   "id": "oa-W7240936666",
   "tipo": "libro",
   "titulo": "The Ephemeral Group Process Explained: Group Communication, Governance Design, and Community Practice",
@@ -3270,17 +3281,6 @@
   "tipo": "estudio",
   "titulo": "Psychological adjustment under dual pressures: a bibliometric analysis of the impact of academic stress and employment anxiety on college students' mental healt",
   "url": "https://europepmc.org/article/PMC/PMC13782237",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13777642.1/PMC13777642.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-21",
-  "id": "pmc-PMC13778612",
-  "tipo": "estudio",
-  "titulo": "The gasdermin family in depression-associated neuroinflammation: established evidence, emerging mechanisms, and therapeutic perspectives",
-  "url": "https://europepmc.org/article/PMC/PMC13778612",
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13777642.1/PMC13777642.1.pdf"
