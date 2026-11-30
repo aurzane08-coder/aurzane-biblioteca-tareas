@@ -1,0 +1,27 @@
+name: Ebooks (PDF + EPUB)
+# Reúne guías de autor en libros (guias-autor/ebooks/*.json → ebook.py). Deja PDF, EPUB y portada en la rama «ebooks» y como artefacto.
+on:
+  workflow_dispatch:
+    inputs:
+      libros: { description: 'nombres separados por espacios (vacío = todos)', required: false, default: '' }
+permissions:
+  contents: write
+jobs:
+  ebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Herramientas
+        run: |
+          pip install -q playwright pyphen pillow && python3 -m playwright install --with-deps chromium >/dev/null
+          sudo apt-get install -y -q poppler-utils pandoc >/dev/null
+      - name: Generar
+        run: cd guias-autor && python3 -u ebook.py ${{ github.event.inputs.libros }}
+      - uses: actions/upload-artifact@v4
+        with: { name: ebooks, path: guias-autor/salida/ebooks/ }
+      - name: Guardar en la rama ebooks
+        run: |
+          cd guias-autor/salida/ebooks && rm -f *.html && git init -q && git checkout -q -b ebooks && git add -A \
+            && git -c user.name=aurzane-bot -c user.email=bot@aurzane.com commit -q -m "Ebooks" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ebooks
