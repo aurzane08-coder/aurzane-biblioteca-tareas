@@ -215,6 +215,32 @@ def sin_color_mix(css):
     return re.sub(r'color-mix\(in srgb,\s*([^,]+?)\s+(\d+)%,\s*([^)]+\)?)\s*\)', mezcla, css)
 
 
+def portada_html(url, velo):
+    """Foto de portada con el velo ya pintado en la imagen (30/11/2026). Un degradado CSS con transparencia se guarda en el PDF
+    como sombreado con máscara, y algunos visores (Vista Previa, visores de navegador) lo pintaban rosa. Con el velo dentro de la
+    foto todos los visores muestran lo mismo. Sin red, se deja el degradado CSS."""
+    try:
+        import io, base64, urllib.request
+        from PIL import Image
+        im = Image.open(io.BytesIO(urllib.request.urlopen(re.sub(r'w=\d+', 'w=1600', url), timeout=20).read())).convert('RGB')
+        W, H = 1240, 1754   # A4 a 150 ppp, recorte centrado como background-size:cover
+        k = max(W / im.width, H / im.height); im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+        x, y = (im.width - W) // 2, (im.height - H) // 2; im = im.crop((x, y, x + W, y + H))
+        c = tuple(int(velo[i:i + 2], 16) for i in (1, 3, 5))
+        paradas = [(0, .55), (.24, 0), (.42, 0), (.64, .78), (1, 1)]
+        def alfa(f):
+            for (a, va), (b, vb) in zip(paradas, paradas[1:]):
+                if f <= b: return va + (vb - va) * (f - a) / (b - a)
+            return 1
+        mask = Image.new('L', (1, H)); mask.putdata([round(255 * alfa(j / (H - 1))) for j in range(H)])
+        im = Image.composite(Image.new('RGB', (W, H), c), im, mask.resize((W, H)))
+        b = io.BytesIO(); im.save(b, 'JPEG', quality=86, optimize=True)
+        return f'<div class="foto" style="background-image:url(data:image/jpeg;base64,{base64.b64encode(b.getvalue()).decode()})"></div>'
+    except Exception as ex:
+        print('portada sin velo pintado:', ex)
+        return f'<div class="foto" style="background-image:url(\'{html.escape(url)}\')"></div><div class="velo"></div>'
+
+
 def fecha_larga(iso):
     d = datetime.date.fromisoformat(iso)
     return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
@@ -268,7 +294,7 @@ def guia(g):
          f'<style>{css}</style></head><body>']
     # 1. portada
     po = g.get('portada') or {}
-    h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po.get("foto", ""))}\')"></div><div class="velo"></div>'
+    h.append(f'<section class="completa portada">' + portada_html(po.get("foto", ""), _velo if not g.get("color_portada") else g["color_portada"]) + ''
              f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
              f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"], False)}</h1>'
              + (f'<p class="sub">{t(g["subtitulo"], False)}</p>' if g.get('subtitulo') else '')

@@ -87,7 +87,7 @@ def libro(cfg):
     h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(cfg["titulo"], False)}</title>',
          '<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
          f'<style>{css}</style></head><body>']
-    h.append(f'<section class="completa portada"><div class="foto" style="background-image:url(\'{html.escape(po["foto"])}\')"></div><div class="velo"></div>'
+    h.append(f'<section class="completa portada">' + G.portada_html(po["foto"], velo) + ''
              f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
              f'<div class="bloque"><span class="tipo">{t(cfg.get("etiqueta", "Guía práctica"), False)}</span><h1>{t(cfg["titulo"], False)}</h1>'
              f'<p class="sub">{t(cfg.get("subtitulo"), False)}</p>'
