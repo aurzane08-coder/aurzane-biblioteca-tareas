@@ -57,8 +57,8 @@ Frases disponibles (id: texto (autor)):
 Devuelve SOLO un JSON con estas claves, en español de España, claro y cálido, tuteando, sin rayas largas (—), sin emojis y sin prometer curas:
 - "titulo": título atractivo para la portada, de 3 a 8 palabras, que despierte interés y diga de qué trata (puede ser una pregunta). No uses dos puntos.
 - "subtitulo": una frase de 12 a 22 palabras que explique qué encontrará el lector.
-- "introduccion": lista de 2 o 3 párrafos breves (40 a 80 palabras cada uno) que reciban al lector según su resultado, sin repetir el texto del autor.
-- "entradas": lista de {len(caps)} frases breves (10 a 22 palabras), una para abrir cada capítulo, en este orden: {' | '.join(c['titulo'] for c in caps)}.{chr(10) + '- "usos": lista de ' + str(len(caps)) + ' frases (15 a 30 palabras), una por capítulo y en el mismo orden, que digan cuándo y durante cuánto tiempo conviene usar ese ejercicio, fieles al texto.' if g.get('compacta') else ''}
+- "introduccion": lista de 4 o 5 párrafos (de 70 a 110 palabras cada uno, unas 400 palabras en total) que reciban al lector según su resultado: qué mide el test y por qué importa, qué significa estar en este rango, qué va a encontrar en la guía y cómo aprovecharla. Usa la información del texto del autor con tus propias palabras, sin copiar frases enteras, y sin añadir datos que no estén en él.
+- "entradas": lista de {len(caps)} frases breves (10 a 22 palabras), una para abrir cada capítulo, en este orden: {' | '.join(c['titulo'] for c in caps)}.{chr(10) + '- "usos": lista de ' + str(len(caps)) + ' frases (15 a 30 palabras), una por capítulo y en el mismo orden, que digan cuándo y durante cuánto tiempo conviene usar ese ejercicio, fieles al texto.' + chr(10) + '- "consejos": lista de ' + str(len(caps)) + ' consejos prácticos (25 a 45 palabras), uno por capítulo y en el mismo orden, con el error más frecuente al practicarlo y cómo evitarlo.' if g.get('compacta') else ''}
 - "conclusion": lista de 4 o 5 ideas clave para llevarse (máximo 20 palabras cada una), fieles al texto del autor.
 - "dato": un dato numérico que aparezca LITERALMENTE en el texto del autor, con {{"cifra": "la cifra tal cual (por ejemplo 89 %)", "texto": "qué significa en una frase de máximo 25 palabras", "fuente": "la fuente que cita el texto (estudio, guía o escala)"}}. Si el texto no trae ninguna cifra con fuente, pon null. No inventes cifras.
 - "frases": lista con 2 ids de la lista de frases, las que mejor acompañen a este lector (tono esperanzador o sereno, nunca negativo, amenazante ni que culpe). Si ninguna encaja, lista vacía.
@@ -74,7 +74,7 @@ def validar(g, d, cand):
     todo = ' '.join(texto(c['html']) for c in g['capitulos'])
     limpia = lambda s: str(s or '').replace('—', ', ').replace('–', '-').strip()
     out = {'titulo': (TITULOS.get(g['slug']) or [limpia(d['titulo']).rstrip('.')])[0], 'subtitulo': (TITULOS.get(g['slug']) or [None, limpia(d.get('subtitulo'))])[1],
-           'introduccion': [limpia(x) for x in (d.get('introduccion') or [])][:3],
+           'introduccion': [limpia(x) for x in (d.get('introduccion') or [])][:5],
            'conclusion': [limpia(x) for x in (d.get('conclusion') or [])][:5], 'contra': limpia(d.get('contra'))}
     ent = d.get('entradas') or []
     if len(ent) >= len(g['capitulos']):
@@ -82,6 +82,9 @@ def validar(g, d, cand):
     usos = d.get('usos') or []
     if g.get('compacta') and len(usos) >= len(g['capitulos']):
         for c, u in zip(g['capitulos'], usos): c['uso'] = limpia(u)
+    cons = d.get('consejos') or []
+    if g.get('compacta') and len(cons) >= len(g['capitulos']):
+        for c, u in zip(g['capitulos'], cons): c['consejo'] = limpia(u)
     dato = d.get('dato') if isinstance(d.get('dato'), dict) else None
     if dato and dato.get('cifra'):
         num = re.sub(r'[^0-9,.]', '', dato['cifra']).strip('.,')
@@ -110,7 +113,7 @@ def main(slugs, rehacer=False):
         g.update(validar(g, d, cand)); g['enriquecida'] = True
         json.dump(g, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         hechas += 1; print('ok', slug, '·', g['titulo'], flush=True)
-        if hechas >= int(os.environ.get('MAX_GUIAS') or 20): break
+        if hechas >= int(os.environ.get('MAX_GUIAS') or 60): break
     print('Guías completadas:', hechas)
 
 

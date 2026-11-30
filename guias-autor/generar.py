@@ -67,6 +67,10 @@ def _fotos(temas, semilla, usadas, sin_rosa=True):
     veto = re.compile(r'(text|words?|quote|sign|poster|blood|cigar|alcohol|beer|wine|weapon|scream|window frame|buddha|statue|religio|church|cross|temple|smil|laugh|selfie|praying|candle)', re.I)
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
+        bueno = re.compile(r'(sea|ocean|lake|river|mountain|forest|tree|sky|cloud|sunrise|dawn|morning|field|beach|shore|water|nature|landscape|flower|leaf|leaves|light|path|road|horizon|mist|fog|silhouette|window|bed|sleep|night|stars|garden|meadow|hill|valley)', re.I)
+        malo = re.compile(r'(office|laptop|computer|desk|meeting|phone|screen|headphone|keyboard|paper|document|stock)', re.I)
+        lista.sort(key=lambda x: (bool(malo.search(x.get('t', ''))), not bueno.search(x.get('t', ''))))
+        lista = lista[:max(6, len(lista) // 2)]   # solo la mitad mejor puntuada
         n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
         for k in range(len(lista)):
             x = lista[(n + k) % len(lista)]
@@ -93,7 +97,35 @@ def _frase(temas, semilla, usadas):
 
 try: TITULOS = json.load(open(os.path.join(AQUI, 'titulos.json'), encoding='utf-8'))   # títulos y subtítulos escritos a mano
 except Exception: TITULOS = {}
+def colores_foto(url):
+    """Color del velo de portada a partir de la foto (30/11/2026, a Adrian no le gustaba el rosa que salía al mezclar):
+    el tono dominante de la mitad de abajo, muy oscuro para el velo y muy claro para la marca. Los tonos rosa o magenta
+    se llevan a azul petróleo. Sin red (pruebas locales) devuelve un azul noche neutro."""
+    import colorsys
+    try:
+        import io, urllib.request
+        from PIL import Image
+        im = Image.open(io.BytesIO(urllib.request.urlopen(re.sub(r'w=\d+', 'w=160', url), timeout=15).read())).convert('RGB').resize((48, 64))
+        px = [im.getpixel((x, y)) for x in range(48) for y in range(28, 64)]
+        hs = []
+        for r, g, b in px:
+            h, l, sa = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+            if .1 < l < .9 and sa > .12: hs.append((h, sa))
+        if len(hs) < 40: h, sa = .58, .35
+        else:
+            import math
+            x = sum(math.cos(2 * math.pi * a) * w for a, w in hs); y = sum(math.sin(2 * math.pi * a) * w for a, w in hs)
+            h = (math.atan2(y, x) / (2 * math.pi)) % 1; sa = min(.55, sum(w for _, w in hs) / len(hs) + .1)
+    except Exception: h, sa = .58, .35
+    if .72 < h < .99 or h < .02: h = .53        # rosa, magenta o rojo puro: azul petróleo
+    hexa = lambda h, l, sa: '#%02X%02X%02X' % tuple(round(v * 255) for v in colorsys.hls_to_rgb(h, l, sa))
+    return hexa(h, .11, sa), hexa(h, .88, min(.6, sa + .1)), hexa(h, .42, min(.5, sa))
+
+
 PORTADAS = ['#16365F', '#0E4F55', '#1D4A2C', '#0B3A4A', '#26306A', '#1F4E6E', '#38461C', '#14504A', '#2B3F5C', '#4A3A12']
+TEMA_NOMBRE = {'ansiedad': 'ansiedad', 'depresion': 'depresión', 'estres': 'estrés', 'autoestima': 'autoestima', 'burnout': 'burnout', 'sueno': 'sueño',
+               'personalidad': 'personalidad', 'soledad': 'soledad', 'bienestar': 'bienestar', 'resiliencia': 'resiliencia', 'autocompasion': 'autocompasión',
+               'autoeficacia': 'autoeficacia', 'habitos': 'hábitos saludables', 'tdah': 'TDAH'}
 USADAS = {}   # fotos ya usadas por tema en esta pasada: cada guía de un mismo tema lleva fotos distintas
 
 
@@ -198,13 +230,14 @@ def guia(g):
     _hermanas = sorted(x[:-5] for x in os.listdir(os.path.join(AQUI, 'textos')) if x.endswith('.json') and json.load(open(os.path.join(AQUI, 'textos', x), encoding='utf-8')).get('tema') == g.get('tema'))
     _k = _hermanas.index(g['slug']) if g['slug'] in _hermanas else int(hashlib.md5(g['slug'].encode()).hexdigest(), 16)
     _base = int(hashlib.md5((g.get('tema') or '').encode()).hexdigest(), 16)
-    css = css.replace('--papel:#FFFFFF', '--papel:#FFFFFF;--portada:' + (g.get('color_portada') or PORTADAS[(_base + _k) % len(PORTADAS)]))
-    css = css.replace('var(--pie, "")', json.dumps(f'{g.get("tipo", "Guía práctica")} · {tema} · AURZANE', ensure_ascii=False))
+    _velo, _luz, _medio = colores_foto((g.get('portada') or {}).get('foto') or '')
+    css = css.replace('--papel:#FFFFFF', f'--papel:#FFFFFF;--portada:{g.get("color_portada") or _velo};--luz:{_luz};--medio:{_medio}')
+    css = css.replace('var(--pie, "")', json.dumps(f'{a["nombre"]}, {a.get("rol", "").lower()}  ·  {g.get("tipo", "Guía práctica")}: {TEMA_NOMBRE.get(tema, tema)}  ·  AURZANE', ensure_ascii=False))
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE. https://mind.aurzane.com/guias/{g["slug"]}/'
     secs = g.get('secciones') or []
     h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(g["titulo"], False)}</title>',
-         '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
+         '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
          f'<style>{css}</style></head><body>']
     # 1. portada
     po = g.get('portada') or {}
@@ -238,11 +271,12 @@ def guia(g):
              + ''.join(f'<p>{t(p)}</p>' for p in g.get('introduccion') or []) + '</section>')
     # 5. capítulos, con las pausas (6) y el recuadro de ayuda (7) al final de «Cuándo pedir ayuda»
     for i, c in enumerate(caps, 1):
-        cuerpo = partir_html(c['html'])
+        cuerpo = partir_html(re.sub(r'<h[1-6][^>]*>\s*</h[1-6]>', '', c['html']))
         ayuda = AYUDA if (c['titulo'].startswith('Cuándo pedir ayuda') or (g.get('ayuda') and i == len(caps))) else ''
         clase = ' mitos-cap' if c['titulo'].startswith('Mitos') else ''
         if g.get('compacta'): clase += ' compacta'
         if c.get('uso'): cuerpo += f'<div class="nota"><h4>Cuándo usarlo</h4><p>{t(c["uso"])}</p></div>'
+        if c.get('consejo'): cuerpo += f'<div class="nota consejo"><h4>Un consejo</h4><p>{t(c["consejo"])}</p></div>'
         h.append(f'<section class="cap{clase}"><div class="num">{i:02d}</div><h2>{t(c["titulo"], False)}</h2>'
                  + (f'<p class="entrada">{t(c["entrada"])}</p>' if c.get('entrada') else '') + cuerpo + ayuda + '</section>')
         if pausas.get(i): h.append(pausa(pausas[i]))
@@ -252,7 +286,7 @@ def guia(g):
         fin.append('<section class="cap"><h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in g['conclusion']) + '</ul></section>')
     fuentes = g.get('fuentes') or FUENTES.get(g.get('tema'), []) + FUENTES.get('_comun', [])
     fin.append('<section class="cap fuentes"><h2>Fuentes</h2><ol>' + ''.join(f'<li>{t(x)}</li>' for x in fuentes) + '</ol>'
-               + f'<p class="firma">Texto: {t(a["nombre"], False)}, {t(a.get("rol", "").lower(), False)}. Edición y diseño: AURZANE.</p></section>')
+               + '</section>')
     h += fin
     # 11. contraportada
     h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"], False)}</p>'
