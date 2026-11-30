@@ -71,5 +71,9 @@
    "autor_frase": "George Eliot (1819-1880)"
   }
  ],
- "enriquecida": true
+ "enriquecida": true,
+ "portada": {
+  "foto": "https://images.unsplash.com/photo-1784303467629-6979ee67d6f6?w=1300&q=60&fit=crop&auto=format",
+  "credito": "Unsplash"
+ }
 }
