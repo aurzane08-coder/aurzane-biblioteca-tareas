@@ -79,6 +79,7 @@ def libro(cfg):
              .replace('--lavanda:#EEEAFB', '--lavanda:' + e['claro']).replace('--pizarra:#4A5878', '--pizarra:' + e['pizarra'])
     css = css.replace('--papel:#FFFFFF', f'--papel:#FFFFFF;--portada:{velo};--luz:{luz};--medio:{medio}')
     css = css.replace('var(--pie, "")', json.dumps(f'{a["nombre"]}, {a.get("rol", "").lower()}  ·  {cfg["titulo"]}  ·  AURZANE', ensure_ascii=False))
+    css = G.sin_color_mix(css)
     t = G.t
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:])}, {_n[0][0]}. ({anio}). {cfg["titulo"]}: {cfg.get("subtitulo", "")}. AURZANE.'

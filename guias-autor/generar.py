@@ -194,6 +194,27 @@ AYUDA = ('<div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien
          + '</table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div>')
 
 
+def sin_color_mix(css):
+    """Resuelve color-mix() a rgba() fijos (30/11/2026): algunos visores de PDF (Vista Previa, navegadores) interpretaban mal
+    los colores mezclados que deja Chromium y la portada salía rosa. Con rgba() el color es el mismo en todos los visores."""
+    vs = {k: v for k, v in re.findall(r'--([a-z]+):(#[0-9A-Fa-f]{6})', css)}
+    def rgb(x):
+        x = x.strip()
+        if x == 'transparent': return None
+        if x == 'white': return (255, 255, 255)
+        if x == 'black': return (0, 0, 0)
+        m = re.match(r'var\(--([a-z]+)\)', x)
+        if m: x = vs.get(m.group(1), '#000000')
+        return tuple(int(x[i:i + 2], 16) for i in (1, 3, 5))
+    def mezcla(m):
+        a, pa, b = rgb(m.group(1)), float(m.group(2)) / 100, rgb(m.group(3))
+        if b is None: return f'rgba({a[0]},{a[1]},{a[2]},{pa:g})'
+        if a is None: return f'rgba({b[0]},{b[1]},{b[2]},{1 - pa:g})'
+        c = [round(x * pa + y * (1 - pa)) for x, y in zip(a, b)]
+        return f'rgb({c[0]},{c[1]},{c[2]})'
+    return re.sub(r'color-mix\(in srgb,\s*([^,]+?)\s+(\d+)%,\s*([^)]+\)?)\s*\)', mezcla, css)
+
+
 def fecha_larga(iso):
     d = datetime.date.fromisoformat(iso)
     return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
@@ -240,6 +261,7 @@ def guia(g):
     css = css.replace('var(--pie, "")', json.dumps(f'{a["nombre"]}, {a.get("rol", "").lower()}  ·  {g.get("tipo", "Guía práctica")}: {TEMA_NOMBRE.get(tema, tema)}  ·  AURZANE', ensure_ascii=False))
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:]) or _n[0]}, {_n[0][0]}. ({anio}). {g["titulo"]}. AURZANE. https://mind.aurzane.com/guias/{g["slug"]}/'
+    css = sin_color_mix(css)
     secs = g.get('secciones') or []
     h = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{t(g["titulo"], False)}</title>',
          '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">',
