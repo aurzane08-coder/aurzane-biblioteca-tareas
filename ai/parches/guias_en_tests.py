@@ -11,7 +11,7 @@ try: idx = json.load(open(os.path.join(base, 'mind.aurzane.com', 'public_html', 
 except Exception as e: print('::warning::sin índice de guías:', e); sys.exit(0)
 E = lambda s: html.escape(str(s or ''), quote=True)
 ABRE, CIERRA = '<!--az-guias-autor-->', '<!--/az-guias-autor-->'
-CSS = ('<style>.azg{margin:44px 0 0;padding:26px 0 0;border-top:1px solid color-mix(in srgb,currentColor 14%,transparent)}'
+CSS = ('<style>.azg{max-width:1100px;margin:44px auto 0;padding:26px 20px 0;box-sizing:border-box;border-top:1px solid color-mix(in srgb,currentColor 14%,transparent)}'
        '.azg h2{margin:0 0 4px;font-size:1.55rem}.azg>p{margin:0 0 16px;opacity:.78;font-size:.95rem}'
        '.azg-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}'
        '.azg-t{position:relative;display:block;min-height:190px;border-radius:14px;overflow:hidden;background:#1d2a33 center/cover;color:#fff!important;text-decoration:none!important;outline:3px solid transparent;transition:outline-color .2s}'
@@ -39,6 +39,8 @@ def bloque(guias, titulo):
             f'<div class="azg-g">{tarjetas}</div></section>' + CSS + JS + CIERRA)
 
 
+ORDEN = ['ansiedad-minima', 'ansiedad-leve', 'ansiedad-moderada', 'ansiedad-grave', 'depresion-minima', 'depresion-leve', 'depresion-moderada', 'depresion-moderadamente-grave', 'depresion-grave', 'estres-normal', 'estres-leve', 'estres-moderado', 'estres-alto', 'estres-muy-alto', 'autoestima-baja', 'autoestima-media', 'autoestima-alta', 'burnout-sin', 'burnout-moderado', 'burnout-alto', 'sueno-bien', 'sueno-mejorable', 'sueno-necesita-atencion', 'personalidad-apertura', 'personalidad-responsabilidad', 'personalidad-extraversion', 'personalidad-amabilidad', 'personalidad-estabilidad-emocional', 'soledad-sin', 'soledad-moderada', 'soledad-severa', 'bienestar-adecuado', 'bienestar-bajo', 'bienestar-muy-bajo', 'resiliencia-baja', 'resiliencia-normal', 'resiliencia-alta', 'satisfaccion-muy-insatisfecho', 'satisfaccion-insatisfecho', 'satisfaccion-algo-por-debajo', 'satisfaccion-en-la-media', 'satisfaccion-alta', 'satisfaccion-muy-alta', 'autocompasion-baja', 'autocompasion-moderada', 'autocompasion-alta', 'autoeficacia-baja', 'autoeficacia-media', 'autoeficacia-alta', 'habitos-poco-saludable', 'habitos-intermedio', 'habitos-saludable', 'tdah-compatible', 'tdah-poco-compatible']   # de menor a mayor puntuación, como en importar.py
+idx.sort(key=lambda g: ORDEN.index(g['slug']) if g['slug'] in ORDEN else 999)
 por_test = {}
 for g in idx: por_test.setdefault(g['test'], []).append(g)
 ejercicios = {g['tema']: g for g in idx if g['slug'].startswith('ejercicios-')}
