@@ -45,6 +45,7 @@ jobs:
           SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
           rsync -az --checksum -e "$SSH" guias-autor/web/ "$SG_USER@$SG_HOST:www/mind.aurzane.com/public_html/guias/"
           echo "Subidas: $(find guias-autor/web -name index.html | wc -l) páginas y $(ls guias-autor/web/pdf | wc -l) PDF"
+          $SSH "$SG_USER@$SG_HOST" 'python3 - www' < ai/parches/guias_en_tests.py
       - name: Guardar
         if: always()
         run: |

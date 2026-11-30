@@ -225,6 +225,14 @@ def main():
         d = os.path.join(SAL, g['slug']); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(pagina(dict(g), todas))
     open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(indice(todas))
+    # índice para enlazar cada guía desde su resultado en el test (lo usa ai/parches/guias_en_tests.py en el servidor)
+    ETIQ = {'soledad-moderada': 'Sientes soledad', 'soledad-severa': ''}
+    idx = []
+    for g in todas:
+        mundo, test, _ = test_de(g)
+        idx.append({'slug': g['slug'], 'titulo': g['titulo'], 'nivel': g.get('nivel'), 'etiqueta': ETIQ.get(g['slug'], g.get('nivel')) if not g.get('compacta') else '',
+                    'test': f'{mundo}.aurzane.com/{test}', 'foto': re.sub(r'w=\d+', 'w=600', (g.get('portada') or {}).get('foto') or ''), 'tema': g['tema']})
+    json.dump(idx, open(os.path.join(SAL, 'indice.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     hoy = datetime.date.today().isoformat()
     open(os.path.join(SAL, 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
