@@ -1734,5 +1734,62 @@
   "pais_nombre": "Nicaragua",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-11-29"
+ },
+ {
+  "consulta": "el don de la terapia",
+  "titulo": "El don de la terapia: lecciones esenciales de Irvin Yalom para pacientes",
+  "mundo": "mind",
+  "test": "bienestar",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "dean college",
+  "titulo": "Dean College: oferta académica, admisiones y guía para estudiantes",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "hamilton college",
+  "titulo": "Hamilton College: características, programas de estudio y admisión",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "fordham university",
+  "titulo": "Fordham University: facultades, vida universitaria y requisitos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "concordia university",
+  "titulo": "Concordia University: carreras, campus y guía de acceso para nuevos alumnos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "carreras universitarias en guatemala",
+  "titulo": "Guía de carreras universitarias en Guatemala y cómo elegir la tuya",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "cuantas universidades publicas hay en guatemala",
+  "titulo": "Universidades públicas y privadas en Guatemala: guía completa de estudio",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-11-30"
  }
 ]
