@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-11-30",
+  "id": "ia-la-felicidad-no-es-una-broma-pero...-co-mo-se-le-parece",
+  "tipo": "libro",
+  "titulo": "LA FELICIDAD NO ES UNA BROMA, PERO... ¡CÓ MO SE LE PARECE!",
+  "url": "https://archive.org/details/la-felicidad-no-es-una-broma-pero...-co-mo-se-le-parece",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/la-felicidad-no-es-una-broma-pero...-co-mo-se-le-parece/LA%20FELICIDAD%20NO%20ES%"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
   "id": "ia-la-excelsitud-del-arte_202611",
   "tipo": "libro",
   "titulo": "LA EXCELSITUD DEL ARTE",
@@ -3273,17 +3284,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13761057.1/PMC13761057.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-21",
-  "id": "pmc-PMC13782237",
-  "tipo": "estudio",
-  "titulo": "Psychological adjustment under dual pressures: a bibliometric analysis of the impact of academic stress and employment anxiety on college students' mental healt",
-  "url": "https://europepmc.org/article/PMC/PMC13782237",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13777642.1/PMC13777642.1.pdf"
   ]
  }
 ]
