@@ -734,6 +734,17 @@ def apps_catalogo():
     indice = {'generado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
               'instituciones': TOTAL_U, 'opciones': TOTAL_C, 'paises': paises}
     escribir('datos/app/indice.json', json.dumps(indice, ensure_ascii=False, separators=(',', ':')))
+    # las más prestigiosas del mundo (ranking por citas de OpenAlex) con foto propia: portada giratoria de Inicio
+    top = []
+    for p in ORDEN_P:
+        iso = PAISES[p][0]
+        for u in por_pais[p]:
+            rk = rank_de(u) or []
+            if rk and u.get('foto_archivo'):
+                top.append({'iso': iso, 'pais': p, 'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'foto': commons(u['foto_archivo'], 1280),
+                            'credito': 'Wikimedia Commons', 'logo': u.get('logo') or '', 'ranking': rk[0], 'carreras': u['n']})
+    top.sort(key=lambda x: x['ranking'])
+    escribir('datos/app/destacadas.json', json.dumps({'mundo': top[:30]}, ensure_ascii=False, separators=(',', ':')))
     print('Catálogo para apps:', len(paises), 'países')
 
 
