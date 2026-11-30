@@ -15,50 +15,55 @@
   {
    "titulo": "Reestructuración Cognitiva y Registro de Pensamientos (Modelo A-B-C)",
    "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Utiliza una hoja con tres columnas: anota la <strong>Situación estresante (A)</strong>, el <strong>Pensamiento automático (B)</strong> (lo que te dijiste mentalmente) y la <strong>Emoción/Reacción (C)</strong>. Cuestiona ese pensamiento automático haciéndote preguntas socráticas: <em>¿Tengo evidencia 100% cierta de esto? ¿Hay otra interpretación más realista?</em>. Finalmente, escribe un pensamiento alternativo equilibrado.</p></li>\n<li><p><strong>Explicación:</strong> Modifica las distorsiones cognitivas e interpretaciones catastróficas que intensifican y prolongan la respuesta de estrés.</p></li>\n</ul>",
-   "entrada": "Aprende a identificar tus pensamientos automáticos y a cuestionar esas interpretaciones que intensifican y prolongan tu malestar diario.",
-   "uso": "Utiliza este registro siempre que notes que una situación te desborda, dedicando unos minutos a analizar tus pensamientos con calma."
+   "entrada": "Aprende a identificar y cuestionar esos pensamientos automáticos que intensifican tu estrés diario para encontrar una visión mucho más equilibrada.",
+   "uso": "Utiliza la tabla de tres columnas siempre que detectes una situación estresante, dedicándole unos minutos hasta completar el pensamiento alternativo equilibrado y realista.",
+   "consejo": "El error común es juzgar tus pensamientos como malos. Evítalo practicando la curiosidad socrática en lugar de la autocrítica, cuestionando la evidencia de tus ideas."
   },
   {
    "titulo": "Atención a la Experiencia Sensorial Presente (Mindfulness Informal)",
    "html": "<ul>\n<li><p><strong>Qué hacer:</strong> En medio de una tarea cotidiana o laboral estresante (como lavar los platos, caminar o preparar una comida), enfoca el 100% de tu atención en la experiencia sensorial directa: observa los colores, siente las texturas, percibe los olores y escucha los sonidos. Si la mente se desvía hacia rumiaciones sobre el pasado o el futuro, nótalo sin juzgar y reorienta suavemente la atención a los sentidos en el presente.</p></li>\n<li><p><strong>Explicación:</strong> Fomenta la “repercepción”, desidentificando a la persona de sus pensamientos estresantes y reduciendo la reactividad emocional.</p></li>\n</ul>",
-   "entrada": "Lleva tu atención al momento presente a través de los sentidos y descubre cómo soltar las rumiaciones del pasado o del futuro.",
-   "uso": "Practica esta atención sensorial en medio de cualquier tarea cotidiana o laboral, tantas veces al día como lo necesites para centrarte."
+   "entrada": "Enfoca tu atención en los sentidos durante tus tareas cotidianas para reducir la reactividad emocional y vivir plenamente el presente.",
+   "uso": "Practica la atención sensorial plena durante cualquier tarea cotidiana, como lavar los platos o caminar, manteniéndola mientras dure la actividad para calmar la mente.",
+   "consejo": "Es frecuente distraerse con rumiaciones al intentar estar presente. Si esto ocurre, no te castigues, simplemente nota la distracción y vuelve suavemente a tus sentidos."
   },
   {
    "titulo": "Resolución Estructurada de Problemas (Técnica de 7 Pasos)",
    "html": "<ul>\n<li><p><strong>Qué hacer:</strong></p>\n<ol>\n<li><p>Define y describe el problema práctico con claridad.</p></li>\n<li><p>Genera una lista con todas las soluciones posibles sin juzgarlas.</p></li>\n<li><p>Evalúa los pros y contras de cada alternativa.</p></li>\n<li><p>Selecciona la opción más viable.</p></li>\n<li><p>Diseña un plan de acción descompuesto en micro-pasos de bajo esfuerzo (tareas graduadas).</p></li>\n<li><p>Pon en marcha el plan.</p></li>\n<li><p>Revisa los resultados obtenidos y ajusta si es necesario.</p></li>\n</ol></li>\n<li><p><strong>Explicación:</strong> Transforma la sensación de abrumamiento en un plan de acción concreto, devolviendo el sentido de control y la autoeficacia.</p></li>\n</ul>",
-   "entrada": "Utiliza un método estructurado de siete pasos para abordar los problemas cotidianos con mayor claridad, calma y eficacia.",
-   "uso": "Aplica esta técnica estructurada cuando te enfrentes a un problema complejo que requiera un plan de acción claro y ordenado."
+   "entrada": "Divide tus problemas en pasos manejables para evitar el bloqueo mental y encontrar soluciones eficaces ante cualquier desafío que surja.",
+   "uso": "Aplica los siete pasos de resolución cuando te enfrentes a un problema complejo, dedicando el tiempo necesario para desglosarlo y encontrar una salida lógica.",
+   "consejo": "Un error habitual es intentar resolver todo de golpe. Evítalo enfocándote solo en el paso actual del proceso, sin saltar a las consecuencias futuras del problema."
   },
   {
    "titulo": "Chequeo de Tres Puntos y Respiración de Anclaje",
    "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ante una situación de sobrecarga o estrés emocional, realiza una respiración profunda como señal de anclaje y haz un chequeo de tres preguntas internas exprés: <em>¿Qué emociones estoy sintiendo ahora?</em>, <em>¿Qué sensaciones físicas tengo en mi cuerpo?</em> y <em>¿Qué pensamientos o deseos de actuar tengo en este momento?</em>.</p></li>\n<li><p><strong>Explicación:</strong> Permite observar el malestar con objetividad y distancia, impidiendo que el estrés desencadene respuestas impulsivas o patrones de evitación desadaptativos.</p></li>\n</ul>",
-   "entrada": "Realiza un chequeo breve de tres puntos en tu cuerpo y utiliza la respiración como un ancla para recuperar la estabilidad.",
-   "uso": "Realiza este chequeo corporal varias veces al día para detectar tensiones a tiempo y relajar tu cuerpo mediante la respiración."
+   "entrada": "Realiza pausas breves para conectar con tu respiración y centrar tu atención en el aquí y ahora cuando te sientas desbordado.",
+   "uso": "Realiza el chequeo de tres puntos varias veces al día, especialmente en momentos de alta carga, dedicando apenas un minuto a respirar y anclarte.",
+   "consejo": "A veces se olvida realizar el chequeo por falta de hábito. Coloca una alarma o señal visual para recordarte hacer la pausa y respirar conscientemente."
   },
   {
    "titulo": "Programación de Actividades Saludables y Ejercicio Físico",
    "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Programa en tu agenda diaria bloques fijos de ejercicio físico adaptado (caminar 15 a 30 minutos a paso ligero al aire libre, andar en bicicleta, estiramientos) y planifica al menos una actividad gratificante o placentera al día.</p></li>\n<li><p><strong>Explicación:</strong> El ejercicio físico libera monoaminas y endorfinas, reduce la inflamación sistémica y proporciona una potente vía de autorregulación del estado de ánimo frente al estrés.</p></li>\n</ul>",
-   "entrada": "Introduce de forma gradual actividades saludables y ejercicio físico en tu rutina para cuidar tu bienestar integral.",
-   "uso": "Programa estas actividades saludables en tu agenda semanal de manera constante para mantener niveles óptimos de bienestar."
+   "entrada": "Organiza tu tiempo incluyendo actividades saludables y movimiento físico para liberar tensiones acumuladas y mejorar tu estado de ánimo general.",
+   "uso": "Programa tus actividades saludables y ejercicio físico en momentos específicos de tu agenda semanal, asegurando al menos treinta minutos para cada sesión de bienestar.",
+   "consejo": "El error es ver el ejercicio como una obligación pesada. Evítalo eligiendo actividades que realmente disfrutes, integrándolas como un regalo para tu salud física."
   }
  ],
  "titulo": "Cinco ejercicios para soltar el estrés",
  "fecha": "2026-11-30",
  "subtitulo": "Herramientas prácticas para ordenar tu mente, recuperar el control y bajar la tensión del día a día.",
  "introduccion": [
-  "El ritmo del día a día a veces nos desborda y el cuerpo empieza a acumular tensiones que se convierten en estrés constante. En esta guía encontrarás herramientas claras y basadas en la evidencia clínica para detener esa inercia y volver a conectar con la calma.",
-  "No se trata de cambiar tu vida de la noche a la mañana, sino de incorporar pequeños hábitos diarios que transformen tu manera de responder ante la presión. Cada ejercicio está pensado para ofrecerte un alivio real y sostenible sin promesas vacías.",
-  "Tómate tu tiempo para explorar estas páginas a tu propio ritmo. Lee con atención, prueba los ejercicios cuando lo necesites y observa cómo cambia poco a poco tu relación con los pensamientos y las emociones difíciles."
+  "Bienvenido a esta guía diseñada para ayudarte a recuperar el equilibrio en tu día a día. El estrés no es solo una sensación pasajera, sino una respuesta de tu cuerpo ante las demandas del entorno que, si se prolonga, puede afectar tu calidad de vida. A través de estas páginas, exploraremos ejercicios prácticos que te permitirán identificar qué ocurre en tu mente cuando te sientes desbordado. Aprenderás a observar tus pensamientos y a transformar esas reacciones automáticas que suelen intensificar tu malestar, permitiéndote vivir con mayor serenidad y claridad mental en situaciones que antes te resultaban agotadoras.",
+  "El estrés suele alimentarse de nuestras propias interpretaciones sobre lo que nos sucede. A menudo, nos dejamos llevar por pensamientos catastróficos que no reflejan la realidad, sino nuestros miedos más profundos. En esta guía, trabajaremos en técnicas de reestructuración cognitiva, una herramienta esencial para cuestionar esas ideas automáticas que te bloquean. Al aprender a examinar tus pensamientos con curiosidad y objetividad, serás capaz de encontrar alternativas más realistas y equilibradas. Este proceso no busca eliminar las dificultades, sino cambiar la forma en que te relacionas con ellas para que dejen de ser una fuente constante de angustia.",
+  "Además de trabajar con la mente, es fundamental aprender a conectar con el presente. Muchas veces, el estrés surge porque nuestra atención está atrapada en preocupaciones sobre el futuro o en rumiaciones del pasado. Practicar la atención plena en las tareas cotidianas, como lavar los platos o caminar, es una forma poderosa de reducir la reactividad emocional. Al enfocar tus sentidos en la experiencia directa, logras desidentificarte de tus pensamientos estresantes. Esta técnica de repercepción te permite observar lo que sucede sin juzgarte, creando un espacio de calma donde antes solo había urgencia y presión constante.",
+  "Para aprovechar al máximo esta guía, te invito a realizar los ejercicios con paciencia y constancia. No se trata de lograr resultados inmediatos, sino de integrar pequeños cambios en tu rutina que marquen una diferencia real. Cada técnica está diseñada para ser aplicada en momentos concretos, ayudándote a construir una mayor resiliencia frente a los desafíos. Te animo a leer cada sección con calma, probando las propuestas y observando cómo responde tu cuerpo y tu mente. Recuerda que el objetivo es que estas herramientas se conviertan en tus aliadas para navegar la vida con mayor ligereza y bienestar."
  ],
  "conclusion": [
-  "Modifica tus distorsiones cognitivas cuestionando los pensamientos automáticos negativos.",
-  "Fomenta la repercepción para desidentificarte de tus preocupaciones.",
-  "Enfoca tu atención en la experiencia sensorial directa del presente.",
-  "Sigue un método paso a paso para resolver problemas cotidianos.",
-  "Integra el movimiento y el autocuidado en tu rutina diaria."
+  "Cuestiona tus pensamientos automáticos para reducir la intensidad de tus respuestas emocionales ante el estrés.",
+  "Practica la atención plena en tus tareas diarias para desidentificarte de tus preocupaciones y vivir el presente.",
+  "La repercepción te permite observar tus pensamientos sin juzgarlos, disminuyendo así tu reactividad emocional ante los problemas.",
+  "Busca siempre una interpretación más realista y equilibrada para transformar tu manera de enfrentar las dificultades cotidianas."
  ],
- "contra": "Una guía práctica de psicología clínica para aprender a soltar el estrés diario mediante ejercicios sencillos que devuelven la calma y el equilibrio a tu vida.",
+ "contra": "Aprende a gestionar tu estrés con ejercicios prácticos que te ayudarán a transformar tus pensamientos, recuperar la calma y vivir con mayor bienestar.",
  "pausas": [
   {
    "tras": 2,
@@ -67,8 +72,8 @@
   },
   {
    "tras": 4,
-   "frase": "No se tome la vida demasiado en serio; nunca saldrá usted vivo de ella.",
-   "autor_frase": "Elbert Hubbard (1856-1915)"
+   "frase": "Confía en el tiempo, que suele dar dulces salidas a muchas amargas dificultades.",
+   "autor_frase": "Miguel de Cervantes (1547-1616)"
   }
  ],
  "enriquecida": true
