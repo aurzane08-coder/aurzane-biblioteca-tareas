@@ -32,6 +32,9 @@ TEMAS = {
     'personalidad': {'acento': '#8A4FB0', 'tinta': '#24143A', 'claro': '#F1E7F8', 'pizarra': '#5D4E70', 'portada': ['emociones'], 'pausas': ['amistad', 'calma'], 'frases': ['caracter', 'pensamiento']},
     'resiliencia': {'acento': '#2F7A5A', 'tinta': '#102A1F', 'claro': '#E2F1EA', 'pizarra': '#45614F', 'portada': ['resiliencia'], 'pausas': ['resiliencia', 'esperanza'], 'frases': ['perseverancia', 'adversidad', 'valor']},
     'bienestar':   {'acento': '#2F8F6F', 'tinta': '#0F2A22', 'claro': '#E2F3EC', 'pizarra': '#456156', 'portada': ['calma'], 'pausas': ['meditacion', 'esperanza'], 'frases': ['felicidad', 'alegria', 'gratitud']},
+    'autocompasion': {'acento': '#B5577A', 'tinta': '#2B1220', 'claro': '#F8E8EE', 'pizarra': '#6A4C58', 'portada': ['autoestima', 'calma'], 'pausas': ['calma', 'esperanza'], 'frases': ['bondad', 'paciencia', 'amor']},
+    'autoeficacia': {'acento': '#C0761E', 'tinta': '#2A1C0A', 'claro': '#FBEEDD', 'pizarra': '#6A5640', 'portada': ['resiliencia', 'esperanza'], 'pausas': ['esperanza', 'resiliencia'], 'frases': ['perseverancia', 'confianza', 'exito']},
+    'habitos':     {'acento': '#3E8E5C', 'tinta': '#10291A', 'claro': '#E4F2E8', 'pizarra': '#476052', 'portada': ['calma', 'meditacion'], 'pausas': ['meditacion', 'calma'], 'frases': ['naturaleza', 'perseverancia', 'tiempo']},
     'mind':        {'acento': '#6A55C2', 'tinta': '#1F1B33', 'claro': '#EEEAFB', 'pizarra': '#4A5878', 'portada': ['calma'], 'pausas': ['meditacion', 'esperanza'], 'frases': ['esperanza', 'vida']},
 }
 SIN_TILDES = str.maketrans('áéíóúñü', 'aeiounu')
@@ -54,8 +57,8 @@ def _fotos(temas, semilla, usadas):
             x = lista[(n + k) % len(lista)]
             if (x.get('r') or x.get('p')) in usadas: continue
             usadas.add(x.get('r') or x.get('p'))
-            if x.get('r'): return x['r'] + '?w=1800&q=75&fit=crop&auto=format', 'Unsplash'
-            return f'https://images.pexels.com/photos/{x["p"]}/pexels-photo-{x["p"]}.jpeg?auto=compress&cs=tinysrgb&w=1800', 'Pexels'
+            if x.get('r'): return x['r'] + '?w=1300&q=60&fit=crop&auto=format', 'Unsplash'
+            return f'https://images.pexels.com/photos/{x["p"]}/pexels-photo-{x["p"]}.jpeg?auto=compress&cs=tinysrgb&w=1300', 'Pexels'
     return '', ''
 
 
@@ -71,20 +74,26 @@ def _frase(temas, semilla, usadas):
     return None
 
 
+USADAS = {}   # fotos ya usadas por tema en esta pasada: cada guía de un mismo tema lleva fotos distintas
+
+
 def completar(g):
     """Pone lo que falte: fotos del tema en portada y pausas, y frases reales con autor en las pausas sin frase."""
-    e = estilo(g); usadas, fus = set(), set()
+    e = estilo(g); fus = set()
+    usadas = USADAS.setdefault(g.get('tema') or 'mind', set())
     po = g.setdefault('portada', {})
     if not po.get('foto'): po['foto'], po['credito'] = _fotos(e['portada'], g['slug'], usadas)
     else: usadas.add(po['foto'])
-    for i, s in enumerate(g.get('secciones') or []):
-        p = s.get('pausa')
+    lista = [s.get('pausa') for s in g.get('secciones') or []] + list(g.get('pausas') or [])
+    for i, p in enumerate(lista):
         if p is None: continue
-        if not p.get('foto'): p['foto'], p['credito'] = _fotos(e['pausas'], g['slug'] + str(i), usadas)
+        if not p.get('foto'): p['foto'], p['credito'] = _fotos(e['pausas'] + e['portada'], g['slug'] + str(i), usadas)
         if not p.get('frase'):
             f = _frase(e['frases'], g['slug'] + str(i), fus)
             if f: p['frase'], p['autor_frase'] = f['texto'], f['autor'] + (f' ({f["vida"]})' if f.get('vida') else '')
     return g, e
+
+
 SAL = os.path.join(AQUI, 'salida')
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 
@@ -104,6 +113,27 @@ def t(s, partir=True):
     """Texto seguro con **negrita** y partición silábica en español."""
     s = _partir(str(s or '')) if partir else str(s or '')
     return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', html.escape(str(s or ''), quote=False))
+
+
+def partir_html(h):
+    """Partición silábica solo en el texto, nunca dentro de las etiquetas."""
+    return re.sub(r'>([^<]+)<', lambda m: '>' + _partir(m.group(1)) + '<', h) if _DIC else h
+
+
+try: FUENTES = json.load(open(os.path.join(AQUI, 'fuentes.json'), encoding='utf-8'))
+except Exception: FUENTES = {}
+
+# Recuadro de ayuda: España, los principales países de habla hispana y Estados Unidos, y el número de emergencias de cualquier país.
+# Fuentes: Ministerio de Sanidad (024), CONASAMA (México), CAS (Argentina), MinSalud (Colombia), MINSAL (Chile), MINSA (Perú),
+# MSP (Ecuador), 988 Lifeline (EE. UU.). Revisado el 30/11/2026.
+PAISES = [('España', '024', 'línea de atención a la conducta suicida, 24 h'), ('México', '800 911 2000', 'Línea de la Vida, 24 h'),
+          ('Argentina', '135', 'desde CABA y GBA; resto del país, 0800 345 1435'), ('Colombia', '106', 'línea de salud mental'),
+          ('Chile', '*4141', 'prevención del suicidio, 24 h'), ('Perú', '113', 'opción 5, salud mental, 24 h'),
+          ('Ecuador', '171', 'Ministerio de Salud Pública'), ('Estados Unidos', '988', 'atiende también en español, 24 h')]
+AYUDA = ('<div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Si tienes pensamientos de hacerte daño o estás en peligro, '
+         'llama ya. Estas líneas son gratuitas y confidenciales.</p><table class="paises">'
+         + ''.join(f'<tr><td>{p}</td><td><b>{n}</b></td><td>{d}</td></tr>' for p, n, d in PAISES)
+         + '</table><p class="otros">En cualquier otro país, llama al número de emergencias local: <b>112</b> en Europa y <b>911</b> en gran parte de América.</p></div>')
 
 
 def fecha_larga(iso):
@@ -131,7 +161,7 @@ def pausa(p):
             + (f'<small>Fuente: {t(d["fuente"])}</small>' if d.get('fuente') else '') + '</div>') if d else '<div></div>'
     return (f'<section class="completa pausa"><div class="foto" style="background-image:url(\'{html.escape(p["foto"])}\')"></div>'
             + (f'<div class="credito">Foto: {t(p["credito"])}</div>' if p.get('credito') else '')
-            + f'<div class="texto"><p class="frase">{t(p["frase"], False)}' + (f'<small>{t(p["autor_frase"])}</small>' if p.get('autor_frase') else '')
+            + f'<div class="texto{"" if d else " sin-dato"}"><p class="frase">{t(p["frase"], False)}' + (f'<small>{t(p["autor_frase"])}</small>' if p.get('autor_frase') else '')
             + f'</p>{dato}</div></section>')
 
 
@@ -166,35 +196,36 @@ def guia(g):
              f'<h4>Cómo citar esta guía</h4><p>{t(cita)}</p>'
              '<h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. '
              'Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p>'
-             + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] if x})) or "AURZANE")}.</p>'
+             + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] + [p.get("credito") for p in g.get("pausas") or []] if x})) or "AURZANE")}.</p>'
              '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
     # 3. índice
+    caps = g.get('capitulos') or [{'titulo': x['titulo'], 'html': ''.join(bloque(b) for b in x.get('bloques') or []), 'entrada': x.get('entrada'), 'pausa': x.get('pausa')} for x in secs]
+    pausas = {p.get('tras'): p for p in g.get('pausas') or []}
+    for i, c in enumerate(caps, 1):
+        if c.get('pausa'): pausas[i] = c['pausa']
     h.append('<section class="hoja limpia indice"><h2>Contenido</h2><ol><li class="extra"><span>·</span>Introducción</li>'
-             + ''.join(f'<li><span>{i:02d}</span>{t(s["titulo"], False)}</li>' for i, s in enumerate(secs, 1))
-             + ('<li class="extra"><span>·</span>Cuándo pedir ayuda</li>' if g.get('ayuda') else '')
+             + ''.join(f'<li><span>{i:02d}</span>{t(c["titulo"], False)}</li>' for i, c in enumerate(caps, 1))
              + ('<li class="extra"><span>·</span>Para llevarte</li>' if g.get('conclusion') else '')
              + '<li class="extra"><span>·</span>Fuentes y sobre el autor</li></ol></section>')
     # 4. introducción
     h.append('<section class="hoja intro"><div class="eti">Introducción</div><h2>Antes de empezar</h2>'
-             + ''.join(f'<p>{t(p)}</p>' for p in g['introduccion']) + '</section>')
-    # 5. capítulos (y 6. pausas)
-    for i, s in enumerate(secs, 1):
-        h.append(f'<section class="cap"><div class="num">{i:02d}</div><h2>{t(s["titulo"], False)}</h2>'
-                 + (f'<p class="entrada">{t(s["entrada"])}</p>' if s.get('entrada') else '')
-                 + ''.join(bloque(b) for b in s.get('bloques') or []) + '</section>')
-        if s.get('pausa'): h.append(pausa(s['pausa']))
-    # 7. ayuda, 8. conclusión, 9. fuentes, 10. autor
-    fin = ['<section class="cap">']
-    if g.get('ayuda'):
-        fin.append('<h2>Cuándo pedir ayuda</h2><p>Pide ayuda profesional si los síntomas duran más de dos semanas, si te cuesta cada vez más hacer tu vida normal '
-                   'o si aparecen pensamientos de muerte o de hacerte daño. No tienes que esperar a estar peor.</p>'
-                   '<div class="ayuda"><h3>Si lo necesitas ahora</h3><p>Hablar con alguien es el primer paso. Estos teléfonos son gratuitos y atienden a cualquier hora en España.</p>'
-                   '<div class="tels"><div class="tel"><b>024</b>Atención a la conducta suicida</div><div class="tel"><b>112</b>Emergencias</div></div></div>')
+             + ''.join(f'<p>{t(p)}</p>' for p in g.get('introduccion') or []) + '</section>')
+    # 5. capítulos, con las pausas (6) y el recuadro de ayuda (7) al final de «Cuándo pedir ayuda»
+    for i, c in enumerate(caps, 1):
+        cuerpo = partir_html(c['html'])
+        ayuda = AYUDA if (c['titulo'].startswith('Cuándo pedir ayuda') or (g.get('ayuda') and i == len(caps))) else ''
+        clase = ' mitos-cap' if c['titulo'].startswith('Mitos') else ''
+        h.append(f'<section class="cap{clase}"><div class="num">{i:02d}</div><h2>{t(c["titulo"], False)}</h2>'
+                 + (f'<p class="entrada">{t(c["entrada"])}</p>' if c.get('entrada') else '') + cuerpo + ayuda + '</section>')
+        if pausas.get(i): h.append(pausa(pausas[i]))
+    # 8. conclusión, 9. fuentes, 10. autor
+    fin = []
     if g.get('conclusion'):
-        fin.append('<h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in g['conclusion']) + '</ul>')
-    fin.append('</section><section class="cap fuentes"><h2>Fuentes</h2><ol>' + ''.join(f'<li>{t(x)}</li>' for x in g.get('fuentes') or []) + '</ol>'
+        fin.append('<section class="cap"><h2>Para llevarte</h2><ul class="llevar">' + ''.join(f'<li>{t(x)}</li>' for x in g['conclusion']) + '</ul></section>')
+    fuentes = g.get('fuentes') or FUENTES.get(g.get('tema'), []) + FUENTES.get('_comun', [])
+    fin.append('<section class="cap fuentes"><h2>Fuentes</h2><ol>' + ''.join(f'<li>{t(x)}</li>' for x in fuentes) + '</ol>'
                + f'<div class="autor-ficha"><div class="ini">' + (f'<img src="{html.escape(a["foto"])}" alt="">' if a.get('foto') else ini)
-               + f'</div><div><h3>{t(a["nombre"])}</h3><div class="rol">{t(a.get("rol", ""))}</div><p>{t(a.get("bio", ""))}</p></div></div></section>')
+               + f'</div><div><h3>{t(a["nombre"], False)}</h3><div class="rol">{t(a.get("rol", ""))}</div><p>{t(a.get("bio", ""))}</p></div></div></section>')
     h += fin
     # 11. contraportada
     h.append(f'<section class="completa contra"><div class="franja"></div><div class="dentro"><p class="resumen">{t(g.get("contra") or g.get("subtitulo") or g["titulo"], False)}</p>'

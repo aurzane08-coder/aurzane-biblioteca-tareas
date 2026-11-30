@@ -1,0 +1,102 @@
+"""Completa lo que no escribe el autor en cada guía (30/11/2026): título atractivo, subtítulo, introducción, entrada de cada
+capítulo, «Para llevarte», un dato con su fuente (sacado del propio texto de la guía), dos frases reales elegidas de
+ai/frases_web.json y la frase de contraportada. Se ejecuta en GitHub (Gemini, con la IA de respaldo).
+No toca el texto del autor (los capítulos). Una guía ya completada no se rehace salvo con --rehacer.
+Uso: python3 guias-autor/enriquecer.py [slug ...] [--rehacer]"""
+import html, json, os, re, sys, hashlib
+
+AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI)
+sys.path.insert(0, os.path.join(RAIZ, 'ai')); sys.path.insert(0, AQUI)
+from ia_respaldo import generar
+from generar import estilo
+
+FRASES = json.load(open(os.path.join(RAIZ, 'ai', 'frases_web.json'), encoding='utf-8'))
+
+
+def texto(h):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
+
+
+def candidatas(g):
+    temas = estilo(g)['frases'] + ['esperanza', 'vida', 'pensamiento', 'paciencia']
+    vistas, out = set(), []
+    for tm in temas:
+        for f in FRASES:
+            if f.get('tema') == tm and f.get('ok') and (f.get('nota') or 0) >= 6 and len(f.get('texto', '')) <= 170 and f['id'] not in vistas:
+                vistas.add(f['id']); out.append(f)
+    out.sort(key=lambda f: hashlib.md5((g['slug'] + f['id']).encode()).hexdigest())
+    return out[:30]
+
+
+def pedir(g):
+    caps = g['capitulos']
+    base = ' '.join(texto(c['html']) for c in caps[:2])[:6000]
+    pasos = '; '.join(re.findall(r'Paso \d+\. ([^<]{5,140})', caps[2]['html'] if len(caps) > 2 else ''))
+    cand = candidatas(g)
+    lista = '\n'.join(f'{f["id"]}: «{f["texto"]}» ({f["autor"]})' for f in cand)
+    prompt = f"""Eres editor de una colección de guías de psicología para el público general, escritas por un psicólogo clínico.
+Guía: test {g['test']}, resultado «{g['nivel']}» {('(' + g['rango'] + ')') if g.get('rango') else ''}. Tema: {g['tema']}.
+Texto del autor (inicio): {base}
+Pasos que propone: {pasos}
+Frases disponibles (id: texto (autor)):
+{lista}
+
+Devuelve SOLO un JSON con estas claves, en español de España, claro y cálido, tuteando, sin rayas largas (—), sin emojis y sin prometer curas:
+- "titulo": título atractivo para la portada, de 3 a 8 palabras, que despierte interés y diga de qué trata (puede ser una pregunta). No uses dos puntos.
+- "subtitulo": una frase de 12 a 22 palabras que explique qué encontrará el lector.
+- "introduccion": lista de 2 o 3 párrafos breves (40 a 80 palabras cada uno) que reciban al lector según su resultado, sin repetir el texto del autor.
+- "entradas": lista de 6 frases breves (10 a 22 palabras), una para abrir cada capítulo: 1 qué significa tu resultado, 2 qué puedes notar en tu día a día, 3 qué hacer esta semana, 4 cuándo pedir ayuda, 5 un caso de consulta, 6 mitos y realidades.
+- "conclusion": lista de 4 o 5 ideas clave para llevarse (máximo 20 palabras cada una), fieles al texto del autor.
+- "dato": un dato numérico que aparezca LITERALMENTE en el texto del autor, con {{"cifra": "la cifra tal cual (por ejemplo 89 %)", "texto": "qué significa en una frase de máximo 25 palabras", "fuente": "la fuente que cita el texto (estudio, guía o escala)"}}. Si el texto no trae ninguna cifra con fuente, pon null. No inventes cifras.
+- "frases": lista con 2 ids de la lista de frases, las que mejor acompañen a este lector (tono esperanzador o sereno, nunca negativo, amenazante ni que culpe). Si ninguna encaja, lista vacía.
+- "contra": una frase de 15 a 25 palabras para la contraportada que resuma la guía."""
+    r = generar(prompt, json_mode=True, temp=0.4)
+    try: d = json.loads(r) if r else None
+    except Exception: d = None
+    if not isinstance(d, dict) or not d.get('titulo'): return None, cand
+    return d, cand
+
+
+def validar(g, d, cand):
+    todo = ' '.join(texto(c['html']) for c in g['capitulos'])
+    limpia = lambda s: str(s or '').replace('—', ', ').replace('–', '-').strip()
+    out = {'titulo': limpia(d['titulo']).rstrip('.'), 'subtitulo': limpia(d.get('subtitulo')),
+           'introduccion': [limpia(x) for x in (d.get('introduccion') or [])][:3],
+           'conclusion': [limpia(x) for x in (d.get('conclusion') or [])][:5], 'contra': limpia(d.get('contra'))}
+    ent = d.get('entradas') or []
+    if len(ent) >= len(g['capitulos']):
+        for c, e in zip(g['capitulos'], ent): c['entrada'] = limpia(e)
+    dato = d.get('dato') if isinstance(d.get('dato'), dict) else None
+    if dato and dato.get('cifra'):
+        num = re.sub(r'[^0-9,.]', '', dato['cifra'])
+        if num and num.strip('.,') in todo: out['dato'] = {k: limpia(dato.get(k)) for k in ('cifra', 'texto', 'fuente')}
+    por_id = {f['id']: f for f in cand}
+    fr = [por_id[i] for i in (d.get('frases') or []) if i in por_id][:2]
+    pausas = []
+    for k, f in enumerate(fr):
+        p = {'tras': 2 if k == 0 else 4, 'frase': f['texto'], 'autor_frase': f['autor'] + (f' ({f["vida"]})' if f.get('vida') else '')}
+        if k == 0 and out.get('dato'): p['dato'] = out['dato']
+        pausas.append(p)
+    if not pausas: pausas = [{'tras': 2, **({'dato': out['dato']} if out.get('dato') else {})}, {'tras': 4}]
+    out['pausas'] = pausas
+    return out
+
+
+def main(slugs, rehacer=False):
+    hechas = 0
+    for slug in slugs:
+        f = os.path.join(AQUI, 'textos', slug + '.json')
+        g = json.load(open(f, encoding='utf-8'))
+        if not g.get('capitulos') or (g.get('enriquecida') and not rehacer): continue
+        d, cand = pedir(g)
+        if not d: print('sin respuesta de la IA:', slug); continue
+        g.update(validar(g, d, cand)); g['enriquecida'] = True
+        json.dump(g, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        hechas += 1; print('ok', slug, '·', g['titulo'], flush=True)
+    print('Guías completadas:', hechas)
+
+
+if __name__ == '__main__':
+    args = [x for x in sys.argv[1:] if not x.startswith('--')]
+    todas = sorted(x[:-5] for x in os.listdir(os.path.join(AQUI, 'textos')) if x.endswith('.json') and not x.startswith('muestra'))
+    main(args or todas, '--rehacer' in sys.argv)

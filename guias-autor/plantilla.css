@@ -130,3 +130,35 @@ ol.pasos li strong{display:block}
 .contra .marca{font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:.34em;font-size:16pt}
 .contra .web{font-family:'Manrope',sans-serif;color:color-mix(in srgb,var(--violeta) 35%,white);font-size:9pt;margin-top:2mm}
 .contra .franja{position:absolute;left:0;right:0;top:0;height:9mm;background:var(--violeta)}
+
+/* 30/11/2026: guías del autor (HTML del Word) */
+.cap h4{font:800 10.5pt 'Manrope',sans-serif;margin:7mm 0 2.5mm;color:var(--violeta);break-after:avoid}
+.cap h4 strong{font-weight:800}
+.cap ul,.cap ol{padding-left:6mm;margin:0 0 3mm}
+.cap li{margin-bottom:1.8mm}
+.cap li>p{margin:0 0 1.5mm}
+.cap ul ul,.cap ol ul,.cap ul ol,.cap ol ol{margin-top:1.5mm}
+.cap li::marker{color:var(--violeta);font-weight:700}
+blockquote.caso{margin:5mm 0;border:1px solid var(--linea);border-left:4px solid var(--violeta);border-radius:2mm;padding:5mm 6mm;background:color-mix(in srgb,var(--lavanda) 45%,white)}
+blockquote.caso p{font-style:italic}
+.mitos-cap>ul{list-style:none;padding:0}
+.mitos-cap>ul>li{border-bottom:1px solid var(--linea);padding:3mm 0;break-inside:avoid}
+.mitos-cap>ul>li>p:first-child strong{color:#A63D3D}
+.mitos-cap>ul>li ul{list-style:none;padding-left:0}
+.mitos-cap>ul>li ul strong{color:#2D6A4F}
+.pausa .texto.sin-dato{grid-template-columns:1fr}
+/* recuadro de ayuda y ficha del autor en letra más pequeña (pedido de Adrian) */
+.ayuda{padding:6mm 7mm}
+.ayuda h3{font-size:16pt}
+.ayuda p{font-size:8.8pt;line-height:1.45;color:#E8E6F0;text-align:left}
+.ayuda table.paises{width:100%;border-collapse:collapse;font:500 8pt 'Manrope',sans-serif;margin:3mm 0}
+.ayuda table.paises td{padding:1.6mm 2mm;border-top:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ayuda table.paises td:first-child{width:28mm;color:#fff;font-weight:700}
+.ayuda table.paises td:nth-child(2){width:30mm}
+.ayuda table.paises b{font-family:'Newsreader',serif;font-weight:500;font-size:12pt;color:color-mix(in srgb,var(--violeta) 35%,white)}
+.ayuda .otros{margin:0}
+.autor-ficha{grid-template-columns:24mm 1fr;gap:6mm}
+.autor-ficha .ini{width:24mm;height:24mm;font-size:20pt}
+.autor-ficha h3{font-size:14pt}
+.autor-ficha .rol{font-size:8pt}
+.autor-ficha p{font-size:8.6pt;line-height:1.5}

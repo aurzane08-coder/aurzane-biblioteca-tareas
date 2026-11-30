@@ -1,27 +1,34 @@
 name: Guías de autor (PDF)
-# Genera el PDF de cada guía de autor (guias-autor/textos/*.json) con la plantilla de marca y deja una vista previa en PNG.
+# 1) completa lo que falta en cada guía (título, introducción, dato, frases: enriquecer.py, con Gemini);
+# 2) genera el PDF con la plantilla de su tema y una vista previa en PNG. Guarda textos y PDF en el repositorio.
 on:
   workflow_dispatch:
+    inputs:
+      guias: { description: 'slugs separados por espacios (vacío = todas)', required: false, default: '' }
+      rehacer: { description: 'volver a completar título, introducción... (sí/no)', required: false, default: 'no' }
   push:
-    paths: ['guias-autor/textos/**', 'guias-autor/plantilla.css', 'guias-autor/generar.py']
+    paths: ['guias-autor/plantilla.css', 'guias-autor/generar.py']
 permissions:
   contents: write
 concurrency: guias-autor
 jobs:
   pdf:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Herramientas
         run: |
           pip install -q playwright pyphen && python3 -m playwright install --with-deps chromium >/dev/null
           sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Completar guías
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
+        run: python3 -u guias-autor/enriquecer.py ${{ github.event.inputs.guias }} ${{ github.event.inputs.rehacer == 'sí' && '--rehacer' || '' }}
       - name: Generar PDF
-        run: python3 -u guias-autor/generar.py --png
+        run: python3 -u guias-autor/generar.py ${{ github.event.inputs.guias || 'ansiedad-minima' }} --png
       - name: Guardar
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
-          git add -A guias-autor/salida
-          git commit -m "Guías de autor: PDF generados" || exit 0
+          git add -A guias-autor/textos guias-autor/salida
+          git commit -m "Guías de autor: textos completados y PDF" || exit 0
           for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; done
