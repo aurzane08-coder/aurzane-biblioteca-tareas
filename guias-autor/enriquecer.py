@@ -88,11 +88,12 @@ def main(slugs, rehacer=False):
         f = os.path.join(AQUI, 'textos', slug + '.json')
         g = json.load(open(f, encoding='utf-8'))
         if not g.get('capitulos') or (g.get('enriquecida') and not rehacer): continue
-        d, cand = pedir(g)
+        import time; t0 = time.time(); d, cand = pedir(g); print(f'  {slug}: {time.time() - t0:.0f} s', flush=True)
         if not d: print('sin respuesta de la IA:', slug); continue
         g.update(validar(g, d, cand)); g['enriquecida'] = True
         json.dump(g, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         hechas += 1; print('ok', slug, '·', g['titulo'], flush=True)
+        if hechas >= int(os.environ.get('MAX_GUIAS') or 20): break
     print('Guías completadas:', hechas)
 
 
