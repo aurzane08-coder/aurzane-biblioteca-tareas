@@ -1,0 +1,69 @@
+{
+ "_fuente": "Listado de instituciones universitarias integrantes del sistema universitario nacional, Subsecretaría de Políticas Universitarias, diciembre de 2024: https://argentina.gob.ar/sites/default/files/2024_m12_-_instituciones_universitarias_1.pdf",
+ "_nota": "Solo se completa el tipo de gestión donde hoy está vacío. Nombres tal como están en el catálogo de AURZANE.",
+ "tipo": {
+  "pública": [
+   "Instituto Universitario Aeronáutico",
+   "Instituto Universitario del Ejército \"Mayor Francisco Romero\"",
+   "Instituto Universitario Naval",
+   "Instituto Universitario de Seguridad Marítima",
+   "Instituto Universitario Patagónico de las Artes",
+   "Instituto Universitario de Seguridad",
+   "Universidad de la Ciudad Autónoma de Buenos Aires"
+  ],
+  "privada": [
+   "Escuela Universitaria de Teología",
+   "Instituto Universitario CEMIC",
+   "Instituto Universitario CIAS",
+   "Instituto Universitario de Ciencias Biomédicas de Córdoba",
+   "Instituto Universitario de Ciencias de la Salud",
+   "Instituto Universitario de Ciencias Empresariales",
+   "Instituto Universitario de Salud Mental de la Asociación Psicoanalítica de Buenos Aires",
+   "Instituto Universitario del Agua y el Saneamiento",
+   "Instituto Universitario ESEADE",
+   "Instituto Universitario Isaac Abarbanel",
+   "Instituto Universitario Italiano de Rosario",
+   "Instituto Universitario para el Desarrollo Productivo y Tecnológico Empresarial de la Argentina",
+   "Instituto Universitario River Plate",
+   "Instituto Universitario YMCA",
+   "Pontificia Universidad Católica Argentina \"Santa María de los Buenos Aires\"",
+   "Universidad de la Fraternidad de Agrupaciones Santo Tomás de Aquino",
+   "Universidad de San Pablo - Tucumán",
+   "Universidad del Sur de Buenos Aires",
+   "Universidad Escuela Argentina de Negocios",
+   "Universidad Evangélica",
+   "Universidad Hospital Italiano de Buenos Aires",
+   "Universidad Patagonia Argentina"
+  ],
+  "internacional": [
+   "Facultad Latinoamericana de Ciencias Sociales (FLACSO)"
+  ],
+  "extranjera": [
+   "Universidad de Bologna"
+  ]
+ },
+ "cerrada": [
+  "Universidad Hebrea Bar Ilan - (Institucion Cerrada - R.M.083/00)",
+  "Instituto Universitario ISEDET",
+  "Instituto Universitario de la Cooperación",
+  "Instituto Universitario IDEA"
+ ],
+ "duplicadas": [
+  [
+   "Universidad FASTA",
+   "Universidad de la Fraternidad de Agrupaciones Santo Tomás de Aquino"
+  ],
+  [
+   "Universidad San Pablo-T",
+   "Universidad de San Pablo - Tucumán"
+  ],
+  [
+   "Universidad Nacional Almirante Guillermo Brown",
+   "Universidad Nacional Guillermo Brown"
+  ],
+  [
+   "Universidad Nacional de José C. Paz",
+   "Universidad Nacional de José Clemente Paz"
+  ]
+ ]
+}

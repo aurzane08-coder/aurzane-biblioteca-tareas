@@ -301,6 +301,27 @@ for _f in sorted(os.listdir(DATOS)):
         if _o.get('nota'): u['extra']['fuente_nota'] = _o['nota']
     print(f'Oficiales {_p}: {_n_casan} fichas completadas · {_n_nuevas} nuevas · {sum(len(x["carreras"]) for x in _o["instituciones"])} carreras')
 
+# --- estado oficial (pedido de Adrián, 30/11/2026). Perú: licencia SUNEDU (extra.acreditacion). Argentina: listado SPU de diciembre de 2024
+# (univ/data/argentina_spu_2024-12.json). Las que no pueden funcionar conservan su ficha con aviso, pero salen de listados, cifras, buscador y sitemap.
+_SPU = cargar_json('argentina_spu_2024-12.json') or {}
+_SPU_TIPO = {_nrm(n): t for t, ns in (_SPU.get('tipo') or {}).items() for n in ns}
+_SPU_CERR = {_nrm(n) for n in _SPU.get('cerrada') or []}
+_SPU_DUP = {_nrm(a): b for a, b in _SPU.get('duplicadas') or []}
+_n_est = collections.Counter()
+for u in UNIS:
+    u['estado'], u['estado_fuente'] = '', ''
+    if u['pais'] == 'Perú':
+        acr = u['extra'].get('acreditacion') or ''
+        if acr.startswith(('Licencia denegada', 'Sin licencia')): u['estado'], u['estado_fuente'] = 'sin_licencia', 'SUNEDU'
+        elif acr.startswith('Licenciada'): u['estado'], u['estado_fuente'] = 'licenciada', 'SUNEDU'
+    elif u['pais'] == 'Argentina':
+        k = _nrm(u['nombre'])
+        if not (u['tipo_raw'] or '').strip() and k in _SPU_TIPO: u['tipo_raw'] = _SPU_TIPO[k]; _n_est['ar_tipo'] += 1
+        if k in _SPU_CERR: u['estado'], u['estado_fuente'] = 'cerrada', 'SPU'
+        elif k in _SPU_DUP and not u['carreras']: u['estado'], u['estado_fuente'], u['duplicada_de'] = 'duplicada', 'SPU', _SPU_DUP[k]
+    _n_est[u['pais'] + ' ' + u['estado']] += 1
+print('Estado oficial:', dict(_n_est))
+
 ORDEN_NIVEL = ['Pregrado universitario', 'Bacharelado', 'Bacharelado e licenciatura', 'Profesional con licenciatura', 'Profesional', 'Licenciatura', 'Tecnólogo', 'Graduação', 'Bachillerato y plan común', 'Técnico de nivel superior',
                'Tecnológico', 'Técnico profesional', 'Especialización', 'Especialización médico-quirúrgica', 'Especialidad médica u odontológica', 'Segunda especialidad', 'Magíster',
                'Maestría', 'Doctorado', 'Otros']
@@ -464,6 +485,15 @@ for p, us in por_pais.items():
         u['slug'] = s
     us.sort(key=lambda x: x['nombre'].lower())
 
+# fuera de listados, cifras, buscador y sitemap: sin licencia (Perú), cerradas y copias vacías duplicadas (Argentina)
+EXCLUIDAS = [u for u in UNIS if u.get('estado') in ('sin_licencia', 'cerrada', 'duplicada')]
+_NOM_SLUG = {(u['pais'], _nrm(u['nombre'])): u['slug'] for u in UNIS}
+for u in EXCLUIDAS:
+    if u.get('duplicada_de'): u['dup_slug'] = _NOM_SLUG.get((u['pais'], _nrm(u['duplicada_de'])), '')
+UNIS = [u for u in UNIS if u not in EXCLUIDAS]
+for p in list(por_pais):
+    por_pais[p] = [u for u in por_pais[p] if u.get('estado') not in ('sin_licencia', 'cerrada', 'duplicada')]
+print('Fichas con aviso, fuera de listados:', len(EXCLUIDAS))
 PSLUG = {p: slug(p) for p in PAISES}
 ORDEN_P = sorted(por_pais, key=lambda p: (-len(por_pais[p]), p))
 TOTAL_U = len(UNIS)
@@ -1093,6 +1123,7 @@ def ficha(u, vecinas):
     jl = {k: v for k, v in jl.items() if v}
     jl['address'] = {k: v for k, v in jl['address'].items() if v}
     meta = [f'<li>📍 {e(lugar)}</li>', f'<li>{"🏛️" if u["tipo"] == "Pública" else "🏢"} {e(u["tipo_txt"] or "-")}</li>', f'<li>🎓 {e(u["tipo_ies"])}</li>']
+    if u.get('estado') == 'licenciada': meta.insert(0, '<li>✅ Licencia SUNEDU vigente</li>')
     if u['extra'].get('anio'): meta.append(f'<li>📜 Creada en {e(u["extra"]["anio"])}</li>')
     if n: meta.append(f'<li>📚 {oferta(u)}</li>')
     tit = f'{u["nombre"]}: ' + (oferta(u) if n else 'carreras, ciudad y web') + f' | Universidades de {p}'
@@ -1115,6 +1146,17 @@ def ficha(u, vecinas):
     bloque_sobre = sobre_uni(u, _clave)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if fina: FINAS.append(url)
+    _est = u.get('estado')
+    if _est in ('sin_licencia', 'cerrada', 'duplicada'):
+        fina = True
+        if _est == 'sin_licencia':
+            _av = f'<b>Esta universidad no tiene licencia de SUNEDU para funcionar.</b> {e(u["extra"].get("acreditacion") or "")}.{"" if "admitir" in (u["extra"].get("acreditacion") or "") else " No puede admitir estudiantes nuevos."} Si estudias aquí, consulta a SUNEDU las opciones de traslado.'
+        elif _est == 'cerrada':
+            _av = '<b>Esta institución está cerrada o dejó de funcionar</b>, según el listado oficial de la Subsecretaría de Políticas Universitarias de Argentina (diciembre de 2024).'
+        else:
+            _bn = f'<a href="{BASE}{ps}/{u["dup_slug"]}/">{e(u["duplicada_de"])}</a>' if u.get('dup_slug') else e(u['duplicada_de'])
+            _av = f'<b>Esta ficha es una copia antigua.</b> La información actualizada está en {_bn}.'
+        bloque_c = f'<section class="card aviso-estado" id="estado"><h2>Estado oficial</h2><p class="aviso">{_av}</p></section>' + (bloque_c if _est == 'cerrada' or (_est == 'sin_licencia' and n) else '')
     h = cabeza(tit, desc_meta, url, og_img=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 1280, local=False) if (u.get('foto_archivo') or u.get('foto_ciudad')) else None, jsonld=jl, robots='noindex,follow' if fina else None, precarga=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 960) or None) + topbar('espana' if es_es else 'paises') + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{ps}/"), *([(u["ciudad"], f"{BASE}{ps}/ciudad/{slug(u['ciudad'])}/")] if u["ciudad"] and vecinas and p != "Estados Unidos" else []), (u["nombre"], ""))}
 <div class="fila" style="margin-top:16px"><span class="mono" aria-hidden="true">{e(u["extra"].get("acronimo") or iniciales(u["nombre"]))[:5]}</span><div><h1 style="margin:0">{e(u["nombre"])}</h1></div></div>
@@ -1445,6 +1487,8 @@ for p in ORDEN_P:
     for u in us:
         vec = [v for v in sorted(por_ciudad[u['ciudad']], key=lambda v: -v['n']) if v is not u] if u['ciudad'] else []
         ficha(u, vec)
+for u in EXCLUIDAS:
+    ficha(u, [])
 notas_de_corte()
 que_puedo_estudiar()
 mi_lista()
