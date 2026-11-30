@@ -74,11 +74,14 @@ def _frase(temas, semilla, usadas):
     return None
 
 
+try: TITULOS = json.load(open(os.path.join(AQUI, 'titulos.json'), encoding='utf-8'))   # títulos y subtítulos escritos a mano
+except Exception: TITULOS = {}
 USADAS = {}   # fotos ya usadas por tema en esta pasada: cada guía de un mismo tema lleva fotos distintas
 
 
 def completar(g):
     """Pone lo que falte: fotos del tema en portada y pausas, y frases reales con autor en las pausas sin frase."""
+    if g.get('slug') in TITULOS: g['titulo'], g['subtitulo'] = TITULOS[g['slug']]
     e = estilo(g); fus = set()
     usadas = USADAS.setdefault(g.get('tema') or 'mind', set())
     po = g.setdefault('portada', {})

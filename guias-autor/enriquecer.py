@@ -8,7 +8,7 @@ import html, json, os, re, sys, hashlib
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, os.path.join(RAIZ, 'ai')); sys.path.insert(0, AQUI)
 from ia_respaldo import generar
-from generar import estilo
+from generar import estilo, TITULOS
 
 FRASES = json.load(open(os.path.join(RAIZ, 'ai', 'frases_web.json'), encoding='utf-8'))
 
@@ -17,12 +17,24 @@ def texto(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).strip()
 
 
+def usadas_en_tema(g):
+    """Frases ya puestas en otras guías del mismo tema: no se repiten."""
+    out = set()
+    for x in os.listdir(os.path.join(AQUI, 'textos')):
+        if not x.endswith('.json') or x[:-5] == g['slug']: continue
+        try: o = json.load(open(os.path.join(AQUI, 'textos', x), encoding='utf-8'))
+        except Exception: continue
+        if o.get('tema') == g.get('tema'): out |= {p.get('frase') for p in o.get('pausas') or []}
+    return out
+
+
 def candidatas(g):
-    temas = estilo(g)['frases'] + ['esperanza', 'vida', 'pensamiento', 'paciencia']
+    temas = estilo(g)['frases'] + ['esperanza', 'vida', 'pensamiento', 'paciencia', 'valor', 'confianza']
     vistas, out = set(), []
+    ya = usadas_en_tema(g)
     for tm in temas:
         for f in FRASES:
-            if f.get('tema') == tm and f.get('ok') and (f.get('nota') or 0) >= 6 and len(f.get('texto', '')) <= 170 and f['id'] not in vistas:
+            if f.get('tema') == tm and f.get('ok') and (f.get('nota') or 0) >= 6 and len(f.get('texto', '')) <= 170 and f['id'] not in vistas and f['texto'] not in ya:
                 vistas.add(f['id']); out.append(f)
     out.sort(key=lambda f: hashlib.md5((g['slug'] + f['id']).encode()).hexdigest())
     return out[:30]
@@ -35,6 +47,7 @@ def pedir(g):
     cand = candidatas(g)
     lista = '\n'.join(f'{f["id"]}: «{f["texto"]}» ({f["autor"]})' for f in cand)
     prompt = f"""Eres editor de una colección de guías de psicología para el público general, escritas por un psicólogo clínico.
+Título de la guía (ya decidido): «{TITULOS.get(g['slug'], ['', ''])[0]}».
 Guía: test {g['test']}, resultado «{g['nivel']}» {('(' + g['rango'] + ')') if g.get('rango') else ''}. Tema: {g['tema']}.
 Texto del autor (inicio): {base}
 Pasos que propone: {pasos}
@@ -60,7 +73,7 @@ Devuelve SOLO un JSON con estas claves, en español de España, claro y cálido,
 def validar(g, d, cand):
     todo = ' '.join(texto(c['html']) for c in g['capitulos'])
     limpia = lambda s: str(s or '').replace('—', ', ').replace('–', '-').strip()
-    out = {'titulo': limpia(d['titulo']).rstrip('.'), 'subtitulo': limpia(d.get('subtitulo')),
+    out = {'titulo': (TITULOS.get(g['slug']) or [limpia(d['titulo']).rstrip('.')])[0], 'subtitulo': (TITULOS.get(g['slug']) or [None, limpia(d.get('subtitulo'))])[1],
            'introduccion': [limpia(x) for x in (d.get('introduccion') or [])][:3],
            'conclusion': [limpia(x) for x in (d.get('conclusion') or [])][:5], 'contra': limpia(d.get('contra'))}
     ent = d.get('entradas') or []
@@ -68,8 +81,9 @@ def validar(g, d, cand):
         for c, e in zip(g['capitulos'], ent): c['entrada'] = limpia(e)
     dato = d.get('dato') if isinstance(d.get('dato'), dict) else None
     if dato and dato.get('cifra'):
-        num = re.sub(r'[^0-9,.]', '', dato['cifra'])
-        if num and num.strip('.,') in todo: out['dato'] = {k: limpia(dato.get(k)) for k in ('cifra', 'texto', 'fuente')}
+        num = re.sub(r'[^0-9,.]', '', dato['cifra']).strip('.,')
+        test = re.sub(r'[^0-9]', '', g.get('test') or '')
+        if len(num) >= 2 and num != test and num in todo and len(str(dato.get('fuente') or '')) > 8: out['dato'] = {k: limpia(dato.get(k)) for k in ('cifra', 'texto', 'fuente')}
     por_id = {f['id']: f for f in cand}
     fr = [por_id[i] for i in (d.get('frases') or []) if i in por_id][:2]
     pausas = []
