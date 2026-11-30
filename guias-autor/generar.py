@@ -68,10 +68,11 @@ def _fotos(temas, semilla, usadas, sin_rosa=True, solo_paisaje=False):
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
         bueno = re.compile(r'(sea|ocean|lake|river|mountain|forest|tree|sky|cloud|sunrise|dawn|morning|field|beach|shore|water|nature|landscape|flower|leaf|leaves|light|path|road|horizon|mist|fog|silhouette|window|bed|sleep|night|stars|garden|meadow|hill|valley)', re.I)
-        gente = re.compile(r'(portrait|business|suit|model|posing|close-up|face|selfie|blonde|smiling)', re.I)
+        gente = re.compile(r'(portrait|business|suit|model|posing|close-up|face|selfie|blonde|smiling|sunglasses|dress|woman|women|girl|lady|man |men |boy|child|kid|person|people)', re.I)
+        silueta = re.compile(r'(silhouette|from behind|back view|walking away|alone on|standing on|sitting on)', re.I)
         malo = re.compile(r'(office|laptop|computer|desk|meeting|phone|screen|headphone|keyboard|paper|document|stock)', re.I)
         lista.sort(key=lambda x: (bool(malo.search(x.get('t', ''))), not bueno.search(x.get('t', ''))))
-        if solo_paisaje: lista = [x for x in lista if bueno.search(x.get('t', '')) and not malo.search(x.get('t', '')) and not gente.search(x.get('t', ''))]
+        if solo_paisaje: lista = [x for x in lista if bueno.search(x.get('t', '')) and not malo.search(x.get('t', '')) and (not gente.search(x.get('t', '')) or silueta.search(x.get('t', '')))]
         else: lista = lista[:max(6, len(lista) // 2)]   # solo la mitad mejor puntuada
         n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
         for k in range(len(lista)):
@@ -135,7 +136,7 @@ def completar(g):
     """Pone lo que falte: fotos del tema en portada y pausas, y frases reales con autor en las pausas sin frase."""
     if g.get('slug') in TITULOS: g['titulo'], g['subtitulo'] = TITULOS[g['slug']]
     e = estilo(g); fus = set()
-    usadas = USADAS.setdefault(g.get('tema') or 'mind', set())
+    usadas = USADAS.setdefault('todas', set())
     po = g.setdefault('portada', {})
     if not po.get('foto'):   # portada: paisaje o escena sin retratos ni oficinas; si el tema no tiene, se busca en calma y esperanza
         po['foto'], po['credito'] = _fotos(e['portada'] + ['esperanza', 'calma', 'meditacion', 'resiliencia'], g['slug'], usadas, solo_paisaje=True)
