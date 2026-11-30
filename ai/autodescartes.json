@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-11-30",
+  "id": "ia-the-place-i-speak-from",
+  "tipo": "libro",
+  "titulo": "The Place I Speak From",
+  "url": "https://archive.org/details/the-place-i-speak-from",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 31 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-place-i-speak-from/The%20Place%20I%20Speak%20From.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-11-30",
   "id": "ia-aurzane-bib-psicologia-medica-parte-iii-personalidad-psicologia",
   "tipo": "libro",
   "titulo": "Psicología médica. Parte III: personalidad y psicología del desarrollo",
@@ -3271,17 +3282,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/the-vampire-matrix-comprehensive-treatise-on-singularity-mechanics-system-theo/Th"
-  ]
- },
- {
-  "fecha": "2026-11-20",
-  "id": "ia-el-vinculo-elegido-y-el-sentido-del-amor",
-  "tipo": "libro",
-  "titulo": "El vínculo elegido y el sentido del amor",
-  "url": "https://archive.org/details/el-vinculo-elegido-y-el-sentido-del-amor",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-vinculo-elegido-y-el-sentido-del-amor/El%20vinculo%20elegido%20y%20el%20sentid"
   ]
  }
 ]
