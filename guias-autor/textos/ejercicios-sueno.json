@@ -1,0 +1,38 @@
+{
+ "slug": "ejercicios-sueno",
+ "tema": "sueno",
+ "nivel": "Ejercicios para dormir mejor",
+ "rango": "",
+ "test": "Ejercicios",
+ "tipo": "Ejercicios prácticos",
+ "compacta": true,
+ "ayuda": true,
+ "autor": {
+  "nombre": "Adrián Sánchez Samaniego",
+  "rol": "Psicólogo clínico"
+ },
+ "capitulos": [
+  {
+   "titulo": "Control de Estímulos y Regla de los 15-20 Minutos",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ve a la cama únicamente cuando tengas somnolencia real. Si tras 15 a 20 minutos en la cama no logras conciliar el sueño o sientes inquietud, levántate, ve a otra habitación con luz tenue y realiza una actividad relajante (como leer un libro físico o escuchar música suave) hasta que reaparezca el sueño; solo entonces regresa a la cama.</p></li>\n<li><p><strong>Explicación:</strong> Rompe la asociación aprendida entre la cama y la ansiedad, la rumiación o la frustración por no poder dormir.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Registro Nocturno de Preocupaciones junto a la Cama",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén una libreta y un bolígrafo en la mesita de noche. Si al acostarte o al despertarte en la noche surgen pensamientos intrusivos o tareas pendientes, escríbelos en el papel y déjalos ir conscientemente, recordándote que los revisarás al día siguiente.</p></li>\n<li><p><strong>Explicación:</strong> Descarga la memoria de trabajo y desactiva el estrés psicofisiológico provocado por intentar recordar o resolver problemas en la oscuridad.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Distracción Cognitiva para la Conciliación del Sueño (Juego del Alfabeto)",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Si tu mente entra en bucles de rumiación al intentar dormir, realiza un ejercicio mental neutro: recorre el alfabeto de la A a la Z buscando una palabra o elemento de una categoría específica (por ejemplo, nombres de animales, países o frutas que empiecen por cada letra), o enfoca toda tu atención en la sensación del peso de la cobija sobre los pies o el ritmo suave de la respiración.</p></li>\n<li><p><strong>Explicación:</strong> Ocupa los canales atencionales impidiendo que las rumiaciones emocionales negativas mantengan la hiperactivación cerebral previa al sueño.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Higiene del Ritmo Circadiano y Exposición a la Luz Sol",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Mantén horarios regulares para acostarte y levantarte, incluso los fines de semana. Exponte a la luz solar natural durante la mañana y elimina la exposición a pantallas luminosas (móviles, tablets, televisión) o luces brillantes entre 45 minutos y 1 hora antes de acostarte. Evita las siestas largas superiores a 20 minutos.</p></li>\n<li><p><strong>Explicación:</strong> Regula el reloj biológico central (ritmo circadiano) y promueve la secreción natural de melatonina para un descanso reparador.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Control de Sustancias Estimulantes y Cenas Ligeras",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Evita el consumo de cafeína, teína, refrescos de cola, alcohol y nicotina, especialmente durante la tarde y la noche. Cena de forma ligera entre 1 y 2 horas antes de ir a dormir.</p></li>\n<li><p><strong>Explicación:</strong> Previene la fragmentación del sueño, los despertares nocturnos frecuentes y la alteración de la arquitectura de las fases de sueño profundo.</p></li>\n</ul>"
+  }
+ ],
+ "titulo": "Ejercicios para dormir mejor",
+ "fecha": "2026-11-30"
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "ejercicios-ansiedad",
+ "tema": "ansiedad",
+ "nivel": "Ejercicios para la ansiedad",
+ "rango": "",
+ "test": "Ejercicios",
+ "tipo": "Ejercicios prácticos",
+ "compacta": true,
+ "ayuda": true,
+ "autor": {
+  "nombre": "Adrián Sánchez Samaniego",
+  "rol": "Psicólogo clínico"
+ },
+ "capitulos": [
+  {
+   "titulo": "Técnica de Grounding / Anclaje Sensorial 5-4-3-2-1",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Detente en el lugar donde estés e identifica conscientemente en voz alta o mentalmente: <strong>5 cosas que puedas ver</strong> a tu alrededor, <strong>4 cosas que puedas tocar o sentir</strong> (como la textura de tu ropa o los pies en el suelo), <strong>3 cosas que puedas oír</strong> (sonidos lejanos o tu respiración), <strong>2 cosas que puedas oler</strong> (o un aroma cercano) y <strong>1 cosa que puedas saborear</strong> (un sorbo de agua o una menta).</p></li>\n<li><p><strong>Explicación:</strong> Esta técnica utiliza el procesamiento activo de estímulos sensoriales concretos para hacer un “cortocircuito” en el sistema de amenaza cerebral, interrumpiendo espirales de pánico o rumiación y activando el sistema de calma.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Respiración Diafragmática / Profunda",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Coloca una mano sobre el pecho y la otra sobre el abdomen. Inhala lentamente por la nariz en 3 a 4 segundos dirigiendo el aire hacia la parte inferior de los pulmones para que la mano del abdomen se eleve. Retén el aire durante 3 a 4 segundos y exhala pausadamente por la boca durante otros 3 a 4 segundos de forma suave y constante. Repite el ciclo varias veces.</p></li>\n<li><p><strong>Explicación:</strong> Ayuda a reducir la hiperactivación fisiológica, disminuye la tasa cardíaca y el tono simpático, devolviendo al cuerpo un estado de relajación y control.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Relajación Muscular Progresiva de Jacobson",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ve recorriendo distintos grupos musculares (puños, brazos, cara, cuello, tórax, abdomen y piernas). Cierra los puños o tensa el grupo muscular seleccionado durante unos 5 a 7 segundos sintiendo la tensión, y luego suelta la tensión de golpe, prestando atención durante 10 a 15 segundos a la sensación de liberación y calidez.</p></li>\n<li><p><strong>Explicación:</strong> Enseña a identificar la tensión muscular física generada por la ansiedad y a eliminarla intencionadamente, aumentando la sensación de autoeficacia y control somático.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Técnica del Tiempo de Preocupación (Worry Time)",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Programa un bloque diario fijo de 20 a 30 minutos (por ejemplo, a las 17:00 h, nunca cercano a la hora de dormir) dedicado exclusivamente a preocuparte. Si durante el día surge un pensamiento ansioso o una preocupación hipotética, anótala brevemente en una libreta y pospón su análisis hasta tu “Tiempo de Preocupación”, volviendo tu atención a la tarea presente.</p></li>\n<li><p><strong>Explicación:</strong> Evita que las preocupaciones dominen el resto del día, devolviendo el control al individuo y rompiendo el círculo vicioso de la rumiación continua.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Visualización Guiada",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> En una postura cómoda y con los ojos cerrados, imagina detalladamente un escenario tranquilizador o un recuerdo placentero al aire libre. Explora mentalmente ese lugar concentrándote en los detalles sensoriales: los colores, el clima, los sonidos y los olores.</p></li>\n<li><p><strong>Explicación:</strong> Desvía la atención de las sensaciones internas de temor o pensamientos catastróficos hacia imágenes con carga afectiva positiva que inducen calma.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Exposición e Inoculación Gradual",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Visualiza situaciones temidas afrontándolas con éxito en la mente y, posteriormente, afronta de manera progresiva y escalonada esas situaciones en la realidad sin huir.</p></li>\n<li><p><strong>Explicación:</strong> Reduce las conductas de evitación y permite comprobar que las expectativas negativas no se cumplen, extinguiendo la respuesta de miedo.</p></li>\n</ul>"
+  }
+ ],
+ "titulo": "Ejercicios para la ansiedad",
+ "fecha": "2026-11-30"
+}

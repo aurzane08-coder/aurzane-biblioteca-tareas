@@ -1,0 +1,38 @@
+{
+ "slug": "ejercicios-estres",
+ "tema": "estres",
+ "nivel": "Ejercicios para el estrés",
+ "rango": "",
+ "test": "Ejercicios",
+ "tipo": "Ejercicios prácticos",
+ "compacta": true,
+ "ayuda": true,
+ "autor": {
+  "nombre": "Adrián Sánchez Samaniego",
+  "rol": "Psicólogo clínico"
+ },
+ "capitulos": [
+  {
+   "titulo": "Reestructuración Cognitiva y Registro de Pensamientos (Modelo A-B-C)",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Utiliza una hoja con tres columnas: anota la <strong>Situación estresante (A)</strong>, el <strong>Pensamiento automático (B)</strong> (lo que te dijiste mentalmente) y la <strong>Emoción/Reacción (C)</strong>. Cuestiona ese pensamiento automático haciéndote preguntas socráticas: <em>¿Tengo evidencia 100% cierta de esto? ¿Hay otra interpretación más realista?</em>. Finalmente, escribe un pensamiento alternativo equilibrado.</p></li>\n<li><p><strong>Explicación:</strong> Modifica las distorsiones cognitivas e interpretaciones catastróficas que intensifican y prolongan la respuesta de estrés.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Atención a la Experiencia Sensorial Presente (Mindfulness Informal)",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> En medio de una tarea cotidiana o laboral estresante (como lavar los platos, caminar o preparar una comida), enfoca el 100% de tu atención en la experiencia sensorial directa: observa los colores, siente las texturas, percibe los olores y escucha los sonidos. Si la mente se desvía hacia rumiaciones sobre el pasado o el futuro, nótalo sin juzgar y reorienta suavemente la atención a los sentidos en el presente.</p></li>\n<li><p><strong>Explicación:</strong> Fomenta la “repercepción”, desidentificando a la persona de sus pensamientos estresantes y reduciendo la reactividad emocional.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Resolución Estructurada de Problemas (Técnica de 7 Pasos)",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong></p>\n<ol>\n<li><p>Define y describe el problema práctico con claridad.</p></li>\n<li><p>Genera una lista con todas las soluciones posibles sin juzgarlas.</p></li>\n<li><p>Evalúa los pros y contras de cada alternativa.</p></li>\n<li><p>Selecciona la opción más viable.</p></li>\n<li><p>Diseña un plan de acción descompuesto en micro-pasos de bajo esfuerzo (tareas graduadas).</p></li>\n<li><p>Pon en marcha el plan.</p></li>\n<li><p>Revisa los resultados obtenidos y ajusta si es necesario.</p></li>\n</ol></li>\n<li><p><strong>Explicación:</strong> Transforma la sensación de abrumamiento en un plan de acción concreto, devolviendo el sentido de control y la autoeficacia.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Chequeo de Tres Puntos y Respiración de Anclaje",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Ante una situación de sobrecarga o estrés emocional, realiza una respiración profunda como señal de anclaje y haz un chequeo de tres preguntas internas exprés: <em>¿Qué emociones estoy sintiendo ahora?</em>, <em>¿Qué sensaciones físicas tengo en mi cuerpo?</em> y <em>¿Qué pensamientos o deseos de actuar tengo en este momento?</em>.</p></li>\n<li><p><strong>Explicación:</strong> Permite observar el malestar con objetividad y distancia, impidiendo que el estrés desencadene respuestas impulsivas o patrones de evitación desadaptativos.</p></li>\n</ul>"
+  },
+  {
+   "titulo": "Programación de Actividades Saludables y Ejercicio Físico",
+   "html": "<ul>\n<li><p><strong>Qué hacer:</strong> Programa en tu agenda diaria bloques fijos de ejercicio físico adaptado (caminar 15 a 30 minutos a paso ligero al aire libre, andar en bicicleta, estiramientos) y planifica al menos una actividad gratificante o placentera al día.</p></li>\n<li><p><strong>Explicación:</strong> El ejercicio físico libera monoaminas y endorfinas, reduce la inflamación sistémica y proporciona una potente vía de autorregulación del estado de ánimo frente al estrés.</p></li>\n</ul>"
+  }
+ ],
+ "titulo": "Ejercicios para el estrés",
+ "fecha": "2026-11-30"
+}

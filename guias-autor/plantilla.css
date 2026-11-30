@@ -31,12 +31,12 @@ a{color:inherit;text-decoration:none}
 
 /* 1. portada */
 .portada .foto{position:absolute;inset:0;background-size:cover;background-position:center}
-.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--tinta) 55%,transparent) 0%,color-mix(in srgb,var(--tinta) 5%,transparent) 30%,color-mix(in srgb,var(--tinta) 30%,transparent) 55%,color-mix(in srgb,var(--tinta) 94%,transparent) 100%)}
+.portada .velo{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--portada) 60%,transparent) 0%,color-mix(in srgb,var(--portada) 8%,transparent) 30%,color-mix(in srgb,var(--portada) 35%,transparent) 55%,color-mix(in srgb,var(--portada) 95%,transparent) 100%)}
 .portada .arriba{position:absolute;top:17mm;left:0;right:0;text-align:center;color:#fff;font-family:'Manrope',sans-serif}
 .portada .marca{display:block;font-weight:800;font-size:21pt;letter-spacing:.34em;padding-left:.34em}
 .portada .coleccion{display:block;font-size:8pt;font-weight:600;letter-spacing:.06em;margin-top:2mm;opacity:.85}
 .portada .bloque{position:absolute;left:20mm;right:22mm;bottom:30mm;color:#fff}
-.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:var(--violeta);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
+.portada .tipo{font-family:'Manrope',sans-serif;display:inline-block;background:color-mix(in srgb,var(--portada) 70%,white);color:#fff;font-size:8.5pt;font-weight:700;padding:5px 12px;border-radius:2px;margin-bottom:9mm}
 .portada h1{font-size:50pt;line-height:1.02;font-weight:500;margin:0 0 6mm;max-width:160mm}
 .portada .sub{font-size:14pt;font-style:italic;line-height:1.45;max-width:135mm;color:color-mix(in srgb,var(--violeta) 12%,white);margin:0 0 12mm}
 .portada .autor{font-family:'Manrope',sans-serif;border-top:1px solid rgba(255,255,255,.45);padding-top:5mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:9pt}
@@ -162,3 +162,9 @@ blockquote.caso p{font-style:italic}
 .autor-ficha h3{font-size:14pt}
 .autor-ficha .rol{font-size:8pt}
 .autor-ficha p{font-size:8.6pt;line-height:1.5}
+
+.firma{font-family:'Manrope',sans-serif;font-size:8pt;color:var(--gris);margin-top:8mm;padding-top:3mm;border-top:1px solid var(--linea);text-align:left}
+.cap.compacta{break-before:auto;margin-top:12mm}
+.cap.compacta:first-of-type{break-before:page}
+.cap.compacta .num{font-size:40pt;margin-top:0}
+.cap.compacta h2{font-size:22pt}

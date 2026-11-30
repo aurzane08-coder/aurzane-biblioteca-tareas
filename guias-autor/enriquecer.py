@@ -48,7 +48,7 @@ def pedir(g):
     lista = '\n'.join(f'{f["id"]}: «{f["texto"]}» ({f["autor"]})' for f in cand)
     prompt = f"""Eres editor de una colección de guías de psicología para el público general, escritas por un psicólogo clínico.
 Título de la guía (ya decidido): «{TITULOS.get(g['slug'], ['', ''])[0]}».
-Guía: test {g['test']}, resultado «{g['nivel']}» {('(' + g['rango'] + ')') if g.get('rango') else ''}. Tema: {g['tema']}.
+Guía: {('ejercicios prácticos') if g.get('compacta') else 'test ' + g['test']}, {'tema' if g.get('compacta') else 'resultado'} «{g['nivel']}» {('(' + g['rango'] + ')') if g.get('rango') else ''}. Tema: {g['tema']}.
 Texto del autor (inicio): {base}
 Pasos que propone: {pasos}
 Frases disponibles (id: texto (autor)):
@@ -58,7 +58,7 @@ Devuelve SOLO un JSON con estas claves, en español de España, claro y cálido,
 - "titulo": título atractivo para la portada, de 3 a 8 palabras, que despierte interés y diga de qué trata (puede ser una pregunta). No uses dos puntos.
 - "subtitulo": una frase de 12 a 22 palabras que explique qué encontrará el lector.
 - "introduccion": lista de 2 o 3 párrafos breves (40 a 80 palabras cada uno) que reciban al lector según su resultado, sin repetir el texto del autor.
-- "entradas": lista de 6 frases breves (10 a 22 palabras), una para abrir cada capítulo: 1 qué significa tu resultado, 2 qué puedes notar en tu día a día, 3 qué hacer esta semana, 4 cuándo pedir ayuda, 5 un caso de consulta, 6 mitos y realidades.
+- "entradas": lista de {len(caps)} frases breves (10 a 22 palabras), una para abrir cada capítulo, en este orden: {' | '.join(c['titulo'] for c in caps)}.{chr(10) + '- "usos": lista de ' + str(len(caps)) + ' frases (15 a 30 palabras), una por capítulo y en el mismo orden, que digan cuándo y durante cuánto tiempo conviene usar ese ejercicio, fieles al texto.' if g.get('compacta') else ''}
 - "conclusion": lista de 4 o 5 ideas clave para llevarse (máximo 20 palabras cada una), fieles al texto del autor.
 - "dato": un dato numérico que aparezca LITERALMENTE en el texto del autor, con {{"cifra": "la cifra tal cual (por ejemplo 89 %)", "texto": "qué significa en una frase de máximo 25 palabras", "fuente": "la fuente que cita el texto (estudio, guía o escala)"}}. Si el texto no trae ninguna cifra con fuente, pon null. No inventes cifras.
 - "frases": lista con 2 ids de la lista de frases, las que mejor acompañen a este lector (tono esperanzador o sereno, nunca negativo, amenazante ni que culpe). Si ninguna encaja, lista vacía.
@@ -79,6 +79,9 @@ def validar(g, d, cand):
     ent = d.get('entradas') or []
     if len(ent) >= len(g['capitulos']):
         for c, e in zip(g['capitulos'], ent): c['entrada'] = limpia(e)
+    usos = d.get('usos') or []
+    if g.get('compacta') and len(usos) >= len(g['capitulos']):
+        for c, u in zip(g['capitulos'], usos): c['uso'] = limpia(u)
     dato = d.get('dato') if isinstance(d.get('dato'), dict) else None
     if dato and dato.get('cifra'):
         num = re.sub(r'[^0-9,.]', '', dato['cifra']).strip('.,')

@@ -31,6 +31,11 @@ jobs:
         if: always()
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
-          git add -A guias-autor/textos guias-autor/salida
-          git commit -m "Guías de autor: textos completados y PDF" || exit 0
+          # los PDF van a una rama aparte que se reescribe cada vez (no engordan el historial de main)
+          mkdir -p /tmp/pdf && cp -r guias-autor/salida/. /tmp/pdf/ 2>/dev/null || true
+          git rm -r -q --cached guias-autor/salida 2>/dev/null || true; rm -rf guias-autor/salida
+          git add -A guias-autor/textos
+          git commit -m "Guías de autor: textos completados" || true
           for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; done
+          cd /tmp/pdf && git init -q && git checkout -q -b guias-pdf && git add -A && git -c user.name=aurzane-bot -c user.email=bot@aurzane.com commit -q -m "PDF de las guías de autor" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" guias-pdf

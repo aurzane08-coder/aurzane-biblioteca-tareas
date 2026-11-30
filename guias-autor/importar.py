@@ -158,5 +158,31 @@ def main(docx):
     if faltan: print('Faltan en el Word:', *faltan, sep='\n  ')
 
 
+EJERCICIOS = {'ansiedad': ('ejercicios-ansiedad', 'Ejercicios para la ansiedad'), 'sueno': ('ejercicios-sueno', 'Ejercicios para dormir mejor'),
+              'estres': ('ejercicios-estres', 'Ejercicios para el estrés')}
+
+
+def ejercicios(docx):
+    """«Reprograma tu cerebro» (30/11/2026): técnicas por tema, cada una con «Qué hacer» y «Explicación». Una guía por tema."""
+    md = limpiar(subprocess.run(['pandoc', docx, '-t', 'markdown', '--wrap=none'], capture_output=True, text=True, check=True).stdout)
+    partes = re.split(r'^\*\*\d\.\s*Técnicas y Ejercicios para (?:el |la )?(.+?)\*\*\s*$', md, flags=re.M)
+    for i in range(1, len(partes) - 1, 2):
+        n = norm(partes[i]); tema = 'ansiedad' if 'ansiedad' in n else 'sueno' if 'sueno' in n else 'estres'
+        slug, nivel = EJERCICIOS[tema]
+        tecnicas = re.split(r'^-   \*\*(.+?)\*\*\s*$', partes[i + 1], flags=re.M)
+        caps = []
+        for k in range(1, len(tecnicas) - 1, 2):
+            cuerpo = re.sub(r'^    ', '', tecnicas[k + 1], flags=re.M)
+            caps.append({'titulo': tecnicas[k].strip().replace('*', ''), 'html': a_html(cuerpo)})
+        f = os.path.join(TXT, slug + '.json')
+        d = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+        d.update({'slug': slug, 'tema': tema, 'nivel': nivel, 'rango': '', 'test': 'Ejercicios', 'tipo': 'Ejercicios prácticos', 'compacta': True, 'ayuda': True,
+                  'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'capitulos': caps})
+        d.setdefault('titulo', nivel); d.setdefault('fecha', '2026-11-30')
+        json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('ejercicios:', slug, len(caps), 'técnicas')
+
+
 if __name__ == '__main__':
-    main(sys.argv[1])
+    if '--ejercicios' in sys.argv: ejercicios(sys.argv[1])
+    else: main(sys.argv[1])
