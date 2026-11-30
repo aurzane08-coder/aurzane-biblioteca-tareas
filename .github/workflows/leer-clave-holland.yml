@@ -1,0 +1,22 @@
+name: Leer clave Holland (una vez)
+# Copia al registro solo la parte de Holland de informe-shared.js (OVP) para preparar el test corto de la app.
+on: workflow_dispatch
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s https://ovp.aurzane.com/informe-shared.js -o s.js
+          python3 - <<'PY'
+          import re
+          t=open('s.js',encoding='utf-8').read()
+          for m in re.finditer(r'(?i)holland|riasec', t):
+              pass
+          i=t.find('function computeHolland')
+          j=max(0, t.rfind('\nconst ', 0, t.find('HOLLAND') if 'HOLLAND' in t else i))
+          print('LEN', len(t))
+          for k in [x.start() for x in re.finditer(r'(?i)holland', t)][:40]:
+              print('POS', k, t[k-40:k+60].replace('\n',' '))
+          print('=====')
+          print(t[i-4000:i+2500] if i>0 else 'NO computeHolland')
+          PY
