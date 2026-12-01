@@ -1,26 +1,5 @@
 [
  {
-  "consulta": "universidades en pachuca",
-  "titulo": "Universidades en Pachuca: Guía de oferta académica y costos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades italia",
-  "titulo": "Estudiar en Italia: Universidades, requisitos y trámites",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en holanda",
-  "titulo": "Universidades en Holanda: Carreras y vida estudiantil",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
   "consulta": "doble grado en derecho y ade notas de corte",
   "titulo": "Doble Grado en Derecho y ADE: Notas de corte y salidas",
   "mundo": "nexus",
@@ -1791,5 +1770,77 @@
   "pais_nombre": "Guatemala",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-11-30"
+ },
+ {
+  "consulta": "ingeniería de datos nota de corte",
+  "titulo": "Ingeniería de Datos: notas de corte, salidas y plan de estudios",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "ingeniería en sevilla",
+  "titulo": "Estudiar ingeniería en Sevilla: universidades y oferta académica",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "ingenieria en madrid",
+  "titulo": "Estudiar ingeniería en Madrid: guía de universidades y grados",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "hec montreal",
+  "titulo": "HEC Montréal: cómo acceder, oferta académica y vida estudiantil",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "que carrera estudiar en paraguay",
+  "titulo": "Qué carrera estudiar en Paraguay: guía práctica de orientación",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "test",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "como preparar el examen de ingreso universitario en paraguay",
+  "titulo": "Cómo preparar el examen de ingreso universitario en Paraguay",
+  "mundo": "learn",
+  "test": "estres",
+  "oferta": "universidades",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "universidades en uruguay",
+  "titulo": "Guía de universidades en Uruguay: Carreras y opciones de estudio",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "cuantas universidades hay en uruguay",
+  "titulo": "Sistema de educación superior en Uruguay: Todo lo que debes saber",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-01"
  }
 ]

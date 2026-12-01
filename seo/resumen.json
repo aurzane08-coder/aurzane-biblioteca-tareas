@@ -1,12 +1,12 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "conectado": true,
  "periodo": [
-  "2026-10-31",
-  "2026-11-27"
+  "2026-11-01",
+  "2026-11-28"
  ],
- "clics": 58,
- "impresiones": 108732,
+ "clics": 59,
+ "impresiones": 108666,
  "consultas": [
   [
    "umich",
@@ -47,13 +47,13 @@
   [
    "middlebury college",
    0,
-   1423,
-   7.7
+   1426,
+   7.6
   ],
   [
    "bethesda university",
    0,
-   1379,
+   1389,
    8.0
   ],
   [
@@ -193,13 +193,13 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   92,
-   11.0
+   94,
+   10.8
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    3,
-   177,
+   186,
    7.0
   ],
   [
@@ -211,19 +211,19 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    3,
-   35,
-   7.3
+   37,
+   7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2596,
+   2597,
    8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   445,
+   450,
    10.4
   ],
   [
@@ -235,13 +235,13 @@
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    2,
-   73,
-   9.7
+   75,
+   9.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-proceso-convertirse-persona.html",
    2,
-   50,
+   46,
    9.0
   ],
   [
@@ -253,8 +253,14 @@
   [
    "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
    2,
-   25,
+   26,
    6.6
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/adolescencia.html",
+   2,
+   9,
+   14.1
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
@@ -283,19 +289,19 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
    0,
-   1473,
-   16.9
+   1474,
+   16.8
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/middlebury-college/",
    0,
-   1449,
+   1452,
    7.9
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bethesda-university/",
    0,
-   1379,
+   1389,
    8.0
   ],
   [
@@ -305,21 +311,21 @@
    42.0
   ],
   [
-   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
-   1,
-   231,
-   28.2
-  ],
-  [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
    0,
    1227,
    8.4
   ],
   [
+   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
+   1,
+   224,
+   27.7
+  ],
+  [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   159,
+   163,
    8.3
   ],
   [
@@ -337,13 +343,13 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   125,
+   123,
    9.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   83,
+   87,
    10.2
   ],
   [
@@ -355,99 +361,93 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    1,
-   74,
+   78,
    7.6
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   65,
+   73,
    8.0
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/hamilton-college/",
-   1,
-   61,
-   16.0
   ]
  ],
  "paises": [
   [
    "ESP",
-   173,
-   27111,
-   29.4
+   174,
+   27144,
+   29.3
   ],
   [
    "BRA",
    3,
-   20697,
+   20717,
    17.4
   ],
   [
    "MEX",
-   104,
-   14598,
-   19.6
+   107,
+   14621,
+   19.5
   ],
   [
    "USA",
    27,
-   10535,
+   10482,
    21.0
   ],
   [
    "ECU",
-   79,
-   9356,
+   80,
+   9325,
    13.0
   ],
   [
    "COL",
-   54,
-   6191,
-   22.3
+   53,
+   6196,
+   22.2
   ],
   [
    "ARG",
-   43,
-   6169,
+   39,
+   6149,
    21.1
   ],
   [
    "PER",
-   63,
-   5694,
+   62,
+   5709,
    11.7
   ],
   [
    "CHL",
    31,
-   3702,
-   21.9
+   3706,
+   22.0
   ],
   [
    "VEN",
-   19,
-   2294,
-   19.6
+   20,
+   2280,
+   19.5
   ],
   [
    "RUS",
    2,
    1968,
-   18.8
+   18.6
   ],
   [
    "BGD",
    0,
-   1916,
-   11.9
+   1919,
+   11.8
   ],
   [
    "BOL",
    18,
-   1605,
+   1610,
    12.2
   ],
   [
@@ -459,85 +459,85 @@
   [
    "DEU",
    1,
-   1277,
-   24.3
+   1276,
+   24.0
   ],
   [
    "DOM",
-   16,
-   1093,
+   15,
+   1101,
    10.4
   ],
   [
    "GBR",
    3,
-   842,
-   20.0
+   839,
+   19.6
   ],
   [
    "UKR",
    1,
-   813,
-   15.9
+   816,
+   15.8
   ],
   [
    "BEL",
    1,
-   809,
-   7.2
+   810,
+   7.3
   ],
   [
    "PRY",
    7,
-   795,
+   796,
    13.1
-  ],
-  [
-   "GTM",
-   9,
-   705,
-   18.2
   ],
   [
    "PAN",
    5,
-   698,
+   700,
    14.4
+  ],
+  [
+   "GTM",
+   10,
+   695,
+   18.5
   ],
   [
    "URY",
    6,
-   611,
-   13.0
+   609,
+   13.1
   ],
   [
    "CRI",
    7,
-   572,
-   16.7
+   573,
+   16.6
   ],
   [
    "CAN",
    3,
-   570,
-   20.4
+   573,
+   20.3
   ],
   [
    "NLD",
    2,
-   570,
-   26.6
+   563,
+   26.8
   ],
   [
    "SLV",
    3,
-   515,
+   517,
    19.1
   ],
   [
    "BGR",
    0,
-   495,
+   496,
    6.8
   ],
   [
@@ -549,11 +549,31 @@
   [
    "HND",
    5,
-   408,
+   407,
    15.0
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-01",
+   "Uruguay",
+   "Sistema de educación superior en Uruguay: Todo lo que debes saber"
+  ],
+  [
+   "2026-12-01",
+   "Uruguay",
+   "Guía de universidades en Uruguay: Carreras y opciones de estudio"
+  ],
+  [
+   "2026-12-01",
+   "Paraguay",
+   "Cómo preparar el examen de ingreso universitario en Paraguay"
+  ],
+  [
+   "2026-12-01",
+   "Paraguay",
+   "Qué carrera estudiar en Paraguay: guía práctica de orientación"
+  ],
   [
    "2026-11-30",
    "Guatemala",
@@ -593,30 +613,74 @@
    "2026-11-29",
    "España",
    "Técnica de relajación progresiva de Jacobson en España"
-  ],
-  [
-   "2026-11-28",
-   "Honduras",
-   "Cómo superar el estrés y la ansiedad ante exámenes en Honduras"
-  ],
-  [
-   "2026-11-28",
-   "Honduras",
-   "Cómo elegir carrera en Honduras: guía y test vocacional"
-  ],
-  [
-   "2026-11-28",
-   "Venezuela",
-   "Carreras con más futuro en Venezuela: guía de orientación vocacional"
-  ],
-  [
-   "2026-11-28",
-   "Venezuela",
-   "Ansiedad al emigrar desde Venezuela: cómo gestionar el duelo migratorio"
   ]
  ],
- "fichas_ampliadas": 26,
+ "fichas_ampliadas": 28,
  "cambios_titulos": [
+  [
+   "2026-12-01",
+   "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
+   "La creación del yo, de Anil Seth: resumen e ideas clave",
+   "La creación del yo, de Anil Seth: resumen | AURZANE",
+   null,
+   0.0128
+  ],
+  [
+   "2026-12-01",
+   "https://nexus.aurzane.com/universidades/estados-unidos/iona-university/",
+   "Iona University: admisión 87 %, costes y becas",
+   "Iona University: admisión, costes y becas | Aurzane",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://nexus.aurzane.com/universidades/estados-unidos/clemson-university/",
+   "Clemson University: admisión 38 %, costes y becas",
+   "Clemson University: admisión, costes y becas | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://aurzane.com/biblioteca/libro/ref-razones-seguir-viviendo.html",
+   "Razones para seguir viviendo, de Matt Haig: ficha del libro",
+   "Razones para seguir viviendo, de Matt Haig | Aurzane",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://nexus.aurzane.com/universidades/ecuador/instituto-superior-tecnologico-edupraxis/",
+   "Instituto Superior Tecnológico Edupraxis: n.º",
+   "Instituto Tecnológico Edupraxis: carreras | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://nexus.aurzane.com/universidades/estados-unidos/city-colleges-of-chicago-malcolm-x-college/",
+   "City Colleges of Chicago-Malcolm X College: costes y becas",
+   "Malcolm X College: costes, becas y carreras",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
+   "Abel Sánchez (Miguel de Unamuno) | Leer gratis en PDF",
+   "Abel Sánchez de Unamuno | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-01",
+   "https://nexus.aurzane.com/universidades/reino-unido/ulster-university/",
+   "Ulster University: n.º 793 del mundo, ranking y carreras",
+   "Ulster University: ranking y carreras | AURZANE",
+   null,
+   0.0
+  ],
   [
    "2026-11-30",
    "https://nexus.aurzane.com/universidades/estados-unidos/southeastern-university/",
@@ -672,73 +736,49 @@
    "Alliant International University San Diego | AURZANE",
    null,
    0.0
-  ],
-  [
-   "2026-11-30",
-   "https://nexus.aurzane.com/universidades/estados-unidos/lafayette-college/",
-   "Lafayette College: admisión 31 %, costes y becas",
-   "Lafayette College: admisión, costes y becas | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/waldorf-university/",
-   "Waldorf University: admisión 77 %, costes y becas",
-   "Waldorf University: admisión, costes y carreras",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/ecuador/ciudad/riobamba/",
-   "Universidades en Riobamba: 12 centros y más (2026)",
-   "Universidades en Riobamba: listado y carreras | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/eureka-college/",
-   "Eureka College: admisión 85 %, costes y becas",
-   "Eureka College: admisión, costes y becas | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/passaic-county-community-college/",
-   "Passaic County Community College: admisión, costes y becas",
-   "Passaic County Community College: carreras, tasas y PCCC",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/raritan-valley-community-college/",
-   "Raritan Valley Community College: admisión, costes y becas",
-   "Raritan Valley Community College | Aurzane",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/antioch-university/",
-   "Antioch University: admisión, costes y becas",
-   "Antioch University: admisión, costes y carreras",
-   null,
-   0.0
-  ],
-  [
-   "2026-11-29",
-   "https://nexus.aurzane.com/universidades/estados-unidos/montreat-college/",
-   "Montreat College: admisión 69 %, costes y becas",
-   "Montreat College: admisión, costes y carreras | AURZANE",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
+  [
+   "2026-12-01",
+   "cuantas universidades hay en uruguay",
+   "Sistema de educación superior en Uruguay: Todo lo que debes saber"
+  ],
+  [
+   "2026-12-01",
+   "universidades en uruguay",
+   "Guía de universidades en Uruguay: Carreras y opciones de estudio"
+  ],
+  [
+   "2026-12-01",
+   "como preparar el examen de ingreso universitario en paraguay",
+   "Cómo preparar el examen de ingreso universitario en Paraguay"
+  ],
+  [
+   "2026-12-01",
+   "que carrera estudiar en paraguay",
+   "Qué carrera estudiar en Paraguay: guía práctica de orientación"
+  ],
+  [
+   "2026-12-01",
+   "hec montreal",
+   "HEC Montréal: cómo acceder, oferta académica y vida estudiantil"
+  ],
+  [
+   "2026-12-01",
+   "ingenieria en madrid",
+   "Estudiar ingeniería en Madrid: guía de universidades y grados"
+  ],
+  [
+   "2026-12-01",
+   "ingeniería en sevilla",
+   "Estudiar ingeniería en Sevilla: universidades y oferta académica"
+  ],
+  [
+   "2026-12-01",
+   "ingeniería de datos nota de corte",
+   "Ingeniería de Datos: notas de corte, salidas y plan de estudios"
+  ],
   [
    "2026-11-30",
    "cuantas universidades publicas hay en guatemala",
@@ -748,46 +788,6 @@
    "2026-11-30",
    "carreras universitarias en guatemala",
    "Guía de carreras universitarias en Guatemala y cómo elegir la tuya"
-  ],
-  [
-   "2026-11-30",
-   "concordia university",
-   "Concordia University: carreras, campus y guía de acceso para nuevos alumnos"
-  ],
-  [
-   "2026-11-30",
-   "fordham university",
-   "Fordham University: facultades, vida universitaria y requisitos"
-  ],
-  [
-   "2026-11-30",
-   "hamilton college",
-   "Hamilton College: características, programas de estudio y admisión"
-  ],
-  [
-   "2026-11-30",
-   "dean college",
-   "Dean College: oferta académica, admisiones y guía para estudiantes"
-  ],
-  [
-   "2026-11-30",
-   "el don de la terapia",
-   "El don de la terapia: lecciones esenciales de Irvin Yalom para pacientes"
-  ],
-  [
-   "2026-11-29",
-   "ansiedad",
-   "Cómo superar el estrés y la ansiedad ante los exámenes en Nicaragua"
-  ],
-  [
-   "2026-11-29",
-   "carreras de universidad",
-   "Orientación vocacional en Nicaragua: cómo elegir tu carrera universitaria"
-  ],
-  [
-   "2026-11-29",
-   "un grito desesperado carlos cuauhtémoc sánchez",
-   "Cómo superar las crisis de la juventud según Carlos Cuauhtémoc"
   ]
  ]
 }
