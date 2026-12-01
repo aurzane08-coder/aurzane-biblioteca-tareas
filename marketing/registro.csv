@@ -1290,3 +1290,10 @@
 2026-12-01,5,youtube,frase-8dbd6847,error,vídeo sin generar y sin sustituto
 2026-12-01,5,telegram,frase-205773d7,ok,192
 2026-12-01,5,youtube,frase-8dbd6847,error,vídeo sin generar y sin sustituto
+2026-12-01,5,youtube,frase-8dbd6847,error,vídeo sin generar y sin sustituto
+2026-12-01,3,telegram,frase-36357ac7,ok,193
+2026-12-01,3,bluesky,frase-b5f6ec03,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n3mbozhfuu2w
+2026-12-01,3,mastodon,frase-bc453666,ok,https://mastodon.social/@auzane/117711122556005704
+2026-12-01,3,instagram,frase-23d99c1d,ok,17956625631289743
+2026-12-01,3,facebook,frase-43c7f531,error,400 {"error":{"message":"Missing or invalid image file" "type":"OAuthException" "code":324 "error_subcode":2069019 "is_transient":true "error_user_tit
+2026-12-01,3,pinterest,frase-b1cb5465,feed,
