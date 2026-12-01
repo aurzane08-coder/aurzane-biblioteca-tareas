@@ -11,8 +11,8 @@
 | Correo, nombre y contraseña cifrada (si creas una cuenta AURZANE ID) | Darte acceso a tu cuenta en todas las apps y en aurzane.com | Contrato | Supabase (UE) |
 | Perfil: país, etapa de estudios, objetivo e intereses | Personalizar sugerencias | Consentimiento (los das tú) | En tu móvil; en la nube solo si entras con AURZANE ID |
 | Si entras con Google: nombre, correo y foto de tu cuenta de Google | Crear tu cuenta AURZANE ID sin contraseña | Contrato | Supabase |
-| Respuestas y resultados de los tests (intereses RIASEC, áreas CHASIDE y hábitos de estudio) | Mostrarte tu perfil y carreras afines | Consentimiento | En tu móvil; en la nube solo si decides guardarlos |
-| Favoritos, listas, solicitudes y calendario | Que puedas organizar tu plan | Contrato | En tu móvil; con Plus, también en la nube |
+| Respuestas y resultados de los tests (intereses RIASEC, áreas CHASIDE y hábitos de estudio) | Mostrarte tu perfil y carreras afines | Consentimiento | En tu móvil y, si entras con AURZANE ID, también en tu cuenta (Supabase); puedes desactivarlo en Ajustes > Guardar en mi cuenta |
+| Favoritos, listas, solicitudes y calendario | Que puedas organizar tu plan | Contrato | En tu móvil y, si entras con AURZANE ID, también en tu cuenta (Supabase) |
 | Preguntas al asistente de IA | Responderte | Contrato | Se envían a Google (Gemini, servicio de pago) y no se usan para entrenar sus modelos |
 | Uso de la app y errores (anónimos o seudónimos) | Mejorar la app y arreglar fallos | Interés legítimo | Google Firebase |
 | Datos de anuncios | Mostrar anuncios; personalizados solo si lo aceptas | Consentimiento | Google AdMob |
