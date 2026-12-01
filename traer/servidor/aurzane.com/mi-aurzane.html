@@ -588,7 +588,7 @@ body:has(#vistaPanel:not(.panel-hide)){background:var(--bg)!important;background
 
             <div id="bloqueGoogle">
               <button class="btn btn-google" type="button" id="btnGoogle">
-                <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#D2C6AE" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="rgb(251 188 5)" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
                 <span>Continuar con Google</span>
               </button>
               <div class="auth-o">o con tu correo</div>
@@ -926,6 +926,9 @@ body:has(#vistaPanel:not(.panel-hide)){background:var(--bg)!important;background
 const SUPABASE_URL = "https://chtfpqwrrarfdjcivlad.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw";
 
+// Se lee la dirección de llegada antes de que AURZANE ID la limpie: enlace de «nueva contraseña» (type=recovery)
+const LLEGADA = (location.hash || "") + "&" + (location.search || "");
+let modoRecuperacion = /type=recovery/.test(LLEGADA);
 const sbId = crearClienteAurzaneID(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // ---- Fase 5: login único — retorno seguro a "next" (p.ej. portal.html de OVP) ----
@@ -934,7 +937,10 @@ const sbId = crearClienteAurzaneID(SUPABASE_URL, SUPABASE_ANON_KEY);
 // y el flujo cae al comportamiento normal (mostrar el panel de Mi AURZANE).
 function obtenerNextSeguro() {
   const params = new URLSearchParams(window.location.search);
-  const next = params.get("next");
+  // Al volver de Google la dirección no trae ?next=: se guardó antes de salir (02/12/2026)
+  let guardado = null;
+  try { guardado = sessionStorage.getItem("aurzane-next"); sessionStorage.removeItem("aurzane-next"); } catch (e) {}
+  const next = params.get("next") || (/access_token=|[?&]code=/.test(LLEGADA) ? guardado : null);
   if (!next) return null;
   try {
     const url = new URL(next, window.location.origin);
@@ -977,9 +983,11 @@ function mostrarTab(cual) {
   document.getElementById("formLogin").classList.toggle("panel-hide", !esLogin);
   document.getElementById("formSignup").classList.toggle("panel-hide", esLogin);
   document.getElementById("formRecuperar").classList.add("panel-hide");
+  document.getElementById("bloqueGoogle").classList.remove("panel-hide");
   ocultarMsg();
 }
 function mostrarRecuperar() {
+  document.getElementById("bloqueGoogle").classList.add("panel-hide");
   document.getElementById("formLogin").classList.add("panel-hide");
   document.getElementById("formSignup").classList.add("panel-hide");
   document.getElementById("formRecuperar").classList.remove("panel-hide");
@@ -1312,6 +1320,10 @@ function mostrarRecuperarPass() {
 
 (async function iniciar() {
   const { data: { session } } = await sbId.auth.getSession();
+  if (modoRecuperacion) {
+    if (session) { mostrarRecuperarPass(); return; }
+    modoRecuperacion = false; mostrarInvitado(); mostrarRecuperar(); mostrarMsg(TEXTO_ERROR.enlace, "error"); return;
+  }
   if (session) {
     if (nextDestino) { window.location.replace(nextDestino); return; }
     cargarPanel(session);
@@ -1322,9 +1334,12 @@ function mostrarRecuperarPass() {
 
 sbId.auth.onAuthStateChange((evento, session) => {
   if (evento === "PASSWORD_RECOVERY") {
+    modoRecuperacion = true;
     mostrarRecuperarPass();
     return;
   }
+  // mientras se elige la contraseña nueva no se salta al panel (el enlace también abre sesión)
+  if (modoRecuperacion && session) return;
   if (session) {
     if (nextDestino) { window.location.replace(nextDestino); return; }
     cargarPanel(session);
@@ -1396,7 +1411,7 @@ function motivoError(e) {
   if (es("email_not_confirmed", "not confirmed")) return "sinConfirmar";
   if (es("email_address_invalid", "validation_failed", "invalid email", "unable to validate email")) return "correoInvalido";
   if (es("access_denied", "cancel")) return "googleCancelado";
-  if (es("otp_expired", "flow_state_expired", "flow_state_not_found", "bad_code_verifier", "expired")) return "enlace";
+  if (es("otp_expired", "flow_state_expired", "flow_state_not_found", "bad_code_verifier", "expired", "session_not_found", "auth session missing")) return "enlace";
   if (es("sin_conexion", "failed to fetch", "network", "timeout") || e.name === "AuthRetryableFetchError") return "sinConexion";
   if (es("signup_disabled", "provider_disabled", "unexpected_failure") || (e.status || 0) >= 500) return "servicio";
   return "general";
@@ -1423,13 +1438,16 @@ function mostrarError(error, correo) {
 const limpiarCorreo = (v) => String(v || "").replace(/\s/g, "").toLowerCase();
 
 // ---- Entrar con Google: crea la cuenta la primera vez (aunque nunca haya entrado en la web) o se vincula a la que ya tenía ----
-document.getElementById("btnGoogle").addEventListener("click", async (e) => {
+const btnGoogle = document.getElementById("btnGoogle");
+btnGoogle.addEventListener("click", async () => {
   ocultarMsg();
-  e.currentTarget.disabled = true;
-  const vuelta = window.location.origin + "/mi-aurzane.html" + (nextDestino ? "?next=" + encodeURIComponent(nextDestino) : "");
-  const { error } = await sbId.auth.signInWithOAuth({ provider: "google", options: { redirectTo: vuelta, queryParams: { prompt: "select_account" } } });
-  if (error) { e.currentTarget.disabled = false; mostrarError(error); }
+  btnGoogle.disabled = true;
+  try { if (nextDestino) sessionStorage.setItem("aurzane-next", nextDestino); } catch (e) {}
+  const { error } = await sbId.auth.signInWithOAuth({ provider: "google", options: { redirectTo: window.location.origin + "/mi-aurzane.html", queryParams: { prompt: "select_account" } } });
+  if (error) { btnGoogle.disabled = false; mostrarError(error); }
 });
+// Si vuelve con «Atrás» desde Google, el botón vuelve a funcionar
+window.addEventListener("pageshow", () => { btnGoogle.disabled = false; });
 // Vuelta de Google o de un enlace del correo con error (p. ej. enlace caducado o acceso cancelado)
 (function () {
   const p = new URLSearchParams((location.hash || "").replace(/^#/, "") + "&" + location.search.replace(/^\?/, ""));
@@ -1488,9 +1506,10 @@ document.getElementById("formNuevaPass").addEventListener("submit", async (e) =>
   const nueva = document.getElementById("nuevaPass").value;
   const { error } = await sbId.auth.updateUser({ password: nueva });
   msg.className = "msg " + (error ? "error" : "ok");
-  msg.textContent = error ? (motivoError(error) === "general" ? "No se pudo guardar: " + error.message : TEXTO_ERROR[motivoError(error)]) : "Contraseña actualizada. Ya puedes usarla.";
+  msg.textContent = error ? (motivoError(error) === "general" ? "No se pudo guardar: " + error.message : TEXTO_ERROR[motivoError(error)]) : "Contraseña actualizada. Ya puedes usarla aquí y en las apps de AURZANE (Universidades y las demás).";
   if (!error) {
     const { data: { session } } = await sbId.auth.getSession();
+    modoRecuperacion = false;
     if (session) setTimeout(() => cargarPanel(session), 1200);
   }
 });
