@@ -65,6 +65,8 @@ jobs:
           despues=$(md5sum univ/data/grados_en.json 2>/dev/null | cut -c1-32)
           # si hay traducciones nuevas, se regenera para que ya salgan en esta publicación
           if [ "$antes" != "$despues" ]; then python3 -u univ/gen/gen.py univ/data salida/universidades; fi
+      - name: Salidas profesionales de cada carrera (ESCO)
+        run: timeout 1500 python3 -u univ/salidas_esco.py salida/universidades/datos/app univ/data/salidas_esco.json || true
       - name: Lista de archivos y retirados
         run: |
           (cd salida/universidades && find . -type f | sort) > univ/manifiesto-nuevo.txt
