@@ -2,14 +2,15 @@
 oficial de ocupaciones (Comisión Europea, datos abiertos): https://esco.ec.europa.eu
 Uso: python3 univ/salidas_esco.py <carpeta datos/app del portal> univ/data/salidas_esco.json
 - Junta los nombres de grado de todos los países (como la app: en minúsculas) y los ordena por cuántas instituciones los ofrecen.
-- Para cada nombre nuevo busca en ESCO las ocupaciones más parecidas (en el idioma del país) y guarda su nombre en español.
+- Para cada nombre nuevo pide a ESCO las 20 ocupaciones más parecidas (en el idioma del país) y Gemini elige de esa lista
+  solo las salidas típicas (nunca inventa: elige números de la lista oficial). Se guarda el nombre en español.
 - Se guarda todo en univ/data/salidas_esco.json, así que cada publicación solo pregunta por los nombres nuevos (como mucho
   MAX_NUEVAS por pasada: el primer día no hace falta tenerlo todo, se completa solo en unos días).
 - Escribe <datos/app>/salidas.json: {"v", "o": [[ocupación en español, id de ESCO], ...], "c": {"carrera en minúsculas": [índices de o]}}."""
 import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 APP, CACHE = sys.argv[1], sys.argv[2]
-MAX_NUEVAS = int(os.environ.get('MAX_NUEVAS', '600'))
+MAX_NUEVAS = int(os.environ.get('MAX_NUEVAS', '400'))
 API = 'https://ec.europa.eu/esco/api'
 IDIOMA = {**{k: 'es' for k in 'mx co ec ar cl es pe bo ve uy cr gt py pr do cu sv hn ni pa'.split()},
           'br': 'pt', 'pt': 'pt', 'fr': 'fr', 'be': 'fr', 'de': 'de', 'at': 'de', 'ch': 'de', 'it': 'it', 'nl': 'nl',
@@ -39,6 +40,28 @@ def pedir(ruta, **q):
             time.sleep(2 + 3 * t)
 
 
+def gemini(prompt):
+    """Gemini (la misma clave y la misma elección de modelo que univ/traducir_grados.py)."""
+    k = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not k: return ''
+    cab = {'Content-Type': 'application/json', 'x-goog-api-key': k}
+    try:
+        req = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', headers=cab)
+        ns = [m['name'].split('/')[-1] for m in json.load(urllib.request.urlopen(req, timeout=40)).get('models', []) if 'generateContent' in m.get('supportedGenerationMethods', [])]
+    except Exception as e:
+        print('Gemini: no pude listar modelos:', e); return ''
+    vers = sorted([n for n in ns if re.match(r'^gemini-\d[\d.]*-(flash|pro)$', n)], key=lambda n: ('flash' in n, [-int(x) for x in re.findall(r'\d+', n)]))
+    cuerpo = json.dumps({'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': 0, 'maxOutputTokens': 8192, 'responseMimeType': 'application/json'}}).encode()
+    for m in [n for n in ('gemini-flash-latest',) if n in ns] + vers[:3]:
+        try:
+            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', data=cuerpo, headers=cab, method='POST')
+            r = json.load(urllib.request.urlopen(req, timeout=120))
+            return ''.join(x.get('text', '') for x in r['candidates'][0]['content'].get('parts', []))
+        except Exception as e:
+            print('Gemini', m, e); time.sleep(4)
+    return ''
+
+
 cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {'carreras': {}, 'ocupaciones': {}}
 nombres = {}
 for f in sorted(os.listdir(APP)):
@@ -51,29 +74,52 @@ for f in sorted(os.listdir(APP)):
             x = nombres.setdefault(k, {'n': 0, 'nombre': o[0].strip(), 'idioma': IDIOMA.get(d.get('iso', ''), 'en')})
             x['n'] += 1
 
+if cache.get('version') != 2:   # 01/12/2026: la búsqueda sola daba ruido (Derecho -> «matarife kosher»); se rehace con filtro
+    cache = {'version': 2, 'carreras': {}, 'candidatos': {}, 'ocupaciones': cache.get('ocupaciones', {})}
 pendientes = [k for k, _ in sorted(nombres.items(), key=lambda kv: -kv[1]['n']) if k not in cache['carreras']][:MAX_NUEVAS]
 print(f'{len(nombres)} carreras de grado; {len(cache["carreras"])} ya con salidas; ahora {len(pendientes)}')
-hechas = 0
-for k in pendientes:
-    x = nombres[k]
-    r = pedir('search', text=x['nombre'], language=x['idioma'], type='occupation', limit=5, full='false')
-    if r is None: break   # ESCO caído: se sigue en la próxima publicación
-    res = (r.get('_embedded') or {}).get('results') or []
-    lista = []
-    for o in res[:5]:
-        uri = o.get('uri')
-        if not uri: continue
-        if uri not in cache['ocupaciones']:
-            if x['idioma'] == 'es': cache['ocupaciones'][uri] = o.get('title', '')
-            else:
-                det = pedir('resource/occupation', uri=uri, language='es')
-                cache['ocupaciones'][uri] = (det or {}).get('title') or o.get('title', '')
-        lista.append(uri)
-    cache['carreras'][k] = lista; hechas += 1
-    if hechas % 50 == 0:
-        print('...', hechas); json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    time.sleep(0.15)
 
+# 1) candidatas: las 20 ocupaciones de ESCO más parecidas al nombre (en el idioma del país)
+for k in pendientes:
+    if k in cache['candidatos']: continue
+    x = nombres[k]
+    r = pedir('search', text=x['nombre'], language=x['idioma'], type='occupation', limit=20, full='false')
+    if r is None: break   # ESCO caído: se sigue en la próxima publicación
+    cache['candidatos'][k] = [[o['uri'], o.get('title', '')] for o in ((r.get('_embedded') or {}).get('results') or []) if o.get('uri')]
+    if not cache['candidatos'][k]: cache['carreras'][k] = []   # ESCO no conoce nada parecido: no se vuelve a preguntar
+    time.sleep(0.1)
+
+# 2) filtro: Gemini elige de cada lista solo las salidas típicas de quien termina esa carrera (nunca inventa: elige números)
+PROMPT = """Eres orientador profesional. Para cada carrera universitaria tienes una lista numerada de ocupaciones oficiales de ESCO.
+Elige entre 3 y 6 que sean salidas profesionales TÍPICAS y directas para alguien con ese título, de la más a la menos típica.
+Reglas: elige solo números de su propia lista; descarta las ocupaciones sin relación real; descarta las de profesor o docente
+salvo que la carrera sea de educación o magisterio; si ninguna encaja, lista vacía.
+Devuelve solo JSON: {{"1": [números], "2": [números], ...}} con la clave del número de carrera.
+
+{bloques}"""
+lista = [k for k in pendientes if cache['candidatos'].get(k)]
+for i in range(0, len(lista), 12):
+    lote = lista[i:i + 12]
+    bloques = '\n\n'.join(f'Carrera {n + 1}: {nombres[k]["nombre"]}\n' + '\n'.join(f'  {j + 1}. {t}' for j, (_, t) in enumerate(cache['candidatos'][k])) for n, k in enumerate(lote))
+    txt = gemini(PROMPT.format(bloques=bloques))
+    try: d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
+    except Exception: print('respuesta no válida de Gemini'); continue
+    for n, k in enumerate(lote):
+        cand = cache['candidatos'][k]
+        elegidas = [cand[j - 1][0] for j in d.get(str(n + 1), []) if isinstance(j, int) and 1 <= j <= len(cand)][:6]
+        cache['carreras'][k] = elegidas
+    json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
+# 3) nombre en español de las ocupaciones elegidas
+for k in lista:
+    for u in cache['carreras'].get(k, []):
+        if u in cache['ocupaciones']: continue
+        t_orig = next((t for uu, t in cache['candidatos'][k] if uu == u), '')
+        if nombres[k]['idioma'] == 'es': cache['ocupaciones'][u] = t_orig; continue
+        det = pedir('resource/occupation', uri=u, language='es')
+        cache['ocupaciones'][u] = (det or {}).get('title') or t_orig
+        time.sleep(0.1)
+hechas = sum(1 for k in pendientes if k in cache['carreras'])
 json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 # formato compacto (unos cientos de KB comprimido): cada ocupación una vez en "o" ([nombre, id de ESCO]) y cada carrera
 # con los índices de sus ocupaciones en "c". La app lo baja una vez y lo guarda; "v" cambia solo si cambia el contenido.

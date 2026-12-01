@@ -66,6 +66,7 @@ jobs:
           # si hay traducciones nuevas, se regenera para que ya salgan en esta publicación
           if [ "$antes" != "$despues" ]; then python3 -u univ/gen/gen.py univ/data salida/universidades; fi
       - name: Salidas profesionales de cada carrera (ESCO)
+        env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
         run: timeout 1500 python3 -u univ/salidas_esco.py salida/universidades/datos/app univ/data/salidas_esco.json || true
       - name: Lista de archivos y retirados
         run: |
