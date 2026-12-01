@@ -1297,3 +1297,5 @@
 2026-12-01,3,instagram,frase-23d99c1d,ok,17956625631289743
 2026-12-01,3,facebook,frase-43c7f531,error,400 {"error":{"message":"Missing or invalid image file" "type":"OAuthException" "code":324 "error_subcode":2069019 "is_transient":true "error_user_tit
 2026-12-01,3,pinterest,frase-b1cb5465,feed,
+2026-12-01,5,youtube,frase-8dbd6847,error,vídeo sin generar y sin sustituto
+2026-12-01,3,facebook,frase-43c7f531,ok,1411384405395087_122113714797526868
