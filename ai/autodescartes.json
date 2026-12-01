@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-12-01",
+  "id": "ia-aurzane-bib-intervencion-tratamiento-psicologico-sociedades-contemporane",
+  "tipo": "libro",
+  "titulo": "Intervención y tratamiento psicológico en las sociedades contemporáneas",
+  "url": "https://archive.org/details/aurzane-bib-intervencion-tratamiento-psicologico-sociedades-contemporane",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-sumarios-psicologia-casos-psicologia-forense/sumarios-psicologia-caso"
+  ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "id": "ia-aurzane-bib-recursos-intervencion-aprendizaje-lectura",
+  "tipo": "libro",
+  "titulo": "Recursos de intervención en el aprendizaje de la lectura",
+  "url": "https://archive.org/details/aurzane-bib-recursos-intervencion-aprendizaje-lectura",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-recursos-intervencion-aprendizaje-lectura/recursos-intervencion-apren"
+  ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "id": "ia-aurzane-bib-adolescencia-situacion-desamparo-hacia-recursos-residenciale",
+  "tipo": "libro",
+  "titulo": "Adolescencia en situación de desamparo: hacia recursos residenciales socialmente sostenibles",
+  "url": "https://archive.org/details/aurzane-bib-adolescencia-situacion-desamparo-hacia-recursos-residenciale",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 21 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-adolescencia-situacion-desamparo-hacia-recursos-residenciale/adolesce"
+  ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "id": "ia-aurzane-bib-prevencion-situaciones-ciberacoso-adolescencia",
+  "tipo": "libro",
+  "titulo": "Prevención de situaciones de ciberacoso en la adolescencia",
+  "url": "https://archive.org/details/aurzane-bib-prevencion-situaciones-ciberacoso-adolescencia",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 22 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-prevencion-situaciones-ciberacoso-adolescencia/prevencion-situaciones"
+  ]
+ },
+ {
+  "fecha": "2026-12-01",
   "id": "ia-filminuto-sobre-el-suicidio-y-el-por-que-hay-que-prevenirlo.docx",
   "tipo": "libro",
   "titulo": "Filminuto Sobre El Suicidio Y El Por Qué Hay Que Prevenirlo.docx",
@@ -3240,50 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-autoaprendizaje-como-desarrollo-personal/autoaprendizaje-como-desarro"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-human-behaviour-decoded",
-  "tipo": "libro",
-  "titulo": "Human Behaviour Decoded",
-  "url": "https://archive.org/details/human-behaviour-decoded",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/human-behaviour-decoded/Human%20Behaviour%20Decoded.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "oa-W7203936374",
-  "tipo": "libro",
-  "titulo": "Tecnologías Emergentes y Transformación Digital: Metaverso, Gamificación, Bases de Datos y Entornos Virtuales de Aprendizaje.",
-  "url": "https://doi.org/10.64325/jy4jsk38",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/human-behaviour-decoded/Human%20Behaviour%20Decoded.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "oa-W7154203791",
-  "tipo": "libro",
-  "titulo": "¿Qué funciona en Educación Primaria? Métodos efectivos de enseñanza",
-  "url": "https://doi.org/10.36006/09747-1",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://octaedro.com/?sdm_process_download=1&download_id=93268"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "pmc-PMC13761057",
-  "tipo": "estudio",
-  "titulo": "Depression burden and differential treatment effects in PTSD and substance use disorder comorbidity: findings from <i>Project Harmony</i>",
-  "url": "https://europepmc.org/article/PMC/PMC13761057",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13761057.1/PMC13761057.1.pdf"
   ]
  }
 ]

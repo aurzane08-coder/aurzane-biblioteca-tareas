@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-66a211cf8f",
+  "tipo": "curiosidad",
+  "titulo": "¿Crees que todo el mundo nota cuando cometes un error?",
+  "dato": "En psicología se llama efecto foco: creemos que los demás nos prestan el doble de atención de la que nos dan en realidad.",
+  "resumen": "En psicología se llama efecto foco: creemos que los demás nos prestan el doble de atención de la que nos dan en realidad. Gilovich hizo llevar a unos alumnos una camiseta llamativa. Ellos creían que el 50% de la clase se fijaría en ella, pero no llegó ni al 23%. Tendemos a asumir que somos el centro de atención cuando la gente suele estar distraída con sus propias cosas.",
+  "fuente": "Gilovich, Medvec y Savitsky (2000)",
+  "hashtags": [
+   "psicologia",
+   "efectofoco",
+   "curiosidades",
+   "aurzane"
+  ],
+  "fuente_id": "tema-335-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Gilovich, Medvec y Savitsky (2000)",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-01",
+  "fecha": "2026-12-01",
+  "auto": true,
+  "verificacion": "El concepto, el experimento de Gilovich y los datos estadísticos están descritos con precisión científica y sin exageraciones."
+ },
+ {
   "id": "cur-60115951d7",
   "tipo": "curiosidad",
   "titulo": "¿Funcionan las terapias sociales en mayores con ansiedad?",

@@ -1,5 +1,27 @@
 [
  {
+  "id": "ia-aurzane-bib-sumarios-psicologia-casos-psicologia-forense",
+  "tipo": "libro",
+  "titulo": "Sumarios de Psicología. Casos de psicología forense",
+  "autores": "Alcázar-Córcoles, Miguel Ángel",
+  "anio": 2020,
+  "editorial": "Editorial UOC",
+  "url": "https://archive.org/details/aurzane-bib-sumarios-psicologia-casos-psicologia-forense",
+  "ia": "aurzane-bib-sumarios-psicologia-casos-psicologia-forense",
+  "pdf": "",
+  "lic": "cc-by-nc-nd",
+  "idioma": "es",
+  "tema": "archive:psicologia",
+  "resumen": "Este libro desarrolla seis casos de psicología forense en las jurisdicciones civil y penal. Están inspirados en la experiencia profesional del autor, pero recreados literariamente, por lo que cualquier parecido con la realidad es mera coincidencia. Se pretende ilustrar el trabajo del psicólogo forense en las entrevistas, en los informes que ha de emitir y en su comparecencia en el juicio oral. El tiempo transcurrido desde la actuación en cada uno de los casos permite calibrar el grado de acierto o de error. Copia de la Biblioteca AURZANE (aurzane.com/biblioteca).",
+  "motivo": "Libro de psicología con licencia CC-BY-NC-ND conservado en Internet Archive.",
+  "pdf_origen": "https://archive.org/download/aurzane-bib-sumarios-psicologia-casos-psicologia-forense/sumarios-psicologia-casos-psicologia-forense.pdf",
+  "paginas": 162,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-sumarios-psicologia-casos-psicologia-forense.jpg",
+  "publicado": "2026-12-01",
+  "nota": 7,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13812725",
   "tipo": "estudio",
   "titulo": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions",

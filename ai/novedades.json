@@ -1,18 +1,32 @@
 [
  {
   "fecha": "2026-12-01",
+  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-sumarios-psicologia-casos-psicologia-forense/",
+  "titulo": "Libro abierto: Sumarios de Psicología. Casos de psicología forense"
+ },
+ {
+  "fecha": "2026-12-01",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13812725/",
-  "titulo": "Estudio reciente: Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions"
+  "titulo": "Estudio reciente: Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13812725.jpg",
+  "desc": "Background Artificial intelligence (AI) is increasingly being investigated for depression screening, diagnosis, treatment prediction, and digital intervention. Objective This review aimed to synthesiz",
+  "titulo_completo": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and "
  },
  {
   "fecha": "2026-12-01",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13809734/",
-  "titulo": "Estudio reciente: Effectiveness of Psychosocial Interventions to Promote Mental Health and Psychological Well-Being Among Older "
+  "titulo": "Estudio reciente: Effectiveness of Psychosocial Interventions to Promote Mental Health and Psychological Well-Being Among Older ",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13809734.jpg",
+  "desc": "Depression and anxiety are among the most common mental health problems experienced by older persons. Despite several studies advocating psychosocial treatment for depression and anxiety, little is kn",
+  "titulo_completo": "Effectiveness of Psychosocial Interventions to Promote Mental Health and Psychological Wel"
  },
  {
   "fecha": "2026-12-01",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13656202/",
-  "titulo": "Estudio reciente: Post-Stroke Depression and Determinants in Ethiopia; A Systematic Review and Meta-Analysis"
+  "titulo": "Estudio reciente: Post-Stroke Depression and Determinants in Ethiopia; A Systematic Review and Meta-Analysis",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13656202.jpg",
+  "desc": "Introduction Post stroke depression is a critical barrier to recovery and rehabilitation, contributing to a higher risk of severe disability, cognitive and functional decline, greater dependence on da",
+  "titulo_completo": "Post-Stroke Depression and Determinants in Ethiopia; A Systematic Review and Meta-Analysis"
  },
  {
   "fecha": "2026-11-30",
@@ -941,13 +955,5 @@
   "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-orientacion-tutoria-escolar-familias-teoria-practica.jpg",
   "desc": "La obra que usted tiene en sus manos es producto de un trabajo no solo reflexivo sino, también, práctico, en el que profesionales de diversas disciplinas y ámbitos exponen sus experiencias, logros, lí",
   "titulo_completo": "La orientación y la tutoría escolar con familias: teoría y práctica"
- },
- {
-  "fecha": "2026-11-24",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-soltar-amarras-introduccion-salud-mental-colectiva/",
-  "titulo": "Libro abierto: Soltar amarras. Una introducción a la salud mental colectiva",
-  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-soltar-amarras-introduccion-salud-mental-colectiva.jpg",
-  "desc": "\"Soltar amarras. Una introducción a la salud mental colectiva\" presenta la experiencia del sufrimiento mental como un fenómeno multidimensional que exige, a su vez, una tarea de complementariedad entr",
-  "titulo_completo": "Soltar amarras. Una introducción a la salud mental colectiva"
  }
 ]
