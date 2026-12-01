@@ -58,7 +58,9 @@ def gemini(prompt):
             r = json.load(urllib.request.urlopen(req, timeout=120))
             return ''.join(x.get('text', '') for x in r['candidates'][0]['content'].get('parts', []))
         except Exception as e:
-            print('Gemini', m, e); time.sleep(4)
+            print('Gemini', m, e)
+            if '429' in str(e): time.sleep(30)   # límite por minuto del plan gratuito: se espera y se prueba otro modelo
+            else: time.sleep(4)
     return ''
 
 
@@ -98,10 +100,14 @@ Devuelve solo JSON: {{"1": [números], "2": [números], ...}} con la clave del n
 
 {bloques}"""
 lista = [k for k in pendientes if cache['candidatos'].get(k)]
+fallos = 0
 for i in range(0, len(lista), 12):
+    if fallos >= 2: print('Gemini sin cupo ahora: se sigue en la próxima publicación'); break
     lote = lista[i:i + 12]
     bloques = '\n\n'.join(f'Carrera {n + 1}: {nombres[k]["nombre"]}\n' + '\n'.join(f'  {j + 1}. {t}' for j, (_, t) in enumerate(cache['candidatos'][k])) for n, k in enumerate(lote))
     txt = gemini(PROMPT.format(bloques=bloques))
+    if not txt: fallos += 1; continue
+    fallos = 0; time.sleep(6)   # sin pasar del límite por minuto
     try: d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
     except Exception: print('respuesta no válida de Gemini'); continue
     for n, k in enumerate(lote):
