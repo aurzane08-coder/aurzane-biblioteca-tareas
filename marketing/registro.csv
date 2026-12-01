@@ -1308,3 +1308,12 @@
 2026-12-01,6,youtube,frase-f9de92ce,error,vídeo sin generar y sin sustituto
 2026-12-01,7,tiktok,frase-c315a506,ok,v_inbox_file~v2.7714388401172891666 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-01,7,youtube,cur-7d8fdd8c97,error,vídeo sin generar y sin sustituto
+2026-12-01,5,youtube,frase-8dbd6847,error,vídeo sin generar y sin sustituto
+2026-12-01,6,youtube,frase-f9de92ce,error,vídeo sin generar y sin sustituto
+2026-12-01,7,youtube,cur-7d8fdd8c97,error,vídeo sin generar y sin sustituto
+2026-12-01,2,telegram,nc-ingenieria-en-tecnologias-industriales,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-01,2,bluesky,nc-periodismo,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n3muq7nxdn2q
+2026-12-01,2,mastodon,nc-sociologia,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-01,2,instagram,nc-educacion-infantil,ok,18354083086267513
+2026-12-01,2,facebook,nc-bellas-artes,ok,1411384405395087_122113763139526868
+2026-12-01,2,pinterest,nc-traduccion-e-interpretacion,feed,
