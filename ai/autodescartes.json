@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-01",
+  "id": "ia-filminuto-sobre-el-suicidio-y-el-por-que-hay-que-prevenirlo.docx",
+  "tipo": "libro",
+  "titulo": "Filminuto Sobre El Suicidio Y El Por Qué Hay Que Prevenirlo.docx",
+  "url": "https://archive.org/details/filminuto-sobre-el-suicidio-y-el-por-que-hay-que-prevenirlo.docx",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/filminuto-sobre-el-suicidio-y-el-por-que-hay-que-prevenirlo.docx/FILMINUTO.pdf"
+  ]
+ },
+ {
   "fecha": "2026-11-30",
   "id": "ia-la-felicidad-no-es-una-broma-pero...-co-mo-se-le-parece",
   "tipo": "libro",
@@ -3270,17 +3281,6 @@
   "tipo": "estudio",
   "titulo": "Depression burden and differential treatment effects in PTSD and substance use disorder comorbidity: findings from <i>Project Harmony</i>",
   "url": "https://europepmc.org/article/PMC/PMC13761057",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13761057.1/PMC13761057.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "pmc-PMC13772567",
-  "tipo": "estudio",
-  "titulo": "A meta-analysis on the prevalence of parents' complicated grief and post-traumatic stress disorder following perinatal loss in East and Southeast Asia",
-  "url": "https://europepmc.org/article/PMC/PMC13772567",
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13761057.1/PMC13761057.1.pdf"

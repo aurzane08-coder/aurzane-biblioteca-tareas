@@ -22,7 +22,8 @@
   "fw-c9f4921bbe",
   "fw-d61ef67e58",
   "fw-6294f086eb",
-  "fw-596da3c219"
+  "fw-596da3c219",
+  "fw-f0559979fc"
  ],
  "dias": {
   "2026-11-08": {
@@ -684,6 +685,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2148072.mp3",
     "credito": "«Missing The Heat», Sevennotes (Jamendo), CC BY"
+   }
+  },
+  "2026-12-01": {
+   "fecha": "2026-12-01",
+   "frase": {
+    "texto": "La confianza sirve en las conversaciones más que el ingenio.",
+    "autor": "François de La Rochefoucauld",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-f0559979fc",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿La música reduce la ansiedad?",
+    "texto": "Una revisión científica analizó el efecto de la música en la ansiedad aguda de estudiantes de enfermería. El estudio evaluó intervenciones basadas en música para medir la ansiedad en contextos académicos y clínicos. Estos resultados ayudan a comprender mejor el manejo del estrés en estudiantes.",
+    "fuente": "Frontiers in Public Health",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13746330/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
+   },
+   "test": {
+    "titulo": "Test de burnout gratis",
+    "url": "https://mind.aurzane.com/test-de-burnout/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/215753.mp3",
+    "credito": "«House in My Head», Josh Woodward (Jamendo), CC BY"
    }
   }
  }
