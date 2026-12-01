@@ -5,7 +5,7 @@ Uso: python3 univ/salidas_esco.py <carpeta datos/app del portal> univ/data/salid
 - Para cada nombre nuevo busca en ESCO las ocupaciones más parecidas (en el idioma del país) y guarda su nombre en español.
 - Se guarda todo en univ/data/salidas_esco.json, así que cada publicación solo pregunta por los nombres nuevos (como mucho
   MAX_NUEVAS por pasada: el primer día no hace falta tenerlo todo, se completa solo en unos días).
-- Escribe <datos/app>/salidas.json: {"carrera en minúsculas": [["ocupación", "uri de ESCO"], ...]} para la ficha de carrera."""
+- Escribe <datos/app>/salidas.json: {"v", "o": [[ocupación en español, id de ESCO], ...], "c": {"carrera en minúsculas": [índices de o]}}."""
 import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 APP, CACHE = sys.argv[1], sys.argv[2]
@@ -75,6 +75,14 @@ for k in pendientes:
     time.sleep(0.15)
 
 json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-salidas = {k: [[cache['ocupaciones'].get(u, ''), u] for u in v if cache['ocupaciones'].get(u)] for k, v in cache['carreras'].items() if k in nombres and v}
-json.dump(salidas, open(os.path.join(APP, 'salidas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# formato compacto (unos cientos de KB comprimido): cada ocupación una vez en "o" ([nombre, id de ESCO]) y cada carrera
+# con los índices de sus ocupaciones en "c". La app lo baja una vez y lo guarda; "v" cambia solo si cambia el contenido.
+import hashlib
+usadas = sorted({u for k, v in cache['carreras'].items() if k in nombres for u in v if cache['ocupaciones'].get(u)})
+pos = {u: i for i, u in enumerate(usadas)}
+o = [[cache['ocupaciones'][u], u.rsplit('/', 1)[-1]] for u in usadas]
+c = {k: [pos[u] for u in v if u in pos] for k, v in sorted(cache['carreras'].items()) if k in nombres and any(u in pos for u in v)}
+cuerpo = json.dumps({'o': o, 'c': c}, ensure_ascii=False, separators=(',', ':'))
+salidas = c
+json.dump({'v': hashlib.md5(cuerpo.encode()).hexdigest()[:10], 'o': o, 'c': c}, open(os.path.join(APP, 'salidas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(f'salidas.json: {len(salidas)} carreras con salidas ({hechas} nuevas en esta pasada)')
