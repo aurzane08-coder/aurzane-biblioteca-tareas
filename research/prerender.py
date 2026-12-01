@@ -8,7 +8,7 @@ Se ejecuta cada día y después de cada despliegue. Antes de cambiar la página 
 Entradas: SSH, SG_DEST.
 Desde el 23/11/2026 también publica la versión inglesa (aurzane.com/en/research.html, ver en.py) y enlaza las dos con hreflang.
 """
-import json, os, re, html, subprocess, datetime, urllib.request, urllib.parse, sys
+import gzip, json, os, re, html, subprocess, datetime, urllib.request, urllib.parse, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import en as EN   # Research Hub en inglés (23/11/2026)
 
@@ -34,10 +34,11 @@ X = lambda es, en: en if ING else es
 
 
 def pedir(q, contar=False):
-    h = {'apikey': KEY}
+    h = {'apikey': KEY, 'Accept-Encoding': 'gzip'}   # gzip: menos tráfico de salida de Supabase
     if contar: h['Prefer'] = 'count=exact'
     with urllib.request.urlopen(urllib.request.Request(f'{SB}?{q}', headers=h), timeout=60) as r:
-        return json.load(r), int(r.headers.get('Content-Range', '*/0').split('/')[-1] or 0) if contar else None
+        b = r.read(); b = gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b
+        return json.loads(b), int(r.headers.get('Content-Range', '*/0').split('/')[-1] or 0) if contar else None
 
 
 def cuenta(f=''): return pedir('select=id&limit=1' + f, True)[1]

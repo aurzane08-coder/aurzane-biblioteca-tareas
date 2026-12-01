@@ -8,7 +8,7 @@ y sustituye estas tarjetas al cargar. Se ejecuta cada día y después de cada de
 Antes de cambiar una portada guarda una copia en www/<mundo>/eliminar/prerender-FECHA/.
 Entradas: SSH, SG_DEST.
 """
-import json, os, re, html, subprocess, datetime, urllib.request
+import gzip, json, os, re, html, subprocess, datetime, urllib.request
 
 SB = 'https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/'
 KEY = 'sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw'  # solo lectura de lo publicado
@@ -24,8 +24,11 @@ def remoto(orden, entrada=None):
 
 
 def leer(tabla):
-    rq = urllib.request.Request(f'{SB}{tabla}?select=slug,categoria,titulo,resumen,cuerpo,fuentes,destacado,created_at&order=created_at.desc', headers={'apikey': KEY})
-    with urllib.request.urlopen(rq, timeout=60) as r: return json.load(r)
+    # gzip: el mismo contenido con mucho menos tráfico de salida de Supabase (límite gratis de 5 GB al mes)
+    rq = urllib.request.Request(f'{SB}{tabla}?select=slug,categoria,titulo,resumen,cuerpo,fuentes,destacado,created_at&order=created_at.desc', headers={'apikey': KEY, 'Accept-Encoding': 'gzip'})
+    with urllib.request.urlopen(rq, timeout=60) as r:
+        b = r.read()
+        return json.loads(gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b)
 
 
 def fecha(f):

@@ -3,10 +3,19 @@ name: Copia semanal de la base de datos
 # y guarda el archivo comprimido en el servidor, FUERA de public_html (~/copias-supabase/). Nunca se sube al repositorio
 # (es público y la base tiene datos personales). Se guardan las 8 últimas; las más antiguas pasan a ~/copias-supabase/eliminar/.
 # Sin el secreto SUPABASE_SERVICE_KEY no hace nada y lo avisa.
+# 01/12/2026, para no pasar los 5 GB gratis de tráfico de salida de Supabase (cada copia bajaba unos 300 MB sin comprimir):
+#   - pide los datos comprimidos (gzip), unas 6 veces menos tráfico;
+#   - no copia biblioteca_unificada (es la unión de las cinco *_biblioteca, que sí se copian: eran los mismos datos dos veces);
+#   - no copia universidades ni carreras: univ/exportar.py ya las guarda en el repositorio (univ/data/sb_*.json.gz) cada semana;
+#   - las cinco *_biblioteca (artículos con resúmenes, lo más pesado) solo el primer domingo de cada mes. Como se guardan
+#     las 8 últimas copias, siempre queda al menos una con la biblioteca completa.
+#   COMPLETA=1 (o lanzarlo a mano) copia todo igualmente.
 on:
   schedule:
     - cron: '37 2 * * 0'
   workflow_dispatch:
+    inputs:
+      completa: { description: 'Copiar también universidades, carreras y bibliotecas', default: 'si' }
 permissions:
   contents: read
 jobs:
@@ -15,6 +24,7 @@ jobs:
     env:
       SB_URL: https://chtfpqwrrarfdjcivlad.supabase.co
       SB_SRV: ${{ secrets.SUPABASE_SERVICE_KEY }}
+      COMPLETA: ${{ github.event_name == 'workflow_dispatch' && inputs.completa == 'si' && '1' || '' }}
       SG_KEY: ${{ secrets.SG_KEY }}
       SG_HOST: ${{ secrets.SG_HOST }}
       SG_USER: ${{ secrets.SG_USER }}
@@ -25,14 +35,23 @@ jobs:
         run: |
           if [ -z "$SB_SRV" ]; then echo "::warning title=Copia de la base::Falta el secreto SUPABASE_SERVICE_KEY; no se hizo la copia"; echo SIN=1 >> $GITHUB_ENV; exit 0; fi
           python3 - <<'P'
-          import json, os, urllib.request, tarfile, datetime
-          U, K = os.environ['SB_URL'], os.environ['SB_SRV']; cab = {'apikey': K, 'Authorization': 'Bearer ' + K}
+          import json, os, gzip, urllib.request, tarfile, datetime
+          U, K = os.environ['SB_URL'], os.environ['SB_SRV']; cab = {'apikey': K, 'Authorization': 'Bearer ' + K, 'Accept-Encoding': 'gzip'}
+          bajado = 0
           def get(u, extra={}):
-              r = urllib.request.urlopen(urllib.request.Request(u, headers=dict(cab, **extra)), timeout=120); return r.read()
+              global bajado
+              r = urllib.request.urlopen(urllib.request.Request(u, headers=dict(cab, **extra)), timeout=120); b = r.read(); bajado += len(b)
+              return gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b
           esquema = json.loads(get(U + '/rest/v1/', {'Accept': 'application/openapi+json'}))
           tablas = sorted(k for k in esquema.get('definitions', {}))
+          hoy = datetime.date.today(); completa = os.environ.get('COMPLETA') == '1'
+          SIEMPRE_FUERA = {'biblioteca_unificada'}                       # vista: duplica las *_biblioteca
+          EN_REPO = {'universidades', 'carreras'}                         # ya copiadas en univ/data/sb_*.json.gz
+          MENSUAL = {t for t in tablas if t.endswith('_biblioteca')}      # lo más pesado: una vez al mes
+          fuera = SIEMPRE_FUERA | (set() if completa else EN_REPO | (MENSUAL if hoy.day > 7 else set()))
           os.makedirs('copia', exist_ok=True); total = 0
           for t in tablas:
+              if t in fuera: print('se omite', t); continue
               filas, ini = [], 0
               while True:
                   try: lote = json.loads(get(f'{U}/rest/v1/{t}?select=*', {'Range': f'{ini}-{ini + 999}'}))
@@ -40,6 +59,8 @@ jobs:
                   filas += lote; ini += 1000
                   if len(lote) < 1000: break
               json.dump(filas, open(f'copia/{t}.json', 'w'), ensure_ascii=False); total += len(filas)
+          json.dump({'fecha': str(hoy), 'omitidas': sorted(fuera)}, open('copia/LEEME.json', 'w'), ensure_ascii=False)
+          print('tablas', len(tablas) - len(fuera & set(tablas)), 'filas', total, 'trafico Supabase', round(bajado / 1e6, 1), 'MB')
           nombre = 'supabase-' + datetime.date.today().isoformat() + '.tar.gz'
           with tarfile.open(nombre, 'w:gz') as z: z.add('copia', arcname='copia')
           open(os.environ['GITHUB_ENV'], 'a').write('ARCH=' + nombre + '\n')
