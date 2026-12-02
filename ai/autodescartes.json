@@ -1,6 +1,116 @@
 [
  {
   "fecha": "2026-12-02",
+  "id": "oa-W7241987613",
+  "tipo": "libro",
+  "titulo": "The Practice of Relationship: On Ethics, Healing, and the Inner Work",
+  "url": "https://doi.org/10.67291/ychc5965",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-leer-pensando-introduccion-vision-contemporanea-lectura/leer-pensando"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "ia-aurzane-bib-veinticinco-relatos-no-olvidar",
+  "tipo": "libro",
+  "titulo": "Veinticinco relatos para no olvidar.",
+  "url": "https://archive.org/details/aurzane-bib-veinticinco-relatos-no-olvidar",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-leer-pensando-introduccion-vision-contemporanea-lectura/leer-pensando"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "oa-W7240085385",
+  "tipo": "libro",
+  "titulo": "SLAVOJ ŽIŽEK",
+  "url": "https://philarchive.org/rec/NIASIV",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/24568952/files/SLAVOJ%20%C5%BDI%C5%BDEK.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "oa-W7240060168",
+  "tipo": "libro",
+  "titulo": "Jouissance, Belonging, and the Possibility of Subjective Reconfiguration",
+  "url": "https://philarchive.org/rec/NIAJBA",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/24571625/files/Jouissance,%20Belonging,%20and%20the%20Possibility%20of%20Subjective"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "oa-W7240043799",
+  "tipo": "libro",
+  "titulo": "Jacques Lacan 3",
+  "url": "https://philarchive.org/rec/NIAJLH",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/24563168/files/Jacques%20Lacan%203.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "oa-W7240254698",
+  "tipo": "libro",
+  "titulo": "Belonging",
+  "url": "https://philarchive.org/rec/NIABFD",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/24580656/files/Belonging.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "ia-aurzane-bib-psicologia-juridica",
+  "tipo": "libro",
+  "titulo": "Psicología jurídica",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-juridica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 4 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-juridica/psicologia-juridica.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "ia-aurzane-bib-psicolinguistica-i-adquisicion-lenguaje",
+  "tipo": "libro",
+  "titulo": "Psicolingüística I- Adquisición del lenguaje",
+  "url": "https://archive.org/details/aurzane-bib-psicolinguistica-i-adquisicion-lenguaje",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicolinguistica-i-adquisicion-lenguaje/psicolinguistica-i-adquisicio"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "ia-aurzane-bib-sobre-filosofia-como-terapia-seneca",
+  "tipo": "libro",
+  "titulo": "Sobre la filosofía como terapia en Séneca",
+  "url": "https://archive.org/details/aurzane-bib-sobre-filosofia-como-terapia-seneca",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-sobre-filosofia-como-terapia-seneca/sobre-filosofia-como-terapia-sene"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "ia-aurzane-bib-creatividad-e-innovacion-febrero-2017",
+  "tipo": "libro",
+  "titulo": "Creatividad e innovación, febrero 2017",
+  "url": "https://archive.org/details/aurzane-bib-creatividad-e-innovacion-febrero-2017",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-creatividad-e-innovacion-febrero-2017/creatividad-e-innovacion-febrer"
+  ]
+ },
+ {
+  "fecha": "2026-12-02",
   "id": "ia-a-different-reality-miranda-mackellar",
   "tipo": "libro",
   "titulo": "A Different Reality Miranda Mackellar",
@@ -3175,115 +3285,5 @@
   "url": "https://archive.org/details/aurzane-bib-familias-tejedoras-futuro-propuesta-investigacion-intervenci",
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": []
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-intervenciones-recomendadas-salud-mental-apoyo-psicosocial",
-  "tipo": "libro",
-  "titulo": "Intervenciones recomendadas en salud mental y apoyo psicosocial durante la pandemia de COVID-19, junio de 2020",
-  "url": "https://archive.org/details/aurzane-bib-intervenciones-recomendadas-salud-mental-apoyo-psicosocial",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-intervenciones-recomendadas-salud-mental-apoyo-psicosocial/intervenci"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-aprendizaje-cultura-desarrollo-aproximacion-interdisciplinar",
-  "tipo": "libro",
-  "titulo": "Aprendizaje, cultura y desarrollo : una aproximación interdisciplinaria",
-  "url": "https://archive.org/details/aurzane-bib-aprendizaje-cultura-desarrollo-aproximacion-interdisciplinar",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologas-pioneras-historias-ciencia-feminismo-compromiso/psicologas"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-psicometria-febrero-2023",
-  "tipo": "libro",
-  "titulo": "Psicometría, febrero 2023",
-  "url": "https://archive.org/details/aurzane-bib-psicometria-febrero-2023",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-organizaciones-siglo-xxi/organizaciones-siglo-xxi.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-educacion-inclusiva-calidad-ideas-estrategias-seguir",
-  "tipo": "libro",
-  "titulo": "Una educación inclusiva y de calidad: ideas y estrategias para seguir avanzando",
-  "url": "https://archive.org/details/aurzane-bib-educacion-inclusiva-calidad-ideas-estrategias-seguir",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-actividad-fisica/envejecimiento-actividad-fisica.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-memorias-movimiento-testimonios-corporales-sobre-diagnostico",
-  "tipo": "libro",
-  "titulo": "Memorias en movimiento: testimonios corporales sobre el diagnóstico del \"trastorno bipolar\"",
-  "url": "https://archive.org/details/aurzane-bib-memorias-movimiento-testimonios-corporales-sobre-diagnostico",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-actividad-fisica/envejecimiento-actividad-fisica.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-retorica-educacion-expresion-oral-su-aprendizaje",
-  "tipo": "libro",
-  "titulo": "Retórica y educación. La expresión oral y su aprendizaje",
-  "url": "https://archive.org/details/aurzane-bib-retorica-educacion-expresion-oral-su-aprendizaje",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-actividad-fisica/envejecimiento-actividad-fisica.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-psicologia-desarrollo-infancia-septiembre-2021",
-  "tipo": "libro",
-  "titulo": "Psicología del desarrollo: infancia, septiembre 2021",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-desarrollo-infancia-septiembre-2021",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-e-internet/psicologia-e-internet.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-intervencion-familiar-durante-adolescencia",
-  "tipo": "libro",
-  "titulo": "La intervención familiar durante la adolescencia",
-  "url": "https://archive.org/details/aurzane-bib-intervencion-familiar-durante-adolescencia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-intervencion-familiar-durante-adolescencia/intervencion-familiar-dura"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-verguenza-humillacion-aislamiento-social-como-privacion",
-  "tipo": "libro",
-  "titulo": "Vergüenza, Humillación y Aislamiento Social como Privación del Bienestar",
-  "url": "https://archive.org/details/aurzane-bib-verguenza-humillacion-aislamiento-social-como-privacion",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-verguenza-humillacion-aislamiento-social-como-privacion/verguenza-hum"
-  ]
- },
- {
-  "fecha": "2026-11-22",
-  "id": "ia-aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos",
-  "tipo": "libro",
-  "titulo": "El método definitivo para tener hijos lectores: consejos y recetas milagrosas que garantizan el éxito escolar",
-  "url": "https://archive.org/details/aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos/metodo-definitivo-ten"
-  ]
  }
 ]

@@ -117,15 +117,15 @@
  ],
  "ed:PhilPapers (PhilPapers Foundation)": [
   0,
-  14
+  18
  ],
  "ed:Internet Archive": [
   39,
-  193
+  194
  ],
  "ed:": [
   54,
-  47
+  48
  ],
  "ed:undefined": [
   0,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  243,
+  247,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  210,
+  214,
   0
  ],
  "ed:The Open University": [
@@ -589,7 +589,7 @@
  ],
  "ed:Universitat Oberta de Catalunya (UOC)": [
   11,
-  12
+  13
  ],
  "ed:Universidad de Buenos Aires. Facultad de Filosofía y Letras. Departamento de Ciencias de la Educación": [
   0,
@@ -616,7 +616,7 @@
   8
  ],
  "ed:Editorial UOC": [
-  47,
+  48,
   12
  ],
  "ed:Universidad Andina Simón Bolívar, Sede Ecuador; Corporación Editora Nacional": [
@@ -632,8 +632,8 @@
   0
  ],
  "ed:Pontificia Universidad Católica del Perú. Fondo Editorial": [
-  6,
-  10
+  7,
+  11
  ],
  "ed:Fondo Editorial Universidad Católica Luis Amigó": [
   0,
@@ -641,7 +641,7 @@
  ],
  "ed:Pontificia Universidad Católica del Perú. Instituto de Democracia y Derechos Humanos": [
   0,
-  2
+  3
  ],
  "ed:Toluca, MX: Universidad Autónoma del Estado de México": [
   0,
@@ -740,7 +740,7 @@
   1
  ],
  "ed:Asociación de Psicopatología y Psicoanálisis de Sevilla": [
-  2,
+  3,
   3
  ],
  "ed:Asire Educación": [
@@ -949,7 +949,7 @@
  ],
  "ed:Universidad de Buenos Aires. Facultad de Filosofía y Letras. Departamento de Letras": [
   0,
-  1
+  2
  ],
  "ed:Iris-Copy": [
   0,
@@ -1246,5 +1246,9 @@
  "ed:Universitat Politècnica de València": [
   0,
   1
+ ],
+ "ed:EMSE EDAPP S.L.": [
+  1,
+  0
  ]
 }
