@@ -869,7 +869,7 @@ def apps_catalogo():
             return False
         for _k, _v in _acc.items():
             if isinstance(_v, dict) and _v.get('enlaces'):
-                _ok = [x for x in _v['enlaces'] if _vivo(x['url'])]
+                _ok = [x for x in _v['enlaces'] if x.get('comprobar') is False or _vivo(x['url'])]   # comprobar:false = web oficial que bloquea a los servidores extranjeros
                 for x in _v['enlaces']:
                     if x not in _ok: print('::warning::Mi plan', _k, 'enlace que no responde (se deja fuera):', x['url'])
                 _v['enlaces'] = _ok

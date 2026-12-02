@@ -89,7 +89,8 @@
   "enlaces": [
    {
     "t": "Registro Único de Educación Superior",
-    "url": "https://www.registrounicoedusup.gob.ec"
+    "url": "https://www.registrounicoedusup.gob.ec",
+    "comprobar": false
    },
    {
     "t": "Simulador y portal oficial de admisión",
