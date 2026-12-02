@@ -120,6 +120,8 @@
     // portada de cada mundo: artículos recientes, 3 en el móvil y 6 en el ordenador, y «Ver todas»
     q('#recentSection .editorial-grid').forEach(function (g) { verMas(g, w.innerWidth < 700 ? 3 : 6, 0); });
     q('.filtros').forEach(plegarFiltros);
+    // portada de AURZANE en el móvil: los 6 primeros tests y «Ver todos»
+    if (HOST === 'aurzane.com' && /^\/(index\.html)?$/.test(RUTA) && w.innerWidth < 700) q('#tests .t-grid').forEach(function (g) { verMas(g, 6, 0); });
     // cualquier otra lista sencilla de muchos enlaces (más de 24) dentro del contenido
     q('main ul, main ol').forEach(function (u) {
       var k = visibles(u);
