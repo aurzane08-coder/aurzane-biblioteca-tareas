@@ -78,7 +78,8 @@ cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {
 nombres = {}
 for f in sorted(os.listdir(APP)):
     if not re.fullmatch(r'[a-z]{2}\.json', f): continue
-    d = json.load(open(os.path.join(APP, f), encoding='utf-8'))
+    try: d = json.load(open(os.path.join(APP, f), encoding='utf-8'))
+    except Exception: print('Archivo no válido, se salta:', f); continue
     for u in d.get('u', []):
         for o in u.get('oferta', []):
             if not o or nivel(o) != 'grado': continue
