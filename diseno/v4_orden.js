@@ -9,11 +9,11 @@
   if (w.AurzaneOrden) return;
   var L = (d.documentElement.lang || 'es').slice(0, 2);
   var T = {
-    es: { mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } },
-    en: { mas: 'Show more', todas: 'Show all', menos: 'Show less', seguir: 'Keep reading', quedan: function (n) { return '(' + n + ' more)'; } },
-    pt: { mas: 'Ver mais', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Continuar lendo', quedan: function (n) { return '(' + n + ' mais)'; } }
+    es: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } },
+    en: { filtrar: 'Filter', ocultarF: 'Hide filters', mas: 'Show more', todas: 'Show all', menos: 'Show less', seguir: 'Keep reading', quedan: function (n) { return '(' + n + ' more)'; } },
+    pt: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver mais', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Continuar lendo', quedan: function (n) { return '(' + n + ' mais)'; } }
   }[L] || null;
-  if (!T) T = { mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } };
+  if (!T) T = { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } };
   var RUTA = location.pathname, HOST = location.hostname.replace(/^www\./, '');
 
   function visibles(el) {
@@ -84,6 +84,25 @@
     });
   }
 
+  /* --- filtros en el móvil: detrás de un botón «Filtrar» (con cuántos hay puestos) --- */
+  function plegarFiltros(box) {
+    if (!box || box.hasAttribute('data-az-orden') || w.innerWidth >= 700) return;
+    var campos = box.querySelectorAll('select, input:not([type=hidden]):not([type=search])');
+    if (campos.length < 3) return;
+    box.setAttribute('data-az-orden', '1'); box.classList.add('az-oc');
+    var b = boton(T.filtrar); b.classList.add('az-filtrar'); b.setAttribute('aria-expanded', 'false');
+    b.setAttribute('aria-controls', box.id || (box.id = 'azf' + Math.random().toString(36).slice(2, 8)));
+    function puestos() {
+      return Array.prototype.filter.call(campos, function (c) {
+        return c.tagName === 'SELECT' ? c.selectedIndex > 0 : (c.type === 'checkbox' || c.type === 'radio') ? c.checked !== c.defaultChecked : c.value && c.value !== c.defaultValue;
+      }).length;
+    }
+    function rotulo() { var n = puestos(), ab = !box.classList.contains('az-oc'); b.textContent = (ab ? T.ocultarF : T.filtrar) + (n ? ' (' + n + ')' : ''); }
+    b.addEventListener('click', function () { box.classList.toggle('az-oc'); b.setAttribute('aria-expanded', box.classList.contains('az-oc') ? 'false' : 'true'); rotulo(); });
+    box.addEventListener('change', rotulo);
+    box.parentNode.insertBefore(b, box);
+  }
+
   function ordenar() {
     var q = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
     // guías largas al final de tests, calculadoras y ejercicios; guías de cada universidad
@@ -100,6 +119,7 @@
     }
     // portada de cada mundo: artículos recientes, 3 en el móvil y 6 en el ordenador, y «Ver todas»
     q('#recentSection .editorial-grid').forEach(function (g) { verMas(g, w.innerWidth < 700 ? 3 : 6, 0); });
+    q('.filtros').forEach(plegarFiltros);
     // cualquier otra lista sencilla de muchos enlaces (más de 24) dentro del contenido
     q('main ul, main ol').forEach(function (u) {
       var k = visibles(u);
