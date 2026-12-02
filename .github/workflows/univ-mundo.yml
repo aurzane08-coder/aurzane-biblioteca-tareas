@@ -1,0 +1,24 @@
+name: Universidades de más países (OpenAlex)
+on:
+  push:
+    branches: [main]
+    paths: ['univ/mundo.py']
+  schedule:
+    - cron: '53 4 4 * *'   # una vez al mes
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: univ-mundo
+jobs:
+  mundo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/mundo.py
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add -A univ/data/oficial_*.json
+          git commit -m "univ: universidades de más países (OpenAlex)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done

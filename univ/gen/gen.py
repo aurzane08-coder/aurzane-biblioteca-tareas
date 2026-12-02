@@ -61,6 +61,15 @@ PAISES = {  # nombre: (iso, continente)
  'Filipinas': ('ph', 'Asia'), 'Israel': ('il', 'África y Oriente Medio'), 'Turquía': ('tr', 'Asia'), 'Emiratos Árabes Unidos': ('ae', 'África y Oriente Medio'),
  'Egipto': ('eg', 'África y Oriente Medio'), 'Marruecos': ('ma', 'África y Oriente Medio'), 'Sudáfrica': ('za', 'África y Oriente Medio'),
  'Australia': ('au', 'Oceanía'), 'Nueva Zelanda': ('nz', 'Oceanía'),
+ # 02/12/2026: países nuevos desde OpenAlex (univ/mundo.py)
+ 'Taiwán': ('tw', 'Asia'), 'Hong Kong': ('hk', 'Asia'), 'Malasia': ('my', 'Asia'), 'Tailandia': ('th', 'Asia'), 'Indonesia': ('id', 'Asia'), 'Vietnam': ('vn', 'Asia'),
+ 'Pakistán': ('pk', 'Asia'), 'Bangladés': ('bd', 'Asia'), 'Kazajistán': ('kz', 'Asia'), 'Irán': ('ir', 'Asia'),
+ 'Arabia Saudí': ('sa', 'África y Oriente Medio'), 'Catar': ('qa', 'África y Oriente Medio'), 'Jordania': ('jo', 'África y Oriente Medio'), 'Líbano': ('lb', 'África y Oriente Medio'),
+ 'Hungría': ('hu', 'Europa'), 'Rumanía': ('ro', 'Europa'), 'Ucrania': ('ua', 'Europa'), 'Croacia': ('hr', 'Europa'), 'Eslovenia': ('si', 'Europa'), 'Eslovaquia': ('sk', 'Europa'),
+ 'Luxemburgo': ('lu', 'Europa'), 'Islandia': ('is', 'Europa'), 'Estonia': ('ee', 'Europa'), 'Lituania': ('lt', 'Europa'), 'Letonia': ('lv', 'Europa'), 'Bulgaria': ('bg', 'Europa'), 'Serbia': ('rs', 'Europa'),
+ 'Nigeria': ('ng', 'África y Oriente Medio'), 'Kenia': ('ke', 'África y Oriente Medio'), 'Ghana': ('gh', 'África y Oriente Medio'), 'Etiopía': ('et', 'África y Oriente Medio'),
+ 'Túnez': ('tn', 'África y Oriente Medio'), 'Argelia': ('dz', 'África y Oriente Medio'),
+ 'Jamaica': ('jm', 'América Latina y el Caribe'), 'Trinidad y Tobago': ('tt', 'América Latina y el Caribe'),
 }
 CONTINENTES = ['América Latina y el Caribe', 'Europa', 'América del Norte', 'Asia', 'África y Oriente Medio', 'Oceanía']
 EN_LINEA_ES = {'028', '054', '074', '076', '077', '080', '094', '108'}  # UNED, UOC, UDIMA, VIU, UNIR, Isabel I, UNIE, UNINDE
