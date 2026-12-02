@@ -633,6 +633,8 @@ def francia():
         k = nrm(nombre)
         for n, x in por_nom:
             if len(n) > 8 and (k == n or k.startswith(n + ' ')): return x
+        for n, x in por_nom:   # «École universitaire de premier cycle - Campus d'Orsay Université Paris-Saclay»
+            if len(n) > 14 and (' ' + n + ' ') in (' ' + k + ' '): return x
         return None
 
     def poner(u, nom, grupo, area, ciudad, mod):
