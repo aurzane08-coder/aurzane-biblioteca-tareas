@@ -756,6 +756,26 @@ def datos():
 # AURZANE Carreras lee el mismo catálogo que la web: un índice con versiones y un archivo por país (ISO) en
 # nexus.aurzane.com/universidades/datos/app/. La app solo vuelve a bajar un país si cambió su versión.
 # No incluye las instituciones sin licencia, cerradas ni duplicadas (EXCLUIDAS).
+# EE. UU. por estados (02/12/2026): el país entero pesa ~17 MB; la app baja solo el estado que se elige.
+ESTADOS_US = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado', 'CT': 'Connecticut',
+              'DE': 'Delaware', 'DC': 'Distrito de Columbia', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawái', 'ID': 'Idaho', 'IL': 'Illinois',
+              'IN': 'Indiana', 'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Luisiana', 'ME': 'Maine', 'MD': 'Maryland',
+              'MA': 'Massachusetts', 'MI': 'Míchigan', 'MN': 'Minnesota', 'MS': 'Misisipi', 'MO': 'Misuri', 'MT': 'Montana', 'NE': 'Nebraska',
+              'NV': 'Nevada', 'NH': 'Nuevo Hampshire', 'NJ': 'Nueva Jersey', 'NM': 'Nuevo México', 'NY': 'Nueva York', 'NC': 'Carolina del Norte',
+              'ND': 'Dakota del Norte', 'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregón', 'PA': 'Pensilvania', 'PR': 'Puerto Rico',
+              'RI': 'Rhode Island', 'SC': 'Carolina del Sur', 'SD': 'Dakota del Sur', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah',
+              'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington', 'WV': 'Virginia Occidental', 'WI': 'Wisconsin', 'WY': 'Wyoming'}
+_SC_EST = {k: (v.get('estado') or '').upper() for k, v in ((cargar_json('scorecard.json') or {}).get('universidades', {})).items()}
+
+
+def estado_us(u):
+    e = _SC_EST.get(u['id'], '')
+    if e in ESTADOS_US: return e.lower()
+    r = (u.get('region') or '').strip()
+    if r.upper() in ESTADOS_US: return r.lower()
+    return ''
+
+
 def apps_catalogo():
     paises = []
     for p in ORDEN_P:
@@ -778,8 +798,20 @@ def apps_catalogo():
         cuerpo = json.dumps({'pais': p, 'iso': iso, 'u': us}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
         version = hashlib.md5(cuerpo.encode()).hexdigest()[:10]
         escribir(f'datos/app/{iso}.json', cuerpo)
-        paises.append({'iso': iso, 'nombre': p, 'slug': PSLUG[p], 'version': version, 'instituciones': len(us),
-                       'opciones': sum(len(x['oferta']) or (x['carreras'] + x['posgrados']) for x in us)})
+        entrada = {'iso': iso, 'nombre': p, 'slug': PSLUG[p], 'version': version, 'instituciones': len(us),
+                   'opciones': sum(len(x['oferta']) or (x['carreras'] + x['posgrados']) for x in us)}
+        if iso == 'us':
+            # un archivo por estado (us-ct.json…); las que no tienen estado conocido van en «otros»
+            grupos = collections.defaultdict(list)
+            por_id = {u['slug']: u for u in por_pais[p]}
+            for x in us: grupos[estado_us(por_id[x['id']]) or 'otros'].append(x)
+            regiones = []
+            for e, xs in sorted(grupos.items(), key=lambda kv: ESTADOS_US.get(kv[0].upper(), 'zzz')):
+                c = json.dumps({'pais': p, 'iso': f'us-{e}', 'u': xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+                escribir(f'datos/app/us-{e}.json', c)
+                regiones.append({'id': e, 'nombre': ESTADOS_US.get(e.upper(), 'Otros territorios'), 'version': hashlib.md5(c.encode()).hexdigest()[:10], 'instituciones': len(xs)})
+            entrada['regiones'] = regiones
+        paises.append(entrada)
     indice = {'generado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
               'instituciones': TOTAL_U, 'opciones': TOTAL_C, 'paises': paises}
     escribir('datos/app/indice.json', json.dumps(indice, ensure_ascii=False, separators=(',', ':')))
@@ -790,7 +822,7 @@ def apps_catalogo():
         for u in por_pais[p]:
             rk = rank_de(u) or []
             if rk and u.get('foto_archivo'):
-                top.append({'iso': iso, 'pais': p, 'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'foto': commons(u['foto_archivo'], 1280),
+                top.append({'iso': f'us-{estado_us(u) or "otros"}' if iso == 'us' else iso, 'pais': p, 'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'foto': commons(u['foto_archivo'], 1280),
                             'credito': 'Wikimedia Commons', 'logo': u.get('logo') or '', 'ranking': rk[0], 'carreras': u['n']})
     top.sort(key=lambda x: x['ranking'])
     escribir('datos/app/destacadas.json', json.dumps({'mundo': top[:30]}, ensure_ascii=False, separators=(',', ':')))
