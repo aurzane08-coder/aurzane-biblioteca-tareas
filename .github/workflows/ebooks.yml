@@ -1,5 +1,6 @@
 name: Ebooks (PDF + EPUB)
-# Reúne guías de autor en libros (guias-autor/ebooks/*.json → ebook.py). Deja PDF, EPUB y portada en la rama «ebooks» y como artefacto.
+# Reúne guías de autor en libros (guias-autor/ebooks/*.json → ebook.py). Deja PDF, EPUB y portada en una carpeta privada del servidor
+# (~/privado/ebooks, fuera de la web). Antes iban a una rama de este repositorio, que es público: cualquiera podía bajarse los libros de pago (02/12/2026).
 on:
   workflow_dispatch:
     inputs:
@@ -18,10 +19,18 @@ jobs:
           sudo apt-get install -y -q poppler-utils pandoc >/dev/null
       - name: Generar
         run: cd guias-autor && python3 -u ebook.py ${{ github.event.inputs.libros }}
-      - uses: actions/upload-artifact@v4
-        with: { name: ebooks, path: guias-autor/salida/ebooks/ }
-      - name: Guardar en la rama ebooks
+      - name: Guardar en la carpeta privada del servidor
+        env:
+          SG_KEY: ${{ secrets.SG_KEY }}
+          SG_PASS: ${{ secrets.SG_PASS }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_PORT: ${{ secrets.SG_PORT }}
         run: |
-          cd guias-autor/salida/ebooks && rm -f *.html && git init -q && git checkout -q -b ebooks && git add -A \
-            && git -c user.name=aurzane-bot -c user.email=bot@aurzane.com commit -q -m "Ebooks" \
-            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ebooks
+          cd guias-autor/salida/ebooks && rm -f *.html *.png
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          $SSH "$SG_USER@$SG_HOST" 'mkdir -p ~/privado/ebooks && chmod 700 ~/privado'
+          rsync -rlz --backup --backup-dir="../anteriores/$(date +%Y%m%d-%H%M)" -e "$SSH" ./ "$SG_USER@$SG_HOST:privado/ebooks/"
+          echo "Guardados en ~/privado/ebooks: $(ls | tr '\n' ' ')"
