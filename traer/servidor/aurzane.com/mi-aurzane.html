@@ -108,6 +108,13 @@ input[type=email],input[type=password],input[type=text],select{
   width:100%;padding:10px 12px;border-radius:9px;border:1px solid var(--border);
   background:var(--surface-2);color:var(--text);font-family:var(--font-body);font-size:.96rem}
 input:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.campo-clave{position:relative}
+.campo-clave input{padding-right:46px}
+.ver-clave{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:transparent;color:var(--text-dim);cursor:pointer;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ver-clave:hover{color:var(--text)}
+.ver-clave:focus-visible{outline:2px solid var(--gold,#C7B99B);outline-offset:1px}
+.ver-clave svg{width:20px;height:20px}
+.ayuda-clave{font-size:.78rem;color:var(--text-dim);margin-top:4px}
 .msg{font-size:.86rem;border-radius:9px;padding:10px 12px;display:none}
 .msg.ok{display:block;background:rgba(127,168,138,.14);color:#5c8a67;border:1px solid rgba(127,168,138,.3)}
 :root[data-tema="oscuro"] .msg.ok{color:#a7d3b0}
@@ -628,7 +635,12 @@ body:has(#vistaPanel:not(.panel-hide)){background:var(--bg)!important;background
               </div>
               <div>
                 <label for="signupPass">Contraseña</label>
-                <input type="password" id="signupPass" required minlength="6" autocomplete="new-password">
+                <input type="password" id="signupPass" required minlength="8" autocomplete="new-password">
+                <div class="ayuda-clave">Al menos 8 caracteres, con letras y números.</div>
+              </div>
+              <div>
+                <label for="signupPass2">Repite la contraseña</label>
+                <input type="password" id="signupPass2" required minlength="8" autocomplete="new-password">
               </div>
               <label class="bol-check" for="signupBoletin"><input type="checkbox" id="signupBoletin"> <span>Quiero recibir el boletín semanal de AURZANE (puedo darme de baja cuando quiera)</span></label>
               <button class="btn btn-gold" type="submit">Crear mi cuenta</button>
@@ -650,7 +662,12 @@ body:has(#vistaPanel:not(.panel-hide)){background:var(--bg)!important;background
       <form id="formNuevaPass">
         <div>
           <label for="nuevaPass">Nueva contraseña</label>
-          <input type="password" id="nuevaPass" required minlength="6" autocomplete="new-password">
+          <input type="password" id="nuevaPass" required minlength="8" autocomplete="new-password">
+          <div class="ayuda-clave">Al menos 8 caracteres, con letras y números.</div>
+        </div>
+        <div>
+          <label for="nuevaPass2">Repite la nueva contraseña</label>
+          <input type="password" id="nuevaPass2" required minlength="8" autocomplete="new-password">
         </div>
         <button class="btn btn-gold" type="submit">Guardar contraseña</button>
       </form>
@@ -839,7 +856,9 @@ body:has(#vistaPanel:not(.panel-hide)){background:var(--bg)!important;background
             </div>
             <form id="formCambiarPass" class="panel-hide form-inline">
             <label for="passNueva">Nueva contraseña</label>
-            <input type="password" id="passNueva" minlength="6" required autocomplete="new-password">
+            <input type="password" id="passNueva" minlength="8" required autocomplete="new-password">
+            <label for="passNueva2">Repite la nueva contraseña</label>
+            <input type="password" id="passNueva2" minlength="8" required autocomplete="new-password">
             <button class="btn btn-gold btn-chico" type="submit">Guardar contraseña</button>
             <div id="msgCambiarPass" class="msg" role="alert" aria-live="assertive"></div>
           </form>
@@ -1435,6 +1454,35 @@ function mostrarError(error, correo) {
   mostrarMsg(TEXTO_ERROR[m], "error");
   if (m === "yaExiste") { mostrarTab("login"); document.getElementById("loginEmail").value = correo || ""; mostrarMsg(TEXTO_ERROR[m], "error"); }
 }
+// Contraseña nueva: mínimo 8, con letras y números, y las dos iguales
+function revisarClaves(a, b) {
+  if (a.length < 8) return "La contraseña necesita al menos 8 caracteres.";
+  if (!/[A-Za-zÀ-ÿ]/.test(a) || !/[0-9]/.test(a)) return "Mezcla letras y números en la contraseña.";
+  if (a !== b) return "Las dos contraseñas no coinciden. Escríbelas otra vez.";
+  return "";
+}
+// Botón para ver u ocultar cada contraseña
+(function () {
+  const ojo = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+  const tachado = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A10.6 10.6 0 0112 5c6.4 0 10 7 10 7a17.7 17.7 0 01-3.2 4.1M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7a9.8 9.8 0 005.4-1.6M9.9 9.9a3 3 0 004.2 4.2"/></svg>';
+  document.querySelectorAll('input[type="password"]').forEach((inp) => {
+    const caja = document.createElement("div");
+    caja.className = "campo-clave";
+    inp.parentNode.insertBefore(caja, inp);
+    caja.appendChild(inp);
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "ver-clave"; b.innerHTML = ojo;
+    b.setAttribute("aria-label", "Mostrar contraseña");
+    b.addEventListener("click", () => {
+      const ver = inp.type === "password";
+      inp.type = ver ? "text" : "password";
+      b.innerHTML = ver ? tachado : ojo;
+      b.setAttribute("aria-label", ver ? "Ocultar contraseña" : "Mostrar contraseña");
+      inp.focus();
+    });
+    caja.appendChild(b);
+  });
+})();
 const limpiarCorreo = (v) => String(v || "").replace(/\s/g, "").toLowerCase();
 
 // ---- Entrar con Google: crea la cuenta la primera vez (aunque nunca haya entrado en la web) o se vincula a la que ya tenía ----
@@ -1484,6 +1532,8 @@ document.getElementById("formSignup").addEventListener("submit", async (e) => {
   const nombre = document.getElementById("signupNombre").value.trim();
   const email = limpiarCorreo(document.getElementById("signupEmail").value);
   const password = document.getElementById("signupPass").value;
+  const falloClave = revisarClaves(password, document.getElementById("signupPass2").value);
+  if (falloClave) { mostrarMsg(falloClave, "error"); return; }
   const { data, error } = await sbId.auth.signUp({
     email,
     password,
@@ -1504,6 +1554,8 @@ document.getElementById("formNuevaPass").addEventListener("submit", async (e) =>
   e.preventDefault();
   const msg = document.getElementById("msgNuevaPass");
   const nueva = document.getElementById("nuevaPass").value;
+  const fallo = revisarClaves(nueva, document.getElementById("nuevaPass2").value);
+  if (fallo) { msg.className = "msg error"; msg.textContent = fallo; return; }
   const { error } = await sbId.auth.updateUser({ password: nueva });
   msg.className = "msg " + (error ? "error" : "ok");
   msg.textContent = error ? (motivoError(error) === "general" ? "No se pudo guardar: " + error.message : TEXTO_ERROR[motivoError(error)]) : "Contraseña actualizada. Ya puedes usarla aquí y en las apps de AURZANE (Universidades y las demás).";
@@ -1514,8 +1566,21 @@ document.getElementById("formNuevaPass").addEventListener("submit", async (e) =>
   }
 });
 
+// Cerrar sesión (02/12/2026): si el servidor no responde, se cierra igual en este navegador, se borran todas las
+// cookies de AURZANE ID (también las antiguas sin dominio) y se vuelve a la pantalla de entrar.
 document.getElementById("btnSalir").addEventListener("click", async () => {
-  await sbId.auth.signOut();
+  const btn = document.getElementById("btnSalir");
+  btn.disabled = true;
+  try { const { error } = await sbId.auth.signOut(); if (error) await sbId.auth.signOut({ scope: "local" }); }
+  catch (e) { try { await sbId.auth.signOut({ scope: "local" }); } catch (e2) {} }
+  document.cookie.split(";").map((c) => c.split("=")[0].trim()).filter((n) => n.startsWith("aurzane-id-auth") || /^sb-.*-auth-token/.test(n)).forEach((n) => {
+    document.cookie = n + "=; path=/; max-age=0";
+    document.cookie = n + "=; domain=.aurzane.com; path=/; max-age=0";
+    document.cookie = n + "=; domain=aurzane.com; path=/; max-age=0";
+  });
+  try { Object.keys(localStorage).filter((k) => /^sb-.*-auth-token|aurzane-id-auth/.test(k)).forEach((k) => localStorage.removeItem(k)); } catch (e) {}
+  btn.disabled = false;
+  window.location.replace("/mi-aurzane.html");
 });
 
 document.getElementById("btnGuardarPerfil").addEventListener("click", async () => {
@@ -1537,10 +1602,12 @@ document.getElementById("formCambiarPass").addEventListener("submit", async (e) 
   e.preventDefault();
   const msg = document.getElementById("msgCambiarPass");
   const nueva = document.getElementById("passNueva").value;
+  const fallo = revisarClaves(nueva, document.getElementById("passNueva2").value);
+  if (fallo) { msg.className = "msg error"; msg.textContent = fallo; return; }
   const { error } = await sbId.auth.updateUser({ password: nueva });
   msg.className = "msg " + (error ? "error" : "ok");
-  msg.textContent = error ? "No se pudo cambiar: " + error.message : "Contraseña actualizada.";
-  if (!error) document.getElementById("passNueva").value = "";
+  msg.textContent = error ? (motivoError(error) === "general" ? "No se pudo cambiar: " + error.message : TEXTO_ERROR[motivoError(error)]) : "Contraseña actualizada. Úsala aquí y en las apps de AURZANE.";
+  if (!error) { document.getElementById("passNueva").value = ""; document.getElementById("passNueva2").value = ""; }
 });
 </script>
 <script src="/mi-tests.js?v=1" defer></script>

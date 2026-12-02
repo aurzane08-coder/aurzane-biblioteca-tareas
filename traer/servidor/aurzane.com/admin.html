@@ -38,6 +38,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -791,7 +792,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
       </div>
       <div class="ai-tab" data-t="publicado" hidden><div class="ai-grid" id="aiPublicado"></div></div>
       <div class="ai-tab" data-t="salud" hidden><div class="ai-cols" id="aiSalud"></div></div>
-      <div class="ai-tab" data-t="errores" hidden><div class="ai-card"><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Error de JavaScript</th><th>Página</th><th>Último</th></tr></thead><tbody id="aiErrBody"></tbody></table></div><div class="empty-state" id="aiErrVacio" hidden>Sin errores registrados. Cuando un visitante tenga un fallo aparecerá aquí.</div></div></div>
+      <div class="ai-tab" data-t="errores" hidden><div class="ai-card" style="margin-bottom:14px"><h3>Errores de las apps<small>lo que falla en los móviles (Universidades y las demás), últimos 30 días</small></h3><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Qué falló</th><th>App y versión</th><th>Último</th></tr></thead><tbody id="aiAppErrBody"></tbody></table></div><div class="empty-state" id="aiAppErrVacio" hidden>Sin errores de las apps en 30 días.</div></div><div class="ai-card"><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Error de JavaScript</th><th>Página</th><th>Último</th></tr></thead><tbody id="aiErrBody"></tbody></table></div><div class="empty-state" id="aiErrVacio" hidden>Sin errores registrados. Cuando un visitante tenga un fallo aparecerá aquí.</div></div></div>
       <div class="ai-tab" data-t="reparaciones" hidden>
         <div class="ai-card ai-pedir"><h3>Pedir una reparación<small>la IA lo revisa en menos de 10 minutos</small></h3>
           <textarea id="aiRepTexto" rows="3" placeholder="Describe qué falla. Por ejemplo: el test de ansiedad no muestra el resultado en el móvil"></textarea>
@@ -2077,7 +2078,21 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     h += card('Redes sociales', '24 h', Object.entries((I.marketing||{}).por_red||{}).map(([k,v]) => `<div class="ai-row">${pill(v.fallos && !v.ok ? 'mal' : v.fallos ? 'medio' : 'ok')}<span class="n">${escapeHtml(k)}</span><span class="v">${v.ok} publicadas${v.fallos?' · '+v.fallos+' fallos':''}</span></div>`).join('') || '<p class="ai-meta">Sin publicaciones en 24 h.</p>');
     document.getElementById('aiSalud').innerHTML = h;
   }
+  // Errores que envían las apps (tabla app_errores de Supabase; solo los admins pueden leerla). 02/12/2026
+  async function renderAppErrores(){
+    const cuerpo = document.getElementById('aiAppErrBody'); if(!cuerpo) return;
+    const desde = new Date(Date.now() - 30*864e5).toISOString();
+    const { data, error } = await sb.from('app_errores').select('creado,app,version,plataforma,tipo,mensaje').gte('creado', desde).order('creado', { ascending:false }).limit(1000);
+    if(error){ cuerpo.innerHTML = `<tr><td colspan="4">No se pudieron leer: ${escapeHtml(error.message)}</td></tr>`; return; }
+    const g = {}; (data||[]).forEach(e => { const k = e.app + '|' + e.tipo + '|' + e.mensaje; (g[k] = g[k] || { n:0, e }).n++; });
+    const ks = Object.keys(g).sort((a,b) => g[b].n - g[a].n).slice(0,60);
+    cuerpo.innerHTML = ks.map(k => { const x = g[k], e = x.e; return `<tr><td class="mono">${x.n}</td><td><b>${escapeHtml(e.tipo)}</b><div style="font-size:.78rem;color:var(--silver-dim);word-break:break-word">${escapeHtml(e.mensaje||'')}</div></td><td style="font-size:.8rem">${escapeHtml(e.app)} ${escapeHtml(e.version||'')}<div style="font-size:.72rem;color:var(--silver-dim)">${escapeHtml(e.plataforma||'')}</div></td><td class="mono" style="font-size:.74rem;white-space:nowrap">${escapeHtml(String(e.creado).slice(0,16).replace('T',' '))}</td></tr>`; }).join('');
+    document.getElementById('aiAppErrVacio').hidden = ks.length > 0;
+    const pest = document.getElementById('aiTabErr'); if(pest && ks.length) pest.dataset.apps = String((data||[]).length);
+  }
+  document.getElementById('aiTabs')?.addEventListener('click', (ev) => { const b = ev.target.closest('[data-t]'); if(b && b.dataset.t === 'errores') renderAppErrores(); });
   function renderAIErrores(){
+    renderAppErrores();
     const g = {}; (AI_DATA.errores||[]).forEach(e => { const k = e[4] + ' · ' + e[5]; (g[k] = g[k] || { n:0, e }).n++; });
     const ks = Object.keys(g).sort((a,b) => g[b].n - g[a].n).slice(0,40);
     document.getElementById('aiErrBody').innerHTML = ks.map(k => { const e = g[k].e; return `<tr><td class="mono">${g[k].n}</td><td>${escapeHtml(e[4])}<div style="font-size:.72rem;color:var(--silver-dim)">${escapeHtml(e[5])}:${escapeHtml(e[6])}</div></td><td style="font-size:.8rem;word-break:break-all">${escapeHtml((e[1]||'')+(e[2]||''))}</td><td class="mono" style="font-size:.74rem;white-space:nowrap">${escapeHtml(e[0])}</td></tr>`; }).join('');
@@ -3272,6 +3287,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
   if(location.hash === '#colegios'){ var n = 0, iv = setInterval(function(){ var el = document.querySelector('.nav-item[data-page="colegios"]'); if((el && el.offsetParent && window.__aurzaneSb) || ++n > 60){ clearInterval(iv); if(el) el.click(); } }, 250); }
 })();
 </script>
+
 
 
 
