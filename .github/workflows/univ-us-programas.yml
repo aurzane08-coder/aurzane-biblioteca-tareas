@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u univ/us_programas.py 2>&1 | tee univ/data/us_programas.log
+      - run: set -o pipefail; python3 -u univ/us_programas.py 2>&1 | tee univ/data/us_programas.log
       - name: Guardar
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
