@@ -3486,7 +3486,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
   var barras = function(filas, color, fmt){ filas = (filas || []).filter(function(f){ return f && f[1] != null; }); if(!filas.length) return '<p class="in-vacio">Sin datos todavía.</p>';
     var mx = Math.max.apply(null, filas.map(function(f){ return +f[1] || 0; })) || 1;
     return filas.map(function(f){ return '<div class="in-bar"><span title="' + E(f[0]) + '">' + E(f[0]) + '</span><span class="t"><i style="width:' + Math.max(2, (+f[1] || 0) / mx * 100) + '%;background:' + (f[2] || color) + '"></i></span><b>' + (fmt ? fmt(f) : N(f[1])) + '</b></div>'; }).join(''); };
-  var INF = null, PAN = null, APPS_PEND = { borrar: 0, errores: 0 };
+  var INF = null, PAN = null;
   async function token(){ var sb = window.__aurzaneSb; return sb ? (await sb.auth.getSession()).data.session?.access_token : ''; }
   async function datos(){
     /* 19/11/2026: las tres consultas van a la vez (antes, una detrás de otra: unos 5 s) y lo último que se vio se pinta al momento */
@@ -3494,12 +3494,8 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     var f1 = fetch('/ai/api.php', { cache:'no-store', headers:{ Authorization:'Bearer ' + tk } }).then(function(r){ return r.json(); }).then(function(j){ INF = (j && j.informe) || INF; }).catch(function(){});
     var f2 = window.__aurzaneSb.from('reportes').select('id', { count:'exact', head:true }).eq('estado', 'nuevo').then(function(q){ if(q.count != null){ var rb = $('repBadge'); if(rb){ rb.textContent = q.count || ''; rb.style.display = q.count ? 'inline-block' : 'none'; } } }).catch(function(){});
     var f3 = fetch('https://aurzane.com/panel/datos.php', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ token: tk }) }).then(function(r){ return r.json(); }).then(function(r){ if(!r.error) PAN = r; }).catch(function(){});
-    var f4 = Promise.all([
-      window.__aurzaneSb.from('app_solicitudes_borrado').select('id', { count:'exact', head:true }).is('atendido', null),
-      window.__aurzaneSb.from('app_errores').select('id', { count:'exact', head:true }).gte('creado', new Date(Date.now() - 864e5).toISOString())
-    ]).then(function(r){ APPS_PEND = { borrar: r[0].count || 0, errores: r[1].count || 0 }; }).catch(function(){});
-    f1.then(pintar); f3.then(pintar); f4.then(pintar);
-    await Promise.all([f1, f2, f3, f4]);
+    f1.then(pintar); f3.then(pintar);
+    await Promise.all([f1, f2, f3]);
     try { localStorage.setItem('azInicioCache', JSON.stringify({ t: Date.now(), INF: INF, PAN: PAN })); } catch(e) {}
     pintar();
   }
@@ -3513,8 +3509,6 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     var t = [[badge('repBadge'), 'Reportes nuevos de visitantes', 'Problemas que te avisan desde la web', 'reportes'], [badge('aiBadge') || I.cola || 0, 'Propuestas de la IA por revisar', 'Libros, estudios y frases para aprobar', 'ai'],
              [badge('ptBadge'), 'Patrocinios por aprobar', 'Universidades que piden su mes gratis', 'patrocinios'], [prob, 'Avisos de la web', 'Lo que la IA no pudo arreglar sola', 'ai'], [er.total_24h || 0, 'Errores de visitantes en 24 h', (er.corregidos || []).length ? er.corregidos.length + ' ya corregidos' : 'JavaScript en las páginas', 'ai']];
     if(pend) t.splice(3, 0, [pend, 'Pagos de OVP por confirmar', '', 'resumen']);
-    if(APPS_PEND.borrar) t.unshift([APPS_PEND.borrar, 'Cuentas por borrar', 'Peticiones de las apps: plazo de 30 días', 'ai']);
-    if(APPS_PEND.errores) t.push([APPS_PEND.errores, 'Errores de las apps en 24 h', 'Lo que falla en los móviles', 'ai']);
     var hay = t.filter(function(x){ return x[0]; }).length;
     $('inTareas').innerHTML = t.map(function(x){ return tarea(x[0], x[1], x[2], x[3]); }).join('');
     $('inVeredicto').textContent = hay ? (hay === 1 ? 'Una cosa necesita tu atención' : hay + ' cosas necesitan tu atención') : 'Todo en orden';
