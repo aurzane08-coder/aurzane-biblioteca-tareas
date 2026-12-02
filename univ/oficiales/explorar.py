@@ -158,6 +158,28 @@ if len(sys.argv) > 1 and sys.argv[1] == 'detalle3':
     detalle3(); sys.exit(0)
 if len(sys.argv) > 1 and sys.argv[1] == 'detalle2':
     detalle2(); sys.exit(0)
+
+def europa():
+    """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
+    ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
+    for ds in ('fr-esr-parcoursup', 'fr-esr-mon_master', 'fr-esr-principaux-etablissements-enseignement-superieur'):
+        ver('Francia ' + ds + ' (metadatos)', f'{ods}/{ds}', 1500)
+        ver('Francia ' + ds + ' (2 filas)', f'{ods}/{ds}/records?limit=2', 5000)
+    t, _ = get(f'{ods}?limit=40&where=' + urllib.parse.quote('search("master") OR search("formations")'))
+    try:
+        print('\nDatasets Francia:', [(x['dataset_id'], x.get('metas', {}).get('default', {}).get('records_count')) for x in json.loads(t)['results']])
+    except Exception as e: print('Francia catálogo', e, t[:300])
+    # Reino Unido: Discover Uni (OGL v3), descarga completa de HESA
+    enlaces('UK Discover Uni dataset', 'https://www.hesa.ac.uk/support/tools-and-downloads/unistats', r'\.(zip|csv)|download')
+    enlaces('UK Discover Uni dataset 2', 'https://www.hesa.ac.uk/collection/c25061/unistats_dataset', r'\.(zip|csv)|download')
+    # Alemania: Hochschulkompass (HRK)
+    enlaces('Alemania Hochschulkompass', 'https://www.hochschulkompass.de/hochschulen/downloads.html', r'\.(xlsx?|csv|zip)|download')
+    ver('Alemania Hochschulkompass datos', 'https://www.hochschulkompass.de/hochschulen/downloads.html', 3000)
+    ckan('https://www.govdata.de/ckan', 'studiengänge hochschulen')
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'europa':
+    europa(); sys.exit(0)
 if len(sys.argv) > 1 and sys.argv[1] == 'detalle':
     detalle(); sys.exit(0)
 
