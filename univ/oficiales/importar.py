@@ -13,7 +13,8 @@ Cada país se guarda en univ/data/oficial_<iso>.json con el mismo formato; univ/
             validez nacional (SIPES, sipes.siu.edu.ar), por institución: título, carrera, modalidad y nivel (24/11/2026).
   México    ANUIES, Anuario Estadístico de la Población Escolar en Educación Superior (anuario.anuies.mx), con datos de la SEP
             (formato 911): cada programa en cada escuela o campus, con municipio, estado, sostenimiento, nivel y modalidad (24/11/2026).
-Uso: python3 univ/oficiales/importar.py [co cl pe br]"""
+  Ecuador   CES, registro de oferta académica vigente de grado y posgrado (base depurada en Zenodo, doi 10.5281/zenodo.19013027, CC BY 4.0), 02/12/2026.
+Uso: python3 univ/oficiales/importar.py [co cl pe br ar mx ec]"""
 import io, os, re, sys, json, time, datetime, collections, unicodedata, urllib.request, urllib.parse
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -537,6 +538,65 @@ def mexico():
                    'nota': f'Programas con estudiantes inscritos en el ciclo {ciclo}, por escuela o campus.', 'instituciones': list(inst.values())})
 
 
+# ------------------------------------------------------------------------------------------------ Ecuador
+# Registro de oferta vigente del CES (grado y posgrado), depurado y publicado en Zenodo con licencia CC BY 4.0 (02/12/2026).
+# Sustituye a la petición al CES, que no da acceso. Si sale una versión nueva del registro, Zenodo la sirve en el mismo registro.
+ZENODO_EC = 'https://zenodo.org/api/records/19013027'
+NIVEL_EC = {'TERCER NIVEL DE GRADO': 'Grado', 'GRADO': 'Grado', 'TECNOLÓGICO SUPERIOR': 'Técnico y tecnológico superior',
+            'TECNOLÓGICO SUPERIOR UNIVERSITARIO': 'Técnico y tecnológico superior', 'TÉCNICO SUPERIOR': 'Técnico y tecnológico superior', 'ESPECIALIZACIÓN': 'Especialización',
+            'ESPECIALIZACIÓN EN EL CAMPO DE LA SALUD': 'Especialidad médica u odontológica', 'DOCTORADO': 'Doctorado'}
+MOD_EC = {'PRESENCIAL': 'Presencial', 'EN LÍNEA': 'En línea', 'HÍBRIDA': 'Híbrida', 'SEMIPRESENCIAL': 'Semipresencial'}
+
+
+def ecuador():
+    import openpyxl
+    z = json.loads(get(ZENODO_EC))
+    f = next(x for x in z['files'] if x['key'].lower().endswith('.xlsx'))
+    wb = openpyxl.load_workbook(io.BytesIO(get(f['links']['self'], binario=True)), read_only=True)
+    ws = wb['BASE MAESTRA DEPURADA'] if 'BASE MAESTRA DEPURADA' in wb.sheetnames else wb['BASE MAESTRA']
+    filas = ws.iter_rows(values_only=True); cab = [limpio(c) for c in next(filas)]
+    inst = {}
+    for t in filas:
+        r = {cab[i]: t[i] for i in range(min(len(cab), len(t)))}
+        cod, car = limpio(r.get('CÓDIGO IES')), limpio(r.get('PROGRAMA/CARRERA'))
+        if not cod or not car: continue
+        nom_i = limpio(r.get('INSTITUCIÓN'))
+        u = inst.get(cod)
+        if not u:
+            k = nrm(nom_i)
+            tipo_ies = ('Escuela politécnica' if 'politecnica' in k and not k.startswith('universidad') else 'Universidad' if k.startswith('universidad') or ' universidad' in k
+                        else 'Conservatorio' if 'conservatorio' in k else 'Instituto superior' if 'instituto' in k else 'Institución de educación superior')
+            fin = limpio(r.get('FINANCIAMIENTO')).upper()
+            u = inst[cod] = {'cod': cod, 'nombre': acentuar(cap(nom_i)), 'tipo': 'pública' if fin.startswith('PÚBLICA') else 'privada', 'tipo_ies': tipo_ies,
+                             'ciudad': '', 'region': '', 'web': '', 'extra': {}, 'carreras': [], '_v': {}, '_m': collections.Counter()}
+            sig = limpio(r.get('SIGLAS'))
+            if sig: u['extra']['siglas'] = sig
+            acr = limpio(r.get('ACREDITACIÓN'))
+            if acr: u['extra']['acreditacion'] = cap(acr)
+        canton, prov = cap(r.get('CANTÓN')), cap(r.get('PROVINCIA'))
+        if canton: u['_m'][(canton, prov)] += 3 if 'MATRIZ' in limpio(r.get('LUGAR EJECUCIÓN')).upper() else 1
+        tp = limpio(r.get('TIPO PROGRAMA')).upper()
+        grupo = 'Maestría' if tp.startswith('MAESTR') else NIVEL_EC.get(tp) or ('Grado' if limpio(r.get('NIVEL FORMATIVO')).upper() == 'GRADO' else 'Otros')
+        nom = acentuar(cap(car)); clave = (nrm(nom), grupo)
+        x = u['_v'].get(clave)
+        if not x:
+            x = {'n': nom, 'grupo': grupo, 'area': acentuar(cap(r.get('CAMPO AMPLIO') or '')), 'mod': [], 'sedes': [], 'cred': '', 'titulo': acentuar(cap(r.get('TÍTULO OTORGA') or ''))}
+            u['_v'][clave] = x; u['carreras'].append(x)
+        mod = MOD_EC.get(limpio(r.get('MODALIDAD')).upper(), cap(r.get('MODALIDAD')))
+        if mod and mod not in x['mod']: x['mod'].append(mod)
+        if canton and canton not in x['sedes']: x['sedes'].append(canton)
+    for u in inst.values():
+        (u['ciudad'], u['region']), _ = u['_m'].most_common(1)[0] if u['_m'] else (('', ''), 0)
+        u.pop('_v'); u.pop('_m')
+    n_pos = sum(1 for u in inst.values() for c in u['carreras'] if c['grupo'] in ('Maestría', 'Especialización', 'Especialidad médica u odontológica', 'Doctorado'))
+    log(f'ec: {n_pos} posgrados')
+    guardar('ec', {'pais': 'Ecuador', 'fuente': 'Consejo de Educación Superior (CES), registro de oferta académica vigente (base depurada publicada en Zenodo, CC BY 4.0)',
+                   'fuente_url': 'https://doi.org/10.5281/zenodo.19013027', 'fecha': datetime.date.today().isoformat(),
+                   'nota': 'Carreras y programas de grado y posgrado aprobados por el CES, por institución, con modalidad y cantón donde se imparten.',
+                   'modo': 'anadir',   # en las fichas que ya existen se añade lo que falta (sobre todo posgrados) sin quitar lo que ya tenían
+                   'instituciones': list(inst.values())})
+
+
 sys.path.insert(0, os.path.join(AQUI, '..', 'gen'))
 from acentos import acentuar as _acentuar  # noqa: E402
 
@@ -544,8 +604,8 @@ from acentos import acentuar as _acentuar  # noqa: E402
 def acentuar(t): return _acentuar(t, forzar=True)   # mismo diccionario que gen.py, palabra a palabra
 
 if __name__ == '__main__':
-    paises = sys.argv[1:] or ['co', 'cl', 'pe', 'br', 'ar', 'mx']
-    for iso, f in (('co', colombia), ('cl', chile), ('pe', peru), ('br', brasil), ('ar', argentina), ('mx', mexico)):
+    paises = sys.argv[1:] or ['co', 'cl', 'pe', 'br', 'ar', 'mx', 'ec']
+    for iso, f in (('co', colombia), ('cl', chile), ('pe', peru), ('br', brasil), ('ar', argentina), ('mx', mexico), ('ec', ecuador)):
         if iso not in paises: continue
         try: f()
         except Exception as e: log(f'::warning::{iso}: no se pudo importar: {e}')

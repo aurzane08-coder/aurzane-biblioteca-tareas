@@ -319,7 +319,10 @@ for _f in sorted(os.listdir(DATOS)):
         u = _pareja(x)
         if u:
             _usadas.add(u['id']); _n_casan += 1
-            if cs: u['carreras'], u['nivel'] = cs, 'programas'
+            if cs and _o.get('modo') == 'anadir' and u['carreras'] and u.get('nivel') == 'programas':
+                _ya = {(_nrm(c['n']), c.get('grupo')) for c in u['carreras']}
+                u['carreras'] += [c for c in cs if (_nrm(c['n']), c['grupo']) not in _ya]
+            elif cs: u['carreras'], u['nivel'] = cs, 'programas'
             u['web'] = u['web'] or x.get('web', '')
             if x.get('tipo'): u['tipo_raw'] = x['tipo']   # el registro oficial manda sobre el dato antiguo (p. ej. la Católica es privada)
             if x.get('tipo_ies'): u['tipo_ies'] = x['tipo_ies']
