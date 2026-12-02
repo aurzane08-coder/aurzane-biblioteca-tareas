@@ -353,7 +353,7 @@ ORDEN_NIVEL = ['Pregrado universitario', 'Bacharelado', 'Bacharelado e licenciat
                'Máster', 'Maestría', 'Doctorado', 'Otros']
 
 # Posgrados (maestría, doctorado, especialización…) se cuentan aparte de las carreras: «318 carreras» confundía (pedido de Adrián, 23/11/2026)
-ES_POS = re.compile(r'(?i)maestr|mag[ií]ster|m[aá]ster|doctor|especiali|posgrado|postgrado|post[ií]tulo')
+ES_POS = re.compile(r'(?i)maestr|mag[ií]ster|m[aá]ster|mestrad|doctor|doutor|especiali|posgrado|postgrado|post[ií]tulo')
 
 
 # Ámbitos de conocimiento (familias de la CINE-F de la UNESCO) para ordenar la oferta de cada universidad (pedido de Adrián, 23/11/2026).

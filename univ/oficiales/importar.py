@@ -291,6 +291,35 @@ GRAU_BR = {'1': 'Bacharelado', '2': 'Licenciatura', '3': 'Tecnólogo', '4': 'Bac
 ORG_BR = {'1': 'Universidade', '2': 'Centro universitário', '3': 'Faculdade', '4': 'Instituto federal', '5': 'Centro federal de educação tecnológica'}
 
 
+GRAU_CAPES = {'MESTRADO': 'Mestrado', 'DOUTORADO': 'Doutorado', 'MESTRADO PROFISSIONAL': 'Mestrado profissional', 'DOUTORADO PROFISSIONAL': 'Doutorado profissional'}
+
+
+def capes():
+    """Cursos de pós-graduação stricto sensu en funcionamiento, del portal de datos abiertos de la CAPES (CKAN): el año más reciente."""
+    import csv
+    api = 'https://dadosabertos.capes.gov.br/api/3/action/package_search?rows=50&q=' + urllib.parse.quote('cursos pos-graduacao stricto sensu')
+    paquetes = json.loads(get(api))['result']['results']
+    recursos = []
+    for pk in paquetes:
+        if 'curso' not in (pk.get('name') or '') or 'stricto' not in (pk.get('name') or ''): continue
+        for r in pk.get('resources', []):
+            if (r.get('format') or '').upper() == 'CSV' or (r.get('url') or '').lower().endswith('.csv'):
+                anio = max([int(x) for x in re.findall(r'20\d\d', (r.get('name') or '') + ' ' + (r.get('url') or ''))] or [0])
+                recursos.append((anio, r['url']))
+    if not recursos: raise RuntimeError('sin recursos CSV de cursos stricto sensu')
+    anio, url = max(recursos)
+    log('  CAPES', anio, url)
+    filas = csv.DictReader(io.StringIO(get(url, binario=True).decode('latin-1')), delimiter=';')
+    for r in filas:
+        r = {k.strip().upper(): (v or '').strip() for k, v in r.items() if k}
+        cod = r.get('CD_ENTIDADE_EMEC') or ''
+        grau = GRAU_CAPES.get((r.get('NM_GRAU_CURSO') or r.get('NM_GRAU_PROGRAMA') or '').upper())
+        sit = (r.get('DS_SITUACAO_CURSO') or r.get('NM_SITUACAO_CURSO') or 'EM FUNCIONAMENTO').upper()
+        nom = cap(r.get('NM_CURSO') or r.get('NM_PROGRAMA_IES') or '')
+        if not cod or not grau or not nom or 'FUNCIONAMENTO' not in sit: continue
+        yield cod, nom, grau, limpio(r.get('NM_GRANDE_AREA_CONHECIMENTO') or ''), cap(r.get('NM_MUNICIPIO_PROGRAMA_IES') or '')
+
+
 def brasil():
     import zipfile, csv, subprocess, tempfile
     log('Brasil: Censo da Educação Superior (INEP)')
@@ -339,6 +368,22 @@ def brasil():
             continue
         x = {'n': nom, 'grupo': grupo, 'area': limpio(r.get('NO_CINE_AREA_GERAL') or ''), 'mod': [mod], 'sedes': [sede] if sede else [], 'cred': ''}
         u['_v'][clave] = x; u['carreras'].append(x)
+    # posgrado stricto sensu (mestrado y doutorado) de la CAPES, unido por el código e-MEC de cada institución (02/12/2026)
+    try:
+        n_p = 0
+        for cod, nom, grau, area, muni in capes():
+            u = inst.get(cod)
+            if not u: continue
+            clave = (nrm(nom), grau)
+            x = u['_v'].get(clave)
+            if x:
+                if muni and muni not in x['sedes'] and len(x['sedes']) < 30: x['sedes'].append(muni)
+                continue
+            x = {'n': nom, 'grupo': grau, 'area': area, 'mod': ['Presencial'], 'sedes': [muni] if muni else [], 'cred': ''}
+            u['_v'][clave] = x; u['carreras'].append(x); n_p += 1
+        log(f'  CAPES: {n_p} cursos de mestrado y doutorado')
+    except Exception as e:
+        log('::warning::CAPES no disponible, se sigue solo con graduação:', e)
     lista = []
     for u in inst.values():
         u.pop('_v')
