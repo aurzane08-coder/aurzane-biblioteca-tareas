@@ -794,6 +794,8 @@ main a:has(> img, > picture, > span, > small, > div, > b, > strong, > h2, > h3, 
 /* «Artículos recientes» repetido en la portada de cada mundo: si ya está la sección propia, sobra la segunda */
 body:has(:is(#recentSection,.recentSection) a) #azArt{display:none}
 .az-oc{display:none!important}
+/* Lo que una página marca como oculto se oculta siempre: en Frases la hoja de la tarjeta (display:grid) anulaba «hidden» y salían las 449 frases de golpe */
+[hidden]:not([hidden="until-found"]){display:none!important}
 .az-vermas{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px auto 4px;padding:10px 20px;min-height:44px;border-radius:999px;
   border:1px solid rgba(37,39,36,.22);background:transparent;color:inherit;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
 .az-vermas:hover{background:rgba(37,39,36,.06)}
