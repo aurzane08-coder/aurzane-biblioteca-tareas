@@ -2940,13 +2940,13 @@
   "pruebas_total": 57
  },
  {
-  "fecha": "2026-12-02T16:48",
+  "fecha": "2026-12-02T16:57",
   "estado": "ok",
   "avisos": 0,
-  "arreglos": 5,
+  "arreglos": 6,
   "errores_24h": 1,
   "redes_ok_24h": 38,
-  "cola": 1,
+  "cola": 0,
   "publicados": 328,
   "pruebas_ok": 57,
   "pruebas_total": 57

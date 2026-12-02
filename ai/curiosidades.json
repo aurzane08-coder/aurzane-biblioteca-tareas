@@ -1,41 +1,66 @@
 [
  {
-  "id": "cur-9694169260",
+  "id": "cur-5c8ab626d9",
   "tipo": "curiosidad",
   "titulo": "¿Estrés postraumático y apnea del sueño?",
-  "dato": "Un estudio revela que comparten una base genética común.",
-  "resumen": "Un estudio revela que comparten una base genética común. La investigación analizó datos genéticos para entender por qué ambos trastornos suelen aparecer juntos. Los resultados muestran que existe una arquitectura genética compartida entre el estrés postraumático y la apnea del sueño.",
+  "dato": "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base genética común.",
+  "resumen": "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base genética común. Investigadores analizaron datos genéticos y descubrieron que existen variantes genéticas compartidas entre ambos trastornos. Esto ayuda a entender por qué a menudo aparecen juntos en muchas personas.",
   "fuente": "European Journal of Psychotraumatology",
   "hashtags": [
    "psicologia",
-   "ciencia",
    "salud",
+   "ciencia",
    "aurzane"
   ],
   "fuente_id": "pmc-PMC13487852",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13487852/",
   "fecha": "2026-12-02",
   "auto": true,
-  "verificacion": "El estudio publicado en el European Journal of Psychotraumatology respalda la base genética compartida entre ambos trastornos sin exageración."
+  "verificacion": "El dato es preciso y refleja fielmente los hallazgos de estudios de correlación genética publicados en dicha revista científica."
  },
  {
-  "id": "cur-daad24b474",
+  "id": "cur-b3ea7f7bc0",
   "tipo": "curiosidad",
-  "titulo": "¿Sabías esto sobre la depresión tras un ictus?",
-  "dato": "La depresión post-ictus es un gran obstáculo para la recuperación y eleva el riesgo de discapacidad severa.",
-  "resumen": "La depresión post-ictus es un gran obstáculo para la recuperación y eleva el riesgo de discapacidad severa. Un metaanálisis muestra que este trastorno afecta gravemente a la rehabilitación. Además, reduce la autonomía en las actividades diarias y empeora la adherencia al tratamiento médico.",
-  "fuente": "International journal of methods in psychiatric research",
+  "titulo": "¿Sabías esto sobre la depresión tras un Ictus?",
+  "dato": "La depresión tras un ictus es una barrera crítica que frena la recuperación y multiplica el riesgo de discapacidad.",
+  "resumen": "La depresión tras un ictus es una barrera crítica que frena la recuperación y multiplica el riesgo de discapacidad. Un reciente metaanálisis muestra que la depresión post-ictus no solo afecta a la rehabilitación física y cognitiva, sino que también reduce la adherencia al tratamiento. Es un factor determinante muy vinculado a la dependencia diaria y a la salud global del paciente.",
+  "fuente": "International Journal of Methods in Psychiatric Research",
   "hashtags": [
    "aurzane",
    "psicologia",
    "saludmental",
-   "neuropsicologia"
+   "neurociencia"
   ],
   "fuente_id": "pmc-PMC13656202",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13656202/",
   "fecha": "2026-12-02",
   "auto": true,
-  "verificacion": "El dato está respaldado por la literatura científica sobre neuropsiquiatría y accidentes cerebrovasculares."
+  "verificacion": "El dato está respaldado por la literatura científica sobre neuropsiquiatría y no incurre en exageraciones."
+ },
+ {
+  "id": "cur-655f677335",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que dormir funciona como una terapia nocturna?",
+  "dato": "Durante la fase REM, tu cerebro procesa recuerdos difíciles reduciendo la carga emocional que sientes al recordarlos despierto.",
+  "resumen": "Durante la fase REM, tu cerebro procesa recuerdos difíciles reduciendo la carga emocional que sientes al recordarlos despierto. El neurocientífico Matthew Walker demostró que al soñar disminuye la noradrenalina, la hormona del estrés. Esto permite recalibrar las emociones y recordar lo sucedido al día siguiente sin sentir el mismo malestar.",
+  "fuente": "Matthew Walker (2009)",
+  "hashtags": [
+   "psicologia",
+   "sueño",
+   "cerebro",
+   "aurzane"
+  ],
+  "fuente_id": "tema-336-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Matthew Walker (2009)",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-02",
+  "fecha": "2026-12-02",
+  "auto": true,
+  "verificacion": "La afirmación describe con precisión científica y sin exageraciones los hallazgos de Matthew Walker sobre el sueño REM y la noradrenalina."
  },
  {
   "id": "cur-66a211cf8f",

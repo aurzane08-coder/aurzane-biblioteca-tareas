@@ -1,24 +1,13 @@
 [
  {
   "fecha": "2026-12-02",
-  "id": "pmc-PMC13715341",
-  "tipo": "estudio",
-  "titulo": "Risk and protective factors for posttraumatic stress disorder among Israeli civilians in the aftermath of 7 October: the TERUMAH (Trauma, Civic Engagement, Resi",
-  "url": "https://europepmc.org/article/PMC/PMC13715341",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-02",
   "id": "ia-a-different-reality-miranda-mackellar",
   "tipo": "libro",
   "titulo": "A Different Reality Miranda Mackellar",
   "url": "https://archive.org/details/a-different-reality-miranda-mackellar",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
+   "200 application/octet-st https://zenodo.org/records/24556040/files/Formal%20Marriage%20And%20The%20Future.pdf"
   ]
  },
  {
@@ -27,9 +16,9 @@
   "tipo": "libro",
   "titulo": "Siete espejos y un bufón - Bitácora de un bufón (Libro II)",
   "url": "https://archive.org/details/siete-espejos-y-un-bufo-n",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
+   "200 application/octet-st https://zenodo.org/records/24556040/files/Formal%20Marriage%20And%20The%20Future.pdf"
   ]
  },
  {
@@ -40,7 +29,7 @@
   "url": "https://archive.org/details/defacing-the-devil",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
+   "200 application/octet-st https://zenodo.org/records/24556040/files/Formal%20Marriage%20And%20The%20Future.pdf"
   ]
  },
  {
@@ -49,9 +38,9 @@
   "tipo": "libro",
   "titulo": "LILIANA Y SUS RECUERDOS",
   "url": "https://archive.org/details/Liliana-y-sus-recuerdos_202612",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
+   "200 application/octet-st https://zenodo.org/records/24556040/files/Formal%20Marriage%20And%20The%20Future.pdf"
   ]
  },
  {
@@ -60,9 +49,9 @@
   "tipo": "libro",
   "titulo": "EL CÓDIGO DEL MAJÒ: Crónica de una mente que eligió la paz. Testimonio psicológico, anatomía del carácter y memorias de liderazgo moral a través del Caribe - Vo",
   "url": "https://archive.org/details/el-codigo-del-majo-cronica-de-una-mente-que-eligio-la-paz.-testimonio-psicologi",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13715341.1/PMC13715341.1.pdf"
+   "200 application/octet-st https://zenodo.org/records/24556040/files/Formal%20Marriage%20And%20The%20Future.pdf"
   ]
  },
  {
@@ -3284,6 +3273,17 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-verguenza-humillacion-aislamiento-social-como-privacion/verguenza-hum"
+  ]
+ },
+ {
+  "fecha": "2026-11-22",
+  "id": "ia-aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos",
+  "tipo": "libro",
+  "titulo": "El método definitivo para tener hijos lectores: consejos y recetas milagrosas que garantizan el éxito escolar",
+  "url": "https://archive.org/details/aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-metodo-definitivo-tener-hijos-lectores-consejos/metodo-definitivo-ten"
   ]
  }
 ]
