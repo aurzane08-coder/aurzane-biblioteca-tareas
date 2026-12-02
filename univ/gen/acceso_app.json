@@ -1,0 +1,79 @@
+{
+  "_nota": "Mi plan de la app (02/12/2026). Pasos, documentos y calendario orientativo por país, con su web oficial. Los meses son orientativos y estables; las fechas exactas cambian cada año y se confirman siempre en la web oficial.",
+  "_general": {
+    "pasos": ["Elige 3 a 5 universidades y carreras que te interesen", "Revisa en la web de cada universidad los requisitos de admisión", "Prepara el examen o la prueba que pida cada una", "Reúne los documentos con tiempo", "Inscríbete o postula dentro del plazo", "Consulta los resultados y confirma tu plaza o matrícula"],
+    "documentos": ["Documento de identidad o pasaporte", "Título de bachiller o certificado de fin de estudios secundarios", "Certificado de notas de los últimos cursos", "Fotografía tipo carné", "Si estudiaste en otro país: título apostillado o legalizado y su homologación o convalidación"],
+    "calendario": [],
+    "enlaces": []
+  },
+  "es": {
+    "examen": "PAU (Prueba de Acceso a la Universidad)",
+    "pasos": ["Termina el Bachillerato (o un ciclo de Técnico Superior de FP)", "Inscríbete en la PAU en tu instituto o universidad", "Haz la PAU: fase general y, si te conviene, fase específica para subir nota", "Consulta tu nota y las ponderaciones de cada grado", "Haz la preinscripción en tu comunidad autónoma, ordenando los grados por preferencia", "Revisa las listas de admitidos y matricúlate en plazo"],
+    "documentos": ["DNI o NIE", "Título de Bachillerato o de Técnico Superior", "Tarjeta de calificaciones de la PAU", "Si estudiaste fuera de España: homologación del título al Bachillerato español y, para muchas universidades públicas, acreditación UNEDasiss"],
+    "calendario": [{"cuando": "Marzo a mayo", "que": "Inscripción en la PAU (la gestiona tu instituto o la universidad de tu zona)"}, {"cuando": "Junio", "que": "PAU, convocatoria ordinaria, y apertura de la preinscripción"}, {"cuando": "Julio", "que": "Listas de admitidos y matrícula; PAU extraordinaria en algunas comunidades"}, {"cuando": "Septiembre", "que": "Comienzo de las clases"}],
+    "enlaces": [{"t": "Acreditación UNEDasiss (estudiantes de otros sistemas educativos)", "url": "https://unedasiss.uned.es"}]
+  },
+  "ec": {
+    "examen": "Registro Nacional y proceso de acceso a la educación superior pública",
+    "pasos": ["Obtén tu título de bachiller", "Haz el Registro Nacional en la plataforma oficial en las fechas del periodo", "Rinde la evaluación de acceso si te corresponde", "Postula a las carreras que te interesen", "Acepta el cupo asignado en el plazo indicado", "Matricúlate en la universidad o instituto. Las privadas tienen su propio proceso"],
+    "documentos": ["Cédula de identidad o pasaporte", "Título de bachiller o acta de grado", "Correo electrónico y teléfono actualizados para las notificaciones"],
+    "calendario": [{"cuando": "Dos periodos al año", "que": "Registro Nacional, evaluación, postulación y aceptación de cupo para cada periodo académico. Revisa las fechas exactas en la web oficial"}],
+    "enlaces": [{"t": "Registro Único de Educación Superior", "url": "https://www.registrounicoedusup.gob.ec"}]
+  },
+  "pe": {
+    "examen": "Examen de admisión de cada universidad",
+    "pasos": ["Comprueba que la universidad tenga licenciamiento de la SUNEDU", "Revisa las modalidades de ingreso: examen ordinario, centro preuniversitario, primeros puestos y otras", "Inscríbete en el proceso de admisión de la universidad y paga el derecho de inscripción", "Rinde el examen de admisión", "Consulta los resultados y completa tu matrícula"],
+    "documentos": ["DNI o carné de extranjería", "Certificado de estudios de secundaria", "Fotografía", "Comprobante de pago del derecho de inscripción"],
+    "calendario": [{"cuando": "Varias veces al año", "que": "Cada universidad tiene sus propios procesos de admisión (muchas en dos semestres). Revisa el calendario en su web"}],
+    "enlaces": [{"t": "SUNEDU: licenciamiento de universidades", "url": "https://www.gob.pe/sunedu"}]
+  },
+  "mx": {
+    "examen": "Examen de admisión de cada universidad (muchas usan el EXANI-II del Ceneval)",
+    "pasos": ["Revisa la convocatoria de la universidad: fechas, carreras y examen que usa", "Regístrate como aspirante y paga el examen", "Prepárate con la guía oficial del examen", "Presenta el examen de admisión", "Consulta los resultados y completa la inscripción"],
+    "documentos": ["CURP", "Acta de nacimiento", "Certificado de bachillerato o constancia de estudios", "Fotografías", "Comprobante de pago del examen"],
+    "calendario": [{"cuando": "Febrero a junio", "que": "Convocatorias y exámenes de la mayoría de universidades públicas para el ciclo de agosto"}, {"cuando": "Agosto", "que": "Inicio del ciclo escolar en muchas universidades"}],
+    "enlaces": [{"t": "Ceneval: EXANI-II", "url": "https://ceneval.edu.mx"}]
+  },
+  "co": {
+    "examen": "Saber 11 del Icfes y requisitos de cada universidad",
+    "pasos": ["Inscríbete en la prueba Saber 11 (calendario A o B, según tu colegio)", "Presenta la prueba y consulta tus resultados", "Comprueba en el SNIES que el programa tenga registro calificado", "Inscríbete en la universidad con tu resultado del Saber 11", "Presenta el examen o la entrevista si la universidad los pide", "Consulta la admisión y matricúlate"],
+    "documentos": ["Documento de identidad", "Resultado de la prueba Saber 11", "Diploma o acta de grado de bachiller", "Fotografía"],
+    "calendario": [{"cuando": "Marzo", "que": "Saber 11, calendario B"}, {"cuando": "Julio u agosto", "que": "Saber 11, calendario A"}, {"cuando": "Según la universidad", "que": "Inscripciones para el primer y el segundo semestre"}],
+    "enlaces": [{"t": "Icfes: prueba Saber 11", "url": "https://www.icfes.gov.co"}]
+  },
+  "ar": {
+    "examen": "Ingreso directo o curso de ingreso de cada universidad",
+    "pasos": ["Elige la universidad y la carrera", "Preinscríbete en la web de la universidad", "Completa el curso de ingreso o ciclo inicial si la universidad lo pide", "Presenta la documentación y confirma tu inscripción"],
+    "documentos": ["DNI", "Título secundario o constancia de título en trámite", "Partida de nacimiento", "Fotografía"],
+    "calendario": [{"cuando": "Octubre a febrero", "que": "Preinscripciones y cursos de ingreso para el inicio de clases"}, {"cuando": "Marzo", "que": "Comienzo del año académico"}],
+    "enlaces": []
+  },
+  "cl": {
+    "examen": "PAES (Prueba de Acceso a la Educación Superior)",
+    "pasos": ["Inscríbete para rendir la PAES", "Rinde la PAES (regular a fin de año o de invierno a mitad de año)", "Consulta tus resultados", "Postula a las universidades del Sistema de Acceso en el plazo de postulación", "Revisa los resultados de selección y matricúlate", "Revisa si puedes acceder a gratuidad, becas o créditos"],
+    "documentos": ["Cédula de identidad", "Licencia de enseñanza media", "Notas de enseñanza media (NEM)"],
+    "calendario": [{"cuando": "Junio o julio", "que": "PAES de invierno"}, {"cuando": "Noviembre o diciembre", "que": "PAES regular"}, {"cuando": "Enero", "que": "Resultados y postulación centralizada a las universidades"}, {"cuando": "Marzo", "que": "Inicio de clases"}],
+    "enlaces": [{"t": "Sistema de Acceso a la Educación Superior", "url": "https://acceso.mineduc.cl"}, {"t": "DEMRE", "url": "https://demre.cl"}]
+  },
+  "br": {
+    "examen": "Enem y vestibulares propios de cada universidad",
+    "pasos": ["Inscríbete en el Enem", "Haz el Enem", "Con tu nota, postula en el Sisu (universidades públicas), el Prouni (becas en privadas) o el Fies (financiación)", "O presenta el vestibular propio de la universidad", "Consulta los resultados y haz la matrícula"],
+    "documentos": ["Documento de identidad y CPF", "Certificado de conclusión de la enseñanza media", "Histórico escolar", "Cuenta gov.br para inscribirte en Sisu, Prouni y Fies"],
+    "calendario": [{"cuando": "Mayo o junio", "que": "Inscripción en el Enem"}, {"cuando": "Noviembre", "que": "Pruebas del Enem"}, {"cuando": "Enero y febrero", "que": "Inscripciones en Sisu, Prouni y Fies"}],
+    "enlaces": [{"t": "Acesso Único: Sisu, Prouni y Fies", "url": "https://acessounico.mec.gov.br"}]
+  },
+  "us": {
+    "examen": "Solicitud a cada universidad (SAT o ACT según la universidad)",
+    "pasos": ["Elige universidades y revisa si piden SAT o ACT", "Prepara tus documentos: notas, ensayo y cartas de recomendación", "Envía la solicitud, muchas veces por la Common App", "Pide ayuda financiera (FAFSA para residentes; becas de cada universidad para internacionales)", "Recibe las respuestas y confirma tu plaza antes del plazo", "Si eres internacional, tramita el formulario I-20 y el visado de estudiante"],
+    "documentos": ["Pasaporte", "Notas del colegio (transcripts), traducidas si no están en inglés", "Resultado del SAT o ACT si se pide", "Examen de inglés (TOEFL, IELTS o Duolingo) si no es tu idioma", "Ensayo personal", "Cartas de recomendación"],
+    "calendario": [{"cuando": "1 de noviembre", "que": "Plazo habitual de Early Decision y Early Action"}, {"cuando": "Enero", "que": "Plazo habitual de Regular Decision"}, {"cuando": "Marzo y abril", "que": "Respuestas de admisión"}, {"cuando": "1 de mayo", "que": "Fecha habitual para confirmar la plaza"}],
+    "enlaces": [{"t": "Common App", "url": "https://www.commonapp.org"}, {"t": "Ayuda federal (FAFSA)", "url": "https://studentaid.gov"}]
+  },
+  "gb": {
+    "examen": "Solicitud por UCAS",
+    "pasos": ["Elige hasta 5 carreras", "Escribe tu declaración personal", "Pide una referencia a tu profesor", "Envía la solicitud por UCAS", "Responde a las ofertas y cumple sus condiciones"],
+    "documentos": ["Pasaporte", "Notas y título de secundaria", "Examen de inglés si no es tu idioma", "Declaración personal", "Referencia académica"],
+    "calendario": [{"cuando": "Mediados de octubre", "que": "Plazo para Oxford, Cambridge y la mayoría de Medicina"}, {"cuando": "Finales de enero", "que": "Plazo general de UCAS"}],
+    "enlaces": [{"t": "UCAS", "url": "https://www.ucas.com"}]
+  }
+}

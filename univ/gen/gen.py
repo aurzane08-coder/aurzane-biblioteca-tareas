@@ -816,6 +816,11 @@ def apps_catalogo():
             n = 1
         mods[k] = {'n': n, 'url': url} if url and n else {'n': 0}
     escribir('datos/app/modulos.json', json.dumps(mods, ensure_ascii=False, separators=(',', ':')))
+    # Mi plan de la app: pasos, documentos y calendario orientativo por país (univ/gen/acceso_app.json), 02/12/2026
+    try:
+        escribir('datos/app/acceso.json', json.dumps(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'acceso_app.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')))
+    except Exception as ex:
+        print('::warning::acceso_app.json:', ex)
 
 
 # ---------------------------------------------------------------- tarjeta estática (SEO, antes del JS)
