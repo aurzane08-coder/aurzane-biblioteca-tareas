@@ -20,8 +20,10 @@
    "preguntas": 20,
    "horas": 1.5,
    "certificado": true,
-   "estado": "ok",
-   "problemas": []
+   "estado": "revisar",
+   "problemas": [
+    "el certificado da error: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+   ]
   },
   {
    "slug": "introduccion-psicologia",
