@@ -1142,10 +1142,13 @@ main a:has(> img, > picture, > span, > small, > div, > b, > strong, > h2, > h3, 
 /* «Artículos recientes» repetido en la portada de cada mundo: si ya está la sección propia, sobra la segunda */
 body:has(:is(#recentSection,.recentSection) a) #azArt{display:none}
 .az-oc{display:none!important}
+/* Lo que una página marca como oculto se oculta siempre: en Frases la hoja de la tarjeta (display:grid) anulaba «hidden» y salían las 449 frases de golpe */
+[hidden]:not([hidden="until-found"]){display:none!important}
 .az-vermas{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px auto 4px;padding:10px 20px;min-height:44px;border-radius:999px;
   border:1px solid rgba(37,39,36,.22);background:transparent;color:inherit;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
 .az-vermas:hover{background:rgba(37,39,36,.06)}
 .az-vermas:focus-visible{outline:2px solid #183D32;outline-offset:3px}
+.az-vermas.az-filtrar{margin:12px 0;width:100%}
 html[data-tema="oscuro"] .az-vermas{border-color:rgba(236,234,226,.28)}
 html[data-tema="oscuro"] .az-vermas:hover{background:rgba(236,234,226,.08)}
 .az-pleg:not(.az-pleg-abierto){max-height:var(--az-alto,560px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 140px),transparent);mask-image:linear-gradient(#000 calc(100% - 140px),transparent)}
@@ -1165,5 +1168,16 @@ html[data-tema="oscuro"] .az-vermas:hover{background:rgba(236,234,226,.08)}
   html.az-ds .az-herr a.az-cf b,a.scard.az-cf b{margin:0 0 2px!important;font-size:1.02rem!important;line-height:1.25}
   html.az-ds .az-herr a.az-cf>span:not(.az-cf-img):not(.e),a.scard.az-cf>span:not(.az-cf-img):not(.e){font-size:.86rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   html.az-ds .az-herr a.az-cf>i,a.scard.az-cf>i{justify-self:start;margin-top:6px!important}
+  /* «Sigue explorando» al final de tests y calculadoras: igual de compacto */
+  .az-explorar a.c{display:grid!important;grid-template-columns:96px 1fr;align-items:center;min-height:96px}
+  .az-explorar a.c>.i{height:100%!important;min-height:96px;aspect-ratio:auto!important}
+  .az-explorar a.c>.t{padding:10px 14px!important}
+  .az-explorar a.c>.t em{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  /* cursos de la portada: foto a la izquierda */
+  .k-grid .k-card a{grid-template-columns:104px 1fr!important;grid-template-rows:auto!important;align-items:start;gap:0 14px}
+  .k-grid .k-card a>img{width:104px!important;height:100%!important;min-height:120px;aspect-ratio:auto!important;object-fit:cover;grid-row:1/span 2}
+  .k-grid .k-card .k-txt{padding:12px 12px 12px 0!important}
+  .k-grid .k-card .k-txt>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.86rem}
+  .k-grid .k-card .k-datos{display:none!important}
 }
 /* ==== fin AURZANE v4 ==== */
