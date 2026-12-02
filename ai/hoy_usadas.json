@@ -23,7 +23,8 @@
   "fw-d61ef67e58",
   "fw-6294f086eb",
   "fw-596da3c219",
-  "fw-f0559979fc"
+  "fw-f0559979fc",
+  "fw-206c09583c"
  ],
  "dias": {
   "2026-11-08": {
@@ -714,6 +715,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/215753.mp3",
     "credito": "«House in My Head», Josh Woodward (Jamendo), CC BY"
+   }
+  },
+  "2026-12-02": {
+   "fecha": "2026-12-02",
+   "frase": {
+    "texto": "Poquito a poco hila la vieja el copo.",
+    "autor": "Refrán",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-206c09583c",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Por qué duele tanto pensar en el 'y si...?'?",
+    "texto": "Tras un trauma, imaginar qué podría haber pasado alimenta el estrés postraumático. Un estudio longitudinal ha analizado cómo pensar de forma contrafactual, imaginando escenarios alternativos tras una agresión sexual, se relaciona con las reacciones de estrés a lo largo del tiempo. Ver cómo la mente repasa estos posibles caminos ayuda a entender mejor los procesos psicológicos tras un trauma.",
+    "fuente": "European Journal of Psychotraumatology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13508525/"
+   },
+   "ejercicio": {
+    "titulo": "Escaneo corporal (body scan) guiado de 7 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/escaneo-corporal/"
+   },
+   "test": {
+    "titulo": "Test de autoestima de Rosenberg gratis y online",
+    "url": "https://mind.aurzane.com/test-de-autoestima/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2246739.mp3",
+    "credito": "«MKHLSDRV — A Light Breeze», MKHLSDRV (Jamendo), CC BY-SA"
    }
   }
  }
