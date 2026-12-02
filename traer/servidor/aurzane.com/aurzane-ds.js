@@ -605,17 +605,18 @@
   }
 
   /* --- listas largas: las primeras n y «Ver más» --- */
-  function verMas(lista, n, paso) {
+  function verMas(lista, n, paso, sel) {   // sel: solo cuentan los hijos que lo cumplen (p. ej. 'article.rt')
     if (!lista || lista.hasAttribute('data-az-orden') || lista.closest('nav,header,footer,form,dialog,[data-az-sin-orden]')) return;
-    var items = visibles(lista);
+    var items = visibles(lista).filter(function (x) { return !sel || x.matches(sel); });
     if (items.length <= n + 3) return;
     lista.setAttribute('data-az-orden', '1');
     var ocultos = items.slice(n);
     ocultos.forEach(function (x) { x.classList.add('az-oc'); });
     var b = boton(''), obs;
     function rotulo() { b.textContent = (paso ? T.mas : T.todas) + ' ' + T.quedan(ocultos.length); }
-    function soltar() {
+    function soltar(externo) {
       if (obs) obs.disconnect();
+      if (externo) lista.removeAttribute('data-az-orden');   // la página lo cambió al cargar: la segunda pasada puede volver a ordenarla
       ocultos.forEach(function (x) { x.classList.remove('az-oc'); }); ocultos = [];
       if (b.parentNode) b.parentNode.removeChild(b);
     }
@@ -625,13 +626,13 @@
       var salen = paso ? ocultos.splice(0, paso) : ocultos.splice(0);
       salen.forEach(function (x) { x.classList.remove('az-oc'); });
       var f = salen[0] && salen[0].querySelector('a,button'); if (f) try { f.focus({ preventScroll: true }); } catch (e) {}
-      if (!ocultos.length) soltar(); else rotulo();
+      if (!ocultos.length) soltar(false); else rotulo();
     });
-    lista.parentNode.insertBefore(b, lista.nextSibling);
+    var tras = sel ? items[items.length - 1] : lista; tras.parentNode.insertBefore(b, tras.nextSibling);
     // la página filtra o repinta la lista: se suelta todo para que nunca falten resultados
     try {
       obs = new MutationObserver(function (ms) {
-        for (var i = 0; i < ms.length; i++) if (ms[i].type === 'childList' || ms[i].attributeName !== 'class') { soltar(); return; }
+        for (var i = 0; i < ms.length; i++) if (ms[i].type === 'childList' || ms[i].attributeName !== 'class') { soltar(true); return; }
       });
       obs.observe(lista, { childList: true, attributes: true, subtree: false, attributeFilter: ['style', 'hidden'] });
       items.forEach(function (x) { obs.observe(x, { attributes: true, attributeFilter: ['style', 'hidden'] }); });
@@ -670,14 +671,16 @@
     q('section.az-guia, section.guia-ia').forEach(function (s) { plegarTexto(s, 560); });
     // novedades: hoy y ayer abiertos; el resto, plegado bajo su fecha. Dentro de cada día, las 8 primeras
     if (HOST === 'aurzane.com' && /^\/novedades\/?$/.test(RUTA)) {
+      q('.nv-g').forEach(function (g) { verMas(g, 8, 0); });   // antes de plegar: dentro de un día plegado no se ve nada que contar
       q('section.nv-dia').forEach(function (s, i) { if (i >= 2) plegarSeccion(s, s.querySelector('h2')); });
-      q('.nv-g').forEach(function (g) { verMas(g, 8, 0); });
     }
     if (HOST === 'aurzane.com' && /^\/mapa\/?$/.test(RUTA)) q('main ul, ul').forEach(function (u) { verMas(u, 12, 0); });
     if (HOST === 'aurzane.com' && /^\/frases\/?$/.test(RUTA)) q('.lista').forEach(function (l) { verMas(l, 24, 24); });
     if (HOST === 'aurzane.com' && /^\/biblioteca\/recientes\/?$/.test(RUTA)) {
-      var r = d.querySelector('article.rt'); if (r) verMas(r.parentElement, 20, 20);
+      var r = d.querySelector('article.rt'); if (r) verMas(r.parentElement, 20, 20, 'article.rt');
     }
+    // portada de cada mundo: artículos recientes, 3 en el móvil y 6 en el ordenador, y «Ver todas»
+    q('#recentSection .editorial-grid').forEach(function (g) { verMas(g, w.innerWidth < 700 ? 3 : 6, 0); });
     // cualquier otra lista sencilla de muchos enlaces (más de 24) dentro del contenido
     q('main ul, main ol').forEach(function (u) {
       var k = visibles(u);
@@ -685,7 +688,7 @@
     });
   }
   w.AurzaneOrden = { ordenar: ordenar, verMas: verMas, plegarTexto: plegarTexto };
-  function iniciar() { ordenar(); setTimeout(ordenar, 2500); }   // segunda pasada: listas que otros scripts pintan después
+  function iniciar() { ordenar(); setTimeout(ordenar, 2500); setTimeout(ordenar, 6000); }   // segunda pasada: listas que otros scripts pintan después
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })(window, document);
 /* ==== fin AURZANE orden ==== */

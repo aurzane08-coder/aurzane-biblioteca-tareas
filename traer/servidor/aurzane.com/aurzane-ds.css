@@ -1155,4 +1155,15 @@ html[data-tema="oscuro"] .az-vermas:hover{background:rgba(236,234,226,.08)}
 .az-cerrada .az-cab-pleg::after{transform:rotate(-45deg)}
 .az-cerrada > :not(h2,h3){display:none!important}
 @media (prefers-reduced-motion:reduce){.az-cab-pleg::after{transition:none}}
+/* Tarjetas de tests y calculadoras en el móvil: foto pequeña a la izquierda y texto al lado (antes cada una ocupaba media pantalla) */
+@media (max-width:640px){
+  html.az-ds .az-herr .az-herr-g{gap:10px}
+  html.az-ds .az-herr a.az-cf,a.scard.az-cf{display:grid!important;grid-template-columns:96px 1fr;column-gap:14px;align-content:center;padding:12px 14px 12px 0!important;min-height:104px!important;overflow:hidden}
+  html.az-ds .az-herr a.az-cf .az-cf-img,a.scard.az-cf .az-cf-img{grid-column:1;grid-row:1/span 4;height:auto!important;min-height:104px;margin:-12px 0!important;border-radius:0!important}
+  html.az-ds .az-herr a.az-cf>:not(.az-cf-img),a.scard.az-cf>:not(.az-cf-img){grid-column:2}
+  html.az-ds .az-herr a.az-cf>.e,a.scard.az-cf>.e,html.az-ds .az-herr a.az-cf>br,a.scard.az-cf>br{display:none!important}
+  html.az-ds .az-herr a.az-cf b,a.scard.az-cf b{margin:0 0 2px!important;font-size:1.02rem!important;line-height:1.25}
+  html.az-ds .az-herr a.az-cf>span:not(.az-cf-img):not(.e),a.scard.az-cf>span:not(.az-cf-img):not(.e){font-size:.86rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  html.az-ds .az-herr a.az-cf>i,a.scard.az-cf>i{justify-self:start;margin-top:6px!important}
+}
 /* ==== fin AURZANE v4 ==== */
