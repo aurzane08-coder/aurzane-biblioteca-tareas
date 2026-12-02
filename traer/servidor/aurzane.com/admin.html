@@ -38,8 +38,6 @@
 
 
 
-
-
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -793,7 +791,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
       </div>
       <div class="ai-tab" data-t="publicado" hidden><div class="ai-grid" id="aiPublicado"></div></div>
       <div class="ai-tab" data-t="salud" hidden><div class="ai-cols" id="aiSalud"></div></div>
-      <div class="ai-tab" data-t="errores" hidden><div class="ai-card" style="margin-bottom:14px"><h3>Errores de las apps<small>lo que falla en los móviles (Universidades y las demás), últimos 30 días</small></h3><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Qué falló</th><th>App y versión</th><th>Último</th></tr></thead><tbody id="aiAppErrBody"></tbody></table></div><div class="empty-state" id="aiAppErrVacio" hidden>Sin errores de las apps en 30 días.</div></div><div class="ai-card"><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Error de JavaScript</th><th>Página</th><th>Último</th></tr></thead><tbody id="aiErrBody"></tbody></table></div><div class="empty-state" id="aiErrVacio" hidden>Sin errores registrados. Cuando un visitante tenga un fallo aparecerá aquí.</div></div></div>
+      <div class="ai-tab" data-t="errores" hidden><div class="ai-card" style="margin-bottom:14px"><h3>Cuentas por borrar<small>peticiones de las apps; plazo legal de 30 días desde la petición</small></h3><div class="table-scroll"><table><thead><tr><th>Correo</th><th>App</th><th>Pedido</th><th>Quedan</th><th></th></tr></thead><tbody id="aiBorrBody"></tbody></table></div><div class="empty-state" id="aiBorrVacio" hidden>No hay cuentas pendientes de borrar.</div><p class="ai-meta">Para borrar: abre <a href="https://supabase.com/dashboard/project/chtfpqwrrarfdjcivlad/auth/users" target="_blank" rel="noopener" style="color:var(--gold-light)">Usuarios de Supabase</a>, busca el correo, elimina el usuario y pulsa «Hecho» aquí. Si la cuenta tiene datos de OVP, revísalos antes.</p></div><div class="ai-card" style="margin-bottom:14px"><h3>Errores de las apps<small>lo que falla en los móviles (Universidades y las demás), últimos 30 días</small></h3><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Qué falló</th><th>App y versión</th><th>Último</th></tr></thead><tbody id="aiAppErrBody"></tbody></table></div><div class="empty-state" id="aiAppErrVacio" hidden>Sin errores de las apps en 30 días.</div></div><div class="ai-card"><div class="table-scroll"><table><thead><tr><th>Veces</th><th>Error de JavaScript</th><th>Página</th><th>Último</th></tr></thead><tbody id="aiErrBody"></tbody></table></div><div class="empty-state" id="aiErrVacio" hidden>Sin errores registrados. Cuando un visitante tenga un fallo aparecerá aquí.</div></div></div>
       <div class="ai-tab" data-t="reparaciones" hidden>
         <div class="ai-card ai-pedir"><h3>Pedir una reparación<small>la IA lo revisa en menos de 10 minutos</small></h3>
           <textarea id="aiRepTexto" rows="3" placeholder="Describe qué falla. Por ejemplo: el test de ansiedad no muestra el resultado en el móvil"></textarea>
@@ -2080,7 +2078,19 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     document.getElementById('aiSalud').innerHTML = h;
   }
   // Errores que envían las apps (tabla app_errores de Supabase; solo los admins pueden leerla). 02/12/2026
+  // Peticiones de borrado de cuenta desde las apps (02/12/2026): pendientes, días que quedan y botón «Hecho»
+  async function renderBorrados(){
+    const cuerpo = document.getElementById('aiBorrBody'); if(!cuerpo) return 0;
+    const { data, error } = await sb.from('app_solicitudes_borrado').select('id,correo,app,creado').is('atendido', null).order('creado');
+    if(error){ cuerpo.innerHTML = `<tr><td colspan="5">No se pudieron leer: ${escapeHtml(error.message)}</td></tr>`; return 0; }
+    cuerpo.innerHTML = (data||[]).map(x => { const q = 30 - Math.floor((Date.now() - new Date(x.creado).getTime()) / 864e5); return `<tr><td>${escapeHtml(x.correo||'')}</td><td>${escapeHtml(x.app||'')}</td><td class="mono" style="font-size:.74rem">${escapeHtml(String(x.creado).slice(0,10))}</td><td class="mono" style="color:${q <= 7 ? 'var(--danger,#e06666)' : 'inherit'}">${q} días</td><td><button class="ai-btn" data-borr="${x.id}">Hecho</button></td></tr>`; }).join('');
+    document.getElementById('aiBorrVacio').hidden = (data||[]).length > 0;
+    cuerpo.querySelectorAll('[data-borr]').forEach(b => b.onclick = async () => { b.disabled = true; const r = await sb.from('app_solicitudes_borrado').update({ atendido: new Date().toISOString() }).eq('id', +b.dataset.borr); if(r.error){ b.disabled = false; alert(r.error.message); } else renderBorrados(); });
+    return (data||[]).length;
+  }
+  window.__aurzaneBorrados = renderBorrados;
   async function renderAppErrores(){
+    renderBorrados();
     const cuerpo = document.getElementById('aiAppErrBody'); if(!cuerpo) return;
     const desde = new Date(Date.now() - 30*864e5).toISOString();
     const { data, error } = await sb.from('app_errores').select('creado,app,version,plataforma,tipo,mensaje').gte('creado', desde).order('creado', { ascending:false }).limit(1000);
@@ -3307,8 +3317,6 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
 
 
 
-
-
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -3476,7 +3484,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
   var barras = function(filas, color, fmt){ filas = (filas || []).filter(function(f){ return f && f[1] != null; }); if(!filas.length) return '<p class="in-vacio">Sin datos todavía.</p>';
     var mx = Math.max.apply(null, filas.map(function(f){ return +f[1] || 0; })) || 1;
     return filas.map(function(f){ return '<div class="in-bar"><span title="' + E(f[0]) + '">' + E(f[0]) + '</span><span class="t"><i style="width:' + Math.max(2, (+f[1] || 0) / mx * 100) + '%;background:' + (f[2] || color) + '"></i></span><b>' + (fmt ? fmt(f) : N(f[1])) + '</b></div>'; }).join(''); };
-  var INF = null, PAN = null;
+  var INF = null, PAN = null, APPS_PEND = { borrar: 0, errores: 0 };
   async function token(){ var sb = window.__aurzaneSb; return sb ? (await sb.auth.getSession()).data.session?.access_token : ''; }
   async function datos(){
     /* 19/11/2026: las tres consultas van a la vez (antes, una detrás de otra: unos 5 s) y lo último que se vio se pinta al momento */
@@ -3484,8 +3492,12 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     var f1 = fetch('/ai/api.php', { cache:'no-store', headers:{ Authorization:'Bearer ' + tk } }).then(function(r){ return r.json(); }).then(function(j){ INF = (j && j.informe) || INF; }).catch(function(){});
     var f2 = window.__aurzaneSb.from('reportes').select('id', { count:'exact', head:true }).eq('estado', 'nuevo').then(function(q){ if(q.count != null){ var rb = $('repBadge'); if(rb){ rb.textContent = q.count || ''; rb.style.display = q.count ? 'inline-block' : 'none'; } } }).catch(function(){});
     var f3 = fetch('https://aurzane.com/panel/datos.php', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ token: tk }) }).then(function(r){ return r.json(); }).then(function(r){ if(!r.error) PAN = r; }).catch(function(){});
-    f1.then(pintar); f3.then(pintar);
-    await Promise.all([f1, f2, f3]);
+    var f4 = Promise.all([
+      window.__aurzaneSb.from('app_solicitudes_borrado').select('id', { count:'exact', head:true }).is('atendido', null),
+      window.__aurzaneSb.from('app_errores').select('id', { count:'exact', head:true }).gte('creado', new Date(Date.now() - 864e5).toISOString())
+    ]).then(function(r){ APPS_PEND = { borrar: r[0].count || 0, errores: r[1].count || 0 }; }).catch(function(){});
+    f1.then(pintar); f3.then(pintar); f4.then(pintar);
+    await Promise.all([f1, f2, f3, f4]);
     try { localStorage.setItem('azInicioCache', JSON.stringify({ t: Date.now(), INF: INF, PAN: PAN })); } catch(e) {}
     pintar();
   }
@@ -3499,6 +3511,8 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     var t = [[badge('repBadge'), 'Reportes nuevos de visitantes', 'Problemas que te avisan desde la web', 'reportes'], [badge('aiBadge') || I.cola || 0, 'Propuestas de la IA por revisar', 'Libros, estudios y frases para aprobar', 'ai'],
              [badge('ptBadge'), 'Patrocinios por aprobar', 'Universidades que piden su mes gratis', 'patrocinios'], [prob, 'Avisos de la web', 'Lo que la IA no pudo arreglar sola', 'ai'], [er.total_24h || 0, 'Errores de visitantes en 24 h', (er.corregidos || []).length ? er.corregidos.length + ' ya corregidos' : 'JavaScript en las páginas', 'ai']];
     if(pend) t.splice(3, 0, [pend, 'Pagos de OVP por confirmar', '', 'resumen']);
+    if(APPS_PEND.borrar) t.unshift([APPS_PEND.borrar, 'Cuentas por borrar', 'Peticiones de las apps: plazo de 30 días', 'ai']);
+    if(APPS_PEND.errores) t.push([APPS_PEND.errores, 'Errores de las apps en 24 h', 'Lo que falla en los móviles', 'ai']);
     var hay = t.filter(function(x){ return x[0]; }).length;
     $('inTareas').innerHTML = t.map(function(x){ return tarea(x[0], x[1], x[2], x[3]); }).join('');
     $('inVeredicto').textContent = hay ? (hay === 1 ? 'Una cosa necesita tu atención' : hay + ' cosas necesitan tu atención') : 'Todo en orden';
