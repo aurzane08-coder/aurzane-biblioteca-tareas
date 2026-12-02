@@ -398,6 +398,20 @@ def oferta(u, corto=False):
     return f'{c(ng, pal)} y {c(np_, "posgrado")}'
 
 
+# --- EE. UU.: programas por nivel del College Scorecard (técnico, grado, máster y doctorado), 02/12/2026.
+# Sustituyen a la lista antigua (solo grados) en cada ficha unida a su UNITID oficial.
+_USP = (cargar_json('us_programas.json.gz') or {}).get('programas', {})
+if _USP:
+    _sc_ids = {k: str(v.get('unitid')) for k, v in ((cargar_json('scorecard.json') or {}).get('universidades', {})).items() if v.get('unitid')}
+    _n_us = 0
+    for u in UNIS:
+        if u['pais'] != 'Estados Unidos': continue
+        progs = _USP.get(_sc_ids.get(u['id'], ''))
+        if not progs: continue
+        u['carreras'] = [{'n': n, 'area': '', 'grupo': g, 'campo': '', 'mod': [], 'sedes': [], 'cred': '', 'prof': ''} for n, g in progs]
+        u['nivel'] = 'programas'; _n_us += 1
+    print('EE. UU. con programas del Scorecard:', _n_us)
+
 # --- slugs únicos por país
 por_pais = collections.defaultdict(list)
 for u in UNIS:

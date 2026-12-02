@@ -1,0 +1,24 @@
+name: Universidades EE. UU. programas por nivel (Scorecard)
+on:
+  push:
+    branches: [main]
+    paths: ['univ/us_programas.py']
+  schedule:
+    - cron: '41 4 3 * *'   # una vez al mes
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: univ-us-programas
+jobs:
+  programas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/us_programas.py 2>&1 | tee univ/data/us_programas.log
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add -A univ/data/us_programas*
+          git commit -m "univ: programas EE. UU. por nivel (Scorecard)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
