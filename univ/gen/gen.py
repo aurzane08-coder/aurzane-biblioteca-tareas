@@ -857,7 +857,23 @@ def apps_catalogo():
     escribir('datos/app/modulos.json', json.dumps(mods, ensure_ascii=False, separators=(',', ':')))
     # Mi plan de la app: pasos, documentos y calendario orientativo por país (univ/gen/acceso_app.json), 02/12/2026
     try:
-        escribir('datos/app/acceso.json', json.dumps(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'acceso_app.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')))
+        _acc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'acceso_app.json'), encoding='utf-8'))
+        # cada enlace oficial se comprueba al publicar: el que no responde no llega a la app (ni un enlace roto en Mi plan)
+        import urllib.request as _ur
+        def _vivo(u):
+            for m in ('HEAD', 'GET'):
+                try:
+                    with _ur.urlopen(_ur.Request(u, method=m, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AURZANE'}), timeout=20) as r:
+                        if r.status < 400: return True
+                except Exception: pass
+            return False
+        for _k, _v in _acc.items():
+            if isinstance(_v, dict) and _v.get('enlaces'):
+                _ok = [x for x in _v['enlaces'] if _vivo(x['url'])]
+                for x in _v['enlaces']:
+                    if x not in _ok: print('::warning::Mi plan', _k, 'enlace que no responde (se deja fuera):', x['url'])
+                _v['enlaces'] = _ok
+        escribir('datos/app/acceso.json', json.dumps(_acc, ensure_ascii=False, separators=(',', ':')))
     except Exception as ex:
         print('::warning::acceso_app.json:', ex)
 
