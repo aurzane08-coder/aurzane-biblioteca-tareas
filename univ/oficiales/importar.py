@@ -13,6 +13,7 @@ Cada país se guarda en univ/data/oficial_<iso>.json con el mismo formato; univ/
             validez nacional (SIPES, sipes.siu.edu.ar), por institución: título, carrera, modalidad y nivel (24/11/2026).
   México    ANUIES, Anuario Estadístico de la Población Escolar en Educación Superior (anuario.anuies.mx), con datos de la SEP
             (formato 911): cada programa en cada escuela o campus, con municipio, estado, sostenimiento, nivel y modalidad (24/11/2026).
+  Francia   Ministerio de Enseñanza Superior (Licence Ouverte 2.0): Parcoursup (grados) y Mon Master (másteres) de los 245 centros principales, 02/12/2026.
   Ecuador   CES, registro de oferta académica vigente de grado y posgrado (base depurada en Zenodo, doi 10.5281/zenodo.19013027, CC BY 4.0), 02/12/2026.
 Uso: python3 univ/oficiales/importar.py [co cl pe br ar mx ec]"""
 import io, os, re, sys, json, time, datetime, collections, unicodedata, urllib.request, urllib.parse
@@ -597,6 +598,79 @@ def ecuador():
                    'instituciones': list(inst.values())})
 
 
+# ------------------------------------------------------------------------------------------------ Francia
+# Ministerio de Enseñanza Superior (data.enseignementsup-recherche.gouv.fr, Licence Ouverte 2.0), 02/12/2026:
+# principales centros (245, con web oficial), grados de Parcoursup (licence, BUT, PASS…) y másteres de Mon Master.
+ODS_FR = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
+FILI_FR = {'Licence': 'Licence', 'Licence_Las': 'Licence', 'PASS': 'Licence', 'BUT': 'Bachelor universitario de tecnología (BUT)',
+           'Ecole d\'Ingénieur': 'Ingeniería', 'Ecole de Commerce': 'Escuela de negocios', 'DE secteur sanitaire': 'Diploma de Estado (salud)',
+           'DE secteur social': 'Diploma de Estado (social)', 'BTS': 'Técnico superior (BTS)', 'CPGE': 'Clase preparatoria (CPGE)', 'DN MADE': 'Diseño (DN MADE)',
+           'Autre formation': 'Otros', 'EFTS': 'Otros', 'IFSI': 'Diploma de Estado (salud)'}
+
+
+def francia():
+    def todo(ds, select=''):
+        u = f'{ODS_FR}/{ds}/exports/json' + (f'?select={urllib.parse.quote(select)}' if select else '')
+        return json.loads(get(u))
+    etab = todo('fr-esr-principaux-etablissements-enseignement-superieur')
+    inst, por_uai, por_nom = {}, {}, []
+    for e in etab:
+        uai = limpio(e.get('uai'))
+        if not uai: continue
+        loc = (e.get('localisation') or '').split('>')
+        tipos = e.get('type_d_etablissement') or []
+        u = inst[uai] = {'cod': uai.lower(), 'nombre': limpio(e.get('uo_lib')), 'tipo': 'pública' if (e.get('secteur_d_etablissement') or '') == 'public' else 'privada',
+                         'tipo_ies': 'Universidad' if 'Université' in tipos else 'Grande école' if any('cole' in t for t in tipos) else 'Institución de educación superior',
+                         'ciudad': limpio(loc[-1]) if loc else '', 'region': limpio(loc[0]) if loc else '', 'web': limpio(e.get('url')),
+                         'extra': {'siglas': limpio(e.get('sigle'))} if e.get('sigle') else {}, 'carreras': [], '_v': set()}
+        for c in [uai] + list(e.get('anciens_codes_uai') or []): por_uai[limpio(c)] = u
+        por_nom.append((nrm(u['nombre']), u))
+    por_nom.sort(key=lambda x: -len(x[0]))
+
+    def de(uai, nombre):
+        u = por_uai.get(limpio(uai))
+        if u: return u
+        k = nrm(nombre)
+        for n, x in por_nom:
+            if len(n) > 8 and (k == n or k.startswith(n + ' ')): return x
+        return None
+
+    def poner(u, nom, grupo, area, ciudad, mod):
+        clave = (nrm(nom), grupo)
+        if clave in u['_v']: return
+        u['_v'].add(clave); u['carreras'].append({'n': nom, 'grupo': grupo, 'area': area, 'mod': mod, 'sedes': [ciudad] if ciudad else [], 'cred': ''})
+    sin = collections.Counter()
+    pc = todo('fr-esr-parcoursup')
+    ses = max((str(r.get('session') or '') for r in pc), default='')
+    for r in pc:
+        if str(r.get('session') or '') != ses: continue
+        fili = limpio(r.get('fili'))
+        if fili in ('CPGE', 'BTS'): continue   # se imparten en institutos de secundaria, no en universidades
+        u = de(r.get('cod_uai'), r.get('g_ea_lib_vx'))
+        if not u: sin[limpio(r.get('g_ea_lib_vx'))[:60]] += 1; continue
+        nom = limpio(r.get('lib_for_voe_ins')) or limpio(r.get('form_lib_voe_acc'))
+        if not nom: continue
+        poner(u, nom, FILI_FR.get(fili, fili or 'Otros'), limpio(r.get('fil_lib_voe_acc')), limpio(r.get('ville_etab')), [])
+    log(f'fr: Parcoursup {ses}; sin centro principal (muestra): {sin.most_common(8)}')
+    mm = todo('fr-esr-mon_master')
+    ses2 = max((str(r.get('session') or '') for r in mm), default='')
+    sin2 = collections.Counter()
+    for r in mm:
+        if str(r.get('session') or '') != ses2: continue
+        u = de(r.get('eta_uai'), r.get('eta_nom'))
+        if not u: sin2[limpio(r.get('eta_nom'))[:60]] += 1; continue
+        men, par = cap(r.get('mention')), limpio(r.get('parcours'))
+        nom = 'Master ' + men + (f' · {par}' if par and nrm(par) != nrm(men) else '')
+        mods = ['En línea' if 'DISTANCE' in str(m).upper() else 'Presencial' for m in (r.get('modalite_enseignement') or [])]
+        poner(u, nom, 'Máster', '', limpio(r.get('lieu_acad_lib')), sorted(set(mods)))
+    log(f'fr: Mon Master {ses2}; sin centro principal (muestra): {sin2.most_common(8)}')
+    for u in inst.values(): u.pop('_v')
+    guardar('fr', {'pais': 'Francia', 'fuente': 'Ministerio de Enseñanza Superior de Francia: Parcoursup, Mon Master y registro de centros (Licence Ouverte 2.0)',
+                   'fuente_url': 'https://data.enseignementsup-recherche.gouv.fr/', 'fecha': datetime.date.today().isoformat(),
+                   'nota': f'Grados de Parcoursup {ses} y másteres de Mon Master {ses2}, en su nombre oficial en francés.',
+                   'instituciones': [u for u in inst.values()]})
+
+
 sys.path.insert(0, os.path.join(AQUI, '..', 'gen'))
 from acentos import acentuar as _acentuar  # noqa: E402
 
@@ -604,8 +678,8 @@ from acentos import acentuar as _acentuar  # noqa: E402
 def acentuar(t): return _acentuar(t, forzar=True)   # mismo diccionario que gen.py, palabra a palabra
 
 if __name__ == '__main__':
-    paises = sys.argv[1:] or ['co', 'cl', 'pe', 'br', 'ar', 'mx', 'ec']
-    for iso, f in (('co', colombia), ('cl', chile), ('pe', peru), ('br', brasil), ('ar', argentina), ('mx', mexico), ('ec', ecuador)):
+    paises = sys.argv[1:] or ['co', 'cl', 'pe', 'br', 'ar', 'mx', 'ec', 'fr']
+    for iso, f in (('co', colombia), ('cl', chile), ('pe', peru), ('br', brasil), ('ar', argentina), ('mx', mexico), ('ec', ecuador), ('fr', francia)):
         if iso not in paises: continue
         try: f()
         except Exception as e: log(f'::warning::{iso}: no se pudo importar: {e}')
