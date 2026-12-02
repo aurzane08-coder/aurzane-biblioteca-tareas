@@ -1,0 +1,16 @@
+{
+  "_ayuda": "Secciones de las apps marcadas «Pronto». Cuando una tenga contenido, pon su página en url (y, si hay una lista JSON de contenidos, en fuente): el próximo catálogo quita «Pronto» solo. Sin url, sigue «Pronto».",
+  "mind": {"url": "", "fuente": ""},
+  "salario": {"url": "", "fuente": ""},
+  "demanda": {"url": "", "fuente": ""},
+  "paises": {"url": "", "fuente": ""},
+  "emergentes": {"url": "", "fuente": ""},
+  "ia": {"url": "", "fuente": ""},
+  "crecimiento": {"url": "", "fuente": ""},
+  "necesitas": {"url": "", "fuente": ""},
+  "cursos": {"url": "", "fuente": ""},
+  "idiomas": {"url": "", "fuente": ""},
+  "digitales": {"url": "", "fuente": ""},
+  "certificaciones": {"url": "", "fuente": ""},
+  "acceso": {"url": "", "fuente": ""}
+}

@@ -746,6 +746,27 @@ def apps_catalogo():
     top.sort(key=lambda x: x['ranking'])
     escribir('datos/app/destacadas.json', json.dumps({'mundo': top[:30]}, ensure_ascii=False, separators=(',', ':')))
     print('Catálogo para apps:', len(paises), 'países')
+    # Secciones «Pronto» de las apps (02/12/2026): una sección se activa sola cuando tiene página (url) y, si tiene
+    # lista de contenidos (fuente), con su número real. Así «Pronto» desaparece en cuanto hay información.
+    mods = {}
+    try:
+        conf = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modulos.json'), encoding='utf-8'))
+    except Exception:
+        conf = {}
+    for k, v in conf.items():
+        if k.startswith('_') or not isinstance(v, dict): continue
+        url, n = (v.get('url') or '').strip(), 0
+        if url and (v.get('fuente') or '').strip():
+            try:
+                import urllib.request
+                d = json.load(urllib.request.urlopen(urllib.request.Request(v['fuente'], headers={'User-Agent': 'Mozilla/5.0 AURZANE'}), timeout=20))
+                n = len(d) if isinstance(d, list) else len(d.get('items') or d.get('lista') or [])
+            except Exception as ex:
+                print('Módulo', k, 'sin lista:', ex); n = 0
+        elif url:
+            n = 1
+        mods[k] = {'n': n, 'url': url} if url and n else {'n': 0}
+    escribir('datos/app/modulos.json', json.dumps(mods, ensure_ascii=False, separators=(',', ':')))
 
 
 # ---------------------------------------------------------------- tarjeta estática (SEO, antes del JS)
