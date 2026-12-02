@@ -103,10 +103,11 @@ section.bloque{padding:52px 0 0}
 .espana{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px;box-shadow:var(--sombra)}
 .espana h3{font-family:var(--serif);font-size:1.7rem;margin:6px 0 8px;line-height:1.15}
 .espana p{color:var(--text-dim);margin:0 0 14px}
-.espana ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.espana li a{display:block;background:var(--surface-2);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--text);font-size:.92rem;font-weight:600}
-.espana li a:hover{background:var(--surface-3)}
-.espana li small{display:block;color:var(--text-dim);font-weight:500;font-size:.78rem}
+.espana ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:0}
+.espana li+li{border-top:1px solid var(--border)}
+.espana li a{display:block;padding:11px 2px;text-decoration:none!important;color:var(--text);font-size:.95rem;font-weight:700}
+.espana li a:hover{color:var(--accent-text)}
+.espana li small{display:block;color:var(--text-dim);font-weight:500;font-size:.8rem;margin-top:1px}
 
 /* botones */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:11px 18px;font:700 .95rem var(--sans);cursor:pointer;text-decoration:none;transition:transform .15s}
@@ -249,7 +250,6 @@ footer .wrap>span:last-child{display:flex;flex-wrap:wrap;row-gap:6px}
   .topnav.abierto{display:flex}
   .ficha-h .fila{align-items:flex-start}
   .ficha-h .mono{width:60px;height:60px;border-radius:16px;font-size:1.1rem}
-  .espana ul{grid-template-columns:1fr}
   body{font-size:16px}
   .stats li{min-width:0;flex:1 1 40%}
 }
@@ -440,3 +440,14 @@ details.grupo>summary:focus-visible{outline:2px solid var(--accent-text);outline
 .sobre-uni .datos{display:flex;flex-wrap:wrap;gap:10px 28px;margin:14px 0}
 .sobre-uni .datos dt{font-size:.8rem;color:var(--text-dim)}
 .sobre-uni .datos dd{margin:0;font-weight:700}
+
+/* guía de cada universidad en desplegables (menos ruido visual, 02/12/2026) */
+details.plegable{border-top:1px solid var(--border);padding:0}
+details.plegable:last-child{border-bottom:1px solid var(--border)}
+details.plegable>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 2px;font-weight:700;font-size:1rem}
+details.plegable>summary::-webkit-details-marker{display:none}
+details.plegable>summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s;opacity:.6;margin-top:-4px}
+details.plegable[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+details.plegable>:not(summary){margin-top:0}
+details.plegable>:last-child{margin-bottom:14px}
+@media (prefers-reduced-motion:reduce){details.plegable>summary::after{transition:none}}

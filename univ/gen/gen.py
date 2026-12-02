@@ -608,10 +608,12 @@ def bloque_auto(u, orden_g, grupos):
            (f'¿Dónde está {u["nombre"]}?', f'Su sede está en {lugar}.' + (' También ofrece estudios en línea.' if u['extra'].get('en_linea') else '')),
            (f'¿Qué se puede estudiar en {u["nombre"]}?', (f'En nuestro catálogo tiene {oferta(u)}' + (f', con más oferta en {", ".join(top)}' if top and n > 1 else '') + '. La lista completa está más arriba.') if n else 'Consulta su oferta completa en su web oficial.'),
            (f'¿Cómo se entra a la universidad en {p}?', _acceso(p)[0])]
-    faq_h = ''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq)
-    return (f'<section class="card guia-auto"><h2>Sobre {e(u["nombre"])}</h2><p>{e(intro)}</p>'
-            f'<h3>Cómo es el acceso a la universidad en {e(p)}</h3>{acc}<h3>Cómo elegir carrera</h3><p>{e(_ELEGIR)}</p>'
-            f'<h3>Preguntas frecuentes</h3>{faq_h}</section>')
+    faq_h = ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq)
+    # Desplegables: el resumen se ve siempre; acceso, cómo elegir y preguntas, al pulsar (menos ruido visual, 02/12/2026)
+    return (f'<section class="card guia-auto"><h2>Antes de elegir {e(u["nombre"])}</h2><p>{e(intro)}</p>'
+            f'<details class="plegable"><summary>Cómo es el acceso a la universidad en {e(p)}</summary>{acc}</details>'
+            f'<details class="plegable"><summary>Cómo elegir carrera</summary><p>{e(_ELEGIR)}</p></details>'
+            f'<details class="plegable"><summary>Preguntas frecuentes</summary>{faq_h}</details></section>')
 
 
 def bloque_ia(url):

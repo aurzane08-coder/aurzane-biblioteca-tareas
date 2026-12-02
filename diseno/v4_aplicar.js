@@ -8,6 +8,8 @@ const raiz = path.resolve(process.argv[2] || '.');
 const iL = process.argv.indexOf('--lista'), lista = iL > 0 ? process.argv[iL + 1] : null;
 const V4CSS = fs.readFileSync(path.join(__dirname, 'v4.css'), 'utf8');
 const TEMA = fs.readFileSync(path.join(__dirname, 'v4_tema.js'), 'utf8');
+const ORDEN = fs.readFileSync(path.join(__dirname, 'v4_orden.js'), 'utf8');
+const ORDEN_I = '/* ==== AURZANE orden (diseno/v4_orden.js) ==== */', ORDEN_F = '/* ==== fin AURZANE orden ==== */';
 const BOTON = "    // v4: todas las páginas tienen claro y oscuro; si la página no trae su propio botón, se crea uno con el tema común\n    if (!tema && window.AurzaneTema) { tema = d.createElement('button'); tema.type = 'button'; tema.id = 'btnTema';\n      tema.addEventListener('click', function () { window.AurzaneTema.alternar(); }); }\n";
 // Foto real (Unsplash, las mismas que ya usa AURZANE en tests y portada) para los artículos que no traen imagen propia,
 // elegida por el tema del artículo; si no encaja ninguno, la foto de su mundo.
@@ -62,6 +64,10 @@ function aplicar(rel, t) {   // rel = <dominio>/<ruta>
     const b = "    if (/^(test-de-|calculadora-)|^alquiler-por-municipio$/.test(slug)) { var hv = d.querySelector('section.hero') || d.querySelector('.hero');\n" +
       "      if (hv && !hv.hasAttribute('data-v4-foto')) { hv.setAttribute('data-v4-foto', '1'); hv.style.setProperty('--v4-foto', foto(TEMA[slug] || (slug === 'test-de-personalidad' ? 'espejo' : 'grafica'), 1800)); html.classList.add('az-v4-herofoto'); } }\n";
     if (o.indexOf(a) >= 0) o = o.replace(a, b + a); else console.error('AVISO: no encontré la portada de tests y calculadoras en aurzane-estilo.js');
+  }
+  if (/^aurzane\.com\/aurzane-ds\.js$/.test(rel)) {   // desplegables y «Ver más» en todos los mundos (02/12/2026); se reemplaza entero en cada pasada
+    const i = o.indexOf(ORDEN_I); if (i >= 0) { const f = o.indexOf(ORDEN_F, i); o = o.slice(0, i).replace(/\s+$/, '') + (f >= 0 ? o.slice(f + ORDEN_F.length) : ''); }
+    o = o.replace(/\s+$/, '') + '\n\n' + ORDEN_I + '\n' + ORDEN.trim() + '\n' + ORDEN_F + '\n';
   }
   return o;
 }
