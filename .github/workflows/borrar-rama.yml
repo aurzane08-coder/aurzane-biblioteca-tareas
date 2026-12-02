@@ -1,0 +1,17 @@
+name: Borrar una rama del repositorio
+# Para retirar ramas que no deben ser públicas (02/12/2026: la rama «ebooks» tenía los libros de pago; ahora van a ~/privado/ebooks del servidor).
+on:
+  workflow_dispatch:
+    inputs:
+      rama: { description: 'nombre de la rama (nunca main)', required: true }
+permissions:
+  contents: write
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          R="${{ github.event.inputs.rama }}"
+          [ "$R" = main ] && { echo "main no se borra"; exit 1; }
+          git push origin --delete "$R" && echo "Rama $R borrada"
