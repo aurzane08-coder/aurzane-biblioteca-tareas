@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-25",
+ "generado": "2026-12-02",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,356 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-el-inversor-inteligente-benjamin-graham",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-inversor-inteligente-benjamin-graham/",
+   "titulo": "El inversor inteligente",
+   "autor": "Benjamin Graham",
+   "ganchos": [
+    "Libro recomendado: El inversor inteligente",
+    "El inversor inteligente, de Benjamin Graham",
+    "¿Qué leer este mes? El inversor inteligente"
+   ],
+   "texto": "Es para quienes buscan comprender los principios fundamentales de la inversión en bolsa con una perspectiva prudente y a largo plazo.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-klara-y-el-sol-kazuo-ishiguro",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/klara-y-el-sol-kazuo-ishiguro/",
+   "titulo": "Klara y el sol",
+   "autor": "Kazuo Ishiguro",
+   "ganchos": [
+    "Libro recomendado: Klara y el sol",
+    "Klara y el sol, de Kazuo Ishiguro",
+    "¿Qué leer este mes? Klara y el sol"
+   ],
+   "texto": "Es para los lectores fascinados por la inteligencia artificial y las relaciones humanas desde una mirada tierna y reflexiva.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-la-bola-de-nieve-warren-buffett-y-el-negocio-de-la-vida-alice-schroede",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-bola-de-nieve-warren-buffett-y-el-negocio-de-la-vida-alice-schroede/",
+   "titulo": "La bola de nieve: Warren Buffett y el negocio de la vida",
+   "autor": "Alice Schroeder",
+   "ganchos": [
+    "Libro recomendado: La bola de nieve: Warren Buffett y el negocio de la vida",
+    "La bola de nieve: Warren Buffett y el negocio de la vida, de Alice Schroeder",
+    "¿Qué leer este mes? La bola de nieve: Warren Buffett y el negocio de la vida"
+   ],
+   "texto": "Es para los interesados en conocer la trayectoria personal y empresarial de uno de los inversores más famosos del mundo.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-y-julia-reto-a-los-dioses-santiago-posteguillo",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/y-julia-reto-a-los-dioses-santiago-posteguillo/",
+   "titulo": "Y Julia retó a los dioses",
+   "autor": "Santiago Posteguillo",
+   "ganchos": [
+    "Libro recomendado: Y Julia retó a los dioses",
+    "Y Julia retó a los dioses, de Santiago Posteguillo",
+    "¿Qué leer este mes? Y Julia retó a los dioses"
+   ],
+   "texto": "Es para quienes disfrutan de las grandes novelas históricas sobre mujeres inolvidables. Aporta un relato detallado sobre la Roma imperial y la lucha de la emperatriz Julia Domna.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-30"
+  },
+  {
+   "id": "lectura-las-hijas-de-la-criada-sonsoles-onega",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/las-hijas-de-la-criada-sonsoles-onega/",
+   "titulo": "Las hijas de la criada",
+   "autor": "Sonsoles Ónega",
+   "ganchos": [
+    "Libro recomendado: Las hijas de la criada",
+    "Las hijas de la criada, de Sonsoles Ónega",
+    "¿Qué leer este mes? Las hijas de la criada"
+   ],
+   "texto": "Es para los amantes de las sagas familiares marcadas por secretos y ambientaciones costeras. Aporta un recorrido por la Galicia de principios del siglo XX y la evolución de varias generaciones.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-30"
+  },
+  {
+   "id": "lectura-el-viento-conoce-mi-nombre-isabel-allende",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-viento-conoce-mi-nombre-isabel-allende/",
+   "titulo": "El viento conoce mi nombre",
+   "autor": "Isabel Allende",
+   "ganchos": [
+    "Libro recomendado: El viento conoce mi nombre",
+    "El viento conoce mi nombre, de Isabel Allende",
+    "¿Qué leer este mes? El viento conoce mi nombre"
+   ],
+   "texto": "Es para lectores con sensibilidad hacia las historias de desarraigo, infancia y esperanza. Aporta una mirada humana sobre la migración y la memoria a través de varias épocas.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-30"
+  },
+  {
+   "id": "lectura-la-libreria-del-senor-livingstone-monica-gutierrez",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-libreria-del-senor-livingstone-monica-gutierrez/",
+   "titulo": "La librería del señor Livingstone",
+   "autor": "Mónica Gutiérrez",
+   "ganchos": [
+    "Libro recomendado: La librería del señor Livingstone",
+    "La librería del señor Livingstone, de Mónica Gutiérrez",
+    "¿Qué leer este mes? La librería del señor Livingstone"
+   ],
+   "texto": "Este libro es para quienes disfrutan de las novelas acogedoras sobre nuevos comienzos y librerías con encanto. Aporta una lectura entrañable y optimista centrada en el valor de las pequeñas cosas.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-26"
+  },
+  {
+   "id": "lectura-elantris-brandon-sanderson",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/elantris-brandon-sanderson/",
+   "titulo": "Elantris",
+   "autor": "Brandon Sanderson",
+   "ganchos": [
+    "Libro recomendado: Elantris",
+    "Elantris, de Brandon Sanderson",
+    "¿Qué leer este mes? Elantris"
+   ],
+   "texto": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-26"
+  },
+  {
+   "id": "lectura-dime-quien-soy-julia-navarro",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/dime-quien-soy-julia-navarro/",
+   "titulo": "Dime quién soy",
+   "autor": "Julia Navarro",
+   "ganchos": [
+    "Libro recomendado: Dime quién soy",
+    "Dime quién soy, de Julia Navarro",
+    "¿Qué leer este mes? Dime quién soy"
+   ],
+   "texto": "Este libro es para lectores apasionados por las grandes sagas históricas y los viajes por el siglo XX. Aporta un recorrido profundo por la memoria, la política y la identidad a través de una vida fascinante.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-26"
+  },
+  {
+   "id": "lectura-el-collar-del-neandertal-juan-luis-arsuaga",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-collar-del-neandertal-juan-luis-arsuaga/",
+   "titulo": "El collar del neandertal",
+   "autor": "Juan Luis Arsuaga",
+   "ganchos": [
+    "Libro recomendado: El collar del neandertal",
+    "El collar del neandertal, de Juan Luis Arsuaga",
+    "¿Qué leer este mes? El collar del neandertal"
+   ],
+   "texto": "Este libro es ideal para los apasionados de la prehistoria que desean comprender el origen y la conducta de nuestros antepasados.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-la-ciencia-de-la-larga-vida-valentin-fuster-y-josep-corbella",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-ciencia-de-la-larga-vida-valentin-fuster-y-josep-corbella/",
+   "titulo": "La ciencia de la larga vida",
+   "autor": "Valentín Fuster y Josep Corbella",
+   "ganchos": [
+    "Libro recomendado: La ciencia de la larga vida",
+    "La ciencia de la larga vida, de Valentín Fuster y Josep Corbella",
+    "¿Qué leer este mes? La ciencia de la larga vida"
+   ],
+   "texto": "Está pensado para cualquier persona que busque cuidar su salud y llegar a la vejez con pleno bienestar. Valentín Fuster y Josep Corbella ofrecen pautas sencillas y fundamentadas para adoptar hábitos de vida muy saludables.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-la-vida-secreta-de-los-arboles-peter-wohlleben",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-vida-secreta-de-los-arboles-peter-wohlleben/",
+   "titulo": "La vida secreta de los árboles",
+   "autor": "Peter Wohlleben",
+   "ganchos": [
+    "Libro recomendado: La vida secreta de los árboles",
+    "La vida secreta de los árboles, de Peter Wohlleben",
+    "¿Qué leer este mes? La vida secreta de los árboles"
+   ],
+   "texto": "Es una lectura entrañable para quienes aman la naturaleza y sienten curiosidad por lo que ocurre en el bosque. Peter Wohlleben descubre cómo los árboles se comunican, se ayudan entre sí y conviven en un ecosistema lleno de vida.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-la-villa-de-las-telas-anne-jacobs",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-villa-de-las-telas-anne-jacobs/",
+   "titulo": "La villa de las telas",
+   "autor": "Anne Jacobs",
+   "ganchos": [
+    "Libro recomendado: La villa de las telas",
+    "La villa de las telas, de Anne Jacobs",
+    "¿Qué leer este mes? La villa de las telas"
+   ],
+   "texto": "Resulta perfecto para los amantes de las sagas familiares de época llenas de secretos, romance y transformaciones sociales.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-lejos-de-luisiana-luz-gabas",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/lejos-de-luisiana-luz-gabas/",
+   "titulo": "Lejos de Luisiana",
+   "autor": "Luz Gabás",
+   "ganchos": [
+    "Libro recomendado: Lejos de Luisiana",
+    "Lejos de Luisiana, de Luz Gabás",
+    "¿Qué leer este mes? Lejos de Luisiana"
+   ],
+   "texto": "Es una obra idónea para los lectores que disfrutan con las grandes novelas históricas de amor, lealtad y aventura. Luz Gabás ofrece un emotivo recorrido por la Norteamérica del siglo XVIII en medio de conflictos y alianzas entre…",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
    "id": "lectura-herr-pep-marti-perarnau",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -20421,6 +20771,256 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-dejame-llorar-anji-carmelo",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/dejame-llorar-anji-carmelo/",
+   "titulo": "Déjame llorar",
+   "autor": "Anji Carmelo",
+   "ganchos": [
+    "Libro recomendado: Déjame llorar",
+    "Déjame llorar, de Anji Carmelo",
+    "¿Qué leer este mes? Déjame llorar"
+   ],
+   "texto": "Es para quienes transitan por procesos de duelo y necesitan un espacio de comprensión para su dolor. Aporta una guía cercana para validar las lágrimas como una parte sanadora y necesaria de la pérdida.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-el-demonio-de-la-depresion-andrew-solomon",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-demonio-de-la-depresion-andrew-solomon/",
+   "titulo": "El demonio de la depresión",
+   "autor": "Andrew Solomon",
+   "ganchos": [
+    "Libro recomendado: El demonio de la depresión",
+    "El demonio de la depresión, de Andrew Solomon",
+    "¿Qué leer este mes? El demonio de la depresión"
+   ],
+   "texto": "Es para quienes desean entender en profundidad la experiencia de la depresión desde una perspectiva clínica y humana.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-la-trampa-de-la-felicidad-russ-harris",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-trampa-de-la-felicidad-russ-harris/",
+   "titulo": "La trampa de la felicidad",
+   "autor": "Russ Harris",
+   "ganchos": [
+    "Libro recomendado: La trampa de la felicidad",
+    "La trampa de la felicidad, de Russ Harris",
+    "¿Qué leer este mes? La trampa de la felicidad"
+   ],
+   "texto": "Es para las personas atrapadas en la lucha constante contra el malestar emocional que buscan una alternativa práctica.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "lectura-cerebro-de-pan-david-perlmutter",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cerebro-de-pan-david-perlmutter/",
+   "titulo": "Cerebro de pan",
+   "autor": "David Perlmutter",
+   "ganchos": [
+    "Libro recomendado: Cerebro de pan",
+    "Cerebro de pan, de David Perlmutter",
+    "¿Qué leer este mes? Cerebro de pan"
+   ],
+   "texto": "Es para quienes buscan cuidar su salud y bienestar a través de la nutrición. Aporta una explicación médica sobre el impacto negativo del trigo y los carbohidratos en la función cerebral.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-30"
+  },
+  {
+   "id": "lectura-el-elemento-lou-aronica",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-elemento-lou-aronica/",
+   "titulo": "El elemento",
+   "autor": "Lou Aronica",
+   "ganchos": [
+    "Libro recomendado: El elemento",
+    "El elemento, de Lou Aronica",
+    "¿Qué leer este mes? El elemento"
+   ],
+   "texto": "Este libro es ideal para quienes buscan conectar con su auténtica vocación y creatividad interior. Aporta una guía inspiradora basada en historias reales para descubrir aquello que nos apasiona y nos hace sentir plenos.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-27"
+  },
+  {
+   "id": "lectura-organizate-con-eficacia-david-allen",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/organizate-con-eficacia-david-allen/",
+   "titulo": "Organízate con eficacia",
+   "autor": "David Allen",
+   "ganchos": [
+    "Libro recomendado: Organízate con eficacia",
+    "Organízate con eficacia, de David Allen",
+    "¿Qué leer este mes? Organízate con eficacia"
+   ],
+   "texto": "Esta guía se dirige a quienes necesitan organizar su día a día y reducir el estrés acumulado por las tareas pendientes.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-reinventarse-mario-alonso-puig",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/reinventarse-mario-alonso-puig/",
+   "titulo": "Reinventarse",
+   "autor": "Mario Alonso Puig",
+   "ganchos": [
+    "Libro recomendado: Reinventarse",
+    "Reinventarse, de Mario Alonso Puig",
+    "¿Qué leer este mes? Reinventarse"
+   ],
+   "texto": "Está enfocado a personas que atraviesan momentos de cambio y desean transformar su forma de afrontar las dificultades.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-aprender-de-la-perdida-robert-a-neimeyer",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/aprender-de-la-perdida-robert-a-neimeyer/",
+   "titulo": "Aprender de la pérdida",
+   "autor": "Robert A. Neimeyer",
+   "ganchos": [
+    "Libro recomendado: Aprender de la pérdida",
+    "Aprender de la pérdida, de Robert A. Neimeyer",
+    "¿Qué leer este mes? Aprender de la pérdida"
+   ],
+   "texto": "Es un texto de gran valor para quienes afrontan la muerte de un ser querido o acompañan a otros en su proceso de duelo. Robert A.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-la-ciencia-del-buen-dormir-javier-albares",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-ciencia-del-buen-dormir-javier-albares/",
+   "titulo": "La ciencia del buen dormir",
+   "autor": "Javier Albares",
+   "ganchos": [
+    "Libro recomendado: La ciencia del buen dormir",
+    "La ciencia del buen dormir, de Javier Albares",
+    "¿Qué leer este mes? La ciencia del buen dormir"
+   ],
+   "texto": "Se dirige a quienes sufren de insomnio o simplemente anhelan mejorar la calidad de su descanso nocturno. El doctor Javier Albares aporta pautas claras sobre higiene del sueño para favorecer la recuperación física y emocional.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
+  },
+  {
+   "id": "lectura-duermete-nino-eduard-estivill",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/duermete-nino-eduard-estivill/",
+   "titulo": "Duérmete, niño",
+   "autor": "Eduard Estivill",
+   "ganchos": [
+    "Libro recomendado: Duérmete, niño",
+    "Duérmete, niño, de Eduard Estivill",
+    "¿Qué leer este mes? Duérmete, niño"
+   ],
+   "texto": "Es una guía orientada a padres y madres que buscan pautas estructuradas para enseñar a sus hijos pequeños a conciliar el sueño.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-25"
   },
   {
    "id": "lectura-dormir-nick-littlehales",
@@ -54979,6 +55579,643 @@
    "emoji": "",
    "foto_q": "misty lake morning",
    "alta": "2026-11-24"
+  },
+  {
+   "id": "frase-d87a1b5f",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-065c8094c3",
+   "titulo": "Es preferible el bien de muchos a la opulencia de pocos.",
+   "autor": "José Martí",
+   "libro": "",
+   "ganchos": [
+    "Es preferible el bien de muchos a la opulencia de pocos.",
+    "Es preferible el bien de muchos a la opulencia de pocos.",
+    "Es preferible el bien de muchos a la opulencia de pocos."
+   ],
+   "texto": "Es preferible el bien de muchos a la opulencia de pocos.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "clouds above",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "frase-353abe5a",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-26762a6eea",
+   "titulo": "La filosofía responde a la necesidad de hacernos una concepción unitaria y total del mundo y de la vida.",
+   "autor": "Miguel de Unamuno",
+   "libro": "",
+   "ganchos": [
+    "La filosofía responde a la necesidad de hacernos una concepción unitaria y total del mundo y de la vida.",
+    "La filosofía responde a la necesidad de hacernos una concepción unitaria y total del mundo y de la vida.",
+    "La filosofía responde a la necesidad de hacernos una concepción unitaria y total del mundo y de la vida."
+   ],
+   "texto": "La filosofía responde a la necesidad de hacernos una concepción unitaria y total del mundo y de la vida.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "cherry blossom",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "frase-33837cba",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-26748e7231",
+   "titulo": "El niño reconoce a la madre por la sonrisa.",
+   "autor": "Leon Tolstoi",
+   "libro": "",
+   "ganchos": [
+    "El niño reconoce a la madre por la sonrisa.",
+    "El niño reconoce a la madre por la sonrisa.",
+    "El niño reconoce a la madre por la sonrisa."
+   ],
+   "texto": "El niño reconoce a la madre por la sonrisa.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "starry night sky",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "frase-33c99dba",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-496c21b8a6",
+   "titulo": "La libre comunicación de los pensamientos y las opiniones es uno de los derechos más preciados por el hombre.",
+   "autor": "François de La Rochefoucauld",
+   "libro": "",
+   "ganchos": [
+    "La libre comunicación de los pensamientos y las opiniones es uno de los derechos más preciados por el hombre.",
+    "La libre comunicación de los pensamientos y las opiniones es uno de los derechos más preciados por el hombre.",
+    "La libre comunicación de los pensamientos y las opiniones es uno de los derechos más preciados por el hombre."
+   ],
+   "texto": "La libre comunicación de los pensamientos y las opiniones es uno de los derechos más preciados por el hombre.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "rain drops window",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-66a211cf8f",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Crees que todo el mundo nota cuando cometes un error?",
+   "ganchos": [
+    "¿Crees que todo el mundo nota cuando cometes un error?",
+    "¿Crees que todo el mundo nota cuando cometes un error? 🧠",
+    "En psicología se llama efecto foco: creemos que los demás nos prestan el doble de atención"
+   ],
+   "texto": "En psicología se llama efecto foco: creemos que los demás nos prestan el doble de atención de la que nos dan en realidad. Gilovich hizo llevar a unos alumnos una camiseta llamativa. Ellos creían que el 50% de la clase se fijaría en ella, pero no llegó ni al 23%. Tendemos a asumir que somos el centro de atención cuando la gente suele estar distraída con sus propias cosas.\n\nFuente: Gilovich, Medvec y Savitsky (2000)",
+   "hashtags": [
+    "psicologia",
+    "efectofoco",
+    "curiosidades",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "En psicología se llama efecto foco: creemos que los demás nos prestan el doble de atención de la que nos dan en realidad.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-60115951d7",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13809734/",
+   "titulo": "¿Funcionan las terapias sociales en mayores con ansiedad?",
+   "ganchos": [
+    "¿Funcionan las terapias sociales en mayores con ansiedad?",
+    "¿Funcionan las terapias sociales en mayores con ansiedad? 🧠",
+    "Las intervenciones psicosociales mejoran el bienestar mental en personas mayores con depre"
+   ],
+   "texto": "Las intervenciones psicosociales mejoran el bienestar mental en personas mayores con depresión y ansiedad. Una revisión científica analizó diversos estudios para comprobar si este tipo de apoyo ayuda realmente. Los resultados muestran que estas herramientas son eficaces para cuidar la salud psicológica en la vejez.\n\nFuente: International Journal of Mental Health Nursing",
+   "hashtags": [
+    "psicologia",
+    "saludmental",
+    "bienestar",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Las intervenciones psicosociales mejoran el bienestar mental en personas mayores con depresión y ansiedad.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-d2fc70a348",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13812725/",
+   "titulo": "¿Puede la inteligencia artificial detectar la depresión?",
+   "ganchos": [
+    "¿Puede la inteligencia artificial detectar la depresión?",
+    "¿Puede la inteligencia artificial detectar la depresión? 🧠",
+    "La inteligencia artificial ya se investiga para cribar, diagnosticar y tratar la depresión"
+   ],
+   "texto": "La inteligencia artificial ya se investiga para cribar, diagnosticar y tratar la depresión usando datos variados. Una revisión científica analizó cómo modelos avanzados evalúan la voz, el texto o la neuroimagen para ayudar en el cuidado de la salud mental. Aunque muestra potencial, la investigación sigue explorando sus límites actuales.\n\nFuente: Brain and behavior",
+   "hashtags": [
+    "psicologia",
+    "inteligenciaartificial",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La inteligencia artificial ya se investiga para cribar, diagnosticar y tratar la depresión usando datos variados.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-865df2e226",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué olvidamos casi todo lo que estudiamos?",
+   "ganchos": [
+    "¿Por qué olvidamos casi todo lo que estudiamos?",
+    "¿Por qué olvidamos casi todo lo que estudiamos? 🧠",
+    "La curva del olvido de Ebbinghaus muestra que olvidamos más del 50 por ciento de lo aprend"
+   ],
+   "texto": "La curva del olvido de Ebbinghaus muestra que olvidamos más del 50 por ciento de lo aprendido en apenas una hora. Herman Ebbinghaus demostró en 1885 que nuestra memoria decae rápidamente tras el aprendizaje inicial. La mejor forma de frenar este proceso es repasar el contenido de forma espaciada en el tiempo.\n\nFuente: Ebbinghaus, 1885",
+   "hashtags": [
+    "psicologia",
+    "memoria",
+    "aprendizaje",
+    "curiosidades",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La curva del olvido de Ebbinghaus muestra que olvidamos más del 50 por ciento de lo aprendido en apenas una hora.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-024367d24c",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13815216/",
+   "titulo": "¿Por qué tu cerebro empeora el estrés?",
+   "ganchos": [
+    "¿Por qué tu cerebro empeora el estrés?",
+    "¿Por qué tu cerebro empeora el estrés? 🧠",
+    "La tendencia a interpretar lo negativo crea un bucle en el cerebro que amplifica el estrés"
+   ],
+   "texto": "La tendencia a interpretar lo negativo crea un bucle en el cerebro que amplifica el estrés en la depresión y ansiedad. Este estudio demuestra que ver las cosas de forma negativa no es solo un síntoma, sino un mecanismo neurocognitivo que realimenta el estrés. Al interpretar peor la realidad, el cerebro procesa más amenaza y cronifica el malestar.\n\nFuente: Journal of mood and anxiety disorders",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "ansiedad",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La tendencia a interpretar lo negativo crea un bucle en el cerebro que amplifica el estrés en la depresión y ansiedad.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-f3df9825b6",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13812938/",
+   "titulo": "¿El ejercicio ayuda contra la depresión?",
+   "ganchos": [
+    "¿El ejercicio ayuda contra la depresión?",
+    "¿El ejercicio ayuda contra la depresión? 🧠",
+    "Una gran revisión científica confirma que el ejercicio reduce los síntomas de depresión y "
+   ],
+   "texto": "Una gran revisión científica confirma que el ejercicio reduce los síntomas de depresión y ansiedad. Este estudio analizó numerosos ensayos clínicos para comprobar cómo el ejercicio actúa como una herramienta eficaz. Los datos muestran beneficios claros en la salud mental a través de distintas modalidades de actividad física.\n\nFuente: Depression and anxiety",
+   "hashtags": [
+    "psicologia",
+    "ejercicio",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una gran revisión científica confirma que el ejercicio reduce los síntomas de depresión y ansiedad.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-ad9fc0989a",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Qué situación produce el pico de estrés más alto en laboratorio?",
+   "ganchos": [
+    "¿Qué situación produce el pico de estrés más alto en laboratorio?",
+    "¿Qué situación produce el pico de estrés más alto en laboratorio? 🧠",
+    "La combinación de evaluación social y falta de control dispara el cortisol más que casi cu"
+   ],
+   "texto": "La combinación de evaluación social y falta de control dispara el cortisol más que casi cualquier otra tarea estresante. En el Test de Estrés Social de Trier, los investigadores descubrieron que hablar ante jueces que no muestran ninguna emoción provoca una respuesta de amenaza extrema. El cerebro humano tolera peor la incertidumbre social que el cansancio físico.\n\nFuente: Kirschbaum, Pirke y Hellhammer, 1993",
+   "hashtags": [
+    "estres",
+    "psicologia",
+    "aurzane",
+    "ciencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La combinación de evaluación social y falta de control dispara el cortisol más que casi cualquier otra tarea estresante.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-0cc6fd5acb",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13508525/",
+   "titulo": "¿Por qué duele tanto pensar en el 'y si...?'?",
+   "ganchos": [
+    "¿Por qué duele tanto pensar en el 'y si...?'?",
+    "¿Por qué duele tanto pensar en el 'y si...?'? 🧠",
+    "Tras un trauma, imaginar qué podría haber pasado alimenta el estrés postraumático."
+   ],
+   "texto": "Tras un trauma, imaginar qué podría haber pasado alimenta el estrés postraumático. Un estudio longitudinal ha analizado cómo pensar de forma contrafactual, imaginando escenarios alternativos tras una agresión sexual, se relaciona con las reacciones de estrés a lo largo del tiempo. Ver cómo la mente repasa estos posibles caminos ayuda a entender mejor los procesos psicológicos tras un trauma.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "divulgacion",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tras un trauma, imaginar qué podría haber pasado alimenta el estrés postraumático.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-235d8a5bf8",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13587543/",
+   "titulo": "¿Combinar boxeo y escritura para sanar un trauma?",
+   "ganchos": [
+    "¿Combinar boxeo y escritura para sanar un trauma?",
+    "¿Combinar boxeo y escritura para sanar un trauma? 🧠",
+    "Un programa piloto une escritura expresiva y boxeo sin contacto para ayudar a supervivient"
+   ],
+   "texto": "Un programa piloto une escritura expresiva y boxeo sin contacto para ayudar a supervivientes de abusos infantiles. Se llama Left Write Hook y busca el empoderamiento personal. Tras ocho semanas, las personas participantes mostraron una mejoría significativa en su salud mental y bienestar.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "psicologia",
+    "aurzane",
+    "trauma",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un programa piloto une escritura expresiva y boxeo sin contacto para ayudar a supervivientes de abusos infantiles.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-0e83311d97",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Te perderías a un gorila delante de tus ojos?",
+   "ganchos": [
+    "¿Te perderías a un gorila delante de tus ojos?",
+    "¿Te perderías a un gorila delante de tus ojos? 🧠",
+    "Cuando te concentras intensamente, tu cerebro es capaz de ignorar objetos evidentes justo "
+   ],
+   "texto": "Cuando te concentras intensamente, tu cerebro es capaz de ignorar objetos evidentes justo delante de ti. En un experimento clásico, los participantes debían contar pases de baloncesto. La mitad no notó a una persona disfrazada de gorila caminando entre los jugadores. Este fenómeno se conoce como ceguera por inatención.\n\nFuente: Simons y Chabris (1999)",
+   "hashtags": [
+    "psicologia",
+    "atencion",
+    "aurzane",
+    "curiosidades",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Cuando te concentras intensamente, tu cerebro es capaz de ignorar objetos evidentes justo delante de ti.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-200cb947c4",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803823/",
+   "titulo": "¿Estimular el cerebro con imanes contra la depresión gestacional?",
+   "ganchos": [
+    "¿Estimular el cerebro con imanes contra la depresión gestacional?",
+    "¿Estimular el cerebro con imanes contra la depresión gestacional? 🧠",
+    "Una revisión científica analizó 98 embarazos tratados con estimulación magnética transcran"
+   ],
+   "texto": "Una revisión científica analizó 98 embarazos tratados con estimulación magnética transcraneal para la depresión. Este método no invasivo utiliza campos magnéticos para modular la actividad cerebral. Es una opción para tratar la depresión durante el embarazo sin recurrir a la medicación y evitar la exposición fetal.\n\nFuente: Journal of Clinical Medicine",
+   "hashtags": [
+    "psicologia",
+    "saludmental",
+    "embarazo",
+    "divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una revisión científica analizó 98 embarazos tratados con estimulación magnética transcraneal para la depresión.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-d66ded1345",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13802085/",
+   "titulo": "¿Influye el deporte en la depresión?",
+   "ganchos": [
+    "¿Influye el deporte en la depresión?",
+    "¿Influye el deporte en la depresión? 🧠",
+    "El ejercicio y los micronutrientes modulan el estrés oxidativo y la inflamación cerebral."
+   ],
+   "texto": "El ejercicio y los micronutrientes modulan el estrés oxidativo y la inflamación cerebral. Una revisión científica analiza cómo la actividad física y minerales como el zinc o el magnesio actúan sobre vías moleculares relacionadas con la depresión. Aunque los mecanismos exactos siguen estudiándose en modelos experimentales, abren nuevas vías en la investigación neurobiológica.\n\nFuente: International Journal of Molecular Sciences",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El ejercicio y los micronutrientes modulan el estrés oxidativo y la inflamación cerebral.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-d2a35612f7",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué te enfadas más cuando no has dormido?",
+   "ganchos": [
+    "¿Por qué te enfadas más cuando no has dormido?",
+    "¿Por qué te enfadas más cuando no has dormido? 🧠",
+    "Pasar una noche sin dormir aumenta la reactividad de la amígdala cerebral un 60 % ante est"
+   ],
+   "texto": "Pasar una noche sin dormir aumenta la reactividad de la amígdala cerebral un 60 % ante estímulos negativos. Sin el descanso adecuado, la corteza prefrontal pierde control sobre la amígdala. Como consecuencia, el cerebro pierde su freno regulador y reacciona de forma mucho más intensa y visceral ante el estrés.\n\nFuente: Yoo et al., 2007",
+   "hashtags": [
+    "psicologia",
+    "cerebro",
+    "sueño",
+    "neurociencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Pasar una noche sin dormir aumenta la reactividad de la amígdala cerebral un 60 % ante estímulos negativos.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-c26a647ab0",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13770370/",
+   "titulo": "¿El embarazo afecta a toda la familia?",
+   "ganchos": [
+    "¿El embarazo afecta a toda la familia?",
+    "¿El embarazo afecta a toda la familia? 🧠",
+    "Una revisión científica analiza cómo se apoya la resiliencia en familias durante la gestac"
+   ],
+   "texto": "Una revisión científica analiza cómo se apoya la resiliencia en familias durante la gestación. El embarazo impacta en todo el sistema familiar. Por eso, algunas intervenciones psicológicas se centran tanto en las capacidades de la madre como en los procesos familiares conjuntos.\n\nFuente: International Journal of Women's Health",
+   "hashtags": [
+    "psicologia",
+    "embarazo",
+    "familia",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una revisión científica analiza cómo se apoya la resiliencia en familias durante la gestación.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-c570b0a604",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13793872/",
+   "titulo": "¿Funciona la realidad virtual contra la ansiedad?",
+   "ganchos": [
+    "¿Funciona la realidad virtual contra la ansiedad?",
+    "¿Funciona la realidad virtual contra la ansiedad? 🧠",
+    "La terapia de exposición con realidad virtual ayuda a tratar trastornos de ansiedad y trau"
+   ],
+   "texto": "La terapia de exposición con realidad virtual ayuda a tratar trastornos de ansiedad y trauma. Este estudio analiza cómo la tecnología permite recrear situaciones temidas en un entorno controlado. Así, el cerebro puede procesar el miedo de forma gradual sin riesgos reales.\n\nFuente: Frontiers in Digital Health",
+   "hashtags": [
+    "psicologia",
+    "ansiedad",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La terapia de exposición con realidad virtual ayuda a tratar trastornos de ansiedad y trauma.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-d19709071f",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Crees que todo el mundo se fija en tus fallos?",
+   "ganchos": [
+    "¿Crees que todo el mundo se fija en tus fallos?",
+    "¿Crees que todo el mundo se fija en tus fallos? 🧠",
+    "Se llama efecto foco: sobreestimamos cuánto nos miran. En un estudio, solo el 23% notó una"
+   ],
+   "texto": "Se llama efecto foco: sobreestimamos cuánto nos miran. En un estudio, solo el 23% notó una camiseta vergonzosa frente al 50% estimado. Ocurre porque somos el centro de nuestra propia experiencia y asumimos que los demás nos prestan esa misma atención. En realidad, la gente está demasiado ocupada pensando en sí misma como para notar tus pequeños despistes.\n\nFuente: Gilovich, Medvec y Savitsky (2000)",
+   "hashtags": [
+    "psicologia",
+    "efectofoco",
+    "sesgoscognitivos",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Se llama efecto foco: sobreestimamos cuánto nos miran. En un estudio, solo el 23% notó una camiseta vergonzosa frente al 50% estimado.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-91508d7d29",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13793073/",
+   "titulo": "¿Por qué se queman los profes de educación física?",
+   "ganchos": [
+    "¿Por qué se queman los profes de educación física?",
+    "¿Por qué se queman los profes de educación física? 🧠",
+    "Un metaanálisis revela cómo las exigencias laborales y los recursos afectan al agotamiento"
+   ],
+   "texto": "Un metaanálisis revela cómo las exigencias laborales y los recursos afectan al agotamiento en docentes de educación física. Un estudio reciente analizó a más de 4300 participantes para entender la relación entre las demandas del trabajo y la eficacia profesional. La investigación muestra cómo estos factores impactan directamente en el desgaste psicológico dentro de la docencia.\n\nFuente: Frontiers in psychology",
+   "hashtags": [
+    "psicologia",
+    "educacionfisica",
+    "divulgacion",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un metaanálisis revela cómo las exigencias laborales y los recursos afectan al agotamiento en docentes de educación física.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-32f0d3e1f7",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13793827/",
+   "titulo": "¿Por qué tocas peor ante público?",
+   "ganchos": [
+    "¿Por qué tocas peor ante público?",
+    "¿Por qué tocas peor ante público? 🧠",
+    "La ansiedad escénica en músicos depende de cómo evalúan el entorno y su autorregulación."
+   ],
+   "texto": "La ansiedad escénica en músicos depende de cómo evalúan el entorno y su autorregulación. Un estudio en Frontiers in Psychology muestra que el estrés al actuar no solo surge del ambiente. Depende de cómo interpretamos la situación y de nuestras propias herramientas de control emocional.\n\nFuente: Frontiers in Psychology",
+   "hashtags": [
+    "psicologia",
+    "musica",
+    "ansiedad",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La ansiedad escénica en músicos depende de cómo evalúan el entorno y su autorregulación.",
+   "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-f7d77002eb",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué releer los apuntes no es la mejor forma de aprender?",
+   "ganchos": [
+    "¿Por qué releer los apuntes no es la mejor forma de aprender?",
+    "¿Por qué releer los apuntes no es la mejor forma de aprender? 🧠",
+    "Intentar recordar la información sin mirar la fuente consolida la memoria mucho mejor que "
+   ],
+   "texto": "Intentar recordar la información sin mirar la fuente consolida la memoria mucho mejor que volver a leer el texto. Se conoce como efecto de la recuperación. Al esforzarse por recordar, el cerebro fortalece las conexiones neuronales asociadas. Releer genera la ilusión de haber aprendido, pero evaluar lo que recuerdas fija el conocimiento a largo plazo.\n\nFuente: Roediger y Karpicke, 2006",
+   "hashtags": [
+    "psicologia",
+    "aprendizaje",
+    "estudio",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Intentar recordar la información sin mirar la fuente consolida la memoria mucho mejor que volver a leer el texto.",
+   "alta": "2026-12-02"
   },
   {
    "id": "cur-040a0fcc85",

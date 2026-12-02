@@ -1,43 +1,43 @@
 # Informe de marketing
 
-Actualizado: 2026-11-25. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-02. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 105 | 4 |
-| bluesky | 69 | 358 |
-| mastodon | 69 | 283 |
-| instagram | 83 | 0 |
-| facebook | 83 | 144 |
+| telegram | 138 | 70 |
+| bluesky | 90 | 488 |
+| mastodon | 90 | 388 |
+| instagram | 113 | 0 |
+| facebook | 112 | 170 |
 | threads | 0 | 0 |
-| pinterest | 46 | 2 |
+| pinterest | 60 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
-| calc-sueldo | 18 |
-| test-sueno | 18 |
-| test-ansiedad | 17 |
-| test-tdah | 16 |
-| curso-neuro | 13 |
-| test-personalidad | 13 |
-| frase-fe3fa4a3 | 13 |
-| calc-hipoteca | 13 |
-| test-habitos | 12 |
-| calc-calorias | 12 |
-| calc-pau | 11 |
-| frase-5b980a2a | 11 |
-| test-autoestima | 10 |
-| curso-metod | 10 |
-| ovp | 10 |
-| calc-embarazo | 10 |
-| frase-8e70072e | 10 |
-| frase-b424a195 | 9 |
-| nc-ingenieria-en-tecnologias-industriales | 9 |
-| crea-l05-08 | 9 |
-| calc-reforma | 9 |
-| frase-1d292112 | 9 |
-| nc-sociologia | 8 |
-| crea-l05-02 | 8 |
-| frase-3adec0ca | 8 |
+| calc-sueldo | 21 |
+| test-sueno | 21 |
+| test-ansiedad | 21 |
+| test-tdah | 20 |
+| test-habitos | 19 |
+| calc-calorias | 19 |
+| frase-8e70072e | 18 |
+| calc-hipoteca | 18 |
+| curso-neuro | 17 |
+| frase-fe3fa4a3 | 17 |
+| test-personalidad | 16 |
+| ovp | 15 |
+| test-satisfaccion | 15 |
+| frase-30698848 | 15 |
+| calc-embarazo | 14 |
+| frase-5b980a2a | 14 |
+| frase-89686e7c | 13 |
+| frase-5f349021 | 13 |
+| curso-metod | 12 |
+| test-autocompasion | 12 |
+| calc-pau | 12 |
+| frase-81d54602 | 12 |
+| promo-mind | 12 |
+| promo-ejercicios | 12 |
+| promo-build | 12 |
