@@ -1,10 +1,2 @@
-Brasil: Censo da Educação Superior (INEP)
-   2025 intento 1 curl: (35) Recv failure: Connection reset by peer
-   2025 intento 2 curl: (22) The requested URL returned error: 404
-   2025 intento 3 curl: (22) The requested URL returned error: 404
-   2025 intento 4 curl: (22) The requested URL returned error: 404
-  censo 2024 · ['microdados_censo_da_educacao_superior_2024/dados/MICRODADOS_CADASTRO_CURSOS_2024.CSV', 'microdados_censo_da_educacao_superior_2024/dados/MICRODADOS_ED_SUP_IES_2024.CSV']
-  CAPES 2025 https://dadosabertos.capes.gov.br/dataset/3a1264d8-b17c-4e6f-9282-601d04049e7b/resource/a5673974-8220-4f83-817c-e2d952d0e451/download/br-capes-colsucup-curso-2023-2025-03-31.csv
-  CAPES: 6586 cursos de mestrado y doutorado
-  720349 cursos en actividad
-br: 2561 instituciones · 41707 carreras y programas vigentes → oficial_br.json
+ec: 2605 posgrados
+ec: 257 instituciones · 6464 carreras y programas vigentes → oficial_ec.json
