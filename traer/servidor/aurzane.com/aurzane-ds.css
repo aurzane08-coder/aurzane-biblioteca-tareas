@@ -1134,4 +1134,25 @@ html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card :is(td,th){color:#252724!
 html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card th{color:#5E605A!important;font-weight:600;background:#F6F5F0!important}
 html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card td :is(small,.sub,code){color:#5E605A!important}
 html.az-v4:not([data-tema="oscuro"]) #page-ai .ai-card tbody tr:hover td{background:#F6F5F0!important}
+
+/* ---- Orden y menos ruido visual (pedido de Adrián, 02/12/2026; comportamiento en diseno/v4_orden.js) ---- */
+/* Enlaces que son tarjetas o filas (llevan foto, título, texto pequeño…): sin subrayado. El subrayado queda para los enlaces dentro de un texto. */
+main a:has(> img, > picture, > span, > small, > div, > b, > strong, > h2, > h3, > h4, > p, > time){text-decoration:none!important}
+main a:has(> img, > picture, > span, > small, > div, > b, > strong, > h2, > h3, > h4, > p, > time):is(:hover,:focus-visible) :is(b,strong,h2,h3,h4){text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+/* «Artículos recientes» repetido en la portada de cada mundo: si ya está la sección propia, sobra la segunda */
+body:has(:is(#recentSection,.recentSection) a) #azArt{display:none}
+.az-oc{display:none!important}
+.az-vermas{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px auto 4px;padding:10px 20px;min-height:44px;border-radius:999px;
+  border:1px solid rgba(37,39,36,.22);background:transparent;color:inherit;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
+.az-vermas:hover{background:rgba(37,39,36,.06)}
+.az-vermas:focus-visible{outline:2px solid #183D32;outline-offset:3px}
+html[data-tema="oscuro"] .az-vermas{border-color:rgba(236,234,226,.28)}
+html[data-tema="oscuro"] .az-vermas:hover{background:rgba(236,234,226,.08)}
+.az-pleg:not(.az-pleg-abierto){max-height:var(--az-alto,560px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 140px),transparent);mask-image:linear-gradient(#000 calc(100% - 140px),transparent)}
+.az-cab-pleg{all:unset;box-sizing:border-box;display:flex;align-items:baseline;gap:inherit;width:100%;cursor:pointer;border-radius:8px}
+.az-cab-pleg:focus-visible{outline:2px solid #183D32;outline-offset:4px}
+.az-cab-pleg::after{content:'';flex:none;width:9px;height:9px;margin-left:auto;align-self:center;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;opacity:.6}
+.az-cerrada .az-cab-pleg::after{transform:rotate(-45deg)}
+.az-cerrada > :not(h2,h3){display:none!important}
+@media (prefers-reduced-motion:reduce){.az-cab-pleg::after{transition:none}}
 /* ==== fin AURZANE v4 ==== */

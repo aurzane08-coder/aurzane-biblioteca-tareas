@@ -577,3 +577,115 @@
     var s = d.createElement('script'); s.async = true; s.src = 'https://aurzane.com/aurzane-indice.js?d=' + new Date().toISOString().slice(0, 10); s.onload = usar; d.head.appendChild(s);
   })();
 })(window, document);
+
+/* ==== AURZANE orden (diseno/v4_orden.js) ==== */
+/* AURZANE orden (pedido de Adrián, 02/12/2026): menos ruido visual en todos los mundos.
+   - Textos largos y secundarios (guías al final de tests y calculadoras, guías de cada universidad): se ve el comienzo y «Seguir leyendo».
+   - Listas muy largas (novedades, mapa del sitio, frases, biblioteca de recientes, listas sencillas de muchos enlaces): se ven las primeras y «Ver más».
+   - Novedades: los días anteriores a ayer quedan plegados bajo su fecha.
+   Todo el contenido sigue en la página (buscadores y lectores de pantalla lo leen igual). Si la página filtra o vuelve a pintar
+   una lista, se suelta todo para no esconder resultados. Se inyecta al final de aurzane-ds.js (diseno/v4_aplicar.js). */
+(function (w, d) {
+  'use strict';
+  if (w.AurzaneOrden) return;
+  var L = (d.documentElement.lang || 'es').slice(0, 2);
+  var T = {
+    es: { mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } },
+    en: { mas: 'Show more', todas: 'Show all', menos: 'Show less', seguir: 'Keep reading', quedan: function (n) { return '(' + n + ' more)'; } },
+    pt: { mas: 'Ver mais', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Continuar lendo', quedan: function (n) { return '(' + n + ' mais)'; } }
+  }[L] || null;
+  if (!T) T = { mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } };
+  var RUTA = location.pathname, HOST = location.hostname.replace(/^www\./, '');
+
+  function visibles(el) {
+    return Array.prototype.filter.call(el.children, function (c) { return !c.hidden && c.offsetParent !== null && !c.classList.contains('az-oc'); });
+  }
+  function boton(texto) {
+    var b = d.createElement('button'); b.type = 'button'; b.className = 'az-vermas'; b.textContent = texto; return b;
+  }
+
+  /* --- listas largas: las primeras n y «Ver más» --- */
+  function verMas(lista, n, paso) {
+    if (!lista || lista.hasAttribute('data-az-orden') || lista.closest('nav,header,footer,form,dialog,[data-az-sin-orden]')) return;
+    var items = visibles(lista);
+    if (items.length <= n + 3) return;
+    lista.setAttribute('data-az-orden', '1');
+    var ocultos = items.slice(n);
+    ocultos.forEach(function (x) { x.classList.add('az-oc'); });
+    var b = boton(''), obs;
+    function rotulo() { b.textContent = (paso ? T.mas : T.todas) + ' ' + T.quedan(ocultos.length); }
+    function soltar() {
+      if (obs) obs.disconnect();
+      ocultos.forEach(function (x) { x.classList.remove('az-oc'); }); ocultos = [];
+      if (b.parentNode) b.parentNode.removeChild(b);
+    }
+    rotulo();
+    b.setAttribute('aria-controls', lista.id || (lista.id = 'azl' + Math.random().toString(36).slice(2, 8)));
+    b.addEventListener('click', function () {
+      var salen = paso ? ocultos.splice(0, paso) : ocultos.splice(0);
+      salen.forEach(function (x) { x.classList.remove('az-oc'); });
+      var f = salen[0] && salen[0].querySelector('a,button'); if (f) try { f.focus({ preventScroll: true }); } catch (e) {}
+      if (!ocultos.length) soltar(); else rotulo();
+    });
+    lista.parentNode.insertBefore(b, lista.nextSibling);
+    // la página filtra o repinta la lista: se suelta todo para que nunca falten resultados
+    try {
+      obs = new MutationObserver(function (ms) {
+        for (var i = 0; i < ms.length; i++) if (ms[i].type === 'childList' || ms[i].attributeName !== 'class') { soltar(); return; }
+      });
+      obs.observe(lista, { childList: true, attributes: true, subtree: false, attributeFilter: ['style', 'hidden'] });
+      items.forEach(function (x) { obs.observe(x, { attributes: true, attributeFilter: ['style', 'hidden'] }); });
+    } catch (e) {}
+  }
+
+  /* --- textos largos: el comienzo y «Seguir leyendo» --- */
+  function plegarTexto(sec, alto) {
+    if (!sec || sec.hasAttribute('data-az-orden') || sec.scrollHeight < alto * 1.7) return;
+    try { if (location.hash && sec.querySelector('[id="' + decodeURIComponent(location.hash.slice(1)).replace(/"/g, '') + '"]')) return; } catch (e) {}   // se llegó a algo de dentro
+    sec.setAttribute('data-az-orden', '1'); sec.classList.add('az-pleg'); sec.style.setProperty('--az-alto', alto + 'px');
+    var b = boton(T.seguir); b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () {
+      var abierto = sec.classList.toggle('az-pleg-abierto');
+      b.textContent = abierto ? T.menos : T.seguir; b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+      if (!abierto) sec.scrollIntoView({ block: 'start' });
+    });
+    sec.parentNode.insertBefore(b, sec.nextSibling);
+  }
+
+  /* --- secciones con título: plegadas, el título abre y cierra --- */
+  function plegarSeccion(sec, cab) {
+    if (!sec || !cab || sec.hasAttribute('data-az-orden')) return;
+    sec.setAttribute('data-az-orden', '1'); sec.classList.add('az-cerrada');
+    var b = d.createElement('button'); b.type = 'button'; b.className = 'az-cab-pleg'; b.setAttribute('aria-expanded', 'false');
+    while (cab.firstChild) b.appendChild(cab.firstChild);
+    cab.appendChild(b);
+    b.addEventListener('click', function () {
+      var abierta = !sec.classList.toggle('az-cerrada'); b.setAttribute('aria-expanded', abierta ? 'true' : 'false');
+    });
+  }
+
+  function ordenar() {
+    var q = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+    // guías largas al final de tests, calculadoras y ejercicios; guías de cada universidad
+    q('section.az-guia, section.guia-ia').forEach(function (s) { plegarTexto(s, 560); });
+    // novedades: hoy y ayer abiertos; el resto, plegado bajo su fecha. Dentro de cada día, las 8 primeras
+    if (HOST === 'aurzane.com' && /^\/novedades\/?$/.test(RUTA)) {
+      q('section.nv-dia').forEach(function (s, i) { if (i >= 2) plegarSeccion(s, s.querySelector('h2')); });
+      q('.nv-g').forEach(function (g) { verMas(g, 8, 0); });
+    }
+    if (HOST === 'aurzane.com' && /^\/mapa\/?$/.test(RUTA)) q('main ul, ul').forEach(function (u) { verMas(u, 12, 0); });
+    if (HOST === 'aurzane.com' && /^\/frases\/?$/.test(RUTA)) q('.lista').forEach(function (l) { verMas(l, 24, 24); });
+    if (HOST === 'aurzane.com' && /^\/biblioteca\/recientes\/?$/.test(RUTA)) {
+      var r = d.querySelector('article.rt'); if (r) verMas(r.parentElement, 20, 20);
+    }
+    // cualquier otra lista sencilla de muchos enlaces (más de 24) dentro del contenido
+    q('main ul, main ol').forEach(function (u) {
+      var k = visibles(u);
+      if (k.length > 24 && k.every(function (li) { return li.tagName === 'LI' && li.querySelector('a'); }) && u.getBoundingClientRect().height > 900) verMas(u, 12, 0);
+    });
+  }
+  w.AurzaneOrden = { ordenar: ordenar, verMas: verMas, plegarTexto: plegarTexto };
+  function iniciar() { ordenar(); setTimeout(ordenar, 2500); }   // segunda pasada: listas que otros scripts pintan después
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})(window, document);
+/* ==== fin AURZANE orden ==== */
