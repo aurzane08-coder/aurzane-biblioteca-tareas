@@ -17,7 +17,7 @@ PAGINAS = [  # (archivo, título, descripción, subtítulo)
     ('borrar-cuenta', 'Borrar tu cuenta y tus datos · AURZANE', 'Cómo borrar tu cuenta AURZANE ID y tus datos de las apps sin reinstalar: desde la app, la web o por correo.', 'Sin reinstalar la app y en un máximo de 30 días.'),
     ('mis-datos', 'Descargar una copia de tus datos · AURZANE', 'Cómo pedir una copia de tus datos de las apps de AURZANE.', 'Tu derecho a llevarte tus datos.'),
     ('ia', 'Uso de inteligencia artificial en las apps · AURZANE', 'Qué hace el asistente de IA de las apps de AURZANE, con qué servicio y cuáles son sus límites.', 'Qué hace la IA y qué no.'),
-    ('aviso-legal', 'Aviso legal de las apps · AURZANE', 'Titular y contacto de las apps de AURZANE.', 'Quién está detrás de las apps.'),
+    ('aviso-legal', 'Aviso legal de las apps · AURZANE', 'Titular, contacto y responsable de los contenidos de las apps de AURZANE.', 'Quién está detrás de las apps y de sus contenidos.'),
 ]
 
 
