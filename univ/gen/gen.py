@@ -239,6 +239,15 @@ if RUCT and not RUCT_EN_SB:
                  'sedes': sedes, 'cred': g.get('creditos') or '', 'centros': [c['nombre'] for c in g.get('centros', [])]}
             vistos[k] = x
             carreras.append(x)
+        # másteres y doctorados oficiales del RUCT (02/12/2026): sin ficha, el ámbito se deduce del nombre
+        for clave, grupo in (('masteres', 'Máster'), ('doctorados', 'Doctorado')):
+            for g in r.get(clave, []):
+                nom = g.get('denominacion') or g.get('titulo')
+                k = slug(nom)
+                if not nom or k in vistos: continue
+                x = {'n': nom, 'area': '', 'grupo': grupo, 'campo': '', 'mod': ['En línea'] if cod in EN_LINEA_ES else [], 'sedes': [], 'cred': '', 'centros': []}
+                vistos[k] = x
+                carreras.append(x)
         anio = f.get('Año publicación') or ''
         UNIS.append({
             'id': 'ruct-' + cod, 'pais': 'España', 'nombre': r['nombre'], 'tipo_raw': 'pública' if tipo.startswith('p') and 'priv' not in tipo else 'privada',
@@ -246,6 +255,23 @@ if RUCT and not RUCT_EN_SB:
             'nivel': 'programas' if carreras else 'basico', 'carreras': carreras, 'fuente': 'RUCT', 'descripcion': '', 'destacada': False,
             'extra': {'acronimo': f.get('Acrónimo') or '', 'anio': anio if re.match(r'^\d{3,4}$', anio) else '', 'cod': cod, 'en_linea': cod in EN_LINEA_ES},
         })
+
+# --- másteres y doctorados del RUCT para las universidades españolas que vienen de Supabase (02/12/2026)
+if RUCT and RUCT_EN_SB:
+    _n_pos = 0
+    for u in UNIS:
+        if u['pais'] != 'España': continue
+        r = RUCT['universidades'].get((u['extra'].get('cod') or '').strip())
+        if not r: continue
+        ya = {slug(c['n']) for c in u['carreras']}
+        for clave, grupo in (('masteres', 'Máster'), ('doctorados', 'Doctorado')):
+            for g in r.get(clave, []):
+                nom = g.get('denominacion') or g.get('titulo')
+                if not nom or slug(nom) in ya: continue
+                ya.add(slug(nom)); _n_pos += 1
+                u['carreras'].append({'n': nom, 'area': '', 'grupo': grupo, 'campo': '', 'mod': ['En línea'] if u['extra'].get('en_linea') else [], 'sedes': [], 'cred': '', 'prof': '', 'cods': []})
+        if u['carreras']: u['nivel'] = 'programas'
+    print('RUCT posgrados añadidos a España:', _n_pos)
 
 # --- universidades principales de países nuevos
 if PRIN:
@@ -324,7 +350,7 @@ print('Estado oficial:', dict(_n_est))
 
 ORDEN_NIVEL = ['Pregrado universitario', 'Bacharelado', 'Bacharelado e licenciatura', 'Profesional con licenciatura', 'Profesional', 'Licenciatura', 'Tecnólogo', 'Graduação', 'Bachillerato y plan común', 'Técnico de nivel superior',
                'Tecnológico', 'Técnico profesional', 'Especialización', 'Especialización médico-quirúrgica', 'Especialidad médica u odontológica', 'Segunda especialidad', 'Magíster',
-               'Maestría', 'Doctorado', 'Otros']
+               'Máster', 'Maestría', 'Doctorado', 'Otros']
 
 # Posgrados (maestría, doctorado, especialización…) se cuentan aparte de las carreras: «318 carreras» confundía (pedido de Adrián, 23/11/2026)
 ES_POS = re.compile(r'(?i)maestr|mag[ií]ster|m[aá]ster|doctor|especiali|posgrado|postgrado|post[ií]tulo')

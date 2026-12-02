@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u univ/ruct.py 2>&1 | tee univ/data/ruct.log
+      - run: python3 -u univ/ruct.py --posgrados 2>&1 | tee univ/data/ruct.log
       - name: Guardar
         if: always()
         run: |

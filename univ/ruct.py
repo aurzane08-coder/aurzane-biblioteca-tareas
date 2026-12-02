@@ -1,4 +1,5 @@
-"""Descarga del RUCT (Ministerio) todas las universidades españolas y sus grados oficiales vigentes.
+"""Descarga del RUCT (Ministerio) todas las universidades españolas y sus grados oficiales vigentes,
+y también sus másteres y doctorados oficiales (02/12/2026; sin ficha individual, para no tardar horas).
 Salida: univ/data/ruct.json
 """
 import re, json, time, html, os, sys, urllib.request, urllib.parse, http.cookiejar
@@ -77,8 +78,26 @@ def ficha_univ(cod):
     return d
 
 
-def lista_grados(cod):
-    datos = {'consulta': '1', 'codigoEstudio': '', 'codigoUniversidad': cod, 'descripcionEstudio': '', 'codigoTipo': 'G', 'codigoSubTipo': '',
+TIPOS = {}
+
+
+def tipos_estudio():
+    """Códigos del desplegable «Tipo de estudio» del RUCT (Grado, Máster, Doctorado), leídos de la propia página."""
+    if not TIPOS:
+        p = get(B + 'consultaestudios?actual=estudios')
+        sel = p[p.find('id="codigoTipo"'):]
+        sel = sel[:sel.find('</select>')]
+        for c, n in re.findall(r'<option value="([^"]+)"[^>]*>(.*?)</option>', sel, re.S):
+            n = limpio(n).lower()
+            if 'grado' in n: TIPOS['G'] = c
+            elif 'máster' in n or 'master' in n: TIPOS['M'] = c
+            elif 'doctor' in n: TIPOS['D'] = c
+        print('Tipos de estudio del RUCT:', TIPOS, flush=True)
+    return TIPOS
+
+
+def lista_grados(cod, tipo='G'):
+    datos = {'consulta': '1', 'codigoEstudio': '', 'codigoUniversidad': cod, 'descripcionEstudio': '', 'codigoTipo': tipos_estudio().get(tipo, tipo), 'codigoSubTipo': '',
              'codigoRama': '', 'ambito': '', 'codigoEstado': '', 'situacion': '', 'buscarHistorico': 'N', 'action:listaestudios': 'Consultar'}
     get(B + 'consultaestudios?actual=estudios')
     page = get(B + 'consultaestudios.action?actual=estudios', datos)
@@ -142,6 +161,14 @@ def ficha_centro(cu, cc):
     return d
 
 
+def denominacion_pos(t):
+    """«Máster Universitario en X por la Universidad de Y» → «Máster en X»; «Programa de Doctorado en X por…» → «Doctorado en X»."""
+    t = re.sub(r'\s+por (?:la|el|las|los) .+$', '', t).strip()
+    t = re.sub(r'^M[áa]ster Universitario (?=en |de )', 'Máster ', t)
+    t = re.sub(r'^Programa de Doctorado (?=en |de )', 'Doctorado ', t)
+    return t
+
+
 def denominacion(t):
     m = re.match(r'^Graduad[oa](?: o Graduad[oa])? en (.+?) por (?:la|el|las|los) .+$', t)
     if m:
@@ -152,26 +179,31 @@ def denominacion(t):
 
 if __name__ == '__main__':
     salida = 'univ/data/ruct.json'
-    prev = json.load(open(salida)) if os.path.exists(salida) and '--seguir' in sys.argv else {}
+    prev = json.load(open(salida)) if os.path.exists(salida) and ('--seguir' in sys.argv or '--posgrados' in sys.argv) else {}
     unis = universidades()
     print(len(unis), 'universidades', flush=True)
     res = prev or {'universidades': {}, 'centros': {}}
     for cod, nombre in unis:
-        if cod in res['universidades'] and res['universidades'][cod].get('completa'):
-            continue
-        u = {'codigo': cod, 'nombre': nombre, 'ficha': ficha_univ(cod)}
-        filas = [f for f in lista_grados(cod) if vigente(f['estado'])]
-        grados = []
-        for f in filas:
-            d = ficha_grado(f['url']) if f['url'] else {}
-            grados.append({**f, 'denominacion': denominacion(f['titulo']), **d})
-            for c in d.get('centros', []):
-                k = c['univ'] + '-' + c['codigo']
-                if c['univ'] and k not in res['centros']:
-                    res['centros'][k] = {'nombre': c['nombre'], **ficha_centro(c['univ'], c['codigo'])}
-        u['grados'] = grados
-        u['completa'] = True
+        u = res['universidades'].get(cod)
+        if not (u and u.get('completa')):
+            u = {'codigo': cod, 'nombre': nombre, 'ficha': ficha_univ(cod)}
+            filas = [f for f in lista_grados(cod) if vigente(f['estado'])]
+            grados = []
+            for f in filas:
+                d = ficha_grado(f['url']) if f['url'] else {}
+                grados.append({**f, 'denominacion': denominacion(f['titulo']), **d})
+                for c in d.get('centros', []):
+                    k = c['univ'] + '-' + c['codigo']
+                    if c['univ'] and k not in res['centros']:
+                        res['centros'][k] = {'nombre': c['nombre'], **ficha_centro(c['univ'], c['codigo'])}
+            u['grados'] = grados
+            u['completa'] = True
+        if not u.get('posgrados'):
+            # másteres y doctorados oficiales vigentes: solo la lista (título, nivel y estado), sin ficha
+            for tipo, clave in (('M', 'masteres'), ('D', 'doctorados')):
+                u[clave] = [{**f, 'denominacion': denominacion_pos(f['titulo'])} for f in lista_grados(cod, tipo) if vigente(f['estado'])]
+            u['posgrados'] = True
         res['universidades'][cod] = u
-        print(cod, nombre, len(grados), 'grados', len(res['centros']), 'centros', flush=True)
+        print(cod, nombre, len(u['grados']), 'grados', len(u.get('masteres', [])), 'másteres', len(u.get('doctorados', [])), 'doctorados', flush=True)
         json.dump(res, open(salida, 'w'), ensure_ascii=False)
     print('FIN', sum(len(u['grados']) for u in res['universidades'].values()))
