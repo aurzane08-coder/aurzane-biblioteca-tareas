@@ -9,11 +9,11 @@
   if (w.AurzaneOrden) return;
   var L = (d.documentElement.lang || 'es').slice(0, 2);
   var T = {
-    es: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } },
+    es: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todo', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } },
     en: { filtrar: 'Filter', ocultarF: 'Hide filters', mas: 'Show more', todas: 'Show all', menos: 'Show less', seguir: 'Keep reading', quedan: function (n) { return '(' + n + ' more)'; } },
-    pt: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver mais', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Continuar lendo', quedan: function (n) { return '(' + n + ' mais)'; } }
+    pt: { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver mais', todas: 'Ver todo', menos: 'Mostrar menos', seguir: 'Continuar lendo', quedan: function (n) { return '(' + n + ' mais)'; } }
   }[L] || null;
-  if (!T) T = { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todas', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } };
+  if (!T) T = { filtrar: 'Filtrar', ocultarF: 'Ocultar filtros', mas: 'Ver más', todas: 'Ver todo', menos: 'Mostrar menos', seguir: 'Seguir leyendo', quedan: function (n) { return '(' + n + ' más)'; } };
   var RUTA = location.pathname, HOST = location.hostname.replace(/^www\./, '');
 
   function visibles(el) {
