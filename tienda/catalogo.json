@@ -1,5 +1,82 @@
 [
  {
+  "id": "el-inversor-inteligente-benjamin-graham",
+  "titulo": "El inversor inteligente",
+  "autor": "Benjamin Graham",
+  "temas": [
+   "finanzas"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9788423425174",
+  "portada": "https://covers.openlibrary.org/b/id/36434-M.jpg?default=false",
+  "anio": "1949",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Interés disparado por Warren Buffett y los principios clásicos de inversión serena y a largo plazo.",
+  "tendencia_fecha": "2026-12-02",
+  "porque": "Es para quienes buscan comprender los principios fundamentales de la inversión en bolsa con una perspectiva prudente y a largo plazo. Aporta una sólida base sobre el análisis financiero y la gestión del riesgo para evitar errores comunes en el mercado."
+ },
+ {
+  "id": "klara-y-el-sol-kazuo-ishiguro",
+  "titulo": "Klara y el sol",
+  "autor": "Kazuo Ishiguro",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9788433947666",
+  "portada": "https://covers.openlibrary.org/b/id/10648686-M.jpg?default=false",
+  "anio": "2019",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Las búsquedas sobre Character AI despiertan curiosidad por historias de inteligencia artificial y vínculos afectivos.",
+  "tendencia_fecha": "2026-12-02",
+  "porque": "Es para los lectores fascinados por la inteligencia artificial y las relaciones humanas desde una mirada tierna y reflexiva. Aporta una profunda reflexión sobre el amor, la empatía y lo que nos hace únicos a través de los ojos de una peculiar compañera artificial."
+ },
+ {
+  "id": "cuento-de-navidad-charles-dickens",
+  "titulo": "Cuento de Navidad",
+  "autor": "Charles Dickens",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9798581230367",
+  "portada": "",
+  "anio": "2020",
+  "editorial": "Independently Published",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "El clásico navideño por excelencia de introspección, generosidad y cambio personal para regalar en diciembre.",
+  "tendencia_fecha": "2026-12-02",
+  "porque": "Es para cualquier persona que disfrute de los relatos clásicos de transformación personal durante las fiestas navideñas. Aporta un entrañable mensaje sobre la generosidad, la compasión y la capacidad humana de enmendar los errores del pasado."
+ },
+ {
+  "id": "la-bola-de-nieve-warren-buffett-y-el-negocio-de-la-vida-alice-schroede",
+  "titulo": "La bola de nieve: Warren Buffett y el negocio de la vida",
+  "autor": "Alice Schroeder",
+  "temas": [
+   "finanzas",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9788494276880",
+  "portada": "https://covers.openlibrary.org/b/id/13581572-M.jpg?default=false",
+  "anio": "2018",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Tendencia directa tras las búsquedas biográficas y de mentalidad financiera sobre Warren Buffett.",
+  "tendencia_fecha": "2026-12-02",
+  "porque": "Es para los interesados en conocer la trayectoria personal y empresarial de uno de los inversores más famosos del mundo. Aporta una detallada biografía que revela tanto sus aciertos financieros como las lecciones aprendidas a lo largo de su vida."
+ },
+ {
   "id": "y-julia-reto-a-los-dioses-santiago-posteguillo",
   "titulo": "Y Julia retó a los dioses",
   "autor": "Santiago Posteguillo",
@@ -928,6 +1005,61 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "dejame-llorar-anji-carmelo",
+  "titulo": "Déjame llorar",
+  "autor": "Anji Carmelo",
+  "temas": [
+   "duelo",
+   "autocompasion"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-02",
+  "isbn": "9788496516724",
+  "portada": "https://covers.openlibrary.org/b/id/14017721-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Taranná Edicions SCP",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para quienes transitan por procesos de duelo y necesitan un espacio de comprensión para su dolor. Aporta una guía cercana para validar las lágrimas como una parte sanadora y necesaria de la pérdida."
+ },
+ {
+  "id": "el-demonio-de-la-depresion-andrew-solomon",
+  "titulo": "El demonio de la depresión",
+  "autor": "Andrew Solomon",
+  "temas": [
+   "depresion",
+   "ensayo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-02",
+  "isbn": "9788418967269",
+  "portada": "https://covers.openlibrary.org/b/id/14250556-M.jpg?default=false",
+  "anio": "2022",
+  "editorial": "DEBATE",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para quienes desean entender en profundidad la experiencia de la depresión desde una perspectiva clínica y humana. Aporta un testimonio riguroso y empático que desmitifica esta enfermedad y acompaña tanto a quienes la sufren como a su entorno."
+ },
+ {
+  "id": "la-trampa-de-la-felicidad-russ-harris",
+  "titulo": "La trampa de la felicidad",
+  "autor": "Russ Harris",
+  "temas": [
+   "depresion",
+   "emociones",
+   "bienestar"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-02",
+  "isbn": "9788408165941",
+  "portada": "https://covers.openlibrary.org/b/id/12198330-M.jpg?default=false",
+  "anio": "2010",
+  "editorial": "Editorial Planeta",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para las personas atrapadas en la lucha constante contra el malestar emocional que buscan una alternativa práctica. Aporta herramientas basadas en la terapia de aceptación y compromiso para gestionar los pensamientos difíciles y construir una vida con sentido."
  },
  {
   "id": "cerebro-de-pan-david-perlmutter",
