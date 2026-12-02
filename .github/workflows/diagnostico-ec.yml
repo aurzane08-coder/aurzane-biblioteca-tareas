@@ -1,0 +1,13 @@
+name: Diagnóstico oferta Ecuador
+on:
+  push:
+    branches: [main]
+    paths: ['univ/diagnostico/ec_oferta.py']
+  workflow_dispatch:
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl -q && python3 -u univ/diagnostico/ec_oferta.py
