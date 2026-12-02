@@ -1,0 +1,30 @@
+name: Universidades salidas profesionales (ESCO)
+# 02/12/2026: pasada propia cada hora para completar antes las salidas profesionales de cada carrera
+# (la publicación nocturna solo usa lo que haya en la caché y pregunta por lo nuevo).
+on:
+  push:
+    branches: [main]
+    paths: ['univ/salidas_esco.py']
+  schedule:
+    - cron: '27 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: univ-salidas
+jobs:
+  salidas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Completar salidas
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_NUEVAS: '240'
+        run: timeout 1500 python3 -u univ/salidas_esco.py remoto univ/data/salidas_esco.json || true
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/salidas_esco.json
+          git commit -qm "univ: salidas profesionales (ESCO)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done

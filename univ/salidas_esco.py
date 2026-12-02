@@ -10,6 +10,16 @@ Uso: python3 univ/salidas_esco.py <carpeta datos/app del portal> univ/data/salid
 import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 APP, CACHE = sys.argv[1], sys.argv[2]
+SOLO_CACHE = False
+if APP == 'remoto':   # 02/12/2026: pasada horaria propia: baja los países publicados y solo actualiza la caché
+    import tempfile
+    SOLO_CACHE, APP = True, tempfile.mkdtemp()
+    _base = 'https://nexus.aurzane.com/universidades/datos/app/'
+    _ua = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'}
+    _ind = json.load(urllib.request.urlopen(urllib.request.Request(_base + 'indice.json', headers=_ua), timeout=60))
+    for _p in _ind['paises']:
+        try: open(os.path.join(APP, _p['iso'] + '.json'), 'wb').write(urllib.request.urlopen(urllib.request.Request(_base + _p['iso'] + '.json', headers=_ua), timeout=120).read())
+        except Exception as _e: print('No bajé', _p['iso'], _e)
 MAX_NUEVAS = int(os.environ.get('MAX_NUEVAS', '400'))
 API = 'https://ec.europa.eu/esco/api'
 IDIOMA = {**{k: 'es' for k in 'mx co ec ar cl es pe bo ve uy cr gt py pr do cu sv hn ni pa'.split()},
@@ -102,11 +112,11 @@ Devuelve solo JSON: {{"1": [números], "2": [números], ...}} con la clave del n
 lista = [k for k in pendientes if cache['candidatos'].get(k)]
 fallos = 0
 for i in range(0, len(lista), 12):
-    if fallos >= 2: print('Gemini sin cupo ahora: se sigue en la próxima publicación'); break
+    if fallos >= 6: print('Gemini sin cupo ahora: se sigue en la próxima pasada'); break
     lote = lista[i:i + 12]
     bloques = '\n\n'.join(f'Carrera {n + 1}: {nombres[k]["nombre"]}\n' + '\n'.join(f'  {j + 1}. {t}' for j, (_, t) in enumerate(cache['candidatos'][k])) for n, k in enumerate(lote))
     txt = gemini(PROMPT.format(bloques=bloques))
-    if not txt: fallos += 1; continue
+    if not txt: fallos += 1; time.sleep(60); continue   # límite por minuto: se espera un minuto y se reintenta el lote siguiente
     fallos = 0; time.sleep(6)   # sin pasar del límite por minuto
     try: d = json.loads(re.sub(r'^```(json)?|```$', '', txt.strip()))
     except Exception: print('respuesta no válida de Gemini'); continue
@@ -130,6 +140,7 @@ json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False, indent=
 # formato compacto (unos cientos de KB comprimido): cada ocupación una vez en "o" ([nombre, id de ESCO]) y cada carrera
 # con los índices de sus ocupaciones en "c". La app lo baja una vez y lo guarda; "v" cambia solo si cambia el contenido.
 import hashlib
+if SOLO_CACHE: print('Caché actualizada:', len(cache['carreras']), 'carreras con salidas'); sys.exit(0)
 usadas = sorted({u for k, v in cache['carreras'].items() if k in nombres for u in v if cache['ocupaciones'].get(u)})
 pos = {u: i for i, u in enumerate(usadas)}
 o = [[cache['ocupaciones'][u], u.rsplit('/', 1)[-1]] for u in usadas]
