@@ -816,6 +816,8 @@ def apps_catalogo():
                 escribir(f'datos/app/us-{e}.json', c)
                 regiones.append({'id': e, 'nombre': ESTADOS_US.get(e.upper(), 'Otros territorios'), 'version': hashlib.md5(c.encode()).hexdigest()[:10], 'instituciones': len(xs)})
             entrada['regiones'] = regiones
+            # qué estado tiene cada universidad: para abrir favoritos y enlaces antiguos que solo dicen «us»
+            escribir('datos/app/us-mapa.json', json.dumps({x['id']: e for e, xs in grupos.items() for x in xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True))
         paises.append(entrada)
     indice = {'generado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
               'instituciones': TOTAL_U, 'opciones': TOTAL_C, 'paises': paises}
