@@ -5031,6 +5031,7 @@
 ./datos/etiopia.json
 ./datos/filipinas.json
 ./datos/finlandia.json
+./datos/francia-carreras.json
 ./datos/francia.json
 ./datos/ghana.json
 ./datos/grecia.json
@@ -9393,6 +9394,7 @@
 ./francia/brest-business-school/index.html
 ./francia/builders-ecole-d-ingenieurs/index.html
 ./francia/campus-d-enseignement-superieur-et-de-formation-professionnelle/index.html
+./francia/casa-de-velazquez-de-madrid/index.html
 ./francia/centrale-lille-institut/index.html
 ./francia/centre-de-ressources-d-expertise-et-de-performance-sportives-de-toulouse/index.html
 ./francia/centre-des-hautes-etudes-de-la-construction/index.html
@@ -9458,6 +9460,9 @@
 ./francia/ecole-des-hautes-etudes-commerciales-du-nord/index.html
 ./francia/ecole-des-hautes-etudes-en-sciences-sociales/index.html
 ./francia/ecole-du-louvre/index.html
+./francia/ecole-francaise-d-athenes/index.html
+./francia/ecole-francaise-d-extreme-orient/index.html
+./francia/ecole-francaise-de-rome/index.html
 ./francia/ecole-nationale-de-l-aviation-civile-de-toulouse/index.html
 ./francia/ecole-nationale-de-la-meteorologie/index.html
 ./francia/ecole-nationale-des-ponts-et-chaussees/index.html
@@ -9533,6 +9538,7 @@
 ./francia/facultes-libres-de-philosophie-et-de-psychologie/index.html
 ./francia/groupe-institut-catholique-d-arts-et-metiers/index.html
 ./francia/haute-ecole-des-arts-du-rhin-strasbourg-mulhouse/index.html
+./francia/hautes-etudes-d-ingenieur-lille/index.html
 ./francia/hautes-etudes-d-ingenieur/index.html
 ./francia/icn-business-school/index.html
 ./francia/index.html
@@ -9553,6 +9559,7 @@
 ./francia/institut-d-ingenierie-informatique-de-limoges/index.html
 ./francia/institut-des-relations-publiques-et-de-la-communication-d-angers/index.html
 ./francia/institut-europeen-d-administration-des-affaires/index.html
+./francia/institut-francais-d-archeologie-orientale-du-caire/index.html
 ./francia/institut-francais-de-la-mode/index.html
 ./francia/institut-mines-telecom-au-perimetre-des-ecoles-imt-atlantique-lille-douai-albi-ales-mines-/index.html
 ./francia/institut-national-d-enseignement-superieur-pour-l-agriculture-l-alimentation-et-l-environn/index.html
@@ -9590,6 +9597,7 @@
 ./francia/institut-textile-et-chimique/index.html
 ./francia/ipag-business-school/index.html
 ./francia/isen-yncrea-mediterranee/index.html
+./francia/junia-lille/index.html
 ./francia/junia/index.html
 ./francia/kedge-business-school/index.html
 ./francia/montpellier-business-school/index.html
