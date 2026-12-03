@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-03",
+  "id": "pmc-PMC13818588",
+  "tipo": "estudio",
+  "titulo": "Music exposure reduces anxiety- and depression-like behavior in rodents: a systematic review and multilevel meta-analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13818588",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817217.1/PMC13817217.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-Mohandas-Karamchand-gandhi_202612",
+  "tipo": "libro",
+  "titulo": "MOHANDAS KARAMCHAND GANDHI",
+  "url": "https://archive.org/details/Mohandas-Karamchand-gandhi_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13816717.1/PMC13816717.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "pmc-PMC13816803",
+  "tipo": "estudio",
+  "titulo": "Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis",
+  "url": "https://europepmc.org/article/PMC/PMC13816803",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13816803.1/Supplementaryfile4.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
   "id": "ia-cat-de-prueba",
   "tipo": "libro",
   "titulo": "TEST CAT",
@@ -3251,39 +3284,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-estudio-comparativo-drogodependencia-medio-penitenciario-per/estudio-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-dificultades-aprendizaje-educacion-infantil",
-  "tipo": "libro",
-  "titulo": "Dificultades de aprendizaje en la Educación Infantil",
-  "url": "https://archive.org/details/aurzane-bib-dificultades-aprendizaje-educacion-infantil",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-marco-competencias-resultados-salud-bienestar-adolescencia/marco-comp"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-abuso-influencia-comunicacion-publica-letra-pequena",
-  "tipo": "libro",
-  "titulo": "Abuso de influencia en la comunicación pública: letra pequeña y otros engaños",
-  "url": "https://archive.org/details/aurzane-bib-abuso-influencia-comunicacion-publica-letra-pequena",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-comunicacion-no-verbal-relacion-medico-paciente/comunicacion-no-verba"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-poder-terapeutico-centrarse-soluciones-no-problemas",
-  "tipo": "libro",
-  "titulo": "El poder terapéutico de centrarse en las soluciones y no en los problemas",
-  "url": "https://archive.org/details/aurzane-bib-poder-terapeutico-centrarse-soluciones-no-problemas",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 3 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-poder-terapeutico-centrarse-soluciones-no-problemas/poder-terapeutico"
   ]
  }
 ]
