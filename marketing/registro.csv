@@ -1376,3 +1376,7 @@
 2026-12-03,1,mastodon,calc-pau,ok,https://mastodon.social/@auzane/117721603797789509
 2026-12-03,1,instagram,curso-neuro,ok,18136763251826728
 2026-12-03,1,facebook,calc-hipoteca,ok,1191478000003217
+2026-12-03,5,instagram,frase-40854f37,error,400 {"error":{"message":"Unsupported post request. Object with ID '17841437879824682' does not exist  cannot be loaded due to missing permissions  or 
+2026-12-03,5,facebook,frase-5f3e176c,ok,2747952165627266
+2026-12-03,5,youtube,frase-6a62d220,ok,https://youtu.be/CSFMUoA2JbI
+2026-12-03,5,telegram,frase-1f96e153,ok,202
