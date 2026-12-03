@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02",
+ "generado": "2026-12-03",
  "productos": [
   {
    "id": "test-personalidad",
@@ -55703,6 +55703,168 @@
    "emoji": "",
    "foto_q": "rain drops window",
    "alta": "2026-12-02"
+  },
+  {
+   "id": "cur-cee1d0cb8e",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabes cuánto tardas en volver a concentrarte?",
+   "ganchos": [
+    "¿Sabes cuánto tardas en volver a concentrarte?",
+    "¿Sabes cuánto tardas en volver a concentrarte? 🧠",
+    "Según Gloria Mark, tardamos más de 23 minutos en retomar una tarea tras una interrupción."
+   ],
+   "texto": "Según Gloria Mark, tardamos más de 23 minutos en retomar una tarea tras una interrupción. Cada vez que miras el móvil o cambias de pestaña, tu cerebro sufre un coste de cambio. Esta fricción mental reduce drásticamente tu productividad y agota tus recursos cognitivos diarios.\n\nFuente: Gloria Mark, 2008",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "concentracion",
+    "productividad",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Según Gloria Mark, tardamos más de 23 minutos en retomar una tarea tras una interrupción.",
+   "alta": "2026-12-03"
+  },
+  {
+   "id": "cur-2ef83bb81f",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803947/",
+   "titulo": "¿El mindfulness protege de las redes?",
+   "ganchos": [
+    "¿El mindfulness protege de las redes?",
+    "¿El mindfulness protege de las redes? 🧠",
+    "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud"
+   ],
+   "texto": "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud mental al usar redes sociales. La investigación analizó cómo la atención plena influye en el uso de plataformas digitales. Los datos sugieren que actúa como un factor protector ante los efectos negativos en la salud mental.\n\nFuente: PloS one",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "mindfulness",
+    "redessociales",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud mental al usar redes sociales.",
+   "alta": "2026-12-03"
+  },
+  {
+   "id": "cur-1fdabce860",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803032/",
+   "titulo": "¿La música reduce el dolor médico?",
+   "ganchos": [
+    "¿La música reduce el dolor médico?",
+    "¿La música reduce el dolor médico? 🧠",
+    "Los estudios sobre música en histeroscopia muestran resultados muy distintos, sin un efect"
+   ],
+   "texto": "Los estudios sobre música en histeroscopia muestran resultados muy distintos, sin un efecto claro. Una revisión científica analizó estrategias no farmacológicas para el dolor y la ansiedad. Mientras que la realidad virtual o la educación en vídeo muestran efectos positivos contra la ansiedad previa, el impacto de la música es inconsistente según el tamaño del ensayo.\n\nFuente: Journal of Clinical Medicine",
+   "hashtags": [
+    "psicologia",
+    "ciencia",
+    "curiosidades",
+    "salud",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Los estudios sobre música en histeroscopia muestran resultados muy distintos, sin un efecto claro.",
+   "alta": "2026-12-03"
+  },
+  {
+   "id": "cur-5c8ab626d9",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13487852/",
+   "titulo": "¿Estrés postraumático y apnea del sueño?",
+   "ganchos": [
+    "¿Estrés postraumático y apnea del sueño?",
+    "¿Estrés postraumático y apnea del sueño? 🧠",
+    "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base gené"
+   ],
+   "texto": "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base genética común. Investigadores analizaron datos genéticos y descubrieron que existen variantes genéticas compartidas entre ambos trastornos. Esto ayuda a entender por qué a menudo aparecen juntos en muchas personas.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "psicologia",
+    "salud",
+    "ciencia",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base genética común.",
+   "alta": "2026-12-03"
+  },
+  {
+   "id": "cur-b3ea7f7bc0",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13656202/",
+   "titulo": "¿Sabías esto sobre la depresión tras un Ictus?",
+   "ganchos": [
+    "¿Sabías esto sobre la depresión tras un Ictus?",
+    "¿Sabías esto sobre la depresión tras un Ictus? 🧠",
+    "La depresión tras un ictus es una barrera crítica que frena la recuperación y multiplica e"
+   ],
+   "texto": "La depresión tras un ictus es una barrera crítica que frena la recuperación y multiplica el riesgo de discapacidad. Un reciente metaanálisis muestra que la depresión post-ictus no solo afecta a la rehabilitación física y cognitiva, sino que también reduce la adherencia al tratamiento. Es un factor determinante muy vinculado a la dependencia diaria y a la salud global del paciente.\n\nFuente: International Journal of Methods in Psychiatric Research",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "saludmental",
+    "neurociencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La depresión tras un ictus es una barrera crítica que frena la recuperación y multiplica el riesgo de discapacidad.",
+   "alta": "2026-12-03"
+  },
+  {
+   "id": "cur-655f677335",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que dormir funciona como una terapia nocturna?",
+   "ganchos": [
+    "¿Sabías que dormir funciona como una terapia nocturna?",
+    "¿Sabías que dormir funciona como una terapia nocturna? 🧠",
+    "Durante la fase REM, tu cerebro procesa recuerdos difíciles reduciendo la carga emocional "
+   ],
+   "texto": "Durante la fase REM, tu cerebro procesa recuerdos difíciles reduciendo la carga emocional que sientes al recordarlos despierto. El neurocientífico Matthew Walker demostró que al soñar disminuye la noradrenalina, la hormona del estrés. Esto permite recalibrar las emociones y recordar lo sucedido al día siguiente sin sentir el mismo malestar.\n\nFuente: Matthew Walker (2009)",
+   "hashtags": [
+    "psicologia",
+    "sueño",
+    "cerebro",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Durante la fase REM, tu cerebro procesa recuerdos difíciles reduciendo la carga emocional que sientes al recordarlos despierto.",
+   "alta": "2026-12-03"
   },
   {
    "id": "cur-66a211cf8f",
