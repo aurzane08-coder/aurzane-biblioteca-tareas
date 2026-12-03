@@ -48,27 +48,27 @@
   "nota": 10
  },
  "clase-magistral-vs-aprendizaje-activo-metaanalisis": {
-  "titulo": "The traditional lecture loses out: the meta-analysis of 225 studies comparing passive lecturing with active participation",
-  "resumen": "A meta-analysis of 225 studies in science, technology, engineering, and mathematics found that students in traditional lecture classes are 1.5 times more likely to fail than those taught using active learning methods, and score worse on exams on average.",
-  "categoria": "Effective teaching",
-  "huella": "6b3d374c35d20870",
-  "fecha": "2026-11-24",
+  "titulo": "The lecture loses: the meta-analysis of 225 studies comparing teaching by telling versus teaching by doing",
+  "resumen": "A meta-analysis of 225 studies in science, technology, engineering, and mathematics found that students in traditional lecture classes are 1.5 times more likely to fail than those taught with active learning methods, and they score lower on exams on average.",
+  "categoria": "Effective Teaching",
+  "huella": "e9796d4f03895507",
+  "fecha": "2026-12-03",
   "nota": 10
  },
  "aprendizaje-en-linea-vs-presencial": {
   "titulo": "Online learning: the key is not the screen, it is how it is used",
-  "resumen": "A meta-analysis of 45 studies found that purely online learning did not outperform face to face learning, but blended learning did, clearly and consistently.",
+  "resumen": "A meta analysis of 45 studies found that purely online learning did not outperform in person learning, but blended learning did, clearly and consistently.",
   "categoria": "Education",
-  "huella": "465fd15b1c510fc9",
-  "fecha": "2026-11-24",
-  "nota": 10
+  "huella": "0bece3e194240ce4",
+  "fecha": "2026-12-03",
+  "nota": 9
  },
  "gamificacion-y-aprendizaje": {
-  "titulo": "Points, badges, and levels: how much do they really improve learning",
-  "resumen": "A meta-analysis of 30 studies involving more than 3,000 students found a small to moderate improvement in learning thanks to gamification, although the effect varies greatly depending on which game mechanic is used.",
+  "titulo": "Points, badges, and levels: how much they actually improve learning",
+  "resumen": "A meta-analysis of 30 studies involving more than 3,000 students found a small to moderate improvement in learning thanks to gamification, although the effect varies greatly depending on the game mechanics used.",
   "categoria": "Education",
-  "huella": "1c339e175394a616",
-  "fecha": "2026-11-25",
+  "huella": "f6c62feedb6e861b",
+  "fecha": "2026-12-03",
   "nota": 10
  },
  "sistemas-tutores-inteligentes-metaanalisis": {
