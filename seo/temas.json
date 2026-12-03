@@ -1,98 +1,5 @@
 [
  {
-  "consulta": "doble grado en derecho y ade notas de corte",
-  "titulo": "Doble Grado en Derecho y ADE: Notas de corte y salidas",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "los medios de comunicación y la familia",
-  "titulo": "Influencia de los medios de comunicación en la familia",
-  "mundo": "mind",
-  "test": "",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en cuenca",
-  "titulo": "Guía de universidades en Cuenca y oferta académica en Ecuador",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "volar sobre el pantano",
-  "titulo": "Análisis psicológico y lecciones de Volar sobre el pantano",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en puebla",
-  "titulo": "Universidades en Puebla: Guía de carreras y opciones en México",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "el arte de amargarse la vida",
-  "titulo": "Cómo superar el arte de amargarse la vida: Claves psicológicas",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en utrecht holanda",
-  "titulo": "Estudiar en Utrecht: guía completa de universidades y requisitos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en alemania",
-  "titulo": "Universidades en Alemania: cómo acceder y elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades en australia",
-  "titulo": "Guía para estudiar en Australia: universidades y oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidad en amsterdam",
-  "titulo": "Estudiar en Ámsterdam: universidades, grados y proceso de admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades publicas en australia",
-  "titulo": "Universidades públicas en Australia: opciones y ventajas para estudiar",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-09"
- },
- {
   "consulta": "superar la adversidad: el poder de la resiliencia",
   "titulo": "Cómo superar la adversidad en España: claves de resiliencia mental",
   "mundo": "mind",
@@ -1842,5 +1749,106 @@
   "pais_nombre": "Uruguay",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-01"
+ },
+ {
+  "consulta": "howard college",
+  "titulo": "Howard College: Oferta Académica, Carreras y Proceso de Admisión",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "bard college",
+  "titulo": "Bard College: Cómo Entrar, Carreras y Oportunidades de Estudio",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "avila university",
+  "titulo": "Avila University: Programas, Admisiones y Vida Universitaria",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "clemson university",
+  "titulo": "Clemson University: Carreras, Costos y Requisitos de Admisión",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "berkeley college",
+  "titulo": "Berkeley College: Oferta Educativa y Carreras Profesionales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "universidades en puebla",
+  "titulo": "Universidades en Puebla: guía completa para elegir carrera en México",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "MEX",
+  "pais_nombre": "México",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "licenciaturas en monterrey",
+  "titulo": "Licenciaturas en Monterrey: opciones y guía vocacional en México",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "MEX",
+  "pais_nombre": "México",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "universidades en manta",
+  "titulo": "Universidades en Manta: Oferta Académica y Carreras en Ecuador",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "ECU",
+  "pais_nombre": "Ecuador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "institutos en quito",
+  "titulo": "Institutos Superiores en Quito: Guía de Estudio y Carreras",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "universidades",
+  "pais": "ECU",
+  "pais_nombre": "Ecuador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "volar sobre el pantano",
+  "titulo": "Guía de lectura y reflexión de Volar sobre el pantano para jóvenes",
+  "mundo": "learn",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "un grito desesperado carlos cuauhtémoc sánchez",
+  "titulo": "Análisis psicológico de Un grito desesperado y claves para estudiantes",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-03"
  }
 ]
