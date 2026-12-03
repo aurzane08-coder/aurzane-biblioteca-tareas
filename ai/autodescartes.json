@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-03",
+  "id": "ia-cat-de-prueba",
+  "tipo": "libro",
+  "titulo": "TEST CAT",
+  "url": "https://archive.org/details/cat-de-prueba",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 10 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/cat-de-prueba/TEST%20CAT.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
   "id": "oa-W7242138470",
   "tipo": "libro",
   "titulo": "Collaborative Systems - Maximizing Productivity and Creativity [Working Title]",
@@ -3273,17 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 3 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-poder-terapeutico-centrarse-soluciones-no-problemas/poder-terapeutico"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-victimizacion-secundaria-efectos-psicosociales-legales-perso",
-  "tipo": "libro",
-  "titulo": "Victimización secundaria: efectos psicosociales y legales en personas que presentan procesos judiciales prolongados",
-  "url": "https://archive.org/details/aurzane-bib-victimizacion-secundaria-efectos-psicosociales-legales-perso",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 26 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-victimizacion-secundaria-efectos-psicosociales-legales-perso/victimiz"
   ]
  }
 ]
