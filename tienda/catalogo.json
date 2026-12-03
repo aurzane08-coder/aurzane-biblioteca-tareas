@@ -1,5 +1,45 @@
 [
  {
+  "id": "mentalidad-mamba-los-secretos-de-mi-exito-kobe-bryant",
+  "titulo": "Mentalidad Mamba: Los secretos de mi éxito",
+  "autor": "Kobe Bryant",
+  "temas": [
+   "productividad",
+   "habitos"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-03",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/15287766-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Conectado con el interés en el baloncesto actual y la alta exigencia deportiva.",
+  "tendencia_fecha": "2026-12-03",
+  "porque": "Este libro es para quienes buscan la excelencia a través del esfuerzo diario y la disciplina mental. Aporta una visión íntima sobre la ética de trabajo de Kobe Bryant y su forma de entender el baloncesto."
+ },
+ {
+  "id": "el-juego-interior-del-tenis-w-timothy-gallwey",
+  "titulo": "El juego interior del tenis",
+  "autor": "W. Timothy Gallwey",
+  "temas": [
+   "habitos",
+   "productividad"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-09",
+  "isbn": "9788478081738",
+  "portada": "https://covers.openlibrary.org/b/id/3330108-M.jpg",
+  "anio": "2006",
+  "editorial": "Editorial Sirio",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Aprovecha el fervor por las competiciones deportivas y la concentración mental.",
+  "tendencia_fecha": "2026-12-03",
+  "porque": "Es para quienes practican tenis o cualquier otra disciplina y desean superar sus propios bloqueos mentales. Aporta herramientas prácticas para mejorar la concentración y dejar de interferir en el propio rendimiento natural."
+ },
+ {
   "id": "el-inversor-inteligente-benjamin-graham",
   "titulo": "El inversor inteligente",
   "autor": "Benjamin Graham",
@@ -828,26 +868,6 @@
   "tendencia": "Uno de los grandes entretenimientos literarios de máxima actualidad en España.",
   "tendencia_fecha": "2026-11-10",
   "porque": "Esta lectura está dirigida a los amantes de la novela negra que disfrutan con tramas oscuras y giros inesperados. Aporta una investigación policial intensa y de ritmo rápido protagonizada por la inspectora Elena Blanco."
- },
- {
-  "id": "el-juego-interior-del-tenis-w-timothy-gallwey",
-  "titulo": "El juego interior del tenis",
-  "autor": "W. Timothy Gallwey",
-  "temas": [
-   "habitos",
-   "productividad"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-11-09",
-  "isbn": "9788478081738",
-  "portada": "https://covers.openlibrary.org/b/id/3330108-M.jpg",
-  "anio": "2006",
-  "editorial": "Editorial Sirio",
-  "idioma": "spa",
-  "resumen": "",
-  "tendencia": "Ideal para conectar con la concentración y el rendimiento mental inspirado en la temporada de baloncesto y deporte de élite.",
-  "tendencia_fecha": "2026-11-09",
-  "porque": "Es para quienes practican tenis o cualquier otra disciplina y desean superar sus propios bloqueos mentales. Aporta herramientas prácticas para mejorar la concentración y dejar de interferir en el propio rendimiento natural."
  },
  {
   "id": "mentalidad-mamba-kobe-bryant",
