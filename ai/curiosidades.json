@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-cee1d0cb8e",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabes cuánto tardas en volver a concentrarte?",
+  "dato": "Según Gloria Mark, tardamos más de 23 minutos en retomar una tarea tras una interrupción.",
+  "resumen": "Según Gloria Mark, tardamos más de 23 minutos en retomar una tarea tras una interrupción. Cada vez que miras el móvil o cambias de pestaña, tu cerebro sufre un coste de cambio. Esta fricción mental reduce drásticamente tu productividad y agota tus recursos cognitivos diarios.",
+  "fuente": "Gloria Mark, 2008",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "concentracion",
+   "productividad"
+  ],
+  "fuente_id": "tema-337-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-03",
+  "auto": true,
+  "verificacion": "El dato de Gloria Mark sobre los 23 minutos es exacto y ampliamente respaldado por la investigación en psicología."
+ },
+ {
+  "id": "cur-2ef83bb81f",
+  "tipo": "curiosidad",
+  "titulo": "¿El mindfulness protege de las redes?",
+  "dato": "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud mental al usar redes sociales.",
+  "resumen": "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud mental al usar redes sociales. La investigación analizó cómo la atención plena influye en el uso de plataformas digitales. Los datos sugieren que actúa como un factor protector ante los efectos negativos en la salud mental.",
+  "fuente": "PloS one",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "mindfulness",
+   "redessociales"
+  ],
+  "fuente_id": "pmc-PMC13803947",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803947/",
+  "fecha": "2026-12-03",
+  "auto": true,
+  "verificacion": "El dato refleja fielmente la evidencia científica disponible sobre mindfulness y redes sociales sin exagerar."
+ },
+ {
+  "id": "cur-1fdabce860",
+  "tipo": "curiosidad",
+  "titulo": "¿La música reduce el dolor médico?",
+  "dato": "Los estudios sobre música en histeroscopia muestran resultados muy distintos, sin un efecto claro.",
+  "resumen": "Los estudios sobre música en histeroscopia muestran resultados muy distintos, sin un efecto claro. Una revisión científica analizó estrategias no farmacológicas para el dolor y la ansiedad. Mientras que la realidad virtual o la educación en vídeo muestran efectos positivos contra la ansiedad previa, el impacto de la música es inconsistente según el tamaño del ensayo.",
+  "fuente": "Journal of Clinical Medicine",
+  "hashtags": [
+   "psicologia",
+   "ciencia",
+   "curiosidades",
+   "salud"
+  ],
+  "fuente_id": "pmc-PMC13803032",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803032/",
+  "fecha": "2026-12-03",
+  "auto": true,
+  "verificacion": "El texto desmitifica con precisión un reclamo exagerado basándose en evidencia científica publicada."
+ },
+ {
   "id": "cur-5c8ab626d9",
   "tipo": "curiosidad",
   "titulo": "¿Estrés postraumático y apnea del sueño?",

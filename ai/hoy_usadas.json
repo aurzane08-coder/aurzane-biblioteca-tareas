@@ -24,7 +24,8 @@
   "fw-6294f086eb",
   "fw-596da3c219",
   "fw-f0559979fc",
-  "fw-206c09583c"
+  "fw-206c09583c",
+  "fw-b9da63e07a"
  ],
  "dias": {
   "2026-11-08": {
@@ -744,6 +745,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2246739.mp3",
     "credito": "«MKHLSDRV — A Light Breeze», MKHLSDRV (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-03": {
+   "fecha": "2026-12-03",
+   "frase": {
+    "texto": "La paciencia es amarga, pero sus frutos son dulces.",
+    "autor": "Jean Jacques Rousseau",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-b9da63e07a",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Estrés postraumático y apnea del sueño?",
+    "texto": "Un estudio revela que el estrés postraumático y la apnea del sueño comparten una base genética común. Investigadores analizaron datos genéticos y descubrieron que existen variantes genéticas compartidas entre ambos trastornos. Esto ayuda a entender por qué a menudo aparecen juntos en muchas personas.",
+    "fuente": "European Journal of Psychotraumatology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13487852/"
+   },
+   "ejercicio": {
+    "titulo": "Relajación muscular progresiva de Jacobson guiada (8 min)",
+    "url": "https://mind.aurzane.com/ejercicios/relajacion-muscular-progresiva/"
+   },
+   "test": {
+    "titulo": "Test de depresión PHQ-9 gratis y online",
+    "url": "https://mind.aurzane.com/test-de-depresion/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/11843.mp3",
+    "credito": "«glinguinette», Fadièse (Jamendo), CC BY-SA"
    }
   }
  }
