@@ -1,6 +1,72 @@
 [
  {
   "fecha": "2026-12-03",
+  "id": "pmc-PMC13817666",
+  "tipo": "estudio",
+  "titulo": "Modulating the brain-immune-vascular axis in depression and stress-related disorders: Immunometabolic, neuroinflammatory, and neurovascular mechanisms of <i>Rho",
+  "url": "https://europepmc.org/article/PMC/PMC13817666",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-fast-walk-slow-walk",
+  "tipo": "libro",
+  "titulo": "Fast Walk, Slow Walk",
+  "url": "https://archive.org/details/fast-walk-slow-walk",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-ijpsc-vol-01-issue-01-2025",
+  "tipo": "libro",
+  "titulo": "International Journal of Psychology and Strategic Communication (IJPSC), Volume 01, Issue 01 (2025)",
+  "url": "https://archive.org/details/ijpsc-vol-01-issue-01-2025",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-ijpsc-vol-01-issue-02-2025",
+  "tipo": "libro",
+  "titulo": "International Journal of Psychology and Strategic Communication (IJPSC), Volume 01, Issue 02 (2025)",
+  "url": "https://archive.org/details/ijpsc-vol-01-issue-02-2025",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-ijpsc-vol-01-issue-03-2025_202612",
+  "tipo": "libro",
+  "titulo": "International Journal of Psychology and Strategic Communication (IJPSC), Volume 01, Issue 03 (2025)",
+  "url": "https://archive.org/details/ijpsc-vol-01-issue-03-2025_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "ia-ijpsc-vol-02-issue-01-2026",
+  "tipo": "libro",
+  "titulo": "International Journal of Psychology and Strategic Communication (IJPSC), Volume 02, Issue 01 (2026)",
+  "url": "https://archive.org/details/ijpsc-vol-02-issue-01-2026",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13817666.1/PMC13817666.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
   "id": "pmc-PMC13818588",
   "tipo": "estudio",
   "titulo": "Music exposure reduces anxiety- and depression-like behavior in rodents: a systematic review and multilevel meta-analysis",
@@ -3218,72 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 27 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-psicologia/salud-mental-psicologia.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-estereotipos-sobre-envejecimiento-muestra-universitaria-cien",
-  "tipo": "libro",
-  "titulo": "Estereotipos sobre el envejecimiento en una muestra universitaria de Ciencias de la Salud",
-  "url": "https://archive.org/details/aurzane-bib-estereotipos-sobre-envejecimiento-muestra-universitaria-cien",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-estereotipos-sobre-envejecimiento-muestra-universitaria-cien/estereot"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-prevencion-suicidio-recurso-profesionales-medios-comunicacio",
-  "tipo": "libro",
-  "titulo": "Prevención del suicidio: un recurso para profesionales de los medios de comunicación. Actualización del 2023",
-  "url": "https://archive.org/details/aurzane-bib-prevencion-suicidio-recurso-profesionales-medios-comunicacio",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 39 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-prevencion-suicidio-recurso-profesionales-medios-comunicacio/prevenci"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-conflictos-violencias-emociones-ambito-educativo",
-  "tipo": "libro",
-  "titulo": "Conflictos, violencias y emociones en el ámbito educativo",
-  "url": "https://archive.org/details/aurzane-bib-conflictos-violencias-emociones-ambito-educativo",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-procesos-interoceptivos-propioceptivos-autistas-adultos/procesos-inte"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-historias-vida-educacion-sujeto-dialogo-experiencia",
-  "tipo": "libro",
-  "titulo": "Historias de vida en educación: sujeto, diálogo, experiencia",
-  "url": "https://archive.org/details/aurzane-bib-historias-vida-educacion-sujeto-dialogo-experiencia",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-procesos-interoceptivos-propioceptivos-autistas-adultos/procesos-inte"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-relatos-personales-como-objetos-frontera-contextos",
-  "tipo": "libro",
-  "titulo": "Relatos personales como objetos de frontera en contextos educativos",
-  "url": "https://archive.org/details/aurzane-bib-relatos-personales-como-objetos-frontera-contextos",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-crecer-cielo-abierto-salud-colectiva-psicosocial/crecer-cielo-abierto"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-locura-realidad-lectura-psicoantropologica-quijote",
-  "tipo": "libro",
-  "titulo": "Locura y realidad. Lectura psicoantropológica del Quijote",
-  "url": "https://archive.org/details/aurzane-bib-locura-realidad-lectura-psicoantropologica-quijote",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-estudio-comparativo-drogodependencia-medio-penitenciario-per/estudio-"
   ]
  }
 ]
