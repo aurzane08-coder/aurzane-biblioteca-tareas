@@ -1,5 +1,25 @@
 [
  {
+  "fecha": "2026-12-03",
+  "id": "oa-W7242138470",
+  "tipo": "libro",
+  "titulo": "Collaborative Systems - Maximizing Productivity and Creativity [Working Title]",
+  "url": "https://doi.org/10.5772/intechopen.1015132",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "oa-W7242263684",
+  "tipo": "libro",
+  "titulo": "Introductory Chapter: Understanding Suicide",
+  "url": "https://www.intechopen.com/chapters/1262677",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 4 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://www.intechopen.com/citation-pdf-url/1262677"
+  ]
+ },
+ {
   "fecha": "2026-12-02",
   "id": "oa-W7241987613",
   "tipo": "libro",
@@ -3265,25 +3285,5 @@
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-victimizacion-secundaria-efectos-psicosociales-legales-perso/victimiz"
   ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-mirada-impactos-psicosociales-personas-refugiadas-migrantes",
-  "tipo": "libro",
-  "titulo": "Una mirada a los impactos psicosociales en personas refugiadas y migrantes venezolanas alojadas en albergues en Lima (Perú). Diagnóstico rápido.",
-  "url": "https://archive.org/details/aurzane-bib-mirada-impactos-psicosociales-personas-refugiadas-migrantes",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 48 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mirada-impactos-psicosociales-personas-refugiadas-migrantes/mirada-im"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-familias-tejedoras-futuro-propuesta-investigacion-intervenci",
-  "tipo": "libro",
-  "titulo": "Familias tejedoras de futuro : propuesta de investigación-intervención en contextos de posconflicto y paz",
-  "url": "https://archive.org/details/aurzane-bib-familias-tejedoras-futuro-propuesta-investigacion-intervenci",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": []
  }
 ]
