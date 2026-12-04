@@ -1,5 +1,119 @@
 [
  {
+  "id": "cien-anos-de-soledad-gabriel-garcia-marquez",
+  "titulo": "Cien años de soledad",
+  "autor": "Gabriel García Márquez",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9788422656777",
+  "portada": "https://covers.openlibrary.org/b/id/12627383-M.jpg?default=false",
+  "anio": "1967",
+  "editorial": "Penguin Modern Classics",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es perfecto para quienes buscan perderse en la magia de la literatura hispanoamericana a través de varias generaciones de la familia Buendía. Aporta una inmersión inolvidable en el realismo mágico y en la historia mítica de Macondo.",
+  "tendencia": "La obra maestra de la literatura hispanoamericana que sigue siendo un acierto seguro como regalo de Navidad.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
+  "id": "la-sombra-del-viento-carlos-ruiz-zafon",
+  "titulo": "La sombra del viento",
+  "autor": "Carlos Ruiz Zafón",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9789703702428",
+  "portada": "https://covers.openlibrary.org/b/id/10107644-M.jpg?default=false",
+  "anio": "2001",
+  "editorial": "Insel Verlag",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es para los lectores que disfrutan de las novelas de misterio ambientadas en callejones góticos y librerías secretas. Aporta una trama envolvente y muy visual que rinde homenaje al amor por los libros en la Barcelona de posguerra.",
+  "tendencia": "Un clásico contemporáneo ambientado en una atmósfera ideal para perderse en estas fechas.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
+  "id": "1984-george-orwell",
+  "titulo": "1984",
+  "autor": "George Orwell",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9780582777316",
+  "portada": "https://covers.openlibrary.org/b/id/8745958-M.jpg?default=false",
+  "anio": "2003",
+  "editorial": "Pearson Education",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Resulta esencial para quienes se interesan por la política y la defensa de las libertades fundamentales frente al poder totalitario. Aporta una advertencia atemporal sobre el peligro de la manipulación de la verdad y la vigilancia extrema.",
+  "tendencia": "Una lectura imprescindible y reflexiva para los meses de invierno y el cierre de año.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
+  "id": "el-principito-antoine-de-saint-exupery",
+  "titulo": "El principito",
+  "autor": "Antoine de Saint-Exupéry",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9788490746783",
+  "portada": "https://covers.openlibrary.org/b/id/13499066-M.jpg?default=false",
+  "anio": "2018",
+  "editorial": "Editorial Verbum, S.L.",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es una lectura imprescindible tanto para niños como para adultos que desean reconectar con la esencia de la vida. Aporta enseñanzas entrañables y profundas sobre la amistad, el amor y la importancia de mirar con el corazón.",
+  "tendencia": "Un cuento universal cargado de valores y bienestar emocional ideal para regalar a cualquier edad en diciembre.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
+  "id": "patria-fernando-aramburu",
+  "titulo": "Patria",
+  "autor": "Fernando Aramburu",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9788490663196",
+  "portada": "https://covers.openlibrary.org/b/id/12334964-M.jpg?default=false",
+  "anio": "2014",
+  "editorial": "Εκδόσεις Πατάκη",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Va dirigido a quienes buscan comprender el impacto humano y social del terrorismo en el País Vasco a través de vidas cotidianas. Aporta una mirada compleja y empática sobre la ruptura y la posible reconciliación de dos familias antes unidas.",
+  "tendencia": "Una novela profunda y conmovedora que invita a la reflexión durante las vacaciones de Navidad.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
+  "id": "los-pilares-de-la-tierra-ken-follett",
+  "titulo": "Los pilares de la Tierra",
+  "autor": "Ken Follett",
+  "temas": [
+   "novela"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9789506445393",
+  "portada": "https://covers.openlibrary.org/b/id/12331263-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "PLAZA & JANES",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Atrae a quienes disfrutan de las novelas históricas monumentales repletas de intrigas, pasiones y luchas de poder en la Edad Media. Aporta un relato fascinante sobre la construcción de una catedral y el destino entrelazado de sus protagonistas.",
+  "tendencia": "Una novela monumental perfecta para regalar y disfrutar durante las largas tardes de lectura navideñas.",
+  "tendencia_fecha": "2026-12-04"
+ },
+ {
   "id": "mentalidad-mamba-los-secretos-de-mi-exito-kobe-bryant",
   "titulo": "Mentalidad Mamba: Los secretos de mi éxito",
   "autor": "Kobe Bryant",
@@ -2073,23 +2187,6 @@
   "porque": "Es ideal para los amantes de la lectura y la historia que disfrutan descubriendo el largo viaje de los libros a través del tiempo. Aporta un relato apasionante y cercano sobre cómo el ser humano ha protegido y transmitido la palabra escrita."
  },
  {
-  "id": "cien-anos-de-soledad-gabriel-garcia-marquez",
-  "titulo": "Cien años de soledad",
-  "autor": "Gabriel García Márquez",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9788422656777",
-  "portada": "https://covers.openlibrary.org/b/id/12627383-M.jpg?default=false",
-  "anio": "1967",
-  "editorial": "Penguin Modern Classics",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es perfecto para quienes buscan perderse en la magia de la literatura hispanoamericana a través de varias generaciones de la familia Buendía. Aporta una inmersión inolvidable en el realismo mágico y en la historia mítica de Macondo."
- },
- {
   "id": "sobre-el-duelo-y-el-dolor-elisabeth-kubler-ross",
   "titulo": "Sobre el duelo y el dolor",
   "autor": "Elisabeth Kübler-Ross",
@@ -2108,74 +2205,6 @@
   "porque": "Está pensado para quienes atraviesan un proceso de pérdida y buscan comprensión y apoyo en momentos difíciles. Aporta herramientas humanas y sabias basadas en la experiencia clínica para transitar las distintas etapas del dolor."
  },
  {
-  "id": "la-sombra-del-viento-carlos-ruiz-zafon",
-  "titulo": "La sombra del viento",
-  "autor": "Carlos Ruiz Zafón",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9789703702428",
-  "portada": "https://covers.openlibrary.org/b/id/10107644-M.jpg?default=false",
-  "anio": "2001",
-  "editorial": "Insel Verlag",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es para los lectores que disfrutan de las novelas de misterio ambientadas en callejones góticos y librerías secretas. Aporta una trama envolvente y muy visual que rinde homenaje al amor por los libros en la Barcelona de posguerra."
- },
- {
-  "id": "1984-george-orwell",
-  "titulo": "1984",
-  "autor": "George Orwell",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9780582777316",
-  "portada": "https://covers.openlibrary.org/b/id/8745958-M.jpg?default=false",
-  "anio": "2003",
-  "editorial": "Pearson Education",
-  "idioma": "",
-  "resumen": "",
-  "porque": "Resulta esencial para quienes se interesan por la política y la defensa de las libertades fundamentales frente al poder totalitario. Aporta una advertencia atemporal sobre el peligro de la manipulación de la verdad y la vigilancia extrema."
- },
- {
-  "id": "el-principito-antoine-de-saint-exupery",
-  "titulo": "El principito",
-  "autor": "Antoine de Saint-Exupéry",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9788490746783",
-  "portada": "https://covers.openlibrary.org/b/id/13499066-M.jpg?default=false",
-  "anio": "2018",
-  "editorial": "Editorial Verbum, S.L.",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es una lectura imprescindible tanto para niños como para adultos que desean reconectar con la esencia de la vida. Aporta enseñanzas entrañables y profundas sobre la amistad, el amor y la importancia de mirar con el corazón."
- },
- {
-  "id": "patria-fernando-aramburu",
-  "titulo": "Patria",
-  "autor": "Fernando Aramburu",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9788490663196",
-  "portada": "https://covers.openlibrary.org/b/id/12334964-M.jpg?default=false",
-  "anio": "2014",
-  "editorial": "Εκδόσεις Πατάκη",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Va dirigido a quienes buscan comprender el impacto humano y social del terrorismo en el País Vasco a través de vidas cotidianas. Aporta una mirada compleja y empática sobre la ruptura y la posible reconciliación de dos familias antes unidas."
- },
- {
   "id": "la-casa-de-los-espiritus-isabel-allende",
   "titulo": "La casa de los espíritus",
   "autor": "Isabel Allende",
@@ -2191,23 +2220,6 @@
   "idioma": "spa",
   "resumen": "",
   "porque": "Es para lectores que aprecian las sagas familiares intensas marcadas por la pasión, la política y el realismo mágico. Aporta un fresco vibrante de la historia de Chile a través de las vivencias y los secretos de las mujeres de la familia Trueba."
- },
- {
-  "id": "los-pilares-de-la-tierra-ken-follett",
-  "titulo": "Los pilares de la Tierra",
-  "autor": "Ken Follett",
-  "temas": [
-   "novela"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9789506445393",
-  "portada": "https://covers.openlibrary.org/b/id/12331263-M.jpg?default=false",
-  "anio": "2020",
-  "editorial": "PLAZA & JANES",
-  "idioma": "",
-  "resumen": "",
-  "porque": "Atrae a quienes disfrutan de las novelas históricas monumentales repletas de intrigas, pasiones y luchas de poder en la Edad Media. Aporta un relato fascinante sobre la construcción de una catedral y el destino entrelazado de sus protagonistas."
  },
  {
   "id": "don-quijote-de-la-mancha-miguel-de-cervantes",
