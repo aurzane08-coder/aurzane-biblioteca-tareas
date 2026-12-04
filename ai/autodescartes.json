@@ -1,5 +1,82 @@
 [
  {
+  "fecha": "2026-12-04",
+  "id": "pmc-PMC13825885",
+  "tipo": "estudio",
+  "titulo": "Beyond low phytate: phytic acid–mineral balance as a target for nutritional resilience under climate change",
+  "url": "https://europepmc.org/article/PMC/PMC13825885",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13825992.1/PMC13825992.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "pmc-PMC13826256",
+  "tipo": "estudio",
+  "titulo": "From resilience governance to implementation science: a practice framework and action priorities for public health emergency preparedness for emerging infectiou",
+  "url": "https://europepmc.org/article/PMC/PMC13826256",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-trabajo-comunitario-ciudad-cordoba-cuadernos-psicologia/trabajo-comun"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "pmc-PMC13826251",
+  "tipo": "estudio",
+  "titulo": "Sustaining China’s basic medical insurance funds: a multidimensional review of actuarial balance, payment innovation, and system resilience",
+  "url": "https://europepmc.org/article/PMC/PMC13826251",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-trabajo-comunitario-ciudad-cordoba-cuadernos-psicologia/trabajo-comun"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-construyendo-estrategias-promocion-salud-mental-prevencion",
+  "tipo": "libro",
+  "titulo": "Construyendo estrategias de promoción de la salud mental y prevención de los trastornos mentales con la comunidad de Malvinas Argentinas",
+  "url": "https://archive.org/details/aurzane-bib-construyendo-estrategias-promocion-salud-mental-prevencion",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-construyendo-estrategias-promocion-salud-mental-prevencion/construyen"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-luciana-dios-si-me-sacas-adicciones",
+  "tipo": "libro",
+  "titulo": "Luciana. «Dios, si me sacas de las adicciones, yo te voy a seguir todos los días de mi vida»",
+  "url": "https://archive.org/details/aurzane-bib-luciana-dios-si-me-sacas-adicciones",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-luciana-dios-si-me-sacas-adicciones/luciana-dios-si-me-sacas-adiccion"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-aspectos-neurobiologicos-etiopatogenia-tdah-trastornos-relac",
+  "tipo": "libro",
+  "titulo": "Aspectos neurobiológicos y etiopatogenia del TDAH y los trastornos relacionados",
+  "url": "https://archive.org/details/aurzane-bib-aspectos-neurobiologicos-etiopatogenia-tdah-trastornos-relac",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-aspectos-neurobiologicos-etiopatogenia-tdah-trastornos-relac/aspectos"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-herramientas-aplicar-intervenciones-breves-5a-5r",
+  "tipo": "libro",
+  "titulo": "Herramientas para aplicar las intervenciones breves de las 5A y las 5R para tratar el consumo de tabaco a nivel de la atención primaria",
+  "url": "https://archive.org/details/aurzane-bib-herramientas-aplicar-intervenciones-breves-5a-5r",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-herramientas-aplicar-intervenciones-breves-5a-5r/herramientas-aplicar"
+  ]
+ },
+ {
   "fecha": "2026-12-03",
   "id": "pmc-PMC13817666",
   "tipo": "estudio",
@@ -3207,83 +3284,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-informe-mundial-sobre-salud-mental-transformar/informe-mundial-sobre-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-conversaciones-libres-ninos-metodo-clinico-piagetiano",
-  "tipo": "libro",
-  "titulo": "Conversaciones libres con los niños : el método clínico piagetiano. Relación entre teoría y método",
-  "url": "https://archive.org/details/aurzane-bib-conversaciones-libres-ninos-metodo-clinico-piagetiano",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-conversaciones-libres-ninos-metodo-clinico-piagetiano/conversaciones-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-gran-felicidad-no-pensar-nada-william",
-  "tipo": "libro",
-  "titulo": "La gran felicidad de no pensar en nada. William James y el retorno a la experiencia",
-  "url": "https://archive.org/details/aurzane-bib-gran-felicidad-no-pensar-nada-william",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-gran-felicidad-no-pensar-nada-william/gran-felicidad-no-pensar-nada-w"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-diversidad-educativa-desarrollo-socioemocional-inteligencia-",
-  "tipo": "libro",
-  "titulo": "La diversidad educativa en el desarrollo socioemocional: inteligencia emocional y altas capacidades",
-  "url": "https://archive.org/details/aurzane-bib-diversidad-educativa-desarrollo-socioemocional-inteligencia-",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-diversidad-educativa-desarrollo-socioemocional-inteligencia-/diversid"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-escala-kidslife-down-evaluacion-calidad-vida",
-  "tipo": "libro",
-  "titulo": "Escala KidsLife-Down: evaluación de la calidad de vida de niños y adolescentes con síndrome de Down",
-  "url": "https://archive.org/details/aurzane-bib-escala-kidslife-down-evaluacion-calidad-vida",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 41 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-kidslife-down-evaluacion-calidad-vida/escala-kidslife-down-eva"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-psicologia-social-trabajo-relaciones-laborales-septiembre",
-  "tipo": "libro",
-  "titulo": "Psicología social del trabajo y las relaciones laborales, septiembre 2014",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-social-trabajo-relaciones-laborales-septiembre",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "HTTP Error 403: Forbidden https://archive.org/download/aurzane-bib-psicologia-social-trabajo-relaciones-laborales-septiembre/psicologia-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-valor-humanizar-palabra-lenguaje-etica-cuidados",
-  "tipo": "libro",
-  "titulo": "El valor de humanizar la palabra: lenguaje, ética y cuidados en contextos médico-sanitarios",
-  "url": "https://archive.org/details/aurzane-bib-valor-humanizar-palabra-lenguaje-etica-cuidados",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 21 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-valor-humanizar-palabra-lenguaje-etica-cuidados/valor-humanizar-palab"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-salud-mental-psicologia",
-  "tipo": "libro",
-  "titulo": "Salud mental y psicología",
-  "url": "https://archive.org/details/aurzane-bib-salud-mental-psicologia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 27 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-psicologia/salud-mental-psicologia.pdf"
   ]
  }
 ]

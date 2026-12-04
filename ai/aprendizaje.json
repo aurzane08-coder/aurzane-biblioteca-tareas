@@ -48,7 +48,7 @@
   2
  ],
  "ed:Frontiers in psychology": [
-  5,
+  7,
   9
  ],
  "ed:Frontiers in sleep": [
@@ -69,10 +69,10 @@
  ],
  "ed:Frontiers in public health": [
   6,
-  6
+  8
  ],
  "ed:Frontiers in sports and active living": [
-  0,
+  1,
   2
  ],
  "ed:Cureus": [
@@ -120,8 +120,8 @@
   18
  ],
  "ed:Internet Archive": [
-  39,
-  201
+  40,
+  202
  ],
  "ed:": [
   54,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  247,
+  249,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  58,
+  61,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  88,
+  91,
   33
  ],
  "ed:Stress biology": [
@@ -205,7 +205,7 @@
  ],
  "ed:Frontiers in nutrition": [
   0,
-  3
+  4
  ],
  "ed:Animals : an open access journal from MDPI": [
   0,
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  214,
+  216,
   0
  ],
  "ed:The Open University": [
@@ -613,10 +613,10 @@
  ],
  "ed:OPS": [
   12,
-  8
+  9
  ],
  "ed:Editorial UOC": [
-  48,
+  49,
   12
  ],
  "ed:Universidad Andina Simón Bolívar, Sede Ecuador; Corporación Editora Nacional": [
@@ -633,7 +633,7 @@
  ],
  "ed:Pontificia Universidad Católica del Perú. Fondo Editorial": [
   7,
-  11
+  12
  ],
  "ed:Fondo Editorial Universidad Católica Luis Amigó": [
   0,
@@ -1258,5 +1258,9 @@
  "ed:Journal of inflammation research": [
   1,
   0
+ ],
+ "ed:Instituto Superior de Estudios Psicológicos (ISEP)": [
+  0,
+  1
  ]
 }
