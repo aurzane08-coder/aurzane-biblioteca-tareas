@@ -390,7 +390,7 @@
   "receta": "relanzar_enlaces",
   "motivo": "portadas rotas detectadas en libros de la tienda",
   "explicacion": "Causa probable: error en las rutas relativas de las imágenes o fallo al sincronizar los archivos estáticos mediante GitHub Actions. Para solucionarlo a mano, verifica las rutas de las portadas en el código HTML de la tienda, comprueba que las imágenes estén subidas en el directorio correcto del servidor en SiteGround y actualiza los hipervínculos afectados.",
-  "ok": 0,
+  "ok": 1,
   "fallo": 0,
   "fecha": "2026-12-04",
   "ejemplo": "Tienda: portada rota: Elantris; portada rota: Independízate de papá estado; portada rota: Los secretos de la mente millonaria; portada rota: Los patitos feos"

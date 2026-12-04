@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-04",
+  "id": "ia-El-Monstruo-de-liverpool_202612",
+  "tipo": "libro",
+  "titulo": "EL MONSTRUO DE LIVERPOOL",
+  "url": "https://archive.org/details/El-Monstruo-de-liverpool_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/El-Monstruo-de-liverpool_202612/EL%20MONSTRUO%20DE%20LIVERPOOL.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
   "id": "pmc-PMC13831024",
   "tipo": "estudio",
   "titulo": "Structured exercise and exercise-based rehabilitation for anxiety, depression and psychological distress in lung cancer patients and survivors: an umbrella revi",
@@ -3273,17 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-mapas-mentales-septiembre-2016/mapas-mentales-septiembre-2016.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez",
-  "tipo": "libro",
-  "titulo": "Proyecto I: una nueva agenda sobre la vejez y el envejecimiento activo. Una mirada multidimensional. Intervenciones desde el campo de la educación",
-  "url": "https://archive.org/details/aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez/proyecto-i-nueva-agenda-sobre-vej"
   ]
  }
 ]
