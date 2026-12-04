@@ -1,6 +1,61 @@
 [
  {
   "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-biologia-comportamiento-desarrollo-aprendizaje",
+  "tipo": "libro",
+  "titulo": "Biología. Comportamiento, desarrollo y aprendizaje",
+  "url": "https://archive.org/details/aurzane-bib-biologia-comportamiento-desarrollo-aprendizaje",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-biologia-comportamiento-desarrollo-aprendizaje/biologia-comportamient"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-the-mind-game-english",
+  "tipo": "libro",
+  "titulo": "The Mind Game English",
+  "url": "https://archive.org/details/the-mind-game-english",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-mind-game-english/Dimagh-Ki-Baazi-Roman-Urdu.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-cuaderno-orientaciones-familias-docentes",
+  "tipo": "libro",
+  "titulo": "Cuaderno de orientaciones para familias y docentes",
+  "url": "https://archive.org/details/aurzane-bib-cuaderno-orientaciones-familias-docentes",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 24 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-cuaderno-orientaciones-familias-docentes/cuaderno-orientaciones-famil"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-terapia-psicoanalitica-febrero-2021",
+  "tipo": "libro",
+  "titulo": "Terapia psicoanalítica, febrero 2021",
+  "url": "https://archive.org/details/aurzane-bib-terapia-psicoanalitica-febrero-2021",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 32 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-terapia-psicoanalitica-febrero-2021/terapia-psicoanalitica-febrero-20"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-ciberacoso-uso-problematico-redes-sociales-virtuales",
+  "tipo": "libro",
+  "titulo": "Ciberacoso, uso problemático de redes sociales virtuales e ideación suicida en adolescentes",
+  "url": "https://archive.org/details/aurzane-bib-ciberacoso-uso-problematico-redes-sociales-virtuales",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-ciberacoso-uso-problematico-redes-sociales-virtuales/ciberacoso-uso-p"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
   "id": "pmc-PMC13825885",
   "tipo": "estudio",
   "titulo": "Beyond low phytate: phytic acid–mineral balance as a target for nutritional resilience under climate change",
@@ -3229,61 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-arte/psicologia-arte.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-directrices-salud-mental-adolescentes",
-  "tipo": "libro",
-  "titulo": "Directrices sobre las intervenciones de promoción y prevención en materia de salud mental para adolescentes",
-  "url": "https://archive.org/details/aurzane-bib-directrices-salud-mental-adolescentes",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-directrices-salud-mental-adolescentes/directrices-salud-mental-adoles"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-estrategias-acompanamiento-tutorial-desarrollo-emociones-con",
-  "tipo": "libro",
-  "titulo": "Estrategias de acompañamiento tutorial para el desarrollo de las emociones en el contexto de las prácticas de formación del profesorado",
-  "url": "https://archive.org/details/aurzane-bib-estrategias-acompanamiento-tutorial-desarrollo-emociones-con",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-estrategias-acompanamiento-tutorial-desarrollo-emociones-con/estrateg"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-pedagogias-sensibles-sabores-saberes-cuerpo-educacion",
-  "tipo": "libro",
-  "titulo": "Pedagogías sensibles: Sabores y saberes del cuerpo y la educación",
-  "url": "https://archive.org/details/aurzane-bib-pedagogias-sensibles-sabores-saberes-cuerpo-educacion",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-abuso-explotacion-sexual-adolescentes-violencia-sexual/abuso-explotac"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-nada-nosotros-sin-nosotros-discapacidades-educacion",
-  "tipo": "libro",
-  "titulo": "Nada para nosotros sin nosotros: discapacidades y educación superior; un análisis crítico",
-  "url": "https://archive.org/details/aurzane-bib-nada-nosotros-sin-nosotros-discapacidades-educacion",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-informe-mundial-sobre-salud-mental-transformar/informe-mundial-sobre-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-jasp-estadistica",
-  "tipo": "libro",
-  "titulo": "Análisis estadístico con JASP: una guía para estudiantes",
-  "url": "https://archive.org/details/aurzane-bib-jasp-estadistica",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-informe-mundial-sobre-salud-mental-transformar/informe-mundial-sobre-"
   ]
  }
 ]
