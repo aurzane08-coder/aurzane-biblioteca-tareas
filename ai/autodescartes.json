@@ -1,6 +1,61 @@
 [
  {
   "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-infancias-contemporaneas-retos-educativos",
+  "tipo": "libro",
+  "titulo": "Infancias contemporáneas. Retos educativos",
+  "url": "https://archive.org/details/aurzane-bib-infancias-contemporaneas-retos-educativos",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-desarrollo/psicologia-desarrollo.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-psicologia-desarrollo",
+  "tipo": "libro",
+  "titulo": "Psicología del desarrollo",
+  "url": "https://archive.org/details/aurzane-bib-psicologia-desarrollo",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 24 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-desarrollo/psicologia-desarrollo.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-aplicaciones-realidad-virtual-psicologia-clinica",
+  "tipo": "libro",
+  "titulo": "Aplicaciones de la realidad virtual en psicología clínica",
+  "url": "https://archive.org/details/aurzane-bib-aplicaciones-realidad-virtual-psicologia-clinica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 32 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-aplicaciones-realidad-virtual-psicologia-clinica/aplicaciones-realida"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-desarrollo-evolutivo-psicopatologia-infanto-juvenil",
+  "tipo": "libro",
+  "titulo": "Desarrollo evolutivo y psicopatología infanto-juvenil",
+  "url": "https://archive.org/details/aurzane-bib-desarrollo-evolutivo-psicopatologia-infanto-juvenil",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 45 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-desarrollo-evolutivo-psicopatologia-infanto-juvenil/desarrollo-evolut"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-aurzane-bib-decalogo-estudiantes-claves-gestionar-tus-niveles",
+  "tipo": "libro",
+  "titulo": "Decálogo para las estudiantes. Claves para gestionar tus niveles de estrés académico",
+  "url": "https://archive.org/details/aurzane-bib-decalogo-estudiantes-claves-gestionar-tus-niveles",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-decalogo-estudiantes-claves-gestionar-tus-niveles/decalogo-estudiante"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
   "id": "ia-El-Monstruo-de-liverpool_202612",
   "tipo": "libro",
   "titulo": "EL MONSTRUO DE LIVERPOOL",
@@ -3229,61 +3284,6 @@
   "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-psicologo-crisis-de-la-vida/psicologo-crisis-de-la-vida.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-politicas-intersectoriales-abordaje-integral-salud-mental",
-  "tipo": "libro",
-  "titulo": "Políticas intersectoriales para el abordaje integral en salud mental: La complejidad de la acción conjunta",
-  "url": "https://archive.org/details/aurzane-bib-politicas-intersectoriales-abordaje-integral-salud-mental",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-politicas-intersectoriales-abordaje-integral-salud-mental/politicas-i"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-autogestion-emocional",
-  "tipo": "libro",
-  "titulo": "Autogestión emocional",
-  "url": "https://archive.org/details/aurzane-bib-autogestion-emocional",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 24 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-autogestion-emocional/autogestion-emocional.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-decalogo-profesorado-claves-ayudar-tus-estudiantes",
-  "tipo": "libro",
-  "titulo": "Decálogo para el profesorado. Claves para ayudar a tus estudiantes en la gestión de sus niveles de estrés académico",
-  "url": "https://archive.org/details/aurzane-bib-decalogo-profesorado-claves-ayudar-tus-estudiantes",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-decalogo-profesorado-claves-ayudar-tus-estudiantes/decalogo-profesora"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-duelo-ficcion-seleccion-textos",
-  "tipo": "libro",
-  "titulo": "El Duelo En La Ficción. Seleccion Textos",
-  "url": "https://archive.org/details/aurzane-bib-duelo-ficcion-seleccion-textos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-duelo-ficcion-seleccion-textos/duelo-ficcion-seleccion-textos.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-mapas-mentales-septiembre-2016",
-  "tipo": "libro",
-  "titulo": "Mapas mentales, septiembre 2016",
-  "url": "https://archive.org/details/aurzane-bib-mapas-mentales-septiembre-2016",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mapas-mentales-septiembre-2016/mapas-mentales-septiembre-2016.pdf"
   ]
  }
 ]
