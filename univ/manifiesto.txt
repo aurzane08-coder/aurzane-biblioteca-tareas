@@ -4812,7 +4812,6 @@
 ./croacia/catholic-university-of-croatia/index.html
 ./croacia/ciudad/donji-grad/index.html
 ./croacia/ciudad/dubrovnik/index.html
-./croacia/ciudad/rijeka/index.html
 ./croacia/ciudad/zagreb/index.html
 ./croacia/ekonomski-fakultet-zagreb/index.html
 ./croacia/faculty-of-electrical-engineering-and-computing-in-zagreb/index.html
@@ -4823,7 +4822,7 @@
 ./croacia/institute-of-croatian-language-and-linguistics/index.html
 ./croacia/juraj-dobrila-university-of-pula/index.html
 ./croacia/libertas-international-university/index.html
-./croacia/polytechnic-of-rijeka/index.html
+./croacia/polytecnic-in-pozega/index.html
 ./croacia/tehnicko-veleuciliste-u-zagrebu/index.html
 ./croacia/university-north/index.html
 ./croacia/university-of-applied-health-sciences/index.html
@@ -4920,6 +4919,7 @@
 ./datos/app/rs.json
 ./datos/app/ru.json
 ./datos/app/sa.json
+./datos/app/salidas.json
 ./datos/app/se.json
 ./datos/app/sg.json
 ./datos/app/si.json
@@ -9352,7 +9352,6 @@
 ./filipinas/universidad-de-la-salle/index.html
 ./filipinas/universidad-de-santo-tomas/index.html
 ./finlandia/abo-akademi-university/index.html
-./finlandia/arcada-university-of-applied-sciences/index.html
 ./finlandia/ciudad/helsinki/index.html
 ./finlandia/ciudad/jyvaskyla/index.html
 ./finlandia/ciudad/oulu/index.html
@@ -9369,6 +9368,7 @@
 ./finlandia/lab-university-of-applied-sciences/index.html
 ./finlandia/lappeenranta-lahti-university-of-technology/index.html
 ./finlandia/laurea-university-of-applied-sciences/index.html
+./finlandia/novia-university-of-applied-sciences/index.html
 ./finlandia/oulu-university-of-applied-sciences/index.html
 ./finlandia/satakunta-university-of-applied-sciences/index.html
 ./finlandia/savonia-university-of-applied-sciences/index.html
@@ -9941,6 +9941,7 @@
 ./india/utkal-university/index.html
 ./india/visva-bharati-university/index.html
 ./indonesia/andalas-university/index.html
+./indonesia/atma-jaya-university-yogyakarta/index.html
 ./indonesia/bandung-institute-of-technology/index.html
 ./indonesia/bandung-islamic-university/index.html
 ./indonesia/binus-university/index.html
@@ -9967,7 +9968,7 @@
 ./indonesia/lambung-mangkurat-university/index.html
 ./indonesia/lampung-university/index.html
 ./indonesia/malikussaleh-university/index.html
-./indonesia/mercu-buana-university/index.html
+./indonesia/medan-area-university/index.html
 ./indonesia/muhammadiyah-university-of-makassar/index.html
 ./indonesia/muhammadiyah-university-of-surakarta/index.html
 ./indonesia/muhammadiyah-university-of-yogyakarta/index.html
@@ -9978,6 +9979,7 @@
 ./indonesia/sam-ratulangi-university/index.html
 ./indonesia/sanata-dharma-university/index.html
 ./indonesia/satya-wacana-christian-university/index.html
+./indonesia/soegijapranata-catholic-university/index.html
 ./indonesia/sriwijaya-university/index.html
 ./indonesia/state-university-of-gorontalo/index.html
 ./indonesia/state-university-of-jakarta/index.html
@@ -9997,10 +9999,8 @@
 ./indonesia/uin-sunan-ampel-surabaya/index.html
 ./indonesia/universitas-ahmad-dahlan/index.html
 ./indonesia/universitas-airlangga/index.html
-./indonesia/universitas-bina-sarana-informatika/index.html
 ./indonesia/universitas-gadjah-mada/index.html
 ./indonesia/universitas-halu-oleo/index.html
-./indonesia/universitas-indraprasta-pgri/index.html
 ./indonesia/universitas-islam-indonesia/index.html
 ./indonesia/universitas-islam-negeri-alauddin-makassar/index.html
 ./indonesia/universitas-islam-negeri-maulana-malik-ibrahim/index.html
@@ -10009,9 +10009,9 @@
 ./indonesia/universitas-islam-negeri-sumatera-utara/index.html
 ./indonesia/universitas-jambi/index.html
 ./indonesia/universitas-jember/index.html
+./indonesia/universitas-katolik-widya-mandala-surabaya/index.html
 ./indonesia/universitas-muhammadiyah-malang/index.html
 ./indonesia/universitas-muhammadiyah-sidoarjo/index.html
-./indonesia/universitas-muhammadiyah-sumatera-utara/index.html
 ./indonesia/universitas-muslim-indonesia/index.html
 ./indonesia/universitas-negeri-padang/index.html
 ./indonesia/universitas-negeri-surabaya/index.html
@@ -10503,13 +10503,13 @@
 ./letonia/latvia-university-of-life-sciences-and-technologies/index.html
 ./letonia/latvian-state-forest-research-institute-silava/index.html
 ./letonia/rezekne-academy-of-technologies/index.html
+./letonia/riga-graduate-school-of-law/index.html
 ./letonia/riga-stradins-university/index.html
 ./letonia/riga-technical-university/index.html
 ./letonia/riseba-university-of-applied-sciences/index.html
 ./letonia/transport-and-telecommunication-institute/index.html
 ./letonia/turiba-university/index.html
 ./letonia/university-of-latvia/index.html
-./letonia/university-of-liepaja/index.html
 ./letonia/ventspils-university-of-applied-sciences/index.html
 ./libano/al-maaref-university/index.html
 ./libano/american-university-of-beirut/index.html
@@ -15559,6 +15559,7 @@
 ./noruega/bi-norwegian-business-school/index.html
 ./noruega/ciudad/bergen/index.html
 ./noruega/ciudad/oslo/index.html
+./noruega/ciudad/trondheim/index.html
 ./noruega/escuela-noruega-de-economia/index.html
 ./noruega/h-yskolen-kristiania/index.html
 ./noruega/index.html
@@ -15568,6 +15569,7 @@
 ./noruega/norwegian-school-of-sport-sciences/index.html
 ./noruega/norwegian-university-of-life-sciences/index.html
 ./noruega/oslomet-oslo-metropolitan-university/index.html
+./noruega/queen-maud-university-college/index.html
 ./noruega/stfold-university-of-applied-sciences/index.html
 ./noruega/universidad-artica-de-noruega/index.html
 ./noruega/universidad-de-bergen/index.html
@@ -16680,7 +16682,6 @@
 ./suecia/world-maritime-university/index.html
 ./suiza/bern-university-of-applied-sciences-bfh/index.html
 ./suiza/ciudad/berna/index.html
-./suiza/ciudad/fribourg/index.html
 ./suiza/ciudad/geneva/index.html
 ./suiza/ciudad/lausana/index.html
 ./suiza/ciudad/lausanne/index.html
@@ -16701,7 +16702,6 @@
 ./suiza/lucerne-university-of-applied-sciences-and-arts/index.html
 ./suiza/padagogische-hochschule-bern/index.html
 ./suiza/padagogische-hochschule-fhnw/index.html
-./suiza/school-of-engineering-and-architecture-of-fribourg/index.html
 ./suiza/swiss-finance-institute/index.html
 ./suiza/unidistance-suisse/index.html
 ./suiza/universidad-de-basilea-universitat-basel/index.html
@@ -16808,6 +16808,7 @@
 ./taiwan/chung-hua-university/index.html
 ./taiwan/chung-shan-medical-university/index.html
 ./taiwan/chung-yuan-christian-university/index.html
+./taiwan/ciudad/chiayi-city/index.html
 ./taiwan/ciudad/douliu/index.html
 ./taiwan/ciudad/hsinchu/index.html
 ./taiwan/ciudad/hualien-city/index.html
@@ -16826,6 +16827,7 @@
 ./taiwan/mackay-medical-university/index.html
 ./taiwan/ming-chi-university-of-technology/index.html
 ./taiwan/ming-chuan-university/index.html
+./taiwan/nanhua-university/index.html
 ./taiwan/national-central-university/index.html
 ./taiwan/national-changhua-university-of-education/index.html
 ./taiwan/national-cheng-kung-university/index.html
@@ -16838,7 +16840,6 @@
 ./taiwan/national-dong-hwa-university/index.html
 ./taiwan/national-formosa-university/index.html
 ./taiwan/national-ilan-university/index.html
-./taiwan/national-kaohsiung-first-university-of-science-and-technology/index.html
 ./taiwan/national-kaohsiung-normal-university/index.html
 ./taiwan/national-kaohsiung-university-of-applied-sciences/index.html
 ./taiwan/national-kaohsiung-university-of-science-and-technology/index.html
@@ -16915,7 +16916,6 @@
 ./ucrania/ciudad/lviv/index.html
 ./ucrania/ciudad/odesa/index.html
 ./ucrania/ciudad/ternopil/index.html
-./ucrania/ciudad/vinnytsia/index.html
 ./ucrania/danylo-halytsky-lviv-national-medical-university/index.html
 ./ucrania/dragomanov-ukrainian-state-university/index.html
 ./ucrania/i-horbachevsky-ternopil-national-medical-university/index.html
@@ -16930,7 +16930,6 @@
 ./ucrania/lviv-polytechnic-national-university/index.html
 ./ucrania/lviv-university/index.html
 ./ucrania/national-aerospace-university-kharkiv-aviation-institute/index.html
-./ucrania/national-pirogov-memorial-medical-university-vinnytsya/index.html
 ./ucrania/national-technical-university-kharkiv-polytechnic-institute/index.html
 ./ucrania/national-technical-university-of-ukraine-igor-sikorsky-kyiv-polytechnic-institute/index.html
 ./ucrania/national-university-kyiv-aviation-institute/index.html
@@ -16939,6 +16938,7 @@
 ./ucrania/o-m-beketov-national-university-of-urban-economy-in-kharkiv/index.html
 ./ucrania/odes-polytechnic-national-university/index.html
 ./ucrania/odesa-i-i-mechnikov-national-university/index.html
+./ucrania/odessa-national-economics-university/index.html
 ./ucrania/oles-honchar-dnipro-national-university/index.html
 ./ucrania/shupyk-national-healthcare-university-of-ukraine/index.html
 ./ucrania/state-university-of-trade-and-economics/index.html
