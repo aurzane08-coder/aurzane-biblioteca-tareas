@@ -1,85 +1,5 @@
 [
  {
-  "consulta": "superar la adversidad: el poder de la resiliencia",
-  "titulo": "Cómo superar la adversidad en España: claves de resiliencia mental",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "test",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades holandesas",
-  "titulo": "Estudiar en universidades de Países Bajos desde España: guía y grados",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidad en estados unidos",
-  "titulo": "Cómo entrar a la universidad en EE. UU. siendo hispano",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "USA",
-  "pais_nombre": "Estados Unidos (hispanohablantes)",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "esencialismo greg mckeown resumen",
-  "titulo": "Resumen de Esencialismo: Cómo enfocarte en lo importante",
-  "mundo": "learn",
-  "test": "habitos",
-  "oferta": "libros",
-  "pais": "USA",
-  "pais_nombre": "Estados Unidos (hispanohablantes)",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "universidades privadas caba",
-  "titulo": "Universidades privadas en CABA: guía completa para elegir carrera en Argentina",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "en tiempos de estrés haz lo que importa pdf",
-  "titulo": "Cómo manejar el estrés laboral y académico en Argentina con ACT",
-  "mundo": "mind",
-  "test": "estres",
-  "oferta": "libros",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-11-09"
- },
- {
-  "consulta": "insomnio en adolescentes",
-  "titulo": "Insomnio en adolescentes: causas, consecuencias y cómo ayudarlos a dormir",
-  "mundo": "live",
-  "test": "sueno",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "universidades en parís",
-  "titulo": "Estudiar en París: guía completa de universidades y oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-10"
- },
- {
   "consulta": "universidades amsterdam",
   "titulo": "Universidades en Ámsterdam: carreras, requisitos y vida estudiantil",
   "mundo": "nexus",
@@ -1850,5 +1770,81 @@
   "pais_nombre": "República Dominicana",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-03"
+ },
+ {
+  "consulta": "doble grado en derecho y ade notas de corte",
+  "titulo": "Doble Grado en Derecho y ADE: Notas de Corte y Salidas Profesionales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "grau audiologia general",
+  "titulo": "Grado en Audiología General: Qué es, Asignaturas y Salidas Laborales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "estudios de licenciatura en parís",
+  "titulo": "Estudiar en París: Guía para cursar una licenciatura en Francia",
+  "mundo": "learn",
+  "test": "",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "carreras tecnicas",
+  "titulo": "Carreras técnicas en Estados Unidos: Opciones y salidas laborales",
+  "mundo": "build",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "USA",
+  "pais_nombre": "Estados Unidos (hispanohablantes)",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "estudiar en estados unidos desde argentina",
+  "titulo": "Cómo estudiar en universidades de Estados Unidos desde Argentina",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "ansiedad por examenes finales universidad",
+  "titulo": "Cómo superar la ansiedad por exámenes en la facultad en Argentina",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "cuantas universidades hay en panama",
+  "titulo": "Sistema de universidades en Panamá: guía para elegir carrera",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "universidades abiertas panamá",
+  "titulo": "Cómo acceder a universidades en Panamá: requisitos y opciones",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-04"
  }
 ]

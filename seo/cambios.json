@@ -24,7 +24,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "clics": 0,
    "impresiones": 2597,
    "ctr": 0.0,
@@ -50,7 +50,14 @@
   "consultas": [
    "texas a"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-04",
+   "clics": 0,
+   "impresiones": 106,
+   "ctr": 0.0,
+   "posicion": 11.1
+  }
  },
  {
   "fecha": "2026-11-15",
@@ -3786,6 +3793,191 @@
    "lamar tech",
    "lamar universidad carreras",
    "lamar university majors"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
+  "antes": {
+   "titulo": "Mejor la ausencia, de Edurne Portela: ficha del libro",
+   "desc": "Una niña crece en una familia violenta en el País Vasco de los ochenta. Útil para analizar: violencia familiar y memoria. Ficha del libro y dónde conseguirlo.",
+   "clics": 0,
+   "impresiones": 51,
+   "ctr": 0.0,
+   "posicion": 10.4
+  },
+  "despues": {
+   "titulo": "Mejor la ausencia, Edurne Portela | Aurzane",
+   "desc": "Análisis de mejor la ausencia, la novela de Edurne Portela sobre violencia familiar en el País Vasco de los ochenta. Ficha del libro."
+  },
+  "motivo": "El nuevo título incluye las palabras clave exactas y la marca dentro del límite, y la descripción detalla el contenido real de la ficha sin prometer descargas.",
+  "consultas": [
+   "mejor la ausencia",
+   "mejor la ausencia libro",
+   "mejor la ausencia edurne portela",
+   "edurne portela mejor la ausencia",
+   "libro mejor la ausencia"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/avila-university/",
+  "antes": {
+   "titulo": "Avila University: admisión 88 %, costes y becas",
+   "desc": "Avila University (Kansas City, Misuri): tasa de admisión del 88 %, precio neto medio de 16.675 $ al año, 40 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 64,
+   "ctr": 0.0,
+   "posicion": 17.8
+  },
+  "despues": {
+   "titulo": "Avila University: admisión, costes y carreras",
+   "desc": "Descubre la tasa de admisión, el coste medio y las carreras de Avila University en Misuri. Toda la información oficial para estudiantes internacionales."
+  },
+  "motivo": "El nuevo título es conciso, directo a la búsqueda exacta del usuario y cabe perfectamente en el límite, mientras que la descripción mejora el gancho resolviendo la intención informativa sin prometer e",
+  "consultas": [
+   "avila university"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/union-university/",
+  "antes": {
+   "titulo": "Union University: admisión 60 %, costes y becas",
+   "desc": "Union University (Jackson, Tennessee): tasa de admisión del 60 %, precio neto medio de 22.995 $ al año, 98 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 61,
+   "ctr": 0.0,
+   "posicion": 12.9
+  },
+  "despues": {
+   "titulo": "Union University: admisión, costes y carreras | AURZANE",
+   "desc": "Conoce los datos de Union University en Tennessee: tasa de admisión del 60 por ciento, precios, becas y carreras para estudiantes internacionales."
+  },
+  "motivo": "Se optimiza el título para incluir términos clave de búsqueda como admisión y carreras respetando el límite de caracteres, y la descripción detalla la información útil sin prometer contenido inexisten",
+  "consultas": [
+   "union university",
+   "carreras de la uni",
+   "union university location",
+   "union masters programs",
+   "union university california"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/chattanooga-state-community-college/",
+  "antes": {
+   "titulo": "Chattanooga State Community College: admisión, costes",
+   "desc": "Chattanooga State Community College (Chattanooga, Tennessee): precio neto medio de 5.286 $ al año, 25 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 60,
+   "ctr": 0.0,
+   "posicion": 16.3
+  },
+  "despues": {
+   "titulo": "Chattanooga State Community College: admisión y costes",
+   "desc": "Información oficial sobre Chattanooga State Community College: carreras, precios netos y cómo estudiar en esta universidad de estados unidos."
+  },
+  "motivo": "Se ajusta estrictamente a los datos reales de la página, incluye palabras clave principales en español y cumple con los límites de longitud.",
+  "consultas": [
+   "technical schools chattanooga",
+   "career college business in chattanooga tn",
+   "colleges chattanooga",
+   "chattanooga state cc",
+   "chattanooga state community college"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/thiel-college/",
+  "antes": {
+   "titulo": "Thiel College: admisión 72 %, costes y becas",
+   "desc": "Thiel College (Greenville, Pensilvania): tasa de admisión del 72 %, precio neto medio de 24.478 $ al año, 46 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 59,
+   "ctr": 0.0,
+   "posicion": 15.2
+  },
+  "despues": {
+   "titulo": "Thiel College: admisión, costes y becas | AURZANE",
+   "desc": "Descubre Thiel College en Pensilvania: tasa de admisión del 72 por ciento, precios, carreras y cómo acceder siendo estudiante internacional."
+  },
+  "motivo": "El nuevo título incluye la marca dentro del límite y la descripción responde exactamente a la intención de búsqueda transaccional e informativa.",
+  "consultas": [
+   "thiel college"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/loras-college/",
+  "antes": {
+   "titulo": "Loras College: admisión 100 %, costes y becas",
+   "desc": "Loras College (Dubuque, Iowa): tasa de admisión del 100 %, precio neto medio de 22.910 $ al año, 43 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 59,
+   "ctr": 0.0,
+   "posicion": 11.2
+  },
+  "despues": {
+   "titulo": "Loras College: admisión, costes y becas | Aurzane",
+   "desc": "Descubre Loras College en Iowa: tasa de admisión, costes reales, carreras y datos oficiales para estudiar allí si eres estudiante internacional."
+  },
+  "motivo": "Se ajusta estrictamente al límite de caracteres, incluye la marca, usa mayúsculas solo en la primera palabra y nombres propios, y responde directamente a la intención de búsqueda transaccional e infor",
+  "consultas": [
+   "loras college"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/university-of-chicago/",
+  "antes": {
+   "titulo": "University of Chicago: admisión 4 %, costes y becas",
+   "desc": "University of Chicago (Chicago, Illinois): tasa de admisión del 4 %, precio neto medio de 16.776 $ al año, 167 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 58,
+   "ctr": 0.0,
+   "posicion": 19.3
+  },
+  "despues": {
+   "titulo": "Universidades en Chicago: carreras y costes | Aurzane",
+   "desc": "Descubre las universidades de Chicago, incluyendo la University of Chicago. Carreras, tasa de admisión, costes y becas para estudiantes extranjeros."
+  },
+  "motivo": "Se ajusta a las intenciones de búsqueda informales sobre universidades en Chicago y datos clave de admisión sin superar los límites de caracteres.",
+  "consultas": [
+   "universidad de chicago carreras",
+   "universidades de chicago",
+   "universidades en chicago",
+   "que universidades hay en chicago",
+   "chicago universidades"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-04",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/mission-university/",
+  "antes": {
+   "titulo": "Mission University: admisión, costes y becas",
+   "desc": "Mission University (Springfield, Misuri): precio neto medio de 20.431 $ al año, 22 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 58,
+   "ctr": 0.0,
+   "posicion": 17.4
+  },
+  "despues": {
+   "titulo": "Mission University: admisión, costes y becas",
+   "desc": "Descubre los datos oficiales de Mission University en Misuri: precio, carreras y como estudiar alli siendo extranjero. Toda la información."
+  },
+  "motivo": "El titulo mantiene la intencion exacta de la busqueda principal sin superar los 60 caracteres y la descripcion detalla con precision el contenido real de la pagina web superando los 120 caracteres.",
+  "consultas": [
+   "mission university",
+   "mision universitaria"
   ],
   "via": "univ"
  }
