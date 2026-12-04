@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03",
+ "generado": "2026-12-04",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,156 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-cien-anos-de-soledad-gabriel-garcia-marquez",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cien-anos-de-soledad-gabriel-garcia-marquez/",
+   "titulo": "Cien años de soledad",
+   "autor": "Gabriel García Márquez",
+   "ganchos": [
+    "Libro recomendado: Cien años de soledad",
+    "Cien años de soledad, de Gabriel García Márquez",
+    "¿Qué leer este mes? Cien años de soledad"
+   ],
+   "texto": "Es perfecto para quienes buscan perderse en la magia de la literatura hispanoamericana a través de varias generaciones de la familia Buendía.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-la-sombra-del-viento-carlos-ruiz-zafon",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-sombra-del-viento-carlos-ruiz-zafon/",
+   "titulo": "La sombra del viento",
+   "autor": "Carlos Ruiz Zafón",
+   "ganchos": [
+    "Libro recomendado: La sombra del viento",
+    "La sombra del viento, de Carlos Ruiz Zafón",
+    "¿Qué leer este mes? La sombra del viento"
+   ],
+   "texto": "Es para los lectores que disfrutan de las novelas de misterio ambientadas en callejones góticos y librerías secretas. Aporta una trama envolvente y muy visual que rinde homenaje al amor por los libros en la Barcelona de posguerra.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-1984-george-orwell",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/1984-george-orwell/",
+   "titulo": "1984",
+   "autor": "George Orwell",
+   "ganchos": [
+    "Libro recomendado: 1984",
+    "1984, de George Orwell",
+    "¿Qué leer este mes? 1984"
+   ],
+   "texto": "Resulta esencial para quienes se interesan por la política y la defensa de las libertades fundamentales frente al poder totalitario.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-el-principito-antoine-de-saint-exupery",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-principito-antoine-de-saint-exupery/",
+   "titulo": "El principito",
+   "autor": "Antoine de Saint-Exupéry",
+   "ganchos": [
+    "Libro recomendado: El principito",
+    "El principito, de Antoine de Saint-Exupéry",
+    "¿Qué leer este mes? El principito"
+   ],
+   "texto": "Es una lectura imprescindible tanto para niños como para adultos que desean reconectar con la esencia de la vida. Aporta enseñanzas entrañables y profundas sobre la amistad, el amor y la importancia de mirar con el corazón.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-patria-fernando-aramburu",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/patria-fernando-aramburu/",
+   "titulo": "Patria",
+   "autor": "Fernando Aramburu",
+   "ganchos": [
+    "Libro recomendado: Patria",
+    "Patria, de Fernando Aramburu",
+    "¿Qué leer este mes? Patria"
+   ],
+   "texto": "Va dirigido a quienes buscan comprender el impacto humano y social del terrorismo en el País Vasco a través de vidas cotidianas.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-los-pilares-de-la-tierra-ken-follett",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/los-pilares-de-la-tierra-ken-follett/",
+   "titulo": "Los pilares de la Tierra",
+   "autor": "Ken Follett",
+   "ganchos": [
+    "Libro recomendado: Los pilares de la Tierra",
+    "Los pilares de la Tierra, de Ken Follett",
+    "¿Qué leer este mes? Los pilares de la Tierra"
+   ],
+   "texto": "Atrae a quienes disfrutan de las novelas históricas monumentales repletas de intrigas, pasiones y luchas de poder en la Edad Media.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
    "id": "lectura-mentalidad-mamba-los-secretos-de-mi-exito-kobe-bryant",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -22198,31 +22348,6 @@
    "alta": "2026-11-09"
   },
   {
-   "id": "lectura-cien-anos-de-soledad-gabriel-garcia-marquez",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/cien-anos-de-soledad-gabriel-garcia-marquez/",
-   "titulo": "Cien años de soledad",
-   "autor": "Gabriel García Márquez",
-   "ganchos": [
-    "Libro recomendado: Cien años de soledad",
-    "Cien años de soledad, de Gabriel García Márquez",
-    "¿Qué leer este mes? Cien años de soledad"
-   ],
-   "texto": "Es perfecto para quienes buscan perderse en la magia de la literatura hispanoamericana a través de varias generaciones de la familia Buendía.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
    "id": "lectura-sobre-el-duelo-y-el-dolor-elisabeth-kubler-ross",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -22248,106 +22373,6 @@
    "alta": "2026-11-09"
   },
   {
-   "id": "lectura-la-sombra-del-viento-carlos-ruiz-zafon",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/la-sombra-del-viento-carlos-ruiz-zafon/",
-   "titulo": "La sombra del viento",
-   "autor": "Carlos Ruiz Zafón",
-   "ganchos": [
-    "Libro recomendado: La sombra del viento",
-    "La sombra del viento, de Carlos Ruiz Zafón",
-    "¿Qué leer este mes? La sombra del viento"
-   ],
-   "texto": "Es para los lectores que disfrutan de las novelas de misterio ambientadas en callejones góticos y librerías secretas. Aporta una trama envolvente y muy visual que rinde homenaje al amor por los libros en la Barcelona de posguerra.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-1984-george-orwell",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/1984-george-orwell/",
-   "titulo": "1984",
-   "autor": "George Orwell",
-   "ganchos": [
-    "Libro recomendado: 1984",
-    "1984, de George Orwell",
-    "¿Qué leer este mes? 1984"
-   ],
-   "texto": "Resulta esencial para quienes se interesan por la política y la defensa de las libertades fundamentales frente al poder totalitario.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-el-principito-antoine-de-saint-exupery",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/el-principito-antoine-de-saint-exupery/",
-   "titulo": "El principito",
-   "autor": "Antoine de Saint-Exupéry",
-   "ganchos": [
-    "Libro recomendado: El principito",
-    "El principito, de Antoine de Saint-Exupéry",
-    "¿Qué leer este mes? El principito"
-   ],
-   "texto": "Es una lectura imprescindible tanto para niños como para adultos que desean reconectar con la esencia de la vida. Aporta enseñanzas entrañables y profundas sobre la amistad, el amor y la importancia de mirar con el corazón.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-patria-fernando-aramburu",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/patria-fernando-aramburu/",
-   "titulo": "Patria",
-   "autor": "Fernando Aramburu",
-   "ganchos": [
-    "Libro recomendado: Patria",
-    "Patria, de Fernando Aramburu",
-    "¿Qué leer este mes? Patria"
-   ],
-   "texto": "Va dirigido a quienes buscan comprender el impacto humano y social del terrorismo en el País Vasco a través de vidas cotidianas.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
    "id": "lectura-la-casa-de-los-espiritus-isabel-allende",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -22361,31 +22386,6 @@
     "¿Qué leer este mes? La casa de los espíritus"
    ],
    "texto": "Es para lectores que aprecian las sagas familiares intensas marcadas por la pasión, la política y el realismo mágico.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-los-pilares-de-la-tierra-ken-follett",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/los-pilares-de-la-tierra-ken-follett/",
-   "titulo": "Los pilares de la Tierra",
-   "autor": "Ken Follett",
-   "ganchos": [
-    "Libro recomendado: Los pilares de la Tierra",
-    "Los pilares de la Tierra, de Ken Follett",
-    "¿Qué leer este mes? Los pilares de la Tierra"
-   ],
-   "texto": "Atrae a quienes disfrutan de las novelas históricas monumentales repletas de intrigas, pasiones y luchas de poder en la Edad Media.",
    "hashtags": [
     "LibrosRecomendados",
     "QueLeer",
@@ -55730,6 +55730,64 @@
    "alta": "2026-12-02"
   },
   {
+   "id": "frase-f642cb3f",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-e13bca7f08",
+   "titulo": "Si la verdad es nuestro más preciado tesoro, bien haremos en economizarla.",
+   "autor": "Mark Twain",
+   "libro": "",
+   "ganchos": [
+    "Si la verdad es nuestro más preciado tesoro, bien haremos en economizarla.",
+    "Si la verdad es nuestro más preciado tesoro, bien haremos en economizarla.",
+    "Si la verdad es nuestro más preciado tesoro, bien haremos en economizarla."
+   ],
+   "texto": "Si la verdad es nuestro más preciado tesoro, bien haremos en economizarla.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "clouds above",
+   "alta": "2026-12-04"
+  },
+  {
+   "id": "cur-450259f2df",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13825992/",
+   "titulo": "¿Los entrenadores de élite sufren daño moral?",
+   "ganchos": [
+    "¿Los entrenadores de élite sufren daño moral?",
+    "¿Los entrenadores de élite sufren daño moral? 🧠",
+    "El burnout en entrenadores de alto rendimiento se vincula al daño moral por dilemas éticos"
+   ],
+   "texto": "El burnout en entrenadores de alto rendimiento se vincula al daño moral por dilemas éticos y quiebres de confianza en su trabajo. En el deporte de alto rendimiento, asumir responsabilidades extremas desgasta a los entrenadores. Sentir que se traspasan límites éticos genera un daño moral que contribuye al agotamiento profesional. El estudio analiza la importancia de la confianza en este trabajo.\n\nFuente: Frontiers in Sports and Active Living",
+   "hashtags": [
+    "psicologia",
+    "deporte",
+    "burnout",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El burnout en entrenadores de alto rendimiento se vincula al daño moral por dilemas éticos y quiebres de confianza en su trabajo.",
+   "alta": "2026-12-04"
+  },
+  {
    "id": "cur-cee1d0cb8e",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -57699,48 +57757,6 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
-  },
-  {
-   "id": "auto-aurzane-com-novedades",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/novedades/",
-   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-   "ganchos": [
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
-   ],
-   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-11-22"
-  },
-  {
-   "id": "auto-aurzane-com-mapa",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/mapa/",
-   "titulo": "Mapa de AURZANE: todas las páginas",
-   "ganchos": [
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas"
-   ],
-   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-11-22"
   }
  ]
 }

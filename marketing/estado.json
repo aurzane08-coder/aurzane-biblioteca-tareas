@@ -1849,13 +1849,13 @@
     "threads": "test-ansiedad"
    },
    "2": {
-    "telegram": "auto-aurzane-com-novedades",
-    "bluesky": "auto-aurzane-com-mapa",
-    "mastodon": "biblio-mind",
-    "instagram": "biblio-nexus",
-    "facebook": "biblio-learn",
-    "threads": "biblio-live",
-    "pinterest": "biblio-build"
+    "telegram": "biblio-nexus",
+    "bluesky": "biblio-build",
+    "mastodon": "notas-corte",
+    "instagram": "biblio-mind",
+    "facebook": "biblioteca",
+    "threads": "articulos",
+    "pinterest": "biblio-live"
    },
    "3": {
     "telegram": "frase-5e92407e",
@@ -2194,6 +2194,57 @@
    "9": {
     "tiktok": "frase-027219b8",
     "youtube": "frase-cc205e15"
+   }
+  },
+  "2026-12-17": {
+   "1": {
+    "telegram": "test-satisfaccion",
+    "bluesky": "calc-calorias",
+    "mastodon": "calc-reforma",
+    "instagram": "test-autoestima",
+    "facebook": "test-personalidad",
+    "threads": "test-sueno"
+   },
+   "2": {
+    "telegram": "biblio-live",
+    "bluesky": "notas-corte",
+    "mastodon": "articulos",
+    "instagram": "biblio-learn",
+    "facebook": "biblio-nexus",
+    "threads": "biblio-mind",
+    "pinterest": "universidades"
+   },
+   "3": {
+    "telegram": "frase-f642cb3f",
+    "bluesky": "frase-df3dcd7e",
+    "mastodon": "frase-8ec02657",
+    "instagram": "frase-d87a1b5f",
+    "facebook": "frase-cc205e15",
+    "threads": "frase-353abe5a",
+    "pinterest": "frase-4c7619fe"
+   },
+   "4": {
+    "instagram": "cur-450259f2df",
+    "facebook": "cur-d2a35612f7",
+    "youtube": "cur-b3ea7f7bc0",
+    "telegram": "frase-f642cb3f"
+   },
+   "5": {
+    "instagram": "cur-655f677335",
+    "facebook": "frase-353abe5a",
+    "youtube": "cur-2ef83bb81f",
+    "telegram": "cur-5c8ab626d9"
+   },
+   "6": {
+    "youtube": "cur-1fdabce860"
+   },
+   "7": {
+    "tiktok": "frase-f642cb3f",
+    "youtube": "cur-200cb947c4"
+   },
+   "9": {
+    "tiktok": "frase-0cd72e77",
+    "youtube": "frase-d87a1b5f"
    }
   }
  },
@@ -2582,6 +2633,10 @@
    [
     "2026-12-03",
     "biblio-mind"
+   ],
+   [
+    "2026-12-04",
+    "test-depresion"
    ]
   ],
   "bluesky": [
@@ -2968,6 +3023,10 @@
    [
     "2026-12-03",
     "biblio-live"
+   ],
+   [
+    "2026-12-04",
+    "calc-embarazo"
    ]
   ],
   "mastodon": [
@@ -3354,6 +3413,10 @@
    [
     "2026-12-03",
     "biblio-nexus"
+   ],
+   [
+    "2026-12-04",
+    "test-ansiedad"
    ]
   ],
   "instagram": [
@@ -3676,6 +3739,10 @@
    [
     "2026-12-03",
     "biblio-build"
+   ],
+   [
+    "2026-12-04",
+    "calc-pau"
    ]
   ],
   "facebook": [
@@ -3998,6 +4065,10 @@
    [
     "2026-12-03",
     "articulos"
+   ],
+   [
+    "2026-12-04",
+    "test-sueno"
    ]
   ],
   "pinterest": [
