@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-12-04",
+  "id": "pmc-PMC13831024",
+  "tipo": "estudio",
+  "titulo": "Structured exercise and exercise-based rehabilitation for anxiety, depression and psychological distress in lung cancer patients and survivors: an umbrella revi",
+  "url": "https://europepmc.org/article/PMC/PMC13831024",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13831024.1/PMC13831024.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "pmc-PMC13830628",
+  "tipo": "estudio",
+  "titulo": "App-based mindfulness interventions for smoking cessation: a systematic review",
+  "url": "https://europepmc.org/article/PMC/PMC13830628",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13831024.1/PMC13831024.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-unbroken-uzair-aziz-1",
+  "tipo": "libro",
+  "titulo": "UNBROKEN Uzair Aziz",
+  "url": "https://archive.org/details/unbroken-uzair-aziz-1",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13831024.1/PMC13831024.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ia-unbroken-by-uzair-aziz",
+  "tipo": "libro",
+  "titulo": "UNBROKEN by Uzair Aziz",
+  "url": "https://archive.org/details/unbroken-by-uzair-aziz",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13831024.1/PMC13831024.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-04",
   "id": "ia-aurzane-bib-biologia-comportamiento-desarrollo-aprendizaje",
   "tipo": "libro",
   "titulo": "Biología. Comportamiento, desarrollo y aprendizaje",
@@ -3240,50 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-duelo-ficcion-seleccion-textos/duelo-ficcion-seleccion-textos.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-mapas-mentales-septiembre-2016",
-  "tipo": "libro",
-  "titulo": "Mapas mentales, septiembre 2016",
-  "url": "https://archive.org/details/aurzane-bib-mapas-mentales-septiembre-2016",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mapas-mentales-septiembre-2016/mapas-mentales-septiembre-2016.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez",
-  "tipo": "libro",
-  "titulo": "Proyecto I: una nueva agenda sobre la vejez y el envejecimiento activo. Una mirada multidimensional. Intervenciones desde el campo de la educación",
-  "url": "https://archive.org/details/aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-proyecto-i-nueva-agenda-sobre-vejez/proyecto-i-nueva-agenda-sobre-vej"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-analisis-sistematico-dificultades-aprendizaje",
-  "tipo": "libro",
-  "titulo": "Análisis Sistemático de las Dificultades de Aprendizaje",
-  "url": "https://archive.org/details/aurzane-bib-analisis-sistematico-dificultades-aprendizaje",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 10 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-analisis-sistematico-dificultades-aprendizaje/analisis-sistematico-di"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-psicologia-arte",
-  "tipo": "libro",
-  "titulo": "Psicología del Arte",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-arte",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-arte/psicologia-arte.pdf"
   ]
  }
 ]
