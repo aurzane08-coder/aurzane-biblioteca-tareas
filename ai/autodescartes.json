@@ -1,5 +1,27 @@
 [
  {
+  "fecha": "2026-12-05",
+  "id": "ia-Los-Suen-os-de-daniela_202612",
+  "tipo": "libro",
+  "titulo": "LOS SUEÑ OS DE DANIELA",
+  "url": "https://archive.org/details/Los-Suen-os-de-daniela_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/los-reflejos-del-alma_202612/LOS%20REFLEJOS%20DEL%20ALMA.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-oro-viejo_202612",
+  "tipo": "libro",
+  "titulo": "ORO VIEJO",
+  "url": "https://archive.org/details/oro-viejo_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/los-reflejos-del-alma_202612/LOS%20REFLEJOS%20DEL%20ALMA.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-04",
   "id": "ia-aurzane-bib-infancias-contemporaneas-retos-educativos",
   "tipo": "libro",
@@ -3262,28 +3284,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 39 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-abordaje-clinico-adicciones-sin-sustancia/abordaje-clinico-adicciones"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-rompiendo-barreras-propuesta-atencion-integral-discapacidade",
-  "tipo": "libro",
-  "titulo": "Rompiendo barreras. Propuesta de atención integral a las discapacidades",
-  "url": "https://archive.org/details/aurzane-bib-rompiendo-barreras-propuesta-atencion-integral-discapacidade",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-vision-binocular-psicoanalisis-filosofia/vision-binocular-psicoanalis"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-barometro-opinion-infancia-manual-su-uso",
-  "tipo": "libro",
-  "titulo": "Barómetro de opinión de la infancia. Manual para su uso",
-  "url": "https://archive.org/details/aurzane-bib-barometro-opinion-infancia-manual-su-uso",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologo-crisis-de-la-vida/psicologo-crisis-de-la-vida.pdf"
   ]
  }
 ]

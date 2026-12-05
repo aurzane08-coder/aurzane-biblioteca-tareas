@@ -26,7 +26,8 @@
   "fw-f0559979fc",
   "fw-206c09583c",
   "fw-b9da63e07a",
-  "fw-e9277c9ea0"
+  "fw-e9277c9ea0",
+  "fw-31fbc00be1"
  ],
  "dias": {
   "2026-11-08": {
@@ -804,6 +805,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1086545.mp3",
     "credito": "«Star Fall», Sunwill (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-05": {
+   "fecha": "2026-12-05",
+   "frase": {
+    "texto": "Nada hay más admirable y heroico, que sacar valor del seno mismo de las desgracias, y revivir con cada golpe que debiera darnos muerte.",
+    "autor": "Louis-Antoine Caraccioli",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-31fbc00be1",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Funciona el mindfulness en la cárcel?",
+    "texto": "Una revisión científica muestra que practicar mindfulness reduce el estrés, la ansiedad y la depresión en personas privadas de libertad. Este tipo de intervenciones basadas en la atención plena ayudan a gestionar mejor las emociones en entornos complejos y de alta presión. La evidencia científica apunta a que mejora el bienestar psicológico incluso en situaciones de confinamiento.",
+    "fuente": "Revista Cuidarte",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13750916/"
+   },
+   "ejercicio": {
+    "titulo": "Meditación guiada de 5 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
+   },
+   "test": {
+    "titulo": "Test de resiliencia gratis (Brief Resilience Scale)",
+    "url": "https://mind.aurzane.com/test-de-resiliencia/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/493581.mp3",
+    "credito": "«When clouds roll in», K4MMERER (Jamendo), CC BY-SA"
    }
   }
  }
