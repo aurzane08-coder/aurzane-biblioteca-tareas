@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-05",
+  "id": "ia-sjet-2-2-999",
+  "tipo": "libro",
+  "titulo": "Leveraging Artificial intelligence (AI) for Stress Management in Peak Athletic Performance: An Integrative Review",
+  "url": "https://archive.org/details/sjet-2-2-999",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/sjet-2-2-999/SJET-2%282%29-999.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
   "id": "ia-aurzane-bib-entre-psicologia-filosofia-william-james-emociones",
   "tipo": "libro",
   "titulo": "Entre la psicología y la filosofía de William James : emociones y creencias",
@@ -3274,16 +3285,5 @@
   "url": "https://doi.org/10.64076/ap261005",
   "motivo": "el título indica actas, resúmenes o material que no es un libro",
   "probados": []
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-the-accusation-of-madness_202611",
-  "tipo": "libro",
-  "titulo": "The Accusation Of Madness: Projection, Power, and the Adversary Through a Middle Way",
-  "url": "https://archive.org/details/the-accusation-of-madness_202611",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-conducta-suicida-manual-prevencion-personas-mayores/conducta-suicida-"
-  ]
  }
 ]
