@@ -121,11 +121,11 @@
  ],
  "ed:Internet Archive": [
   41,
-  213
+  215
  ],
  "ed:": [
   54,
-  48
+  49
  ],
  "ed:undefined": [
   0,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  252,
+  253,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  219,
+  220,
   0
  ],
  "ed:The Open University": [
@@ -616,7 +616,7 @@
   10
  ],
  "ed:Editorial UOC": [
-  51,
+  52,
   13
  ],
  "ed:Universidad Andina Simón Bolívar, Sede Ecuador; Corporación Editora Nacional": [
@@ -633,7 +633,7 @@
  ],
  "ed:Pontificia Universidad Católica del Perú. Fondo Editorial": [
   7,
-  12
+  15
  ],
  "ed:Fondo Editorial Universidad Católica Luis Amigó": [
   0,
@@ -1274,5 +1274,21 @@
  "ed:Stecab Publishing": [
   0,
   4
+ ],
+ "ed:DYKINSON": [
+  0,
+  1
+ ],
+ "ed:is licensed under CC BY-NC 4.0": [
+  0,
+  1
+ ],
+ "ed:Institución Universitaria Americana": [
+  0,
+  1
+ ],
+ "ed:Editorial Transdigital eBooks": [
+  0,
+  1
  ]
 }

@@ -1,6 +1,114 @@
 [
  {
   "fecha": "2026-12-05",
+  "id": "oa-W7242529397",
+  "tipo": "libro",
+  "titulo": "Videojuegos, gamificación y rendimiento académico. Una perspectiva humanista en la educación superior",
+  "url": "https://doi.org/10.56162/transdigitalb81",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-la-personalidad/la-personalidad.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "oa-W7242464632",
+  "tipo": "libro",
+  "titulo": "Gamificación inteligente para crear experiencias educativas sorprendentes",
+  "url": "https://doi.org/10.70577/gt7nz613",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-la-personalidad/la-personalidad.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-mi-vida-junto-toc-ansiedad-social",
+  "tipo": "libro",
+  "titulo": "Mi vida junto al TOC y la ansiedad social",
+  "url": "https://archive.org/details/aurzane-bib-mi-vida-junto-toc-ansiedad-social",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 21 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-mi-vida-junto-toc-ansiedad-social/mi-vida-junto-toc-ansiedad-social.p"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-guia-solucion-problemas-orientacion-academico-profesional",
+  "tipo": "libro",
+  "titulo": "Guía de solución de problemas para la orientación académico profesional: un modelo para el bachillerato",
+  "url": "https://archive.org/details/aurzane-bib-guia-solucion-problemas-orientacion-academico-profesional",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-guia-solucion-problemas-orientacion-academico-profesional/guia-soluci"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "oa-W7242680367",
+  "tipo": "libro",
+  "titulo": "Subjetividad y malestar en la contemporaneidad: críticas a la medicalización, la mercantilización y la patologización de la vida",
+  "url": "https://repositorio.americana.edu.co/home",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-evolucion-atribucion-psicologica-lectura-mentes-metacognicio",
+  "tipo": "libro",
+  "titulo": "La evolución de la atribución psicológica : lectura de mentes y metacognición",
+  "url": "https://archive.org/details/aurzane-bib-evolucion-atribucion-psicologica-lectura-mentes-metacognicio",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 22 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-evolucion-atribucion-psicologica-lectura-mentes-metacognicio/evolucio"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-vinculo-apego-como-escenario-desarrollo-cognicion",
+  "tipo": "libro",
+  "titulo": "El vínculo de apego como escenario para el desarrollo de la cognición social temprana",
+  "url": "https://archive.org/details/aurzane-bib-vinculo-apego-como-escenario-desarrollo-cognicion",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 22 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-vinculo-apego-como-escenario-desarrollo-cognicion/vinculo-apego-como-"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-perdon-reconciliacion-justicia",
+  "tipo": "libro",
+  "titulo": "El perdón, la reconciliación y la justicia",
+  "url": "https://archive.org/details/aurzane-bib-perdon-reconciliacion-justicia",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-perdon-reconciliacion-justicia/perdon-reconciliacion-justicia.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-manual-practicas-psicologia-desarrollo-infancia-adolescencia",
+  "tipo": "libro",
+  "titulo": "Manual de Prácticas de Psicología del desarrollo, infancia y adolescencia para alumnos del Grado en Magisterio Educación Primaria 2024-2025 [Recurso Educativo A",
+  "url": "https://archive.org/details/aurzane-bib-manual-practicas-psicologia-desarrollo-infancia-adolescencia",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 29 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-manual-practicas-psicologia-desarrollo-infancia-adolescencia/manual-p"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-neuroimagen-como-herramienta-neuropedagogica-neurometodologi",
+  "tipo": "libro",
+  "titulo": "La neuroimagen como herramienta neuropedagógica y neurometodológica para el futuro innovador de la educación",
+  "url": "https://archive.org/details/aurzane-bib-neuroimagen-como-herramienta-neuropedagogica-neurometodologi",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-neuroimagen-como-herramienta-neuropedagogica-neurometodologi/neuroima"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
   "id": "ia-sjet-2-2-999",
   "tipo": "libro",
   "titulo": "Leveraging Artificial intelligence (AI) for Stress Management in Peak Athletic Performance: An Integrative Review",
@@ -3177,113 +3285,5 @@
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-bases-biologicas-aprendizaje/bases-biologicas-aprendizaje.pdf"
   ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-participando-construccion-escuela-inclusiva-5-preguntas",
-  "tipo": "libro",
-  "titulo": "Participando en la construcción de una escuela inclusiva. 5 preguntas y respuestas para las familias",
-  "url": "https://archive.org/details/aurzane-bib-participando-construccion-escuela-inclusiva-5-preguntas",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-formulacion-tratamiento-psicologico/formulacion-tratamiento-psicologi"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-analisis-institucional-escuela-grupos-aprendizaje",
-  "tipo": "libro",
-  "titulo": "Análisis institucional de la escuela (y de los grupos de aprendizaje)",
-  "url": "https://archive.org/details/aurzane-bib-analisis-institucional-escuela-grupos-aprendizaje",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 27 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-analisis-institucional-escuela-grupos-aprendizaje/analisis-institucio"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-vivimos-sociedad-que-promueve-enfermedades-mentales",
-  "tipo": "libro",
-  "titulo": "¿Vivimos en una sociedad que promueve las enfermedades mentales o es que somos más conscientes de ellas?",
-  "url": "https://archive.org/details/aurzane-bib-vivimos-sociedad-que-promueve-enfermedades-mentales",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-vivimos-sociedad-que-promueve-enfermedades-mentales/vivimos-sociedad-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-revision-sistematica-prevencion-ciberbullying-educacion-prim",
-  "tipo": "libro",
-  "titulo": "Revisión sistemática de la prevención del ciberbullying en Educación Primaria",
-  "url": "https://archive.org/details/aurzane-bib-revision-sistematica-prevencion-ciberbullying-educacion-prim",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-revision-sistematica-prevencion-ciberbullying-educacion-prim/revision"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "oa-W7237084136",
-  "tipo": "libro",
-  "titulo": "EDUCAR: Estrategias Docentes para una Educación Libre de Acoso",
-  "url": "https://doi.org/10.36443/9791387585532",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-del-pensamiento/psicologia-del-pensamiento.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-yo-como-diferente-libro-toda-familia",
-  "tipo": "libro",
-  "titulo": "Yo como diferente: un libro para toda la familia",
-  "url": "https://archive.org/details/aurzane-bib-yo-como-diferente-libro-toda-familia",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-del-pensamiento/psicologia-del-pensamiento.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-escuelas-aulas-creativas-reflexiones-experiencias",
-  "tipo": "libro",
-  "titulo": "Escuelas y aulas creativas. Reflexiones y experiencias",
-  "url": "https://archive.org/details/aurzane-bib-escuelas-aulas-creativas-reflexiones-experiencias",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-del-pensamiento/psicologia-del-pensamiento.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "oa-W7232787353",
-  "tipo": "libro",
-  "titulo": "The Afterlife Detection and Verification System: A Technological Blueprint for Determining Whether Consciousness Survives Death",
-  "url": "https://philarchive.org/rec/OHNTAD-2",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/octet-st https://zenodo.org/records/24209877/files/The%20Afterlife%20Detection%20and%20Verification%20System:%20A%20Tec"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "oa-W7225547357",
-  "tipo": "libro",
-  "titulo": "Self-harm injuries across Cheshire and Merseyside: April 2019 to March 2026",
-  "url": "https://researchonline.ljmu.ac.uk/id/eprint/29805/",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 41 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://researchonline.ljmu.ac.uk/id/eprint/29805/7/Self-harm%20injuries%20across%20Cheshire%20and%20Merseysid"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "oa-W7221821260",
-  "tipo": "libro",
-  "titulo": "Proceedings of the International Scientific Conference \"Modern Research Across Sciences and Humanities\"",
-  "url": "https://doi.org/10.64076/ap261005",
-  "motivo": "el título indica actas, resúmenes o material que no es un libro",
-  "probados": []
  }
 ]
