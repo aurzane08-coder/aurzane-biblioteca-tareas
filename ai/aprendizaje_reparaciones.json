@@ -62,5 +62,9 @@
  "red_fallos|relanzar_enlaces": [
   1,
   0
+ ],
+ "js_error|vaciar_cache": [
+  0,
+  1
  ]
 }
