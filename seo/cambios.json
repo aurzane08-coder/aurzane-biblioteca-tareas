@@ -24,9 +24,9 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "clics": 0,
-   "impresiones": 2597,
+   "impresiones": 2565,
    "ctr": 0.0,
    "posicion": 8.0
   }
@@ -52,7 +52,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-05",
    "clics": 0,
    "impresiones": 106,
    "ctr": 0.0,
@@ -3978,6 +3978,170 @@
   "consultas": [
    "mission university",
    "mision universitaria"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://aurzane.com/biblioteca/libro/ref-influencia.html",
+  "antes": {
+   "titulo": "Influencia. La psicología de la persuasión",
+   "desc": "Resumen de Influencia, de Robert Cialdini: los principios de la persuasión (reciprocidad, compromiso, prueba social, autoridad, simpatía y escasez).",
+   "clics": 0,
+   "impresiones": 73,
+   "ctr": 0.0,
+   "posicion": 12.1
+  },
+  "despues": {
+   "titulo": "Influencia: la psicología de la persuasión",
+   "desc": "Descubre el resumen completo de Influencia de Robert Cialdini. Conoce los principios clave de la persuasión explicados por AURZANE."
+  },
+  "motivo": "Se ajusta exactamente a la intención de búsqueda principal, incluye la marca sin superar los límites de caracteres y corrige la ausencia de clics mejorando el gancho de lectura.",
+  "consultas": [
+   "influencia la psicología de la persuasión",
+   "influencia. la psicología de la persuasión",
+   "influencia: la psicología de la persuasión",
+   "influencia psicología de la persuasión",
+   "influencia personal"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/italia/universita-degli-studi-di-catania/",
+  "antes": {
+   "titulo": "Università degli Studi di Catania: n.º 426 del mundo",
+   "desc": "Università degli Studi di Catania (Catania, Sicilia, Italia): tipo pública, ciudad y web oficial.",
+   "clics": 0,
+   "impresiones": 57,
+   "ctr": 0.0,
+   "posicion": 18.2
+  },
+  "despues": {
+   "titulo": "Universidad de Catania: datos y ranking | AURZANE",
+   "desc": "Conoce la Università degli Studi di Catania, universidad pública en Sicilia. Consulta su puesto en el ranking mundial, tipo de centro y enlace oficial."
+  },
+  "motivo": "Aclara que se trata de una universidad pública para resolver la duda de las búsquedas locales en Catania y destaca los datos reales disponibles en la ficha.",
+  "consultas": [
+   "universitã private catania",
+   "universitã private a catania",
+   "università catania facoltà",
+   "università catania",
+   "università degli studi catania"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/walsh-college/",
+  "antes": {
+   "titulo": "Walsh College: admisión, costes y becas",
+   "desc": "Walsh College (Troy, Míchigan): 23 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 55,
+   "ctr": 0.0,
+   "posicion": 15.6
+  },
+  "despues": {
+   "titulo": "Walsh College: admisión, costes y becas | AURZANE",
+   "desc": "Información oficial sobre Walsh College en Troy, Míchigan. Conoce sus carreras, requisitos de admisión, costes y opciones de becas para estudiantes."
+  },
+  "motivo": "Se ajusta al límite de caracteres, integra la marca correctamente y responde con precisión a la intención de búsqueda informativa de los usuarios.",
+  "consultas": [
+   "walsh college",
+   "walsh university"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/harding-university/",
+  "antes": {
+   "titulo": "Harding University: admisión 71 %, costes y becas",
+   "desc": "Harding University (Searcy, Arkansas): tasa de admisión del 71 %, precio neto medio de 19.786 $ al año, 113 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 55,
+   "ctr": 0.0,
+   "posicion": 12.6
+  },
+  "despues": {
+   "titulo": "Harding University: admisión, carreras y costes",
+   "desc": "Conoce Harding University en Arkansas: tasa de admisión del 71 por ciento, carreras disponibles, costes y becas para estudiantes internacionales."
+  },
+  "motivo": "Se ajusta al limite de caracteres, incluye las palabras clave principales en espanol e ingles sin emojis ni marcas innecesarias.",
+  "consultas": [
+   "harding university",
+   "harding majors",
+   "harding university carreras",
+   "harding university degrees",
+   "harding university usa"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/vassar-college/",
+  "antes": {
+   "titulo": "Vassar College: admisión 19 %, costes y becas",
+   "desc": "Vassar College (Poughkeepsie, Nueva York): tasa de admisión del 19 %, precio neto medio de 36.924 $ al año, 42 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 52,
+   "ctr": 0.0,
+   "posicion": 15.3
+  },
+  "despues": {
+   "titulo": "Vassar College: carreras, admisión y costes | AURZANE",
+   "desc": "Conoce las carreras de Vassar College, su tasa de admisión, costes reales y requisitos para estudiar en esta destacada universidad de Nueva York."
+  },
+  "motivo": "Se optimiza el CTR incorporando el término carreras, que ya cuenta con buenas posiciones en búsquedas reales, ajustando las extensiones a los límites óptimos de Google.",
+  "consultas": [
+   "vassar college",
+   "vassar",
+   "vassar college carreras",
+   "vassar university",
+   "is vassar a nescac"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/lourdes-university/",
+  "antes": {
+   "titulo": "Lourdes University: n.º 13.902 del mundo y 27 carreras",
+   "desc": "Lourdes University (Sylvania, Ohio, Estados Unidos): 27 carreras, tipo privada, ciudad y web oficial.",
+   "clics": 0,
+   "impresiones": 50,
+   "ctr": 0.0,
+   "posicion": 11.6
+  },
+  "despues": {
+   "titulo": "Lourdes University: carreras y datos | Aurzane",
+   "desc": "Descubre Lourdes University en estados unidos: oferta académica de 27 carreras, tipo de universidad privada y su ubicación exacta en ohio."
+  },
+  "motivo": "El título es directo a la intención de búsqueda de la marca y la descripción detalla información real presente en la página sin añadir promesas falsas.",
+  "consultas": [
+   "lourdes university"
+  ],
+  "via": "univ"
+ },
+ {
+  "fecha": "2026-12-05",
+  "url": "https://nexus.aurzane.com/universidades/estados-unidos/foothill-college/",
+  "antes": {
+   "titulo": "Foothill College: admisión, costes y becas",
+   "desc": "Foothill College (Los Altos Hills, California): precio neto medio de 2.851 $ al año, 62 carreras. Datos oficiales y cómo estudiar allí siendo de fuera.",
+   "clics": 0,
+   "impresiones": 50,
+   "ctr": 0.0,
+   "posicion": 14.2
+  },
+  "despues": {
+   "titulo": "Foothill college: carreras, costes y admisión | Aurzane",
+   "desc": "Información oficial sobre Foothill College en California: precios, requisitos de admisión y carreras disponibles para estudiantes extranjeros."
+  },
+  "motivo": "Se ajusta estrictamente a la intención de búsqueda transaccional e informativa sobre la universidad, optimizando el CTR desde la posición 14.",
+  "consultas": [
+   "foothill college"
   ],
   "via": "univ"
  }

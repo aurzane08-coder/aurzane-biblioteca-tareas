@@ -787,5 +787,29 @@
    }
   ],
   "fecha": "2026-12-04"
+ },
+ "https://nexus.aurzane.com/universidades/estados-unidos/lander-university/": {
+  "titulo": "Guía de orientación vocacional para Lander University",
+  "parrafos": [
+   "Lander University es una institución pública situada en Greenwood, Carolina del Sur, Estados Unidos, que ofrece una amplia variedad de opciones académicas con un total de 32 carreras y 8 programas de posgrados distribuidos en diferentes ámbitos de conocimiento como artes, ciencias, salud y empresa. Como orientador de AURZANE, te invito a explorar su oferta si buscas una experiencia universitaria completa en un entorno accesible y enfocado en el desarrollo académico y profesional.",
+   "El proceso de acceso a las universidades en Estados Unidos suele requerir la presentación de expedientes académicos, exámenes estandarizados como el SAT o el ACT y, en el caso de estudiantes internacionales, demostrar suficiencia en el idioma inglés mediante pruebas oficiales. Es importante preparar estas solicitudes con antelación y revisar detalladamente los criterios de admisión específicos de la institución para asegurar que cumples con los perfiles valorados en las convocatorias.",
+   "Para elegir la carrera ideal dentro de su catálogo, debes reflexionar sobre tus intereses personales, tus fortalezas académicas y tus metas a largo plazo, contrastándolas con las opciones disponibles en áreas como ciencias sociales, informática o educación. Te recomiendo consultar siempre los canales oficiales de la universidad para confirmar los requisitos de acceso vigentes, los costes reales de matrícula y la disponibilidad de ayudas económicas para estudiantes extranjeros.",
+   "La vida estudiantil en una universidad pública estadounidense en una localidad como Greenwood combina la participación en actividades del campus, la vida en comunidad y el seguimiento de competiciones deportivas universitarias. Los estudiantes disfrutan de un ambiente propicio para integrarse en la vida académica y social, desarrollando habilidades de autonomía y networking que facilitarán su transición hacia el mercado laboral tras finalizar los estudios."
+  ],
+  "faq": [
+   {
+    "p": "What is Lander University?",
+    "r": "Lander University is a public university located in Greenwood, South Carolina, offering undergraduate and graduate programs across multiple academic fields."
+   },
+   {
+    "p": "What majors and programs are available at Lander University?",
+    "r": "The institution offers 32 undergraduate majors and 8 postgraduate programs covering areas such as arts and humanities, social sciences, natural sciences, health, and business."
+   },
+   {
+    "p": "How can international students apply and find jobs after graduating?",
+    "r": "International applicants should contact the admissions office to check specific requirements, language tests, and scholarship options, while career opportunities after graduation depend on your major, networking, and legal work permits in the United States."
+   }
+  ],
+  "fecha": "2026-12-05"
  }
 }

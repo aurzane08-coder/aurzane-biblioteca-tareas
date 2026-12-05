@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "conectado": true,
  "periodo": [
-  "2026-11-04",
-  "2026-12-01"
+  "2026-11-05",
+  "2026-12-02"
  ],
  "clics": 61,
- "impresiones": 108060,
+ "impresiones": 107501,
  "consultas": [
   [
    "umich",
@@ -17,13 +17,13 @@
   [
    "ecpi university",
    0,
-   2503,
+   2471,
    7.2
   ],
   [
    "bushnell university",
    0,
-   1998,
+   1995,
    6.1
   ],
   [
@@ -137,8 +137,8 @@
   [
    "viterbo university",
    0,
-   796,
-   8.1
+   790,
+   8.2
   ],
   [
    "hood college",
@@ -193,14 +193,8 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   175,
-   9.6
-  ],
-  [
-   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
-   3,
-   190,
-   7.3
+   195,
+   9.5
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
@@ -211,50 +205,50 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    3,
-   43,
-   7.6
+   45,
+   7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2597,
+   2565,
    8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   473,
-   10.4
+   482,
+   10.1
   ],
   [
    "https://nexus.aurzane.com/universidades/ecuador/ciudad/manta/",
    2,
-   231,
-   6.4
+   224,
+   6.5
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
+   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    2,
-   201,
-   8.6
+   188,
+   7.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    2,
-   71,
+   65,
    10.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/tormento.html",
    2,
-   46,
-   7.5
+   47,
+   7.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
    2,
-   29,
-   6.5
+   26,
+   6.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
@@ -265,7 +259,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
    0,
-   1998,
+   1995,
    6.1
   ],
   [
@@ -311,16 +305,34 @@
    42.0
   ],
   [
+   "https://aurzane.com/biblioteca/libro/ref-paula.html",
+   1,
+   281,
+   9.3
+  ],
+  [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
    0,
    1227,
    8.4
   ],
   [
+   "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
+   1,
+   200,
+   8.6
+  ],
+  [
    "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
    1,
-   195,
-   26.9
+   191,
+   26.4
+  ],
+  [
+   "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
+   1,
+   160,
+   7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
@@ -329,21 +341,15 @@
    30.2
   ],
   [
-   "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
-   1,
-   150,
-   7.6
-  ],
-  [
    "https://nexus.aurzane.com/universidades/notas-de-corte/derecho/",
    1,
-   138,
-   22.6
+   132,
+   23.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   119,
+   118,
    10.0
   ],
   [
@@ -355,136 +361,130 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    1,
-   82,
-   7.7
+   88,
+   7.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-paradoja-chimpance.html",
    1,
-   81,
+   80,
    9.5
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/naropa-university/",
-   0,
-   1080,
-   8.0
   ]
  ],
  "paises": [
   [
    "ESP",
    163,
-   26808,
+   26326,
    29.0
   ],
   [
    "BRA",
    2,
-   20633,
-   17.1
+   20576,
+   16.9
   ],
   [
    "MEX",
-   106,
-   14595,
-   19.3
+   113,
+   14546,
+   19.1
   ],
   [
    "USA",
    29,
-   10381,
-   20.8
+   10342,
+   20.7
   ],
   [
    "ECU",
-   81,
-   9172,
+   79,
+   9061,
    13.1
   ],
   [
    "COL",
    46,
-   6130,
-   22.0
+   6077,
+   21.9
   ],
   [
    "ARG",
-   39,
-   6067,
-   21.0
+   37,
+   5999,
+   20.8
   ],
   [
    "PER",
-   60,
-   5798,
-   11.5
+   62,
+   5814,
+   11.4
   ],
   [
    "CHL",
-   28,
-   3665,
+   26,
+   3675,
    22.0
   ],
   [
    "VEN",
-   19,
-   2220,
-   19.3
+   18,
+   2208,
+   19.2
   ],
   [
    "RUS",
    2,
-   1976,
-   17.7
+   1969,
+   17.3
   ],
   [
    "BGD",
    0,
-   1913,
-   11.4
+   1902,
+   11.1
   ],
   [
    "BOL",
-   18,
-   1657,
-   12.2
+   14,
+   1652,
+   12.3
   ],
   [
    "MAR",
    1,
-   1469,
-   7.1
+   1465,
+   7.0
   ],
   [
    "ITA",
    1,
-   1380,
-   23.6
+   1383,
+   23.4
   ],
   [
    "DEU",
    1,
-   1282,
-   23.6
+   1269,
+   23.5
   ],
   [
    "DOM",
-   14,
-   1130,
+   15,
+   1128,
    10.4
   ],
   [
    "GBR",
    2,
-   846,
+   842,
    19.3
   ],
   [
    "UKR",
    1,
-   827,
-   15.7
+   834,
+   15.6
   ],
   [
    "BEL",
@@ -495,50 +495,50 @@
   [
    "PRY",
    7,
-   805,
-   13.1
+   813,
+   13.0
   ],
   [
    "PAN",
    5,
-   703,
-   14.2
+   696,
+   14.1
   ],
   [
    "GTM",
-   10,
-   664,
-   16.7
+   11,
+   663,
+   16.3
   ],
   [
    "URY",
    7,
-   630,
-   13.3
+   637,
+   13.2
   ],
   [
    "CRI",
-   7,
-   571,
+   8,
+   576,
    16.1
   ],
   [
    "CAN",
    3,
-   567,
-   19.5
+   562,
+   19.2
   ],
   [
    "NLD",
    2,
-   546,
-   26.0
+   542,
+   25.7
   ],
   [
    "SLV",
-   3,
-   522,
-   19.1
+   4,
+   512,
+   17.8
   ],
   [
    "BGR",
@@ -554,6 +554,31 @@
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-05",
+   "Costa Rica",
+   "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia"
+  ],
+  [
+   "2026-12-05",
+   "Costa Rica",
+   "Cómo elegir carrera universitaria en Costa Rica: Guía y test vocacional"
+  ],
+  [
+   "2026-12-05",
+   "Perú",
+   "Reseña de Volar sobre el pantano: análisis y lecciones en Perú"
+  ],
+  [
+   "2026-12-05",
+   "Colombia",
+   "Neurociencia y psicología: cómo funciona el cerebro según la ciencia"
+  ],
+  [
+   "2026-12-05",
+   "Colombia",
+   "Universidades en Medellín: guía definitiva para elegir carrera en Colombia"
+  ],
   [
    "2026-12-04",
    "Panamá",
@@ -588,35 +613,66 @@
    "2026-12-03",
    "República Dominicana",
    "Guía de lectura y reflexión de Volar sobre el pantano para jóvenes"
-  ],
-  [
-   "2026-12-03",
-   "Ecuador",
-   "Institutos Superiores en Quito: Guía de Estudio y Carreras"
-  ],
-  [
-   "2026-12-03",
-   "Ecuador",
-   "Universidades en Manta: Oferta Académica y Carreras en Ecuador"
-  ],
-  [
-   "2026-12-03",
-   "México",
-   "Licenciaturas en Monterrey: opciones y guía vocacional en México"
-  ],
-  [
-   "2026-12-03",
-   "México",
-   "Universidades en Puebla: guía completa para elegir carrera en México"
-  ],
-  [
-   "2026-12-01",
-   "Uruguay",
-   "Sistema de educación superior en Uruguay: Todo lo que debes saber"
   ]
  ],
- "fichas_ampliadas": 31,
+ "fichas_ampliadas": 32,
  "cambios_titulos": [
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/estados-unidos/foothill-college/",
+   "Foothill College: admisión, costes y becas",
+   "Foothill college: carreras, costes y admisión | Aurzane",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/estados-unidos/lourdes-university/",
+   "Lourdes University: n.º 13.902 del mundo y 27 carreras",
+   "Lourdes University: carreras y datos | Aurzane",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/estados-unidos/vassar-college/",
+   "Vassar College: admisión 19 %, costes y becas",
+   "Vassar College: carreras, admisión y costes | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/estados-unidos/harding-university/",
+   "Harding University: admisión 71 %, costes y becas",
+   "Harding University: admisión, carreras y costes",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/estados-unidos/walsh-college/",
+   "Walsh College: admisión, costes y becas",
+   "Walsh College: admisión, costes y becas | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://nexus.aurzane.com/universidades/italia/universita-degli-studi-di-catania/",
+   "Università degli Studi di Catania: n.º 426 del mundo",
+   "Universidad de Catania: datos y ranking | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-05",
+   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
+   "Influencia. La psicología de la persuasión",
+   "Influencia: la psicología de la persuasión",
+   null,
+   0.0
+  ],
   [
    "2026-12-04",
    "https://nexus.aurzane.com/universidades/estados-unidos/mission-university/",
@@ -680,114 +736,58 @@
    "Mejor la ausencia, Edurne Portela | Aurzane",
    null,
    0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/estados-unidos/lamar-institute-of-technology/",
-   "Lamar Institute of Technology: admisión, costes y becas",
-   "Lamar Institute of Technology: carreras y costes",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/ecuador/ciudad/samborondon/",
-   "Universidades en Samborondón: 3 centros y más (2026)",
-   "Universidades en Samborondón y carreras | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/estados-unidos/hendrix-college/",
-   "Hendrix College: admisión 56 %, costes y becas",
-   "Hendrix College: admisión, costes y becas | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/suiza/universidad-de-ginebra-universite-de-geneve/",
-   "Universidad de Ginebra (Université de Genève): n.º",
-   "Universidad de Ginebra: carreras y Oferta",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/estados-unidos/pratt-institute-main/",
-   "Pratt Institute-Main: admisión 73 %, costes y becas",
-   "Pratt Institute: admisión, costes y carreras | AURZANE",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://nexus.aurzane.com/universidades/estados-unidos/midland-university/",
-   "Midland University: admisión 66 %, costes y becas",
-   "Midland University: admisión, costes y becas",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-03",
-   "https://aurzane.com/biblioteca/libro/ref-la-tregua.html",
-   "La tregua, de Mario Benedetti: ficha del libro",
-   "Resumen y sinopsis de la tregua, de Mario Benedetti",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
   [
-   "2026-12-04",
-   "universidades abiertas panamá",
-   "Cómo acceder a universidades en Panamá: requisitos y opciones"
+   "2026-12-05",
+   "el camino de las lagrimas",
+   "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia"
   ],
   [
-   "2026-12-04",
-   "cuantas universidades hay en panama",
-   "Sistema de universidades en Panamá: guía para elegir carrera"
+   "2026-12-05",
+   "carreras universitarias en costa rica",
+   "Cómo elegir carrera universitaria en Costa Rica: Guía y test vocacional"
   ],
   [
-   "2026-12-04",
-   "ansiedad por examenes finales universidad",
-   "Cómo superar la ansiedad por exámenes en la facultad en Argentina"
-  ],
-  [
-   "2026-12-04",
-   "estudiar en estados unidos desde argentina",
-   "Cómo estudiar en universidades de Estados Unidos desde Argentina"
-  ],
-  [
-   "2026-12-04",
-   "carreras tecnicas",
-   "Carreras técnicas en Estados Unidos: Opciones y salidas laborales"
-  ],
-  [
-   "2026-12-04",
-   "estudios de licenciatura en parís",
-   "Estudiar en París: Guía para cursar una licenciatura en Francia"
-  ],
-  [
-   "2026-12-04",
-   "grau audiologia general",
-   "Grado en Audiología General: Qué es, Asignaturas y Salidas Laborales"
-  ],
-  [
-   "2026-12-04",
-   "doble grado en derecho y ade notas de corte",
-   "Doble Grado en Derecho y ADE: Notas de Corte y Salidas Profesionales"
-  ],
-  [
-   "2026-12-03",
-   "un grito desesperado carlos cuauhtémoc sánchez",
-   "Análisis psicológico de Un grito desesperado y claves para estudiantes"
-  ],
-  [
-   "2026-12-03",
+   "2026-12-05",
    "volar sobre el pantano",
-   "Guía de lectura y reflexión de Volar sobre el pantano para jóvenes"
+   "Reseña de Volar sobre el pantano: análisis y lecciones en Perú"
+  ],
+  [
+   "2026-12-05",
+   "el cerebro y el mito del yo",
+   "Neurociencia y psicología: cómo funciona el cerebro según la ciencia"
+  ],
+  [
+   "2026-12-05",
+   "universidades en medellin",
+   "Universidades en Medellín: guía definitiva para elegir carrera en Colombia"
+  ],
+  [
+   "2026-12-05",
+   "instituto tecnologico",
+   "Elegir un instituto tecnológico: Carreras técnicas y salidas laborales"
+  ],
+  [
+   "2026-12-05",
+   "berklee university",
+   "Berklee College of Music: Cómo entrar, becas y carreras musicales"
+  ],
+  [
+   "2026-12-05",
+   "anahuac mayab",
+   "Universidad Anáhuac Mayab: Carreras, costos y proceso de ingreso"
+  ],
+  [
+   "2026-12-05",
+   "brown universidad",
+   "Universidad Brown: Oferta académica, admisión y plan de estudios"
+  ],
+  [
+   "2026-12-05",
+   "columbia ny",
+   "Columbia University: Guía de admisiones, carreras y vida estudiantil"
   ]
  ]
 }

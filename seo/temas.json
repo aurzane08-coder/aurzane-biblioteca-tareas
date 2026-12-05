@@ -1,99 +1,5 @@
 [
  {
-  "consulta": "universidades amsterdam",
-  "titulo": "Universidades en Ámsterdam: carreras, requisitos y vida estudiantil",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "universidades en inglaterra",
-  "titulo": "Guía para estudiar en Inglaterra: universidades, acceso y costes",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "universidades australia",
-  "titulo": "Estudiar en Australia: mejores universidades, visados y orientación",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "licenciaturas en colombia",
-  "titulo": "Carreras universitarias en Colombia: Guía completa y vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "fuera de serie malcolm gladwell resumen",
-  "titulo": "Resumen de Fuera de serie de Malcolm Gladwell: Claves del éxito",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "carreras universitarias peru",
-  "titulo": "Cómo elegir carrera universitaria en Perú: Guía definitiva",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "en tiempos de estrés haz lo que importa pdf",
-  "titulo": "Manejo del estrés y ansiedad en estudiantes de Perú",
-  "mundo": "mind",
-  "test": "estres",
-  "oferta": "libros",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "cuantas universidades hay en santiago",
-  "titulo": "Universidades en Santiago de Chile: guía completa y carreras",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "el proceso de convertirse en persona carl rogers",
-  "titulo": "El proceso de convertirse en persona de Carl Rogers: Resumen",
-  "mundo": "mind",
-  "test": "autoaceptacion",
-  "oferta": "libros",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-10"
- },
- {
-  "consulta": "universidades en francia",
-  "titulo": "Estudiar en Francia: Guía de universidades, grados y requisitos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-11"
- },
- {
   "consulta": "universidades en escocia",
   "titulo": "Estudiar en Escocia: Universidades, acceso y vida estudiantil",
   "mundo": "nexus",
@@ -1846,5 +1752,95 @@
   "pais_nombre": "Panamá",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-04"
+ },
+ {
+  "consulta": "columbia ny",
+  "titulo": "Columbia University: Guía de admisiones, carreras y vida estudiantil",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "brown universidad",
+  "titulo": "Universidad Brown: Oferta académica, admisión y plan de estudios",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "anahuac mayab",
+  "titulo": "Universidad Anáhuac Mayab: Carreras, costos y proceso de ingreso",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "berklee university",
+  "titulo": "Berklee College of Music: Cómo entrar, becas y carreras musicales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "instituto tecnologico",
+  "titulo": "Elegir un instituto tecnológico: Carreras técnicas y salidas laborales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "universidades en medellin",
+  "titulo": "Universidades en Medellín: guía definitiva para elegir carrera en Colombia",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "el cerebro y el mito del yo",
+  "titulo": "Neurociencia y psicología: cómo funciona el cerebro según la ciencia",
+  "mundo": "mind",
+  "test": "personalidad",
+  "oferta": "libros",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "volar sobre el pantano",
+  "titulo": "Reseña de Volar sobre el pantano: análisis y lecciones en Perú",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "PER",
+  "pais_nombre": "Perú",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "carreras universitarias en costa rica",
+  "titulo": "Cómo elegir carrera universitaria en Costa Rica: Guía y test vocacional",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-05"
+ },
+ {
+  "consulta": "el camino de las lagrimas",
+  "titulo": "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-05"
  }
 ]
