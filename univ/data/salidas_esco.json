@@ -447,7 +447,74 @@
 "http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d"
 ],
 "computação": [],
-"kinesiología": []
+"kinesiología": [],
+"management sciences and quantitative methods": [
+"http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed",
+"http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+"http://data.europa.eu/esco/occupation/219d1c30-3849-4de3-b0d6-07da187b6521",
+"http://data.europa.eu/esco/occupation/60bc7374-9fa1-4bbd-b936-2676fca0bfb6",
+"http://data.europa.eu/esco/occupation/c02ee787-c30b-4f0d-9d7f-6eb36fc44a5d"
+],
+"serviço social": [
+"http://data.europa.eu/esco/occupation/4b05bef2-ded4-4b09-ab94-f4c6a555a775",
+"http://data.europa.eu/esco/occupation/8d703e8f-1e57-4246-8a6b-cb87a760d4ab",
+"http://data.europa.eu/esco/occupation/b73f4ce5-13fa-43a0-bbf6-01d7315849b8",
+"http://data.europa.eu/esco/occupation/c18fddf5-cfc4-4f9c-94d6-86608faaa1dd",
+"http://data.europa.eu/esco/occupation/d6ef013f-57e9-4100-bbe5-3e4930664dee",
+"http://data.europa.eu/esco/occupation/186ef31e-f26f-4320-a307-c5f95d6cb284"
+],
+"international relations and national security studies": [
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff",
+"http://data.europa.eu/esco/occupation/1fb92021-9576-4c85-8759-f6918e9f0ad4",
+"http://data.europa.eu/esco/occupation/f7450c1f-20b7-45dd-b3bb-25095830bf3f",
+"http://data.europa.eu/esco/occupation/c418ed9a-132f-48cd-ae5c-dd375070ee0e",
+"http://data.europa.eu/esco/occupation/246dda29-70f6-408b-b205-aa17b2ffb168",
+"http://data.europa.eu/esco/occupation/fcaab37b-ada2-4832-a2fd-9d64362e0280"
+],
+"licenciatura en gastronomía": [],
+"management information systems and services": [
+"http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae",
+"http://data.europa.eu/esco/occupation/3765a20d-5160-4e8f-82f1-ad7872b9db24",
+"http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d",
+"http://data.europa.eu/esco/occupation/f0ca39a8-1e30-487c-95f9-ef2d5e734adc",
+"http://data.europa.eu/esco/occupation/586fe133-1987-41f4-b89a-f39d4bc58e1e",
+"http://data.europa.eu/esco/occupation/276ba420-ef09-4a0e-b215-2c2e2f80ad28"
+],
+"international/globalization studies": [
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff",
+"http://data.europa.eu/esco/occupation/fcaab37b-ada2-4832-a2fd-9d64362e0280",
+"http://data.europa.eu/esco/occupation/6cd08cbe-7611-4d70-8886-6c59c0385442",
+"http://data.europa.eu/esco/occupation/ff656b3a-65a8-4b4f-b04e-9db12936519b"
+],
+"computer engineering": [
+"http://data.europa.eu/esco/occupation/92bb3d8c-8a9f-4cd7-80ec-247bbf173004",
+"http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8",
+"http://data.europa.eu/esco/occupation/551a6797-3ca9-41fc-9dca-9a982a8fd8a6",
+"http://data.europa.eu/esco/occupation/3dab5c3f-84d0-4d52-901d-dd262eaea509",
+"http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+"http://data.europa.eu/esco/occupation/38a7f453-a7f0-45d2-a74d-5b92506e4a21"
+],
+"licenciatura en mercadotecnia": [
+"http://data.europa.eu/esco/occupation/4791e217-d607-40d5-9f84-df1d0a071cbc",
+"http://data.europa.eu/esco/occupation/6fcf4638-e7c7-4978-9302-9a7b63a3d57c",
+"http://data.europa.eu/esco/occupation/0ddbf393-38f1-4c22-b14c-fe775008f321",
+"http://data.europa.eu/esco/occupation/4c715719-3c3f-4058-ba00-9b2ef34848e8"
+],
+"licenciatura en enfermería": [
+"http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+"http://data.europa.eu/esco/occupation/36494988-69d2-4420-9db4-eb56605ac983",
+"http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082"
+],
+"sistemas de informação": [
+"http://data.europa.eu/esco/occupation/a6a0b60f-08da-4faa-bf54-942987efb471",
+"http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300",
+"http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae",
+"http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d",
+"http://data.europa.eu/esco/occupation/2f8acdc5-76f5-498b-9818-df075e324eaa",
+"http://data.europa.eu/esco/occupation/276ba420-ef09-4a0e-b215-2c2e2f80ad28"
+],
+"ciência da computação": [],
+"multi-/interdisciplinary studies, general": []
 },
 "candidatos": {
 "direito": [
