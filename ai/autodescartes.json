@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-05",
+  "id": "ia-luz-detra-s-de-la-ventana_202612",
+  "tipo": "libro",
+  "titulo": "LUZ DETRÁ S DE LA VENTANA",
+  "url": "https://archive.org/details/luz-detra-s-de-la-ventana_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/luz-detra-s-de-la-ventana_202612/LUZ%20DETR%C3%81S%20DE%20LA%20VENTANA.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-un-intruso-en-la-red_202612",
+  "tipo": "libro",
+  "titulo": "UN INTRUSO EN LA RED",
+  "url": "https://archive.org/details/un-intruso-en-la-red_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/luz-detra-s-de-la-ventana_202612/LUZ%20DETR%C3%81S%20DE%20LA%20VENTANA.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
   "id": "oa-W7242529397",
   "tipo": "libro",
   "titulo": "Videojuegos, gamificación y rendimiento académico. Una perspectiva humanista en la educación superior",
@@ -3262,28 +3284,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-espectro-autista-conocimientos-esenciales-educacio/trastorn"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-pensamiento-multilateral-desarrolle-su-creatividad-mejore",
-  "tipo": "libro",
-  "titulo": "Pensamiento multilateral: Desarrolle su creatividad y mejore la toma de decisiones",
-  "url": "https://archive.org/details/aurzane-bib-pensamiento-multilateral-desarrolle-su-creatividad-mejore",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-emocion/emocion.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-doctor-su-propio-pueblo-historia-vida",
-  "tipo": "libro",
-  "titulo": "Doctor en su propio pueblo : Historia de vida de un intelectual asháninka",
-  "url": "https://archive.org/details/aurzane-bib-doctor-su-propio-pueblo-historia-vida",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-bases-biologicas-aprendizaje/bases-biologicas-aprendizaje.pdf"
   ]
  }
 ]
