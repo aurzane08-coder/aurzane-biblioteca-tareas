@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-9b2908aa2b",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que releer un texto apenas te ayuda a aprenderlo?",
+  "dato": "Ponerte a prueba recordando la información retiene hasta un cincuenta por ciento más de datos a largo plazo que releer los apuntes.",
+  "resumen": "Ponerte a prueba recordando la información retiene hasta un cincuenta por ciento más de datos a largo plazo que releer los apuntes. Este fenómeno se conoce como el efecto de prueba. Al hacer el esfuerzo mental de recuperar la información de tu memoria, fortaleces las conexiones neuronales de ese recuerdo. Releer solo crea una falsa sensación de dominio porque el texto te resulta familiar.",
+  "fuente": "Roediger y Karpicke, 2006",
+  "hashtags": [
+   "psicologia",
+   "aprendizaje",
+   "estudio",
+   "aurzane"
+  ],
+  "fuente_id": "tema-339-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Roediger y Karpicke, 2006",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-05",
+  "fecha": "2026-12-05",
+  "auto": true,
+  "verificacion": "La afirmación refleja con precisión científica los hallazgos clásicos sobre el efecto de prueba (testing effect)."
+ },
+ {
   "id": "cur-cd3c0fd556",
   "tipo": "curiosidad",
   "titulo": "¿Es posible vigilar tu estrés laboral sin que te des cuenta?",
