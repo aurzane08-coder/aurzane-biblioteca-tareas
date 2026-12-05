@@ -1,6 +1,83 @@
 [
  {
   "fecha": "2026-12-05",
+  "id": "ia-vivir-en-tu-delirio_202612",
+  "tipo": "libro",
+  "titulo": "VIVIR EN TU DELIRIO",
+  "url": "https://archive.org/details/vivir-en-tu-delirio_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-bienestar-emocional/bienestar-emocional.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-familias-madres-solas-eleccion-nuevos-contextos",
+  "tipo": "libro",
+  "titulo": "Familias de madres solas por elección. Nuevos contextos de desarrollo y para la intervención",
+  "url": "https://archive.org/details/aurzane-bib-familias-madres-solas-eleccion-nuevos-contextos",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 18 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-familias-madres-solas-eleccion-nuevos-contextos/familias-madres-solas"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-donde-voy-sistema-servicios-sociales-dirigido",
+  "tipo": "libro",
+  "titulo": "¿A dónde voy? El sistema de servicios sociales dirigido a personas con adicciones [Recurso Educativo]",
+  "url": "https://archive.org/details/aurzane-bib-donde-voy-sistema-servicios-sociales-dirigido",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-donde-voy-sistema-servicios-sociales-dirigido/donde-voy-sistema-servi"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-psicoanalisis-semiotica-linguistica-alianza-conveniente-estu",
+  "tipo": "libro",
+  "titulo": "Psicoanálisis, semiótica y lingüística : una alianza conveniente para el estudio de los sueños",
+  "url": "https://archive.org/details/aurzane-bib-psicoanalisis-semiotica-linguistica-alianza-conveniente-estu",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 41 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-psicoanalisis-semiotica-linguistica-alianza-conveniente-estu/psicoana"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-potencial-que-emerge-cognicion-neurociencia-aprendizaje",
+  "tipo": "libro",
+  "titulo": "El potencial que emerge : cognición, neurociencia y aprendizaje en adolescentes universitarios",
+  "url": "https://archive.org/details/aurzane-bib-potencial-que-emerge-cognicion-neurociencia-aprendizaje",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 45 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-potencial-que-emerge-cognicion-neurociencia-aprendizaje/potencial-que"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-formacion-competencial-docente-estrategias-neurodidactica-de",
+  "tipo": "libro",
+  "titulo": "Formación competencial docente: estrategias de la neurodidáctica desde el enfoque de la Psicología Positiva",
+  "url": "https://archive.org/details/aurzane-bib-formacion-competencial-docente-estrategias-neurodidactica-de",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-formacion-competencial-docente-estrategias-neurodidactica-de/formacio"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "ia-aurzane-bib-solucion-conflictos-estimulacion-pensamiento-ninos-basica",
+  "tipo": "libro",
+  "titulo": "Solución de conflictos y estimulación del pensamiento en niños de básica primaria",
+  "url": "https://archive.org/details/aurzane-bib-solucion-conflictos-estimulacion-pensamiento-ninos-basica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-solucion-conflictos-estimulacion-pensamiento-ninos-basica/solucion-co"
+  ]
+ },
+ {
+  "fecha": "2026-12-05",
   "id": "ia-luz-detra-s-de-la-ventana_202612",
   "tipo": "libro",
   "titulo": "LUZ DETRÁ S DE LA VENTANA",
@@ -3209,81 +3286,6 @@
   "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-bases-psicosociales-criminologia-septiembre-2019/bases-psicosociales-"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-comunicacion-conflictos-cambio-social",
-  "tipo": "libro",
-  "titulo": "Comunicación, conflictos y cambio social",
-  "url": "https://archive.org/details/aurzane-bib-comunicacion-conflictos-cambio-social",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-comunitaria-bienestar-social-septiembre-2014/psicologia-co"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-espacio-europeo-educacion-superior-estandares-e",
-  "tipo": "libro",
-  "titulo": "Espacio Europeo de Educación Superior: estándares e indicadores de buenas prácticas para la atención a estudiantes universitarios con discapacidad",
-  "url": "https://archive.org/details/aurzane-bib-espacio-europeo-educacion-superior-estandares-e",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-comunitaria-bienestar-social-septiembre-2014/psicologia-co"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-trude-sojka-resiliencia-traves-artes",
-  "tipo": "libro",
-  "titulo": "Trude Sojka: resiliencia a través de las artes",
-  "url": "https://archive.org/details/aurzane-bib-trude-sojka-resiliencia-traves-artes",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-comunitaria-bienestar-social-septiembre-2014/psicologia-co"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-equidad-materia-salud-personas-discapacidad-guia",
-  "tipo": "libro",
-  "titulo": "Equidad en materia de salud para las personas con discapacidad: Guía de Acción",
-  "url": "https://archive.org/details/aurzane-bib-equidad-materia-salud-personas-discapacidad-guia",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": []
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-adolescencia-medios-sexualidades-reimaginar-educacion-afecti",
-  "tipo": "libro",
-  "titulo": "Adolescencia, Medios y Sexualidades: Reimaginar la Educación Afectivo-Sexual con el Proyecto TRANSGELIT. Libro Blanco.",
-  "url": "https://archive.org/details/aurzane-bib-adolescencia-medios-sexualidades-reimaginar-educacion-afecti",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 24 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-adolescencia-medios-sexualidades-reimaginar-educacion-afecti/adolesce"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "pmc-PMC13785279",
-  "tipo": "estudio",
-  "titulo": "Comparative efficacy of different digital technologies in adults with insomnia: a systematic review and network meta-analysis of randomized controlled trials",
-  "url": "https://europepmc.org/article/PMC/PMC13785279",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-desarrollo-aprendizaje-adolescencia-master-formacion-profeso/desarrol"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-manual-contenidos-actividades-2015-catedra-integral",
-  "tipo": "libro",
-  "titulo": "Manual de contenidos y actividades 2015: Cátedra Integral Niños y Adolescentes “A”",
-  "url": "https://archive.org/details/aurzane-bib-manual-contenidos-actividades-2015-catedra-integral",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-espectro-autista-conocimientos-esenciales-educacio/trastorn"
   ]
  }
 ]

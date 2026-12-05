@@ -1,5 +1,27 @@
 [
  {
+  "id": "ia-aurzane-bib-bienestar-emocional",
+  "tipo": "libro",
+  "titulo": "El bienestar emocional",
+  "autores": "Mireia Cabero Jounou",
+  "anio": 2016,
+  "editorial": "Editorial UOC",
+  "url": "https://archive.org/details/aurzane-bib-bienestar-emocional",
+  "ia": "aurzane-bib-bienestar-emocional",
+  "pdf": "",
+  "lic": "cc-by-nc-nd",
+  "idioma": "es",
+  "tema": "archive:psicologia",
+  "resumen": "Qué entendemos por bienestar emocional y qué hábitos lo sostienen en el día a día. Breve, práctico y escrito para cualquier lector. Copia de la Biblioteca AURZANE (aurzane.com/biblioteca).",
+  "motivo": "Libro de psicología con licencia CC-BY-NC-ND conservado en Internet Archive.",
+  "pdf_origen": "https://archive.org/download/aurzane-bib-bienestar-emocional/bienestar-emocional.pdf",
+  "paginas": 100,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-bienestar-emocional.jpg",
+  "publicado": "2026-12-05",
+  "nota": 9,
+  "auto": true
+ },
+ {
   "id": "ia-aurzane-bib-la-personalidad",
   "tipo": "libro",
   "titulo": "La personalidad",
