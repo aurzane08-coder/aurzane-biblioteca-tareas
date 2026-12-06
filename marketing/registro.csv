@@ -1478,3 +1478,9 @@
 2026-12-06,6,youtube,frase-fe47a6b8,ok,https://youtu.be/DvYu1Ix5bEk
 2026-12-06,7,tiktok,frase-a73873eb,ok,v_inbox_file~v2.7716243194295437330 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-06,7,youtube,frase-1d292112,ok,https://youtu.be/kY4jZZGBZcQ
+2026-12-06,2,telegram,promo-estres,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-06,2,bluesky,promo-chequeo,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n3zenmrmdf2i
+2026-12-06,2,mastodon,promo-mind,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-06,2,instagram,promo-learn,ok,18119480465174989
+2026-12-06,2,facebook,promo-colegios,ok,1056162437501222
+2026-12-06,2,pinterest,promo-biblioteca,feed,
