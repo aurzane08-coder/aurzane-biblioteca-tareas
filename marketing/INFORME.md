@@ -4,13 +4,13 @@ Actualizado: 2026-12-06. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 160 | 93 |
-| bluesky | 104 | 559 |
-| mastodon | 104 | 474 |
-| instagram | 135 | 0 |
-| facebook | 134 | 183 |
+| telegram | 161 | 93 |
+| bluesky | 105 | 565 |
+| mastodon | 105 | 479 |
+| instagram | 136 | 0 |
+| facebook | 135 | 183 |
 | threads | 0 | 0 |
-| pinterest | 69 | 2 |
+| pinterest | 70 | 2 |
 
 ## Productos con más clics
 
@@ -35,9 +35,9 @@ Actualizado: 2026-12-06. Clics de personas (sin bots ni vistas previas) que entr
 | calc-reforma | 15 |
 | frase-30698848 | 15 |
 | frase-5b980a2a | 14 |
+| frase-bc453666 | 14 |
 | curso-metod | 13 |
 | calc-pau | 13 |
 | frase-89686e7c | 13 |
-| frase-bc453666 | 13 |
 | frase-5f349021 | 13 |
 | promo-ovp | 13 |
