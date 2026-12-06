@@ -33,6 +33,14 @@ GUIAR = r'''<!-- ovp_mejoras: guiar -->
   }
   var SIGUE = /^(siguiente|continuar|enviar|terminar|finalizar|comenzar|guardar|ver (mi )?resultado|next|continue|submit|finish)/i;
   document.addEventListener('click', function(e){
+    // portal: «Quitar o añadir evaluaciones» lleva directamente al selector, no al principio de la sección
+    var ab = e.target.closest('button,a'); 
+    if(ab && /quitar o a[ñn]adir|a[ñn]adir o quitar|a[ñn]adir evaluaciones/i.test(ab.textContent || '')){
+      setTimeout(function(){
+        var h = [].slice.call(document.querySelectorAll('h2,h3')).filter(function(x){ return visible(x) && /a[ñn]adir o quitar evaluaciones/i.test(x.textContent); })[0];
+        if(h) h.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'start' });
+      }, 450);
+    }
     // portal: rutas («Elegir esta ruta») y atajos («Elegir las seis»)
     if(e.target.closest('[data-og],[data-atajo]')){
       setTimeout(function(){ llevar(['submitPlanBtn', 'guardarSeleccionBtn'].map(function(i){ return document.getElementById(i); }).filter(visible)[0]); }, 380);
