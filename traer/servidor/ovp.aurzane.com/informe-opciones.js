@@ -16,7 +16,7 @@
   async function cargar(sb, forzar){
     if(cache && !forzar) return cache;
     var r = await Promise.all([
-      sb.from('membretes').select('id,nombre_marca,subtitulo,color_acento,nota_legal,created_at,color_banda,color_texto_banda,institucion,activo,escudo_url,enfoque').eq('activo', true),
+      sb.from('membretes').select('id,nombre_marca,subtitulo,color_acento,nota_legal,created_at,color_banda,color_texto_banda,institucion,activo,escudo_url,enfoque,firma_nombre,firma_cargo,firma_registro,firma_url').eq('activo', true),
       sb.from('profesionales').select('*').eq('activo', true)
     ]);
     var membretes = (r[0] && r[0].data) || [];

@@ -45,6 +45,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -1030,6 +1031,11 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
         <div class="panel-head"><h3>Solicitudes de colegios <span class="status-pill pending" id="solN" style="display:none;margin-left:6px"></span></h3><button class="btn-ghost" style="width:auto;" id="solRecargar">Actualizar</button></div>
         <p style="margin:0 0 12px;color:var(--silver-dim);font-size:.9rem;">Lo que piden los colegios desde aurzane.com/colegios/. Escríbeles por correo o WhatsApp, crea su colegio con un clic y dale acceso a su correo.</p>
         <div id="solLista"><p style="color:var(--silver-dim)">Cargando…</p></div>
+      </div>
+      <div class="panel" id="camPanel">
+        <div class="panel-head"><h3>Cambios que hacen los colegios</h3><button class="btn-ghost" style="width:auto;" id="camRecargar">Actualizar</button></div>
+        <p style="margin:0 0 12px;color:var(--silver-dim);font-size:.9rem;">Las personas con acceso cambian desde su panel el color, el escudo y la firma de su membrete. Se aplica al momento; si algo no te convence, pulsa «Deshacer».</p>
+        <div id="camLista"><p style="color:var(--silver-dim)">Cargando…</p></div>
       </div>
 <!-- /admin_orden: solicitudes -->
       <div class="panel">
@@ -3338,6 +3344,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4033,6 +4040,34 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
       if(window.__cgCargar) window.__cgCargar();
     } catch(e){ aviso('No se pudo completar: ' + e.message, 'error'); b.disabled = false; }
   });
+  /* ---------- 6. Cambios de membrete hechos por los colegios, con «Deshacer» ---------- */
+  function difCambio(c){
+    var n = { color_banda:'color', escudo_url:'escudo', firma_nombre:'nombre de la firma', firma_cargo:'cargo', firma_registro:'registro', firma_url:'imagen de la firma' };
+    return Object.keys(n).filter(function(k){ return (c.antes || {})[k] !== (c.despues || {})[k]; }).map(function(k){ return n[k]; }).join(', ') || 'sin cambios visibles';
+  }
+  async function cargarCambios(){
+    var box = $('camLista'), sb = window.__aurzaneSb; if(!box || !sb) return;
+    var r = await sb.from('membrete_cambios').select('id,membrete_id,email,antes,despues,deshecho,creado').order('creado', { ascending:false }).limit(30);
+    if(r.error){ box.innerHTML = '<p style="color:var(--silver-dim)">' + E(r.error.message) + '</p>'; return; }
+    var q = await sb.rpc('colegio_mis_colegios'), nom = {}; (q.data || []).forEach(function(c){ nom[c.id] = c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''); });
+    var l = r.data || [];
+    box.innerHTML = l.length ? '<div class="table-scroll"><table><thead><tr><th>Fecha</th><th>Colegio</th><th>Quién</th><th>Qué cambió</th><th></th></tr></thead><tbody>' + l.map(function(c){
+      var d = c.despues || {};
+      return '<tr' + (c.deshecho ? ' style="opacity:.55"' : '') + '><td class="mono" style="font-size:.78rem">' + E(String(c.creado).slice(0, 16).replace('T', ' ')) + '</td><td>' + E(nom[c.membrete_id] || '—') + '</td><td style="font-size:.85rem">' + E(c.email || '') + '</td><td style="font-size:.85rem">' +
+        (d.color_banda ? '<span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:6px;background:' + E(d.color_banda) + '"></span>' : '') + E(difCambio(c)) +
+        (d.escudo_url ? ' <img src="' + E(d.escudo_url) + '" alt="" style="height:22px;vertical-align:middle;background:#fff;border-radius:4px">' : '') + '</td><td>' +
+        (c.deshecho ? 'Deshecho' : '<button class="btn-mini" data-cam-deshacer="' + c.id + '">Deshacer</button>') + '</td></tr>';
+    }).join('') + '</tbody></table></div>' : '<p style="color:var(--silver-dim)">Ningún colegio ha cambiado su membrete todavía.</p>';
+  }
+  document.addEventListener('click', async function(ev){
+    var b = ev.target.closest('[data-cam-deshacer]'); if(!b) return;
+    if(b.dataset.ok !== '1'){ b.dataset.ok = '1'; b.textContent = '¿Deshacer? Pulsa otra vez'; setTimeout(function(){ b.dataset.ok = ''; b.textContent = 'Deshacer'; }, 4000); return; }
+    b.disabled = true; var r = await window.__aurzaneSb.rpc('colegio_deshacer_cambio', { p_cambio: +b.dataset.camDeshacer });
+    aviso(r.error ? 'No se pudo deshacer: ' + r.error.message : 'Cambio deshecho: el membrete vuelve a como estaba.', r.error ? 'error' : 'success'); cargarCambios();
+  });
+  if($('camRecargar')) $('camRecargar').onclick = cargarCambios;
+  setTimeout(function(){ if(window.__aurzaneSb) cargarCambios(); }, 3000);
+  document.addEventListener('click', function(ev){ if(ev.target.closest('.nav-item[data-page="colegios"]')) setTimeout(cargarCambios, 400); });
 })();
 </script>
 <!-- /admin_orden: script -->
