@@ -57,6 +57,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -3366,6 +3367,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4093,7 +4095,8 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
   async function bienvenida(correo, colegioId, nombre, reenviar){
     var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return x.id === colegioId; })[0];
     if(!c) throw new Error('No encuentro el colegio.');
-    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
+    var tk = await window.__aurzaneSb.rpc('colegio_token', { p_membrete: colegioId, p_email: correo });   // enlace personal de activación
+    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, activar: (tk && tk.data) || '', colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
     // si venía de una solicitud con ese correo, queda atendida
     var sol = SOL.filter(function(x){ return (x.correo || '').toLowerCase() === correo && (x.estado || 'nueva') === 'nueva'; })[0];
     if(sol){ try { SOL = (await api({ accion:'estado', n: sol.n, estado:'atendida' })).solicitudes || SOL; pintarSol(); } catch(e){} }
@@ -4121,7 +4124,27 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
       if(q.parentNode.querySelector('[data-cg-bienv]')) return;
       q.insertAdjacentHTML('beforebegin', '<button class="btn-mini" data-cg-bienv="' + E(q.getAttribute('data-cg-quitar')) + '">Reenviar bienvenida</button> ');
     });
+    estadoAccesos();
   }).observe(eqT, { childList:true });
+  // 07/12/2026: cada acceso se activa con el enlace personal del correo (colegios8.sql); aquí se ve si ya lo activó
+  var estT = 0;
+  function estadoAccesos(){
+    clearTimeout(estT); estT = setTimeout(async function(){
+      try {
+        var sb = window.__aurzaneSb, q = await sb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];
+        if(!c) return;
+        var m = await sb.from('colegio_miembros').select('email,activado_at').eq('membrete_id', c.id); if(m.error) return;
+        var act = {}; (m.data || []).forEach(function(r){ act[r.email] = r.activado_at; });
+        [].slice.call(eqT.querySelectorAll('[data-cg-bienv]')).forEach(function(b){
+          var em = b.dataset.cgBienv, sp = b.parentNode.querySelector('.cg-act');
+          if(!sp){ b.insertAdjacentHTML('beforebegin', '<span class="cg-act" style="font-size:.78rem;margin-right:8px"></span>'); sp = b.parentNode.querySelector('.cg-act'); }
+          sp.textContent = act[em] ? '✓ Activado' : 'Pendiente de activar';
+          sp.style.color = act[em] ? '#2E7D32' : '#B26A00';
+          sp.title = act[em] ? 'Activó su acceso el ' + new Date(act[em]).toLocaleDateString('es-ES') : 'Aún no abrió su enlace personal. Usa «Reenviar bienvenida» si no le llegó.';
+        });
+      } catch(e){}
+    }, 400);
+  }
   document.addEventListener('click', async function(ev){
     var b = ev.target.closest('[data-cg-bienv]'); if(!b) return;
     var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];

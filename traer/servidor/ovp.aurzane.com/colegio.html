@@ -207,10 +207,22 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
     async function iniciar() {
       var r = await sb.auth.getSession(), s = r.data && r.data.session;
       if (!s) { location.replace('https://aurzane.com/mi-aurzane.html?next=' + encodeURIComponent(location.href)); return; }
+      /* colegio-activar */
+      var tokAct = new URLSearchParams(location.search).get('activar'), nAct = 0;
+      try { var ra = await sb.rpc('colegio_activar', { p_token: tokAct || null }); nAct = (ra && ra.data) || 0; } catch (e) {}
+      if (tokAct) { try { history.replaceState(null, '', location.pathname); } catch (e) {} }
       var q = await sb.rpc('colegio_mis_colegios');
       if (q.error) { vacio('No se pudo abrir el panel', 'Revisa tu conexión e inténtalo de nuevo en un momento.'); return; }
       var vistos = {}; COLS = (q.data || []).filter(function (c) { if (vistos[c.id]) return false; vistos[c.id] = 1; return true; });
       if (!COLS.length) {
+        var pend = false; try { pend = !!(await sb.rpc('colegio_pendiente')).data; } catch (e) {}
+        if (pend) {   /* colegio-activar: aprobado pero sin activar con esta cuenta */
+          vacio(tokAct ? 'Este enlace no es para esta cuenta' : 'Falta activar tu acceso',
+            (tokAct ? 'El enlace de activación es personal y no coincide con ' + E(s.user.email) + ', o ya se usó con otra cuenta. ' : 'Tu acceso está aprobado, pero por seguridad se activa una sola vez. ')
+            + 'Abre el botón «Activar mi acceso al panel» del correo «Ya tienes acceso a AURZANE OVP» que recibió ' + E(s.user.email) + ', con esta misma cuenta. Si entras con Google con ese correo, se activa solo. Si no encuentras el correo, revisa el correo no deseado o escríbenos a hola@aurzane.com.',
+            '<a class="btn btn-g" href="mailto:hola@aurzane.com?subject=' + encodeURIComponent('Activar acceso al panel del colegio') + '">Escribir a AURZANE</a>');
+          return;
+        }
         vacio('Esta cuenta no está vinculada a ningún colegio', 'Entraste como ' + E(s.user.email) + '. Si eres orientador o directivo, pide el acceso de tu colegio y te daremos de alta con este correo.',
           '<a class="btn btn-p" href="https://aurzane.com/colegios/#solicitar">Solicitar acceso para mi colegio</a> <a class="btn btn-g" href="https://ovp.aurzane.com/portal.html">Soy estudiante: ir a mi proceso</a>');
         return;
