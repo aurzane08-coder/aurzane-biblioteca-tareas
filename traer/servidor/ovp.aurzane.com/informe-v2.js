@@ -180,7 +180,7 @@
     // ---------------- encabezado (membrete) ----------------
     var conBanda = !!membrete.color_banda;
     var estiloBanda = conBanda
-      ? ' style="--banda:' + esc(membrete.color_banda) + ';--banda-texto:' + esc(membrete.color_texto_banda || '#14213D') + ';"'
+      ? ' style="--banda:' + esc(membrete.color_banda) + ';--banda-texto:' + esc(membrete.color_texto_banda || '#192D26') + ';"'
       : '';
     var head =
       '<div class="report-head' + (conBanda ? ' rh-banda' : '') + '"' + estiloBanda + '>' +
@@ -203,7 +203,7 @@
         '<div class="a-item"><div class="a-lbl">Institución</div><div class="a-val">' + institucion + '</div></div>' +
         '<div class="a-item"><div class="a-lbl">Curso</div><div class="a-val">' + curso + '</div></div>' +
       '</div>' +
-      '<p class="section-note" style="margin-top:-24px;margin-bottom:32px;">Profesional a cargo: <b>' + aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : '') + '.</p>';
+      '<p class="section-note" style="margin-top:-24px;margin-bottom:32px;">Profesional a cargo: <b>' + ((membrete.firma_nombre) ? txt(membrete.firma_nombre) + (membrete.firma_cargo ? ', ' + txt(membrete.firma_cargo) : '') + '</b>' + (membrete.firma_registro ? ', ' + txt(membrete.firma_registro) : '') : aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : '')) + '.</p>' /* firma-colegio-cargo */;
 
     // ---------------- motivo / observación / metodología ----------------
     var html = head + applicant;
@@ -497,7 +497,10 @@
       if(cht && cht.areas.tecnicas.band === 'low') n.push('desarrollar técnicas de estudio activo');
       if(cht && cht.areas.plan.band === 'low') n.push('construir un sistema de planificación del tiempo');
       if(n.length) return 'Antes de comenzar, se recomienda especialmente: ' + n.join('; ') + '.';
-      if(af5 || cht) return primerNombre + ' cuenta con una base de autoconcepto y hábitos favorable para sostener esta carrera desde el inicio.';
+      // solo se nombra lo que de verdad se evaluó (24/11/2026: decía «autoconcepto» aunque no se hubiera hecho AF5)
+      if(af5 && cht) return primerNombre + ' cuenta con una base de autoconcepto y hábitos de estudio favorable para sostener esta carrera desde el inicio.';
+      if(af5) return primerNombre + ' cuenta con un autoconcepto favorable para sostener esta carrera desde el inicio.';
+      if(cht) return primerNombre + ' cuenta con hábitos de estudio favorables para sostener esta carrera desde el inicio.';
       return '';
     }
     var carrerasHtml = '';
@@ -513,7 +516,7 @@
         }
         var nota = notasPreparacion();
         return '<div class="career-card"><h4>' + (idx === 1 ? 'Alternativa: ' : 'Prioridad: ') + info.name +
-          ' <span class="mono" style="font-size:0.72rem;color:#8A6A28;font-weight:400;">(' + r.total + '/14 en CHASIDE)</span></h4>' +
+          ' <span class="mono" style="font-size:0.72rem;color:#7C6E52;font-weight:400;">(' + r.total + '/14 en CHASIDE)</span></h4>' +
           '<div class="career-list"><b>Por qué se ajusta al perfil:</b> ' + info.workStyle + '</div>' + hl +
           '<div class="career-list"><b>Carreras específicas a explorar:</b> ' + info.careers.join(', ') + '.</div>' +
           '<div class="career-list"><b>A qué te puede llevar a futuro:</b> ' + (info.futureRoles || '') + '</div>' +
@@ -524,7 +527,7 @@
         var info = HOLLAND_INFO[d.key];
         var nota = notasPreparacion();
         return '<div class="career-card"><h4>' + (idx === 1 ? 'Alternativa: ' : 'Prioridad: ') + 'perfil ' + info.name +
-          ' <span class="mono" style="font-size:0.72rem;color:#8A6A28;font-weight:400;">(' + d.score + '/10 en Holland)</span></h4>' +
+          ' <span class="mono" style="font-size:0.72rem;color:#7C6E52;font-weight:400;">(' + d.score + '/10 en Holland)</span></h4>' +
           '<div class="career-list"><b>Por qué se ajusta al perfil:</b> ' + info.desc + '</div>' +
           '<div class="career-list"><b>Entornos de trabajo afines:</b> ' + info.fieldsNote.charAt(0).toUpperCase() + info.fieldsNote.slice(1) + '</div>' +
           '<div class="career-list"><b>Carreras a explorar (ejemplos):</b> ' + HOLLAND_CARRERAS[d.key].join(', ') + '.</div>' +
@@ -698,14 +701,14 @@
 
     html += '<div class="methodology"><b>Sobre este informe.</b> Este documento integra ' + (incluidos.length === 1 ? 'una fuente de información' : incluidos.length + ' fuentes de información independientes') +
       ' para ofrecer una lectura del perfil vocacional de ' + primerNombre + '. Su mayor valor se obtiene al leerlo con calma y conversarlo en familia o con un profesional de orientación, para que cada hallazgo se contextualice con la historia y las circunstancias de cada caso.</div>' +
-      '<div class="signature-block">' +
+      ((membrete.firma_nombre || membrete.firma_url) ? '<div class="signature-block sig-colegio">' + (membrete.firma_url ? '<img class="sig-img" src="' + esc(membrete.firma_url) + '" alt="Firma de ' + txt(membrete.firma_nombre || marca) + '" crossorigin="anonymous" style="margin:0 auto 6px">' : '<div class="sig-line">' + txt(membrete.firma_nombre) + '</div>') + (membrete.firma_nombre ? '<div class="sig-name">' + txt(membrete.firma_nombre) + '</div>' : '') + '<div class="sig-title">' + (membrete.firma_cargo ? txt(membrete.firma_cargo) + ' · ' : '') + marca + '</div>' + (membrete.firma_registro ? '<div class="sig-reg">' + txt(membrete.firma_registro) + '</div>' : '') + '</div>' : (
+'<div class="signature-block">' +
         (conFirma ? '<img class="sig-img" src="/img/firma.png" alt="Firma del psicólogo clínico" width="240" height="91">' : '<div class="sig-line">' + firmaLinea + '</div>' +
         '<div class="sig-name">' + firmaNombre + '</div>') +
         (firmaTitulo ? '<div class="sig-title">' + firmaTitulo + '</div>' : '') +
         (firmaRegistro ? '<div class="sig-reg">' + firmaRegistro + '</div>' : '') +
-        (membrete.nota_legal ? '<div class="sig-reg" style="margin-top:4px;">' + txt(membrete.nota_legal) + '</div>' : '') +
-      '</div>' +
-      '<div class="report-footer"><span>' + marca + (membrete.subtitulo ? ' · ' + txt(membrete.subtitulo) : '') + '</span><span>Documento confidencial</span></div>';
+        (membrete.nota_legal ? '<div class="sig-reg" style="margin-top:4px;">' + txt(membrete.nota_legal) + '</div>' : '') + '</div>')) + /* firma-colegio-v2 */
+      '<div class="report-footer"><span>' + marca + (membrete.subtitulo ? ' · ' + txt(membrete.subtitulo) : '') + '</span>' + (marca !== 'AURZANE' ? '<span>Elaborado con AURZANE OVP · @aurzane · aurzane.com</span>' : '') + '<span>Documento confidencial</span></div>';
 
     report.innerHTML = html;
     report.dataset.incluidos = incluidos.join(',');

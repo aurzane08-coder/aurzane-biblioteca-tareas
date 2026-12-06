@@ -8,19 +8,19 @@
 
 /* ----- membrete con franja de color (p. ej. COMIL 12: amarillo, 2,7 cm) ----- */
 .aurzane-report .report-head.rh-banda{
-  background:var(--banda,#F5C400);background-image:none;color:var(--banda-texto,#14213D);
+  background:var(--banda,#D5C9B1);background-image:none;color:var(--banda-texto,#192D26);
   height:2.8cm;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;
   padding:10px 40px 12px;
 }
 .aurzane-report .report-head.rh-banda .rh-sub{margin-top:6px;}
-.aurzane-report .report-head.rh-banda .rh-brand{color:var(--banda-texto,#14213D);font-size:1.55rem;letter-spacing:0.02em;font-weight:600;line-height:1.15;}
-.aurzane-report .report-head .rh-brand-sub{font-family:'Bodoni Moda',serif;font-size:1rem;margin-top:4px;letter-spacing:0.12em;color:rgba(234,207,146,0.85);}
-.aurzane-report .report-head.rh-banda .rh-brand-sub{color:var(--banda-texto,#14213D);font-weight:600;}
+.aurzane-report .report-head.rh-banda .rh-brand{color:var(--banda-texto,#192D26);font-size:1.55rem;letter-spacing:0.02em;font-weight:600;line-height:1.15;}
+.aurzane-report .report-head .rh-brand-sub{font-family:'Bodoni Moda',serif;font-size:1rem;margin-top:4px;letter-spacing:0.12em;color:rgba(221,209,185,0.85);}
+.aurzane-report .report-head.rh-banda .rh-brand-sub{color:var(--banda-texto,#192D26);font-weight:600;}
 .aurzane-report .report-head.rh-banda .rh-meta .rh-meta-lbl,
 .aurzane-report .report-head.rh-banda .rh-meta .rh-meta-val,
-.aurzane-report .report-head.rh-banda .rh-sub{color:var(--banda-texto,#14213D);}
+.aurzane-report .report-head.rh-banda .rh-sub{color:var(--banda-texto,#192D26);}
 .aurzane-report .report-head.rh-banda .rh-meta .rh-meta-lbl{opacity:0.75;}
-.aurzane-report .report-head.rh-banda .rh-rule{background:var(--banda-texto,#14213D);height:4px;}
+.aurzane-report .report-head.rh-banda .rh-rule{background:var(--banda-texto,#192D26);height:4px;}
 .aurzane-report .report-head.rh-banda .rh-rule::after{display:none;}
 
 /* ----- escudo institucional junto al nombre de la marca ----- */
@@ -44,7 +44,7 @@
 .aurzane-report .como-leer{font-size:0.84rem;line-height:1.7;color:#3f3f3c;background:var(--wash);border:1px solid var(--hair);padding:16px 20px;margin:0 0 30px;}
 .aurzane-report .como-leer .nivel{font-family:'Bodoni Moda',serif;font-size:0.68rem;padding:2px 8px;border-radius:10px;white-space:nowrap;}
 .aurzane-report .nivel.high{background:#e3ead0;color:#5f7a3f;}
-.aurzane-report .nivel.medium{background:#EADFC0;color:#8A6A28;}
+.aurzane-report .nivel.medium{background:#E1DFD8;color:#7C6E52;}
 .aurzane-report .nivel.low{background:#f0dcdc;color:#a15353;}
 .aurzane-report .reco-band.high{background:#e3ead0;color:#5f7a3f;}
 
@@ -115,4 +115,4 @@
 }
 
 /* firma manuscrita del profesional predeterminado */
-.signature-block .sig-img{display:block;width:240px;max-width:60%;height:auto;margin:0 0 6px;border-bottom:1px solid rgba(28,23,18,.25);padding-bottom:6px}
+.signature-block .sig-img{display:block;width:240px;max-width:60%;height:auto;margin:0 0 6px;border-bottom:1px solid rgba(23,24,23,.25);padding-bottom:6px}
