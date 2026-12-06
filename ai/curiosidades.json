@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-0221426700",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué crees que tu memoria siempre acierta?",
+  "dato": "Tendemos a recordar mejor los datos que coinciden con nuestras creencias previas.",
+  "resumen": "Tendemos a recordar mejor los datos que coinciden con nuestras creencias previas. Este fenómeno se llama sesgo de confirmación. Buscamos y recordamos la información que valida lo que ya pensamos, ignorando el resto sin darnos cuenta.",
+  "fuente": "Wason, 1960",
+  "hashtags": [
+   "psicologia",
+   "curiosidades",
+   "sesgoscognitivos",
+   "aurzane"
+  ],
+  "fuente_id": "tema-340-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-06",
+  "auto": true,
+  "verificacion": "El dato y la definición del sesgo de confirmación son científicamente precisos y están correctamente respaldados."
+ },
+ {
+  "id": "cur-cecdcd0def",
+  "tipo": "curiosidad",
+  "titulo": "¿Tiene que ver la inflamación corporal con la depresión?",
+  "dato": "En algunos casos de depresión resistente, los niveles de inflamación periférica están alterados, aunque no siempre reflejan inflamación cerebral.",
+  "resumen": "En algunos casos de depresión resistente, los niveles de inflamación periférica están alterados, aunque no siempre reflejan inflamación cerebral. Una revisión científica señala que la inflamación corporal y factores metabólicos se asocian a ciertos síntomas persistentes. Sin embargo, estos marcadores son inespecíficos y todavía no permiten predecir con certeza qué pacientes responderán a tratamientos dirigidos a esa vía.",
+  "fuente": "Journal of inflammation research",
+  "hashtags": [
+   "psicologia",
+   "depresion",
+   "ciencia",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13788002",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13788002/",
+  "fecha": "2026-12-06",
+  "auto": true,
+  "verificacion": "La afirmación es científicamente precisa, matizada y evita generalizaciones exageradas sobre la relación entre inflamación y depresión."
+ },
+ {
+  "id": "cur-4309e8435f",
+  "tipo": "curiosidad",
+  "titulo": "¿Funciona el mindfulness en deportistas?",
+  "dato": "Una gran revisión científica analizó 21 ensayos clínicos sobre mindfulness en el rendimiento deportivo.",
+  "resumen": "Una gran revisión científica analizó 21 ensayos clínicos sobre mindfulness en el rendimiento deportivo. Los estudios revisados evalúan cómo estas técnicas influyen en la preparación psicológica de los atletas. La investigación explora qué factores varían según el tipo de deporte y el nivel competitivo.",
+  "fuente": "Frontiers in Psychology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "deporte",
+   "mindfulness"
+  ],
+  "fuente_id": "pmc-PMC13816717",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13816717/",
+  "fecha": "2026-12-06",
+  "auto": true,
+  "verificacion": "El texto es verídico, prudente y refleja fielmente la literatura científica actual sobre el tema."
+ },
+ {
   "id": "cur-9b2908aa2b",
   "tipo": "curiosidad",
   "titulo": "¿Sabías que releer un texto apenas te ayuda a aprenderlo?",

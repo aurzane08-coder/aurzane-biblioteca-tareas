@@ -27,7 +27,8 @@
   "fw-206c09583c",
   "fw-b9da63e07a",
   "fw-e9277c9ea0",
-  "fw-31fbc00be1"
+  "fw-31fbc00be1",
+  "fw-e10926dbcb"
  ],
  "dias": {
   "2026-11-08": {
@@ -834,6 +835,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/493581.mp3",
     "credito": "«When clouds roll in», K4MMERER (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-06": {
+   "fecha": "2026-12-06",
+   "frase": {
+    "texto": "Los golpes de la adversidad son muy amargos, pero nunca son estériles.",
+    "autor": "Ernest Renan",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-e10926dbcb",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Cuántas personas con cáncer sufren insomnio?",
+    "texto": "Una revisión global reciente muestra que el insomnio clínicamente significativo afecta a un porcentaje muy elevado de pacientes con cáncer. Un reciente metaanálisis publicado en la revista Brain and Behavior ha analizado la presencia de este problema a nivel mundial. Los datos reflejan que las dificultades graves para dormir son una realidad muy común durante el proceso oncológico.",
+    "fuente": "Brain and Behavior",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13768738/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
+   },
+   "test": {
+    "titulo": "Test de soledad gratis",
+    "url": "https://mind.aurzane.com/test-de-soledad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1402644.mp3",
+    "credito": "«Sunset - Mariano Novoa», Mariano Novoa (Jamendo), CC BY-SA"
    }
   }
  }
