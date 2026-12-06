@@ -1615,6 +1615,89 @@ def acerca():
     URLS.append((SITIO + BASE + 'acerca/', '0.4'))
 
 
+
+# ---------------------------------------------------------------- fotos reales del banco de AURZANE (Unsplash/Pexels con autor)
+try: _BANCO_NX = json.load(open(os.path.join(os.path.dirname(os.path.dirname(AQUI)), 'banco', 'banco.json'), encoding='utf-8')).get('nexus', {})
+except Exception: _BANCO_NX = {}
+_BANCO_USADAS = set()
+def foto_banco(temas, ancho=1200, sin_gente=False):
+    """(url, crédito) de una foto real del banco que no se haya usado ya en esta ejecución."""
+    veto = re.compile(r'(text|words?|quote|sign|poster|portrait|selfie|close-up|face|beer|wine|party)' + (r'|woman|women|girl|\bman\b|\bmen\b|boy|person|people|student|child|kid|teen|sitting|standing|wearing|hair' if sin_gente else ''), re.I)
+    for t in temas:
+        for x in _BANCO_NX.get(t, []):
+            k = x.get('r') or x.get('p')
+            if not k or k in _BANCO_USADAS or veto.search(x.get('t', '')): continue
+            _BANCO_USADAS.add(k)
+            if x.get('r'): return x['r'] + f'?w={ancho}&q=60&fit=crop&auto=format', f'{x.get("a") or "Unsplash"} / Unsplash'
+            return f'https://images.pexels.com/photos/{x["p"]}/pexels-photo-{x["p"]}.jpeg?auto=compress&cs=tinysrgb&w={ancho}', f'{x.get("a") or "Pexels"} / Pexels'
+    return '', ''
+
+
+# ---------------------------------------------------------------- preparar el acceso (sección de la app, 07/12/2026)
+def acceso_pagina():
+    """Cómo se entra a la universidad en cada país: examen, pasos, documentos, calendario y webs oficiales.
+    Mismos datos que «Mi plan» de la app (univ/gen/acceso_app.json). Cada país con la foto de su universidad más citada."""
+    try:
+        A = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'acceso_app.json'), encoding='utf-8'))
+    except Exception as ex:
+        print('Acceso: sin datos', ex); return 0
+    por_iso = {v[0]: k for k, v in PAISES.items()}
+    li = lambda xs: ''.join(f'<li>{e(x)}</li>' for x in xs)
+    tarjetas, n = [], 0
+    for iso, d in A.items():
+        if iso.startswith('_') or not isinstance(d, dict): continue
+        p = por_iso.get(iso)
+        if not p or p not in por_pais: continue
+        n += 1
+        top = sorted((u for u in por_pais[p] if u.get('foto_archivo')), key=lambda u: ((rank_de(u) or [1e9])[0], -u['n']))
+        f = top[0] if top else None
+        foto = f'<img src="{commons(f["foto_archivo"], 640)}" alt="{e(f["nombre"])}" loading="lazy">' if f else ''
+        cred = f'<small class="ac-cred">Foto: {e(f["nombre"])} (Wikimedia Commons)</small>' if f else ''
+        cal = ''.join(f'<li><b>{e(c.get("cuando", ""))}</b>: {e(c.get("que", ""))}</li>' for c in d.get('calendario') or [])
+        enl = ''.join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x.get("t") or x["url"])} ↗</a></li>' for x in d.get('enlaces') or [])
+        partes = [f'<div><h3>Pasos</h3><ol>{li(d.get("pasos") or [])}</ol></div>', f'<div><h3>Documentos que suelen pedir</h3><ul>{li(d.get("documentos") or [])}</ul></div>']
+        if cal: partes.append(f'<div><h3>Calendario orientativo</h3><ul>{cal}</ul></div>')
+        if enl: partes.append(f'<div><h3>Webs oficiales para prepararlo</h3><ul>{enl}</ul></div>')
+        tarjetas.append(f'<details class="ac-pais" id="{iso}"><summary><span class="ac-foto">{foto}</span><span class="ac-tit"><b>{bandera(iso)}{e(p)}</b><small>{e(d.get("examen") or "Proceso de admisión de cada universidad")}</small></span></summary>'
+                        f'<div class="ac-in">{"".join(partes)}<div class="ac-mas"><a class="btn btn-osc" href="{BASE}{PSLUG[p]}/">Ver universidades de {e(p)}</a></div>{cred}</div></details>')
+    g = A.get('_general') or {}
+    if g.get('pasos'):
+        gf, gc = foto_banco(['graduacion', 'estudiantes'], 640)
+        gimg = ('<img src="' + gf + '" alt="" loading="lazy">') if gf else ''
+        gcred = ('<small class="ac-cred">Foto: ' + e(gc) + '</small>') if gc else ''
+        tarjetas.append(f'<details class="ac-pais" id="otros"><summary><span class="ac-foto">{gimg}</span><span class="ac-tit"><b>Otros países</b><small>Los pasos que se repiten en casi todo el mundo</small></span></summary>'
+                        f'<div class="ac-in"><div><h3>Pasos</h3><ol>{li(g.get("pasos") or [])}</ol></div><div><h3>Documentos que suelen pedir</h3><ul>{li(g.get("documentos") or [])}</ul></div>'
+                        f'<div class="ac-mas"><a class="btn btn-osc" href="{BASE}paises/">Universidades por país</a></div>{gcred}</div></details>')
+    hf, hc = foto_banco(['biblioteca', 'clase', 'estudiantes'], 1400)
+    css = ('<style>.ac-lista{display:grid;gap:14px;margin-top:26px}'
+           '.ac-pais{background:var(--surface);border:1px solid var(--border);border-radius:var(--radio);box-shadow:var(--sombra);overflow:hidden}'
+           '.ac-pais>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:150px 1fr auto;gap:18px;align-items:center;padding-right:20px}'
+           '.ac-pais>summary::-webkit-details-marker{display:none}.ac-pais>summary::after{content:"▾";font-size:1.1rem;color:var(--accent-text);transition:transform .2s}'
+           '.ac-pais[open]>summary::after{transform:rotate(180deg)}'
+           '.ac-foto{display:block;height:104px;overflow:hidden;background:var(--surface-2)}.ac-foto img{width:100%;height:100%;object-fit:cover;display:block}'
+           '.ac-tit{display:flex;flex-direction:column;gap:3px;padding:12px 0}.ac-tit b{font-size:1.12rem;display:flex;align-items:center;gap:8px}.ac-tit small{color:var(--text-dim);font-size:.9rem}'
+           '.ac-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 30px;padding:6px 24px 22px;border-top:1px solid var(--border)}'
+           '.ac-in h3{font-size:1rem;margin:16px 0 8px;color:var(--accent-text)}.ac-in ol,.ac-in ul{margin:0;padding-left:20px;line-height:1.55}.ac-in li{margin-bottom:5px}'
+           '.ac-mas{grid-column:1/-1;margin-top:12px}.ac-cred{grid-column:1/-1;color:var(--text-dim);font-size:.75rem}'
+           '@media (max-width:640px){.ac-pais>summary{grid-template-columns:96px 1fr auto;gap:12px}.ac-foto{height:84px}}</style>')
+    js = ("<script>(function(){var z={'Europe/Madrid':'es','Atlantic/Canary':'es','America/Guayaquil':'ec','America/Lima':'pe','America/Mexico_City':'mx','America/Monterrey':'mx',"
+          "'America/Cancun':'mx','America/Bogota':'co','America/Argentina/Buenos_Aires':'ar','America/Buenos_Aires':'ar','America/Santiago':'cl','America/Sao_Paulo':'br',"
+          "'America/New_York':'us','America/Chicago':'us','America/Denver':'us','America/Los_Angeles':'us','Europe/London':'gb'};"
+          "var iso=(location.hash||'').slice(1)||new URLSearchParams(location.search).get('pais')||'';"
+          "if(!iso){try{iso=z[Intl.DateTimeFormat().resolvedOptions().timeZone]||''}catch(e){}}"
+          "var d=iso&&document.getElementById(iso.toLowerCase());if(d&&d.tagName==='DETAILS'){d.open=true;d.parentNode.insertBefore(d,d.parentNode.firstChild);}})();</script>")
+    h = cabeza('Cómo entrar a la universidad en cada país: examen, pasos y documentos | AURZANE NEXUS',
+               'El examen de acceso, los pasos, los documentos y las fechas para entrar a la universidad en España, Latinoamérica, Brasil, Estados Unidos y Reino Unido, con las webs oficiales.',
+               SITIO + BASE + 'acceso/', og_img=hf or None) + css + topbar() + f'''
+<main><section class="hero{' con-foto' if hf else ''}"{f' style="--foto:url({chr(39)}{hf}{chr(39)})"' if hf else ''}><div class="wrap">{migas(("Universidades", BASE), ("Preparar el acceso", ""))}
+<h1>Prepara tu <em>acceso</em> a la universidad</h1><p class="lead">Qué examen hay que hacer, los pasos, los documentos y las fechas en {n} países, con las webs oficiales para prepararlo.</p>
+{f'<span class="credito-foto">📷 {e(hc)}</span>' if hc else ''}</div></section>
+<div class="wrap" style="max-width:1000px"><div class="ac-lista">{''.join(tarjetas)}</div>
+<p class="fuente">Las fechas y los requisitos cambian cada año: tómalos como orientación y confírmalos siempre en la web oficial del examen y de cada universidad. ¿Ves algo desactualizado? Escríbenos a <a href="mailto:hola@aurzane.com">hola@aurzane.com</a>.</p></div></main>{js}''' + pie()
+    escribir('acceso/index.html', h)
+    URLS.append((SITIO + BASE + 'acceso/', '0.6'))
+    return n
+
 def sitemap():
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'<url><loc>{e(u)}</loc><lastmod>{HOY.isoformat()}</lastmod><priority>{pr}</priority></url>\n' for u, pr in URLS) + '</urlset>\n'
@@ -1671,6 +1754,7 @@ mi_lista()
 comparar()
 anunciate()
 acerca()
+print("Preparar el acceso:", acceso_pagina(), "países")
 sitemap()
 print('fichas casi vacías fuera de Google:', len(FINAS))
 htaccess()
