@@ -142,7 +142,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <!-- colegio_personalizar: caja -->
     <section class="caja" aria-labelledby="tPer" id="cajaPer" hidden>
       <details id="perDet"><summary><h2 id="tPer" style="display:inline">Personaliza el membrete de tu colegio</h2></summary>
-      <p class="aviso-priv" style="margin-top:8px">Así salen los informes de tus estudiantes: el color de la banda, el escudo y la firma de vuestro orientador u orientadora, junto a la del psicólogo de AURZANE. Los cambios se aplican al momento.</p>
+      <p class="aviso-priv" style="margin-top:8px">Así salen los informes de tus estudiantes: el color de la banda, el escudo y la firma de vuestro orientador u orientadora, que firma el informe en lugar del psicólogo de AURZANE. Los cambios se aplican al momento.</p>
       <div class="per-prev" id="perPrev"><img id="perEscPrev" alt="" hidden><div><b id="perNomPrev"></b><small>Informe Integrado de Orientación Vocacional-Profesional</small></div></div>
       <div class="per-rej">
         <label>Color principal<input type="color" id="perColor" value="#C7B99B"></label>
@@ -344,7 +344,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 .per-prev{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:12px;margin:12px 0 16px;background:var(--per,#C7B99B);color:var(--per-t,#1A1A1A)}
 .per-prev img{height:52px;width:auto;background:#fff;border-radius:8px;padding:3px}.per-prev b{display:block;font-size:1.05rem}.per-prev small{opacity:.85}
 .per-rej{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.per-rej label,.per-campo{display:flex;flex-direction:column;gap:6px;font-size:.9rem}
-.per-rej input[type=color]{height:42px;padding:3px;width:100%}.per-fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#perMsg{font-size:.88rem}
+#cajaPer input:not([type=color]):not([type=file]),#escForm select,#escForm textarea{background:var(--navy-3);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;font:inherit;width:100%;box-sizing:border-box}#escForm textarea{resize:vertical;min-height:110px}.per-rej input[type=color]{height:44px;padding:3px;width:100%;border:1px solid var(--line-2);border-radius:10px;background:var(--navy-3)}.per-fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#perMsg{font-size:.88rem}
 </style>
 <script>
 /* colegio_personalizar (06/12/2026): el equipo del colegio cambia color, escudo y firma de su membrete */
