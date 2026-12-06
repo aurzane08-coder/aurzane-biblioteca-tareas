@@ -24,9 +24,9 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "clics": 0,
-   "impresiones": 2565,
+   "impresiones": 2506,
    "ctr": 0.0,
    "posicion": 8.0
   }
@@ -52,11 +52,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "clics": 0,
-   "impresiones": 106,
+   "impresiones": 104,
    "ctr": 0.0,
-   "posicion": 11.1
+   "posicion": 11.2
   }
  },
  {
@@ -82,7 +82,14 @@
    "universidad en manta",
    "universidad manta"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-06",
+   "clics": 1,
+   "impresiones": 214,
+   "ctr": 0.0047,
+   "posicion": 6.4
+  }
  },
  {
   "fecha": "2026-11-15",
@@ -103,7 +110,14 @@
   "consultas": [
    "instituto el condor"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-06",
+   "clics": 0,
+   "impresiones": 107,
+   "ctr": 0.0,
+   "posicion": 9.2
+  }
  },
  {
   "fecha": "2026-11-15",
@@ -128,7 +142,14 @@
    "psicologia nota de corte",
    "nota de corte psicologia 2026"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-06",
+   "clics": 0,
+   "impresiones": 72,
+   "ctr": 0.0,
+   "posicion": 10.6
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -4144,5 +4165,27 @@
    "foothill college"
   ],
   "via": "univ"
+ },
+ {
+  "fecha": "2026-12-06",
+  "url": "https://aurzane.com/biblioteca/libro/manejo-emociones-adolescencia.html",
+  "antes": {
+   "titulo": "Habilidades para el manejo de emociones en la adolescencia…",
+   "desc": "Programa de la OMS para que chicos y chicas de 10 a 14 años aprendan a reconocer, entender y regular sus emociones… Léelo gratis en español.",
+   "clics": 0,
+   "impresiones": 55,
+   "ctr": 0.0,
+   "posicion": 9.9
+  },
+  "despues": {
+   "titulo": "Habilidades para el manejo de emociones en la adolescencia",
+   "desc": "Programa de la OMS para que adolescentes de 10 a 14 años aprendan a regular sus emociones. Léelo gratis en español en la biblioteca aurzane."
+  },
+  "motivo": "Se ajusta exactamente a la intención de búsqueda larga manteniendo el título dentro del límite y la descripción con la longitud y tono adecuados.",
+  "consultas": [
+   "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
+   "habilidades para el manejo de emociones en la adolescencia temprana ease"
+  ],
+  "via": "servidor"
  }
 ]
