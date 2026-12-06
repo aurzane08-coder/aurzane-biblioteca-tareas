@@ -1,5 +1,24 @@
 [
  {
+  "id": "cuento-de-navidad-charles-dickens",
+  "titulo": "Cuento de Navidad",
+  "autor": "Charles Dickens",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9798581230367",
+  "portada": "",
+  "anio": "2020",
+  "editorial": "Independently Published",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "El clásico navideño ideal para las lecturas de diciembre y época de regalos.",
+  "tendencia_fecha": "2026-12-06",
+  "porque": "Es para cualquier persona que disfrute de los relatos clásicos de transformación personal durante las fiestas navideñas. Aporta un entrañable mensaje sobre la generosidad, la compasión y la capacidad humana de enmendar los errores del pasado."
+ },
+ {
   "id": "cien-anos-de-soledad-gabriel-garcia-marquez",
   "titulo": "Cien años de soledad",
   "autor": "Gabriel García Márquez",
@@ -190,25 +209,6 @@
   "tendencia": "Las búsquedas sobre Character AI despiertan curiosidad por historias de inteligencia artificial y vínculos afectivos.",
   "tendencia_fecha": "2026-12-02",
   "porque": "Es para los lectores fascinados por la inteligencia artificial y las relaciones humanas desde una mirada tierna y reflexiva. Aporta una profunda reflexión sobre el amor, la empatía y lo que nos hace únicos a través de los ojos de una peculiar compañera artificial."
- },
- {
-  "id": "cuento-de-navidad-charles-dickens",
-  "titulo": "Cuento de Navidad",
-  "autor": "Charles Dickens",
-  "temas": [
-   "novela"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-12-02",
-  "isbn": "9798581230367",
-  "portada": "",
-  "anio": "2020",
-  "editorial": "Independently Published",
-  "idioma": "spa",
-  "resumen": "",
-  "tendencia": "El clásico navideño por excelencia de introspección, generosidad y cambio personal para regalar en diciembre.",
-  "tendencia_fecha": "2026-12-02",
-  "porque": "Es para cualquier persona que disfrute de los relatos clásicos de transformación personal durante las fiestas navideñas. Aporta un entrañable mensaje sobre la generosidad, la compasión y la capacidad humana de enmendar los errores del pasado."
  },
  {
   "id": "la-bola-de-nieve-warren-buffett-y-el-negocio-de-la-vida-alice-schroede",
