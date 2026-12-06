@@ -150,7 +150,7 @@ SCRIPT = r'''<!-- admin_orden: script -->
     var saludo = encodeURIComponent('Hola, ' + (x.nombre || '') + '. Soy Adrián, de AURZANE OVP. Te escribo por la solicitud de ' + (x.colegio || 'tu colegio') + '.');
     return '<div class="sol ' + E(est) + '"><h4>' + E(x.colegio) + (x.tipo === 'militar' ? '<span class="az-tag">Militar</span>' : '') +
       (est !== 'nueva' ? '<span class="az-tag">' + (est === 'atendida' ? 'Atendida' : 'Descartada') + '</span>' : '<span class="az-tag" style="color:var(--gold-light)">Nueva</span>') + '</h4>' +
-      '<div class="meta">' + E(x.ciudad) + ' · ' + E(x.nombre) + (x.cargo ? ', ' + E(x.cargo) : '') + (x.estudiantes ? ' · unos ' + E(x.estudiantes) + ' estudiantes' : '') + ' · ' + E((x.fecha || '').slice(0, 10)) + '</div>' +
+      '<div class="meta">' + E(x.ciudad) + ' · ' + E(x.nombre) + (x.cargo ? ', ' + E(x.cargo) : '') + (x.estudiantes ? ' · unos ' + E(x.estudiantes) + ' estudiantes' : '') + (x.paquete ? ' · le interesa ' + E(x.paquete) : '') + ' · ' + E((x.fecha || '').slice(0, 10)) + '</div>' +
       '<div class="contacto">' + (x.correo ? '<a href="mailto:' + E(x.correo) + '?subject=' + asunto + '&body=' + cuerpo + '">✉ ' + E(x.correo) + '</a>' : '<span class="meta">Sin correo</span>') +
       (x.telefono ? '<a href="tel:' + E(String(x.telefono).replace(/[^\d+]/g, '')) + '">☎ ' + E(x.telefono) + '</a>' : '') +
       (w ? '<a href="https://wa.me/' + w + '?text=' + saludo + '" target="_blank" rel="noopener">WhatsApp</a>' : '') +
