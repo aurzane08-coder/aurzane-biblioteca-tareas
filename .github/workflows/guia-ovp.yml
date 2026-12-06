@@ -4,7 +4,7 @@ name: Guía de OVP para colegios (PDF)
 on:
   workflow_dispatch:
   push:
-    paths: ['ovp-panel/guia/**', '.github/workflows/guia-ovp.yml']
+    paths: ['ovp-panel/guia/**', '.github/workflows/guia-ovp.yml', 'guias-autor/plantilla.css']
 permissions:
   contents: read
 concurrency: guia-ovp
