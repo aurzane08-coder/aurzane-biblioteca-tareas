@@ -121,7 +121,7 @@
  ],
  "ed:Internet Archive": [
   41,
-  219
+  220
  ],
  "ed:": [
   54,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  254,
+  255,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -312,7 +312,7 @@
   0
  ],
  "archive:psicologia": [
-  221,
+  222,
   0
  ],
  "ed:The Open University": [
@@ -633,7 +633,7 @@
  ],
  "ed:Pontificia Universidad Católica del Perú. Fondo Editorial": [
   7,
-  17
+  18
  ],
  "ed:Fondo Editorial Universidad Católica Luis Amigó": [
   0,
@@ -1294,5 +1294,13 @@
  "ed:Centro de Ediciones Universidad de Manizales": [
   0,
   1
+ ],
+ "ed:Aranzadi": [
+  0,
+  1
+ ],
+ "ed:UNED": [
+  1,
+  0
  ]
 }

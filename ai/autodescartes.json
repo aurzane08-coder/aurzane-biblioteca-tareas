@@ -1,5 +1,38 @@
 [
  {
+  "fecha": "2026-12-06",
+  "id": "ia-aurzane-bib-analisis-funcional-modelo-sorck-teoria",
+  "tipo": "libro",
+  "titulo": "Análisis funcional \"Modelo SORCK\" Teoría",
+  "url": "https://archive.org/details/aurzane-bib-analisis-funcional-modelo-sorck-teoria",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-analisis-funcional-modelo-sorck-teoria/analisis-funcional-modelo-sorc"
+  ]
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "ia-aurzane-bib-desafios-prioridades-salud-mental-adolescentes-jovenes",
+  "tipo": "libro",
+  "titulo": "Desafíos y prioridades : la salud mental de adolescentes y jóvenes en el Perú",
+  "url": "https://archive.org/details/aurzane-bib-desafios-prioridades-salud-mental-adolescentes-jovenes",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-desafios-prioridades-salud-mental-adolescentes-jovenes/desafios-prior"
+  ]
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "ia-aurzane-bib-apoyo-refuerzo-como-estrategia-afectiva-pedagogica",
+  "tipo": "libro",
+  "titulo": "Apoyo y refuerzo como estrategia afectiva y pedagógica en educación superior",
+  "url": "https://archive.org/details/aurzane-bib-apoyo-refuerzo-como-estrategia-afectiva-pedagogica",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-apoyo-refuerzo-como-estrategia-afectiva-pedagogica/apoyo-refuerzo-com"
+  ]
+ },
+ {
   "fecha": "2026-12-05",
   "id": "ia-vivir-en-tu-delirio_202612",
   "tipo": "libro",
@@ -3253,39 +3286,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-innovacion-tradiciones-psicologia-trabajo-organizaciones-ibe/innovaci"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-ensenar-pensar-sobre-valores-sociales",
-  "tipo": "libro",
-  "titulo": "Enseñar a pensar sobre valores sociales",
-  "url": "https://archive.org/details/aurzane-bib-ensenar-pensar-sobre-valores-sociales",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-innovacion-tradiciones-psicologia-trabajo-organizaciones-ibe/innovaci"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-guia-teorico-practica-catedra-integral-ninos",
-  "tipo": "libro",
-  "titulo": "Guía teórico-práctica de la cátedra integral niños y adolescentes \"A\" - Área Ortodoncia",
-  "url": "https://archive.org/details/aurzane-bib-guia-teorico-practica-catedra-integral-ninos",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-innovacion-tradiciones-psicologia-trabajo-organizaciones-ibe/innovaci"
-  ]
- },
- {
-  "fecha": "2026-11-23",
-  "id": "ia-aurzane-bib-metodologia-aprendizaje-material-teorico-practico",
-  "tipo": "libro",
-  "titulo": "Metodologia del Aprendizaje. Material teórico práctico",
-  "url": "https://archive.org/details/aurzane-bib-metodologia-aprendizaje-material-teorico-practico",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-bases-psicosociales-criminologia-septiembre-2019/bases-psicosociales-"
   ]
  }
 ]

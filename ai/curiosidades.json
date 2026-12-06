@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-c34aaafbf6",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué decimos lo mismo que la mayoría aunque esté mal?",
+  "dato": "En 1951, Solomon Asch demostró que el 75% de las personas responde mal a una prueba visual fácil solo por hacer lo mismo que los demás.",
+  "resumen": "En 1951, Solomon Asch demostró que el 75% de las personas responde mal a una prueba visual fácil solo por hacer lo mismo que los demás. Los participantes debían comparar la longitud de varias líneas. Cuando los actores del grupo daban una respuesta equivocada a propósito, la mayoría cedía a la presión social al menos una vez. Esto mostró cómo la necesidad de encajar influye en lo que decimos.",
+  "fuente": "Solomon Asch, 1951",
+  "hashtags": [
+   "psicologia",
+   "experimento",
+   "curiosidades",
+   "aurzane"
+  ],
+  "fuente_id": "tema-340-1",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Solomon Asch, 1951",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-06",
+  "fecha": "2026-12-06",
+  "auto": true,
+  "verificacion": "El texto describe con precisión metodológica y sin exageraciones el clásico experimento de conformidad de Solomon Asch de 1951."
+ },
+ {
   "id": "cur-0221426700",
   "tipo": "curiosidad",
   "titulo": "¿Por qué crees que tu memoria siempre acierta?",
