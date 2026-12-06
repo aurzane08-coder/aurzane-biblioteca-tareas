@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-06",
+  "id": "oa-W7242589710",
+  "tipo": "libro",
+  "titulo": "Accents 2026: 19th International Conference on Native and Non-Native Accents of English. Łódź, 10-12 December 2026",
+  "url": "https://doi.org/10.18778/8445-249-3",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://www.press.uni.lodz.pl/index.php/wul/catalog/download/1892/11285/7791"
+  ]
+ },
+ {
+  "fecha": "2026-12-06",
   "id": "ia-aurzane-bib-familia-valores-contra-violencia-escuela",
   "tipo": "libro",
   "titulo": "Familia y valores contra la violencia en la escuela",
@@ -3275,17 +3286,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 27 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-guia-orientacion-intervencion-musicoterapia-personas-demenci/guia-ori"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-esto-va-respeto-guia-lenguaje-anticapacitista",
-  "tipo": "libro",
-  "titulo": "Esto va de respeto: Guía de lenguaje anticapacitista para contextos educativos",
-  "url": "https://archive.org/details/aurzane-bib-esto-va-respeto-guia-lenguaje-anticapacitista",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 21 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-esto-va-respeto-guia-lenguaje-anticapacitista/esto-va-respeto-guia-le"
   ]
  }
 ]
