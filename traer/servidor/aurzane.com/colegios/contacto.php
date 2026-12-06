@@ -6,7 +6,7 @@ $in = json_decode(file_get_contents('php://input'), true) ?: [];
 if (!empty($in['web'])) { echo '{"ok":true,"mensaje":"Gracias."}'; exit; }   // trampa para robots
 $c = function ($k, $max) use ($in) { return mb_substr(trim(strip_tags((string)($in[$k] ?? ''))), 0, $max); };
 $d = ['nombre' => $c('nombre', 120), 'cargo' => $c('cargo', 60), 'colegio' => $c('colegio', 160), 'ciudad' => $c('ciudad', 120),
-      'correo' => $c('correo', 160), 'telefono' => $c('telefono', 40), 'estudiantes' => $c('estudiantes', 10), 'tipo' => $c('tipo', 20), 'mensaje' => $c('mensaje', 1500)];
+      'correo' => $c('correo', 160), 'telefono' => $c('telefono', 40), 'estudiantes' => $c('estudiantes', 10), 'tipo' => $c('tipo', 20), 'paquete' => $c('paquete', 60), 'mensaje' => $c('mensaje', 1500)];
 if (!$d['nombre'] || !$d['colegio'] || !$d['ciudad'] || !$d['cargo'] || !filter_var($d['correo'], FILTER_VALIDATE_EMAIL) || empty($in['acepto'])) {
     http_response_code(400); echo '{"ok":false,"error":"Faltan datos obligatorios o el correo no es válido."}'; exit;
 }
@@ -24,7 +24,7 @@ ftruncate($fp, 0); rewind($fp); fwrite($fp, json_encode($l, JSON_UNESCAPED_UNICO
 
 $e = fn($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 $filas = '';
-foreach (['Nombre' => 'nombre', 'Cargo' => 'cargo', 'Colegio' => 'colegio', 'Ciudad' => 'ciudad', 'Correo' => 'correo', 'Teléfono' => 'telefono', 'Estudiantes' => 'estudiantes', 'Colegio militar' => 'tipo', 'Mensaje' => 'mensaje'] as $t => $k) {
+foreach (['Nombre' => 'nombre', 'Cargo' => 'cargo', 'Colegio' => 'colegio', 'Ciudad' => 'ciudad', 'Correo' => 'correo', 'Teléfono' => 'telefono', 'Estudiantes' => 'estudiantes', 'Colegio militar' => 'tipo', 'Paquete' => 'paquete', 'Mensaje' => 'mensaje'] as $t => $k) {
     $v = $k === 'tipo' ? ($d[$k] === 'militar' ? 'Sí' : 'No') : $d[$k];
     if ($v !== '') $filas .= '<tr><td style="padding:6px 12px 6px 0;color:#666;vertical-align:top">' . $t . '</td><td style="padding:6px 0">' . nl2br($e($v)) . '</td></tr>';
 }

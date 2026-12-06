@@ -204,7 +204,6 @@ header.top nav a.entrar{border:1px solid rgba(199,185,155,.55);color:var(--gold-
     <div><b>Sin trabajo extra para el DECE</b><span>La corrección, los baremos y la redacción del informe son automáticos.</span></div>
     <div><b>Datos protegidos</b><span>El colegio ve el avance de cada estudiante y, sin nombres, cuántos tienen cada área de interés como principal, con el consentimiento informado de las familias. El informe completo solo lo ve el colegio si el estudiante decide compartirlo desde su portal.</span></div>
     <div><b>Lenguaje claro</b><span>Escrito para que el estudiante y su familia lo entiendan sin tecnicismos, con recomendaciones concretas.</span></div>
-    <div><b>Panel con datos del colegio</b><span>Avance en tiempo real, intereses vocacionales por curso (CHASIDE y Holland) y descarga en CSV, para planificar charlas, ferias y visitas a universidades.</span></div>
     <div><b>Cursos con certificado</b><span>Cada estudiante tiene su <a href="https://learn.aurzane.com/aula/">aula personal en AURZANE LEARN</a> con su progreso, sus horas de estudio y sus certificados verificables, sin que nadie tenga que gestionarlo.</span></div>
     <div><b>Panel con datos del colegio</b><span>Avance en tiempo real, intereses vocacionales por curso (CHASIDE y Holland) y descarga en CSV, para planificar charlas, ferias y visitas a universidades.</span></div>
     <div><b>Cursos para tus clases</b><span>Con el <a href="https://learn.aurzane.com/aula/?docente=1">modo aula de AURZANE LEARN</a>, cada docente asigna un curso gratis y sigue el avance de su grupo: lecciones, notas y certificados.</span></div>
@@ -213,11 +212,11 @@ header.top nav a.entrar{border:1px solid rgba(199,185,155,.55);color:var(--gold-
 
 <section class="bloque" id="opciones"><div class="w">
   <h2>Tres opciones para tu colegio</h2>
-  <p class="sub">Te recomendamos una según cuánto quieras evaluar. En las tres el informe sale con el membrete del colegio y la firma del psicólogo clínico.</p>
+  <p class="sub">Te recomendamos una según cuánto quieras evaluar. En las tres el informe sale con el membrete y el escudo del colegio, firmado por su orientador u orientadora (o por el psicólogo clínico de AURZANE si el colegio lo prefiere).</p>
   <div class="planes">
-    <div class="plan"><h3>Básico</h3><p class="n">3 evaluaciones · 214 preguntas</p><ul><li>CHASIDE</li><li>Holland (RIASEC)</li><li>Hábitos de estudio</li></ul><p>Para orientar la elección de carrera con lo esencial: intereses, tipo de trabajo que motiva y hábitos.</p></div>
-    <div class="plan reco"><p class="et">Recomendado</p><h3>Completo</h3><p class="n">4 evaluaciones · 244 preguntas</p><ul><li>CHASIDE</li><li>Holland (RIASEC)</li><li>Hábitos de estudio</li><li>AF5 Autoconcepto</li></ul><p>Suma cómo se ve el estudiante a sí mismo en lo académico, social, emocional, familiar y físico.</p></div>
-    <div class="plan"><h3>Premium</h3><p class="n">Las 6 evaluaciones · 814 preguntas e ítems</p><ul><li>Las 4 del Completo</li><li>APT-A: razonamiento</li><li>APT-B: aptitudes específicas</li></ul><p>Añade las pruebas de aptitudes cronometradas. Para cursos que quieren el informe más completo antes de elegir carrera.</p></div>
+    <div class="plan"><h3>Básica</h3><p class="n">3 evaluaciones · 214 preguntas</p><ul><li>CHASIDE</li><li>Holland (RIASEC)</li><li>Hábitos de estudio</li></ul><p>Para orientar la elección de carrera con lo esencial: intereses, tipo de trabajo que motiva y hábitos.</p><button type="button" class="btn oro plan-elegir" data-paquete="Básica (3 evaluaciones)">Elegir Básica</button></div>
+    <div class="plan reco"><p class="et">Recomendado</p><h3>Estándar</h3><p class="n">4 evaluaciones · 244 preguntas</p><ul><li>CHASIDE</li><li>Holland (RIASEC)</li><li>Hábitos de estudio</li><li>AF5 Autoconcepto</li></ul><p>Suma cómo se ve el estudiante a sí mismo en lo académico, social, emocional, familiar y físico.</p><button type="button" class="btn oro plan-elegir" data-paquete="Estándar (4 evaluaciones)">Elegir Estándar</button></div>
+    <div class="plan"><h3>Premium</h3><p class="n">Las 6 evaluaciones · 814 preguntas e ítems</p><ul><li>Las 4 de la Estándar</li><li>APT-A: razonamiento</li><li>APT-B: aptitudes específicas</li></ul><p>Añade las pruebas de aptitudes cronometradas. Para cursos que quieren el informe más completo antes de elegir carrera.</p><button type="button" class="btn oro plan-elegir" data-paquete="Premium (6 evaluaciones)">Elegir Premium</button></div>
   </div>
 </div></section>
 
@@ -232,7 +231,7 @@ header.top nav a.entrar{border:1px solid rgba(199,185,155,.55);color:var(--gold-
     <label>Correo<input name="correo" type="email" required maxlength="160" autocomplete="email"></label>
     <label>Teléfono o WhatsApp (opcional)<input name="telefono" maxlength="40" autocomplete="tel"></label>
     <label>Estudiantes de bachillerato (aprox.)<input name="estudiantes" inputmode="numeric" maxlength="10"></label>
-    <label>Opción que te interesa<select name="paquete"><option value="">Aún no lo sé</option><option>Básico (3 evaluaciones)</option><option selected>Completo (4 evaluaciones)</option><option>Premium (6 evaluaciones)</option></select></label>
+    <label>Opción que te interesa<select name="paquete"><option value="">Aún no lo sé</option><option>Básica (3 evaluaciones)</option><option selected>Estándar (4 evaluaciones)</option><option>Premium (6 evaluaciones)</option></select></label>
     <label>¿Es un colegio militar?<select name="tipo"><option value="">No</option><option value="militar">Sí</option></select></label>
     <label class="ancho">Qué te gustaría (opcional)<textarea name="mensaje" rows="4" maxlength="1500" placeholder="Fechas, cursos, secciones a medida, dudas…"></textarea></label>
     <label class="trampa" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
@@ -283,5 +282,18 @@ header.top nav a.entrar{border:1px solid rgba(199,185,155,.55);color:var(--gold-
   });
 })();
 </script>
+<!-- ovp_mejoras: paquetes -->
+<style>.plan .plan-elegir{margin-top:14px;width:100%}</style>
+<script>
+/* ovp_mejoras (06/12/2026): «Elegir» un paquete lo marca en el formulario y baja hasta él */
+document.addEventListener('click', function(e){
+  var b = e.target.closest('[data-paquete]'); if(!b) return;
+  var sel = document.querySelector('#formColegio select[name=paquete]'); if(sel) sel.value = b.dataset.paquete;
+  document.querySelectorAll('.plan').forEach(function(p){ p.classList.toggle('reco', p.contains(b)); });
+  var f = document.getElementById('contacto'); if(f) f.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  setTimeout(function(){ var n = document.querySelector('#formColegio input[name=nombre]'); if(n) n.focus({ preventScroll: true }); }, 700);
+});
+</script>
+<!-- /ovp_mejoras: paquetes -->
 </body>
 </html>

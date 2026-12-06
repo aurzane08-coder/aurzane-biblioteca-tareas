@@ -1187,7 +1187,7 @@ img{max-width:100%;display:block;}
       notifs.push({ id:'evals-activas', text: `Tienes ${activos.length === 1 ? 'una evaluación activa' : activos.length + ' evaluaciones activas'}, gratis.` });
     }
     if(pendientes.length > 0){
-      notifs.push({ id:'pendientes', text: `Te quedan ${pendientes.length} evaluación(es) pendiente(s).` });
+      notifs.push({ id:'pendientes', text: `Te ${pendientes.length === 1 ? 'queda 1 evaluación pendiente' : 'quedan ' + pendientes.length + ' evaluaciones pendientes'}.` });
     }
     const completas = activos.filter(a => a.completado).length;
     if(activos.length > 0 && pendientes.length === 0){
@@ -2174,5 +2174,49 @@ img{max-width:100%;display:block;}
   });
 </script>
 <script src="/ovp-guia.js?v=2" defer></script>
+<!-- ovp_mejoras: guiar -->
+<style>.az-pulso{animation:azPulso 1.6s ease}@keyframes azPulso{0%,100%{box-shadow:0 0 0 0 rgba(199,185,155,0)}35%{box-shadow:0 0 0 7px rgba(199,185,155,.6)}}@media (prefers-reduced-motion:reduce){.az-pulso{animation:none;outline:3px solid #C7B99B}}</style>
+<script>
+/* ovp_mejoras (06/12/2026): después de elegir, la pantalla baja sola hasta el botón para seguir, para que nadie se quede sin saber que hay que bajar */
+(function(){
+  var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function seVe(el){ var r = el.getBoundingClientRect(); return r.top >= 70 && r.bottom <= (window.innerHeight || 800) - 16; }
+  function visible(el){ return el && el.offsetParent !== null && !el.closest('[hidden]'); }
+  function llevar(el){
+    if(!visible(el) || seVe(el)) return;
+    el.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'center' });
+    el.classList.remove('az-pulso'); void el.offsetWidth; el.classList.add('az-pulso'); setTimeout(function(){ el.classList.remove('az-pulso'); }, 1700);
+  }
+  var SIGUE = /^(siguiente|continuar|enviar|terminar|finalizar|comenzar|guardar|ver (mi )?resultado|next|continue|submit|finish)/i;
+  document.addEventListener('click', function(e){
+    // portal: «Quitar o añadir evaluaciones» lleva directamente al selector, no al principio de la sección
+    var ab = e.target.closest('button,a'); 
+    if(ab && /quitar o a[ñn]adir|a[ñn]adir o quitar|a[ñn]adir evaluaciones/i.test(ab.textContent || '')){
+      setTimeout(function(){
+        var h = [].slice.call(document.querySelectorAll('h2,h3')).filter(function(x){ return visible(x) && /a[ñn]adir o quitar evaluaciones/i.test(x.textContent); })[0];
+        if(h) h.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'start' });
+      }, 450);
+    }
+    // portal: rutas («Elegir esta ruta») y atajos («Elegir las seis»)
+    if(e.target.closest('[data-og],[data-atajo]')){
+      setTimeout(function(){ llevar(['submitPlanBtn', 'guardarSeleccionBtn'].map(function(i){ return document.getElementById(i); }).filter(visible)[0]); }, 380);
+    }
+  });
+  // tests: al responder, si «Siguiente» no se ve, la página baja hasta él
+  document.addEventListener('change', function(e){
+    var inp = e.target; if(!inp.matches || !inp.matches('input[type=radio],input[type=checkbox],select')) return;
+    if(inp.closest('.sel-test,#cajaPer,#escForm,form.contacto')) return;
+    setTimeout(function(){
+      var b = document.getElementById('qNextBtn');
+      if(!visible(b)){
+        var todos = [].slice.call(document.querySelectorAll('button,a.btn')).filter(function(x){ return visible(x) && !x.disabled && SIGUE.test((x.textContent || '').trim()) && (inp.compareDocumentPosition(x) & Node.DOCUMENT_POSITION_FOLLOWING); });
+        b = todos[0];
+      }
+      if(b && !b.disabled) llevar(b);
+    }, 260);
+  });
+})();
+</script>
+<!-- /ovp_mejoras: guiar -->
 </body>
 </html>
