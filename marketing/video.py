@@ -15,7 +15,7 @@ def duracion(p):
     palabras = len(' '.join(str(p.get(k) or '') for k in ('titulo', 'texto', 'autor') if k != 'texto' or p.get('tipo') != 'frase').split())
     if p.get('tipo') == 'frase': return max(12, min(22, round(palabras / 2.3) + 7))
     return max(15, min(30, round(palabras / 2.6) + 8))
-V = 'm6-'  # versión de los vídeos: m6 = música solo tranquila o triste (06/12/2026); m5 = sin «(vía Wikiquote)» en el autor; m4 = como m3 pero sin «Síguenos» al final, para que se compartan; m3 = entrada por pasos, zoom lento del fondo y «Síguenos» al final (m2: con música y solo la marca arriba)
+V = 'm7-'  # versión de los vídeos: m7 = música solo tranquila o triste, con etiqueta de ánimo obligatoria (06/12/2026); m5 = sin «(vía Wikiquote)» en el autor; m4 = como m3 pero sin «Síguenos» al final, para que se compartan; m3 = entrada por pasos, zoom lento del fondo y «Síguenos» al final (m2: con música y solo la marca arriba)
 # Música de fondo (06/12/2026, petición de Adrián): solo música tranquila, triste o melancólica, nunca alegre ni de fiesta,
 # en todos los vídeos (frases, curiosidades, tests y calculadoras), porque es lo que va con el contenido de AURZANE.
 # Reserva final: Kevin MacLeod (incompetech.com), CC BY 4.0 (uso comercial citando el tema: mk.credito_musica).
@@ -42,6 +42,9 @@ EXCLUIR_TAGS = {'happy', 'upbeat', 'energetic', 'party', 'dance', 'funk', 'groov
                 'horror', 'scary', 'dubstep', 'techno', 'trance', 'drumnbass', 'jazz', 'swing', 'blues'}
 EXCLUIR_NOMBRE = ('happy', 'christmas', 'xmas', 'party', 'summer', 'dance', 'fun', 'smile', 'sunshine', 'groove', 'funky', 'joy', 'holiday',
                   'navidad', 'fiesta', 'feliz', 'alegr', 'baila', 'verano')
+ANIMO_OK = {'sad', 'melancholic', 'melancholy', 'calm', 'relaxing', 'relax', 'peaceful', 'dreamy', 'emotional', 'meditative', 'meditation',
+            'nostalgic', 'nostalgia', 'sadness', 'introspective', 'contemplative', 'soft', 'gentle', 'tender', 'serene', 'quiet', 'slow',
+            'ambient', 'atmospheric', 'reflective', 'lonely', 'tragic', 'dramatic', 'mellow', 'soothing', 'healing', 'sleep'}
 ESTILOS_BANCO_OK = set(ESTILOS_CALMA) | {'ambient+piano', 'lofi+chill'}   # del banco antiguo solo vuelven estos estilos
 
 
@@ -54,7 +57,7 @@ def tranquila(t):
     todas = {str(x).lower().replace(' ', '').replace('-', '') for k in ('genres', 'vartags', 'instruments') for x in (tg.get(k) or [])}
     if todas & EXCLUIR_TAGS: return False
     if any(w in str(t.get('name', '')).lower() for w in EXCLUIR_NOMBRE): return False
-    return True
+    return bool(todas & ANIMO_OK)   # además tiene que estar etiquetado con un ánimo tranquilo, triste o melancólico
 
 
 BANCO = 'musica_banco.json'   # temas ya usados que se guardan en aurzane.com/marketing/musica/ como reserva si Jamendo falla
@@ -72,7 +75,8 @@ def jamendo(p):
     for k in range(4):
         tags = estilos[(h + k) % len(estilos)]
         try:
-            q = {'client_id': cid, 'format': 'json', 'limit': 80, 'fuzzytags': tags, 'include': 'licenses musicinfo', 'audioformat': 'mp32', 'ccnc': 'false',
+            # primero búsqueda estricta (todas las etiquetas); en la 2.ª y 4.ª vuelta, aproximada para tener más variedad
+            q = {'client_id': cid, 'format': 'json', 'limit': 120, ('tags' if k % 2 == 0 else 'fuzzytags'): tags, 'include': 'licenses musicinfo', 'audioformat': 'mp32', 'ccnc': 'false',
                  'order': ['popularity_month', 'popularity_week', 'popularity_total'][(h + k) % 3], 'audiodlformat': 'mp32'}
             q['vocalinstrumental'] = 'instrumental'; q['speed'] = 'verylow+low+medium'
             res = json.load(urllib.request.urlopen('https://api.jamendo.com/v3.0/tracks/?' + urllib.parse.urlencode(q), timeout=60)).get('results', [])
@@ -85,6 +89,8 @@ def jamendo(p):
             open(dest, 'wb').write(urllib.request.urlopen(urllib.request.Request(t.get('audiodownload') or t['audio'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=120).read())
             lic = re.search(r'licenses/([a-z-]+)/', t.get('license_ccurl') or ''); lic = ('CC ' + lic.group(1).upper()) if lic else 'Creative Commons'
             cred = f'«{t["name"]}», {t["artist_name"]} (Jamendo), {lic}'
+            tg = (t.get('musicinfo') or {}).get('tags') or {}
+            print('::notice title=Música::', p['id'], cred, '| estilo', tags, '| etiquetas', ','.join((tg.get('vartags') or []) + (tg.get('genres') or []))[:150])
             ids = mk.leer('musica_ids.json', []); ids.append(str(t['id'])); mk.guardar('musica_ids.json', ids[-300:])
             banco = mk.leer(BANCO, [])
             if len(banco) < 120 and str(t['id']) not in {b_['id'] for b_ in banco}:   # se guarda como reserva (se sube al servidor en el flujo)
