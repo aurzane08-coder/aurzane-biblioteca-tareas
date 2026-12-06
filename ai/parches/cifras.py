@@ -4,17 +4,17 @@
 import re, os, sys, shutil, datetime
 base = sys.argv[1]; hoy = datetime.datetime.now().strftime('%Y%m%d-%H%M')
 cat = open(os.path.join(base, 'nexus.aurzane.com/public_html/universidades/index.html'), encoding='utf-8').read()
-m = re.search(r'<li><b>([\d.]+)</b><span>instituciones', cat)
+m = re.search(r'<li><b>([\d.]+\+?)</b><span>instituciones', cat)   # 06/12/2026: el catálogo ya muestra la cifra redondeada («15.000+»)
 if not m: sys.exit('no encuentro la cifra del catálogo')
 N = m.group(1); print('universidades en el catálogo:', N)
-R = [(r'(<span class="hv-k">Universidades</span><span class="hv-num">)[\d.]+(</span>)', r'\g<1>' + N + r'\2'),
-     (r'Universidades \([\d.]+\)', 'Universidades (' + N + ')'),
-     (r'Universidades: [\d.]+ instituciones', 'Universidades: ' + N + ' instituciones'),
-     (r'<b>[\d.]+</b> universidades e institutos', '<b>' + N + '</b> universidades e institutos'),
-     (r'[\d.]{5} instituciones de 55 países', N + ' instituciones de 55 países'),
-     (r'[\d.]{5} instituciones en 55 países', N + ' instituciones en 55 países'),
-     (r'[\d.]{5} instituciones · 55 países', N + ' instituciones · 55 países'),
-     (r'[\d.]{5} universidades (de|e institutos)', N + r' universidades \1')]
+R = [(r'(<span class="hv-k">Universidades</span><span class="hv-num">)[\d.]+\+?(</span>)', r'\g<1>' + N + r'\2'),
+     (r'Universidades \([\d.]+\+?\)', 'Universidades (' + N + ')'),
+     (r'Universidades: [\d.]+\+? instituciones', 'Universidades: ' + N + ' instituciones'),
+     (r'<b>[\d.]+\+?</b> universidades e institutos', '<b>' + N + '</b> universidades e institutos'),
+     (r'[\d.]{5,}\+? instituciones de 55 países', N + ' instituciones de 55 países'),
+     (r'[\d.]{5,}\+? instituciones en 55 países', N + ' instituciones en 55 países'),
+     (r'[\d.]{5,}\+? instituciones · 55 países', N + ' instituciones · 55 países'),
+     (r'[\d.]{5,}\+? universidades (de|e institutos)', N + r' universidades \1')]
 n = 0
 for web, rel in [('aurzane.com', 'index.html'), ('aurzane.com', 'aurzane-estilo.js'), ('nexus.aurzane.com', 'index.html'), ('nexus.aurzane.com', 'nexus-biblioteca.html'), ('build.aurzane.com', 'index.html')]:
     f = os.path.join(base, web, 'public_html', rel)

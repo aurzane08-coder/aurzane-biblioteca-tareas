@@ -134,7 +134,25 @@ LECCIONES_JS = [
     (r'No aparecen las preguntas del test|No aparece la guía del ejercicio|El portal carga vacío o sin botones',
      'Casi siempre es la verificación anti-robots de SiteGround: el navegador de pruebas la pasa, pero la página se recarga y se mira antes de que el JavaScript pinte las preguntas, la guía o el formulario.',
      'Las pruebas ahora repiten cada página que falla, con más espera tras la verificación (ai/pruebas.js), y solo avisan si falla dos veces. Si aun así falla, abrir la página con el flujo «Diagnóstico de páginas» (ai/diag/urls.txt): muestra cuántas preguntas hay y todos los errores de consola y de red.'),
+    # Lecciones del 06/12/2026 (revisión de todos los errores del panel con Adrián)
+    (r'k\.indexOf is not a function',
+     'El buscador de universidades guardaba el texto normalizado de cada carrera en la posición 3 de la fila, que es la nota de corte (un número); al buscar, intentaba usar ese número como texto.',
+     'Corregido el 06/12/2026 en univ/gen/univ.js: el texto normalizado se guarda aparte (c._n) y la nota no se toca. Si vuelve a salir, buscar en univ.js otros usos de c[3] como texto.'),
+    (r'Promise\.withResolvers is not a function|t\.at is not a function|pdf(\.worker)?\.min\.mjs',
+     'El lector de libros usa pdf.js 4, que necesita un navegador moderno; en iPhone o iPad antiguos (iOS anterior a 15.4) no arranca.',
+     'El lector ya lo resuelve solo: si pdf.js no arranca, ofrece abrir o descargar el PDF (falloLector en leer.js). Desde el 06/12/2026 además carga la versión «legacy» de pdf.js, que funciona hasta iOS 15.4. No hay que hacer nada más.'),
+    (r'fbq is not defined',
+     'El píxel de Meta (Facebook) no cargó porque el visitante usa un bloqueador de anuncios o rechazó las cookies.',
+     'No rompe nada: la página funciona igual. No hay que hacer nada.'),
+    (r'ethereum|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2',
+     'No es un fallo de AURZANE: lo provoca una extensión o la app del navegador del visitante (monederos de criptomonedas, temas oscuros, navegadores de Facebook o Instagram).',
+     'No hay nada que arreglar. La IA ya no los cuenta como errores ni avisa por ellos.'),
+    (r'Importing a module script is canceled|^Load failed$|AbortError|The operation was aborted|NetworkError when attempting to fetch',
+     'El visitante cerró la página o perdió la conexión mientras se descargaba un archivo.',
+     'No hay nada que arreglar salvo que se repita mucho en la misma página: entonces revisar que el archivo exista y no pese demasiado.'),
 ]
+# Errores que no son de AURZANE (extensiones, navegadores de apps, páginas cerradas a medias): no cuentan ni generan avisos.
+RUIDO_JS = r'fbq is not defined|ethereum|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2|Importing a module script is canceled|^Load failed$|AbortError|The operation was aborted|^Script error\.?$'
 def leccion_js(m):
     for pat, causa, arreglo in LECCIONES_JS:
         if re.search(pat, m or '', re.I): return {'causa': causa, 'arreglo': arreglo}
@@ -142,12 +160,12 @@ def leccion_js(m):
 
 
 # ---------- 4. Errores de JavaScript de los visitantes ----------
-errores = {'total_24h': 0, 'paginas_24h': 0, 'top': []}
+errores = {'total_24h': 0, 'paginas_24h': 0, 'top': [], 'lecciones': [[p_, c_, a_] for p_, c_, a_ in LECCIONES_JS], 'ruido': RUIDO_JS}
 log = remoto('tail -n 3000 www/aurzane.com/privado-ai/errores.log 2>/dev/null')
 if log:
     corte = (AHORA - datetime.timedelta(hours=24)).strftime('%Y-%m-%d %H:%M:%S')
     filas = [l.split('\t') for l in log.splitlines() if l.count('\t') >= 6]
-    rec = [f for f in filas if f[0] >= corte and f[-1] != 'bot']
+    rec = [f for f in filas if f[0] >= corte and f[-1] != 'bot' and not re.search(RUIDO_JS, f[4] + ' ' + f[5], re.I)]
     errores['total_24h'] = len(rec); errores['paginas_24h'] = len({f[1] + f[2] for f in rec})
     c = collections.Counter((f[4], f[5], f[1] + f[2]) for f in rec)
     # Lección del 18/11/2026: si el archivo que falla se cambió DESPUÉS del último error, el error ya está corregido
@@ -173,6 +191,7 @@ if log:
             if mt[r_] >= (AHORA - datetime.timedelta(hours=24)).strftime('%Y-%m-%d %H:%M:%S'):   # 19/11/2026: lo resuelto se ve 24 h y luego sale del panel
                 errores['corregidos'].append({'mensaje': k[0], 'archivo': k[1], 'pagina': k[2], 'veces': c[k], 'cambiado': mt[r_]})
             del c[k]
+    errores['lecciones'] = [[p_, c_, a_] for p_, c_, a_ in LECCIONES_JS]; errores['ruido'] = RUIDO_JS   # el panel las aplica a todos los errores, no solo a los 10 primeros
     errores['top'] = [{'mensaje': m, 'archivo': s, 'pagina': p, 'veces': n, 'leccion': leccion_js(m)} for (m, s, p), n in c.most_common(10)]
     for (m, s, p), n in c.most_common(3):
         if n >= 5: aviso('medio', f'Error repetido {n} veces en {p}: {m[:120]}', 'js_error', json.dumps([m[:300], s, p]))
@@ -1852,6 +1871,23 @@ def disparar(flujo):
     if not (GT and REPO): return False
     st, _, _, _ = get(f'https://api.github.com/repos/{REPO}/actions/workflows/{flujo}/dispatches', {'Authorization': 'Bearer ' + GT, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'}, datos=b'{"ref":"main"}', metodo='POST')
     return st == 204
+def ultimas_lineas_log(job, cab):
+    """06/12/2026: el diagnóstico de una automatización caída necesita la línea de error real. Antes solo veía el nombre del paso
+    y la IA se inventaba la causa («clave SSH» cuando el fallo de «Cifras al día» era «no encuentro la cifra del catálogo»)."""
+    try:
+        class _NoRed(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k): return None
+        op = urllib.request.build_opener(_NoRed)
+        try: r = op.open(urllib.request.Request(f'https://api.github.com/repos/{REPO}/actions/jobs/{job}/logs', headers=cab), timeout=30); txt = r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (301, 302, 303, 307, 308): return ''
+            txt = urllib.request.urlopen(e.headers['Location'], timeout=60).read()   # el enlace firmado va sin la cabecera de GitHub
+        ls = [re.sub(r'^\S+Z ', '', l) for l in txt.decode('utf-8', 'replace').splitlines()]
+        ls = [l for l in ls if l.strip() and not l.startswith(('##[group]', '##[endgroup]', '\x1b[36;1m')) and '***' not in l]
+        imp = [l for l in ls if re.search(r'error|Error|ERROR|Traceback|exit code|no encuentro|not found|denied|refused|Exception|fatal', l)]
+        return 'Últimas líneas del registro:\n' + '\n'.join((imp[-8:] + ['...'] + ls[-12:]))[-2500:] + '\n'
+    except Exception as e_:
+        return f'(no pude leer el registro: {str(e_)[:80]})\n'
 def contexto_de(p):
     t, d = p['tipo'], p.get('dato') or ''; c = ''
     if t == 'red_fallos':
@@ -1870,6 +1906,7 @@ def contexto_de(p):
                 s2, b2, _, _ = get(r['jobs_url'], cab)
                 for j in (json.loads(b2).get('jobs', []) if s2 == 200 else []):
                     c += f"Trabajo {j['name']}: " + ', '.join(f"{x['name']}={x['conclusion']}" for x in j.get('steps', []) if x.get('conclusion') == 'failure') + '\n'
+                    if j.get('conclusion') == 'failure': c += ultimas_lineas_log(j['id'], cab)
                 break
     elif d.startswith('http'):
         st, b, ms, _ = get(d, t=30); c = f'Estado {st}, {ms} ms. HTML inicial:\n' + b.decode('utf-8', 'replace')[:2500]

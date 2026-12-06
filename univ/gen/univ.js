@@ -185,7 +185,7 @@
       var nq = norm(st.q), ps = nq ? nq.split(' ') : [], hitsCarr = {};
       if (C && nq.length >= 3) {
         C.c.forEach(function (c) {
-          var k = c[3] || (c[3] = norm(c[1]));
+          var k = c._n || (c._n = norm(String(c[1] || '')));   // 06/12/2026: c[3] a veces ya traía un número y k.indexOf fallaba
           if (ps.every(function (p) { return k.indexOf(p) >= 0; })) (hitsCarr[c[0]] = hitsCarr[c[0]] || []).push(c);
         });
       }
