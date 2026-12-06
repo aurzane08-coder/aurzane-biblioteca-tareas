@@ -162,6 +162,9 @@ SCRIPT = r'''<!-- colegio_personalizar: script -->
     } catch(e){ m.textContent = 'No se pudo enviar: ' + e.message; }
     btn.disabled = false;
   });
+  // un escudo que no carga (p. ej. una ruta del ordenador, file:///) no deja el icono roto: se oculta
+  var esc_ = $('escudo'); if(esc_){ esc_.addEventListener('error', function(){ esc_.hidden = true; }); if(/^file:|^[a-z]:\\/i.test(esc_.getAttribute('src') || '')) esc_.hidden = true; }
+  new MutationObserver(function(){ var e2 = $('escudo'); if(e2 && /^file:|^[a-z]:\\/i.test(e2.getAttribute('src') || '')) e2.hidden = true; }).observe($('escudo') || document.body, { attributes:true, attributeFilter:['src'] });
   new MutationObserver(function(){ setTimeout(cargar, 100); }).observe($('colNombre'), { childList:true, characterData:true, subtree:true });
   setTimeout(cargar, 1500);
 })();
