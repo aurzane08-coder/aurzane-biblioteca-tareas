@@ -137,7 +137,7 @@ for ($salto = 0; $salto < 4; $salto++) {
   if (!in_array($port, [80, 443], true)) fallo(400, 'Ese enlace no está permitido');
   $ch = curl_init($u);
   curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => false, CURLOPT_TIMEOUT => 20, CURLOPT_CONNECTTIMEOUT => 8,
-    CURLOPT_RESOLVE => [$host . ':' . $port . ':' . $ips[0]], CURLOPT_USERAGENT => 'Mozilla/5.0 (AURZANE OVP)',
+    CURLOPT_RESOLVE => [$host . ':' . $port . ':' . $ips[0]], CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; AURZANE-OVP/1.0; +https://aurzane.com; hola@aurzane.com)', CURLOPT_HTTPHEADER => ['Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8'],
     CURLOPT_PROTOCOLS => CURLPROTO_HTTP | CURLPROTO_HTTPS, CURLOPT_NOPROGRESS => false,
     CURLOPT_PROGRESSFUNCTION => function ($r, $dt, $d) { return ($dt > 10485760 || $d > 10485760) ? 1 : 0; }]);
   $datos = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); $loc = curl_getinfo($ch, CURLINFO_REDIRECT_URL);
@@ -315,5 +315,6 @@ if VIEJO in s: s = s.replace(VIEJO, NUEVO, 1)
 elif '/* ovp-donde-pais */' not in s: print('AVISO: no encuentro dónde pintar el país en pintarEstudiar')
 s = s.replace("<p>Toca una carrera para ver en qué universidades se estudia y su nota de corte${n ? ' comparada con tu ' + escapeHtml(n.replace('.', ',')) : ''}.</p>",
               "<p>${ovPais() === 'es' ? `Toca una carrera para ver en qué universidades se estudia y su nota de corte${n ? ' comparada con tu ' + escapeHtml(n.replace('.', ',')) : ''}.` : 'Toca una carrera para ver en qué universidades de ' + escapeHtml((ovPaisInfo(ovPais()) || {}).nombre || 'tu país') + ' se estudia.'}</p>")
+s = s.replace("Después podrás ver dónde se estudian y con qué nota.</p>", "Después podrás ver dónde se estudian${ovPais() === 'es' ? ' y con qué nota' : ''}.</p>")
 s = s.replace('aria-label="Dónde estudiar ${escapeHtml(c)} (abre NEXUS)"', 'aria-label="Dónde estudiar ${escapeHtml(c)} (abre NEXUS en otra pestaña)"')
 if guardar(f, s): print('portal.html: «Dónde estudiar» por país')

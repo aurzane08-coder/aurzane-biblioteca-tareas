@@ -91,7 +91,7 @@ SCRIPT = r'''<!-- colegio_personalizar: script -->
 #cajaPer summary{cursor:pointer;list-style:none}#cajaPer summary::-webkit-details-marker{display:none}#cajaPer summary::after{content:" ▾";color:var(--sua,#888)}
 .per-prev{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:12px;margin:12px 0 16px;background:var(--per,#C7B99B);color:var(--per-t,#1A1A1A)}
 .per-prev img{height:52px;width:auto;max-width:90px;object-fit:contain}.cab img{background:transparent!important;padding:0!important;filter:drop-shadow(0 0 1px rgba(255,255,255,.35))}
-.per-img{grid-column:1/-1}.per-drop{display:flex;gap:12px;align-items:center;justify-content:center;min-height:76px;padding:14px;border:1.5px dashed var(--line-2);border-radius:12px;cursor:pointer;text-align:center;font-size:.9rem;color:var(--sua,#9aa)}
+.per-img{grid-column:1/-1}.per-drop{display:flex;gap:12px;align-items:center;justify-content:center;min-height:76px;padding:14px;border:1.5px dashed rgba(128,128,128,.5);border-radius:12px;cursor:pointer;text-align:center;font-size:.9rem;color:var(--sua,#9aa)}
 .per-drop:hover,.per-drop:focus-visible,.per-drop.sobre{border-color:var(--gold,#C7B99B);color:var(--ink);outline:none}.per-drop.sobre{background:rgba(199,185,155,.08)}.per-drop img{max-height:52px;max-width:160px;background:#fff;border-radius:6px;padding:2px}
 .per-img .per-fila input{flex:1 1 220px;min-width:0}.per-prev b{display:block;font-size:1.05rem}.per-prev small{opacity:.85}
 .per-rej{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.per-rej label,.per-campo{display:flex;flex-direction:column;gap:6px;font-size:.9rem}
