@@ -56,20 +56,22 @@ if (($in['accion'] ?? '') === 'bienvenida') {   // correo al colegio cuando la a
   if (isset($env[$clave]) && empty($in['reenviar'])) { echo json_encode(['ok' => true, 'ya' => $env[$clave]]); exit; }
   $e = fn($x) => htmlspecialchars((string)$x, ENT_QUOTES, 'UTF-8');
   $col = mb_substr(trim(strip_tags((string)($in['colegio'] ?? 'tu colegio'))), 0, 160); $nom = mb_substr(trim(strip_tags((string)($in['nombre'] ?? ''))), 0, 120);
-  $panel = 'https://ovp.aurzane.com/colegio.html'; $enlace = 'https://ovp.aurzane.com/portal.html?inst=' . $codigo;
+  // enlace personal de activación (07/12/2026, colegios8.sql): solo quien recibe este correo puede activar el acceso
+  $act = preg_replace('/[^a-f0-9]/', '', strtolower((string)($in['activar'] ?? '')));
+  $panel = 'https://ovp.aurzane.com/colegio.html' . (strlen($act) >= 24 ? '?activar=' . $act : ''); $enlace = 'https://ovp.aurzane.com/portal.html?inst=' . $codigo;
   $paso = fn($n, $t, $d) => '<tr><td style="vertical-align:top;padding:0 12px 14px 0"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#1F3B33;color:#fff;text-align:center;line-height:26px;font-weight:bold">' . $n . '</span></td><td style="padding-bottom:14px"><b>' . $t . '</b><br>' . $d . '</td></tr>';
   $html = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#222;max-width:600px">'
     . '<p>Hola' . ($nom ? ', ' . $e($nom) : '') . ':</p>'
     . '<p>¡Buenas noticias! Hemos aprobado el acceso de <b>' . $e($col) . '</b> a <b>AURZANE OVP</b>, la plataforma de orientación vocacional-profesional. Ya puedes empezar.</p><table>'
-    . $paso(1, 'Entra en tu panel', 'Abre <a href="' . $panel . '">' . $panel . '</a>.')
-    . $paso(2, 'Crea tu cuenta AURZANE ID con este mismo correo', 'Usa exactamente <b>' . $e($correo) . '</b>. Si ya tienes cuenta con este correo, solo inicia sesión. El acceso está ligado a este correo.')
+    . $paso(1, 'Activa tu acceso', '<a href="' . $panel . '" style="display:inline-block;background:#1F3B33;color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:bold;margin:4px 0">Activar mi acceso al panel</a><br>Es un enlace personal: no lo reenvíes. Por seguridad, el panel de tu colegio solo se abre con la cuenta que lo active.')
+    . $paso(2, 'Entra con este mismo correo', 'Crea tu cuenta AURZANE ID con <b>' . $e($correo) . '</b> (o entra con Google con ese correo). Si ya tienes cuenta, solo inicia sesión. Después entrarás siempre por <a href="https://ovp.aurzane.com/colegio.html">ovp.aurzane.com/colegio.html</a>. Si otra persona de tu equipo necesita acceso, escríbenos y le enviaremos su propio enlace.')
     . $paso(3, 'Comparte el enlace con tus estudiantes', 'Cada estudiante crea su cuenta desde <a href="' . $enlace . '">' . $enlace . '</a> y queda vinculado a tu colegio. En el panel tienes el enlace y un código QR para copiar o proyectar.')
     . $paso(4, 'Sigue su avance y descarga los informes', 'Verás quién empezó y quién terminó. El informe completo aparece cuando el estudiante decide compartirlo con el colegio, y lo descargas en PDF o Word.')
     . $paso(5, 'Personaliza el membrete', 'En «Personaliza el membrete de tu colegio» eliges el color, subes el escudo y la firma de vuestro orientador u orientadora.')
     . '</table><p><b>Te adjuntamos la guía de AURZANE OVP en PDF</b>, con capturas del panel y del portal del estudiante, para tu equipo y para compartir con tus estudiantes. También puedes abrirla aquí: <a href="https://ovp.aurzane.com/guias/guia-aurzane-ovp-es.pdf">guía en español</a> · <a href="https://ovp.aurzane.com/guias/guia-aurzane-ovp-en.pdf">guide in English</a>.</p>'
     . '<p>Si tienes una duda o una idea, usa «Escríbenos» en tu panel o responde a este correo.</p>'
     . '<p>Un saludo,<br>Adrián Sánchez Samaniego<br>Psicólogo clínico · AURZANE OVP<br><a href="https://aurzane.com">aurzane.com</a> · @aurzane</p>'
-    . '<hr style="border:none;border-top:1px solid #ddd;margin:22px 0"><p style="font-size:13px;color:#666"><b>English:</b> your school <b>' . $e($col) . '</b> now has access to AURZANE OVP. Sign in at ' . $panel . ' creating your AURZANE ID with this same email (' . $e($correo) . '), and share this link with your students: ' . $enlace . '. The attached PDF guide is in Spanish; the English version is here: https://ovp.aurzane.com/guias/guia-aurzane-ovp-en.pdf</p></div>';
+    . '<hr style="border:none;border-top:1px solid #ddd;margin:22px 0"><p style="font-size:13px;color:#666"><b>English:</b> your school <b>' . $e($col) . '</b> now has access to AURZANE OVP. Activate your access with your personal link (do not forward it): ' . $panel . ' and sign in with an AURZANE ID created with this same email (' . $e($correo) . '). Then share this link with your students: ' . $enlace . '. The attached PDF guide is in Spanish; the English version is here: https://ovp.aurzane.com/guias/guia-aurzane-ovp-en.pdf</p></div>';
   // guía en PDF adjunta (06/12/2026): la publica .github/workflows/guia-ovp.yml en ovp.aurzane.com/guias/
   $guia = dirname(__DIR__, 3) . '/ovp.aurzane.com/public_html/guias/guia-aurzane-ovp-es.pdf';
   $asunto = '=?UTF-8?B?' . base64_encode('Ya tienes acceso a AURZANE OVP · ' . $col) . '?=';
@@ -417,7 +419,8 @@ SCRIPT = r'''<!-- admin_orden: script -->
   async function bienvenida(correo, colegioId, nombre, reenviar){
     var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return x.id === colegioId; })[0];
     if(!c) throw new Error('No encuentro el colegio.');
-    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
+    var tk = await window.__aurzaneSb.rpc('colegio_token', { p_membrete: colegioId, p_email: correo });   // enlace personal de activación
+    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, activar: (tk && tk.data) || '', colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
     // si venía de una solicitud con ese correo, queda atendida
     var sol = SOL.filter(function(x){ return (x.correo || '').toLowerCase() === correo && (x.estado || 'nueva') === 'nueva'; })[0];
     if(sol){ try { SOL = (await api({ accion:'estado', n: sol.n, estado:'atendida' })).solicitudes || SOL; pintarSol(); } catch(e){} }
@@ -445,7 +448,27 @@ SCRIPT = r'''<!-- admin_orden: script -->
       if(q.parentNode.querySelector('[data-cg-bienv]')) return;
       q.insertAdjacentHTML('beforebegin', '<button class="btn-mini" data-cg-bienv="' + E(q.getAttribute('data-cg-quitar')) + '">Reenviar bienvenida</button> ');
     });
+    estadoAccesos();
   }).observe(eqT, { childList:true });
+  // 07/12/2026: cada acceso se activa con el enlace personal del correo (colegios8.sql); aquí se ve si ya lo activó
+  var estT = 0;
+  function estadoAccesos(){
+    clearTimeout(estT); estT = setTimeout(async function(){
+      try {
+        var sb = window.__aurzaneSb, q = await sb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];
+        if(!c) return;
+        var m = await sb.from('colegio_miembros').select('email,activado_at').eq('membrete_id', c.id); if(m.error) return;
+        var act = {}; (m.data || []).forEach(function(r){ act[r.email] = r.activado_at; });
+        [].slice.call(eqT.querySelectorAll('[data-cg-bienv]')).forEach(function(b){
+          var em = b.dataset.cgBienv, sp = b.parentNode.querySelector('.cg-act');
+          if(!sp){ b.insertAdjacentHTML('beforebegin', '<span class="cg-act" style="font-size:.78rem;margin-right:8px"></span>'); sp = b.parentNode.querySelector('.cg-act'); }
+          sp.textContent = act[em] ? '✓ Activado' : 'Pendiente de activar';
+          sp.style.color = act[em] ? '#2E7D32' : '#B26A00';
+          sp.title = act[em] ? 'Activó su acceso el ' + new Date(act[em]).toLocaleDateString('es-ES') : 'Aún no abrió su enlace personal. Usa «Reenviar bienvenida» si no le llegó.';
+        });
+      } catch(e){}
+    }, 400);
+  }
   document.addEventListener('click', async function(ev){
     var b = ev.target.closest('[data-cg-bienv]'); if(!b) return;
     var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];
