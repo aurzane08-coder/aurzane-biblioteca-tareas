@@ -1832,7 +1832,7 @@ img{max-width:100%;display:block;}
              : `<button class="btn btn-primary btn-sm" onclick="goToPage('plan')">Añadir CHASIDE u Holland</button>`);
     const vacio = conIntereses && !ovCarrerasListas ? accion : `
       <div class="ov-vacio">
-        <div><h4>Aquí verás tus carreras</h4><p>Aparecen cuando completas CHASIDE u Holland, las evaluaciones de intereses. Después podrás ver dónde se estudian y con qué nota.</p></div>
+        <div><h4>Aquí verás tus carreras</h4><p>Aparecen cuando completas CHASIDE u Holland, las evaluaciones de intereses. Después podrás ver dónde se estudian${ovPais() === 'es' ? ' y con qué nota' : ''}.</p></div>
         ${conIntereses ? '' : accion}
       </div>`;
     res.innerHTML = vacio;
