@@ -84,7 +84,11 @@ if os.path.exists(f):
     if len(tar) > 1: t = t.replace(tar[1], '', 1)
     t = t.replace('En las tres el informe sale con el membrete del colegio y la firma del psicólogo clínico.',
                   'En las tres el informe sale con el membrete y el escudo del colegio, firmado por su orientador u orientadora (o por el psicólogo clínico de AURZANE si el colegio lo prefiere).')
-    for nom, val in (('Básico', 'Básico (3 evaluaciones)'), ('Completo', 'Completo (4 evaluaciones)'), ('Premium', 'Premium (6 evaluaciones)')):
+    # mismos nombres que en el portal del estudiante: Básica, Estándar y Premium
+    t = t.replace('<h3>Básico</h3>', '<h3>Básica</h3>').replace('<h3>Completo</h3>', '<h3>Estándar</h3>').replace('<li>Las 4 del Completo</li>', '<li>Las 4 de la Estándar</li>')
+    t = t.replace('<option>Básico (3 evaluaciones)</option>', '<option>Básica (3 evaluaciones)</option>').replace('<option selected>Completo (4 evaluaciones)</option>', '<option selected>Estándar (4 evaluaciones)</option>')
+    t = t.replace('data-paquete="Básico (3 evaluaciones)">Elegir Básico', 'data-paquete="Básica (3 evaluaciones)">Elegir Básica').replace('data-paquete="Completo (4 evaluaciones)">Elegir Completo', 'data-paquete="Estándar (4 evaluaciones)">Elegir Estándar')
+    for nom, val in (('Básica', 'Básica (3 evaluaciones)'), ('Estándar', 'Estándar (4 evaluaciones)'), ('Premium', 'Premium (6 evaluaciones)')):
         m = re.search(r'(<div class="plan[^"]*">(?:<p class="et">[^<]*</p>)?<h3>' + nom + r'</h3>.*?)(</div>\n)', t)
         if m and 'data-paquete=' not in m.group(1):
             t = t[:m.end(1)] + '<button type="button" class="btn oro plan-elegir" data-paquete="' + val + '">Elegir ' + nom + '</button>' + t[m.end(1):]
