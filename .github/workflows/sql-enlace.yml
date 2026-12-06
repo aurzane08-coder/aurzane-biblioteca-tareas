@@ -1,0 +1,28 @@
+name: SQL para el editor de Supabase (enlace temporal)
+# Sube un archivo .sql del repositorio a un bucket privado de Supabase y da un enlace firmado de 2 horas,
+# para pegarlo en el SQL Editor sin copiarlo a mano. No ejecuta nada: solo deja el archivo disponible.
+on:
+  workflow_dispatch:
+    inputs:
+      archivo: { description: 'Ruta del .sql en el repositorio', required: true }
+permissions:
+  contents: read
+jobs:
+  enlace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Subir y firmar
+        env:
+          KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          ARCHIVO: ${{ inputs.archivo }}
+        run: |
+          U=https://chtfpqwrrarfdjcivlad.supabase.co
+          case "$ARCHIVO" in *.sql) ;; *) echo "::error::Solo archivos .sql"; exit 1;; esac
+          test -f "$ARCHIVO"
+          curl -s -X POST "$U/storage/v1/bucket" -H "Authorization: Bearer $KEY" -H "apikey: $KEY" -H 'Content-Type: application/json' \
+               -d '{"id":"sql-temporal","name":"sql-temporal","public":false}' >/dev/null || true
+          N="$(date +%s)-$(basename "$ARCHIVO")"
+          curl -sf -X POST "$U/storage/v1/object/sql-temporal/$N" -H "Authorization: Bearer $KEY" -H "apikey: $KEY" -H 'Content-Type: text/plain; charset=utf-8' --data-binary @"$ARCHIVO" >/dev/null
+          F=$(curl -sf -X POST "$U/storage/v1/object/sign/sql-temporal/$N" -H "Authorization: Bearer $KEY" -H "apikey: $KEY" -H 'Content-Type: application/json' -d '{"expiresIn":7200}' | python3 -c 'import json,sys;print(json.load(sys.stdin)["signedURL"])')
+          echo "ENLACE=$U/storage/v1$F"
