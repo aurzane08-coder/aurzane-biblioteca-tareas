@@ -826,7 +826,7 @@ $('loadMoreBtn').addEventListener('click', () => cargar(true));
 $('mundosGrid').addEventListener('click', e => { const c = e.target.closest('.mundo-card'); if(!c) return; estado.mundo = estado.mundo === c.dataset.mundo ? 'todos' : c.dataset.mundo; buscar(); $('resultCount').scrollIntoView({ behavior:'smooth', block:'start' }); });
 $('btnEnlace').addEventListener('click', e => copiar(location.href, e.currentTarget, 'Enlace copiado'));
 $('arriba').addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
-addEventListener('scroll', () => $('arriba').classList.toggle('ver', scrollY > 900), { passive:true });
+addEventListener('scroll', () => { const a_ = $('arriba'); if(a_) a_.classList.toggle('ver', scrollY > 900); }, { passive:true });
 pintarRecientes();
 
 

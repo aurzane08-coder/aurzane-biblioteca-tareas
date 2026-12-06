@@ -42,6 +42,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -1022,6 +1023,13 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     <!-- COLEGIOS Y ACCESOS (solo administración; la base de datos exige es_admin) -->
     <div class="page" id="page-colegios">
       <div class="page-head"><h2>Colegios y accesos</h2><p>Solo tú ves esta sección. Aquí das de alta cada colegio y das acceso a un correo concreto. Esa persona entra en ovp.aurzane.com/colegio.html con ese correo y solo ve su colegio: sus estudiantes, su enlace y sus informes. Nadie del colegio puede añadir colegios ni dar accesos.</p></div>
+<!-- admin_orden: solicitudes -->
+      <div class="panel" id="solPanel">
+        <div class="panel-head"><h3>Solicitudes de colegios <span class="status-pill pending" id="solN" style="display:none;margin-left:6px"></span></h3><button class="btn-ghost" style="width:auto;" id="solRecargar">Actualizar</button></div>
+        <p style="margin:0 0 12px;color:var(--silver-dim);font-size:.9rem;">Lo que piden los colegios desde aurzane.com/colegios/. Escríbeles por correo o WhatsApp, crea su colegio con un clic y dale acceso a su correo.</p>
+        <div id="solLista"><p style="color:var(--silver-dim)">Cargando…</p></div>
+      </div>
+<!-- /admin_orden: solicitudes -->
       <div class="panel">
         <div class="panel-head"><h3>Colegios</h3><button class="btn-gold" style="width:auto;" id="cgNuevoBtn">+ Nuevo colegio</button></div>
         <div class="table-scroll"><table>
@@ -3325,6 +3333,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -3758,5 +3767,177 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
 </script><!--/az-informe-ovp-->
+<!-- admin_orden: script -->
+<style>
+#solLista .sol{border:1px solid var(--line,rgba(202,205,204,.15));border-radius:12px;padding:14px 16px;margin-bottom:10px}
+#solLista .sol.atendida,#solLista .sol.descartada{opacity:.62}
+#solLista .sol h4{margin:0 0 4px;font-size:1rem}#solLista .meta{color:var(--silver-dim);font-size:.82rem}
+#solLista .contacto{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#solLista .contacto a,#solLista .acc button{font-size:.82rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line,rgba(202,205,204,.25));color:inherit;text-decoration:none;background:none;cursor:pointer}
+#solLista .acc{display:flex;flex-wrap:wrap;gap:8px}#solLista details{margin-top:8px;font-size:.88rem}#solLista summary{cursor:pointer;color:var(--silver-dim)}
+#azPanel tr.az-mas{display:none}#azPanel table.az-abierta tr.az-mas{display:table-row}
+#azPanel .az-ver{margin-top:8px;font-size:.8rem;padding:5px 12px;border-radius:999px;border:1px solid var(--lin,rgba(202,205,204,.25));background:none;color:var(--oro2,#DDD1B9);cursor:pointer}
+#azPanel details.az-sub{margin-top:14px;border-top:1px solid var(--lin,rgba(202,205,204,.13));padding-top:10px}#azPanel details.az-sub>summary{cursor:pointer;font:500 1rem "Bodoni Moda",serif;color:var(--txt,#F5F3EE)}
+#azIndice{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;position:sticky;top:0;z-index:2;padding:8px 0;background:var(--bg,#141C19)}#azIndice a{font-size:.78rem;padding:4px 10px;border-radius:999px;border:1px solid var(--lin,rgba(202,205,204,.2));text-decoration:none}
+#aiErrBody tr.az-oculto{display:none}#aiErrBody .az-lec{margin-top:6px;font-size:.78rem;line-height:1.45;color:var(--silver-dim)}#aiErrBody .az-lec b{color:var(--gold-light,#DDD1B9);font-weight:500}
+.az-err-pie{margin:10px 0 0;font-size:.8rem;color:var(--silver-dim)}.az-err-pie button{margin-left:8px;font-size:.78rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line,rgba(202,205,204,.25));background:none;color:inherit;cursor:pointer}
+.az-tag{display:inline-block;font-size:.68rem;padding:1px 8px;border-radius:999px;margin-left:6px;border:1px solid currentColor}
+</style>
+<script>
+/* admin_orden (06/12/2026): solicitudes de colegios con contacto, «Resultados» más corto y errores explicados */
+(function(){
+  var $ = function(i){ return document.getElementById(i); };
+  var E = function(x){ return String(x == null ? '' : x).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+  var aviso = function(m, t){ if(typeof showToast === 'function') showToast(m, t); };
+  async function token(){ var sb = window.__aurzaneSb; return sb ? ((await sb.auth.getSession()).data.session || {}).access_token || '' : ''; }
+
+  /* ---------- 1. Solicitudes de colegios ---------- */
+  var SOL = [];
+  async function api(datos){
+    var r = await fetch('/colegios/solicitudes.php', { method:'POST', cache:'no-store', headers:{ Authorization:'Bearer ' + await token(), 'Content-Type':'application/json' }, body: JSON.stringify(datos || {}) });
+    var j = await r.json().catch(function(){ return {}; });
+    if(!r.ok) throw new Error(j.error || 'No se pudo completar.');
+    return j;
+  }
+  function wa(tel){ var d = String(tel || '').replace(/[^\d]/g, ''); return d.length >= 8 ? d : ''; }
+  function tarjeta(x){
+    var est = x.estado || 'nueva', w = wa(x.telefono);
+    var asunto = encodeURIComponent('AURZANE OVP para ' + (x.colegio || 'tu colegio'));
+    var cuerpo = encodeURIComponent('Hola, ' + (x.nombre || '') + ':\n\nGracias por tu interés en AURZANE OVP para ' + (x.colegio || 'tu colegio') + '. ');
+    var saludo = encodeURIComponent('Hola, ' + (x.nombre || '') + '. Soy Adrián, de AURZANE OVP. Te escribo por la solicitud de ' + (x.colegio || 'tu colegio') + '.');
+    return '<div class="sol ' + E(est) + '"><h4>' + E(x.colegio) + (x.tipo === 'militar' ? '<span class="az-tag">Militar</span>' : '') +
+      (est !== 'nueva' ? '<span class="az-tag">' + (est === 'atendida' ? 'Atendida' : 'Descartada') + '</span>' : '<span class="az-tag" style="color:var(--gold-light)">Nueva</span>') + '</h4>' +
+      '<div class="meta">' + E(x.ciudad) + ' · ' + E(x.nombre) + (x.cargo ? ', ' + E(x.cargo) : '') + (x.estudiantes ? ' · unos ' + E(x.estudiantes) + ' estudiantes' : '') + ' · ' + E((x.fecha || '').slice(0, 10)) + '</div>' +
+      '<div class="contacto">' + (x.correo ? '<a href="mailto:' + E(x.correo) + '?subject=' + asunto + '&body=' + cuerpo + '">✉ ' + E(x.correo) + '</a>' : '<span class="meta">Sin correo</span>') +
+      (x.telefono ? '<a href="tel:' + E(String(x.telefono).replace(/[^\d+]/g, '')) + '">☎ ' + E(x.telefono) + '</a>' : '') +
+      (w ? '<a href="https://wa.me/' + w + '?text=' + saludo + '" target="_blank" rel="noopener">WhatsApp</a>' : '') +
+      (x.correo ? '<a href="#" data-sol-copiar="' + E(x.correo) + '">Copiar correo</a>' : '') + '</div>' +
+      (x.mensaje ? '<details><summary>Lo que nos pidió</summary><p style="margin:6px 0 0;white-space:pre-wrap">' + E(x.mensaje) + '</p></details>' : '') +
+      '<div class="acc" style="margin-top:10px"><button data-sol-crear="' + x.n + '">Crear su colegio con estos datos</button>' +
+      (est === 'nueva' ? '<button data-sol-est="' + x.n + '" data-e="atendida">Marcar como atendida</button><button data-sol-est="' + x.n + '" data-e="descartada">Descartar</button>' : '<button data-sol-est="' + x.n + '" data-e="nueva">Volver a pendiente</button>') + '</div></div>';
+  }
+  function pintarSol(){
+    var box = $('solLista'); if(!box) return;
+    var nuevas = SOL.filter(function(x){ return (x.estado || 'nueva') === 'nueva'; }), resto = SOL.filter(function(x){ return (x.estado || 'nueva') !== 'nueva'; });
+    box.innerHTML = SOL.length ? (nuevas.map(tarjeta).join('') || '<p style="color:var(--silver-dim)">No hay solicitudes pendientes.</p>') +
+      (resto.length ? '<details style="margin-top:10px"><summary>Atendidas y descartadas (' + resto.length + ')</summary>' + resto.map(tarjeta).join('') + '</details>' : '')
+      : '<p style="color:var(--silver-dim)">Todavía no ha llegado ninguna solicitud.</p>';
+    var n = nuevas.length, pill = $('solN'); if(pill){ pill.textContent = n; pill.style.display = n ? '' : 'none'; }
+    var nav = document.querySelector('.nav-item[data-page="colegios"] .nav-label');
+    if(nav){ var b = nav.querySelector('.az-sol-b'); if(!b){ b = document.createElement('span'); b.className = 'status-pill pending az-sol-b'; b.style.marginLeft = '4px'; nav.appendChild(b); } b.textContent = n; b.style.display = n ? '' : 'none'; }
+  }
+  async function cargarSol(){ try { SOL = (await api()).solicitudes || []; pintarSol(); } catch(e){ var b = $('solLista'); if(b) b.innerHTML = '<p style="color:var(--silver-dim)">' + E(e.message) + '</p>'; } }
+  document.addEventListener('click', async function(ev){
+    var c = ev.target.closest('[data-sol-copiar]'); if(c){ ev.preventDefault(); try { await navigator.clipboard.writeText(c.dataset.solCopiar); aviso('Correo copiado', 'success'); } catch(e){} return; }
+    var s = ev.target.closest('[data-sol-est]');
+    if(s){ s.disabled = true; try { SOL = (await api({ accion:'estado', n: +s.dataset.solEst, estado: s.dataset.e })).solicitudes || []; pintarSol(); aviso('Solicitud actualizada', 'success'); } catch(e){ s.disabled = false; aviso(e.message, 'error'); } return; }
+    var k = ev.target.closest('[data-sol-crear]');
+    if(k){
+      var x = SOL.find(function(y){ return y.n === +k.dataset.solCrear; }); if(!x) return;
+      var nb = $('cgNuevoBtn'); if(nb) nb.click();
+      setTimeout(function(){
+        var put = function(id, v){ var el = $(id); if(el && v != null){ el.value = v; el.dispatchEvent(new Event('input', { bubbles:true })); } };
+        put('cgNom', x.colegio); put('cgIns', x.ciudad); put('cgEnf', x.tipo === 'militar' ? 'militar' : 'general');
+        var sig = String(x.colegio || '').split(/\s+/).filter(function(w){ return w.length > 3; }).slice(0, 3).join('-');
+        put('cgCod', (sig + '-' + new Date().getFullYear()).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9-]/g, ''));
+        try { sessionStorage.setItem('azAccesoPendiente', JSON.stringify({ correo: x.correo, nombre: x.nombre, rol: /rector|director/i.test(x.cargo || '') ? 'direccion' : 'orientador' })); } catch(e){}
+        var p = $('cgFormPanel'); if(p) p.scrollIntoView({ behavior:'smooth', block:'start' });
+        aviso('Revisa los datos y pulsa «Guardar colegio». Después, en «Accesos», su correo ya estará escrito.', 'info');
+      }, 250);
+    }
+  });
+  // al abrir «Accesos» de un colegio, se rellena el correo de la última solicitud usada
+  var eq = $('cgEqPanel');
+  if(eq) new MutationObserver(function(){
+    if(eq.style.display === 'none') return;
+    var p; try { p = JSON.parse(sessionStorage.getItem('azAccesoPendiente') || 'null'); } catch(e){}
+    if(!p || !$('cgEqMail') || $('cgEqMail').value) return;
+    $('cgEqMail').value = p.correo || ''; if($('cgEqNom')) $('cgEqNom').value = p.nombre || ''; if($('cgEqRol')) $('cgEqRol').value = p.rol;
+    sessionStorage.removeItem('azAccesoPendiente');
+  }).observe(eq, { attributes:true, attributeFilter:['style'] });
+  if($('solRecargar')) $('solRecargar').onclick = cargarSol;
+  setTimeout(function(){ if(window.__aurzaneSb) cargarSol(); }, 2500);
+  document.addEventListener('click', function(ev){ var n = ev.target.closest('.nav-item[data-page="colegios"]'); if(n) setTimeout(cargarSol, 300); });
+
+  /* ---------- 2. Resultados: 8 filas por tabla, secciones secundarias plegadas e índice ---------- */
+  var LIM = 6;
+  function ordenarPanel(app){
+    if(!app || !app.querySelector('h2') || app.dataset.azOrden === '1') return;
+    app.dataset.azOrden = '1';
+    app.querySelectorAll('table').forEach(function(tb){
+      var filas = [].slice.call(tb.querySelectorAll('tr')).filter(function(r){ return !r.querySelector('th'); });
+      if(filas.length <= LIM + 2) return;
+      filas.slice(LIM).forEach(function(r){ r.classList.add('az-mas'); });
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'az-ver'; b.dataset.n = filas.length - LIM;
+      b.textContent = 'Ver todo (' + (filas.length - LIM) + ' más)';
+      tb.parentNode.insertBefore(b, tb.nextSibling);
+    });
+    // dentro de una caja, cada h2 que no es el primero abre una subsección plegada
+    app.querySelectorAll('.caja').forEach(function(caja){
+      var hs = [].slice.call(caja.children).filter(function(e){ return e.tagName === 'H2'; });
+      hs.slice(1).forEach(function(h){
+        var d = document.createElement('details'); d.className = 'az-sub'; var sm = document.createElement('summary'); sm.textContent = h.textContent; d.appendChild(sm);
+        var sig = h.nextSibling; caja.insertBefore(d, h); h.remove();
+        while(sig && !(sig.tagName === 'H2')){ var nx = sig.nextSibling; d.appendChild(sig); sig = nx; }
+      });
+    });
+    var cajas = [].slice.call(app.querySelectorAll('.caja')).filter(function(c){ return c.querySelector('h2'); });
+    cajas.forEach(function(c, i){ c.id = 'azSec' + i; });
+    var ind = document.createElement('nav'); ind.id = 'azIndice'; ind.setAttribute('aria-label', 'Ir a una sección');
+    ind.innerHTML = cajas.map(function(c, i){ return '<a href="#azSec' + i + '">' + E(c.querySelector('h2').textContent) + '</a>'; }).join('');
+    var kp = app.querySelector('.kpis'); if(kp) kp.parentNode.insertBefore(ind, kp.nextSibling); else app.insertBefore(ind, app.firstChild);
+    // solicitudes de colegios: enlace a la ficha con el contacto
+    cajas.forEach(function(c){ if(/Solicitudes de colegios/.test(c.querySelector('h2').textContent)){ var a = document.createElement('p'); a.style.marginTop = '10px'; a.innerHTML = '<a href="#colegios" data-az-ir="colegios">Ver sus datos de contacto y responder →</a>'; c.appendChild(a); } });
+  }
+  var app = $('azPanel');
+  if(app){
+    new MutationObserver(function(){ if(app.querySelector('#azIndice')) return; app.dataset.azOrden = ''; setTimeout(function(){ ordenarPanel(app); }, 50); }).observe(app, { childList:true });
+    app.addEventListener('click', function(ev){
+      var b = ev.target.closest('.az-ver');
+      if(b){ var tb = b.previousElementSibling; var ab = tb.classList.toggle('az-abierta'); b.textContent = ab ? 'Mostrar menos' : 'Ver todo (' + b.dataset.n + ' más)'; if(!ab) tb.scrollIntoView({ block:'nearest' }); return; }
+      var a = ev.target.closest('#azIndice a');
+      if(a){ ev.preventDefault(); var d = document.querySelector(a.getAttribute('href')); if(d) d.scrollIntoView({ behavior:'smooth', block:'start' }); return; }
+      var ir = ev.target.closest('[data-az-ir]'); if(ir){ ev.preventDefault(); var n = document.querySelector('.nav-item[data-page="' + ir.dataset.azIr + '"]'); if(n) n.click(); }
+    });
+  }
+
+  /* ---------- 3. Errores: explicación, arreglo y ocultar ruido y antiguos ---------- */
+  var INF = null, VER_TODO = false;
+  async function informe(){
+    if(INF) return INF;
+    try { var j = await (await fetch('/ai/api.php', { cache:'no-store', headers:{ Authorization:'Bearer ' + await token() } })).json(); INF = ((j.informe || {}).errores) || {}; } catch(e){ INF = {}; }
+    return INF;
+  }
+  async function explicarErrores(){
+    var body = $('aiErrBody'); if(!body || body.dataset.azErr === '1') return;
+    body.dataset.azErr = '1';
+    var er = await informe(), lec = (er.lecciones || []).map(function(l){ try { return [new RegExp(l[0], 'i'), l[1], l[2]]; } catch(e){ return null; } }).filter(Boolean);
+    var ruido; try { ruido = new RegExp(er.ruido || 'ethereum|onSystemThemeChanged', 'i'); } catch(e){ ruido = /ethereum|onSystemThemeChanged/i; }
+    var cor = (er.corregidos || []).map(function(c){ return c.mensaje; });
+    var limite = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10), nRuido = 0, nViejo = 0;
+    [].slice.call(body.rows).forEach(function(tr){
+      if(tr.cells.length < 4) return;
+      var msg = tr.cells[1].innerText, fecha = tr.cells[3].innerText.trim().slice(0, 10);
+      var esRuido = ruido.test(msg), viejo = fecha && fecha < limite;
+      if(esRuido){ nRuido++; } else if(viejo){ nViejo++; }
+      tr.classList.toggle('az-oculto', !VER_TODO && (esRuido || viejo));
+      if(!tr.querySelector('.az-lec')){
+        var l = lec.find(function(x){ return x[0].test(msg); }), d = document.createElement('div'); d.className = 'az-lec';
+        var hecho = cor.some(function(m){ return msg.indexOf(m.slice(0, 60)) >= 0; });
+        d.innerHTML = (hecho ? '<span class="az-tag" style="color:var(--ai-ok,#8CC084)">Corregido</span> ' : '') + (esRuido ? '<span class="az-tag">No es de AURZANE</span> ' : '') + (viejo && !esRuido ? '<span class="az-tag">Sin repetirse en 14 días</span> ' : '') +
+          (l ? '<b>Qué es:</b> ' + E(l[1]) + '<br><b>Cómo se arregla:</b> ' + E(l[2]) : (esRuido || viejo ? '' : '<b>Sin lección todavía:</b> si se repite, la IA lo diagnostica sola en «Reparaciones».'));
+        tr.cells[1].appendChild(d);
+      }
+    });
+    var pie = $('azErrPie'); if(!pie){ pie = document.createElement('p'); pie.id = 'azErrPie'; pie.className = 'az-err-pie'; body.closest('.ai-card').appendChild(pie); }
+    pie.innerHTML = (nViejo || nRuido) ? (VER_TODO ? 'Se ven todos.' : 'Ocultos: ' + nViejo + ' sin repetirse en 14 días y ' + nRuido + ' de extensiones del navegador.') + '<button type="button" id="azErrTodo">' + (VER_TODO ? 'Ocultar de nuevo' : 'Ver todos') + '</button>' : '';
+    var v = $('aiErrVacio'); if(v && !VER_TODO) v.hidden = [].slice.call(body.rows).some(function(r){ return !r.classList.contains('az-oculto'); });
+    if(v && !v.hidden) v.textContent = 'Ningún error nuevo en las últimas dos semanas.';
+  }
+  document.addEventListener('click', function(ev){ if(ev.target.id === 'azErrTodo'){ VER_TODO = !VER_TODO; var b = $('aiErrBody'); if(b){ b.dataset.azErr = ''; explicarErrores(); } } });
+  var eb = $('aiErrBody');
+  if(eb) new MutationObserver(function(){ eb.dataset.azErr = ''; setTimeout(explicarErrores, 30); }).observe(eb, { childList:true });
+})();
+</script>
+<!-- /admin_orden: script -->
 </body>
 </html>
