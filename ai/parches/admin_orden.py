@@ -8,6 +8,7 @@
    del navegador y los de hace más de 14 días se ocultan (con botón para verlos).
 4. Arreglos en archivos del servidor: el lector de libros usa pdf.js «legacy» (iPhone antiguos) y research.html no falla si
    falta el botón «arriba».
+5. Imágenes desde archivo (escudo, logo, portada), dirección file:/// bloqueada, y dar de baja, reactivar o eliminar colegios.
 Copia previa de cada archivo en <web>/eliminar/admin-orden-FECHA/."""
 import os, re, sys, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
@@ -34,9 +35,17 @@ curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CU
 if (!$tk || trim((string)curl_exec($ch)) !== 'true') { http_response_code(403); echo '{"error":"Solo para administradores de AURZANE"}'; exit; }
 $in = json_decode(file_get_contents('php://input'), true) ?: [];
 $f = dirname(__DIR__, 2) . '/privado-colegios/solicitudes.json';
-if (!file_exists($f)) { echo '{"solicitudes":[]}'; exit; }
+if (!is_dir(dirname($f))) @mkdir(dirname($f), 0700, true);
 $fp = fopen($f, 'c+'); flock($fp, LOCK_EX);
 $l = json_decode(stream_get_contents($fp) ?: '', true) ?: [];
+if (($in['accion'] ?? '') === 'archivar_colegio' && is_array($in['colegio'] ?? null)) {   // copia antes de eliminar un colegio (nunca se pierde nada)
+  flock($fp, LOCK_UN); fclose($fp);
+  $g = dirname(__DIR__, 2) . '/privado-colegios/colegios-eliminados.json';
+  $e = json_decode(@file_get_contents($g) ?: '[]', true) ?: [];
+  $e[] = ['fecha' => gmdate('Y-m-d H:i'), 'colegio' => $in['colegio'], 'accesos' => $in['accesos'] ?? []];
+  file_put_contents($g, json_encode($e, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX); @chmod($g, 0600);
+  echo '{"ok":true}'; exit;
+}
 if (($in['accion'] ?? '') === 'estado') {
   $i = (int)($in['n'] ?? -1); $e = $in['estado'] ?? '';
   if (isset($l[$i]) && in_array($e, ['nueva', 'atendida', 'descartada'], true)) {
@@ -238,6 +247,99 @@ SCRIPT = r'''<!-- admin_orden: script -->
   document.addEventListener('click', function(ev){ if(ev.target.id === 'azErrTodo'){ VER_TODO = !VER_TODO; var b = $('aiErrBody'); if(b){ b.dataset.azErr = ''; explicarErrores(); } } });
   var eb = $('aiErrBody');
   if(eb) new MutationObserver(function(){ eb.dataset.azErr = ''; setTimeout(explicarErrores, 30); }).observe(eb, { childList:true });
+  /* ---------- 4. Imágenes desde archivo (06/12/2026): escudo de colegio, logo de universidad y portada de artículo ---------- */
+  async function aImagen(file, max, tipo){
+    var url = URL.createObjectURL(file);
+    try {
+      var img = new Image(); img.src = url; await img.decode();
+      var w0 = img.naturalWidth || max, h0 = img.naturalHeight || max, k = Math.min(1, max / Math.max(w0, h0));
+      var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w0 * k)); c.height = Math.max(1, Math.round(h0 * k));
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      return await new Promise(function(ok, mal){ c.toBlob(function(b){ b ? ok(b) : mal(new Error('No se pudo leer la imagen')); }, tipo, .88); });
+    } finally { URL.revokeObjectURL(url); }
+  }
+  var SUBIDAS = { cgEsc:['colegio', 600, 'image/png'], uLogoUrl:['logo', 600, 'image/png'], artImagen:['portada', 1600, 'image/webp'] };
+  Object.keys(SUBIDAS).forEach(function(id){
+    var inp = $(id); if(!inp || inp.dataset.azSubir) return; inp.dataset.azSubir = '1';
+    var cfg = SUBIDAS[id], caja = document.createElement('div'); caja.style.cssText = 'display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px';
+    caja.innerHTML = '<label class="btn-ghost" style="width:auto;cursor:pointer;margin:0">Subir imagen desde el ordenador<input type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml,image/avif,image/bmp" style="display:none"></label>' +
+      '<img alt="" style="display:none;max-height:56px;max-width:140px;border-radius:6px;background:#fff;padding:2px"><span style="font-size:.78rem;color:var(--silver-dim)">PNG, JPG, WebP, GIF, SVG o AVIF. Se optimiza sola.</span>';
+    inp.parentNode.appendChild(caja);
+    var prev = caja.querySelector('img'), fi = caja.querySelector('input');
+    var verPrev = function(){ var v = inp.value.trim(); if(/^https:\/\//.test(v)){ prev.src = v; prev.style.display = ''; } else prev.style.display = 'none'; };
+    inp.addEventListener('input', verPrev); inp.addEventListener('change', verPrev); setInterval(function(){ if(prev.dataset.v !== inp.value){ prev.dataset.v = inp.value; verPrev(); } }, 800);
+    fi.addEventListener('change', async function(){
+      var f = fi.files && fi.files[0]; if(!f) return;
+      if(f.size > 15 * 1048576){ aviso('La imagen pesa más de 15 MB. Usa una más pequeña.', 'error'); return; }
+      try {
+        aviso('Subiendo imagen…', 'info');
+        var blob = await aImagen(f, cfg[1], cfg[2]);
+        if(blob.size > 2 * 1048576) throw new Error('Incluso optimizada pesa más de 2 MB.');
+        var ext = cfg[2] === 'image/webp' ? '.webp' : '.png', ruta = cfg[0] + '-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8) + ext;
+        var sb = window.__aurzaneSb, up = await sb.storage.from('escudos').upload(ruta, blob, { contentType: cfg[2], cacheControl: '31536000', upsert: false });
+        if(up.error) throw new Error(up.error.message);
+        inp.value = sb.storage.from('escudos').getPublicUrl(ruta).data.publicUrl; inp.dispatchEvent(new Event('input', { bubbles:true })); verPrev();
+        aviso('Imagen subida. Pulsa «Guardar» para quedarte con ella.', 'success');
+      } catch(e){ aviso('No se pudo subir la imagen: ' + e.message, 'error'); }
+      fi.value = '';
+    });
+  });
+  // una dirección que solo existe en tu ordenador (file:///C:/…) o sin https no se puede guardar: nadie más la vería
+  document.addEventListener('click', function(ev){
+    var g = ev.target.closest('#cgGuardar'); if(!g) return;
+    var v = ($('cgEsc') || {}).value || '';
+    if(v.trim() && !/^https:\/\//i.test(v.trim())){
+      ev.stopImmediatePropagation(); ev.preventDefault();
+      aviso(/^file:|^[a-z]:\\/i.test(v.trim()) ? 'Ese escudo está solo en tu ordenador. Pulsa «Subir imagen desde el ordenador» y elige el archivo.' : 'La dirección del escudo tiene que empezar por https://. O súbelo desde el ordenador.', 'error');
+    }
+  }, true);
+
+  /* ---------- 5. Dar de baja, reactivar o eliminar un colegio ---------- */
+  async function colegio(id){ var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'); return (q.data || []).filter(function(c){ return c.id === id; })[0]; }
+  async function guardarActivo(c, activo){
+    return window.__aurzaneSb.rpc('colegio_guardar', { p_id: c.id, p_nombre: c.nombre, p_subtitulo: c.subtitulo || '', p_institucion: c.institucion || '', p_codigo: c.codigo,
+      p_enfoque: c.enfoque || 'general', p_color: c.color_acento || '', p_escudo: /^https:\/\//.test(c.escudo_url || '') ? c.escudo_url : '', p_activo: activo });
+  }
+  function botonesColegios(){
+    var tb = $('cgTabla'); if(!tb) return;
+    [].slice.call(tb.querySelectorAll('[data-cg-edit]')).forEach(function(ed){
+      var td = ed.parentNode; if(td.querySelector('[data-cg-baja]')) return;
+      var inactivo = /Inactivo/.test(td.parentNode.cells[0].innerText);
+      td.insertAdjacentHTML('beforeend', ' <button class="btn-mini" data-cg-baja="' + ed.dataset.cgEdit + '" data-act="' + (inactivo ? '1' : '0') + '">' + (inactivo ? 'Reactivar' : 'Dar de baja') + '</button> <button class="btn-mini" data-cg-borrar="' + ed.dataset.cgEdit + '" style="color:var(--ai-bad,#E39B9B)">Eliminar</button>');
+    });
+  }
+  var cgT = $('cgTabla'); if(cgT){ new MutationObserver(botonesColegios).observe(cgT, { childList:true }); botonesColegios(); }
+  document.addEventListener('click', async function(ev){
+    var b = ev.target.closest('[data-cg-baja],[data-cg-borrar]'); if(!b) return;
+    var id = b.dataset.cgBaja || b.dataset.cgBorrar, sb = window.__aurzaneSb;
+    if(b.dataset.ok !== '1'){
+      var txt = b.textContent; b.dataset.ok = '1';
+      b.textContent = b.dataset.cgBorrar ? '¿Eliminar del todo? Pulsa otra vez' : (b.dataset.act === '1' ? '¿Reactivar? Pulsa otra vez' : '¿Dar de baja? Pulsa otra vez');
+      setTimeout(function(){ b.dataset.ok = ''; b.textContent = txt; }, 5000); return;
+    }
+    b.disabled = true;
+    try {
+      var c = await colegio(id); if(!c) throw new Error('No encuentro el colegio.');
+      var acc = await sb.from('colegio_miembros').select('email,nombre,rol').eq('membrete_id', id);
+      if(b.dataset.cgBaja){
+        var reactivar = b.dataset.act === '1', r = await guardarActivo(c, reactivar);
+        if(r.error) throw new Error(r.error.message);
+        if(!reactivar){ var q = await sb.from('colegio_miembros').delete().eq('membrete_id', id); if(q.error) throw new Error(q.error.message); }
+        aviso(reactivar ? 'Colegio reactivado. Vuelve a darle acceso a su equipo en «Accesos».' : 'Colegio dado de baja: su enlace deja de funcionar y nadie del colegio puede entrar. Sus estudiantes conservan sus informes.', 'success');
+      } else {
+        var est = await sb.rpc('colegio_estudiantes', { p_membrete: id });
+        if(est.error) throw new Error('No pude comprobar sus estudiantes: ' + est.error.message);
+        var n = (est.data || []).length;
+        if(n){ aviso('Tiene ' + n + (n === 1 ? ' estudiante' : ' estudiantes') + ' con informes. Para no perderlos, usa «Dar de baja» en vez de eliminar.', 'error'); b.disabled = false; b.dataset.ok = ''; b.textContent = 'Eliminar'; return; }
+        await api({ accion:'archivar_colegio', colegio: c, accesos: acc.data || [] });   // copia en el servidor antes de borrar
+        await sb.from('colegio_miembros').delete().eq('membrete_id', id);
+        var d = await sb.from('membretes_admin').delete().eq('id', id);
+        if(d.error) throw new Error(d.error.message);
+        aviso('Colegio eliminado. Queda una copia de sus datos en el servidor (privado-colegios/colegios-eliminados.json).', 'success');
+      }
+      if(window.__cgCargar) window.__cgCargar();
+    } catch(e){ aviso('No se pudo completar: ' + e.message, 'error'); b.disabled = false; }
+  });
 })();
 </script>
 <!-- /admin_orden: script -->
