@@ -443,6 +443,11 @@ SCRIPT = r'''<!-- admin_orden: script -->
     catch(e){ aviso('No se pudo enviar: ' + e.message, 'error'); }
     b.disabled = false;
   });
+  /* ---------- 8. «Eliminar» en Membretes: los estudiantes ya eliminados también bloqueaban el borrado ---------- */
+  document.addEventListener('click', function(ev){
+    var b = ev.target.closest('[data-delete-membrete]'); if(!b || !window.__aurzaneSb) return;
+    window.__aurzaneSb.from('clientes').update({ membrete_id: null }).eq('membrete_id', b.dataset.deleteMembrete).not('eliminado_at', 'is', null).then(function(){}, function(){});
+  }, true);
 })();
 </script>
 <!-- /admin_orden: script -->
