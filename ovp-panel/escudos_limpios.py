@@ -8,6 +8,7 @@ from PIL import Image
 
 URL = 'https://chtfpqwrrarfdjcivlad.supabase.co'
 KEY = os.environ.get('SUPABASE_SERVICE_KEY', '')
+ULTIMO_BORDE = 0
 H = {'apikey': KEY, 'Authorization': 'Bearer ' + KEY}
 
 
@@ -23,7 +24,9 @@ def limpiar(im):
         return 1 if mn >= 226 and mx - mn <= 30 else 0
     borde = [(x, 0) for x in range(w)] + [(x, h - 1) for x in range(w)] + [(0, y) for y in range(1, h - 1)] + [(w - 1, y) for y in range(1, h - 1)]
     cambio = False
-    if sum(1 for p in borde if tipo(*p) == 1) / len(borde) >= .45:
+    global ULTIMO_BORDE
+    ULTIMO_BORDE = sum(1 for p in borde if tipo(*p) == 1) / len(borde)
+    if ULTIMO_BORDE >= .45:
         vis = bytearray(w * h); pila = []
         for x, y in borde:
             if tipo(x, y) and not vis[y * w + x]: vis[y * w + x] = 1; pila.append((x, y))
@@ -88,6 +91,7 @@ def main():
                 im2, cambio = limpiar(im)
             except Exception as ex:
                 print(f'::warning::{m["nombre_marca"]}: no se pudo leer el {tipo} ({ex})'); continue
+            print(f'{m["nombre_marca"]}: {tipo} {im.size[0]}×{im.size[1]} {im.mode}, borde claro {ULTIMO_BORDE:.0%}, {"se limpia" if cambio else "ya estaba bien"} ({u[-60:]})')
             if not cambio: continue
             b = io.BytesIO(); im2.save(b, 'PNG', optimize=True)
             ruta = f'col/{m["id"]}/{tipo}-limpio-{int(time.time())}.png'
