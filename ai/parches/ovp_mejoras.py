@@ -93,7 +93,7 @@ if os.path.exists(f):
         if m and 'data-paquete=' not in m.group(1):
             t = t[:m.end(1)] + '<button type="button" class="btn oro plan-elegir" data-paquete="' + val + '">Elegir ' + nom + '</button>' + t[m.end(1):]
     JS = '''<!-- ovp_mejoras: paquetes -->
-<style>.plan .plan-elegir{margin-top:14px;width:100%}</style>
+<style>.plan{display:flex;flex-direction:column}.plan .plan-elegir{margin-top:auto;width:100%}.plan>p:last-of-type{margin-bottom:16px}</style>
 <script>
 /* ovp_mejoras (06/12/2026): «Elegir» un paquete lo marca en el formulario y baja hasta él */
 document.addEventListener('click', function(e){
