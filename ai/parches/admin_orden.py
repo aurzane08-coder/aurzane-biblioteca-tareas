@@ -66,11 +66,23 @@ if (($in['accion'] ?? '') === 'bienvenida') {   // correo al colegio cuando la a
     . $paso(3, 'Comparte el enlace con tus estudiantes', 'Cada estudiante crea su cuenta desde <a href="' . $enlace . '">' . $enlace . '</a> y queda vinculado a tu colegio. En el panel tienes el enlace y un código QR para copiar o proyectar.')
     . $paso(4, 'Sigue su avance y descarga los informes', 'Verás quién empezó y quién terminó. El informe completo aparece cuando el estudiante decide compartirlo con el colegio, y lo descargas en PDF o Word.')
     . $paso(5, 'Personaliza el membrete', 'En «Personaliza el membrete de tu colegio» eliges el color, subes el escudo y la firma de vuestro orientador u orientadora.')
-    . '</table><p>Si tienes una duda o una idea, usa «Escríbenos» en tu panel o responde a este correo.</p>'
+    . '</table><p><b>Te adjuntamos la guía de AURZANE OVP en PDF</b>, con capturas del panel y del portal del estudiante, para tu equipo y para compartir con tus estudiantes. También puedes abrirla aquí: <a href="https://ovp.aurzane.com/guias/guia-aurzane-ovp-es.pdf">guía en español</a> · <a href="https://ovp.aurzane.com/guias/guia-aurzane-ovp-en.pdf">guide in English</a>.</p>'
+    . '<p>Si tienes una duda o una idea, usa «Escríbenos» en tu panel o responde a este correo.</p>'
     . '<p>Un saludo,<br>Adrián Sánchez Samaniego<br>Psicólogo clínico · AURZANE OVP<br><a href="https://aurzane.com">aurzane.com</a> · @aurzane</p>'
-    . '<hr style="border:none;border-top:1px solid #ddd;margin:22px 0"><p style="font-size:13px;color:#666"><b>English:</b> your school <b>' . $e($col) . '</b> now has access to AURZANE OVP. Sign in at ' . $panel . ' creating your AURZANE ID with this same email (' . $e($correo) . '), and share this link with your students: ' . $enlace . '</p></div>';
-  $ok = @mail($correo, '=?UTF-8?B?' . base64_encode('Ya tienes acceso a AURZANE OVP · ' . $col) . '?=', $html,
-    "MIME-Version: 1.0\r\nContent-Type: text/html; charset=UTF-8\r\nFrom: AURZANE <hola@aurzane.com>\r\nReply-To: hola@aurzane.com\r\nBcc: aurzane08@gmail.com\r\n", '-fhola@aurzane.com');
+    . '<hr style="border:none;border-top:1px solid #ddd;margin:22px 0"><p style="font-size:13px;color:#666"><b>English:</b> your school <b>' . $e($col) . '</b> now has access to AURZANE OVP. Sign in at ' . $panel . ' creating your AURZANE ID with this same email (' . $e($correo) . '), and share this link with your students: ' . $enlace . '. The attached PDF guide is in Spanish; the English version is here: https://ovp.aurzane.com/guias/guia-aurzane-ovp-en.pdf</p></div>';
+  // guía en PDF adjunta (06/12/2026): la publica .github/workflows/guia-ovp.yml en ovp.aurzane.com/guias/
+  $guia = dirname(__DIR__, 3) . '/ovp.aurzane.com/public_html/guias/guia-aurzane-ovp-es.pdf';
+  $asunto = '=?UTF-8?B?' . base64_encode('Ya tienes acceso a AURZANE OVP · ' . $col) . '?=';
+  $cab = "MIME-Version: 1.0\r\nFrom: AURZANE <hola@aurzane.com>\r\nReply-To: hola@aurzane.com\r\nBcc: aurzane08@gmail.com\r\n";
+  if (is_file($guia) && filesize($guia) < 8 * 1048576) {
+    $lim = 'az' . bin2hex(random_bytes(12));
+    $cuerpo = "--$lim\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($html))
+      . "--$lim\r\nContent-Type: application/pdf; name=\"Guia-AURZANE-OVP.pdf\"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"Guia-AURZANE-OVP.pdf\"\r\n\r\n"
+      . chunk_split(base64_encode(file_get_contents($guia))) . "--$lim--\r\n";
+    $ok = @mail($correo, $asunto, $cuerpo, $cab . "Content-Type: multipart/mixed; boundary=\"$lim\"\r\n", '-fhola@aurzane.com');
+  } else {
+    $ok = @mail($correo, $asunto, $html, $cab . "Content-Type: text/html; charset=UTF-8\r\n", '-fhola@aurzane.com');
+  }
   if ($ok) { $env[$clave] = gmdate('Y-m-d H:i'); file_put_contents($g, json_encode($env, JSON_PRETTY_PRINT), LOCK_EX); @chmod($g, 0600); }
   echo json_encode(['ok' => (bool)$ok, 'enviado' => $ok ? $env[$clave] : null]); exit;
 }

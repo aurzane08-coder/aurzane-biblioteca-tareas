@@ -1,0 +1,22 @@
+name: Escudos sin fondo blanco
+# Quita el fondo blanco de los escudos y firmas de los colegios y corrige el color del texto de la banda si no se lee
+# (ovp-panel/escudos_limpios.py). Las imágenes anteriores no se borran. Cada 3 horas, por si el admin sube uno nuevo.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
+  push:
+    paths: ['ovp-panel/escudos_limpios.py']
+permissions:
+  contents: read
+concurrency: escudos-limpios
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 -u ovp-panel/escudos_limpios.py
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
