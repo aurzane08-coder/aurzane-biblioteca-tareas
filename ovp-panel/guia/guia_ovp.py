@@ -304,7 +304,7 @@ def foto(temas, semilla, usadas, paisaje=False):
     """Foto real del banco de NEXUS (campus, estudiantes, orientación...), sin retratos de cerca ni texto."""
     import hashlib
     banco = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8')).get('nexus', {})
-    veto = re.compile(r'(text|words?|quote|sign|poster|portrait|selfie|close-up|face|smil|laugh|posing|model|beer|wine|party)', re.I)
+    veto = re.compile(r'(text|words?|quote|sign|poster|portrait|selfie|close-up|face|smil|laugh|posing|model|beer|wine|party|woman|women|girl|lady|\bman\b|\bmen\b|boy|person|people|student|child|kid|teen|sitting|standing|wearing|hair)', re.I)
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
         n = int(hashlib.md5((semilla + tema).encode()).hexdigest(), 16)
@@ -375,8 +375,8 @@ def guia(g, fotos):
 def main(png=False):
     os.makedirs(SAL, exist_ok=True)
     usadas = set()
-    fotos = (foto(['orientacion', 'campus', 'ciudad-universitaria'], 'ovp-portada', usadas, True),
-             foto(['estudiantes', 'biblioteca', 'campus'], 'ovp-pausa', usadas))
+    fotos = (foto(['campus', 'edificio-historico', 'ciudad-universitaria'], 'ovp-portada', usadas, True),
+             foto(['biblioteca', 'campus', 'edificio-historico'], 'ovp-pausa', usadas))
     print('Fotos:', fotos)
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
