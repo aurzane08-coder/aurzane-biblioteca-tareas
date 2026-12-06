@@ -365,8 +365,8 @@ SCRIPT = r'''<!-- admin_orden: script -->
         var n = (est.data || []).length;
         if(n){ aviso('Tiene ' + n + (n === 1 ? ' estudiante' : ' estudiantes') + ' con informes. Para no perderlos, usa «Dar de baja» en vez de eliminar.', 'error'); b.disabled = false; b.dataset.ok = ''; b.textContent = 'Eliminar'; return; }
         await api({ accion:'archivar_colegio', colegio: c, accesos: acc.data || [] });   // copia en el servidor antes de borrar
-        await sb.from('colegio_miembros').delete().eq('membrete_id', id);
-        var d = await sb.from('membretes_admin').delete().eq('id', id);
+        // 06/12/2026: colegio_eliminar (ovp-panel/colegios6.sql) desvincula a los estudiantes ya eliminados, que antes bloqueaban el borrado
+        var d = await sb.rpc('colegio_eliminar', { p_membrete: id });
         if(d.error) throw new Error(d.error.message);
         aviso('Colegio eliminado. Queda una copia de sus datos en el servidor (privado-colegios/colegios-eliminados.json).', 'success');
       }
