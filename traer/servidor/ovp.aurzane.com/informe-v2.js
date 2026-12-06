@@ -180,7 +180,7 @@
     // ---------------- encabezado (membrete) ----------------
     var conBanda = !!membrete.color_banda;
     var estiloBanda = conBanda
-      ? ' style="--banda:' + esc(membrete.color_banda) + ';--banda-texto:' + esc(membrete.color_texto_banda || '#192D26') + ';"'
+      ? ' style="--banda:' + esc(membrete.color_banda) + ';--banda-texto:' + esc(window.ovpTextoBanda ? window.ovpTextoBanda(membrete.color_banda, membrete.color_texto_banda) : (membrete.color_texto_banda || '#192D26')) + ';"'
       : '';
     var head =
       '<div class="report-head' + (conBanda ? ' rh-banda' : '') + '"' + estiloBanda + '>' +

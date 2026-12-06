@@ -146,11 +146,17 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       <div class="per-prev" id="perPrev"><img id="perEscPrev" alt="" hidden><div><b id="perNomPrev"></b><small>Informe Integrado de Orientación Vocacional-Profesional</small></div></div>
       <div class="per-rej">
         <label>Color principal<input type="color" id="perColor" value="#C7B99B"></label>
-        <div class="per-campo"><span>Escudo</span><div class="per-fila"><label class="btn btn-g btn-s">Subir escudo<input type="file" id="perEscFile" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml,image/avif" hidden></label><button type="button" class="btn btn-g btn-s" id="perEscQuitar">Quitar</button></div></div>
+        <div class="per-campo per-img"><span>Escudo</span>
+          <div class="per-drop" id="perEscDrop" tabindex="0" role="button" aria-label="Subir el escudo: arrástralo, pégalo o elige un archivo"><span>Arrastra aquí el escudo, pégalo con Ctrl+V o <u>elige un archivo</u></span><input type="file" id="perEscFile" accept="image/*" hidden></div>
+          <div class="per-fila"><input id="perEscUrl" type="url" inputmode="url" placeholder="…o pega el enlace de la imagen (https://…)"><button type="button" class="btn btn-g btn-s" id="perEscUrlBtn">Usar enlace</button><button type="button" class="btn btn-g btn-s" id="perEscQuitar">Quitar</button></div>
+          <small>PNG, JPG, WebP, SVG, GIF o AVIF, desde el ordenador o el móvil. El fondo blanco se quita solo y la imagen queda guardada en AURZANE: no pasa nada si luego la borras de tu equipo.</small></div>
         <label>Nombre de quien firma<input id="perFNom" maxlength="120" placeholder="Ej. Lcda. Ana Pérez"></label>
         <label>Cargo<input id="perFCar" maxlength="120" placeholder="Ej. Coordinadora del DECE"></label>
         <label>Registro profesional (opcional)<input id="perFReg" maxlength="120" placeholder="Ej. Registro SENESCYT N.º …"></label>
-        <div class="per-campo"><span>Firma manuscrita (opcional)</span><div class="per-fila"><label class="btn btn-g btn-s">Subir firma<input type="file" id="perFirFile" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden></label><button type="button" class="btn btn-g btn-s" id="perFirQuitar">Quitar</button><img id="perFirPrev" alt="Firma" hidden style="max-height:48px;background:#fff;border-radius:6px;padding:2px"></div><small>Mejor una foto de la firma sobre papel blanco.</small></div>
+        <div class="per-campo per-img"><span>Firma manuscrita (opcional)</span>
+          <div class="per-drop" id="perFirDrop" tabindex="0" role="button" aria-label="Subir la firma: arrástrala, pégala o elige un archivo"><img id="perFirPrev" alt="Firma" hidden><span>Arrastra aquí la firma, pégala con Ctrl+V o <u>elige un archivo</u></span><input type="file" id="perFirFile" accept="image/*" hidden></div>
+          <div class="per-fila"><input id="perFirUrl" type="url" inputmode="url" placeholder="…o pega el enlace de la imagen (https://…)"><button type="button" class="btn btn-g btn-s" id="perFirUrlBtn">Usar enlace</button><button type="button" class="btn btn-g btn-s" id="perFirQuitar">Quitar</button></div>
+          <small>Mejor una foto de la firma sobre papel blanco: el papel se quita solo y queda solo el trazo.</small></div>
       </div>
       <div class="per-fila" style="margin-top:14px"><button type="button" class="btn btn-p" id="perGuardar">Guardar cambios</button><span id="perMsg" role="status" aria-live="polite"></span></div>
       </details>
@@ -183,9 +189,9 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/aurzane-id.js"></script>
 <script src="informe-shared.js?v=20261109c"></script>
-<script src="informe-opciones.js?v=20261206b"></script>
-<script src="informe-v2.js?v=20261206b"></script>
-<script src="informe-export.js?v=20261018b"></script>
+<script src="informe-opciones.js?v=20261206c"></script>
+<script src="informe-v2.js?v=20261206c"></script>
+<script src="informe-export.js?v=20261206c"></script>
 <script>
   var cha_responses = {}, af5_responses = {}, cht_responses = {}, apt_b_rows = [], apt_a_rows = [], holland_rows = [];
   (function () {
@@ -342,7 +348,10 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <style>
 #cajaPer summary{cursor:pointer;list-style:none}#cajaPer summary::-webkit-details-marker{display:none}#cajaPer summary::after{content:" ▾";color:var(--sua,#888)}
 .per-prev{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:12px;margin:12px 0 16px;background:var(--per,#C7B99B);color:var(--per-t,#1A1A1A)}
-.per-prev img{height:52px;width:auto;background:#fff;border-radius:8px;padding:3px}.per-prev b{display:block;font-size:1.05rem}.per-prev small{opacity:.85}
+.per-prev img{height:52px;width:auto;max-width:90px;object-fit:contain}.cab img{background:transparent!important;padding:0!important;filter:drop-shadow(0 0 1px rgba(255,255,255,.35))}
+.per-img{grid-column:1/-1}.per-drop{display:flex;gap:12px;align-items:center;justify-content:center;min-height:76px;padding:14px;border:1.5px dashed var(--line-2);border-radius:12px;cursor:pointer;text-align:center;font-size:.9rem;color:var(--sua,#9aa)}
+.per-drop:hover,.per-drop:focus-visible,.per-drop.sobre{border-color:var(--gold,#C7B99B);color:var(--ink);outline:none}.per-drop.sobre{background:rgba(199,185,155,.08)}.per-drop img{max-height:52px;max-width:160px;background:#fff;border-radius:6px;padding:2px}
+.per-img .per-fila input{flex:1 1 220px;min-width:0}.per-prev b{display:block;font-size:1.05rem}.per-prev small{opacity:.85}
 .per-rej{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.per-rej label,.per-campo{display:flex;flex-direction:column;gap:6px;font-size:.9rem}
 #cajaPer input:not([type=color]):not([type=file]),#escForm select,#escForm textarea{background:var(--navy-3);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;padding:10px 12px;font:inherit;width:100%;box-sizing:border-box}#escForm textarea{resize:vertical;min-height:110px}.per-rej input[type=color]{height:44px;padding:3px;width:100%;border:1px solid var(--line-2);border-radius:10px;background:var(--navy-3)}.per-fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#perMsg{font-size:.88rem}
 </style>
@@ -351,7 +360,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 (function(){
   var sb = crearClienteAurzaneID('https://chtfpqwrrarfdjcivlad.supabase.co', 'sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw');
   var $ = function(i){ return document.getElementById(i); }, ID = null, P = {};
-  function textoBanda(c){ var n = parseInt(c.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255; return (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#1A1A1A' : '#FFFFFF'; }
+  function textoBanda(c){ if(window.ovpTextoBanda) return window.ovpTextoBanda(c); var n = parseInt(c.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255; return (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#1A1A1A' : '#FFFFFF'; }
   function prev(){
     var c = $('perColor').value, box = $('perPrev'); box.style.setProperty('--per', c); box.style.setProperty('--per-t', textoBanda(c));
     $('perNomPrev').textContent = $('colNombre').textContent;
@@ -368,32 +377,82 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
     $('perFNom').value = P.firma_nombre || ''; $('perFCar').value = P.firma_cargo || ''; $('perFReg').value = P.firma_registro || '';
     $('perMsg').textContent = ''; prev();
   }
-  async function aPng(file, max){
-    var url = URL.createObjectURL(file);
+  async function aCanvas(fuente, max){
+    var url = URL.createObjectURL(fuente);
     try {
-      var img = new Image(); img.src = url; await img.decode();
+      var img = new Image(); img.src = url;
+      try { await img.decode(); } catch(e){ throw new Error('no se puede leer ese formato. Prueba con PNG o JPG (en iPhone vale una captura de pantalla).'); }
       var w0 = img.naturalWidth || max, h0 = img.naturalHeight || max, k = Math.min(1, max / Math.max(w0, h0));
       var c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w0 * k)); c.height = Math.max(1, Math.round(h0 * k));
       c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-      return await new Promise(function(ok, mal){ c.toBlob(function(b){ b ? ok(b) : mal(new Error('No se pudo leer la imagen')); }, 'image/png'); });
+      return c;
     } finally { URL.revokeObjectURL(url); }
   }
-  async function subir(input, tipo, campo){
-    var f = input.files && input.files[0]; input.value = ''; if(!f || !ID) return;
+  var DEST = { escudo:'escudo_url', firma:'firma_url' }, ultimo = 'escudo';
+  async function subirBlob(f, tipo){
+    if(!f || !ID) return; ultimo = tipo;
+    if(f.type && !/^image\//.test(f.type)){ $('perMsg').textContent = 'Eso no es una imagen. Usa PNG, JPG, WebP, SVG, GIF o AVIF.'; return; }
     if(f.size > 15 * 1048576){ $('perMsg').textContent = 'La imagen pesa más de 15 MB.'; return; }
-    $('perMsg').textContent = 'Subiendo…';
+    $('perMsg').textContent = 'Preparando la imagen…';
     try {
-      var b = await aPng(f, tipo === 'firma' ? 900 : 600); if(b.size > 2 * 1048576) throw new Error('pesa demasiado incluso optimizada');
+      var c = await aCanvas(f, tipo === 'firma' ? 900 : 600);
+      if(window.ovpLimpiarFondo) c = window.ovpLimpiarFondo(c);   // sin el fondo blanco y sin márgenes vacíos
+      var b = await new Promise(function(ok, mal){ c.toBlob(function(x){ x ? ok(x) : mal(new Error('no se pudo preparar la imagen')); }, 'image/png'); });
+      if(b.size > 2 * 1048576) throw new Error('pesa demasiado incluso optimizada');
+      $('perMsg').textContent = 'Subiendo…';
       var ruta = 'col/' + ID + '/' + tipo + '-' + Date.now() + '.png';
       var up = await sb.storage.from('escudos').upload(ruta, b, { contentType:'image/png', cacheControl:'31536000', upsert:false });
       if(up.error) throw new Error(up.error.message);
-      P[campo] = sb.storage.from('escudos').getPublicUrl(ruta).data.publicUrl; prev();
-      $('perMsg').textContent = 'Imagen lista. Pulsa «Guardar cambios».';
-    } catch(e){ $('perMsg').textContent = 'No se pudo subir la imagen: ' + e.message; }
+      P[DEST[tipo]] = sb.storage.from('escudos').getPublicUrl(ruta).data.publicUrl; prev();
+      $('perMsg').textContent = 'Imagen lista, sin fondo blanco y guardada en AURZANE. Pulsa «Guardar cambios».';
+    } catch(e){ $('perMsg').textContent = 'No se pudo usar la imagen: ' + e.message; }
   }
+  async function desdeEnlace(u, tipo){
+    u = String(u || '').trim(); if(!u) return; ultimo = tipo;
+    if(/^file:|^[a-z]:\\|^\//i.test(u)){ $('perMsg').textContent = 'Ese enlace es de tu ordenador y nadie más lo vería. Arrastra el archivo o pulsa «elige un archivo».'; return; }
+    if(/^data:image\//i.test(u)){ try { return subirBlob(await (await fetch(u)).blob(), tipo); } catch(e){ $('perMsg').textContent = 'No se pudo leer esa imagen.'; return; } }
+    if(!/^https?:\/\//i.test(u)){ $('perMsg').textContent = 'El enlace tiene que empezar por https://'; return; }
+    $('perMsg').textContent = 'Descargando la imagen…';
+    var b = null;
+    try { var r = await fetch(u, { mode:'cors', credentials:'omit' }); if(r.ok) b = await r.blob(); } catch(e){}
+    if(!b || !/^image\//.test(b.type || '')){
+      try {
+        var ses = (await sb.auth.getSession()).data.session;
+        var r2 = await fetch('imagen-remota.php?u=' + encodeURIComponent(u), { headers:{ Authorization:'Bearer ' + (ses ? ses.access_token : '') } });
+        if(!r2.ok){ var j = {}; try { j = await r2.json(); } catch(e){} throw new Error(j.error || 'no se pudo descargar'); }
+        b = await r2.blob();
+      } catch(e){ $('perMsg').textContent = 'No se pudo usar ese enlace: ' + e.message + '. Prueba a descargar la imagen y arrastrarla aquí.'; return; }
+    }
+    return subirBlob(b, tipo);
+  }
+  function zona(tipo, drop, file, url, btn){
+    drop = $(drop); file = $(file); url = $(url); btn = $(btn);
+    drop.addEventListener('click', function(e){ if(e.target !== file) file.click(); });
+    drop.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); file.click(); } });
+    drop.addEventListener('focus', function(){ ultimo = tipo; }); drop.addEventListener('mouseenter', function(){ ultimo = tipo; });
+    ['dragenter', 'dragover'].forEach(function(ev){ drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.add('sobre'); }); });
+    ['dragleave', 'drop'].forEach(function(ev){ drop.addEventListener(ev, function(){ drop.classList.remove('sobre'); }); });
+    drop.addEventListener('drop', function(e){
+      e.preventDefault(); var dt = e.dataTransfer, f = dt.files && dt.files[0];
+      if(f) return subirBlob(f, tipo);
+      var u = dt.getData('text/uri-list') || dt.getData('text/plain'); if(u) desdeEnlace(u.split('\n')[0], tipo);
+    });
+    file.addEventListener('change', function(){ var f = file.files && file.files[0]; file.value = ''; subirBlob(f, tipo); });
+    btn.addEventListener('click', function(){ desdeEnlace(url.value, tipo); url.value = ''; });
+    url.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); btn.click(); } });
+    url.addEventListener('focus', function(){ ultimo = tipo; });
+  }
+  zona('escudo', 'perEscDrop', 'perEscFile', 'perEscUrl', 'perEscUrlBtn');
+  zona('firma', 'perFirDrop', 'perFirFile', 'perFirUrl', 'perFirUrlBtn');
+  // pegar una imagen copiada (Ctrl+V) con la sección abierta: va al escudo o a la firma, según dónde estuviste
+  document.addEventListener('paste', function(e){
+    if(!$('perDet') || !$('perDet').open || !e.clipboardData) return;
+    var it = [].slice.call(e.clipboardData.items || []).find(function(x){ return x.kind === 'file' && /^image\//.test(x.type); });
+    if(it){ e.preventDefault(); subirBlob(it.getAsFile(), ultimo); return; }
+    var a = document.activeElement; if(a && /INPUT|TEXTAREA/.test(a.tagName)) return;
+    var t = (e.clipboardData.getData('text') || '').trim(); if(/^(https?:\/\/|data:image\/)/i.test(t)){ e.preventDefault(); desdeEnlace(t, ultimo); }
+  });
   $('perColor').addEventListener('input', prev);
-  $('perEscFile').addEventListener('change', function(){ subir(this, 'escudo', 'escudo_url'); });
-  $('perFirFile').addEventListener('change', function(){ subir(this, 'firma', 'firma_url'); });
   $('perEscQuitar').onclick = function(){ P.escudo_url = null; prev(); $('perMsg').textContent = 'Escudo quitado. Pulsa «Guardar cambios».'; };
   $('perFirQuitar').onclick = function(){ P.firma_url = null; prev(); $('perMsg').textContent = 'Firma quitada. Pulsa «Guardar cambios».'; };
   $('perGuardar').onclick = async function(){
