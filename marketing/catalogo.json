@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05",
+ "generado": "2026-12-06",
  "productos": [
   {
    "id": "test-personalidad",
@@ -55790,6 +55790,87 @@
    "emoji": "",
    "foto_q": "sunrise mountains",
    "alta": "2026-12-05"
+  },
+  {
+   "id": "cur-0221426700",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué crees que tu memoria siempre acierta?",
+   "ganchos": [
+    "¿Por qué crees que tu memoria siempre acierta?",
+    "¿Por qué crees que tu memoria siempre acierta? 🧠",
+    "Tendemos a recordar mejor los datos que coinciden con nuestras creencias previas."
+   ],
+   "texto": "Tendemos a recordar mejor los datos que coinciden con nuestras creencias previas. Este fenómeno se llama sesgo de confirmación. Buscamos y recordamos la información que valida lo que ya pensamos, ignorando el resto sin darnos cuenta.\n\nFuente: Wason, 1960",
+   "hashtags": [
+    "psicologia",
+    "curiosidades",
+    "sesgoscognitivos",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tendemos a recordar mejor los datos que coinciden con nuestras creencias previas.",
+   "alta": "2026-12-06"
+  },
+  {
+   "id": "cur-cecdcd0def",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13788002/",
+   "titulo": "¿Tiene que ver la inflamación corporal con la depresión?",
+   "ganchos": [
+    "¿Tiene que ver la inflamación corporal con la depresión?",
+    "¿Tiene que ver la inflamación corporal con la depresión? 🧠",
+    "En algunos casos de depresión resistente, los niveles de inflamación periférica están alte"
+   ],
+   "texto": "En algunos casos de depresión resistente, los niveles de inflamación periférica están alterados, aunque no siempre reflejan inflamación cerebral. Una revisión científica señala que la inflamación corporal y factores metabólicos se asocian a ciertos síntomas persistentes. Sin embargo, estos marcadores son inespecíficos y todavía no permiten predecir con certeza qué pacientes responderán a tratamientos dirigidos a esa vía.\n\nFuente: Journal of inflammation research",
+   "hashtags": [
+    "psicologia",
+    "depresion",
+    "ciencia",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "En algunos casos de depresión resistente, los niveles de inflamación periférica están alterados, aunque no siempre reflejan inflamación cerebral.",
+   "alta": "2026-12-06"
+  },
+  {
+   "id": "cur-4309e8435f",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13816717/",
+   "titulo": "¿Funciona el mindfulness en deportistas?",
+   "ganchos": [
+    "¿Funciona el mindfulness en deportistas?",
+    "¿Funciona el mindfulness en deportistas? 🧠",
+    "Una gran revisión científica analizó 21 ensayos clínicos sobre mindfulness en el rendimien"
+   ],
+   "texto": "Una gran revisión científica analizó 21 ensayos clínicos sobre mindfulness en el rendimiento deportivo. Los estudios revisados evalúan cómo estas técnicas influyen en la preparación psicológica de los atletas. La investigación explora qué factores varían según el tipo de deporte y el nivel competitivo.\n\nFuente: Frontiers in Psychology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "deporte",
+    "mindfulness",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una gran revisión científica analizó 21 ensayos clínicos sobre mindfulness en el rendimiento deportivo.",
+   "alta": "2026-12-06"
   },
   {
    "id": "cur-9b2908aa2b",

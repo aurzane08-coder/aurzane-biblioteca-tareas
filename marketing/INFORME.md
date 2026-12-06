@@ -1,14 +1,14 @@
 # Informe de marketing
 
-Actualizado: 2026-12-05. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-06. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 156 | 93 |
-| bluesky | 102 | 547 |
-| mastodon | 102 | 459 |
-| instagram | 131 | 0 |
-| facebook | 130 | 182 |
+| telegram | 157 | 93 |
+| bluesky | 102 | 548 |
+| mastodon | 102 | 468 |
+| instagram | 132 | 0 |
+| facebook | 131 | 183 |
 | threads | 0 | 0 |
 | pinterest | 68 | 2 |
 
@@ -16,14 +16,14 @@ Actualizado: 2026-12-05. Clics de personas (sin bots ni vistas previas) que entr
 
 | Producto | Clics |
 |---|---|
-| test-tdah | 21 |
+| test-tdah | 22 |
 | calc-sueldo | 21 |
 | test-sueno | 21 |
 | test-habitos | 21 |
 | test-ansiedad | 21 |
 | calc-hipoteca | 21 |
 | calc-calorias | 20 |
-| curso-neuro | 18 |
+| curso-neuro | 19 |
 | frase-8e70072e | 18 |
 | calc-embarazo | 17 |
 | frase-fe3fa4a3 | 17 |
@@ -38,6 +38,6 @@ Actualizado: 2026-12-05. Clics de personas (sin bots ni vistas previas) que entr
 | curso-metod | 13 |
 | calc-pau | 13 |
 | frase-89686e7c | 13 |
+| frase-bc453666 | 13 |
 | frase-5f349021 | 13 |
-| crea-l05-02 | 12 |
-| frase-6d32afc7 | 12 |
+| promo-ovp | 13 |
