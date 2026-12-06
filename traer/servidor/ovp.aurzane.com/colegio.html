@@ -155,6 +155,15 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       <div class="per-fila" style="margin-top:14px"><button type="button" class="btn btn-p" id="perGuardar">Guardar cambios</button><span id="perMsg" role="status" aria-live="polite"></span></div>
       </details>
     </section>
+    <section class="caja" aria-labelledby="tEsc" id="cajaEsc">
+      <h2 id="tEsc">Escríbenos</h2>
+      <p class="aviso-priv">¿Algo que mejorar, una duda o una idea para tu colegio? Lo leemos todo y te respondemos a tu correo.</p>
+      <form id="escForm" class="per-rej" style="grid-template-columns:1fr">
+        <label>Tipo<select id="escTipo"><option value="sugerencia">Recomendación o idea</option><option value="otro">Duda o consulta</option><option value="pagina">Algo no funciona</option></select></label>
+        <label>Mensaje<textarea id="escTxt" rows="4" maxlength="2000" placeholder="Cuéntanos qué te gustaría o qué has notado…" style="width:100%"></textarea></label>
+        <div class="per-fila"><button type="submit" class="btn btn-p">Enviar</button><span id="escMsg" role="status" aria-live="polite"></span></div>
+      </form>
+    </section>
 <!-- /colegio_personalizar: caja -->
     <p class="caja" id="admNota" hidden>Estás viendo este panel como administración de AURZANE. Dar de alta colegios y dar o quitar accesos se hace solo en el <a href="https://aurzane.com/admin.html#colegios">admin, sección Colegios y accesos</a>.</p>
   </div>
@@ -174,8 +183,8 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="/aurzane-id.js"></script>
 <script src="informe-shared.js?v=20261109c"></script>
-<script src="informe-opciones.js?v=20261206a"></script>
-<script src="informe-v2.js?v=20261206a"></script>
+<script src="informe-opciones.js?v=20261206b"></script>
+<script src="informe-v2.js?v=20261206b"></script>
 <script src="informe-export.js?v=20261018b"></script>
 <script>
   var cha_responses = {}, af5_responses = {}, cht_responses = {}, apt_b_rows = [], apt_a_rows = [], holland_rows = [];
@@ -397,6 +406,20 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
     if(P.escudo_url){ $('escudo').src = P.escudo_url; $('escudo').hidden = false; } else $('escudo').hidden = true;
     try { if(window.OVPOpciones && OVPOpciones.cargar) OVPOpciones.cargar(sb, true); } catch(e){}
   };
+  // «Escríbenos»: llega al buzón de reportes del admin (tipo sugerencia, con el colegio y el correo de quien escribe)
+  $('escForm').addEventListener('submit', async function(ev){
+    ev.preventDefault(); var t = $('escTxt').value.trim(), m = $('escMsg');
+    if(t.length < 5){ m.textContent = 'Escribe un poco más para que podamos ayudarte.'; return; }
+    var btn = this.querySelector('button'); btn.disabled = true; m.textContent = 'Enviando…';
+    try {
+      var ses = (await sb.auth.getSession()).data.session, mail = ses && ses.user ? ses.user.email : null;
+      var r = await sb.rpc('reportar_problema', { p_tipo: $('escTipo').value, p_mensaje: '[Colegio: ' + $('colNombre').textContent + '] ' + t, p_url: 'https://ovp.aurzane.com/colegio.html',
+        p_referencia: 'colegio:' + (ID || ''), p_email: mail, p_navegador: navigator.userAgent.slice(0, 300) });
+      if(r.error) throw new Error(/Demasiados/.test(r.error.message) ? 'Has enviado varios mensajes seguidos. Prueba de nuevo en un rato.' : r.error.message);
+      $('escTxt').value = ''; m.textContent = '¡Gracias! Lo hemos recibido y te responderemos a ' + (mail || 'tu correo') + '.';
+    } catch(e){ m.textContent = 'No se pudo enviar: ' + e.message; }
+    btn.disabled = false;
+  });
   new MutationObserver(function(){ setTimeout(cargar, 100); }).observe($('colNombre'), { childList:true, characterData:true, subtree:true });
   setTimeout(cargar, 1500);
 })();

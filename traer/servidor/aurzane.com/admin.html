@@ -46,6 +46,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -3345,6 +3346,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4068,6 +4070,48 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
   if($('camRecargar')) $('camRecargar').onclick = cargarCambios;
   setTimeout(function(){ if(window.__aurzaneSb) cargarCambios(); }, 3000);
   document.addEventListener('click', function(ev){ if(ev.target.closest('.nav-item[data-page="colegios"]')) setTimeout(cargarCambios, 400); });
+  /* ---------- 7. Correo de bienvenida al dar acceso (06/12/2026) ---------- */
+  async function bienvenida(correo, colegioId, nombre, reenviar){
+    var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return x.id === colegioId; })[0];
+    if(!c) throw new Error('No encuentro el colegio.');
+    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
+    // si venía de una solicitud con ese correo, queda atendida
+    var sol = SOL.filter(function(x){ return (x.correo || '').toLowerCase() === correo && (x.estado || 'nueva') === 'nueva'; })[0];
+    if(sol){ try { SOL = (await api({ accion:'estado', n: sol.n, estado:'atendida' })).solicitudes || SOL; pintarSol(); } catch(e){} }
+    return r;
+  }
+  var tituloEq = function(){ return ($('cgEqTitulo') || {}).textContent || ''; };
+  document.addEventListener('click', function(ev){
+    if(!ev.target.closest('#cgEqDar')) return;
+    var correo = (($('cgEqMail') || {}).value || '').trim().toLowerCase(), nombre = (($('cgEqNom') || {}).value || '').trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)) return;
+    setTimeout(async function(){
+      var m = await window.__aurzaneSb.from('colegio_miembros').select('membrete_id').eq('email', correo);
+      var q = await window.__aurzaneSb.rpc('colegio_mis_colegios');
+      var ids = (m.data || []).map(function(x){ return x.membrete_id; });
+      var c = (q.data || []).filter(function(x){ return ids.indexOf(x.id) >= 0 && tituloEq().indexOf(x.nombre) >= 0; })[0];
+      if(!c) return;
+      try { var r = await bienvenida(correo, c.id, nombre); aviso(r.ya ? 'Ese correo ya recibió la bienvenida el ' + r.ya + '.' : (r.ok ? 'Le he enviado un correo de bienvenida con los pasos a ' + correo + '.' : 'El acceso está dado, pero el correo no salió. Reinténtalo con «Reenviar bienvenida».'), r.ok || r.ya ? 'success' : 'error'); }
+      catch(e){ aviso('El acceso está dado, pero no se pudo enviar el correo: ' + e.message, 'error'); }
+    }, 2500);
+  }, true);
+  // botón «Reenviar bienvenida» en cada persona con acceso
+  var eqT = $('cgEqTabla');
+  if(eqT) new MutationObserver(function(){
+    [].slice.call(eqT.querySelectorAll('[data-cg-quitar]')).forEach(function(q){
+      if(q.parentNode.querySelector('[data-cg-bienv]')) return;
+      q.insertAdjacentHTML('beforebegin', '<button class="btn-mini" data-cg-bienv="' + E(q.getAttribute('data-cg-quitar')) + '">Reenviar bienvenida</button> ');
+    });
+  }).observe(eqT, { childList:true });
+  document.addEventListener('click', async function(ev){
+    var b = ev.target.closest('[data-cg-bienv]'); if(!b) return;
+    var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];
+    if(!c){ aviso('No encuentro el colegio de este acceso.', 'error'); return; }
+    b.disabled = true;
+    try { var r = await bienvenida(b.dataset.cgBienv, c.id, '', true); aviso(r.ok ? 'Correo de bienvenida enviado a ' + b.dataset.cgBienv + '.' : 'El correo no salió. Inténtalo más tarde.', r.ok ? 'success' : 'error'); }
+    catch(e){ aviso('No se pudo enviar: ' + e.message, 'error'); }
+    b.disabled = false;
+  });
 })();
 </script>
 <!-- /admin_orden: script -->
