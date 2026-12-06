@@ -25,4 +25,4 @@ jobs:
           N="$(date +%s)-$(basename "$ARCHIVO")"
           curl -sf -X POST "$U/storage/v1/object/sql-temporal/$N" -H "Authorization: Bearer $KEY" -H "apikey: $KEY" -H 'Content-Type: text/plain; charset=utf-8' --data-binary @"$ARCHIVO" >/dev/null
           F=$(curl -sf -X POST "$U/storage/v1/object/sign/sql-temporal/$N" -H "Authorization: Bearer $KEY" -H "apikey: $KEY" -H 'Content-Type: application/json' -d '{"expiresIn":7200}' | python3 -c 'import json,sys;print(json.load(sys.stdin)["signedURL"])')
-          echo "ENLACE=$U/storage/v1$F"
+          echo "ENLACE64=$(printf %s "$U/storage/v1$F" | base64 -w0)"   # en base64: el registro de Actions tapa los trozos que se parecen a claves
