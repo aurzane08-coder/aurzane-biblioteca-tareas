@@ -6,7 +6,7 @@ Repetible (marcadores). Copia previa de cada archivo en ovp.aurzane.com/eliminar
 import os, re, sys, glob, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
 pub = os.path.join(base, 'ovp.aurzane.com', 'public_html')
-V = '20261206a'
+V = '20261206b'
 
 
 def guardar(ruta, nuevo):
@@ -22,19 +22,28 @@ f = os.path.join(pub, 'informe-opciones.js'); s = open(f, encoding='utf-8').read
 s2 = s.replace("activo,escudo_url,enfoque')", "activo,escudo_url,enfoque,firma_nombre,firma_cargo,firma_registro,firma_url')")
 if guardar(f, s2): print('informe-opciones.js: lee la firma del colegio')
 
-# 2. el informe pinta la firma del colegio junto a la del psicólogo
+# 2. el informe: si el colegio tiene firma, firma solo su profesional (06/12/2026: Adrián no quiere su firma en esos informes)
+#    y el pie lleva «Elaborado con AURZANE OVP · @aurzane · aurzane.com» en los informes con membrete de un colegio
 f = os.path.join(pub, 'informe-v2.js'); s = open(f, encoding='utf-8').read()
-FIRMA = ("(membrete.firma_nombre || membrete.firma_url ? '<div class=\"signature-block sig-colegio\">' + "
-         "(membrete.firma_url ? '<img class=\"sig-img\" src=\"' + esc(membrete.firma_url) + '\" alt=\"Firma de ' + txt(membrete.firma_nombre || marca) + '\" crossorigin=\"anonymous\" style=\"margin:0 auto 6px\">' : '<div class=\"sig-line\">' + txt(membrete.firma_nombre) + '</div>') + "
-         "(membrete.firma_nombre ? '<div class=\"sig-name\">' + txt(membrete.firma_nombre) + '</div>' : '') + "
-         "'<div class=\"sig-title\">' + (membrete.firma_cargo ? txt(membrete.firma_cargo) + ' · ' : '') + marca + '</div>' + "
-         "(membrete.firma_registro ? '<div class=\"sig-reg\">' + txt(membrete.firma_registro) + '</div>' : '') + '</div>' : '') + /* firma-colegio */\n")
-if '/* firma-colegio */' not in s:
-    ancla = "      '<div class=\"report-footer\"><span>' + marca"
-    if s.count(ancla) == 1:
-        s2 = s.replace(ancla, '      ' + FIRMA + ancla)
-        if guardar(f, s2): print('informe-v2.js: firma del colegio en el informe')
-    else: print('AVISO: no encuentro el pie del informe en informe-v2.js')
+s = re.sub(r"\n[^\n]*/\* firma-colegio \*/", '', s)   # versión anterior (las dos firmas juntas)
+if '/* firma-colegio-v2 */' not in s:
+    m = re.search(r"(      '<div class=\"signature-block\">' \+\n.*?)'</div>' \+\n(      '<div class=\"report-footer\"><span>' \+ marca[^\n]*?)'</span><span>Documento confidencial</span></div>';", s, re.S)
+    if m:
+        prof = m.group(1).rstrip()
+        prof = prof[:-1] if prof.endswith('+') else prof
+        COL = ("'<div class=\"signature-block sig-colegio\">' + "
+               "(membrete.firma_url ? '<img class=\"sig-img\" src=\"' + esc(membrete.firma_url) + '\" alt=\"Firma de ' + txt(membrete.firma_nombre || marca) + '\" crossorigin=\"anonymous\" style=\"margin:0 auto 6px\">' : '<div class=\"sig-line\">' + txt(membrete.firma_nombre) + '</div>') + "
+               "(membrete.firma_nombre ? '<div class=\"sig-name\">' + txt(membrete.firma_nombre) + '</div>' : '') + "
+               "'<div class=\"sig-title\">' + (membrete.firma_cargo ? txt(membrete.firma_cargo) + ' · ' : '') + marca + '</div>' + "
+               "(membrete.firma_registro ? '<div class=\"sig-reg\">' + txt(membrete.firma_registro) + '</div>' : '') + '</div>'")
+        nuevo_ = ("      ((membrete.firma_nombre || membrete.firma_url) ? " + COL + " : (\n" + prof.strip() + " + '</div>')) + /* firma-colegio-v2 */\n"
+                  + m.group(2) + "'</span>' + (marca !== 'AURZANE' ? '<span>Elaborado con AURZANE OVP · @aurzane · aurzane.com</span>' : '') + '<span>Documento confidencial</span></div>';")
+        s = s[:m.start()] + nuevo_ + s[m.end():]
+    else: print('AVISO: no encuentro la firma del informe en informe-v2.js')
+ACARGO = "Profesional a cargo: <b>' + aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : '') + '.</p>'"
+if ACARGO in s and 'firma-colegio-cargo' not in s:
+    s = s.replace(ACARGO, "Profesional a cargo: <b>' + ((membrete.firma_nombre) ? txt(membrete.firma_nombre) + (membrete.firma_cargo ? ', ' + txt(membrete.firma_cargo) : '') + '</b>' + (membrete.firma_registro ? ', ' + txt(membrete.firma_registro) : '') : aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : '')) + '.</p>' /* firma-colegio-cargo */", 1)
+if guardar(f, s): print('informe-v2.js: firma del colegio en lugar de la de AURZANE y pie @aurzane')
 
 # 3. versiones nuevas para que los navegadores no usen las copias viejas
 for h in glob.glob(os.path.join(pub, '*.html')):
@@ -59,6 +68,15 @@ CAJA = '''<!-- colegio_personalizar: caja -->
       </div>
       <div class="per-fila" style="margin-top:14px"><button type="button" class="btn btn-p" id="perGuardar">Guardar cambios</button><span id="perMsg" role="status" aria-live="polite"></span></div>
       </details>
+    </section>
+    <section class="caja" aria-labelledby="tEsc" id="cajaEsc">
+      <h2 id="tEsc">Escríbenos</h2>
+      <p class="aviso-priv">¿Algo que mejorar, una duda o una idea para tu colegio? Lo leemos todo y te respondemos a tu correo.</p>
+      <form id="escForm" class="per-rej" style="grid-template-columns:1fr">
+        <label>Tipo<select id="escTipo"><option value="sugerencia">Recomendación o idea</option><option value="otro">Duda o consulta</option><option value="pagina">Algo no funciona</option></select></label>
+        <label>Mensaje<textarea id="escTxt" rows="4" maxlength="2000" placeholder="Cuéntanos qué te gustaría o qué has notado…" style="width:100%"></textarea></label>
+        <div class="per-fila"><button type="submit" class="btn btn-p">Enviar</button><span id="escMsg" role="status" aria-live="polite"></span></div>
+      </form>
     </section>
 <!-- /colegio_personalizar: caja -->
 '''
@@ -130,6 +148,20 @@ SCRIPT = r'''<!-- colegio_personalizar: script -->
     if(P.escudo_url){ $('escudo').src = P.escudo_url; $('escudo').hidden = false; } else $('escudo').hidden = true;
     try { if(window.OVPOpciones && OVPOpciones.cargar) OVPOpciones.cargar(sb, true); } catch(e){}
   };
+  // «Escríbenos»: llega al buzón de reportes del admin (tipo sugerencia, con el colegio y el correo de quien escribe)
+  $('escForm').addEventListener('submit', async function(ev){
+    ev.preventDefault(); var t = $('escTxt').value.trim(), m = $('escMsg');
+    if(t.length < 5){ m.textContent = 'Escribe un poco más para que podamos ayudarte.'; return; }
+    var btn = this.querySelector('button'); btn.disabled = true; m.textContent = 'Enviando…';
+    try {
+      var ses = (await sb.auth.getSession()).data.session, mail = ses && ses.user ? ses.user.email : null;
+      var r = await sb.rpc('reportar_problema', { p_tipo: $('escTipo').value, p_mensaje: '[Colegio: ' + $('colNombre').textContent + '] ' + t, p_url: 'https://ovp.aurzane.com/colegio.html',
+        p_referencia: 'colegio:' + (ID || ''), p_email: mail, p_navegador: navigator.userAgent.slice(0, 300) });
+      if(r.error) throw new Error(/Demasiados/.test(r.error.message) ? 'Has enviado varios mensajes seguidos. Prueba de nuevo en un rato.' : r.error.message);
+      $('escTxt').value = ''; m.textContent = '¡Gracias! Lo hemos recibido y te responderemos a ' + (mail || 'tu correo') + '.';
+    } catch(e){ m.textContent = 'No se pudo enviar: ' + e.message; }
+    btn.disabled = false;
+  });
   new MutationObserver(function(){ setTimeout(cargar, 100); }).observe($('colNombre'), { childList:true, characterData:true, subtree:true });
   setTimeout(cargar, 1500);
 })();

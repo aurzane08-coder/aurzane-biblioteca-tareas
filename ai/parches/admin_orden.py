@@ -46,6 +46,34 @@ if (($in['accion'] ?? '') === 'archivar_colegio' && is_array($in['colegio'] ?? n
   file_put_contents($g, json_encode($e, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX); @chmod($g, 0600);
   echo '{"ok":true}'; exit;
 }
+if (($in['accion'] ?? '') === 'bienvenida') {   // correo al colegio cuando la administración le da acceso (06/12/2026)
+  flock($fp, LOCK_UN); fclose($fp);
+  $correo = strtolower(trim((string)($in['correo'] ?? ''))); $codigo = preg_replace('/[^a-z0-9-]/', '', strtolower((string)($in['codigo'] ?? '')));
+  if (!filter_var($correo, FILTER_VALIDATE_EMAIL) || !$codigo) { http_response_code(400); echo '{"error":"Faltan el correo o el código del colegio."}'; exit; }
+  $g = dirname(__DIR__, 2) . '/privado-colegios/bienvenidas.json';
+  $env = json_decode(@file_get_contents($g) ?: '{}', true) ?: [];
+  $clave = $correo . '|' . $codigo;
+  if (isset($env[$clave]) && empty($in['reenviar'])) { echo json_encode(['ok' => true, 'ya' => $env[$clave]]); exit; }
+  $e = fn($x) => htmlspecialchars((string)$x, ENT_QUOTES, 'UTF-8');
+  $col = mb_substr(trim(strip_tags((string)($in['colegio'] ?? 'tu colegio'))), 0, 160); $nom = mb_substr(trim(strip_tags((string)($in['nombre'] ?? ''))), 0, 120);
+  $panel = 'https://ovp.aurzane.com/colegio.html'; $enlace = 'https://ovp.aurzane.com/portal.html?inst=' . $codigo;
+  $paso = fn($n, $t, $d) => '<tr><td style="vertical-align:top;padding:0 12px 14px 0"><span style="display:inline-block;width:26px;height:26px;border-radius:50%;background:#1F3B33;color:#fff;text-align:center;line-height:26px;font-weight:bold">' . $n . '</span></td><td style="padding-bottom:14px"><b>' . $t . '</b><br>' . $d . '</td></tr>';
+  $html = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#222;max-width:600px">'
+    . '<p>Hola' . ($nom ? ', ' . $e($nom) : '') . ':</p>'
+    . '<p>¡Buenas noticias! Hemos aprobado el acceso de <b>' . $e($col) . '</b> a <b>AURZANE OVP</b>, la plataforma de orientación vocacional-profesional. Ya puedes empezar.</p><table>'
+    . $paso(1, 'Entra en tu panel', 'Abre <a href="' . $panel . '">' . $panel . '</a>.')
+    . $paso(2, 'Crea tu cuenta AURZANE ID con este mismo correo', 'Usa exactamente <b>' . $e($correo) . '</b>. Si ya tienes cuenta con este correo, solo inicia sesión. El acceso está ligado a este correo.')
+    . $paso(3, 'Comparte el enlace con tus estudiantes', 'Cada estudiante crea su cuenta desde <a href="' . $enlace . '">' . $enlace . '</a> y queda vinculado a tu colegio. En el panel tienes el enlace y un código QR para copiar o proyectar.')
+    . $paso(4, 'Sigue su avance y descarga los informes', 'Verás quién empezó y quién terminó. El informe completo aparece cuando el estudiante decide compartirlo con el colegio, y lo descargas en PDF o Word.')
+    . $paso(5, 'Personaliza el membrete', 'En «Personaliza el membrete de tu colegio» eliges el color, subes el escudo y la firma de vuestro orientador u orientadora.')
+    . '</table><p>Si tienes una duda o una idea, usa «Escríbenos» en tu panel o responde a este correo.</p>'
+    . '<p>Un saludo,<br>Adrián Sánchez Samaniego<br>Psicólogo clínico · AURZANE OVP<br><a href="https://aurzane.com">aurzane.com</a> · @aurzane</p>'
+    . '<hr style="border:none;border-top:1px solid #ddd;margin:22px 0"><p style="font-size:13px;color:#666"><b>English:</b> your school <b>' . $e($col) . '</b> now has access to AURZANE OVP. Sign in at ' . $panel . ' creating your AURZANE ID with this same email (' . $e($correo) . '), and share this link with your students: ' . $enlace . '</p></div>';
+  $ok = @mail($correo, '=?UTF-8?B?' . base64_encode('Ya tienes acceso a AURZANE OVP · ' . $col) . '?=', $html,
+    "MIME-Version: 1.0\r\nContent-Type: text/html; charset=UTF-8\r\nFrom: AURZANE <hola@aurzane.com>\r\nReply-To: hola@aurzane.com\r\nBcc: aurzane08@gmail.com\r\n", '-fhola@aurzane.com');
+  if ($ok) { $env[$clave] = gmdate('Y-m-d H:i'); file_put_contents($g, json_encode($env, JSON_PRETTY_PRINT), LOCK_EX); @chmod($g, 0600); }
+  echo json_encode(['ok' => (bool)$ok, 'enviado' => $ok ? $env[$clave] : null]); exit;
+}
 if (($in['accion'] ?? '') === 'estado') {
   $i = (int)($in['n'] ?? -1); $e = $in['estado'] ?? '';
   if (isset($l[$i]) && in_array($e, ['nueva', 'atendida', 'descartada'], true)) {
@@ -373,6 +401,48 @@ SCRIPT = r'''<!-- admin_orden: script -->
   if($('camRecargar')) $('camRecargar').onclick = cargarCambios;
   setTimeout(function(){ if(window.__aurzaneSb) cargarCambios(); }, 3000);
   document.addEventListener('click', function(ev){ if(ev.target.closest('.nav-item[data-page="colegios"]')) setTimeout(cargarCambios, 400); });
+  /* ---------- 7. Correo de bienvenida al dar acceso (06/12/2026) ---------- */
+  async function bienvenida(correo, colegioId, nombre, reenviar){
+    var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return x.id === colegioId; })[0];
+    if(!c) throw new Error('No encuentro el colegio.');
+    var r = await api({ accion:'bienvenida', correo: correo, codigo: c.codigo, colegio: c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''), nombre: nombre || '', reenviar: !!reenviar });
+    // si venía de una solicitud con ese correo, queda atendida
+    var sol = SOL.filter(function(x){ return (x.correo || '').toLowerCase() === correo && (x.estado || 'nueva') === 'nueva'; })[0];
+    if(sol){ try { SOL = (await api({ accion:'estado', n: sol.n, estado:'atendida' })).solicitudes || SOL; pintarSol(); } catch(e){} }
+    return r;
+  }
+  var tituloEq = function(){ return ($('cgEqTitulo') || {}).textContent || ''; };
+  document.addEventListener('click', function(ev){
+    if(!ev.target.closest('#cgEqDar')) return;
+    var correo = (($('cgEqMail') || {}).value || '').trim().toLowerCase(), nombre = (($('cgEqNom') || {}).value || '').trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)) return;
+    setTimeout(async function(){
+      var m = await window.__aurzaneSb.from('colegio_miembros').select('membrete_id').eq('email', correo);
+      var q = await window.__aurzaneSb.rpc('colegio_mis_colegios');
+      var ids = (m.data || []).map(function(x){ return x.membrete_id; });
+      var c = (q.data || []).filter(function(x){ return ids.indexOf(x.id) >= 0 && tituloEq().indexOf(x.nombre) >= 0; })[0];
+      if(!c) return;
+      try { var r = await bienvenida(correo, c.id, nombre); aviso(r.ya ? 'Ese correo ya recibió la bienvenida el ' + r.ya + '.' : (r.ok ? 'Le he enviado un correo de bienvenida con los pasos a ' + correo + '.' : 'El acceso está dado, pero el correo no salió. Reinténtalo con «Reenviar bienvenida».'), r.ok || r.ya ? 'success' : 'error'); }
+      catch(e){ aviso('El acceso está dado, pero no se pudo enviar el correo: ' + e.message, 'error'); }
+    }, 2500);
+  }, true);
+  // botón «Reenviar bienvenida» en cada persona con acceso
+  var eqT = $('cgEqTabla');
+  if(eqT) new MutationObserver(function(){
+    [].slice.call(eqT.querySelectorAll('[data-cg-quitar]')).forEach(function(q){
+      if(q.parentNode.querySelector('[data-cg-bienv]')) return;
+      q.insertAdjacentHTML('beforebegin', '<button class="btn-mini" data-cg-bienv="' + E(q.getAttribute('data-cg-quitar')) + '">Reenviar bienvenida</button> ');
+    });
+  }).observe(eqT, { childList:true });
+  document.addEventListener('click', async function(ev){
+    var b = ev.target.closest('[data-cg-bienv]'); if(!b) return;
+    var q = await window.__aurzaneSb.rpc('colegio_mis_colegios'), c = (q.data || []).filter(function(x){ return tituloEq().indexOf(x.nombre) >= 0; })[0];
+    if(!c){ aviso('No encuentro el colegio de este acceso.', 'error'); return; }
+    b.disabled = true;
+    try { var r = await bienvenida(b.dataset.cgBienv, c.id, '', true); aviso(r.ok ? 'Correo de bienvenida enviado a ' + b.dataset.cgBienv + '.' : 'El correo no salió. Inténtalo más tarde.', r.ok ? 'success' : 'error'); }
+    catch(e){ aviso('No se pudo enviar: ' + e.message, 'error'); }
+    b.disabled = false;
+  });
 })();
 </script>
 <!-- /admin_orden: script -->
