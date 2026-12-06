@@ -15,24 +15,48 @@ def duracion(p):
     palabras = len(' '.join(str(p.get(k) or '') for k in ('titulo', 'texto', 'autor') if k != 'texto' or p.get('tipo') != 'frase').split())
     if p.get('tipo') == 'frase': return max(12, min(22, round(palabras / 2.3) + 7))
     return max(15, min(30, round(palabras / 2.6) + 8))
-V = 'm5-'  # versión de los vídeos: m5 = sin «(vía Wikiquote)» en el autor; m4 = como m3 pero sin «Síguenos» al final, para que se compartan; m3 = entrada por pasos, zoom lento del fondo y «Síguenos» al final (m2: con música y solo la marca arriba)
-# Música de fondo: Kevin MacLeod (incompetech.com), licencia CC BY 4.0. Uso comercial y monetización permitidos citando el tema,
-# por eso cada publicación de vídeo lleva el crédito (mk.credito_musica). Calma para frases, más alegre para tests y calculadoras.
-MUSICA_CALMA = ['Meditation Impromptu 01', 'Meditation Impromptu 02', 'Meditation Impromptu 03', 'Peaceful Desolation', 'Healing', 'Dreamer',
+V = 'm6-'  # versión de los vídeos: m6 = música solo tranquila o triste (06/12/2026); m5 = sin «(vía Wikiquote)» en el autor; m4 = como m3 pero sin «Síguenos» al final, para que se compartan; m3 = entrada por pasos, zoom lento del fondo y «Síguenos» al final (m2: con música y solo la marca arriba)
+# Música de fondo (06/12/2026, petición de Adrián): solo música tranquila, triste o melancólica, nunca alegre ni de fiesta,
+# en todos los vídeos (frases, curiosidades, tests y calculadoras), porque es lo que va con el contenido de AURZANE.
+# Reserva final: Kevin MacLeod (incompetech.com), CC BY 4.0 (uso comercial citando el tema: mk.credito_musica).
+MUSICA_CALMA = ['Meditation Impromptu 01', 'Meditation Impromptu 02', 'Meditation Impromptu 03', 'Peaceful Desolation', 'Healing',
                 'Clean Soul', 'Floating Cities', 'Lasting Hope', 'Relaxing Piano Music', 'Touching Moments Two - Higher', 'Fireflies and Stardust',
-                'Heartwarming', 'Perspectives', 'Sincerely']
-MUSICA_ALEGRE = ['Carefree', 'Easy Lemon', 'Wholesome', 'Inspired', 'Amazing Plan', 'Dreamer', 'Heartwarming']
+                'Perspectives']
+MUSICA_ALEGRE = MUSICA_CALMA   # ya no se usa música alegre
 
 
 def musica_de(p):
-    lista = MUSICA_CALMA if p['tipo'] in ('frase', 'curiosidad') else MUSICA_ALEGRE
+    lista = MUSICA_CALMA
     return lista[int(hashlib.md5((p['id'] + 'm').encode()).hexdigest(), 16) % len(lista)]
 
 
-# Variedad: cada vídeo elige un estilo distinto (rotando por día y por publicación) y nunca repite un tema reciente.
-ESTILOS_CALMA = ['indie+acoustic', 'piano+melancholic', 'dreampop', 'lofi+chill', 'cinematic+emotional', 'folk+acoustic', 'ambient+piano',
-                 'singer+songwriter', 'soft+pop', 'chillout', 'neoclassical', 'indie+folk']
-ESTILOS_ALEGRE = ['indie+pop', 'upbeat+pop', 'electropop', 'funk+groove', 'happy+acoustic', 'synthpop', 'pop+rock', 'tropical+house', 'feelgood']
+# Variedad dentro de lo tranquilo: cada vídeo busca un estilo distinto (rotando por día y publicación) y nunca repite un tema reciente.
+ESTILOS_CALMA = ['sad+piano', 'piano+melancholic', 'ambient+relaxing', 'cinematic+emotional', 'calm+ambient', 'neoclassical',
+                 'sad+strings', 'relaxing+piano', 'meditation+ambient', 'melancholic+guitar', 'emotional+piano', 'sad+ambient']
+ESTILOS_ALEGRE = ESTILOS_CALMA
+# Filtros de exclusión: lo que suene alegre, de fiesta o con mucho ritmo no entra, aunque Jamendo lo devuelva en la búsqueda.
+EXCLUIR_TAGS = {'happy', 'upbeat', 'energetic', 'party', 'dance', 'funk', 'groove', 'disco', 'christmas', 'xmas', 'summer', 'fun', 'funny',
+                'cheerful', 'joyful', 'joy', 'uplifting', 'positive', 'feelgood', 'tropical', 'house', 'edm', 'electro', 'electropop', 'synthpop',
+                'pop', 'rock', 'punk', 'metal', 'hiphop', 'rap', 'trap', 'reggae', 'reggaeton', 'latin', 'ska', 'country', 'children', 'kids',
+                'comedy', 'action', 'sport', 'sports', 'workout', 'motivational', 'corporate', 'advertising', 'commercial', 'epic', 'heroic',
+                'horror', 'scary', 'dubstep', 'techno', 'trance', 'drumnbass', 'jazz', 'swing', 'blues'}
+EXCLUIR_NOMBRE = ('happy', 'christmas', 'xmas', 'party', 'summer', 'dance', 'fun', 'smile', 'sunshine', 'groove', 'funky', 'joy', 'holiday',
+                  'navidad', 'fiesta', 'feliz', 'alegr', 'baila', 'verano')
+ESTILOS_BANCO_OK = set(ESTILOS_CALMA) | {'ambient+piano', 'lofi+chill'}   # del banco antiguo solo vuelven estos estilos
+
+
+def tranquila(t):
+    """True si el tema de Jamendo es instrumental, lento y sin etiquetas alegres."""
+    mi = t.get('musicinfo') or {}
+    if mi.get('vocalinstrumental') and mi['vocalinstrumental'] != 'instrumental': return False
+    if mi.get('speed') in ('high', 'veryhigh'): return False
+    tg = mi.get('tags') or {}
+    todas = {str(x).lower().replace(' ', '').replace('-', '') for k in ('genres', 'vartags', 'instruments') for x in (tg.get(k) or [])}
+    if todas & EXCLUIR_TAGS: return False
+    if any(w in str(t.get('name', '')).lower() for w in EXCLUIR_NOMBRE): return False
+    return True
+
+
 BANCO = 'musica_banco.json'   # temas ya usados que se guardan en aurzane.com/marketing/musica/ como reserva si Jamendo falla
 
 
@@ -41,20 +65,20 @@ def jamendo(p):
     de un estilo distinto cada vez y sin repetir los últimos 80. Devuelve (ruta_mp3, crédito, id) o None."""
     cid = os.environ.get('JAMENDO_CLIENT_ID', '').strip()
     if not cid: return None
-    calma = p['tipo'] in ('frase', 'curiosidad')
+    calma = True
     h = int(hashlib.md5((p['id'] + mk.HOY.isoformat()).encode()).hexdigest(), 16)
-    estilos = ESTILOS_CALMA if calma else ESTILOS_ALEGRE
+    estilos = ESTILOS_CALMA
     usados = set(mk.leer('musica_ids.json', [])[-80:])
-    for k in range(3):
+    for k in range(4):
         tags = estilos[(h + k) % len(estilos)]
         try:
             q = {'client_id': cid, 'format': 'json', 'limit': 80, 'fuzzytags': tags, 'include': 'licenses musicinfo', 'audioformat': 'mp32', 'ccnc': 'false',
                  'order': ['popularity_month', 'popularity_week', 'popularity_total'][(h + k) % 3], 'audiodlformat': 'mp32'}
-            if (h >> 3) % 3 == 0: q['vocalinstrumental'] = 'instrumental'
+            q['vocalinstrumental'] = 'instrumental'; q['speed'] = 'verylow+low+medium'
             res = json.load(urllib.request.urlopen('https://api.jamendo.com/v3.0/tracks/?' + urllib.parse.urlencode(q), timeout=60)).get('results', [])
             res = [t for t in res if t.get('audiodownload_allowed', True) and (t.get('audiodownload') or t.get('audio')) and str(t['id']) not in usados
                    and 'creativecommons.org/licenses/by' in (t.get('license_ccurl') or '') and '-nc' not in t['license_ccurl'] and '-nd' not in t['license_ccurl']
-                   and 60 <= int(t.get('duration') or 0) <= 420]
+                   and 60 <= int(t.get('duration') or 0) <= 420 and tranquila(t)]
             if not res: continue
             t = res[(h >> 5) % len(res)]
             dest = f'/tmp/jamendo-{t["id"]}.mp3'
@@ -75,8 +99,7 @@ def jamendo(p):
 
 def de_banco(p):
     """Reserva: un tema del banco propio (aurzane.com/marketing/musica/), distinto de los últimos usados."""
-    calma = p['tipo'] in ('frase', 'curiosidad')
-    banco = [b_ for b_ in mk.leer(BANCO, []) if b_['calma'] == calma] or mk.leer(BANCO, [])
+    banco = [b_ for b_ in mk.leer(BANCO, []) if b_.get('calma') and b_.get('estilo') in ESTILOS_BANCO_OK]
     if not banco: return None
     usados = mk.leer('musica_ids.json', [])[-40:]
     libres = [b_ for b_ in banco if b_['id'] not in usados] or banco

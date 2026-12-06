@@ -31,8 +31,25 @@ def apto_video(p, fr, r):
     con su autor (aurzane.com/frases, de Proverbia y similares) o las de AURZANE: frase + vídeo bonito + música."""
     if p.get('origen') == 'citas': return False
     if r in SOLO_FRASES and p['tipo'] not in TIPOS_SOLO: return False
+    # YouTube (06/12/2026): en el canal las frases tienen de media unas 400 vistas y las curiosidades unas 60, así que en YouTube solo frases.
+    if r == 'youtube' and p['tipo'] != 'frase': return False
+    # versos con los saltos de línea perdidos («cuentapor falta de fantasía;también»): se leen mal en vídeo
+    if r in SOLO_FRASES and re.search(r'[a-záéíóúñ][;,.:][A-Za-zÁÉÍÓÚ¿¡]', str(p.get('titulo', ''))): return False
+    # Frases políticas, de crímenes o de violencia no van en vídeo: no encajan con AURZANE y pueden traer comentarios hostiles.
+    if r in SOLO_FRASES and re.search(r'socialis|comunis|capitalis|fascis|nazi|marxis|anarqu|partido|gobierno|izquierda|derecha|crimen|criminal|asesin|guerra|matar|sangre|pol[ií]tic',
+                                      (str(p.get('titulo', '')) + ' ' + str(p.get('texto', ''))).lower()): return False
     if r == 'tiktok' and fr in TIKTOK_FRANJAS and p['tipo'] != 'frase': return False
     return True
+
+
+YT_SUBIDAS = set()
+
+
+def norm_frase(p):
+    """Texto de la frase sin tildes, signos ni mayúsculas, para detectar la misma frase con distinto id."""
+    import unicodedata
+    t = unicodedata.normalize('NFD', str(p.get('titulo', '')).lower())
+    return re.sub(r'[^a-z0-9]', '', ''.join(c for c in t if unicodedata.category(c) != 'Mn'))[:80]
 
 
 def redes_de(fr): return ['tiktok', 'youtube'] if fr in TIKTOK_FRANJAS else REDES_V6 if fr == '6' else REDES_VIDEO
@@ -246,6 +263,9 @@ def planificar(dias=14):
             for r, i in por_red.items():
                 r = r + '-video' if fr in VID else r
                 ultimo[r][i] = max(ultimo[r].get(i, ''), f)
+    global YT_SUBIDAS
+    YT_SUBIDAS = {norm_frase(cat[i]) for _, i in hist.get('youtube-video', []) if i in cat}
+    YT_SUBIDAS |= {norm_frase(cat[i]) for f, x in cal.items() for k, y in x.items() if k in VID for r_, i in y.items() if r_ == 'youtube' and i in cat}
     for d in range(dias):
         f = (HOY + datetime.timedelta(days=d)).isoformat()
         pass  # cada franja se completa abajo si falta
@@ -269,7 +289,7 @@ def planificar(dias=14):
                     if r0 == 'youtube': otros |= {x for k in ('4', '5', '6') for x in dia.get(k, {}).values()}
                     par = datetime.date.fromisoformat(f).toordinal() % 2
                     tipos = {'tk7': ('curiosidad',), 'tk8': ('frase',) if par else ('curiosidad',), 'tk9': ('frase',)}[grupo]
-                    if r0 == 'tiktok': tipos = ('frase',)   # TikTok: siempre frase célebre + vídeo + música
+                    if r0 in ('tiktok', 'youtube'): tipos = ('frase',)   # TikTok y YouTube: siempre frase + vídeo + música
                     cand = [p for p in cat.values() if p['tipo'] in tipos and p['id'] not in otros and p['id'] not in usados]
                     if r0 == 'tiktok': cand = [p for p in cand if p.get('origen') == 'frases_web'] or cand
                     if not cand: cand = [p for p in cat.values() if p['tipo'] in TIPOS_SOLO and p['id'] not in otros and p['id'] not in usados]
@@ -279,6 +299,8 @@ def planificar(dias=14):
                     cand = [p for p in cat.values() if GRUPO.get(p['tipo']) == grupo and p['id'] not in usados]
                 if fr in VID:
                     cand = [p for p in cand if apto_video(p, fr, r0)] or [p for p in cat.values() if apto_video(p, fr, r0) and p['id'] not in usados]
+                if r0 == 'youtube':   # nunca la misma frase dos veces en el canal (hay frases repetidas con distinto id: un duplicado tuvo 1 vista)
+                    cand = [p for p in cand if norm_frase(p) not in YT_SUBIDAS] or cand
                 if r in ('instagram', 'pinterest'): cand = [p for p in cand if p['tipo'] != 'notas' or True]
                 if not cand: cand = [p for p in cat.values() if p['id'] not in usados]
                 # nuevos primero (alta en los últimos 14 días y nunca publicados en esa red), luego el que lleva más sin salir
@@ -291,6 +313,7 @@ def planificar(dias=14):
                     return (datetime.date.fromisoformat(u[:10]) - datetime.timedelta(days=min(21, 3 * EXITO.get(p['id'], 0)))).isoformat()
                 p = min(cand, key=lambda p: (not nuevo(p), antig(p), -EXITO.get(p['id'], 0), desempate(p)))
                 dia[fr][r0] = p['id']; usados.add(p['id']); ultimo[r][p['id']] = f
+                if r0 == 'youtube': YT_SUBIDAS.add(norm_frase(p))
     guardar('estado.json', est)
     # tarjetas que faltan y enlaces cortos
     necesarios = {i for f, fr in cal.items() if f >= HOY.isoformat() for k, x in fr.items() if k not in VID for i in x.values()}

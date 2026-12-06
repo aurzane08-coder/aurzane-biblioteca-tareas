@@ -291,14 +291,42 @@ def _google_token():
     return r['access_token']
 
 
+TEMAS_FRASE = [  # palabra en la frase -> hashtag del tema (el primero que aparezca va delante)
+    (r'\bamor|\bama[rs]?\b|enamor', 'FrasesDeAmor'), (r'triste|tristeza|llor|lágrim', 'Tristeza'), (r'soledad|solitari', 'Soledad'),
+    (r'ansiedad|preocup|miedo|temor', 'Ansiedad'), (r'felicidad|feliz', 'Felicidad'), (r'dolor|sufr|herid', 'SanarElAlma'),
+    (r'esperanza', 'Esperanza'), (r'éxito|triunf|fracas', 'Éxito'), (r'tiempo|\bvida\b|vivir', 'ReflexionesDeVida'),
+    (r'sabi[od]|sabiduría|conocimiento', 'Sabiduría'), (r'libertad|\blibre', 'Libertad'), (r'perdón|perdon', 'Perdón'),
+    (r'amistad|amig', 'Amistad'), (r'trabajo|esfuerzo|constancia', 'Disciplina'), (r'mente|pensa|pensamiento', 'Mente')]
+
+
+def hashtags_youtube(p):
+    """Hashtags de un Short: tema de la frase, nicho (Psicología, SaludMental), los propios de la publicación, #Shorts y #AURZANE."""
+    t = (str(p.get('titulo', '')) + ' ' + str(p.get('texto', ''))).lower()
+    tema = next((h for rx, h in TEMAS_FRASE if re.search(rx, t)), None)
+    primero = tema or ('Frases' if p.get('tipo') == 'frase' else 'Psicología')
+    lista = [primero, 'Psicología', 'SaludMental'] + list(p.get('hashtags') or []) + ['Frases', 'Reflexión', 'Shorts', 'AURZANE']
+    out = []
+    for h in lista:
+        h = re.sub(r'[^\wÁÉÍÓÚÜÑáéíóúüñ]', '', str(h))
+        if h and h.lower() not in {x.lower() for x in out}: out.append(h)
+    return out[:10] if 'Shorts' in out[:10] else out[:8] + ['Shorts', 'AURZANE']
+
+
 def video_youtube(texto, url, local, enlace, p):
     tk = _google_token()
     canal = (pedir('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true', cab={'Authorization': 'Bearer ' + tk}).get('items') or [{}])[0].get('snippet', {}).get('title', '')
     if 'aurzane' not in canal.lower():   # identificador de destino: los vídeos de AURZANE solo van al canal de AURZANE
         raise RuntimeError(f'El YouTube conectado es «{canal or "desconocido"}», no el canal de AURZANE')
-    titulo = (p['titulo'] if p['tipo'] == 'frase' else p['ganchos'][0])[:90] + ' #Shorts'
-    desc = texto + '\n\nAURZANE: tests psicológicos, calculadoras y libros gratis en https://aurzane.com\n🔔 Suscríbete para una dosis diaria de psicología.\n\n#Shorts #Psicología #SaludMental #AURZANE'
-    meta = {'snippet': {'title': titulo, 'description': desc[:4900], 'tags': [h for h in p.get('hashtags', [])][:10] + ['AURZANE', 'Shorts'],
+    # 06/12/2026: el título va limpio (sin #Shorts: YouTube reconoce el Short por el formato vertical y así se lee la frase entera).
+    # Hashtags en la descripción: los 3 primeros salen encima del título, así que van el tema de la frase y dos de nicho;
+    # luego otros relevantes, hasta 10 (YouTube ignora todos si hay más de 15).
+    base = (p['titulo'] if p['tipo'] == 'frase' else p['ganchos'][0]).strip()
+    titulo = base if len(base) <= 100 else base[:97].rsplit(' ', 1)[0] + '…'
+    tags_desc = hashtags_youtube(p)
+    desc = texto + '\n\nAURZANE: tests psicológicos, calculadoras y libros gratis en https://aurzane.com\n🔔 Suscríbete para una dosis diaria de psicología.\n\n' + ' '.join('#' + h for h in tags_desc)
+    palabras = [h for h in tags_desc if h not in ('Shorts', 'AURZANE')] + ['frases', 'frases de reflexión', 'frases célebres', 'psicología', 'salud mental',
+                                                                         'reflexiones de vida', 'motivación'] + ([p['autor']] if p.get('autor') else []) + ['AURZANE']
+    meta = {'snippet': {'title': titulo, 'description': desc[:4900], 'tags': list(dict.fromkeys(palabras))[:25],
                         'categoryId': '27', 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},
             'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}}
     datos = open(local, 'rb').read()
