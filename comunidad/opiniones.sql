@@ -14,6 +14,7 @@
 --   · La administración (es_admin) revisa en aurzane.com/admin.html → Opiniones: publicar o retirar.
 -- Al borrar la cuenta se borran sus opiniones, votos y denuncias (on delete cascade).
 
+-- unaccent: si ya está instalada en otro esquema (public), se usa esa
 create extension if not exists unaccent with schema extensions;
 
 -- ---------- 1. Tablas ----------
@@ -68,7 +69,7 @@ create table if not exists public.palabras_bloqueadas (
 create or replace function public.texto_normalizado(t text) returns text
 language sql immutable set search_path = public, extensions as $$
   -- minúsculas, sin tildes y con los trucos habituales deshechos (4→a, 3→e, 1→i, 0→o, 5→s, @→a, $→s)
-  select translate(lower(extensions.unaccent(coalesce(t, ''))), '43105@$', 'aeiosas')
+  select translate(lower(unaccent(coalesce(t, ''))), '43105@$', 'aeiosas')
 $$;
 
 -- devuelve null si el texto se puede publicar; si no, el motivo: 'datos_personales', 'lenguaje' o 'revisar:<causa>'
