@@ -13,6 +13,7 @@
     feria: [['photo-1523240795612-9a054b0db644', 'Priscilla Du Preez'], ['photo-1562774053-701939374585', 'Michael Marsh'], ['photo-1522202176988-66273c2fd55f', 'Brooke Cagle']],
     beca: [['photo-1607013407627-6ee814329547', 'Leon Wu'], ['photo-1541339907198-e08756dedf3f', 'Pang Yuhao'], ['photo-1525921429624-479b6a26d84d', 'Charles DeLoye']],
     plazo: [['photo-1612367980327-7454a7276aa7', 'Kelly Sikkema'], ['photo-1550592704-6c76defa9985', 'lilartsy'], ['photo-1483546416237-76fd26bbcdd1', 'Jan Kahánek']],
+    portada: [['photo-1594122230689-45899d9e6f69', 'Wan San Yip'], ['photo-1583373834259-46cc92173cb7', 'Camilo Botia'], ['photo-1633734973050-d6499a977c17', 'Emmanuel Offei']],
     orienta: [['photo-1758600435260-0ff6e67f42a9', 'Vitaly Gariev'], ['photo-1509029032154-54ba8b3216d4', 'Laurenz Kleinheider']],
     aviso: [['photo-1580582932707-520aed937b7b', 'Ivan Aleksic'], ['photo-1543269865-cbf427effbad', 'Brooke Cagle'], ['photo-1503676260728-1c00da094a0b', 'Element5 Digital']]
   };
@@ -197,7 +198,7 @@
       if (!C || (!n && !r)) { o.tira.innerHTML = ''; ver(o.tira, false); return; }
       var partes = []; if (n) partes.push(n === 1 ? '1 publicación nueva' : n + ' publicaciones nuevas'); if (r) partes.push(r === 1 ? '1 respuesta de tu DECE' : r + ' respuestas de tu DECE');
       ver(o.tira, true);
-      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img class="fondo" src="' + foto('charla', 0, 900).url + '" alt="" onerror="this.style.display=\'none\'"><span class="tx"><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></span><span class="ir">Ver ahora</span></button>';
+      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img class="fondo" src="' + foto('portada', 2, 900).url + '" alt="" onerror="this.style.display=\'none\'"><span class="tx"><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></span><span class="ir">Ver ahora</span></button>';
       o.tira.querySelector('button').onclick = function () { if (o.irA) o.irA(); };
     }
 
@@ -224,7 +225,7 @@
       var cuentas = {}; P.forEach(function (p) { if (!pasado(p)) cuentas[p.tipo] = (cuentas[p.tipo] || 0) + 1; });
       var act = P.filter(function (p) { return !pasado(p) && (filtro === 'todo' || p.tipo === filtro); });
       var pas = P.filter(function (p) { return pasado(p); });
-      var fc = foto('feria', 1, 1600), nNuevas = P.filter(function (p) { return !p.vista; }).length;
+      var fc = foto('portada', 1, 1600), nNuevas = P.filter(function (p) { return !p.vista; }).length;
       var prox = P.filter(function (p) { return p.fecha && !pasado(p); }).sort(function (a, b) { return new Date(a.fecha) - new Date(b.fecha); })[0];
       var h = '<header class="cn-cab"><img class="fondo" src="' + fc.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fc.autor) + ' / Unsplash</span><div class="cn-cab-in">' +
         (C.escudo ? '<img class="esc" src="' + E(C.escudo) + '" alt="Escudo de ' + E(nom) + '">' : '') +
@@ -360,14 +361,14 @@
     function pintar() {
       var np = pendientes(), P = D.publicaciones || [], act = P.filter(function (p) { return !p.retirado && !pasado(p); }), ret = P.filter(function (p) { return p.retirado; }),
         pas = P.filter(function (p) { return !p.retirado && pasado(p); });
-      var fh = foto('charla', 0, 1800), nom = (col.nombre || '') + (col.subtitulo ? ' ' + col.subtitulo : '');
+      var fh = foto('portada', 0, 1800), nom = (col.nombre || '') + (col.subtitulo ? ' ' + col.subtitulo : '');
       var h = '<header class="cn-hero"><img class="fondo" src="' + fh.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fh.autor) + ' / Unsplash</span>' +
         '<div class="cn-hero-in"><div class="txt"><p class="cn-hero-sup">' + E(nom) + '</p><h2>Canal del colegio</h2><p>Publica charlas, ferias, becas y plazos. Tus estudiantes los ven al momento en su portal, se apuntan y te preguntan en privado.</p></div>' +
         '<div class="cn-hero-datos"><div><b>' + act.length + '</b><span>' + (act.length === 1 ? 'publicación activa' : 'publicaciones activas') + '</span></div>' +
         '<button type="button" data-tab="preg" class="' + (np ? 'alerta' : '') + '"><b>' + np + '</b><span>' + (np === 1 ? 'pregunta sin responder' : 'preguntas sin responder') + '</span></button>' +
         '<div><b>' + (D.estudiantes || 0) + '</b><span>' + (D.estudiantes === 1 ? 'estudiante lo ve' : 'estudiantes lo ven') + '</span></div></div></div></header><div class="cn-in">';
       if (!edit) h += '<div class="cn-rapido"><p class="cn-sub" style="margin:0 0 10px">¿Qué quieres anunciar?</p><div class="cn-rapido-g">' + ORDEN.map(function (k) {
-        var f2 = foto(k, 0, 500);
+        var f2 = foto(k, 2, 500);   // la tercera foto de cada tipo: así no se repite con las publicaciones
         return '<button type="button" class="cn-rap" data-nueva="' + k + '" style="' + vars(k) + '"><img src="' + f2.url + '" alt="" loading="lazy" onerror="this.style.display=\'none\'"><span class="et">' + I[k] + E(TIPOS[k].n) + '</span><small>' + E(TIPOS[k].ayuda) + '</small></button>';
       }).join('') + '</div></div>';
       h += '<div class="cn-tabs" role="tablist" aria-label="Canal del colegio">' +
@@ -388,6 +389,12 @@
     }
 
     /* ----- editor con vista previa ----- */
+    function fotoLibre(tipo, sin) {   // la foto de ese tipo menos usada en lo que ya está publicado, para no repetir
+      var n = (FOTOS[tipo] || FOTOS.aviso).length, uso = [];
+      for (var i = 0; i < n; i++) uso.push(i === 2 ? 0.5 : 0);
+      ((D && D.publicaciones) || []).forEach(function (p) { if (p.tipo === tipo && !p.retirado && p.id !== sin) uso[(p.foto || 0) % n]++; });
+      var m = 0; for (var j = 1; j < n; j++) if (uso[j] < uso[m]) m = j; return m;
+    }
     function vacioEd() { return { id: null, tipo: 'charla', titulo: '', cuerpo: '', fecha: null, lugar: '', enlace: '', foto: 0, curso: '', fijada: false }; }
     function localDT(f) { if (!f) return ''; var d = new Date(f), z = function (n) { return ('0' + n).slice(-2); }; return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()) + 'T' + z(d.getHours()) + ':' + z(d.getMinutes()); }
     function editorHtml() {
@@ -433,11 +440,11 @@
       f.addEventListener('click', function (ev) {
         var t = ev.target.closest('[data-tipo]');
         if (t) {
-          leerEd(); edit.tipo = t.dataset.tipo;
+          leerEd(); edit.tipo = t.dataset.tipo; if (!edit._fotoMano) edit.foto = fotoLibre(edit.tipo, edit.id);
           f.querySelectorAll('[data-tipo]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tipo === edit.tipo); });
           document.getElementById('cnAyuda').textContent = TIPOS[edit.tipo].ayuda; f.setAttribute('style', vars(edit.tipo)); previa(); return;
         }
-        var fo = ev.target.closest('[data-foto]'); if (fo) { leerEd(); edit.foto = +fo.dataset.foto; previa(); }
+        var fo = ev.target.closest('[data-foto]'); if (fo) { leerEd(); edit.foto = +fo.dataset.foto; edit._fotoMano = true; previa(); }
       });
       f.addEventListener('submit', async function (ev) {
         ev.preventDefault(); leerEd();
@@ -504,7 +511,7 @@
 
     el.addEventListener('click', async function (ev) {
       var t = ev.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; pintar(); var nt = el.querySelector('[role=tab][data-tab=' + tab + ']'); if (nt) { nt.focus({ preventScroll: true }); if (t.closest('.cn-hero')) nt.scrollIntoView({ behavior: 'smooth', block: 'start' }); } return; }
-      var rn = ev.target.closest('[data-nueva]'); if (rn) { edit = vacioEd(); edit.tipo = rn.dataset.nueva; edit._foco = true; tab = 'pub'; pintar(); return; }
+      var rn = ev.target.closest('[data-nueva]'); if (rn) { edit = vacioEd(); edit.tipo = rn.dataset.nueva; edit.foto = fotoLibre(edit.tipo); edit._foco = true; tab = 'pub'; pintar(); return; }
       var fq = ev.target.closest('[data-fq]'); if (fq) { filtroQ = fq.dataset.fq; pintar(); return; }
       var qa = ev.target.closest('[data-qacc]');
       if (qa) {
@@ -521,8 +528,8 @@
       var acc = b.dataset.acc, card = b.closest('.cn-card'), pid = card && card.dataset.id, p = pid && D ? D.publicaciones.filter(function (x) { return x.id === pid; })[0] : null;
       if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
       if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
-      if (acc === 'nueva') { edit = vacioEd(); edit._foco = true; tab = 'pub'; pintar(); return; }
-      if (acc === 'editar' && p) { edit = Object.assign(vacioEd(), p); edit._foco = true; pintar(); return; }
+      if (acc === 'nueva') { edit = vacioEd(); edit.foto = fotoLibre(edit.tipo); edit._foco = true; tab = 'pub'; pintar(); return; }
+      if (acc === 'editar' && p) { edit = Object.assign(vacioEd(), p); edit._fotoMano = true; edit._foco = true; pintar(); return; }
       if (acc === 'cancelar-ed') { edit = null; pintar(); return; }
       if (acc === 'retirar') {
         var w = b.closest('[data-conf]');
