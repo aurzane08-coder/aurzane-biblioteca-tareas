@@ -1,0 +1,528 @@
+/* Canal del colegio (AURZANE OVP, 07/12/2026).
+   AurzaneCanal.dece({sb, el, col, cursos, toast})        → panel del colegio (colegio.html)
+   AurzaneCanal.estudiante({sb, el, nav, badge, tira, toast, irA, alCambiar}) → portal del estudiante (portal.html)
+   Todo pasa por funciones de Supabase que comprueban quién es cada uno (ovp-panel/canal.sql). */
+(function () {
+  'use strict';
+  var E = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  /* Fotos reales del banco de AURZANE (Unsplash), elegidas por tipo */
+  var U = 'https://images.unsplash.com/';
+  var FOTOS = {
+    charla: [['photo-1587825140708-dfaf72ae4b04', 'Alexandre Pellaes'], ['photo-1509062522246-3755977927d7', 'Quilia'], ['photo-1544531585-f14f463149ec', 'Miguel Henriques']],
+    feria: [['photo-1523240795612-9a054b0db644', 'Priscilla Du Preez'], ['photo-1562774053-701939374585', 'Michael Marsh'], ['photo-1522202176988-66273c2fd55f', 'Brooke Cagle']],
+    beca: [['photo-1607013407627-6ee814329547', 'Leon Wu'], ['photo-1541339907198-e08756dedf3f', 'Pang Yuhao'], ['photo-1525921429624-479b6a26d84d', 'Charles DeLoye']],
+    plazo: [['photo-1612367980327-7454a7276aa7', 'Kelly Sikkema'], ['photo-1550592704-6c76defa9985', 'lilartsy'], ['photo-1483546416237-76fd26bbcdd1', 'Jan Kahánek']],
+    aviso: [['photo-1580582932707-520aed937b7b', 'Ivan Aleksic'], ['photo-1543269865-cbf427effbad', 'Brooke Cagle'], ['photo-1503676260728-1c00da094a0b', 'Element5 Digital']]
+  };
+  function foto(tipo, i, w) { var L = FOTOS[tipo] || FOTOS.aviso, f = L[(i || 0) % L.length]; return { url: U + f[0] + '?auto=format&fit=crop&w=' + (w || 900) + '&q=70', autor: f[1] }; }
+
+  var I = {
+    aviso: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8v18L3 13z"/><path d="M7 12v5a2 2 0 004 0v-3"/></svg>',
+    charla: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>',
+    feria: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2 10l10-7 10 7"/></svg>',
+    beca: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>',
+    plazo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>',
+    reloj: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+    lugar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+    curso: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4a3.5 3.5 0 010 7M22 20c0-3-2-5-5-5.7"/></svg>',
+    util: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11v10H3V11zM7 11l4-8a3 3 0 013 3v4h6a2 2 0 012 2.3l-1.3 7A2 2 0 0118.7 21H7"/></svg>',
+    ir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>',
+    cal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>',
+    enlace: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg>',
+    preg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M9.6 9.5a2.5 2.5 0 014.8 1c0 1.6-2.4 2-2.4 3.5M12 16.6v.1"/></svg>',
+    candado: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>',
+    mas: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+    lapiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>',
+    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/></svg>'
+  };
+  var TIPOS = {
+    charla: { n: 'Charla', pl: 'Charlas', c: '#A9C6F5', ayuda: 'Una universidad, un profesional o un exalumno viene a contar algo.' },
+    feria: { n: 'Feria', pl: 'Ferias', c: '#F2D06B', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
+    beca: { n: 'Beca', pl: 'Becas', c: '#C9B2F7', ayuda: 'Becas, ayudas o programas para seguir estudiando.' },
+    plazo: { n: 'Plazo', pl: 'Plazos', c: '#F5A05A', ayuda: 'Una fecha límite: inscripciones, exámenes o entrega de papeles.' },
+    aviso: { n: 'Aviso', pl: 'Avisos', c: '#E8DFC9', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
+  };
+  var ORDEN = ['charla', 'feria', 'beca', 'plazo', 'aviso'];
+  var MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
+  function d0(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
+  function dias(f) { return Math.round((d0(f) - d0(new Date())) / 864e5); }
+  function pasado(p) { return p.fecha && new Date(p.fecha).getTime() < Date.now() - 3 * 36e5; }
+  function hora(f) { var d = new Date(f); return (d.getHours() || d.getMinutes()) ? d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : ''; }
+  function fechaLarga(f) {
+    var d = new Date(f), t = d.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }), h = hora(f);
+    if (d.getFullYear() !== new Date().getFullYear()) t += ' de ' + d.getFullYear();
+    return t + (h ? ', ' + h : '');
+  }
+  function relativo(p) {
+    var n = dias(p.fecha);
+    if (p.tipo === 'plazo') {
+      if (n < 0) return 'Plazo cerrado';
+      if (n === 0) return 'Cierra hoy'; if (n === 1) return 'Cierra mañana'; return 'Cierra en ' + n + ' días';
+    }
+    if (n < 0) return 'Ya pasó'; if (n === 0) return 'Hoy'; if (n === 1) return 'Mañana'; if (n < 7) return 'En ' + n + ' días';
+    if (n < 14) return 'La semana que viene'; return 'En ' + Math.floor(n / 7) + ' semanas';
+  }
+  function hace(f) {
+    var m = Math.round((Date.now() - new Date(f)) / 6e4);
+    if (m < 1) return 'ahora mismo'; if (m < 60) return 'hace ' + m + ' min'; var h = Math.round(m / 60);
+    if (h < 24) return 'hace ' + h + ' h'; var d = Math.round(h / 24); if (d < 7) return 'hace ' + d + (d === 1 ? ' día' : ' días');
+    return new Date(f).toLocaleDateString('es-ES', { day: 'numeric', month: 'short' });
+  }
+  function errTxt(e) {
+    var m = (e && (e.message || e.msg)) || '';
+    if (/fetch|network|Failed/i.test(m)) return 'No hay conexión. Revisa tu internet y vuelve a intentarlo.';
+    if (/sin permiso|permission/i.test(m)) return 'No tienes permiso para hacer esto.';
+    return m && m.length < 220 ? m : 'Algo salió mal. Inténtalo de nuevo en un momento.';
+  }
+  function bloquear(b, on, txt) { if (!b) return; if (on) { b.dataset.t = b.innerHTML; b.disabled = true; if (txt) b.textContent = txt; } else { b.disabled = false; if (b.dataset.t) b.innerHTML = b.dataset.t; } }
+
+  /* Calendario: Google Calendar o archivo .ics */
+  function fechaCal(d) { return new Date(d).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); }
+  function finCal(p) { var d = new Date(p.fecha); return hora(p.fecha) ? new Date(d.getTime() + 2 * 36e5) : new Date(d.getTime() + 864e5); }
+  function urlGoogle(p, col) {
+    var conHora = !!hora(p.fecha), ini, fin;
+    if (conHora) { ini = fechaCal(p.fecha); fin = fechaCal(finCal(p)); }
+    else { var d = new Date(p.fecha), f2 = new Date(d.getTime() + 864e5), z = function (x) { return x.getFullYear() + ('0' + (x.getMonth() + 1)).slice(-2) + ('0' + x.getDate()).slice(-2); }; ini = z(d); fin = z(f2); }
+    var det = (p.cuerpo || '') + (p.enlace ? '\n\nMás información: ' + p.enlace : '') + '\n\nPublicado por ' + (col || 'tu colegio') + ' en AURZANE OVP.';
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(p.titulo) + '&dates=' + ini + '/' + fin +
+      '&details=' + encodeURIComponent(det.slice(0, 1400)) + (p.lugar ? '&location=' + encodeURIComponent(p.lugar) : '');
+  }
+  function descargarIcs(p, col) {
+    var esc = function (s) { return String(s || '').replace(/[\\;,]/g, function (c) { return '\\' + c; }).replace(/\n/g, '\\n'); };
+    var conHora = !!hora(p.fecha), d = new Date(p.fecha);
+    var z = function (x) { return x.getFullYear() + ('0' + (x.getMonth() + 1)).slice(-2) + ('0' + x.getDate()).slice(-2); };
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//AURZANE//Canal del colegio//ES', 'BEGIN:VEVENT', 'UID:' + p.id + '@ovp.aurzane.com', 'DTSTAMP:' + fechaCal(new Date()),
+      conHora ? 'DTSTART:' + fechaCal(p.fecha) : 'DTSTART;VALUE=DATE:' + z(d), conHora ? 'DTEND:' + fechaCal(finCal(p)) : 'DTEND;VALUE=DATE:' + z(new Date(d.getTime() + 864e5)),
+      'SUMMARY:' + esc(p.titulo), 'DESCRIPTION:' + esc((p.cuerpo || '') + (p.enlace ? '\n' + p.enlace : '') + '\n' + (col || '')), p.lugar ? 'LOCATION:' + esc(p.lugar) : '',
+      'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(p.titulo), 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean);
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([L.join('\r\n')], { type: 'text/calendar;charset=utf-8' }));
+    a.download = (p.titulo || 'evento').replace(/[^\wáéíóúñü -]/gi, '').slice(0, 60).trim().replace(/\s+/g, '-') + '.ics';
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+  }
+
+  /* Tarjeta: la misma para estudiante, DECE y vista previa */
+  function tarjeta(p, modo, o) {
+    o = o || {};
+    var t = TIPOS[p.tipo] || TIPOS.aviso, f = foto(p.tipo, p.foto, 900), past = pasado(p);
+    var marcas = '';
+    if (p.fijada) marcas += '<span class="cn-marca">Fijado</span>';
+    if (modo === 'est' && !p.vista) marcas += '<span class="cn-marca nuevo">Nuevo</span>';
+    if (modo === 'dece' && p.retirado) marcas += '<span class="cn-marca">Retirado</span>';
+    if (modo === 'dece' && p.curso) marcas += '<span class="cn-marca">' + E(p.curso) + '</span>';
+    var ticket = '';
+    if (p.fecha) {
+      var d = new Date(p.fecha);
+      ticket = '<div class="cn-ticket"><div class="dia" aria-hidden="true"><b>' + d.getDate() + '</b><small>' + MES[d.getMonth()] + '</small></div><div class="rel">' + E(relativo(p)) +
+        (hora(p.fecha) ? '<small>' + E(hora(p.fecha)) + '</small>' : '') + '</div></div>';
+    }
+    var meta = '';
+    if (p.fecha) meta += '<span>' + I.reloj + E(fechaLarga(p.fecha)) + '</span>';
+    if (p.lugar) meta += '<span>' + I.lugar + E(p.lugar) + '</span>';
+    if (modo !== 'est' && p.curso) meta += '<span>' + I.curso + 'Solo ' + E(p.curso) + '</span>';
+    var largo = (p.cuerpo || '').length > 260 || (p.cuerpo || '').split('\n').length > 5;
+    var h = '<article class="cn-card' + (p.fijada ? ' fij' : '') + (p.retirado ? ' ret' : '') + '" data-id="' + E(p.id || '') + '">' +
+      '<div class="cn-foto"><img src="' + f.url + '" alt="" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">' +
+      '<span class="cn-tipo" style="background:' + t.c + '">' + (I[p.tipo] || I.aviso) + E(t.n) + '</span>' +
+      (marcas ? '<span class="cn-marcas">' + marcas + '</span>' : '') + ticket +
+      '<span class="cn-credito">Foto: ' + E(f.autor) + ' / Unsplash</span></div>' +
+      '<div class="cn-cuerpo"><h3>' + E(p.titulo || 'Título de la publicación') + '</h3>' + (meta ? '<div class="cn-meta">' + meta + '</div>' : '') +
+      (p.cuerpo ? '<p class="cn-texto' + (largo && modo !== 'prev' ? ' corto' : '') + '">' + E(p.cuerpo) + '</p>' + (largo && modo !== 'prev' ? '<button type="button" class="cn-mas" data-acc="mas">Leer todo</button>' : '') : '');
+    if (modo === 'est') h += accionesEst(p, past, o);
+    else if (modo === 'dece') h += accionesDece(p, o);
+    else h += '<p class="cn-pie">Así lo verán tus estudiantes en su portal.</p>';
+    return h + '</div></article>';
+  }
+
+  function accionesEst(p, past, o) {
+    var a = '<div class="cn-acc">';
+    a += '<button type="button" class="cn-b s' + (p.mi_util ? ' on' : '') + '" data-acc="util" aria-pressed="' + !!p.mi_util + '">' + I.util + 'Me sirve' + (p.util ? ' <span class="n">' + p.util + '</span>' : '') + '</button>';
+    if ((p.tipo === 'charla' || p.tipo === 'feria') && !past)
+      a += '<button type="button" class="cn-b s' + (p.mi_asistire ? ' on' : '') + '" data-acc="asistire" aria-pressed="' + !!p.mi_asistire + '">' + I.ir + (p.mi_asistire ? 'Me apunté' : 'Voy a ir') + (p.asistire ? ' <span class="n">' + p.asistire + '</span>' : '') + '</button>';
+    if (p.fecha && !past) a += '<span class="cn-pop"><button type="button" class="cn-b s" data-acc="cal" aria-expanded="false">' + I.cal + 'Al calendario</button></span>';
+    if (p.enlace) a += '<a class="cn-b s" href="' + E(p.enlace) + '" target="_blank" rel="noopener noreferrer">' + I.enlace + 'Más información</a>';
+    a += '<button type="button" class="cn-b s" data-acc="preguntar" aria-expanded="false">' + I.preg + 'Preguntar</button></div>';
+    a += '<div class="cn-preg" data-form hidden></div>';
+    if (p.faq && p.faq.length) a += '<details><summary>Dudas resueltas por tu DECE (' + p.faq.length + ')</summary><div class="cn-faq">' +
+      p.faq.map(function (x) { return '<div><b>' + E(x.p) + '</b><p>' + E(x.r) + '</p></div>'; }).join('') + '</div></details>';
+    a += '<p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado' : '') + '</p>';
+    return a;
+  }
+
+  function accionesDece(p, o) {
+    var tot = o.total || 0, pct = tot ? Math.min(100, Math.round(p.vistas / tot * 100)) : 0, evento = p.tipo === 'charla' || p.tipo === 'feria';
+    var a = '<div class="cn-stats" role="group" aria-label="Cómo va esta publicación" style="grid-template-columns:repeat(' + (evento ? 4 : 3) + ',minmax(0,1fr))">' +
+      '<div><b>' + p.vistas + (tot ? '<small style="font-size:.7em;color:var(--cn-ink3)">/' + tot + '</small>' : '') + '</b><span>la vieron</span></div>' +
+      '<div><b>' + p.util + '</b><span>les sirve</span></div>' +
+      (evento ? '<div><b>' + p.asistire + '</b><span>van a ir</span></div>' : '') +
+      '<div><b>' + p.preguntas + '</b><span>' + (p.preguntas === 1 ? 'pregunta' : 'preguntas') + '</span></div></div>' +
+      (tot ? '<div class="cn-barra" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' : '');
+    if (evento && p.asistentes && p.asistentes.length)
+      a += '<details><summary>Quién va a ir (' + p.asistentes.length + ')</summary><ul class="cn-lista">' +
+        p.asistentes.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
+    a += '<div class="cn-acc">';
+    if (p.retirado) a += '<button type="button" class="cn-b s" data-acc="recuperar">Volver a publicar</button>';
+    else {
+      a += '<button type="button" class="cn-b s" data-acc="editar">' + I.lapiz + 'Editar</button>';
+      a += '<button type="button" class="cn-b s" data-acc="' + (p.fijada ? 'desfijar' : 'fijar') + '">' + I.pin + (p.fijada ? 'Quitar de arriba' : 'Fijar arriba') + '</button>';
+      a += '<span data-conf><button type="button" class="cn-b s peligro" data-acc="retirar">Retirar</button></span>';
+    }
+    a += '</div><p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado ' + hace(p.editado) : '') + '</p>';
+    return a;
+  }
+
+  function ver(elm, on) { if (!elm) return; elm.hidden = !on; elm.style.display = on ? '' : 'none'; }
+  function cerrarPops(root) { root.querySelectorAll('.cn-pop-m').forEach(function (m) { m.remove(); }); root.querySelectorAll('[data-acc=cal]').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); }
+
+  /* =================== ESTUDIANTE =================== */
+  function estudiante(o) {
+    var sb = o.sb, el = o.el, toast = o.toast || function () {}, C = null, DATOS = null, MIAS = [], filtro = 'todo', abierto = false, NUEVOS = {};
+    if (!sb || !el) return;
+    el.classList.add('cn');
+
+    function badge(n) {
+      if (o.badge) { o.badge.textContent = n > 9 ? '9+' : String(n); o.badge.style.display = n ? '' : 'none'; }
+      if (o.alCambiar) o.alCambiar();
+    }
+    function tira() {
+      if (!o.tira) return;
+      var n = (C && C.nuevas) || 0, r = (C && C.respuestas) || 0;
+      if (!C || (!n && !r)) { o.tira.innerHTML = ''; ver(o.tira, false); return; }
+      var partes = []; if (n) partes.push(n === 1 ? '1 publicación nueva' : n + ' publicaciones nuevas'); if (r) partes.push(r === 1 ? '1 respuesta de tu DECE' : r + ' respuestas de tu DECE');
+      ver(o.tira, true);
+      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img src="' + foto('charla', 0, 160).url + '" alt=""><div><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></div><span class="ir">Ver ahora</span></button>';
+      o.tira.querySelector('button').onclick = function () { if (o.irA) o.irA(); };
+    }
+
+    async function iniciar() {
+      var r = await sb.rpc('canal_mi_colegio');
+      if (r.error || !r.data) { ver(o.nav, false); ver(o.tira, false); if (o.alCambiar) o.alCambiar(); return false; }
+      C = r.data;
+      ver(o.nav, true);
+      badge((C.nuevas || 0) + (C.respuestas || 0)); tira();
+      el.innerHTML = '<div class="cn-vacio"><p>Cargando el canal de tu colegio…</p></div>';
+      return true;
+    }
+
+    async function cargar() {
+      var r = await sb.rpc('canal_listar', { p_membrete: C.id }), m = await sb.rpc('canal_mis_preguntas', { p_membrete: C.id });
+      if (r.error) { el.innerHTML = '<div class="cn-vacio"><h3>No se pudo abrir el canal</h3><p>' + E(errTxt(r.error)) + '</p><button type="button" class="cn-b p" data-acc="reintentar">Reintentar</button></div>'; return; }
+      DATOS = r.data; MIAS = (m && m.data) || [];
+      DATOS.publicaciones.forEach(function (p) { if (NUEVOS[p.id]) p.vista = false; else if (!p.vista && abierto) NUEVOS[p.id] = 1; });
+      pintar();
+    }
+
+    function pintar() {
+      var P = (DATOS && DATOS.publicaciones) || [], nom = C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '');
+      var cuentas = {}; P.forEach(function (p) { if (!pasado(p)) cuentas[p.tipo] = (cuentas[p.tipo] || 0) + 1; });
+      var act = P.filter(function (p) { return !pasado(p) && (filtro === 'todo' || p.tipo === filtro); });
+      var pas = P.filter(function (p) { return pasado(p); });
+      var fc = foto('feria', 1, 1400);
+      var h = '<header class="cn-cab"><img class="fondo" src="' + fc.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fc.autor) + ' / Unsplash</span><div class="cn-cab-in">' +
+        (C.escudo ? '<img class="esc" src="' + E(C.escudo) + '" alt="Escudo de ' + E(nom) + '">' : '') +
+        '<div><h2>Canal de ' + E(nom) + '</h2><p>Charlas, ferias, becas y plazos que publica tu DECE para ti. Pregunta lo que quieras: solo te lee tu orientador.</p></div></div></header>';
+      var tipos = ORDEN.filter(function (k) { return cuentas[k]; });
+      if (tipos.length > 1) h += '<div class="cn-chips" role="group" aria-label="Filtrar publicaciones">' +
+        '<button type="button" class="cn-chip" data-filtro="todo" aria-pressed="' + (filtro === 'todo') + '">Todo<i>' + P.filter(function (p) { return !pasado(p); }).length + '</i></button>' +
+        tipos.map(function (k) { return '<button type="button" class="cn-chip" data-filtro="' + k + '" aria-pressed="' + (filtro === k) + '">' + TIPOS[k].pl + '<i>' + cuentas[k] + '</i></button>'; }).join('') + '</div>';
+      if (!P.length) h += '<div class="cn-vacio"><h3>Tu colegio aún no ha publicado nada</h3><p>Cuando tu DECE anuncie una charla, una feria de universidades, una beca o un plazo, aparecerá aquí y te lo marcaremos como nuevo.</p></div>';
+      else if (!act.length) h += '<div class="cn-vacio"><h3>Nada pendiente por ahora</h3><p>Todo lo publicado ya pasó. Lo tienes abajo, en «Ya pasaron».</p></div>';
+      else h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'est'); }).join('') + '</div>';
+      if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0 4px">' + pas.map(function (p) { return tarjeta(p, 'est'); }).join('') + '</div></details>';
+      var faq = (DATOS && DATOS.faq_general) || [];
+      if (faq.length) h += '<section class="cn-sec"><h3>Dudas que ya respondió tu DECE</h3><p>Preguntas de otros estudiantes, sin nombres, que tu orientador decidió compartir.</p><div class="cn-faq">' +
+        faq.map(function (x) { return '<div><b>' + E(x.p) + '</b><p>' + E(x.r) + '</p></div>'; }).join('') + '</div></section>';
+      h += '<section class="cn-sec" id="cnMias"><div class="cn-barra-sup"><div><h3>Tus preguntas al DECE</h3><p style="margin-top:4px">Sobre universidades, carreras, becas o lo que necesites. Te respondemos aquí mismo.</p></div>' +
+        '<button type="button" class="cn-b p" data-acc="preguntar-general" aria-expanded="false">' + I.preg + 'Hacer una pregunta</button></div>' +
+        '<div class="cn-preg" data-form-general hidden></div>' +
+        (MIAS.length ? '<div class="cn-mis">' + MIAS.map(function (q) {
+          return '<article class="' + (q.nueva ? 'nueva' : '') + '"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="cn-estado ' + (q.respuesta ? 'ok' : 'pend') + '">' +
+            (q.respuesta ? (q.nueva ? 'Respuesta nueva' : 'Respondida') : 'Esperando respuesta') + '</span><span class="cn-pie">' + hace(q.creado) + '</span></div>' +
+            '<p class="q">' + E(q.texto) + '</p>' + (q.sobre ? '<p class="sobre">Sobre: ' + E(q.sobre) + '</p>' : '') +
+            (q.respuesta ? '<div class="cn-faq"><div><b>Tu DECE respondió</b><p>' + E(q.respuesta) + '</p></div></div>' : '') + '</article>';
+        }).join('') + '</div>' : '<p class="cn-pie">Todavía no has hecho preguntas.</p>') +
+        '<p class="cn-nota">' + I.candado + '<span>Tus preguntas solo las lee el DECE de tu colegio. Ningún otro estudiante ve quién pregunta. Por tu seguridad, no escribas teléfonos, correos ni redes sociales.</span></p></section>';
+      el.innerHTML = h;
+      if (abierto) marcar();
+    }
+
+    function formPreg(cont, pubId, titulo) {
+      cont.hidden = false;
+      cont.innerHTML = '<form class="cn-form" novalidate><label>' + (titulo ? 'Tu pregunta sobre «' + E(titulo) + '»' : 'Tu pregunta') +
+        '<textarea maxlength="600" rows="3" required placeholder="Escribe tu duda con calma. Ej.: ¿Hay que llevar algún documento?"></textarea></label><div class="cn-cuenta">0 / 600</div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button type="submit" class="cn-b p s">Enviar al DECE</button><button type="button" class="cn-b s" data-acc="cancelar-preg">Cancelar</button><span class="cn-msg" role="status" aria-live="polite"></span></div>' +
+        '<p class="nota">Solo la lee tu orientador. No escribas teléfonos, correos ni redes sociales.</p></form>';
+      var f = cont.querySelector('form'), ta = f.querySelector('textarea'), msg = f.querySelector('.cn-msg'), cu = f.querySelector('.cn-cuenta');
+      ta.focus();
+      ta.oninput = function () { cu.textContent = ta.value.length + ' / 600'; msg.textContent = ''; msg.className = 'cn-msg'; };
+      f.onsubmit = async function (ev) {
+        ev.preventDefault();
+        var t = ta.value.trim();
+        if (t.length < 5) { msg.className = 'cn-msg err'; msg.textContent = 'Escribe tu pregunta (mínimo 5 letras).'; ta.focus(); return; }
+        var b = f.querySelector('[type=submit]'); bloquear(b, true, 'Enviando…');
+        var r = await sb.rpc('canal_preguntar', { p_membrete: C.id, p_publicacion: pubId || null, p_texto: t });
+        bloquear(b, false);
+        if (r.error) { msg.className = 'cn-msg err'; msg.textContent = errTxt(r.error); ta.focus(); return; }
+        toast('Pregunta enviada. Te avisaremos aquí cuando te respondan.');
+        var m = await sb.rpc('canal_mis_preguntas', { p_membrete: C.id }); MIAS = (m && m.data) || MIAS;
+        pintar();
+        var s = el.querySelector('#cnMias'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    }
+
+    async function marcar() {
+      if (!DATOS || !C) return;
+      var ids = DATOS.publicaciones.filter(function (p) { return !p.vista && NUEVOS[p.id] !== 2; }).map(function (p) { NUEVOS[p.id] = 2; return p.id; });
+      var hubo = ids.length, resp = C.respuestas;
+      if (hubo) { var r = await sb.rpc('canal_marcar_vistas', { p_ids: ids }); if (!r.error) C.nuevas = 0; }
+      if (resp) { var r2 = await sb.rpc('canal_respuestas_leidas', { p_membrete: C.id }); if (!r2.error) C.respuestas = 0; }
+      if (hubo || resp) { badge(0); tira(); }
+    }
+
+    el.addEventListener('click', async function (ev) {
+      var b = ev.target.closest('[data-acc],[data-filtro]'); if (!b || !el.contains(b)) { if (!ev.target.closest('.cn-pop')) cerrarPops(el); return; }
+      if (b.dataset.filtro) { filtro = b.dataset.filtro; pintar(); return; }
+      var acc = b.dataset.acc, card = b.closest('.cn-card'), id = card && card.dataset.id;
+      var p = id && DATOS ? DATOS.publicaciones.filter(function (x) { return x.id === id; })[0] : null;
+      if (acc !== 'cal') cerrarPops(el);
+      if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
+      if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
+      if (acc === 'util' || acc === 'asistire') {
+        if (!p) return; var on = !(acc === 'util' ? p.mi_util : p.mi_asistire);
+        bloquear(b, true);
+        var r = await sb.rpc('canal_reaccionar', { p_id: id, p_tipo: acc, p_on: on });
+        if (r.error) { bloquear(b, false); toast(errTxt(r.error), 'error'); return; }
+        p['mi_' + acc] = on; p[acc] = r.data.total;
+        if (acc === 'asistire') toast(on ? 'Apuntado. Tu orientador sabrá que vas a ir.' : 'Ya no estás apuntado.');
+        var nueva = document.createElement('div'); nueva.innerHTML = tarjeta(p, 'est'); card.replaceWith(nueva.firstChild);
+        var nb = el.querySelector('.cn-card[data-id="' + id + '"] [data-acc=' + acc + ']'); if (nb) nb.focus();
+        return;
+      }
+      if (acc === 'cal') {
+        var ab2 = b.parentNode.querySelector('.cn-pop-m'); cerrarPops(el); if (ab2) return;
+        var nomC = C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '');
+        var mnu = document.createElement('div'); mnu.className = 'cn-pop-m'; mnu.setAttribute('role', 'menu');
+        mnu.innerHTML = '<a role="menuitem" href="' + E(urlGoogle(p, nomC)) + '" target="_blank" rel="noopener">Google Calendar</a><button role="menuitem" type="button" data-acc="ics">Otro calendario (iPhone, Outlook)</button>';
+        b.parentNode.appendChild(mnu); b.setAttribute('aria-expanded', 'true'); mnu.querySelector('a').focus();
+        mnu.querySelector('a').addEventListener('click', function () { setTimeout(function () { cerrarPops(el); }, 50); });
+        return;
+      }
+      if (acc === 'ics') { descargarIcs(p, C.nombre); cerrarPops(el); toast('Abre el archivo descargado para guardarlo en tu calendario.'); return; }
+      if (acc === 'preguntar') { var fm = card.querySelector('[data-form]'); if (!fm.hidden) { fm.hidden = true; fm.innerHTML = ''; b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); formPreg(fm, id, p && p.titulo); return; }
+      if (acc === 'preguntar-general') { var fg = el.querySelector('[data-form-general]'); if (!fg.hidden) { fg.hidden = true; fg.innerHTML = ''; b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); formPreg(fg, null, null); return; }
+      if (acc === 'cancelar-preg') { var c2 = b.closest('[data-form],[data-form-general]'); c2.hidden = true; c2.innerHTML = ''; var bt = (card || el).querySelector('[aria-expanded=true]'); if (bt) { bt.setAttribute('aria-expanded', 'false'); bt.focus(); } return; }
+    });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') cerrarPops(el); });
+
+    var listo = iniciar();
+    return {
+      listo: listo,
+      abrir: async function () { abierto = true; if (!C) { await listo; if (!C) return; } if (DATOS) pintar(); await cargar(); },
+      cerrar: function () { abierto = false; NUEVOS = {}; if (DATOS) DATOS.publicaciones.forEach(function (p) { p.vista = true; }); },
+      refrescar: async function () { var r = await sb.rpc('canal_mi_colegio'); if (!r.error && r.data) { C = r.data; badge((C.nuevas || 0) + (C.respuestas || 0)); tira(); } if (DATOS) await cargar(); }
+    };
+  }
+
+  /* =================== DECE (panel del colegio) =================== */
+  function dece(o) {
+    var sb = o.sb, el = o.el, col = o.col, toast = o.toast || function () {}, D = null, PQ = [], tab = 'pub', edit = null, filtroQ = 'pend';
+    if (!sb || !el || !col) return;
+    if (el._cnDece) { el._cnDece.cambiar(o); return el._cnDece; }   // al cambiar de colegio: misma vista, otros datos
+    el.classList.add('cn');
+    var gen = 0;   // al cambiar de colegio, ignorar respuestas del anterior
+
+    async function cargar() {
+      var g = ++gen, r = await sb.rpc('canal_listar', { p_membrete: col.id }), q = await sb.rpc('canal_preguntas_dece', { p_membrete: col.id });
+      if (g !== gen) return;
+      if (r.error) { el.innerHTML = '<div class="cn-vacio"><h3>No se pudo cargar el canal</h3><p>' + E(errTxt(r.error)) + '</p><button type="button" class="cn-b p" data-acc="reintentar">Reintentar</button></div>'; return; }
+      D = r.data; PQ = (q && q.data) || [];
+      pintar();
+    }
+    function pendientes() { return PQ.filter(function (x) { return !x.respuesta && !x.oculta; }).length; }
+
+    function pintar() {
+      var np = pendientes(), P = D.publicaciones || [], act = P.filter(function (p) { return !p.retirado && !pasado(p); }), ret = P.filter(function (p) { return p.retirado; }),
+        pas = P.filter(function (p) { return !p.retirado && pasado(p); });
+      var h = '<div class="cn-tabs" role="tablist" aria-label="Canal del colegio">' +
+        '<button type="button" role="tab" id="cnTabPub" aria-controls="cnPanPub" aria-selected="' + (tab === 'pub') + '" data-tab="pub">Publicaciones <span class="cn-num" style="background:var(--cn-bg3);color:var(--cn-ink)">' + act.length + '</span></button>' +
+        '<button type="button" role="tab" id="cnTabPreg" aria-controls="cnPanPreg" aria-selected="' + (tab === 'preg') + '" data-tab="preg">Preguntas' + (np ? ' <span class="cn-num">' + np + '</span>' : '') + '</button></div>';
+      h += '<div id="cnPanPub" role="tabpanel" aria-labelledby="cnTabPub"' + (tab === 'pub' ? '' : ' hidden') + '>';
+      h += '<div class="cn-barra-sup"><p>Lo que publiques aquí lo ven al momento tus ' + (D.estudiantes || 0) + ' estudiantes en su portal, con aviso de «Nuevo». Pueden marcar «Me sirve», apuntarse a charlas y ferias y preguntarte en privado.</p>' +
+        (edit ? '' : '<button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button>') + '</div>';
+      if (edit) h += editorHtml();
+      if (!act.length && !edit && P.length) h += '<div class="cn-vacio"><h3>Nada próximo publicado</h3><p>Lo anterior está abajo, en «Ya pasaron» o «Retiradas».</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button></div>';
+      else if (!act.length && !edit) h += '<div class="cn-vacio"><h3>Tu canal está vacío</h3><p>Empieza por la próxima charla, feria o plazo de inscripción. Elige el tipo, pon la fecha y en un minuto lo verán todos tus estudiantes.</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Crear la primera publicación</button></div>';
+      else if (act.length) h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div>';
+      if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0">' + pas.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
+      if (ret.length) h += '<details class="cn-sec"><summary>Retiradas (' + ret.length + '): no las ven tus estudiantes</summary><div class="cn-grid" style="padding:8px 0">' + ret.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
+      h += '</div><div id="cnPanPreg" role="tabpanel" aria-labelledby="cnTabPreg"' + (tab === 'preg' ? '' : ' hidden') + '>' + preguntasHtml() + '</div>';
+      el.innerHTML = h;
+      if (edit) iniciarEditor(tab === 'pub' && edit._foco);
+      if (edit) edit._foco = false;
+      if (o.alPendientes) o.alPendientes(np);
+    }
+
+    /* ----- editor con vista previa ----- */
+    function vacioEd() { return { id: null, tipo: 'charla', titulo: '', cuerpo: '', fecha: null, lugar: '', enlace: '', foto: 0, curso: '', fijada: false }; }
+    function localDT(f) { if (!f) return ''; var d = new Date(f), z = function (n) { return ('0' + n).slice(-2); }; return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()) + 'T' + z(d.getHours()) + ':' + z(d.getMinutes()); }
+    function editorHtml() {
+      var cursos = o.cursos || [];
+      return '<form class="cn-editor" id="cnEd" novalidate><div class="cn-form">' +
+        '<h3 style="font-size:1.2rem">' + (edit.id ? 'Editar publicación' : 'Nueva publicación') + '</h3>' +
+        '<div><span style="font-size:.84rem;font-weight:600;color:var(--cn-ink2)">¿Qué quieres publicar?</span><div class="cn-tipos" role="group" aria-label="Tipo de publicación" style="margin-top:6px">' +
+        ORDEN.map(function (k) { return '<button type="button" data-tipo="' + k + '" aria-pressed="' + (edit.tipo === k) + '"' + (edit.tipo === k ? ' style="background:' + TIPOS[k].c + '"' : '') + '>' + I[k] + TIPOS[k].n + '</button>'; }).join('') +
+        '</div><p class="cn-pie" id="cnAyuda" style="margin-top:6px">' + E(TIPOS[edit.tipo].ayuda) + '</p></div>' +
+        '<label>Título<input id="cnTit" maxlength="120" required value="' + E(edit.titulo) + '" placeholder="Ej.: Charla de la Universidad Central sobre Medicina"></label><div class="cn-cuenta" id="cnTitN"></div>' +
+        '<label><span>Texto <small>(qué es, a quién va dirigido y qué tienen que hacer)</small></span><textarea id="cnCue" maxlength="2000" rows="5" placeholder="Ej.: Vienen dos estudiantes de último año a contar cómo es la carrera. Trae tus dudas.">' + E(edit.cuerpo) + '</textarea></label><div class="cn-cuenta" id="cnCueN"></div>' +
+        '<div class="fila"><label><span id="cnFechaL">Fecha y hora</span><input type="datetime-local" id="cnFecha" value="' + localDT(edit.fecha) + '"></label>' +
+        '<label><span>Lugar <small>(opcional)</small></span><input id="cnLug" maxlength="160" value="' + E(edit.lugar || '') + '" placeholder="Ej.: Salón de actos"></label></div>' +
+        '<label><span>Enlace <small>(opcional: inscripción, web de la beca…)</small></span><input id="cnEnl" type="url" inputmode="url" maxlength="500" value="' + E(edit.enlace || '') + '" placeholder="https://…"></label>' +
+        '<label>¿Para quién?<select id="cnCur"><option value="">Todo el colegio</option>' + cursos.map(function (c) { return '<option' + (c === edit.curso ? ' selected' : '') + '>' + E(c) + '</option>'; }).join('') +
+        (edit.curso && cursos.indexOf(edit.curso) < 0 ? '<option selected>' + E(edit.curso) + '</option>' : '') + '</select></label>' +
+        '<div><span style="font-size:.84rem;font-weight:600;color:var(--cn-ink2)">Foto</span><div class="cn-fotos" id="cnFotos" role="group" aria-label="Elegir foto" style="margin-top:6px"></div></div>' +
+        '<label class="chk"><input type="checkbox" id="cnFij"' + (edit.fijada ? ' checked' : '') + '>Fijarla arriba del todo</label>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button type="submit" class="cn-b p">' + (edit.id ? 'Guardar cambios' : 'Publicar') + '</button><button type="button" class="cn-b" data-acc="cancelar-ed">Cancelar</button></div>' +
+        '<p class="cn-msg" id="cnEdMsg" role="status" aria-live="polite"></p></div>' +
+        '<div class="prev"><p>Vista previa</p><div id="cnPrev"></div></div></form>';
+    }
+    function leerEd() {
+      var f = document.getElementById('cnFecha').value;
+      edit.titulo = document.getElementById('cnTit').value; edit.cuerpo = document.getElementById('cnCue').value;
+      edit.fecha = f ? new Date(f).toISOString() : null; edit.lugar = document.getElementById('cnLug').value.trim();
+      edit.enlace = document.getElementById('cnEnl').value.trim(); edit.curso = document.getElementById('cnCur').value; edit.fijada = document.getElementById('cnFij').checked;
+    }
+    function previa() {
+      leerEd();
+      var p = Object.assign({}, edit, { creado: new Date().toISOString(), vista: true });
+      document.getElementById('cnPrev').innerHTML = tarjeta(p, 'prev');
+      document.getElementById('cnTitN').textContent = edit.titulo.length + ' / 120';
+      document.getElementById('cnCueN').textContent = edit.cuerpo.length + ' / 2000';
+      document.getElementById('cnFechaL').textContent = edit.tipo === 'plazo' ? 'Fecha límite' : (edit.tipo === 'charla' || edit.tipo === 'feria') ? 'Fecha y hora' : 'Fecha (opcional)';
+      var fs = FOTOS[edit.tipo] || FOTOS.aviso;
+      document.getElementById('cnFotos').innerHTML = fs.map(function (x, i) { return '<button type="button" data-foto="' + i + '" aria-pressed="' + ((edit.foto % fs.length) === i) + '" aria-label="Foto ' + (i + 1) + ' de ' + E(x[1]) + '"><img src="' + foto(edit.tipo, i, 200).url + '" alt=""></button>'; }).join('');
+    }
+    function iniciarEditor(foco) {
+      var f = document.getElementById('cnEd');
+      previa();
+      f.addEventListener('input', function () { previa(); var m = document.getElementById('cnEdMsg'); m.textContent = ''; m.className = 'cn-msg'; });
+      f.addEventListener('click', function (ev) {
+        var t = ev.target.closest('[data-tipo]');
+        if (t) {
+          leerEd(); edit.tipo = t.dataset.tipo;
+          f.querySelectorAll('[data-tipo]').forEach(function (b) { var on = b.dataset.tipo === edit.tipo; b.setAttribute('aria-pressed', on); b.style.background = on ? TIPOS[b.dataset.tipo].c : ''; });
+          document.getElementById('cnAyuda').textContent = TIPOS[edit.tipo].ayuda; previa(); return;
+        }
+        var fo = ev.target.closest('[data-foto]'); if (fo) { leerEd(); edit.foto = +fo.dataset.foto; previa(); }
+      });
+      f.addEventListener('submit', async function (ev) {
+        ev.preventDefault(); leerEd();
+        var msg = document.getElementById('cnEdMsg'), errs = [];
+        if (edit.titulo.trim().length < 4) errs.push(['cnTit', 'Escribe un título (mínimo 4 letras).']);
+        if ((edit.tipo === 'charla' || edit.tipo === 'feria' || edit.tipo === 'plazo') && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha: tus estudiantes la necesitan para no perdérsela.']);
+        if (edit.enlace && !/^(https?:\/\/)?[^\s\/$.?#][^\s]*\.[^\s]+$/i.test(edit.enlace)) errs.push(['cnEnl', 'El enlace no parece una dirección web. Cópialo desde la barra del navegador.']);
+        if (errs.length) { msg.className = 'cn-msg err'; msg.textContent = errs.map(function (x) { return x[1]; }).join(' '); document.getElementById(errs[0][0]).focus(); return; }
+        var b = f.querySelector('[type=submit]'); bloquear(b, true, edit.id ? 'Guardando…' : 'Publicando…');
+        var r = await sb.rpc('canal_guardar', { p_membrete: col.id, p_id: edit.id, p_tipo: edit.tipo, p_titulo: edit.titulo.trim(), p_cuerpo: edit.cuerpo.trim(),
+          p_fecha: edit.fecha, p_lugar: edit.lugar || null, p_enlace: edit.enlace || null, p_foto: edit.foto || 0, p_curso: edit.curso || null, p_fijada: edit.fijada });
+        bloquear(b, false);
+        if (r.error) { msg.className = 'cn-msg err'; msg.textContent = errTxt(r.error); return; }
+        toast(edit.id ? 'Cambios guardados.' : 'Publicado. Tus estudiantes ya lo ven en su portal.');
+        edit = null; tab = 'pub'; await cargar();
+        var c = el.querySelector('.cn-card[data-id="' + r.data + '"]'); if (c) { c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      });
+      if (foco) { document.getElementById('cnTit').focus({ preventScroll: true }); el.querySelector('#cnEd').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+
+    /* ----- preguntas ----- */
+    function preguntasHtml() {
+      var L = PQ.filter(function (x) { return filtroQ === 'pend' ? !x.respuesta && !x.oculta : filtroQ === 'resp' ? x.respuesta && !x.oculta : x.oculta; });
+      var n = { pend: 0, resp: 0, ocu: 0 }; PQ.forEach(function (x) { n[x.oculta ? 'ocu' : x.respuesta ? 'resp' : 'pend']++; });
+      var h = '<div class="cn-barra-sup"><p>Solo tú (y quien tenga acceso al panel de tu colegio) ves estas preguntas y quién las hace. Si una respuesta sirve a todos, márcala para publicarla sin nombre.</p></div>' +
+        '<div class="cn-chips" role="group" aria-label="Filtrar preguntas">' +
+        [['pend', 'Sin responder'], ['resp', 'Respondidas'], ['ocu', 'Ocultas']].map(function (x) { return '<button type="button" class="cn-chip" data-fq="' + x[0] + '" aria-pressed="' + (filtroQ === x[0]) + '">' + x[1] + '<i>' + n[x[0]] + '</i></button>'; }).join('') + '</div>';
+      if (!L.length) return h + '<div class="cn-vacio"><h3>' + (filtroQ === 'pend' ? 'Todo respondido' : 'Nada por aquí') + '</h3><p>' +
+        (filtroQ === 'pend' ? 'Cuando un estudiante te pregunte desde su portal, aparecerá aquí.' : 'No hay preguntas en este apartado.') + '</p></div>';
+      return h + '<div class="cn-pq">' + L.map(function (q) {
+        var pend = !q.respuesta && !q.oculta;
+        return '<article class="' + (pend ? 'pend' : '') + '" data-q="' + q.id + '"><div class="quien"><span><b>' + E(q.estudiante || 'Estudiante') + '</b>' + (q.curso ? ' · ' + E(q.curso) : '') + '</span><span>' + hace(q.creado) + '</span></div>' +
+          (q.sobre ? '<p class="cn-pie">Sobre: ' + E(q.sobre) + '</p>' : '<p class="cn-pie">Pregunta general</p>') +
+          '<blockquote>' + E(q.texto) + '</blockquote>' +
+          (q.respuesta && !q.editando ? '<div class="resp"><b style="color:var(--cn-ink)">Tu respuesta' + (q.publica ? ' (publicada sin nombre)' : '') + '</b><br>' + E(q.respuesta) + '</div>' : '') +
+          (q.oculta ? '<div class="cn-acc"><button type="button" class="cn-b s" data-qacc="mostrar">Volver a mostrar</button></div>' :
+            (pend || q.editando ? formResp(q) : '<div class="cn-acc"><button type="button" class="cn-b s" data-qacc="editar">' + I.lapiz + 'Cambiar respuesta</button><button type="button" class="cn-b s peligro" data-qacc="ocultar">Ocultar</button></div>')) +
+          '</article>';
+      }).join('') + '</div>';
+    }
+    function formResp(q) {
+      return '<form class="cn-form" data-resp novalidate><label>Tu respuesta<textarea maxlength="2000" rows="3" required placeholder="Responde con claridad. El estudiante la verá en su portal.">' + E(q.respuesta || '') + '</textarea></label>' +
+        '<label class="chk"><input type="checkbox" data-pub' + (q.publica ? ' checked' : '') + '>Publicar pregunta y respuesta para todo el colegio, sin el nombre del estudiante</label>' +
+        '<label data-tp' + (q.publica ? '' : ' hidden') + '><span>Pregunta tal como se publicará <small>(puedes quitar cualquier detalle personal)</small></span><textarea maxlength="600" rows="2">' + E(q.texto_publico || q.texto) + '</textarea></label>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button type="submit" class="cn-b p s">Responder</button>' +
+        (q.editando ? '<button type="button" class="cn-b s" data-qacc="cancelar">Cancelar</button>' : '<button type="button" class="cn-b s peligro" data-qacc="ocultar">Ocultar (spam o no procede)</button>') +
+        '<span class="cn-msg" role="status" aria-live="polite"></span></div></form>';
+    }
+
+    el.addEventListener('change', function (ev) {
+      if (ev.target.matches('[data-pub]')) { var tp = ev.target.closest('form').querySelector('[data-tp]'); tp.hidden = !ev.target.checked; }
+    });
+    el.addEventListener('submit', async function (ev) {
+      var f = ev.target; if (!f.matches('[data-resp]')) return; ev.preventDefault();
+      var art = f.closest('[data-q]'), id = art.dataset.q, tas = f.querySelectorAll('textarea'), msg = f.querySelector('.cn-msg'), pub = f.querySelector('[data-pub]').checked;
+      var r0 = tas[0].value.trim(); if (r0.length < 2) { msg.className = 'cn-msg err'; msg.textContent = 'Escribe la respuesta.'; tas[0].focus(); return; }
+      var b = f.querySelector('[type=submit]'); bloquear(b, true, 'Enviando…');
+      var r = await sb.rpc('canal_responder', { p_id: id, p_respuesta: r0, p_publica: pub, p_texto_publico: pub ? tas[1].value.trim() : null });
+      bloquear(b, false);
+      if (r.error) { msg.className = 'cn-msg err'; msg.textContent = errTxt(r.error); return; }
+      toast(pub ? 'Respondida y publicada sin nombre para todo el colegio.' : 'Respondida. El estudiante la verá en su portal.');
+      await cargar();
+    });
+
+    el.addEventListener('click', async function (ev) {
+      var t = ev.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; pintar(); var nt = el.querySelector('[data-tab=' + tab + ']'); if (nt) nt.focus(); return; }
+      var fq = ev.target.closest('[data-fq]'); if (fq) { filtroQ = fq.dataset.fq; pintar(); return; }
+      var qa = ev.target.closest('[data-qacc]');
+      if (qa) {
+        var id = qa.closest('[data-q]').dataset.q, q = PQ.filter(function (x) { return x.id === id; })[0], a = qa.dataset.qacc;
+        if (a === 'editar') { q.editando = true; pintar(); var ta = el.querySelector('[data-q="' + id + '"] textarea'); if (ta) ta.focus(); return; }
+        if (a === 'cancelar') { q.editando = false; pintar(); return; }
+        bloquear(qa, true);
+        var r = await sb.rpc('canal_ocultar_pregunta', { p_id: id, p_ocultar: a === 'ocultar' });
+        bloquear(qa, false);
+        if (r.error) { toast(errTxt(r.error), 'error'); return; }
+        toast(a === 'ocultar' ? 'Pregunta oculta. La encuentras en «Ocultas».' : 'Pregunta visible de nuevo.'); await cargar(); return;
+      }
+      var b = ev.target.closest('[data-acc]'); if (!b || !el.contains(b)) return;
+      var acc = b.dataset.acc, card = b.closest('.cn-card'), pid = card && card.dataset.id, p = pid && D ? D.publicaciones.filter(function (x) { return x.id === pid; })[0] : null;
+      if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
+      if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
+      if (acc === 'nueva') { edit = vacioEd(); edit._foco = true; tab = 'pub'; pintar(); return; }
+      if (acc === 'editar' && p) { edit = Object.assign(vacioEd(), p); edit._foco = true; pintar(); return; }
+      if (acc === 'cancelar-ed') { edit = null; pintar(); return; }
+      if (acc === 'retirar') {
+        var w = b.closest('[data-conf]');
+        w.innerHTML = '<span class="cn-confirma">¿Retirarla? Dejarán de verla.<button type="button" class="cn-b s peligro" data-acc="retirar-si">Sí, retirar</button><button type="button" class="cn-b s" data-acc="retirar-no">No</button></span>';
+        w.querySelector('[data-acc=retirar-no]').focus(); return;
+      }
+      if (acc === 'retirar-no') { b.closest('[data-conf]').innerHTML = '<button type="button" class="cn-b s peligro" data-acc="retirar">Retirar</button>'; return; }
+      if (acc === 'retirar-si' || acc === 'fijar' || acc === 'desfijar' || acc === 'recuperar') {
+        bloquear(b, true);
+        var r = await sb.rpc('canal_accion', { p_id: pid, p_accion: acc === 'retirar-si' ? 'retirar' : acc });
+        bloquear(b, false);
+        if (r.error) { toast(errTxt(r.error), 'error'); return; }
+        toast({ 'retirar-si': 'Retirada. Está en «Retiradas» por si quieres recuperarla.', fijar: 'Fijada arriba.', desfijar: 'Ya no está fijada.', recuperar: 'Publicada de nuevo.' }[acc]);
+        await cargar(); return;
+      }
+    });
+
+    el.innerHTML = '<div class="cn-vacio"><p>Cargando el canal…</p></div>';
+    cargar();
+    el._cnDece = {
+      recargar: cargar,
+      cambiar: function (n) { col = n.col; o.cursos = n.cursos || []; D = null; PQ = []; edit = null; tab = 'pub'; filtroQ = 'pend'; el.innerHTML = '<div class="cn-vacio"><p>Cargando el canal…</p></div>'; cargar(); }
+    };
+    return el._cnDece;
+  }
+
+  window.AurzaneCanal = { estudiante: estudiante, dece: dece, _tarjeta: tarjeta, _foto: foto };
+})();

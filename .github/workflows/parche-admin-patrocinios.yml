@@ -1,7 +1,7 @@
 name: Admin (Patrocinios, Ingresos, Inicio y diseño)
 on:
   push:
-    paths: ['ai/parches/admin_patrocinios.py', 'ai/parches/admin_mejoras.py', 'ai/parches/admin_diseno.py', 'ai/parches/admin_ingresos.py', 'ai/parches/admin_rendimiento.py', 'ai/parches/admin_informe_ovp.py', 'ai/parches/admin_precarga.py', 'ai/parches/admin_orden.py', 'ai/parches/colegio_personalizar.py', 'ai/parches/ovp_mejoras.py', 'ai/parches/ovp_pais_escudo.py', 'ai/parches/colegio_activar.py', 'ai/parches/idiomas_mas.py', 'ai/parches/menu_mundos_guias.py', 'ai/parches/admin_opiniones.py']
+    paths: ['ai/parches/admin_patrocinios.py', 'ai/parches/admin_mejoras.py', 'ai/parches/admin_diseno.py', 'ai/parches/admin_ingresos.py', 'ai/parches/admin_rendimiento.py', 'ai/parches/admin_informe_ovp.py', 'ai/parches/admin_precarga.py', 'ai/parches/admin_orden.py', 'ai/parches/colegio_personalizar.py', 'ai/parches/ovp_mejoras.py', 'ai/parches/ovp_pais_escudo.py', 'ai/parches/colegio_activar.py', 'ai/parches/idiomas_mas.py', 'ai/parches/menu_mundos_guias.py', 'ai/parches/admin_opiniones.py', 'ai/parches/colegio_canal.py', 'ovp-panel/canal/**']
   schedule:
     - cron: '29 6 * * *'
   workflow_dispatch:
@@ -32,6 +32,9 @@ jobs:
           $SSH 'python3 - www' < ai/parches/colegio_personalizar.py   # el colegio personaliza color, escudo y firma desde su panel
           $SSH 'python3 - www' < ai/parches/ovp_mejoras.py   # la pantalla baja sola al botón de seguir, paquetes de colegios
           $SSH 'python3 - www' < ai/parches/colegio_activar.py   # el acceso del colegio se activa con el enlace personal del correo
+          $SSH 'cat > www/ovp.aurzane.com/public_html/canal.css' < ovp-panel/canal/canal.css   # canal del colegio: aspecto
+          $SSH 'cat > www/ovp.aurzane.com/public_html/canal.js' < ovp-panel/canal/canal.js     # canal del colegio: lógica
+          $SSH 'python3 - www' < ai/parches/colegio_canal.py   # canal del colegio: el DECE publica y responde, el estudiante lo ve en «Mi colegio»
           $SSH 'python3 - www' < ai/parches/ovp_pais_escudo.py   # «Dónde estudiar» por país, texto de banda legible y escudo sin fondo
           $SSH 'python3 - www' < ai/parches/idiomas_mas.py   # selector de idioma con los idiomas de los 186 países (traducción automática)
           $SSH 'python3 - www' < ai/parches/menu_mundos_guias.py   # guías en el menú y nombres de los mundos traducibles
