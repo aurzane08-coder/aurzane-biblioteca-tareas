@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-50a8d33dd0",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que tu cerebro se limpia solo de noche?",
+  "dato": "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día.",
+  "resumen": "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día. Investigaciones de Maiken Nedergaard y su equipo demostraron que las células gliales se contraen durante el sueño profundo. Esto crea espacios que permiten al líquido cefalorraquídeo limpiar sustancias de desecho, como las placas amiloides asociadas al Alzheimer.",
+  "fuente": "Xie et al., 2013 (Science)",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "sueño",
+   "aurzane"
+  ],
+  "fuente_id": "tema-341-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-07",
+  "auto": true,
+  "verificacion": "El estudio de Xie et al. (2013) demuestra con precisión cómo el sistema glinfático incrementa el flujo de líquido cefalorraquídeo durante el sueño para eliminar residuos metabólicos como la beta-amilo"
+ },
+ {
+  "id": "cur-9e80393f9c",
+  "tipo": "curiosidad",
+  "titulo": "¿Influye el hígado en tu estado de ánimo?",
+  "dato": "Una planta medicinal tradicional para la depresión actúa conectando el eje entre el intestino, el hígado y el cerebro.",
+  "resumen": "Una planta medicinal tradicional para la depresión actúa conectando el eje entre el intestino, el hígado y el cerebro. Una revisión científica analiza fórmulas con la raíz de Bupleurum y cómo sus compuestos podrían influir en la neuroinflamación y en vías metabólicas hepáticas y microbianas. Estos hallazgos abren perspectivas traslacionales basadas en modelos experimentales.",
+  "fuente": "Biomedicines",
+  "hashtags": [
+   "psicología",
+   "ciencia",
+   "saludmental",
+   "divulgación"
+  ],
+  "fuente_id": "pmc-PMC13800213",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13800213/",
+  "fecha": "2026-12-07",
+  "auto": true,
+  "verificacion": "El texto describe con precisión y sin exageraciones una hipótesis científica basada en una revisión sobre fitoterapia y el eje intestino-hígado-cerebro."
+ },
+ {
+  "id": "cur-ae966977c1",
+  "tipo": "curiosidad",
+  "titulo": "¿La depresión del embarazo afecta a las alergias de los hijos?",
+  "dato": "La depresión perinatal materna se asocia con un mayor riesgo de enfermedades alérgicas infantiles, como el asma.",
+  "resumen": "La depresión perinatal materna se asocia con un mayor riesgo de enfermedades alérgicas infantiles, como el asma. Una reciente investigación ha analizado cómo el bienestar emocional durante el embarazo se relaciona con la salud física de los hijos. Los resultados muestran una conexión clara con el desarrollo de alergias infantiles.",
+  "fuente": "Frontiers in Pediatrics",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "salud",
+   "ciencia"
+  ],
+  "fuente_id": "pmc-PMC13817217",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13817217/",
+  "fecha": "2026-12-07",
+  "auto": true,
+  "verificacion": "El dato refleja fielmente la correlación encontrada en estudios epidemiológicos publicados en revistas como Frontiers in Pediatrics, sin incurrir en alarmismo."
+ },
+ {
   "id": "cur-c34aaafbf6",
   "tipo": "curiosidad",
   "titulo": "¿Por qué decimos lo mismo que la mayoría aunque esté mal?",

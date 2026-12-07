@@ -28,7 +28,8 @@
   "fw-b9da63e07a",
   "fw-e9277c9ea0",
   "fw-31fbc00be1",
-  "fw-e10926dbcb"
+  "fw-e10926dbcb",
+  "fw-2007c1826c"
  ],
  "dias": {
   "2026-11-08": {
@@ -864,6 +865,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1402644.mp3",
     "credito": "«Sunset - Mariano Novoa», Mariano Novoa (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-07": {
+   "fecha": "2026-12-07",
+   "frase": {
+    "texto": "No basta saber, se debe también aplicar. No es suficiente querer, se debe también hacer.",
+    "autor": "Goethe",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-2007c1826c",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Por qué duele tanto pensar en el 'y si...?'?",
+    "texto": "Tras un trauma, imaginar qué podría haber pasado alimenta el estrés postraumático. Un estudio longitudinal ha analizado cómo pensar de forma contrafactual, imaginando escenarios alternativos tras una agresión sexual, se relaciona con las reacciones de estrés a lo largo del tiempo. Ver cómo la mente repasa estos posibles caminos ayuda a entender mejor los procesos psicológicos tras un trauma.",
+    "fuente": "European Journal of Psychotraumatology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13508525/"
+   },
+   "ejercicio": {
+    "titulo": "Suspiro cíclico (physiological sigh) guiado",
+    "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/"
+   },
+   "test": {
+    "titulo": "Test de depresión PHQ-9 gratis y online",
+    "url": "https://mind.aurzane.com/test-de-depresion/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1241074.mp3",
+    "credito": "«Awake», The Dream Pop Project (Jamendo), CC BY"
    }
   }
  }
