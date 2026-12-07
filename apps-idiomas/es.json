@@ -41,7 +41,8 @@
   "guardarEnCuenta": "Guardar en mi cuenta",
   "guardarEnCuentaTexto": "Si entras con AURZANE ID, tu perfil, tus resultados y tus favoritos se guardan también en tu cuenta para no perderlos al cambiar de móvil.",
   "sesionIniciada": "Sesión iniciada con AURZANE ID",
-  "volver": "Volver"
+  "volver": "Volver",
+  "idiomaSinConexion": "No se pudo bajar el idioma. Revisa tu conexión e inténtalo de nuevo."
  },
  "paises": {
   "pe": "Perú",

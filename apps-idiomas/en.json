@@ -41,7 +41,8 @@
   "guardarEnCuenta": "Save to my account",
   "guardarEnCuentaTexto": "If you sign in with AURZANE ID, your profile, results and favourites are also saved to your account so you don't lose them when you change phones.",
   "sesionIniciada": "Signed in with AURZANE ID",
-  "volver": "Back"
+  "volver": "Back",
+  "idiomaSinConexion": "The language could not be downloaded. Check your connection and try again."
  },
  "paises": {
   "pe": "Peru",
