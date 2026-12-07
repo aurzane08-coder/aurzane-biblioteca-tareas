@@ -27,6 +27,8 @@ TEMAS = {
     'burnout':     {'acento': '#B04A3E', 'tinta': '#2B1512', 'claro': '#F7E7E3', 'pizarra': '#6A4F4A', 'portada': ['estres'], 'pausas': ['calma', 'meditacion'], 'frases': ['trabajo', 'tiempo', 'paciencia']},
     'autoestima':  {'acento': '#B7801C', 'tinta': '#2C2210', 'claro': '#FAF0DC', 'pizarra': '#6A5B3E', 'portada': ['autoestima'], 'pausas': ['autoestima', 'esperanza'], 'frases': ['confianza', 'caracter', 'valor']},
     'sueno':       {'acento': '#3D4AA0', 'tinta': '#111532', 'claro': '#E6E8F6', 'pizarra': '#4A5078', 'portada': ['sueno'], 'pausas': ['sueno', 'calma'], 'frases': ['naturaleza', 'tiempo', 'paciencia']},
+    'estudio':     {'acento': '#2F5D9A', 'tinta': '#13213A', 'claro': '#E5EDF8', 'pizarra': '#46566E', 'portada': ['learn/estudiar', 'learn/biblioteca', 'learn/libros'], 'pausas': ['learn/concentracion', 'learn/libros', 'calma'], 'frases': ['conocimiento', 'perseverancia', 'paciencia']},
+    'ansiedad-examenes': {'acento': '#2B7A8A', 'tinta': '#0F2A30', 'claro': '#E1F0F2', 'pizarra': '#3E5F66', 'portada': ['learn/estudiar', 'calma'], 'pausas': ['calma', 'meditacion', 'learn/concentracion'], 'frases': ['paciencia', 'valor', 'esperanza']},
     'tdah':        {'acento': '#C9632A', 'tinta': '#2A170A', 'claro': '#FBE9DC', 'pizarra': '#6A5444', 'portada': ['emociones'], 'pausas': ['calma', 'esperanza'], 'frases': ['perseverancia', 'conocimiento', 'paciencia']},
     'soledad':     {'acento': '#41779E', 'tinta': '#13243A', 'claro': '#E3EDF5', 'pizarra': '#4A6075', 'portada': ['soledad'], 'pausas': ['amistad', 'esperanza'], 'frases': ['soledad', 'amistad']},
     'personalidad': {'acento': '#8A4FB0', 'tinta': '#24143A', 'claro': '#F1E7F8', 'pizarra': '#5D4E70', 'portada': ['emociones'], 'pausas': ['amistad', 'calma'], 'frases': ['caracter', 'pensamiento']},
@@ -62,8 +64,11 @@ def _rosa(url):
 
 def _fotos(temas, semilla, usadas, sin_rosa=True, solo_paisaje=False):
     import hashlib
-    try: banco = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8')).get('mind', {})
-    except Exception: banco = {}
+    try: _todo = json.load(open(os.path.join(RAIZ, 'banco', 'banco.json'), encoding='utf-8'))
+    except Exception: _todo = {}
+    banco = dict(_todo.get('mind', {}))
+    for _w, _ts in _todo.items():   # temas de otros mundos como «learn/estudiar» (07/12/2026, cuadernos de estudio)
+        if isinstance(_ts, dict): banco.update({f'{_w}/{k}': v for k, v in _ts.items()})
     veto = re.compile(r'(text|words?|quote|sign|poster|blood|cigar|alcohol|beer|wine|weapon|scream|window frame|buddha|statue|religio|church|cross|temple|smil|laugh|selfie|praying|candle)', re.I)
     for tema in temas:
         lista = [x for x in banco.get(tema, []) if (x.get('r') or x.get('p')) and not veto.search(x.get('t', ''))]
@@ -126,7 +131,7 @@ def colores_foto(url):
 
 
 PORTADAS = ['#16365F', '#0E4F55', '#1D4A2C', '#0B3A4A', '#26306A', '#1F4E6E', '#38461C', '#14504A', '#2B3F5C', '#4A3A12']
-TEMA_NOMBRE = {'ansiedad': 'ansiedad', 'depresion': 'depresión', 'estres': 'estrés', 'autoestima': 'autoestima', 'burnout': 'burnout', 'sueno': 'sueño',
+TEMA_NOMBRE = {'estudio': 'estudio', 'ansiedad-examenes': 'ansiedad ante los exámenes', 'ansiedad': 'ansiedad', 'depresion': 'depresión', 'estres': 'estrés', 'autoestima': 'autoestima', 'burnout': 'burnout', 'sueno': 'sueño',
                'personalidad': 'personalidad', 'soledad': 'soledad', 'bienestar': 'bienestar', 'resiliencia': 'resiliencia', 'autocompasion': 'autocompasión',
                'autoeficacia': 'autoeficacia', 'habitos': 'hábitos saludables', 'tdah': 'TDAH'}
 USADAS = {}   # fotos ya usadas por tema en esta pasada: cada guía de un mismo tema lleva fotos distintas
@@ -295,7 +300,7 @@ def guia(g):
     # 1. portada
     po = g.get('portada') or {}
     h.append(f'<section class="completa portada">' + portada_html(po.get("foto", ""), _velo if not g.get("color_portada") else g["color_portada"]) + ''
-             f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">Colección de guías</span></div>'
+             f'<div class="arriba"><span class="marca">AURZANE</span><span class="coleccion">{t(g.get("coleccion") or "Colección de guías")}</span></div>'
              f'<div class="bloque"><span class="tipo">{t(g.get("tipo", "Guía práctica"))}</span><h1>{t(g["titulo"], False)}</h1>'
              + (f'<p class="sub">{t(g["subtitulo"], False)}</p>' if g.get('subtitulo') else '')
              + f'<div class="autor"><div><strong>{t(a["nombre"])}</strong>{t(a.get("rol", ""))}</div><div>{fecha_larga(fecha)}</div></div></div>'
@@ -309,7 +314,8 @@ def guia(g):
              '<h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. '
              'Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p>'
              + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] + [p.get("credito") for p in g.get("pausas") or []] if x})) or "AURZANE")}.</p>'
-             '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
+             + (f'<p>Edita: AURZANE ({t(g["coleccion"])}). Autor: {t(a["nombre"])}.</p>' if g.get('coleccion') else '')
+             + '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
     # 3. índice
     caps = g.get('capitulos') or [{'titulo': x['titulo'], 'html': ''.join(bloque(b) for b in x.get('bloques') or []), 'entrada': x.get('entrada'), 'pausa': x.get('pausa')} for x in secs]
     pausas = {p.get('tras'): p for p in g.get('pausas') or []}
