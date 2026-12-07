@@ -284,7 +284,64 @@
   "guardadoCuenta": "Profile saved to your account",
   "autoguardado": "Changes save automatically on this phone. With your account, they are also saved in AURZANE so you can recover them on another phone.",
   "errorGuardar": "Saved on your phone. It could not be uploaded to your account right now: it will retry automatically.",
-  "guardarVolver": "Save and go home"
+  "guardarVolver": "Save and go home",
+  "paisVives": "Country you live in",
+  "nacionalidad": "Nationality",
+  "elegirNacionalidad": "Choose your nationality",
+  "titulo2": "Highest qualification",
+  "titulo2Texto": "So we can show you what you can study next.",
+  "titulos": {
+   "ninguno": "None yet",
+   "bachiller": "High school diploma",
+   "tecnico": "Technical degree",
+   "grado": "Bachelor's degree",
+   "master": "Master's degree",
+   "doctorado": "Doctorate"
+  },
+  "estudios": "What you study now (optional)",
+  "estudiosEjemplo": "E.g. final year of high school or BSc in Psychology",
+  "idiomas": "Languages",
+  "idiomasTexto": "To know where you can study and which certificate you will need.",
+  "anadirIdioma": "Add language",
+  "nativo": "Native",
+  "mcer": {
+   "A1": "Beginner",
+   "A2": "Elementary",
+   "B1": "Intermediate",
+   "B2": "Upper intermediate",
+   "C1": "Advanced",
+   "C2": "Proficient",
+   "nativo": "Native"
+  },
+  "metas": "Your goals",
+  "metasTexto": "Personal and professional: choose as many as you like.",
+  "metasOp": {
+   "empleo": "Find a job soon",
+   "investigar": "Do research",
+   "emprender": "Start a business",
+   "extranjero": "Study abroad",
+   "vocacion": "Do what I love",
+   "ayudar": "Help others",
+   "ingresos": "Earn well",
+   "cambiar": "Change careers"
+  },
+  "paisesInteres": "Countries where you would like to study",
+  "paisesInteresTexto": "They tailor your recommendations, scholarships and My plan.",
+  "anadirPais": "Add country",
+  "presupuesto": "Yearly budget",
+  "presupuestoTexto": "Approximate, to recommend options within reach.",
+  "presupuestos": {
+   "beca": "I need a full scholarship or free studies",
+   "bajo": "Up to about 3,000 USD a year",
+   "medio": "3,000 to 15,000 USD a year",
+   "alto": "More than 15,000 USD a year"
+  },
+  "modalidad": "How you prefer to study",
+  "modalidades": {
+   "presencial": "On campus",
+   "online": "Online",
+   "hibrida": "Hybrid"
+  }
  },
  "bienvenida": {
   "titulo": "Create your profile",
@@ -572,5 +629,99 @@
   "consejoFavoritos": "Save universities in Explore and the steps for each country will appear here.",
   "anadirPais": "Add a country to my plan",
   "quitarPais": "Remove"
+ },
+ "paraTi": {
+  "titulo": "For you",
+  "subtitulo": "Based on your profile: countries, budget, languages and goals.",
+  "universidadesEn": {
+   "t": "Universities in {{pais}}",
+   "d": "Most prestigious first"
+  },
+  "posgradosEn": {
+   "t": "Master's and PhDs in {{pais}}",
+   "d": "To continue after your degree"
+  },
+  "becasNecesitas": {
+   "t": "Scholarships to study in {{pais}}",
+   "d": "Official portals and international scholarships"
+  },
+  "becasEn": {
+   "t": "Scholarships in {{pais}}",
+   "d": "National, for foreigners and international"
+  },
+  "idioma": {
+   "en": {
+    "t": "Prepare your English",
+    "d": "Levels and official exams you will need"
+   },
+   "fr": {
+    "t": "Prepare your French",
+    "d": "Levels and official exams you will need"
+   },
+   "de": {
+    "t": "Prepare your German",
+    "d": "Levels and official exams you will need"
+   },
+   "it": {
+    "t": "Prepare your Italian",
+    "d": "Levels and official exams you will need"
+   },
+   "pt": {
+    "t": "Prepare your Portuguese",
+    "d": "Levels and official exams you will need"
+   },
+   "zh": {
+    "t": "Prepare your Chinese",
+    "d": "Levels and official exams you will need"
+   },
+   "ja": {
+    "t": "Prepare your Japanese",
+    "d": "Levels and official exams you will need"
+   },
+   "ko": {
+    "t": "Prepare your Korean",
+    "d": "Levels and official exams you will need"
+   },
+   "nl": {
+    "t": "Prepare your Dutch",
+    "d": "Levels and official exams you will need"
+   },
+   "sv": {
+    "t": "Prepare your Swedish",
+    "d": "Levels and official exams you will need"
+   },
+   "ru": {
+    "t": "Prepare your Russian",
+    "d": "Levels and official exams you will need"
+   },
+   "tr": {
+    "t": "Prepare your Turkish",
+    "d": "Levels and official exams you will need"
+   },
+   "pl": {
+    "t": "Prepare your Polish",
+    "d": "Levels and official exams you will need"
+   }
+  },
+  "plan": {
+   "t": "Your plan for {{pais}}",
+   "d": "Steps, documents and approximate dates"
+  },
+  "salarios": {
+   "t": "How much you can earn",
+   "d": "Salaries by type of job in each country"
+  },
+  "investigar": {
+   "t": "Path to research",
+   "d": "Postgraduate studies and career growth"
+  },
+  "emergentes": {
+   "t": "Growing professions",
+   "d": "The jobs with the most future"
+  },
+  "completar": {
+   "t": "Fine-tune your recommendations",
+   "d": "Add countries, languages and budget to your profile"
+  }
  }
 }

@@ -284,7 +284,64 @@
   "guardadoCuenta": "Perfil guardado en tu cuenta",
   "autoguardado": "Los cambios se guardan solos en este móvil. Con tu cuenta, también en AURZANE para recuperarlos en otro móvil.",
   "errorGuardar": "Guardado en el móvil. No se pudo subir a tu cuenta ahora: se reintentará solo.",
-  "guardarVolver": "Guardar y volver al inicio"
+  "guardarVolver": "Guardar y volver al inicio",
+  "paisVives": "País donde vives",
+  "nacionalidad": "Nacionalidad",
+  "elegirNacionalidad": "Elige tu nacionalidad",
+  "titulo2": "Último título que tienes",
+  "titulo2Texto": "Así te mostramos lo que puedes estudiar después.",
+  "titulos": {
+   "ninguno": "Aún ninguno",
+   "bachiller": "Bachillerato",
+   "tecnico": "Técnico o tecnólogo",
+   "grado": "Grado o licenciatura",
+   "master": "Máster",
+   "doctorado": "Doctorado"
+  },
+  "estudios": "Qué estudias ahora (opcional)",
+  "estudiosEjemplo": "Ej.: 2.º de bachillerato o Grado en Psicología",
+  "idiomas": "Idiomas",
+  "idiomasTexto": "Para saber en qué países y carreras puedes estudiar, y qué certificado te pedirán.",
+  "anadirIdioma": "Añadir idioma",
+  "nativo": "Lengua materna",
+  "mcer": {
+   "A1": "Principiante",
+   "A2": "Básico",
+   "B1": "Intermedio",
+   "B2": "Intermedio alto",
+   "C1": "Avanzado",
+   "C2": "Dominio",
+   "nativo": "Lengua materna"
+  },
+  "metas": "Tus objetivos",
+  "metasTexto": "Personales y profesionales: elige todos los que quieras.",
+  "metasOp": {
+   "empleo": "Encontrar trabajo pronto",
+   "investigar": "Investigar",
+   "emprender": "Emprender",
+   "extranjero": "Estudiar en otro país",
+   "vocacion": "Hacer lo que me apasiona",
+   "ayudar": "Ayudar a los demás",
+   "ingresos": "Ganar bien",
+   "cambiar": "Cambiar de carrera"
+  },
+  "paisesInteres": "Países donde te gustaría estudiar",
+  "paisesInteresTexto": "Personalizan tus recomendaciones, becas y Mi plan.",
+  "anadirPais": "Añadir país",
+  "presupuesto": "Presupuesto al año",
+  "presupuestoTexto": "Orientativo, para recomendarte opciones a tu alcance.",
+  "presupuestos": {
+   "beca": "Necesito beca completa o estudios gratuitos",
+   "bajo": "Hasta unos 3.000 USD al año",
+   "medio": "Entre 3.000 y 15.000 USD al año",
+   "alto": "Más de 15.000 USD al año"
+  },
+  "modalidad": "Cómo prefieres estudiar",
+  "modalidades": {
+   "presencial": "Presencial",
+   "online": "En línea",
+   "hibrida": "Híbrida"
+  }
  },
  "bienvenida": {
   "titulo": "Crea tu perfil",
@@ -572,5 +629,99 @@
   "consejoFavoritos": "Guarda universidades en Explorar y aquí aparecerán los pasos de cada país.",
   "anadirPais": "Añadir un país a mi plan",
   "quitarPais": "Quitar"
+ },
+ "paraTi": {
+  "titulo": "Para ti",
+  "subtitulo": "Según tu perfil: países, presupuesto, idiomas y objetivos.",
+  "universidadesEn": {
+   "t": "Universidades en {{pais}}",
+   "d": "Las más prestigiosas primero"
+  },
+  "posgradosEn": {
+   "t": "Másteres y doctorados en {{pais}}",
+   "d": "Para seguir después de tu título"
+  },
+  "becasNecesitas": {
+   "t": "Becas para estudiar en {{pais}}",
+   "d": "Portales oficiales y becas internacionales"
+  },
+  "becasEn": {
+   "t": "Becas en {{pais}}",
+   "d": "Del país, para extranjeros e internacionales"
+  },
+  "idioma": {
+   "en": {
+    "t": "Prepara tu inglés",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "fr": {
+    "t": "Prepara tu francés",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "de": {
+    "t": "Prepara tu alemán",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "it": {
+    "t": "Prepara tu italiano",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "pt": {
+    "t": "Prepara tu portugués",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "zh": {
+    "t": "Prepara tu chino",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "ja": {
+    "t": "Prepara tu japonés",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "ko": {
+    "t": "Prepara tu coreano",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "nl": {
+    "t": "Prepara tu neerlandés",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "sv": {
+    "t": "Prepara tu sueco",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "ru": {
+    "t": "Prepara tu ruso",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "tr": {
+    "t": "Prepara tu turco",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   },
+   "pl": {
+    "t": "Prepara tu polaco",
+    "d": "Niveles y exámenes oficiales que te pedirán"
+   }
+  },
+  "plan": {
+   "t": "Tu plan para {{pais}}",
+   "d": "Pasos, documentos y fechas orientativas"
+  },
+  "salarios": {
+   "t": "Cuánto se gana",
+   "d": "Sueldos por tipo de trabajo en cada país"
+  },
+  "investigar": {
+   "t": "Camino a la investigación",
+   "d": "Posgrados y crecimiento profesional"
+  },
+  "emergentes": {
+   "t": "Profesiones que crecen",
+   "d": "Los trabajos con más futuro"
+  },
+  "completar": {
+   "t": "Afina tus recomendaciones",
+   "d": "Añade países, idiomas y presupuesto a tu perfil"
+  }
  }
 }
