@@ -10,7 +10,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SAL = os.path.join(AQUI, 'data', 'enlaces_uni.json')
 APP = 'https://nexus.aurzane.com/universidades/datos/app'
 PRIORIDAD = 'es pe ec mx co ar cl bo py uy ve cr pa do gt hn sv ni br us gb de fr it pt ca au nl ie jp kr'.split()
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; AURZANE-enlaces/1.0; +https://aurzane.com)', 'Accept-Language': 'es,en;q=0.8,pt;q=0.6'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'es,en;q=0.8,pt;q=0.6'}
 CLAVES = {
     'a': r'admisi[oó]n|admisiones|admissions?|ingreso|ingresar|apply|aplica|postula|inscripci[oó]n|vestibular|acceso-a-la-universidad|future-students|como-ingresar',
     'p': r'precios?|tasas|matr[ií]cula|aranceles?|tuition|fees|costos?|pensi[oó]n(es)?|mensualidad|valores|cuotas',
