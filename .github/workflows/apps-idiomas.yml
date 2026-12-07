@@ -16,7 +16,7 @@ concurrency: apps-idiomas
 jobs:
   traducir:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 300
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       SG_KEY: ${{ secrets.SG_KEY }}
@@ -26,15 +26,16 @@ jobs:
       SG_PORT: ${{ secrets.SG_PORT }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u apps-idiomas/traducir.py ${{ github.event.inputs.idiomas }}
+      - run: timeout 15000 python3 -u apps-idiomas/traducir.py ${{ github.event.inputs.idiomas }}
       - name: Guardar traducciones
+        if: always()
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
           git add apps-idiomas/salida
           git commit -m "apps: traducciones de la interfaz" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
       - name: Publicar en nexus.aurzane.com/app-idiomas/
-        if: env.SG_KEY != ''
+        if: always() && env.SG_KEY != ''
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
