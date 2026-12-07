@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-01-en",
+  "tipo": "libro",
+  "titulo": "Art. 1, Vol. 1. – Cognosystemic Theory of Human Psychosocial Relational Construction (TCCR): Foundations and Core Conceptual Framework for Contemporary Social W",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-01-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-01-en/JOC_Vol01_2026_Art01_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-02-en",
+  "tipo": "libro",
+  "titulo": "Art. 2, Vol. 1. – Empirical Foundations and Scientific Plausibility of TCCR: An Integrative Review of Phenomenological–Constructivist, Cognitive–Narrative, and ",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-02-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-02-en/JOC_Vol01_2026_Art02_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-01-es",
+  "tipo": "libro",
+  "titulo": "Art. 1, Vol. 1. – Teoría Cognosistémica de la Construcción Relacional Psicosocial Humana (TCCR): Fundamentos y núcleo conceptual para el Trabajo Social contempo",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-01-es",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 43 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-01-es/JOC_Vol01_2026_Art01_ES.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
   "id": "ia-letting-go_202612",
   "tipo": "libro",
   "titulo": "Letting Go: Facing Death and the Out-of-Ego Experience",
@@ -3253,39 +3286,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-obra-freud/introduccion-obra-freud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-pedagogia-sentidos-epistemologia-afectividad-transformacion-",
-  "tipo": "libro",
-  "titulo": "PEDAGOGÍA CON SENTIDOS. EPISTEMOLOGÍA, AFECTIVIDAD Y TRANSFORMACIÓN DEL APRENDIZAJE",
-  "url": "https://archive.org/details/aurzane-bib-pedagogia-sentidos-epistemologia-afectividad-transformacion-",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-obra-freud/introduccion-obra-freud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-violencia-realidad-digital-presencia-difusion-redes",
-  "tipo": "libro",
-  "titulo": "La violencia en la realidad digital. Presencia y difusión en las redes sociales y dispositivos móviles",
-  "url": "https://archive.org/details/aurzane-bib-violencia-realidad-digital-presencia-difusion-redes",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-obra-freud/introduccion-obra-freud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-educacion-discapacidades-educacion-especial",
-  "tipo": "libro",
-  "titulo": "Educación y discapacidades. Educación especial",
-  "url": "https://archive.org/details/aurzane-bib-educacion-discapacidades-educacion-especial",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 23 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-educacion-discapacidades-educacion-especial/educacion-discapacidades-"
   ]
  }
 ]
