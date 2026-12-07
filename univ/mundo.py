@@ -18,6 +18,8 @@ MIN_OBRAS = 20        # producción científica mínima para entrar (filtra regi
 MIN_OBRAS_LATAM = 3   # en América Latina y el Caribe muchas universidades publican poco: se baja el listón
 SIN_TOCAR = {'es', 'us'}   # España (RUCT) y EE. UU. (College Scorecard) tienen catálogo oficial completo
 ORIENTE_MEDIO = {'ae', 'sa', 'qa', 'kw', 'bh', 'om', 'ye', 'jo', 'lb', 'sy', 'iq', 'il', 'ps', 'eg', 'cy'}
+NOMBRE = {'ci': 'Costa de Marfil', 'mm': 'Myanmar', 'ps': 'Palestina', 'mo': 'Macao', 'cd': 'República Democrática del Congo', 'cg': 'República del Congo',
+          'kp': 'Corea del Norte', 'va': 'Ciudad del Vaticano', 'mk': 'Macedonia del Norte', 'cz': 'Chequia', 'tl': 'Timor Oriental'}
 NORTEAMERICA = {'us', 'ca', 'gl', 'bm', 'pm'}
 
 
@@ -41,12 +43,19 @@ def paises_gen():
     return {iso: (n, c) for n, iso, c in re.findall(r"'([^']+)': \('([a-z]{2})', '([^']+)'\)", t)}
 
 
-def continente(iso, cont_oa):
-    if iso in ORIENTE_MEDIO or cont_oa == 'Africa': return 'África y Oriente Medio'
-    if cont_oa == 'Europe': return 'Europa'
-    if cont_oa == 'Oceania': return 'Oceanía'
-    if cont_oa == 'South America' or (cont_oa == 'North America' and iso not in NORTEAMERICA): return 'América Latina y el Caribe'
-    if cont_oa == 'North America': return 'América del Norte'
+AFRICA = set('dz ao bj bw bf bi cv cm cf td km cg cd ci dj eg gq er sz et ga gm gh gn gw ke ls lr ly mg mw ml mr mu ma mz na ne ng rw st sn sc sl so za ss sd tz tg tn ug zm zw re yt eh sh'.split())
+EUROPA = set('al ad am at az by be ba bg hr cy cz dk ee fi fr ge de gr hu is ie it xk lv li lt lu mt md mc me nl mk no pl pt ro ru sm rs sk si es se ch tr ua gb va fo gi gg im je ax'.split())
+OCEANIA = set('au nz fj pg sb vu nc pf ws to ki tv nr fm mh pw gu mp as ck nu'.split())
+LATAM = set('ar bo br cl co ec gy py pe sr uy ve gf fk mx bz cr sv gt hn ni pa cu do ht jm tt bs bb ag dm gd kn lc vc pr aw cw sx bq vg vi ky tc ai ms mf bl gp mq'.split())
+
+
+def continente(iso):
+    """Mismos grupos que el catálogo: Turquía e Irán van en Asia, como ya estaban."""
+    if iso in ORIENTE_MEDIO or iso in AFRICA: return 'África y Oriente Medio'
+    if iso in LATAM: return 'América Latina y el Caribe'
+    if iso in NORTEAMERICA: return 'América del Norte'
+    if iso in OCEANIA: return 'Oceanía'
+    if iso in EUROPA and iso != 'tr': return 'Europa'
     return 'Asia'
 
 
@@ -70,10 +79,9 @@ if __name__ == '__main__':
         if len(iso) != 2 or iso in SIN_TOCAR or (pedir and iso not in pedir) or no_openalex(iso): continue
         if iso in conocidos: pais, cont = conocidos[iso]
         else:
-            pais = ES.get(iso.upper())
+            pais = NOMBRE.get(iso) or re.sub(r'\s*\(.*?\)', '', ES.get(iso.upper()) or '').replace('RAE de ', '')
             if not pais: continue
-            info = get(f'https://api.openalex.org/countries/{iso.upper()}')
-            cont = continente(iso, ((info.get('continent') or {}).get('display_name') or ''))
+            cont = continente(iso)
         minimo = MIN_OBRAS_LATAM if cont == 'América Latina y el Caribe' else MIN_OBRAS
         inst, cursor = [], '*'
         while cursor and len(inst) < TOPE:
