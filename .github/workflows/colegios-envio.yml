@@ -1,0 +1,63 @@
+name: Colegios - catálogo y envío por Brevo
+# Todo corre en el servidor (IP autorizada en Brevo). Los correos de los colegios NUNCA pasan por el repositorio
+# (es público): el catálogo se sube al servidor, a una carpeta privada fuera de la web, y en el registro solo hay cifras.
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'catalogo | prueba | estado | activar | pausar | lote'
+        required: true
+        default: estado
+      n:
+        description: 'cuántos correos en un lote manual'
+        default: '30'
+  schedule:
+    - cron: '7 13-22 * * 1-5'   # lunes a viernes, horario escolar de Latinoamérica (UTC-6 a UTC-3)
+concurrency: { group: colegios-envio, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  colegios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      BREVO: ${{ secrets.BREVO_API_KEY }}
+      ACCION: ${{ github.event.inputs.accion || 'lote' }}
+      N: ${{ github.event.inputs.n || '30' }}
+      PRIV: www/aurzane.com/privado-colegios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conexión con el servidor y archivos al día
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH_EU=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST" >> $GITHUB_ENV
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          $S "mkdir -p $PRIV && chmod 700 $PRIV"
+          cat colegios/servidor/enviar.php | $S "cat > $PRIV/enviar.php && chmod 600 $PRIV/enviar.php"
+          cat colegios/servidor/baja.php | $S "cat > www/aurzane.com/public_html/colegios/baja.php"
+      - name: Catálogo (fuentes oficiales)
+        if: env.ACCION == 'catalogo'
+        run: |
+          pip install -q openpyxl xlrd
+          python3 -u colegios/catalogo.py /tmp/cat.json 2>&1 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g'
+          test -s /tmp/cat.json
+          cat /tmp/cat.json | $SSH_EU "cat > $PRIV/catalogo.json.tmp && mv $PRIV/catalogo.json.tmp $PRIV/catalogo.json && chmod 600 $PRIV/catalogo.json"
+          rm -f /tmp/cat.json
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add colegios/resumen.json && git commit -m "colegios: cifras del catálogo (sin correos)" || true
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Acción en el servidor
+        if: env.ACCION != 'catalogo'
+        run: |
+          case "$ACCION" in
+            activar) $SSH_EU "touch $PRIV/activo && echo envío activado" ;;
+            pausar)  $SSH_EU "rm -f $PRIV/activo && echo envío en pausa" ;;
+            prueba)  printf '%s\n' "$BREVO" | $SSH_EU "cd $PRIV && php enviar.php prueba aurzane08@gmail.com" ;;
+            lote)    printf '%s\n' "$BREVO" | $SSH_EU "cd $PRIV && php enviar.php lote $N" 2>&1 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g' ;;
+          esac
+          $SSH_EU "cd $PRIV && php enviar.php estado"
