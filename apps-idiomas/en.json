@@ -1010,5 +1010,151 @@
     "p3": "Book your date early: results can take weeks."
    }
   }
+ },
+ "cuadernos": {
+  "titulo": "Author's guides",
+  "texto": "Practical workbooks written by a clinical psychologist, free in the app.",
+  "etiqueta": "Practical workbook · Free",
+  "admision": {
+   "t": "How to prepare for the admission exam",
+   "d": "A weekly plan with a method: diagnosis, study blocks, spaced review and mock exams."
+  },
+  "leer": "Read the workbook"
+ },
+ "compartir": {
+  "boton": "Share",
+  "uni": "Check out this university: {{uni}} ({{ciudad}}). I found it on AURZANE, with its degrees and reviews.",
+  "carrera": "Check out this degree: {{carrera}} in {{pais}}. Where to study it, on AURZANE.",
+  "beca": "Check out this scholarship: {{beca}}. I found it on AURZANE.",
+  "programa": "Check out this programme: {{programa}}. I found it on AURZANE.",
+  "cuaderno": "Sharing this free workbook with you: “{{titulo}}”, by AURZANE."
+ },
+ "opiniones": {
+  "titulo": "Reviews",
+  "subtitulo": "From students, graduates and families. Always anonymous and moderated.",
+  "cuantas_one": "{{count}} review",
+  "cuantas_other": "{{count}} reviews",
+  "recomiendan": "{{pct}}% rate it 4 or 5 stars",
+  "aspectos": {
+   "ensenanza": "Teaching",
+   "ambiente": "Atmosphere",
+   "instalaciones": "Facilities",
+   "salidas": "Job prospects"
+  },
+  "relacion": {
+   "estudiante": "Current student",
+   "egresado": "Graduate",
+   "futuro": "Future student",
+   "familia": "Family"
+  },
+  "tuya": "Your review",
+  "leerMas": "Read more",
+  "leerMenos": "Read less",
+  "editada": "edited",
+  "editar": "Edit",
+  "util": "Helpful",
+  "utilAccesible": "Mark as helpful. {{n}} people marked it",
+  "denunciar": "Report this review",
+  "estrellasDe": "{{n}} stars for {{que}}",
+  "escribir": "Write a review",
+  "editarMia": "Edit my review",
+  "entrarParaOpinar": "Sign in to write a review",
+  "escribirTitulo": "Your review",
+  "editarTitulo": "Edit your review",
+  "escribirTexto": "Share your experience with {{uni}} to help other students. It is published without your name.",
+  "tuRelacion": "What is your relationship with the university?",
+  "faltaRelacion": "Choose your relationship with the university.",
+  "anio": "Year (optional)",
+  "anioMal": "Enter a valid year, for example 2025.",
+  "notaGeneral": "Overall rating",
+  "faltaNota": "Choose a rating from 1 to 5 stars.",
+  "aspectosTitulo": "Also rate (optional)",
+  "tuOpinion": "Your review",
+  "tuOpinionEjemplo": "What did you like? What would you improve? Would you recommend it to a friend?",
+  "faltanLetras": "Write at least {{n}} more characters",
+  "contador": "{{n}} / {{max}}",
+  "aceptoNormas": "I accept the community guidelines and I am responsible for what I post.",
+  "verNormas": "See the guidelines",
+  "faltaNormas": "You need to accept the guidelines to post.",
+  "anonima": "Your name and email are never shown. We review reviews so they stay respectful and useful.",
+  "publicar": "Post review",
+  "guardarCambios": "Save changes",
+  "borrar": "Delete my review",
+  "borrarSeguro": "Are you sure you want to delete your review? This cannot be undone.",
+  "borrarSi": "Yes, delete",
+  "miRevision": "Your review is being reviewed. You will see it published as soon as we check it.",
+  "miRetirada": "Your review was not published because it does not follow the community guidelines.",
+  "sinOpiniones": "No reviews yet. Be the first to share your experience.",
+  "errorCarga": "We could not load the reviews. Check your connection.",
+  "orden": {
+   "utiles": "Most helpful",
+   "recientes": "Most recent"
+  },
+  "verTodas_one": "See the review",
+  "verTodas_other": "See all {{count}} reviews",
+  "pieNormas": "Community guidelines",
+  "denunciarTitulo": "Report review",
+  "denunciarTexto": "Why shouldn't it be published? We review every report. With several reports, the review is hidden while we check it.",
+  "motivos": {
+   "ofensiva": "It is offensive or disrespectful",
+   "datos_personales": "It shows someone's personal data",
+   "falsa": "It is false or misleading",
+   "spam": "It is advertising or spam",
+   "otra": "Another reason"
+  },
+  "detalle": "Details (optional)",
+  "enviarDenuncia": "Send report",
+  "avisos": {
+   "publicada": "Thank you! Your review is now published.",
+   "revision": "Thank you! Your review will be published once we check it.",
+   "borrada": "Your review was deleted.",
+   "denunciada": "Thanks for letting us know. We will review it."
+  },
+  "errores": {
+   "sinSesion": "Sign in to continue.",
+   "lenguaje": "Your review contains offensive words. Change them to publish it: criticism is welcome when it is respectful.",
+   "datosPersonales": "Remove emails, phone numbers, links, social media handles or contact details: personal data is not published here.",
+   "limite": "You have posted several reviews today. You can write more tomorrow.",
+   "repetida": "You already wrote a review of this university. You can edit it.",
+   "corta": "Check the rating and that the text has between 40 and 800 characters.",
+   "retirada": "This review was removed and can no longer be edited.",
+   "propia": "You cannot do this with your own review.",
+   "red": "No connection. Try again when you are online.",
+   "desconocido": "It could not be completed. Please try again in a moment.",
+   "noDisponible": "This review is no longer available.",
+   "yaDenunciada": "You already reported this review. We are checking it."
+  },
+  "anioAyuda": "When you started, graduated or visited.",
+  "revisaCampos": "Check the fields marked in red."
+ },
+ "normas": {
+  "titulo": "Community guidelines",
+  "intro": "Reviews help other students decide. To keep them useful and safe for everyone, including minors, we follow these guidelines.",
+  "respeto": {
+   "t": "Always respectful",
+   "d": "You can criticise a university, its classes or its services, but without insults, mockery, threats or discrimination of any kind."
+  },
+  "privacidad": {
+   "t": "No personal data",
+   "d": "Do not post other people's full names, phone numbers, emails, addresses, links or social media handles. Not yours either."
+  },
+  "verdad": {
+   "t": "Share your real experience",
+   "d": "Only write about what you lived or know first-hand. Do not post accusations of crimes against specific people."
+  },
+  "sinPublicidad": {
+   "t": "No advertising or spam",
+   "d": "Promoting academies, services, groups or products, or repeating the same text, is not allowed."
+  },
+  "responsabilidad": {
+   "t": "You are responsible for what you post",
+   "d": "By posting you accept that the content is yours and follows these guidelines. You can edit or delete it at any time."
+  },
+  "moderacion": {
+   "t": "How we moderate",
+   "d": "Every review goes through an automatic filter and an artificial intelligence check. Anything doubtful or reported is hidden until a person reviews it. Repeated breaches can lead to the account being suspended."
+  },
+  "ayuda": "If you see something that worries you, use the report button on each review or write to us.",
+  "contacto": "Write to support"
  }
 }

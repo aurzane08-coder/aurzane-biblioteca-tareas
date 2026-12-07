@@ -1010,5 +1010,151 @@
     "p3": "Reserva la fecha con tiempo: los resultados pueden tardar semanas."
    }
   }
+ },
+ "cuadernos": {
+  "titulo": "Guías del autor",
+  "texto": "Cuadernos prácticos escritos por un psicólogo clínico, gratis en la app.",
+  "etiqueta": "Cuaderno práctico · Gratis",
+  "admision": {
+   "t": "Cómo preparar el examen de admisión",
+   "d": "Un plan semanal con método: diagnóstico, bloques de estudio, repaso espaciado y simulacros."
+  },
+  "leer": "Leer el cuaderno"
+ },
+ "compartir": {
+  "boton": "Compartir",
+  "uni": "Mira esta universidad: {{uni}} ({{ciudad}}). La encontré en AURZANE, con sus carreras y opiniones.",
+  "carrera": "Mira esta carrera: {{carrera}} en {{pais}}. Dónde estudiarla, en AURZANE.",
+  "beca": "Mira esta beca: {{beca}}. La encontré en AURZANE.",
+  "programa": "Mira este programa: {{programa}}. Lo encontré en AURZANE.",
+  "cuaderno": "Te comparto este cuaderno gratuito: «{{titulo}}», de AURZANE."
+ },
+ "opiniones": {
+  "titulo": "Opiniones",
+  "subtitulo": "De estudiantes, egresados y familias. Siempre anónimas y moderadas.",
+  "cuantas_one": "{{count}} opinión",
+  "cuantas_other": "{{count}} opiniones",
+  "recomiendan": "El {{pct}} % la valora con 4 o 5 estrellas",
+  "aspectos": {
+   "ensenanza": "Enseñanza",
+   "ambiente": "Ambiente",
+   "instalaciones": "Instalaciones",
+   "salidas": "Salidas laborales"
+  },
+  "relacion": {
+   "estudiante": "Estudiante actual",
+   "egresado": "Egresado/a",
+   "futuro": "Futuro estudiante",
+   "familia": "Familia"
+  },
+  "tuya": "Tu opinión",
+  "leerMas": "Leer más",
+  "leerMenos": "Leer menos",
+  "editada": "editada",
+  "editar": "Editar",
+  "util": "Útil",
+  "utilAccesible": "Marcar como útil. {{n}} personas la marcaron",
+  "denunciar": "Denunciar esta opinión",
+  "estrellasDe": "{{n}} estrellas en {{que}}",
+  "escribir": "Escribir una opinión",
+  "editarMia": "Editar mi opinión",
+  "entrarParaOpinar": "Entra con tu cuenta para opinar",
+  "escribirTitulo": "Tu opinión",
+  "editarTitulo": "Editar tu opinión",
+  "escribirTexto": "Cuenta tu experiencia con {{uni}} para ayudar a otros estudiantes. Se publica sin tu nombre.",
+  "tuRelacion": "¿Qué relación tienes con la universidad?",
+  "faltaRelacion": "Elige tu relación con la universidad.",
+  "anio": "Año (opcional)",
+  "anioMal": "Escribe un año válido, por ejemplo 2025.",
+  "notaGeneral": "Nota general",
+  "faltaNota": "Elige una nota de 1 a 5 estrellas.",
+  "aspectosTitulo": "Valora también (opcional)",
+  "tuOpinion": "Tu opinión",
+  "tuOpinionEjemplo": "¿Qué te gustó? ¿Qué mejorarías? ¿Se la recomendarías a un amigo?",
+  "faltanLetras": "Escribe al menos {{n}} caracteres más",
+  "contador": "{{n}} / {{max}}",
+  "aceptoNormas": "Acepto las normas de la comunidad y soy responsable de lo que publico.",
+  "verNormas": "Ver las normas",
+  "faltaNormas": "Para publicar tienes que aceptar las normas.",
+  "anonima": "No se muestra tu nombre ni tu correo. Revisamos las opiniones para que sean respetuosas y útiles.",
+  "publicar": "Publicar opinión",
+  "guardarCambios": "Guardar cambios",
+  "borrar": "Eliminar mi opinión",
+  "borrarSeguro": "¿Seguro que quieres eliminar tu opinión? No se puede deshacer.",
+  "borrarSi": "Sí, eliminar",
+  "miRevision": "Tu opinión está en revisión. La verás publicada en cuanto la revisemos.",
+  "miRetirada": "Tu opinión no se publicó porque no cumple las normas de la comunidad.",
+  "sinOpiniones": "Todavía no hay opiniones. Sé la primera persona en contar su experiencia.",
+  "errorCarga": "No pudimos cargar las opiniones. Revisa tu conexión.",
+  "orden": {
+   "utiles": "Más útiles",
+   "recientes": "Más recientes"
+  },
+  "verTodas_one": "Ver la opinión",
+  "verTodas_other": "Ver las {{count}} opiniones",
+  "pieNormas": "Normas de la comunidad",
+  "denunciarTitulo": "Denunciar opinión",
+  "denunciarTexto": "¿Por qué no debería estar publicada? Revisaremos cada denuncia. Con varias denuncias, la opinión se oculta mientras la revisamos.",
+  "motivos": {
+   "ofensiva": "Es ofensiva o falta al respeto",
+   "datos_personales": "Muestra datos personales de alguien",
+   "falsa": "Es falsa o engañosa",
+   "spam": "Es publicidad o spam",
+   "otra": "Otro motivo"
+  },
+  "detalle": "Detalle (opcional)",
+  "enviarDenuncia": "Enviar denuncia",
+  "avisos": {
+   "publicada": "¡Gracias! Tu opinión ya está publicada.",
+   "revision": "¡Gracias! Tu opinión se publicará cuando la revisemos.",
+   "borrada": "Tu opinión se eliminó.",
+   "denunciada": "Gracias por avisar. La revisaremos."
+  },
+  "errores": {
+   "sinSesion": "Entra con tu cuenta para continuar.",
+   "lenguaje": "Tu opinión tiene palabras ofensivas. Cámbialas para poder publicarla: se puede criticar con respeto.",
+   "datosPersonales": "Quita correos, teléfonos, enlaces, usuarios de redes o formas de contacto: aquí no se publican datos personales.",
+   "limite": "Has publicado varias opiniones hoy. Podrás escribir más mañana.",
+   "repetida": "Ya escribiste una opinión sobre esta universidad. Puedes editarla.",
+   "corta": "Revisa la nota y que el texto tenga entre 40 y 800 caracteres.",
+   "retirada": "Esta opinión fue retirada y ya no se puede editar.",
+   "propia": "No puedes hacer esto con tu propia opinión.",
+   "red": "Sin conexión. Inténtalo de nuevo cuando tengas internet.",
+   "desconocido": "No se pudo completar. Inténtalo de nuevo en un momento.",
+   "noDisponible": "Esta opinión ya no está disponible.",
+   "yaDenunciada": "Ya denunciaste esta opinión. La estamos revisando."
+  },
+  "anioAyuda": "De ingreso, de graduación o de tu visita.",
+  "revisaCampos": "Revisa los campos marcados en rojo."
+ },
+ "normas": {
+  "titulo": "Normas de la comunidad",
+  "intro": "Las opiniones ayudan a otros estudiantes a decidir. Para que sean útiles y seguras para todos, incluidos los menores de edad, seguimos estas normas.",
+  "respeto": {
+   "t": "Respeto siempre",
+   "d": "Puedes criticar una universidad, sus clases o sus servicios, pero sin insultos, burlas, amenazas ni discriminación por ningún motivo."
+  },
+  "privacidad": {
+   "t": "Nada de datos personales",
+   "d": "No publiques nombres completos de otras personas, teléfonos, correos, direcciones, enlaces ni usuarios de redes. Tampoco los tuyos."
+  },
+  "verdad": {
+   "t": "Cuenta tu experiencia real",
+   "d": "Escribe solo sobre lo que viviste o conoces de primera mano. No publiques acusaciones de delitos contra personas concretas."
+  },
+  "sinPublicidad": {
+   "t": "Sin publicidad ni spam",
+   "d": "No se permite promocionar academias, servicios, grupos ni productos, ni repetir el mismo texto."
+  },
+  "responsabilidad": {
+   "t": "Eres responsable de lo que publicas",
+   "d": "Al publicar aceptas que el contenido es tuyo y cumple estas normas. Puedes editarlo o eliminarlo cuando quieras."
+  },
+  "moderacion": {
+   "t": "Cómo moderamos",
+   "d": "Cada opinión pasa por un filtro automático y una revisión con inteligencia artificial. Lo dudoso o denunciado se oculta hasta que una persona lo revisa. Si se incumplen las normas de forma repetida, se puede suspender la cuenta."
+  },
+  "ayuda": "Si ves algo que te preocupa, usa el botón de denunciar en cada opinión o escríbenos.",
+  "contacto": "Escribir a soporte"
  }
 }
