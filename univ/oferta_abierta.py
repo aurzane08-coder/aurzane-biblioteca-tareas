@@ -61,14 +61,22 @@ def dominio(url):
     return '.'.join(p[-n:]) if h else ''
 
 
+_OA_FALLOS = [0]
+
+
 def openalex_web(nombre, iso):
-    """Web oficial de una universidad (OpenAlex) para casarla con la ficha que ya existe."""
+    """Web oficial de una universidad (OpenAlex) para casarla con la ficha que ya existe. Un intento corto por nombre;
+    si OpenAlex falla 5 veces seguidas se deja de preguntar (el catálogo casa también por nombre)."""
+    if _OA_FALLOS[0] >= 5: return '', ''
     try:
-        r = json.loads(bajar('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
-            {'search': nombre, 'filter': f'country_code:{iso.upper()}', 'per_page': 1, 'select': 'display_name,homepage_url,geo'}), 3))
+        url = 'https://api.openalex.org/institutions?' + urllib.parse.urlencode(
+            {'search': nombre, 'filter': f'country_code:{iso.upper()}', 'per_page': 1, 'select': 'display_name,homepage_url,geo', 'mailto': 'hola@aurzane.com'})
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read())
+        _OA_FALLOS[0] = 0
         x = (r.get('results') or [None])[0]
         return (x.get('homepage_url') or '', (x.get('geo') or {}).get('city') or '') if x else ('', '')
-    except Exception:
+    except Exception as ex:
+        _OA_FALLOS[0] += 1; print('  OpenAlex no responde:', ex, flush=True)
         return '', ''
 
 
@@ -307,7 +315,7 @@ def noruega():
 
 
 if __name__ == '__main__':
-    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au', 'nl', 'no'}
+    pedir = set(sys.argv[1:]) or {'au', 'nl', 'no'}   # gb e it bloquean las descargas automáticas (07/12/2026): se piden a mano con «gb it»
     for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia), ('nl', paises_bajos), ('no', noruega)):
         if iso not in pedir: continue
         try: f()
