@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06",
+ "generado": "2026-12-07",
  "productos": [
   {
    "id": "test-personalidad",
@@ -55823,6 +55823,87 @@
    "alta": "2026-12-06"
   },
   {
+   "id": "cur-50a8d33dd0",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que tu cerebro se limpia solo de noche?",
+   "ganchos": [
+    "¿Sabías que tu cerebro se limpia solo de noche?",
+    "¿Sabías que tu cerebro se limpia solo de noche? 🧠",
+    "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas"
+   ],
+   "texto": "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día. Investigaciones de Maiken Nedergaard y su equipo demostraron que las células gliales se contraen durante el sueño profundo. Esto crea espacios que permiten al líquido cefalorraquídeo limpiar sustancias de desecho, como las placas amiloides asociadas al Alzheimer.\n\nFuente: Xie et al., 2013 (Science)",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "sueño",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día.",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "cur-9e80393f9c",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13800213/",
+   "titulo": "¿Influye el hígado en tu estado de ánimo?",
+   "ganchos": [
+    "¿Influye el hígado en tu estado de ánimo?",
+    "¿Influye el hígado en tu estado de ánimo? 🧠",
+    "Una planta medicinal tradicional para la depresión actúa conectando el eje entre el intest"
+   ],
+   "texto": "Una planta medicinal tradicional para la depresión actúa conectando el eje entre el intestino, el hígado y el cerebro. Una revisión científica analiza fórmulas con la raíz de Bupleurum y cómo sus compuestos podrían influir en la neuroinflamación y en vías metabólicas hepáticas y microbianas. Estos hallazgos abren perspectivas traslacionales basadas en modelos experimentales.\n\nFuente: Biomedicines",
+   "hashtags": [
+    "psicología",
+    "ciencia",
+    "saludmental",
+    "divulgación",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una planta medicinal tradicional para la depresión actúa conectando el eje entre el intestino, el hígado y el cerebro.",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "cur-ae966977c1",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13817217/",
+   "titulo": "¿La depresión del embarazo afecta a las alergias de los hijos?",
+   "ganchos": [
+    "¿La depresión del embarazo afecta a las alergias de los hijos?",
+    "¿La depresión del embarazo afecta a las alergias de los hijos? 🧠",
+    "La depresión perinatal materna se asocia con un mayor riesgo de enfermedades alérgicas inf"
+   ],
+   "texto": "La depresión perinatal materna se asocia con un mayor riesgo de enfermedades alérgicas infantiles, como el asma. Una reciente investigación ha analizado cómo el bienestar emocional durante el embarazo se relaciona con la salud física de los hijos. Los resultados muestran una conexión clara con el desarrollo de alergias infantiles.\n\nFuente: Frontiers in Pediatrics",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "salud",
+    "ciencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La depresión perinatal materna se asocia con un mayor riesgo de enfermedades alérgicas infantiles, como el asma.",
+   "alta": "2026-12-07"
+  },
+  {
    "id": "cur-c34aaafbf6",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -58008,48 +58089,6 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
-  },
-  {
-   "id": "auto-aurzane-com-novedades",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/novedades/",
-   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-   "ganchos": [
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
-   ],
-   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-04"
-  },
-  {
-   "id": "auto-aurzane-com-mapa",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/mapa/",
-   "titulo": "Mapa de AURZANE: todas las páginas",
-   "ganchos": [
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas"
-   ],
-   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-04"
   }
  ]
 }

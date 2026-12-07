@@ -1,14 +1,14 @@
 # Informe de marketing
 
-Actualizado: 2026-12-06. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-07. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 161 | 93 |
+| telegram | 162 | 93 |
 | bluesky | 105 | 565 |
-| mastodon | 105 | 479 |
-| instagram | 136 | 0 |
-| facebook | 135 | 183 |
+| mastodon | 105 | 488 |
+| instagram | 137 | 0 |
+| facebook | 136 | 184 |
 | threads | 0 | 0 |
 | pinterest | 70 | 2 |
 
@@ -33,11 +33,11 @@ Actualizado: 2026-12-06. Clics de personas (sin bots ni vistas previas) que entr
 | test-satisfaccion | 16 |
 | test-autoestima | 15 |
 | calc-reforma | 15 |
+| frase-81d54602 | 15 |
 | frase-30698848 | 15 |
 | frase-5b980a2a | 14 |
 | frase-bc453666 | 14 |
+| promo-mind | 14 |
 | curso-metod | 13 |
 | calc-pau | 13 |
 | frase-89686e7c | 13 |
-| frase-5f349021 | 13 |
-| promo-ovp | 13 |
