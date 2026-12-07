@@ -88,7 +88,7 @@ if __name__ == '__main__':
             for pag in range(1, TOPE // 200 + 1):   # páginas normales (el «cursor» de OpenAlex pide clave desde 2026)
                 r = get('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
                     {'filter': f'country_code:{iso.upper()},type:education,works_count:>{minimo - 1}', 'sort': 'works_count:desc', 'per_page': 200,
-                     'page': pag, 'mailto': 'hola@aurzane.com', 'select': 'id,display_name,homepage_url,geo,international,works_count'}))
+                     'page': pag, 'mailto': 'hola@aurzane.com', 'select': 'id,display_name,display_name_alternatives,homepage_url,geo,international,works_count'}))
                 for x in r['results']:
                     web = (x.get('homepage_url') or '').strip()
                     if not web: continue
@@ -97,7 +97,7 @@ if __name__ == '__main__':
                                  'ciudad': (x.get('geo') or {}).get('city') or '', 'region': (x.get('geo') or {}).get('region') or '',
                                  'web': web, 'extra': {}, 'carreras': [],
                                  # nombres en otros idiomas: casan esta ficha con los registros oficiales de carreras (DUO, DBH...)
-                                 'alias': sorted({v for v in ((x.get('international') or {}).get('display_name') or {}).values() if v and v != nombre_es(x)} | {x['display_name']} - {nombre_es(x)})[:12]})
+                                 'alias': sorted(({v for v in ((x.get('international') or {}).get('display_name') or {}).values() if v} | set(x.get('display_name_alternatives') or []) | {x['display_name']}) - {nombre_es(x)})[:12]})
                 if len(r['results']) < 200: break
                 time.sleep(0.2)
         except Exception as ex:

@@ -240,6 +240,23 @@ def paises_bajos():
     kc, kn, ksoort, kopl, kniv, kgraad, kplaats, kvorm = (col(f0, 'INSTELLINGSCODE'), col(f0, 'INSTELLINGSNAAM'), col(f0, 'OPLEIDINGSEENHEID_SOORT'),
         col(f0, 'OPLEIDINGSEENHEID_NAAM'), col(f0, 'NIVEAU'), col(f0, 'GRAAD'), col(f0, 'PLAATSNAAM'), col(f0, 'VORM'))
     vorm = {'voltijd': 'Tiempo completo', 'deeltijd': 'Tiempo parcial', 'duaal': 'Dual (estudio y trabajo)'}
+    import collections
+    kst = col(f0, 'STATUS'); print('Estados:', collections.Counter(f.get(kst, '') for f in fs).most_common(8) if kst else '-')
+    hoy = datetime.date.today().isoformat()
+
+    def fecha(v):
+        v = (v or '').strip()[:10]
+        m = re.match(r'(\d{2})-(\d{2})-(\d{4})', v)
+        return f'{m.group(3)}-{m.group(2)}-{m.group(1)}' if m else v
+
+    def vigente(f):
+        if kst and re.search(r'(opgeheven|be[eë]indigd|inactief|ingetrokken|vervallen|historisch)', f.get(kst) or '', re.I): return False
+        for k in ('INSTROOM_EINDDATUM', 'EINDDATUM_RECORD', 'ACCREDITATIE_INTREKKINGSDATUM', 'VESTIGINGSLICENTIE_EINDDATUM'):
+            kk = col(f0, k)
+            if kk and fecha(f.get(kk)) and fecha(f.get(kk)) < hoy: return False
+        return True
+    fs = [f for f in fs if vigente(f)]
+    print('Programas vigentes:', len(fs))
     por = {}
     for f in fs:
         if ksoort and 'variant' in (f.get(ksoort) or '').lower(): continue
