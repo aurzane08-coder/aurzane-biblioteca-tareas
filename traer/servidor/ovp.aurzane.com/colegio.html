@@ -77,6 +77,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 .eq-lista{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}.eq-lista li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 [hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.adm-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.adm-form label{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--ink-2)}.adm-form .ancho{grid-column:1/-1}.adm-form .chk{flex-direction:row;align-items:center}.adm-form input:not([type=checkbox]),.adm-form select{background:var(--navy-3);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;padding:9px 12px;font:inherit}.adm-form input[type=color]{padding:2px;height:42px}.adm-form .chk input{width:20px;height:20px;accent-color:var(--gold)}
 </style>
+<link rel="stylesheet" href="canal.css?v=8de14551">
 </head>
 <body>
 <main class="cw" id="contenido">
@@ -113,6 +114,12 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       </div>
     </section>
 
+<!-- canal: caja -->
+    <section class="caja" aria-labelledby="tCanal" id="cajaCanal">
+      <h2 id="tCanal" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">Canal del colegio <span id="canalPend" class="cn cn-num" hidden title="Preguntas sin responder"></span></h2>
+      <div id="canalCol"></div>
+    </section>
+<!-- /canal: caja -->
     <section class="caja" aria-labelledby="tEst">
       <h2 id="tEst">Tus estudiantes</h2>
       <p>El avance se actualiza solo. El informe aparece cuando el estudiante decide compartirlo contigo.</p>
@@ -184,6 +191,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
     <div class="report aurzane-report" id="reportContent"></div>
   </section>
 </main>
+<div id="canalToast" class="cn-toast" role="status" aria-live="polite"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
@@ -192,6 +200,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <script src="informe-opciones.js?v=20261206c"></script>
 <script src="informe-v2.js?v=20261206c"></script>
 <script src="informe-export.js?v=20261206c"></script>
+<script src="canal.js?v=62bed877"></script>
 <script>
   var cha_responses = {}, af5_responses = {}, cht_responses = {}, apt_b_rows = [], apt_a_rows = [], holland_rows = [];
   (function () {
@@ -257,6 +266,18 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       var cursos = {}; EST.forEach(function (e) { if (e.curso) cursos[e.curso] = 1; });
       $('fc').innerHTML = '<option value="">Todos los cursos</option>' + Object.keys(cursos).sort().map(function (c) { return '<option>' + E(c) + '</option>'; }).join('');
       pintar(); colegios(); intereses(id);
+      canal(Object.keys(cursos).sort());   /* canal-dece */
+    }
+
+    /* canal-dece: publicaciones y preguntas de estudiantes (canal.js) */
+    var canalT;
+    function canalAviso(m, tipo) { var t = $('canalToast'); if (!t) return; t.textContent = m; t.className = 'cn-toast ver' + (tipo === 'error' ? ' err' : ''); clearTimeout(canalT); canalT = setTimeout(function () { t.className = 'cn-toast'; }, 3600); }
+    function canal(cursos) {
+      if (!window.AurzaneCanal || !col) { $('cajaCanal').hidden = true; return; }
+      $('cajaCanal').hidden = false;
+      AurzaneCanal.dece({ sb: sb, el: $('canalCol'), col: col, cursos: cursos, toast: canalAviso,
+        alPendientes: function (n) { var b = $('canalPend'); b.hidden = !n; b.textContent = n ? n + (n === 1 ? ' pregunta' : ' preguntas') : ''; } });
+      if (location.hash === '#canal') setTimeout(function () { $('cajaCanal').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300);
     }
 
     // Alta de colegios y accesos: solo en el admin (aurzane.com/admin.html#colegios), nunca en este panel

@@ -678,6 +678,7 @@ img{max-width:100%;display:block;}
 .ov-acc-in ol,.ov-acc-in ul{margin:0;padding-left:20px;color:var(--ink-2);font-size:.88rem;line-height:1.55}.ov-acc-in li{margin-bottom:5px}
 .ov-acc-in a{color:var(--gold-light)}.ov-acc .ov-pie{padding:0 22px 18px;margin:0}
 </style>
+<link rel="stylesheet" href="canal.css?v=8de14551">
 </head>
 <body>
 
@@ -782,6 +783,11 @@ img{max-width:100%;display:block;}
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
         <span class="nav-label">Dónde estudiar</span>
       </div>
+      <div class="nav-item" data-page="colegio" role="link" tabindex="0" id="navColegio" style="display:none">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11l18-8v18L3 13z"/><path d="M7 12v5a2 2 0 004 0v-3"/></svg>
+        <span class="nav-label">Mi colegio</span>
+        <span class="nav-badge" id="navColegioBadge" style="display:none;"></span>
+      </div>
       <div class="nav-item" data-page="cuenta" role="link" tabindex="0">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
         <span class="nav-label">Mi cuenta</span>
@@ -815,6 +821,7 @@ img{max-width:100%;display:block;}
 
       <!-- RESUMEN -->
       <div class="page active" id="page-resumen">
+        <div id="ovCanalTira" style="display:none"></div>
         <section class="ov-hero" aria-labelledby="ovHola">
           <div class="ov-hero-txt">
             <p class="ov-hola" id="ovHola">Hola, <span id="clienteNombre"></span></p>
@@ -886,6 +893,9 @@ img{max-width:100%;display:block;}
         <p class="ov-pie" id="ovPie"></p>
       </div>
 <!-- /DÓNDE ESTUDIAR (ovp-donde-pais) -->
+
+      <!-- MI COLEGIO (canal) -->
+      <div class="page" id="page-colegio"><div id="ovCanal"></div></div>
 
       <!-- MI CUENTA -->
       <div class="page" id="page-cuenta">
@@ -981,6 +991,7 @@ img{max-width:100%;display:block;}
 <script src="informe-opciones.js?v=20261206c"></script>
 <script src="informe-v2.js?v=20261206c"></script>
 <script src="informe-export.js?v=20261206c"></script>
+<script src="canal.js?v=62bed877"></script>
 <script>
   const SUPABASE_URL = 'https://chtfpqwrrarfdjcivlad.supabase.co';
   const SUPABASE_KEY = 'sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw';
@@ -1143,11 +1154,12 @@ img{max-width:100%;display:block;}
 
   /* ===================== NAVEGACIÓN SIDEBAR / MÓVIL ===================== */
 
-  const BC_PAGE_LABELS = { resumen:'Inicio', tests:'Evaluaciones', informe:'Mi informe', estudiar:'Dónde estudiar', cuenta:'Mi cuenta' };
+  const BC_PAGE_LABELS = { resumen:'Inicio', tests:'Evaluaciones', informe:'Mi informe', estudiar:'Dónde estudiar', colegio:'Mi colegio', cuenta:'Mi cuenta' };
   function goToPage(key){
     const aElegir = key === 'plan';
     if(aElegir || !document.getElementById('page-'+key)) key = aElegir ? 'tests' : 'resumen';
     if(key === 'estudiar') pintarEstudiar();
+    if(window.__canal){ if(key === 'colegio') window.__canal.abrir(); else window.__canal.cerrar(); }   /* canal-portal */
     if(key === 'informe' && document.getElementById('descargarPdfBtn')) marcarInforme('visto');   // solo cuando de verdad abre «Mi informe» y ya hay informe
     document.querySelectorAll('.nav-item').forEach(i=>i.classList.toggle('active', i.dataset.page===key));
     document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active', p.id === 'page-'+key));
@@ -1465,6 +1477,7 @@ img{max-width:100%;display:block;}
       ['mi cuenta', () => renderCuenta(cliente, session)],
       ['colegio', () => pintarColegio()],
       ['notificaciones', () => renderNotifications(cliente)],
+      ['canal del colegio', () => iniciarCanal()],
       ['nav móvil', () => renderMobileNav()],
     ];
     for(const [nombrePaso, fn] of pasosRender){
@@ -1849,6 +1862,21 @@ img{max-width:100%;display:block;}
       pintarEstudiar();
     });
   })();
+
+  /* ---------- Canal del colegio (canal.js): avisos, charlas, ferias, becas y plazos de su DECE ---------- */
+  async function iniciarCanal(){
+    if(!window.AurzaneCanal) return;
+    if(!window.__canal){
+      window.__canal = AurzaneCanal.estudiante({ sb, el: document.getElementById('ovCanal'), nav: document.getElementById('navColegio'),
+        badge: document.getElementById('navColegioBadge'), tira: document.getElementById('ovCanalTira'), toast: showToast,
+        irA: () => goToPage('colegio'), alCambiar: () => { try{ renderMobileNav(); }catch(e){} } });
+    } else await window.__canal.refrescar();
+    await window.__canal.listo;
+    if(location.hash === '#colegio' && document.getElementById('navColegio').style.display !== 'none'){
+      try{ history.replaceState(null, '', location.pathname + location.search); }catch(e){}
+      goToPage('colegio');
+    }
+  }
 
   /* ---------- Compartir el informe con el colegio (lo decide el estudiante) ---------- */
   async function pintarColegio(){
