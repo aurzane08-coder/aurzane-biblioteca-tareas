@@ -1,0 +1,25 @@
+name: Cuadernos AURZANE gratuitos (publicar)
+# Los cuadernos que se regalan (07/12/2026, decisión de Adrián): «Ansiedad frente a los exámenes» para los colegios y
+# «Cómo preparar el examen de admisión» para la app. El de venta («Técnicas de estudio») NO está aquí: vive en el repositorio privado.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['cuadernos-publicos/**', '.github/workflows/cuadernos-publicar.yml']
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          rsync -az --checksum -e "$SSH" cuadernos-publicos/ "$SG_USER@$SG_HOST:www/nexus.aurzane.com/public_html/cuadernos/"
+          for f in cuadernos-publicos/*.pdf; do n=$(basename $f); code=$(curl -s -o /dev/null -w '%{http_code}' https://nexus.aurzane.com/cuadernos/$n); echo "$n $code"; done
