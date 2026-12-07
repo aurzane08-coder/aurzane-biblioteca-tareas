@@ -68,9 +68,23 @@ def ia():
     arbol = json.loads(bajar(f'https://api.github.com/repos/{REPO_IA}/git/trees/HEAD?recursive=1'))
     archivos = [x['path'] for x in arbol.get('tree', []) if x.get('type') == 'blob']
     print('IA OIT: archivos del repositorio:', archivos[:60])
-    datos = [p for p in archivos if re.search(r'\.(csv|xlsx|json|tsv)$', p, re.I)]
     rawdir = os.path.join(OUT, 'raw'); os.makedirs(rawdir, exist_ok=True)
     res = {}
+    # 1) árbol que usa la web interactiva de la OIT: cada ocupación de 4 dígitos con su categoría («risk») y sus tareas puntuadas
+    if 'output_data.json' in archivos:
+        try:
+            arbol_d = json.loads(bajar(f'https://raw.githubusercontent.com/{REPO_IA}/HEAD/output_data.json', 180))
+            def recorre(n):
+                m = re.match(r'^(\d{4}) - (.+)$', n.get('name') or '')
+                if m and n.get('risk'):
+                    pts = [float(x) for x in (re.findall(r'^\(\s*([\d.]+)\s*\)', c.get('name') or '') for c in n.get('children') or []) for x in x]
+                    res[m.group(1)] = {'gradiente': n['risk'], 't': m.group(2), 'tareas': len(pts)}
+                    if pts: res[m.group(1)]['media'] = round(sum(pts) / len(pts), 3)
+                for c in n.get('children') or []: recorre(c)
+            recorre(arbol_d)
+            print('IA OIT: ocupaciones con categoría', len(res))
+        except Exception as ex: print('  output_data.json', ex)
+    datos = [] if len(res) >= 300 else [p for p in archivos if re.search(r'\.(csv|xlsx|tsv)$', p, re.I)]
     for p in datos:
         url = f'https://raw.githubusercontent.com/{REPO_IA}/HEAD/' + urllib.parse.quote(p)
         try: b = bajar(url, 180)
@@ -121,7 +135,9 @@ def ia():
 def ilostat(ind):
     for url in (f'https://rplumber.ilo.org/files/website/bulk/indicator/{ind}.csv.gz',
                 f'https://www.ilo.org/ilostat-files/WEB_bulk_download/indicator/{ind}.csv.gz',
-                f'https://rplumber.ilo.org/data/indicator/?id={ind}&format=.csv.gz'):
+                f'https://rplumber.ilo.org/data/indicator/?id={ind}&format=.csv.gz',
+                f'https://rplumber.ilo.org/data/indicator/?id={ind}&format=.csv',
+                f'https://rplumber.ilo.org/data/indicator/?id={ind}&format=.csv.gz&sex=SEX_T'):
         try:
             b = bajar(url, 300)
             try: b = gzip.decompress(b)
@@ -142,8 +158,20 @@ def _grupo(c):
     m = re.match(r'^OCU_ISCO08_(\d)$', c or ''); return m.group(1) if m else None
 
 
+def _ids_ilostat(patron):
+    try:
+        toc = bajar('https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv', 120).decode('utf-8-sig', 'replace')
+        ids = [f.get('id') for f in csv.DictReader(io.StringIO(toc)) if re.search(patron, f.get('id') or '')]
+        print('ILOSTAT: indicadores que encajan', ids[:20]); return ids
+    except Exception as ex:
+        print('  índice ILOSTAT', ex); return []
+
+
 def salarios():
     filas, url = ilostat('EAR_4MTH_SEX_OCU_CUR_NB_A')
+    for ind in ([] if filas else _ids_ilostat(r'^EAR_4MTH_SEX_OCU_CUR_NB_A$|^EAR_.*OCU.*CUR.*_A$')):
+        filas, url = ilostat(ind)
+        if filas: break
     if not filas: print('::warning::Salarios: ILOSTAT no respondió'); return
     print('Columnas:', list(filas[0]))
     res = {}
