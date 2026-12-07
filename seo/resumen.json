@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "conectado": true,
  "periodo": [
-  "2026-11-06",
-  "2026-12-03"
+  "2026-11-07",
+  "2026-12-04"
  ],
- "clics": 62,
- "impresiones": 106830,
+ "clics": 58,
+ "impresiones": 105583,
  "consultas": [
   [
    "umich",
@@ -17,7 +17,7 @@
   [
    "ecpi university",
    0,
-   2413,
+   2384,
    7.2
   ],
   [
@@ -29,7 +29,7 @@
   [
    "desales university",
    0,
-   1936,
+   1935,
    3.2
   ],
   [
@@ -137,7 +137,7 @@
   [
    "viterbo university",
    0,
-   789,
+   787,
    8.2
   ],
   [
@@ -192,8 +192,8 @@
  "paginas": [
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
-   4,
-   221,
+   3,
+   235,
    9.4
   ],
   [
@@ -205,50 +205,44 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    3,
-   47,
-   7.7
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
-   0,
-   2506,
-   8.0
+   49,
+   7.6
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   504,
+   511,
    10.1
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
+   0,
+   2471,
+   7.8
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    2,
-   183,
+   182,
    7.5
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   84,
+   87,
    9.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    2,
-   65,
+   66,
    10.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/tormento.html",
    2,
-   43,
-   7.4
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
-   2,
-   26,
-   6.3
+   40,
+   7.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
@@ -265,7 +259,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/desales-university/",
    0,
-   1936,
+   1935,
    3.2
   ],
   [
@@ -307,7 +301,7 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   288,
+   290,
    9.2
   ],
   [
@@ -317,243 +311,279 @@
    8.4
   ],
   [
-   "https://nexus.aurzane.com/universidades/ecuador/ciudad/manta/",
-   1,
-   214,
-   6.4
-  ],
-  [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   202,
-   8.6
+   204,
+   8.9
   ],
   [
    "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
    1,
-   185,
-   26.5
+   181,
+   26.7
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   172,
-   7.6
+   180,
+   8.0
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
    1,
-   152,
-   30.2
+   147,
+   30.9
   ],
   [
    "https://nexus.aurzane.com/universidades/notas-de-corte/derecho/",
    1,
-   125,
-   23.9
+   124,
+   24.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   118,
+   116,
    10.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   92,
-   10.4
+   96,
+   10.3
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
+   "https://nexus.aurzane.com/universidades/estados-unidos/naropa-university/",
+   0,
+   1080,
+   8.0
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-paradoja-chimpance.html",
    1,
-   87,
-   8.1
+   78,
+   9.6
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
+   1,
+   69,
+   9.1
   ]
  ],
  "paises": [
   [
    "ESP",
-   148,
-   25759,
-   29.0
+   146,
+   25144,
+   28.7
   ],
   [
    "BRA",
-   2,
-   20509,
-   16.7
+   1,
+   20377,
+   16.4
   ],
   [
    "MEX",
-   109,
-   14358,
-   18.9
+   111,
+   14114,
+   18.6
   ],
   [
    "USA",
    28,
-   10274,
-   20.6
+   10134,
+   20.4
   ],
   [
    "ECU",
-   73,
-   8861,
-   13.2
+   71,
+   8600,
+   13.3
   ],
   [
    "COL",
-   44,
-   5988,
-   21.9
+   42,
+   5835,
+   21.7
   ],
   [
    "ARG",
-   38,
-   5949,
-   20.7
+   36,
+   5823,
+   20.2
   ],
   [
    "PER",
-   61,
-   5796,
+   59,
+   5757,
    11.4
   ],
   [
    "CHL",
-   26,
-   3627,
-   21.9
+   24,
+   3572,
+   21.7
   ],
   [
    "VEN",
-   20,
-   2176,
-   19.2
+   19,
+   2138,
+   18.9
   ],
   [
    "RUS",
    2,
-   1955,
-   17.1
+   1937,
+   16.4
   ],
   [
    "BGD",
    0,
-   1890,
-   10.8
+   1871,
+   10.5
   ],
   [
    "BOL",
    14,
-   1651,
-   12.3
+   1627,
+   12.1
   ],
   [
    "MAR",
    1,
-   1466,
-   7.1
+   1464,
+   7.0
   ],
   [
    "ITA",
    1,
-   1381,
-   23.4
+   1364,
+   23.1
   ],
   [
    "DEU",
    1,
-   1267,
-   23.3
+   1241,
+   22.5
   ],
   [
    "DOM",
    14,
-   1143,
+   1152,
    10.3
-  ],
-  [
-   "GBR",
-   3,
-   839,
-   19.3
   ],
   [
    "UKR",
    1,
    838,
-   15.6
+   15.4
   ],
   [
-   "PRY",
-   7,
-   815,
-   13.0
+   "GBR",
+   2,
+   817,
+   18.5
   ],
   [
    "BEL",
    0,
-   814,
-   7.1
+   812,
+   6.9
+  ],
+  [
+   "PRY",
+   7,
+   788,
+   13.1
   ],
   [
    "PAN",
    6,
-   682,
-   14.1
+   663,
+   13.9
   ],
   [
    "GTM",
-   10,
-   653,
+   9,
+   635,
    16.4
   ],
   [
    "URY",
    9,
-   638,
-   13.2
+   620,
+   12.9
   ],
   [
    "CRI",
    8,
-   566,
-   16.1
+   551,
+   16.3
   ],
   [
    "CAN",
-   3,
-   556,
-   19.1
+   2,
+   548,
+   18.5
   ],
   [
    "NLD",
    2,
-   541,
-   25.3
-  ],
-  [
-   "SLV",
-   4,
-   501,
-   17.8
+   530,
+   24.2
   ],
   [
    "BGR",
    0,
-   496,
+   495,
    6.8
+  ],
+  [
+   "SLV",
+   4,
+   490,
+   17.4
   ],
   [
    "TUN",
    1,
-   429,
+   428,
    7.5
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-07",
+   "Honduras",
+   "Cómo elegir carrera universitaria en Honduras con éxito"
+  ],
+  [
+   "2026-12-07",
+   "Honduras",
+   "Cómo superar el duelo y la pérdida: guía psicológica en Honduras"
+  ],
+  [
+   "2026-12-07",
+   "Bolivia",
+   "Cómo elegir carrera universitaria en Bolivia sin caer en la presión familiar"
+  ],
+  [
+   "2026-12-07",
+   "Bolivia",
+   "Universidades en Santa Cruz de la Sierra: guía para bachilleres de Bolivia"
+  ],
+  [
+   "2026-12-07",
+   "España",
+   "Técnica de relajación muscular progresiva de Jacobson en España"
+  ],
+  [
+   "2026-12-07",
+   "España",
+   "Psicología de la persuasión en España: Claves y técnicas efectivas"
+  ],
   [
    "2026-12-06",
    "El Salvador",
@@ -583,40 +613,18 @@
    "2026-12-06",
    "Chile",
    "Guía de universidades en Concepción y opciones para elegir carrera en Chile"
-  ],
-  [
-   "2026-12-05",
-   "Costa Rica",
-   "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia"
-  ],
-  [
-   "2026-12-05",
-   "Costa Rica",
-   "Cómo elegir carrera universitaria en Costa Rica: Guía y test vocacional"
-  ],
-  [
-   "2026-12-05",
-   "Perú",
-   "Reseña de Volar sobre el pantano: análisis y lecciones en Perú"
-  ],
-  [
-   "2026-12-05",
-   "Colombia",
-   "Neurociencia y psicología: cómo funciona el cerebro según la ciencia"
-  ],
-  [
-   "2026-12-05",
-   "Colombia",
-   "Universidades en Medellín: guía definitiva para elegir carrera en Colombia"
-  ],
-  [
-   "2026-12-04",
-   "Panamá",
-   "Cómo acceder a universidades en Panamá: requisitos y opciones"
   ]
  ],
- "fichas_ampliadas": 32,
+ "fichas_ampliadas": 35,
  "cambios_titulos": [
+  [
+   "2026-12-07",
+   "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
+   "El cerebro y el mito del yo, de Rodolfo Llinás",
+   "El cerebro y el mito del yo: resumen del libro | AURZANE",
+   null,
+   0.0104
+  ],
   [
    "2026-12-06",
    "https://aurzane.com/biblioteca/libro/manejo-emociones-adolescencia.html",
@@ -728,66 +736,58 @@
    "Union University: admisión, costes y carreras | AURZANE",
    null,
    0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/avila-university/",
-   "Avila University: admisión 88 %, costes y becas",
-   "Avila University: admisión, costes y carreras",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
   [
-   "2026-12-06",
-   "los dones de la imperfección",
-   "Cómo superar el perfeccionismo y ganar bienestar en El Salvador"
+   "2026-12-07",
+   "oral roberts university carreras",
+   "Cómo elegir carrera universitaria en Honduras con éxito"
   ],
   [
-   "2026-12-06",
-   "cuantas universidades hay en el salvador",
-   "Guía de universidades en El Salvador: opciones públicas y privadas"
-  ],
-  [
-   "2026-12-06",
-   "como superar la ansiedad y el estres diario",
-   "Cómo manejar la ansiedad y el estrés diario en Venezuela"
-  ],
-  [
-   "2026-12-06",
-   "orientacion vocacional para bachilleres en venezuela",
-   "Prueba de orientación vocacional en Venezuela: ¿Qué carrera estudiar?"
-  ],
-  [
-   "2026-12-06",
-   "carreras universitarias en chile",
-   "Cómo elegir carrera universitaria en Chile: guía vocacional y test práctico"
-  ],
-  [
-   "2026-12-06",
-   "cuantas universidades hay en concepcion",
-   "Guía de universidades en Concepción y opciones para elegir carrera en Chile"
-  ],
-  [
-   "2026-12-06",
-   "licenciaturas lisboa",
-   "Estudiar en Portugal: guía de licenciaturas en Lisboa"
-  ],
-  [
-   "2026-12-06",
-   "licenciaturas en puebla",
-   "Guía completa de licenciaturas en Puebla: oferta y orientación"
-  ],
-  [
-   "2026-12-06",
-   "los medios de comunicación y la familia",
-   "Influencia de los medios de comunicación en la dinámica familiar"
-  ],
-  [
-   "2026-12-05",
+   "2026-12-07",
    "el camino de las lagrimas",
-   "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia"
+   "Cómo superar el duelo y la pérdida: guía psicológica en Honduras"
+  ],
+  [
+   "2026-12-07",
+   "un grito desesperado carlos cuauhtémoc sánchez",
+   "Cómo elegir carrera universitaria en Bolivia sin caer en la presión familiar"
+  ],
+  [
+   "2026-12-07",
+   "cuantas universidades hay en santa cruz",
+   "Universidades en Santa Cruz de la Sierra: guía para bachilleres de Bolivia"
+  ],
+  [
+   "2026-12-07",
+   "relajación muscular progresiva",
+   "Técnica de relajación muscular progresiva de Jacobson en España"
+  ],
+  [
+   "2026-12-07",
+   "influencia la psicología de la persuasión",
+   "Psicología de la persuasión en España: Claves y técnicas efectivas"
+  ],
+  [
+   "2026-12-07",
+   "faculdades em sao paulo",
+   "Estudiar en São Paulo: Mejores Universidades y Carreras"
+  ],
+  [
+   "2026-12-07",
+   "faculdades em campinas",
+   "Universidades en Campinas: Oferta Académica y Guía"
+  ],
+  [
+   "2026-12-07",
+   "certificación leed ahorro agua (muy buscado en este sector)",
+   "Certificación LEED: Eficiencia Hídrica y Sostenibilidad"
+  ],
+  [
+   "2026-12-07",
+   "doble grado en ade y derecho nota de corte",
+   "Doble Grado en ADE y Derecho: Notas de Corte y Salidas"
   ]
  ]
 }

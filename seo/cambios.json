@@ -24,11 +24,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "clics": 0,
-   "impresiones": 2506,
+   "impresiones": 2471,
    "ctr": 0.0,
-   "posicion": 8.0
+   "posicion": 7.8
   }
  },
  {
@@ -52,11 +52,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "clics": 0,
-   "impresiones": 104,
+   "impresiones": 61,
    "ctr": 0.0,
-   "posicion": 11.2
+   "posicion": 12.1
   }
  },
  {
@@ -84,11 +84,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-06",
-   "clics": 1,
-   "impresiones": 214,
-   "ctr": 0.0047,
-   "posicion": 6.4
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 206,
+   "ctr": 0.0,
+   "posicion": 6.5
   }
  },
  {
@@ -112,11 +112,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "clics": 0,
-   "impresiones": 107,
+   "impresiones": 103,
    "ctr": 0.0,
-   "posicion": 9.2
+   "posicion": 9.0
   }
  },
  {
@@ -144,11 +144,11 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "clics": 0,
-   "impresiones": 72,
+   "impresiones": 59,
    "ctr": 0.0,
-   "posicion": 10.6
+   "posicion": 10.7
   }
  },
  {
@@ -174,7 +174,14 @@
    "michoacana morelia",
    "umsnh"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 3092,
+   "ctr": 0.0,
+   "posicion": 8.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -196,7 +203,14 @@
    "nihon university",
    "nihon"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 409,
+   "ctr": 0.0,
+   "posicion": 14.3
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -221,7 +235,14 @@
    "cuantas universidades hay en guayaquil",
    "universidades privadas en guayaquil"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 182,
+   "ctr": 0.0,
+   "posicion": 18.6
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -242,7 +263,14 @@
   "consultas": [
    "viterbo university"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 787,
+   "ctr": 0.0,
+   "posicion": 8.2
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -267,7 +295,14 @@
    "volar sobre el pantano de que trata",
    "volar sobre el pantano de carlos cuauhtémoc sánchez"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 2,
+   "impresiones": 511,
+   "ctr": 0.0039,
+   "posicion": 10.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -291,7 +326,14 @@
    "instituto superior tecnológico blez",
    "instituto tecnologico blez"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 82,
+   "ctr": 0.0,
+   "posicion": 8.2
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -316,7 +358,14 @@
    "el cerebro emocional joseph ledoux",
    "ledoux el cerebro emocional"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 1,
+   "impresiones": 116,
+   "ctr": 0.0086,
+   "posicion": 10.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -341,7 +390,14 @@
    "resumen de paula de isabel allende",
    "paula isabel allende sinopsis"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 1,
+   "impresiones": 290,
+   "ctr": 0.0034,
+   "posicion": 9.2
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -363,7 +419,14 @@
    "la tía tula pdf",
    "la tia tula pdf"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 1,
+   "impresiones": 54,
+   "ctr": 0.0185,
+   "posicion": 11.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -388,7 +451,14 @@
    "lector, vuelve a casa",
    "año?"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 88,
+   "ctr": 0.0,
+   "posicion": 10.0
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -413,7 +483,14 @@
    "que universidades hay en concepcion",
    "universidades"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 150,
+   "ctr": 0.0,
+   "posicion": 18.8
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -438,7 +515,14 @@
    "libro los dones de la imperfeccion",
    "los dones de la imperfección de que trata"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 241,
+   "ctr": 0.0,
+   "posicion": 11.3
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -463,7 +547,14 @@
    "el niño, el topo, el zorro y el caballo",
    "el niño, el topo, el zorro y el caballo libro"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 176,
+   "ctr": 0.0,
+   "posicion": 11.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -488,7 +579,14 @@
    "jorge bucay el camino de las lagrimas",
    "el camino de las lágrimas jorge bucay"
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 122,
+   "ctr": 0.0,
+   "posicion": 11.6
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -509,7 +607,14 @@
   "consultas": [
    "dean college"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 224,
+   "ctr": 0.0,
+   "posicion": 16.0
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -530,7 +635,14 @@
   "consultas": [
    "kilgore college"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 378,
+   "ctr": 0.0,
+   "posicion": 13.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -555,7 +667,14 @@
    "universidades",
    "universidades en uruguay"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 74,
+   "ctr": 0.0,
+   "posicion": 19.1
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -580,7 +699,14 @@
    "university of minnesota morris graduate programs",
    "university of minnesota morris majors"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 58,
+   "ctr": 0.0,
+   "posicion": 16.2
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -605,7 +731,14 @@
    "richmond university usa",
    "university in richmond"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 1227,
+   "ctr": 0.0,
+   "posicion": 8.4
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -626,7 +759,14 @@
   "consultas": [
    "catawba college"
   ],
-  "via": "univ"
+  "via": "univ",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 122,
+   "ctr": 0.0,
+   "posicion": 14.4
+  }
  },
  {
   "fecha": "2026-11-16",
@@ -651,7 +791,14 @@
    "perdida personal",
    "\"maria eugenia lopera monsalve\""
   ],
-  "via": "servidor"
+  "via": "servidor",
+  "ahora": {
+   "fecha": "2026-12-07",
+   "clics": 0,
+   "impresiones": 36,
+   "ctr": 0.0,
+   "posicion": 42.7
+  }
  },
  {
   "fecha": "2026-11-17",
@@ -4185,6 +4332,30 @@
   "consultas": [
    "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
    "habilidades para el manejo de emociones en la adolescencia temprana ease"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2026-12-07",
+  "url": "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
+  "antes": {
+   "titulo": "El cerebro y el mito del yo, de Rodolfo Llinás",
+   "desc": "Un neurocientífico colombiano explica cómo el cerebro genera la mente y el yo como herramienta para predecir. Ficha del libro y dónde conseguirlo.",
+   "clics": 1,
+   "impresiones": 96,
+   "ctr": 0.0104,
+   "posicion": 10.3
+  },
+  "despues": {
+   "titulo": "El cerebro y el mito del yo: resumen del libro | AURZANE",
+   "desc": "Descubre las ideas clave y resumen de el cerebro y el mito del yo, la obra de Rodolfo Llinás sobre neurociencia, mente y predicción en AURZANE."
+  },
+  "motivo": "Se añade la intención de búsqueda 'resumen' e 'ideas clave' para atraer a los usuarios de la primera página y aumentar el CTR sin hacer falsas promesas de descargas.",
+  "consultas": [
+   "el cerebro y el mito del yo",
+   "el mito del yo",
+   "libro el cerebro y el mito del yo",
+   "el cerebro y el mito del yo pdf"
   ],
   "via": "servidor"
  }

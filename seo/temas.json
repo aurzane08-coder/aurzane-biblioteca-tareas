@@ -1,99 +1,5 @@
 [
  {
-  "consulta": "universidad en canarias",
-  "titulo": "Universidades en Canarias: Opciones para tu futuro académico",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "amsterdam universidad",
-  "titulo": "Estudiar en la Universidad de Ámsterdam: Carreras y accesos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "relajacion progresiva",
-  "titulo": "Técnica de relajación progresiva de Jacobson: Pasos y beneficios",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "los limites del amor",
-  "titulo": "Los límites del amor: Cómo establecer relaciones sanas y afecto",
-  "mundo": "mind",
-  "test": "autoestima",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "como superar el estres por examenes de ingreso",
-  "titulo": "Cómo superar el estrés ante los exámenes de ingreso a la universidad en Cuba",
-  "mundo": "learn",
-  "test": "estres",
-  "oferta": "test",
-  "pais": "CUB",
-  "pais_nombre": "Cuba",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "tecnicas de estudio efectivo para la universidad",
-  "titulo": "Técnicas de estudio efectivo para la vida universitaria en Cuba",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "CUB",
-  "pais_nombre": "Cuba",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "universidades en montevideo",
-  "titulo": "Universidades en Montevideo y Uruguay: guía para elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "estudiar en la universidad",
-  "titulo": "Cómo empezar la universidad en Uruguay: adaptación y hábitos de estudio",
-  "mundo": "learn",
-  "test": "habitos",
-  "oferta": "libros",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "cuantas universidades hay en el salvador",
-  "titulo": "Guía completa de universidades en El Salvador y su oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "SLV",
-  "pais_nombre": "El Salvador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
-  "consulta": "el proceso de convertirse en persona carl rogers",
-  "titulo": "El proceso de convertirse en persona: clave psicológica para tu desarrollo",
-  "mundo": "mind",
-  "test": "autoestima",
-  "oferta": "libros",
-  "pais": "SLV",
-  "pais_nombre": "El Salvador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-12"
- },
- {
   "consulta": "universidad en inglaterra",
   "titulo": "Estudiar en Inglaterra: Guía de universidades y grados",
   "mundo": "nexus",
@@ -1842,5 +1748,99 @@
   "pais_nombre": "El Salvador",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-06"
+ },
+ {
+  "consulta": "doble grado en ade y derecho nota de corte",
+  "titulo": "Doble Grado en ADE y Derecho: Notas de Corte y Salidas",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "certificación leed ahorro agua (muy buscado en este sector)",
+  "titulo": "Certificación LEED: Eficiencia Hídrica y Sostenibilidad",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "faculdades em campinas",
+  "titulo": "Universidades en Campinas: Oferta Académica y Guía",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "faculdades em sao paulo",
+  "titulo": "Estudiar en São Paulo: Mejores Universidades y Carreras",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "influencia la psicología de la persuasión",
+  "titulo": "Psicología de la persuasión en España: Claves y técnicas efectivas",
+  "mundo": "mind",
+  "test": "personalidad",
+  "oferta": "libros",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "relajación muscular progresiva",
+  "titulo": "Técnica de relajación muscular progresiva de Jacobson en España",
+  "mundo": "live",
+  "test": "estres",
+  "oferta": "test",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "cuantas universidades hay en santa cruz",
+  "titulo": "Universidades en Santa Cruz de la Sierra: guía para bachilleres de Bolivia",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "un grito desesperado carlos cuauhtémoc sánchez",
+  "titulo": "Cómo elegir carrera universitaria en Bolivia sin caer en la presión familiar",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "el camino de las lagrimas",
+  "titulo": "Cómo superar el duelo y la pérdida: guía psicológica en Honduras",
+  "mundo": "live",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-07"
+ },
+ {
+  "consulta": "oral roberts university carreras",
+  "titulo": "Cómo elegir carrera universitaria en Honduras con éxito",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-07"
  }
 ]
