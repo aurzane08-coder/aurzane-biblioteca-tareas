@@ -43,8 +43,8 @@
      fila 1, sutil: AURZANE, los mundos, buscar, cuenta y tema; fila 2: las secciones del mundo en el que estás.
      Sustituye a la barra de mundos, a la cabecera propia de cada página y a los paneles «Todo», que repetían enlaces. */
   var LOCAL = {
-    aurzane: { n: 'Conocimiento', u: 'https://aurzane.com/biblioteca/', l: [['Biblioteca de libros', 'https://aurzane.com/biblioteca/'], ['Libros recomendados', 'https://aurzane.com/libros/'], ['Artículos', 'https://aurzane.com/articulos/'], ['Research Hub', 'https://aurzane.com/research.html'], ['Frases', 'https://aurzane.com/frases/'], ['Novedades', 'https://aurzane.com/novedades/']] },
-    mind: { n: 'MIND', u: 'https://mind.aurzane.com/', l: [['Tests', 'https://mind.aurzane.com/#tests'], ['Test de personalidad', 'https://mind.aurzane.com/test-de-personalidad/'], ['Ejercicios guiados', 'https://mind.aurzane.com/ejercicios/'], ['Guías', 'https://mind.aurzane.com/#recentSection'], ['Biblioteca', 'https://mind.aurzane.com/mind-biblioteca.html']] },
+    aurzane: { n: 'Conocimiento', u: 'https://aurzane.com/biblioteca/', l: [['Biblioteca de libros', 'https://aurzane.com/biblioteca/'], ['Libros recomendados', 'https://aurzane.com/libros/'], ['Guías AURZANE', 'https://mind.aurzane.com/guias/'], ['Artículos', 'https://aurzane.com/articulos/'], ['Research Hub', 'https://aurzane.com/research.html'], ['Frases', 'https://aurzane.com/frases/'], ['Novedades', 'https://aurzane.com/novedades/']] },
+    mind: { n: 'MIND', u: 'https://mind.aurzane.com/', l: [['Tests', 'https://mind.aurzane.com/#tests'], ['Test de personalidad', 'https://mind.aurzane.com/test-de-personalidad/'], ['Ejercicios guiados', 'https://mind.aurzane.com/ejercicios/'], ['Guías', 'https://mind.aurzane.com/guias/'], ['Biblioteca', 'https://mind.aurzane.com/mind-biblioteca.html']] },
     nexus: { n: 'NEXUS', u: 'https://nexus.aurzane.com/', l: [['Universidades', 'https://nexus.aurzane.com/universidades/'], ['¿Qué puedo estudiar?', 'https://nexus.aurzane.com/universidades/que-puedo-estudiar/'], ['Notas de corte', 'https://nexus.aurzane.com/universidades/notas-de-corte/'], ['Nota PAU', 'https://nexus.aurzane.com/calculadora-nota-pau/'], ['Artículos', 'https://nexus.aurzane.com/nexus.html'], ['Biblioteca', 'https://nexus.aurzane.com/nexus-biblioteca.html']] },
     live: { n: 'LIVE', u: 'https://live.aurzane.com/', l: [['Ovulación', 'https://live.aurzane.com/calculadora-ovulacion/'], ['Embarazo', 'https://live.aurzane.com/calculadora-embarazo/'], ['Peso ideal', 'https://live.aurzane.com/calculadora-peso-ideal/'], ['Calorías', 'https://live.aurzane.com/calculadora-calorias/'], ['Sueño', 'https://live.aurzane.com/calculadora-sueno/'], ['Test de bienestar', 'https://live.aurzane.com/test-de-bienestar/'], ['Todas las herramientas', 'https://live.aurzane.com/#tests'], ['Artículos', 'https://live.aurzane.com/#recentSection']] },
     learn: { n: 'LEARN', u: 'https://learn.aurzane.com/', l: [['Mi aprendizaje', 'https://learn.aurzane.com/cursos/#mis-cursos'], ['Cursos', 'https://learn.aurzane.com/cursos/'], ['Certificados', 'https://learn.aurzane.com/certificado/'], ['Mi aula', 'https://learn.aurzane.com/aula/'], ['Guías', 'https://learn.aurzane.com/#recentSection'], ['Biblioteca', 'https://learn.aurzane.com/learn-biblioteca.html']] },
@@ -105,7 +105,7 @@
     var L = LOCAL[mundo], nombre = sesion();
     var cab = d.createElement('header'); cab.className = 'az-cab'; cab.setAttribute('data-nosnippet', '');
     var mundos = MUNDOS.map(function (x) {
-      return '<li><a href="https://' + x[0] + '.aurzane.com/" style="--c:' + COLOR[x[0]] + '"' + (x[0] === mundo ? ' aria-current="true"' : '') + '><i aria-hidden="true"></i><span>' + x[1] + '</span><small>' + x[2] + '</small></a></li>';
+      return '<li><a href="https://' + x[0] + '.aurzane.com/" style="--c:' + COLOR[x[0]] + '"' + (x[0] === mundo ? ' aria-current="true"' : '') + ' title="' + x[2] + '"><i aria-hidden="true"></i><span class="notranslate" translate="no">' + x[1] + '</span><small>' + x[2] + '</small></a></li>';
     }).join('');
     var locales = (L && !esPortada && !sinFilaLocal) ? L.l.map(function (x) {
       return '<li><a href="' + x[1] + '"' + (actual(x[1]) ? ' aria-current="page"' : '') + (x[2] === 'g' ? ' class="az-guard"' : '') + '>' + esc(x[0]) + (x[2] === 'g' ? ' <span class="az-n" hidden></span>' : '') + '</a></li>';
@@ -577,6 +577,25 @@
     var s = d.createElement('script'); s.async = true; s.src = 'https://aurzane.com/aurzane-indice.js?d=' + new Date().toISOString().slice(0, 10); s.onload = usar; d.head.appendChild(s);
   })();
 })(window, document);
+/*menu-mundos-trad*/;(function () {
+  var d = document, h = d.documentElement;
+  function idioma() {
+    var m = d.cookie.match(/googtrans=\/[^\/]*\/([a-zA-Z-]+)/);
+    if (m) return m[1];
+    if (/translated-(ltr|rtl)/.test(h.className)) return 'otro';
+    return (navigator.language || 'es').slice(0, 2);
+  }
+  function marcar() { h.classList.toggle('az-trad', idioma().toLowerCase().indexOf('es') !== 0); }
+  marcar();
+  try { new MutationObserver(marcar).observe(h, { attributes: true, attributeFilter: ['class', 'lang'] }); } catch (e) {}
+  /* ancla de la portada (#recentSection...): volver a llevar al apartado cuando ya se ha pintado */
+  function alAncla() {
+    if (!location.hash || location.hash.length < 2) return;
+    var el = d.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) el.scrollIntoView({ block: 'start' });
+  }
+  window.addEventListener('load', function () { setTimeout(alAncla, 400); setTimeout(alAncla, 1500); });
+})();
 
 /* ==== AURZANE orden (diseno/v4_orden.js) ==== */
 /* AURZANE orden (pedido de Adrián, 02/12/2026): menos ruido visual en todos los mundos.
