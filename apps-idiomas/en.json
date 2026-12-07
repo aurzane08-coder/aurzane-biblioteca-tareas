@@ -527,7 +527,14 @@
   "areas": "Fields offered",
   "licencia": "License or accreditation",
   "si": "Yes",
-  "noConsta": "Not listed"
+  "noConsta": "Not listed",
+  "pais": "Country",
+  "tieneCarrera": "Offers {{carrera}}?",
+  "fundada": "Year founded",
+  "modalidades": "Study modes",
+  "fuertes": "Areas with the most programmes",
+  "examen": "Country's entrance exam",
+  "web": "Official website"
  },
  "cuenta": {
   "titulo": "Your future starts with knowing yourself",

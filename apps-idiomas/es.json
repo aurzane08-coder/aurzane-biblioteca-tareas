@@ -527,7 +527,14 @@
   "areas": "Áreas con oferta",
   "licencia": "Licencia o acreditación",
   "si": "Sí",
-  "noConsta": "No consta"
+  "noConsta": "No consta",
+  "pais": "País",
+  "tieneCarrera": "¿Tiene {{carrera}}?",
+  "fundada": "Año de fundación",
+  "modalidades": "Modalidades",
+  "fuertes": "Áreas con más oferta",
+  "examen": "Examen o prueba de acceso del país",
+  "web": "Web oficial"
  },
  "cuenta": {
   "titulo": "Tu futuro empieza por conocerte",
