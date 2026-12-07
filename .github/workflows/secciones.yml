@@ -1,0 +1,28 @@
+name: Datos de las secciones de la app (OIT, ILOSTAT, ESCO)
+# Baja cada semana los datos reales de «Carreras e IA», «Salario», «Demanda» y «Lo que necesitas» (univ/secciones_datos.py)
+# y los guarda en univ/data/secciones/. El catálogo (univ-publicar) los usa para las páginas y la app.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 * * 1'
+  push:
+    paths: ['univ/secciones_datos.py', '.github/workflows/secciones.yml']
+permissions:
+  contents: write
+concurrency: secciones
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - name: Bajar datos
+        run: python3 -u univ/secciones_datos.py
+      - name: Guardar
+        run: |
+          git config user.name "AURZANE bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/secciones
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -qm "Secciones de la app: datos de la OIT, ILOSTAT y ESCO al día"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
