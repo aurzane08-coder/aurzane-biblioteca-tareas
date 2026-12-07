@@ -9,7 +9,7 @@ on:
     branches: [main]
     paths: ['apps-idiomas/es.json', 'apps-idiomas/en.json', 'apps-idiomas/traducir.py', '.github/workflows/apps-idiomas.yml']
   schedule:
-    - cron: '23 4 * * 3'   # cada miércoles: completa lo que quedó sin traducir
+    - cron: '23 9 * * *'   # cada día, después de que Gemini renueva la cuota gratis: completa lo que quedó sin traducir (si no falta nada, termina enseguida)
 permissions:
   contents: write
 concurrency: apps-idiomas
