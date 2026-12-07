@@ -254,26 +254,34 @@ def paises_bajos():
 
 
 # ---------------------------------------------------------------- Noruega
-DBH = 'https://dbh-data.dataporten-api.no/Tabeller/hentJSONTabellData'
+DBH = 'https://dbh.hkdir.no/api/hentJSONTabellData'
 
 
-def dbh(tabell, variabler=('*',), filtro=None):
-    q = {'tabell_id': tabell, 'api_versjon': 1, 'statuslinje': 'N', 'begrensning': '100000', 'kodetekst': 'J', 'desimal_separator': '.',
-         'variabler': list(variabler), 'filter': filtro or []}
+def dbh(tabell, filtro):
+    q = {'tabell_id': tabell, 'api_versjon': 1, 'statuslinje': 'N', 'begrensning': '200000', 'kodetekst': 'J', 'desimal_separator': '.', 'variabler': ['*'], 'filter': filtro}
     r = urllib.request.Request(DBH, data=json.dumps(q).encode(), headers={**UA, 'Content-Type': 'application/json'})
-    return json.loads(urllib.request.urlopen(r, timeout=180).read())
+    d = json.loads(urllib.request.urlopen(r, timeout=180).read())
+    return d if isinstance(d, list) else d.get('data') or []
 
 
 def noruega():
-    """DBH (HK-dir), datos abiertos con licencia NLOD. La tabla de programas se busca en la tabla 1 (índice del API)."""
-    ind = dbh(1)
-    filas_ind = ind if isinstance(ind, list) else ind.get('data') or ind
-    cand = [f for f in filas_ind if re.search(r'studieprogram', json.dumps(f, ensure_ascii=False), re.I)]
-    print('Tablas con «studieprogram»:', [{k: v for k, v in f.items() if re.search(r'(id|navn|tabell)', k, re.I)} for f in cand][:8])
-    tid = next((int(v) for f in cand for k, v in f.items() if re.search(r'tabell.?id', k, re.I) and str(v).isdigit()), 347)
-    fs = dbh(tid)
-    fs = fs if isinstance(fs, list) else fs.get('data') or []
-    print('Tabla', tid, len(fs), 'filas. Columnas:', list(fs[0]) if fs else '-')
+    """DBH (HK-dir), datos abiertos con licencia NLOD. Prueba las tablas de programas de estudio y se queda con la que
+    trae institución y nombre del programa del año más reciente."""
+    anio = datetime.date.today().year
+    fs, tid = [], None
+    for t_ in (347, 913, 914, 915, 916):
+        for a in (anio, anio - 1):
+            for filtro in ([{'variabel': 'Årstall', 'selection': {'filter': 'item', 'values': [str(a)]}}],
+                           [{'variabel': 'Institusjonskode', 'selection': {'filter': 'all', 'values': ['*'], 'exclude': ['']}}]):
+                try: r = dbh(t_, filtro)
+                except Exception as ex: print('  tabla', t_, a, ex); continue
+                cols = list(r[0]) if r else []
+                print('  tabla', t_, a, len(r), 'filas', cols[:14], flush=True)
+                if r and col(r[0], 'Studieprogramnavn', 'Programnavn') and col(r[0], 'Institusjonskode'):
+                    fs, tid = r, t_; break
+            if fs: break
+        if fs: break
+    print('Tabla elegida', tid, len(fs), 'filas')
     if not fs: return
     f0 = fs[0]
     kin, kinn, kprog, kniv, kaar, ksprak = (col(f0, 'Institusjonskode'), col(f0, 'Institusjonsnavn'), col(f0, 'Studieprogramnavn', 'Programnavn'),
