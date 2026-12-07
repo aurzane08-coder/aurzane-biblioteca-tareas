@@ -1,5 +1,81 @@
 [
  {
+  "id": "la-cancion-de-aquiles-madeline-miller",
+  "titulo": "La canción de Aquiles",
+  "autor": "Madeline Miller",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9788413622132",
+  "portada": "https://covers.openlibrary.org/b/id/7098465-M.jpg?default=false",
+  "anio": "2011",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un éxito atemporal de lectura envolvente ideal para las tardes de diciembre.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Este libro es para quienes disfrutan de las historias de amor trágico y la mitología griega contada desde la cercanía emocional. Aporta una mirada íntima y humana a la relación entre Patroclo y Aquiles en medio de la guerra de Troya."
+ },
+ {
+  "id": "los-abismos-pilar-quintana",
+  "titulo": "Los abismos",
+  "autor": "Pilar Quintana",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9788420454979",
+  "portada": "https://covers.openlibrary.org/b/id/10828542-M.jpg?default=false",
+  "anio": "2021",
+  "editorial": "World Editions",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Una obra galardonada perfecta para regalar literatura contemporánea de calidad.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Este libro es para lectores interesados en explorar las complejidades de la familia y la mirada infantil ante el mundo adulto. Aporta un retrato delicado y turbador sobre la relación entre una madre y su hija en la Colombia urbana."
+ },
+ {
+  "id": "breves-respuestas-a-las-grandes-preguntas-stephen-hawking",
+  "titulo": "Breves respuestas a las grandes preguntas",
+  "autor": "Stephen Hawking",
+  "temas": [
+   "ciencia"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9786075690292",
+  "portada": "https://covers.openlibrary.org/b/id/14650324-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Crítica",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Un libro de divulgación fascinante que encabeza la lista de regalos culturales seguros.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Este libro es para cualquier persona curiosa por entender el universo sin necesidad de conocimientos científicos previos. Aporta explicaciones claras y accesibles sobre los grandes misterios de la física y el futuro de la humanidad."
+ },
+ {
+  "id": "roma-soy-yo-santiago-posteguillo",
+  "titulo": "Roma soy yo",
+  "autor": "Santiago Posteguillo",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9788466671781",
+  "portada": "https://covers.openlibrary.org/b/id/12937757-M.jpg?default=false",
+  "anio": "2022",
+  "editorial": "Ediciones B",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "La gran novela histórica que triunfa estas navidades entre los lectores más exigentes.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Este libro es para los apasionados de la novela histórica y las intrigas políticas de la antigüedad. Aporta un relato riguroso y vibrante sobre los primeros años y los retos que marcaron la vida de Julio César."
+ },
+ {
   "id": "cuento-de-navidad-charles-dickens",
   "titulo": "Cuento de Navidad",
   "autor": "Charles Dickens",
