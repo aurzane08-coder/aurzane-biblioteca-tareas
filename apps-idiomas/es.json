@@ -1,0 +1,575 @@
+{
+ "comun": {
+  "idioma": "Idioma",
+  "idiomaSistema": "El del móvil",
+  "tema": "Apariencia",
+  "temaClaro": "Clara",
+  "temaOscuro": "Oscura",
+  "temaSistema": "La del móvil",
+  "paleta": "Colores",
+  "paletaVerde": "Verde bosque",
+  "paletaAzul": "Azul noche",
+  "textoGrande": "Letra más grande",
+  "reducirMovimiento": "Reducir animaciones",
+  "reducirMovimientoTexto": "Sin animaciones al entrar ni al moverte por la app",
+  "ahorroDatos": "Ahorro de datos",
+  "ahorroDatosTexto": "Imágenes más ligeras con datos móviles",
+  "preferencias": "Preferencias",
+  "avisos": "Avisos",
+  "privacidad": "Privacidad",
+  "anunciosPersonalizados": "Anuncios personalizados",
+  "anunciosPersonalizadosTexto": "Desactivado: los anuncios no usan tus datos. Nunca para menores.",
+  "misDatos": "Descargar o borrar mis datos",
+  "ayuda": "Ayuda y contacto",
+  "soporte": "Escribir a soporte",
+  "valorar": "Valorar la app",
+  "legal": "Términos y privacidad",
+  "version": "Versión {{v}}",
+  "cuenta": "Cuenta",
+  "entrar": "Entrar con AURZANE ID",
+  "entrarTexto": "Una cuenta para todas las apps y aurzane.com",
+  "salir": "Cerrar sesión",
+  "reintentar": "Volver a intentarlo",
+  "sinConexion": "Sin conexión. Te mostramos lo último que guardaste.",
+  "creditos": "Créditos de imágenes",
+  "creditosTexto": "Todas las fotos son reales y vienen de Unsplash y Wikimedia Commons, con su licencia.",
+  "pronto": "Disponible pronto",
+  "verTodo": "Ver todo",
+  "cerrar": "Cerrar",
+  "cancelar": "Cancelar",
+  "continuar": "Continuar",
+  "guardarEnCuenta": "Guardar en mi cuenta",
+  "guardarEnCuentaTexto": "Si entras con AURZANE ID, tu perfil, tus resultados y tus favoritos se guardan también en tu cuenta para no perderlos al cambiar de móvil.",
+  "sesionIniciada": "Sesión iniciada con AURZANE ID",
+  "volver": "Volver"
+ },
+ "paises": {
+  "pe": "Perú",
+  "mx": "México",
+  "ar": "Argentina",
+  "cl": "Chile",
+  "ec": "Ecuador",
+  "co": "Colombia",
+  "br": "Brasil",
+  "es": "España"
+ },
+ "areas": {
+  "salud": "Salud",
+  "ingenieria": "Ingeniería",
+  "empresa": "Empresa y derecho",
+  "educacion": "Educación",
+  "ciencias": "Ciencias",
+  "artes": "Artes y humanidades",
+  "tecnologia": "Informática",
+  "sociales": "Ciencias sociales"
+ },
+ "carreras": {
+  "nombre": "AURZANE Universidades",
+  "pestanas": {
+   "inicio": "Inicio",
+   "explorar": "Explorar",
+   "orientacion": "Orientación",
+   "listas": "Mis listas",
+   "perfil": "Ajustes",
+   "plan": "Mi plan",
+   "asistente": "Asistente"
+  },
+  "inicio": {
+   "ante": "Tu futuro empieza aquí",
+   "titulo": "Encuentra tu carrera",
+   "subtitulo": "{{instituciones}} instituciones en {{paises}} países",
+   "texto": "Universidades y carreras reales, con datos oficiales de cada país.",
+   "hacerTest": "Hacer el test gratis",
+   "areas": "¿Qué te interesa?",
+   "paises": "Estudia en",
+   "paisesTexto": "Elige un país para ver sus universidades",
+   "pasos": "Así funciona",
+   "paso1": "Conócete",
+   "paso1Texto": "Un test de 10 minutos sobre tus intereses",
+   "paso2": "Explora",
+   "paso2Texto": "Profesiones y carreras que encajan contigo",
+   "paso3": "Decide",
+   "paso3Texto": "Compara universidades, costes y plazos",
+   "instituciones": "{{n}} instituciones"
+  },
+  "explorar": {
+   "buscar": "Busca una carrera, universidad o ciudad",
+   "titulo": "Explorar",
+   "campus": "Universidades",
+   "campusTexto": "Públicas y privadas, con su oferta completa",
+   "seg": {
+    "carreras": "Carreras",
+    "universidades": "Universidades",
+    "becas": "Becas"
+   },
+   "niveles": {
+    "grado": "Grado",
+    "master": "Máster",
+    "doctorado": "Doctorado",
+    "tecnica": "Técnica y FP"
+   },
+   "modalidad": {
+    "presencial": "Presencial",
+    "online": "Online",
+    "hibrida": "Híbrida"
+   },
+   "fichaCarrera": "Cada carrera con descripción, asignaturas, duración, requisitos, modalidad, salidas y carreras relacionadas",
+   "fichaUni": "Cada universidad con su país, ciudad, carreras, costes, admisión, becas, ranking y acreditaciones",
+   "fichaBecas": "Becas nacionales e internacionales, ayudas, intercambios y financiación, con requisitos y fechas límite",
+   "cargando": "Cargando el catálogo…",
+   "resultados": "{{n}} resultados",
+   "publica": "Pública",
+   "privada": "Privada",
+   "becasTexto": "Portales oficiales de becas de cada país",
+   "dondeSeEstudia": "{{n}} instituciones",
+   "sinConexion": "No pudimos cargar el catálogo. Revisa tu conexión.",
+   "becasGrupo": {
+    "nacional": "Becas del país",
+    "extranjeros": "Si vienes de otro país",
+    "internacional": "Becas internacionales"
+   }
+  },
+  "orientacion": {
+   "ante": "Gratis y sin registrarte",
+   "titulo": "Tests vocacionales",
+   "texto": "Tres tests gratis: qué te gusta hacer, tus intereses y aptitudes por áreas, y cómo estudias.",
+   "empezar": "Empezar por tus intereses",
+   "autor": "Creado por un psicólogo clínico",
+   "tests": "Tests",
+   "riasec": "Intereses profesionales (RIASEC)",
+   "riasecTexto": "10 minutos · gratis",
+   "mind": "Más tests de AURZANE MIND",
+   "mindTexto": "Personalidad, estrés, autoestima y más",
+   "masEnCamino": "Y {{count}} secciones más en camino. Aparecerán aquí en cuanto tengan contenido."
+  },
+  "listas": {
+   "vacioTitulo": "Todavía no has guardado nada",
+   "vacioTexto": "Guarda carreras y universidades para compararlas después.",
+   "explorar": "Explorar carreras"
+  },
+  "perfil": {
+   "titulo": "Ajustes"
+  },
+  "avisos": {
+   "plazos": "Plazos y becas",
+   "plazosTexto": "Te avisamos cuando abre una inscripción de tus favoritos",
+   "novedades": "Novedades",
+   "novedadesTexto": "Carreras y universidades nuevas en tu país"
+  },
+  "plus": {
+   "nombre": "Universidades Plus",
+   "lema": "Todo AURZANE Universidades, sin anuncios",
+   "texto": "¿Usas varias apps de AURZANE? AURZANE Plus las incluye todas.",
+   "ventajas": {
+    "sinAnuncios": "Sin anuncios",
+    "informe": "Informe vocacional completo en PDF",
+    "comparar": "Compara hasta 4 carreras y listas sin límite",
+    "alertas": "Alertas de plazos y becas",
+    "ia": "Asistente con IA: 50 preguntas al día",
+    "guias": "Guías y cuadernos del autor incluidos",
+    "sincronizar": "Tus datos en todos tus dispositivos"
+   },
+   "planes": {
+    "mensual": "Mensual",
+    "semestral": "Semestral",
+    "anual": "Anual"
+   },
+   "porMes": "{{precio}} al mes",
+   "ahorro": "Ahorra {{n}} %",
+   "prueba": "Probar 7 días gratis",
+   "suscribirse": "Suscribirme",
+   "cancelar": "Cancela cuando quieras desde Google Play.",
+   "restaurar": "Restaurar compras",
+   "gratis": "Siempre gratis: el test, tus resultados y el buscador.",
+   "hazte": "Hazte Plus",
+   "banner": "Sin anuncios, informe completo y alertas"
+  },
+  "tipos": {
+   "titulo": "Elige tu camino",
+   "publicas": "Universidades públicas",
+   "publicasTexto": "Gratuitas o con tasas bajas en muchos países",
+   "privadas": "Universidades privadas",
+   "privadasTexto": "Con su oferta, modalidades y web oficial",
+   "institutos": "Institutos y escuelas",
+   "institutosTexto": "Carreras técnicas y tecnológicas",
+   "posgrados": "Másteres y posgrados",
+   "posgradosTexto": "Para seguir después del grado"
+  },
+  "ajustes": "Ajustes",
+  "analisis": {
+   "titulo": "Análisis profesional",
+   "texto": "Qué te espera en cada profesión",
+   "salario": "Salario promedio",
+   "demanda": "Demanda laboral",
+   "paises": "Países con más oportunidades",
+   "crecimiento": "Crecimiento profesional",
+   "emergentes": "Profesiones emergentes",
+   "ia": "Riesgo de automatización por IA"
+  },
+  "habilidades": {
+   "titulo": "Desarrolla tus habilidades",
+   "texto": "Lo que necesitas para la carrera que te interesa",
+   "necesitas": "Habilidades que necesitas",
+   "cursos": "Cursos gratuitos",
+   "idiomas": "Idiomas",
+   "digitales": "Competencias digitales",
+   "certificaciones": "Certificaciones",
+   "acceso": "Prepara el acceso"
+  },
+  "plan": {
+   "titulo": "Mi plan",
+   "texto": "Tus opciones, solicitudes y fechas en un solo sitio",
+   "seg": {
+    "favoritos": "Favoritos",
+    "solicitudes": "Pasos",
+    "calendario": "Calendario",
+    "documentos": "Documentos"
+   },
+   "vacio": {
+    "favoritos": "Guarda carreras y universidades para compararlas después.",
+    "solicitudes": "Sigue cada solicitud: enviada, en revisión, admitida.",
+    "calendario": "Plazos de admisión y becas de tus favoritos, con recordatorios.",
+    "documentos": "La lista de documentos que pide cada universidad, para marcarlos al tenerlos."
+   },
+   "comparar": "Comparar opciones",
+   "vacioFavoritosAccion": "Explorar universidades"
+  },
+  "asistente": {
+   "titulo": "Asistente universitario",
+   "texto": "Pregunta lo que quieras sobre carreras y universidades. Responde con los datos del catálogo.",
+   "aviso": "Es una inteligencia artificial: puede equivocarse. Comprueba lo importante en la web oficial.",
+   "escribe": "Escribe tu pregunta",
+   "ideas": {
+    "dudas": "¿Qué se estudia en Psicología?",
+    "asignatura": "Explícame qué es Anatomía",
+    "recomendar": "Universidades públicas de Medicina en Lima",
+    "comparar": "Compara Derecho y Administración",
+    "ruta": "Crea mi ruta para ser psicólogo"
+   },
+   "restantes": "{{n}} preguntas gratis hoy"
+  },
+  "lema": "y test vocacional"
+ },
+ "perfil": {
+  "titulo": "Tu perfil",
+  "completado": "completado",
+  "completar": "Completa tu perfil para recibir mejores sugerencias",
+  "nombre": "¿Cómo te llamas?",
+  "pais": "¿Dónde quieres estudiar?",
+  "nivel": "¿En qué etapa estás?",
+  "niveles": {
+   "colegio": "Colegio o bachillerato",
+   "preuni": "Preparando el ingreso",
+   "uni": "En la universidad",
+   "graduado": "Ya me gradué"
+  },
+  "objetivo": "¿Qué buscas?",
+  "objetivos": {
+   "elegir": "Elegir mi carrera",
+   "universidad": "Encontrar universidad",
+   "posgrado": "Hacer un posgrado",
+   "cambiar": "Cambiar de carrera"
+  },
+  "intereses": "Tus intereses",
+  "riasec": "Tu perfil de intereses",
+  "riasecVacio": "Haz el test vocacional y aquí verás tu perfil en 6 dimensiones.",
+  "riasecEjes": "R,I,A,S,E,C",
+  "riasecLeyenda": "Realista · Investigador · Artístico · Social · Emprendedor · Convencional",
+  "guardar": "Guardar",
+  "editar": "Editar perfil",
+  "invitado": "Invitado",
+  "local": "Tu perfil se guarda en este móvil. Entra con AURZANE ID para tenerlo en todas partes.",
+  "guardado": "Perfil guardado",
+  "guardadoCuenta": "Perfil guardado en tu cuenta",
+  "autoguardado": "Los cambios se guardan solos en este móvil. Con tu cuenta, también en AURZANE para recuperarlos en otro móvil.",
+  "errorGuardar": "Guardado en el móvil. No se pudo subir a tu cuenta ahora: se reintentará solo.",
+  "guardarVolver": "Guardar y volver al inicio"
+ },
+ "bienvenida": {
+  "titulo": "Crea tu perfil",
+  "texto": "Cuatro preguntas rápidas para personalizar la app. Puedes cambiarlo cuando quieras.",
+  "siguiente": "Siguiente",
+  "empezar": "Empezar",
+  "saltar": "Saltar",
+  "nombre": "¿Cómo te llamas?",
+  "elegirPais": "Toca para elegir tu país"
+ },
+ "entrar": {
+  "titulo": "Entra con AURZANE ID",
+  "texto": "La misma cuenta de aurzane.com y de todas las apps.",
+  "correo": "Correo",
+  "clave": "Contraseña",
+  "nombre": "Nombre",
+  "entrar": "Entrar",
+  "crear": "Crear cuenta",
+  "yaTengo": "Ya tengo cuenta",
+  "noTengo": "No tengo cuenta",
+  "olvide": "Olvidé mi contraseña",
+  "revisaCorreo": "Revisa tu correo para continuar.",
+  "error": "Algo falló. Revisa los datos y prueba de nuevo.",
+  "edad": "Si tienes menos de 14 años necesitas el permiso de tus padres o tutores.",
+  "acepto": "Al crear la cuenta aceptas los Términos y la Política de privacidad.",
+  "titulos": {
+   "entrar": "Entra con AURZANE ID",
+   "crear": "Crea tu cuenta",
+   "recuperar": "Recupera tu contraseña"
+  },
+  "textos": {
+   "entrar": "La misma cuenta de aurzane.com y de todas las apps.",
+   "crear": "Una sola cuenta para aurzane.com y todas las apps de AURZANE.",
+   "recuperar": "Escribe tu correo y te enviaremos un enlace para crear una contraseña nueva."
+  },
+  "botones": {
+   "entrar": "Entrar",
+   "crear": "Crear cuenta",
+   "recuperar": "Enviar enlace"
+  },
+  "o": "o",
+  "claveMinimo": "Mínimo 8 caracteres, con letras y números.",
+  "aceptoPre": "He leído y acepto los",
+  "errorEntrar": "No pudimos entrar. Revisa el correo y la contraseña.",
+  "enlaceEnviado": "Si el correo tiene cuenta, te llegará el enlace en unos minutos.",
+  "crearConEste": "Entrar con este correo",
+  "clave2": "Repite la contraseña",
+  "noCoinciden": "Las dos contraseñas no coinciden.",
+  "claveLetrasNumeros": "Mezcla letras y números."
+ },
+ "uni": {
+  "carreras": "Carreras",
+  "posgrados": "Posgrados",
+  "ranking": "Ranking mundial",
+  "porArea": "Su oferta por área",
+  "porNivel": "Por nivel de estudios",
+  "oferta": "Qué puedes estudiar",
+  "buscarOferta": "Buscar en su oferta",
+  "web": "Web oficial",
+  "guardar": "Guardar",
+  "guardada": "Guardada",
+  "comparar": "Comparar",
+  "licencia": "Licencia SUNEDU vigente",
+  "sinOferta": "Esta institución publica su oferta en su web oficial.",
+  "verMas": "Ver {{n}} más",
+  "fuente": "Datos oficiales de cada país, los mismos de nexus.aurzane.com",
+  "ofertaEnWeb": "Carreras en su web oficial",
+  "ofertaEnWebTexto": "Esta universidad no publica su oferta en las fuentes oficiales que usamos. Puedes ver todas sus carreras y posgrados en su web.",
+  "verCarrerasWeb": "Ver carreras en su web"
+ },
+ "legal": {
+  "titulo": "Legal y privacidad",
+  "privacidad": "Política de privacidad",
+  "terminos": "Términos de uso",
+  "aviso": "Aviso legal",
+  "suscripcion": "Condiciones de AURZANE Plus",
+  "borrar": "Borrar mi cuenta y mis datos",
+  "borrarTexto": "Se borran tu cuenta de AURZANE ID, tu perfil, tus listas y tus resultados. No se puede deshacer.",
+  "descargar": "Descargar mis datos",
+  "licencias": "Licencias de código abierto",
+  "ia": "Sobre la inteligencia artificial",
+  "salud": "Esta app informa y orienta. No sustituye a un profesional."
+ },
+ "ayuda": {
+  "titulo": "Ayuda",
+  "faq": "Preguntas frecuentes",
+  "reportar": "Reportar un dato incorrecto",
+  "sugerir": "Sugerir una mejora"
+ },
+ "filtros": {
+  "pais": "País",
+  "filtros": "Filtros",
+  "ordenar": "Ordenar",
+  "ver": "Ver {{n}} resultados",
+  "limpiar": "Limpiar",
+  "tipo": "Tipo de institución",
+  "nivel": "Nivel de estudios",
+  "buscarPais": "Buscar país",
+  "prioritarios": "Más buscados",
+  "todos": "Todos los países",
+  "orden": {
+   "ranking": "Ranking mundial",
+   "oferta": "Más oferta",
+   "nombre": "Nombre (A a Z)"
+  },
+  "instituciones": "{{n}} instituciones",
+  "sinPais": "Ese país aún no está en el catálogo. Elige el más cercano o escríbenos desde Ajustes para que lo añadamos.",
+  "estado": "Estado",
+  "buscarEstado": "Escribe el estado o la región",
+  "eligeEstado": "Elige un estado o región",
+  "eligeEstadoTexto": "Este país tiene muchas universidades: así solo se descarga la parte que necesitas y se abre al momento."
+ },
+ "inicio": {
+  "mundo": "Las más prestigiosas del mundo",
+  "mundoTexto": "Ranking mundial por impacto científico",
+  "hola": "Hola, {{nombre}}",
+  "testTitulo": "¿No sabes qué estudiar?",
+  "testTexto": "30 preguntas de sí o no. Te mostramos tu perfil y las carreras que encajan contigo.",
+  "testHecho": "Tu perfil es {{codigo}}",
+  "testVer": "Ver mis carreras sugeridas",
+  "descubrir": "Descubre carreras",
+  "descubrirTexto": "Desliza: a la derecha si te interesa, a la izquierda si no.",
+  "enTuPais": "Destacadas en {{pais}}",
+  "saludo": {
+   "manana": "Buenos días",
+   "tarde": "Buenas tardes",
+   "noche": "Buenas noches"
+  },
+  "invitado": "Te damos la bienvenida",
+  "portadaTitulo": "Encuentra tu universidad y descubre qué estudiar",
+  "buscar": "Busca una universidad o carrera",
+  "tests": "Tests de orientación vocacional"
+ },
+ "test": {
+  "titulo": "Test de intereses",
+  "pregunta": "¿Te gustaría…?",
+  "si": "Sí",
+  "no": "No",
+  "de": "{{n}} de {{total}}",
+  "atras": "Anterior",
+  "resultado": "Tu perfil de intereses",
+  "codigo": "Tu código: {{codigo}}",
+  "tusTres": "Tus tres tipos más fuertes",
+  "sugeridas": "Carreras que encajan contigo",
+  "repetir": "Repetir el test",
+  "completo": "¿Quieres el informe completo de 60 preguntas con un psicólogo? Está en OVP.",
+  "aviso": "Es una orientación, no un diagnóstico. Úsalo para explorar.",
+  "fuente": "Cuestionario propio de AURZANE basado en la teoría RIASEC de John Holland."
+ },
+ "descubrir": {
+  "titulo": "Descubre carreras",
+  "meInteresa": "Me interesa",
+  "paso": "Paso",
+  "seEstudia": "Se estudia en {{n}} instituciones de {{pais}}",
+  "fin": "¡Listo! Esto es lo que te interesó",
+  "finTexto": "Tus intereses se guardaron en tu perfil y tus carreras en Mi plan.",
+  "otra": "Ver más carreras",
+  "verPlan": "Ir a Mi plan"
+ },
+ "carrera": {
+  "dondeEstudiar": "Dónde estudiarla",
+  "publicaPrivada": "Públicas y privadas",
+  "ciudades": "Ciudades con más oferta",
+  "titulos": "Títulos que se obtienen",
+  "modalidades": "Modalidades",
+  "relacionadas": "Carreras relacionadas",
+  "salidas": "Salidas profesionales y habilidades",
+  "salidasTexto": "Con datos de ESCO, la clasificación europea de ocupaciones.",
+  "meInteresa": "Me interesa",
+  "guardada": "Guardada",
+  "area": "Área",
+  "salidasPronto": "Todavía no tenemos las salidas profesionales de esta carrera. Se añaden solas cada hora a medida que las revisamos con la clasificación oficial europea (ESCO).",
+  "compararUnis": "Comparar dónde estudiarla"
+ },
+ "comparar": {
+  "titulo": "Comparar",
+  "elige": "Elige hasta {{n}} universidades de tus favoritos",
+  "vacio": "Guarda universidades con el marcador para poder compararlas.",
+  "plus": "Con Plus comparas hasta 4",
+  "tipo": "Tipo",
+  "ciudad": "Ciudad",
+  "areas": "Áreas con oferta",
+  "licencia": "Licencia o acreditación",
+  "si": "Sí",
+  "noConsta": "No consta"
+ },
+ "cuenta": {
+  "titulo": "Tu futuro empieza por conocerte",
+  "texto": "Universidades de todo el mundo y tests de orientación vocacional creados por un psicólogo. Con tu cuenta AURZANE ID guardas tus resultados y favoritos.",
+  "google": "Continuar con Google",
+  "correo": "Crear cuenta con correo",
+  "yaTengo": "Ya tengo cuenta",
+  "sinCuenta": "Explorar sin cuenta",
+  "errorGoogle": "No se pudo entrar con Google. Prueba de nuevo o usa tu correo.",
+  "legal1": "Al continuar aceptas los",
+  "legal2": "y la"
+ },
+ "tests": {
+  "subtitulo": "Gratis. Tus respuestas se guardan si lo dejas a medias.",
+  "detalle": "{{n}} preguntas · {{min}} min",
+  "informe": "Informe completo con un psicólogo en OVP",
+  "riasec": {
+   "titulo": "Intereses profesionales (RIASEC)",
+   "mide": "qué te gusta hacer",
+   "resultado": "Tu perfil de intereses",
+   "fuente": "Cuestionario propio de AURZANE basado en la teoría RIASEC de John Holland."
+  },
+  "chaside": {
+   "titulo": "Áreas vocacionales (CHASIDE)",
+   "mide": "intereses y aptitudes",
+   "resultado": "Tu área vocacional",
+   "fuente": "Cuestionario CHASIDE de intereses y aptitudes, la misma versión que usa AURZANE MIND en OVP.",
+   "tuArea": "Tu área más fuerte",
+   "areas": "Tus 7 áreas",
+   "areasTexto": "Puntos de interés y aptitud, sobre 14 en cada área.",
+   "de14": "{{n}} de 14",
+   "dos": "Tus dos áreas principales",
+   "detalle": "Interés {{i}} de 7 · Aptitud {{a}} de 7"
+  },
+  "habitos": {
+   "titulo": "Hábitos de estudio",
+   "mide": "cómo estudias",
+   "resultado": "Tus hábitos de estudio",
+   "fuente": "Cuestionario propio de AURZANE de hábitos de estudio, con las mismas 7 áreas que en OVP.",
+   "porArea": "Por área",
+   "mejorar": "Qué puedes mejorar",
+   "todoBien": "Sigue así",
+   "banda": {
+    "low": "Tus hábitos tienen mucho margen para mejorar",
+    "medium": "Tienes una base, con puntos que reforzar",
+    "high": "Tus hábitos de estudio son sólidos"
+   },
+   "nivel": {
+    "low": "Bajo",
+    "medium": "Medio",
+    "high": "Alto"
+   }
+  }
+ },
+ "borrar": {
+  "titulo": "Borrar mi cuenta y mis datos",
+  "intro": "Puedes borrar tus datos de este móvil al momento o pedir que borremos tu cuenta AURZANE ID y todo lo guardado en la nube.",
+  "movilTitulo": "Borrar los datos de este móvil",
+  "movilTexto": "Se borran tu perfil, tus resultados, tus favoritos y los tests a medias, y se cierra la sesión. Tu cuenta sigue existiendo.",
+  "movilBoton": "Borrar los datos del móvil",
+  "cuentaTitulo": "Borrar mi cuenta AURZANE ID",
+  "cuentaTexto": "Se borran al momento tus datos de esta app en la nube y pedimos el borrado de la cuenta {{correo}}, que se completa en un máximo de 30 días.",
+  "sinCuenta": "No has entrado con ninguna cuenta en este móvil. Si tienes cuenta y quieres borrarla, entra primero o escríbenos a hola@aurzane.com desde su correo.",
+  "cuentaBoton": "Pedir el borrado de mi cuenta",
+  "masInfo": "Más información y otras formas de pedirlo",
+  "confirmaMovil": "¿Borrar los datos de este móvil?",
+  "confirmaMovilTexto": "No se puede deshacer. Perderás los resultados y favoritos que no estén guardados en tu cuenta.",
+  "confirmaCuenta": "¿Borrar tu cuenta?",
+  "confirmaCuentaTexto": "Se enviará la petición y se borrarán también los datos de este móvil. Perderás el acceso a aurzane.com y a todas las apps con esta cuenta.",
+  "si": "Sí, borrar",
+  "asunto": "Borrar mi cuenta",
+  "cuerpo": "Hola, quiero borrar mi cuenta AURZANE ID y todos mis datos. Correo de la cuenta: {{correo}}",
+  "hechoCuenta": "Petición registrada: tus datos en la nube ya están borrados y la cuenta se borrará en un máximo de 30 días.",
+  "hechoMovil": "Datos de este móvil borrados."
+ },
+ "error": {
+  "titulo": "Algo ha fallado",
+  "texto": "No hemos perdido tus datos. Prueba otra vez; si se repite, envíanos una captura de esta pantalla a hola@aurzane.com.",
+  "reintentar": "Reintentar",
+  "inicio": "Volver al inicio"
+ },
+ "errores": {
+  "credenciales": "El correo o la contraseña no coinciden. Si creaste tu cuenta con Google, usa «Continuar con Google» o crea una contraseña con «Olvidé mi contraseña».",
+  "yaExiste": "Ya hay una cuenta AURZANE ID con este correo (quizá la creaste en aurzane.com). Entra con ella o recupera la contraseña.",
+  "claveDebil": "La contraseña es muy fácil de adivinar. Usa al menos 8 caracteres y mezcla letras y números.",
+  "demasiados": "Demasiados intentos seguidos. Espera unos minutos y prueba de nuevo.",
+  "sinConexion": "No hay conexión a internet. Revisa el wifi o los datos y prueba de nuevo.",
+  "sinConfirmar": "Falta confirmar tu correo. Te enviamos de nuevo el enlace.",
+  "correoInvalido": "Ese correo no parece válido. Revísalo.",
+  "googleCancelado": "Se canceló el acceso con Google. Puedes probar otra vez o usar tu correo.",
+  "enlace": "El enlace ya no es válido o caducó. Pide uno nuevo.",
+  "servicio": "El servicio de cuentas no responde ahora. Puedes seguir sin cuenta y entrar más tarde; no pierdes nada.",
+  "general": "Algo falló. Revisa los datos y prueba de nuevo."
+ },
+ "plan": {
+  "orientativo": "Meses orientativos: las fechas exactas cambian cada año. Confírmalas siempre en la web oficial.",
+  "hechos": "{{n}} de {{total}} hechos",
+  "sinCalendario": "Cada universidad fija sus fechas: revísalas en su web.",
+  "requisitosUni": "Requisitos de tus universidades",
+  "consejoFavoritos": "Guarda universidades en Explorar y aquí aparecerán los pasos de cada país.",
+  "anadirPais": "Añadir un país a mi plan",
+  "quitarPais": "Quitar"
+ }
+}

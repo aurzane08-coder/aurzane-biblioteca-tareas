@@ -1,0 +1,44 @@
+name: Idiomas de las apps (traducción automática)
+# Traduce sola la interfaz de las apps AURZANE a 20 idiomas con Gemini a partir del español (apps-idiomas/es.json) y la
+# publica en nexus.aurzane.com/app-idiomas/. La app la baja al elegir el idioma: sin publicar otra versión ni traducir a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      idiomas: { description: 'Opcional: solo estos idiomas (fr de ...)', default: '' }
+  push:
+    branches: [main]
+    paths: ['apps-idiomas/es.json', 'apps-idiomas/en.json', 'apps-idiomas/traducir.py', '.github/workflows/apps-idiomas.yml']
+  schedule:
+    - cron: '23 4 * * 3'   # cada miércoles: completa lo que quedó sin traducir
+permissions:
+  contents: write
+concurrency: apps-idiomas
+jobs:
+  traducir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u apps-idiomas/traducir.py ${{ github.event.inputs.idiomas }}
+      - name: Guardar traducciones
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add apps-idiomas/salida
+          git commit -m "apps: traducciones de la interfaz" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
+      - name: Publicar en nexus.aurzane.com/app-idiomas/
+        if: env.SG_KEY != ''
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          $SSH "$SG_USER@$SG_HOST" 'mkdir -p www/nexus.aurzane.com/public_html/app-idiomas'
+          rsync -az --checksum --exclude '*.huellas.json' -e "$SSH" apps-idiomas/salida/ "$SG_USER@$SG_HOST:www/nexus.aurzane.com/public_html/app-idiomas/"
+          echo "::notice title=Idiomas::$(python3 -c "import json;print(', '.join(json.load(open('apps-idiomas/salida/idiomas.json'))))")"
