@@ -224,7 +224,8 @@
     "favoritos": "Saved",
     "solicitudes": "Steps",
     "calendario": "Calendar",
-    "documentos": "Documents"
+    "documentos": "Documents",
+    "seguimiento": "My applications"
    },
    "vacio": {
     "favoritos": "Save degrees and universities to compare them later.",
@@ -723,5 +724,57 @@
    "t": "Fine-tune your recommendations",
    "d": "Add countries, languages and budget to your profile"
   }
+ },
+ "seguimiento": {
+  "texto": "Note every university, scholarship or programme you apply to and mark where it stands. With a deadline, we remind you 7 days and 1 day before.",
+  "anadir": "Add application",
+  "vacio": "You are not tracking any application yet",
+  "vacioTexto": "Add one here, from a university page or from Scholarships.",
+  "deFavoritos": "From your saved universities",
+  "otra": "Another scholarship, university or programme",
+  "tipos": {
+   "universidad": "University",
+   "beca": "Scholarship",
+   "programa": "Programme"
+  },
+  "nombre": "Name",
+  "nombreEjemplo": "E.g. Chevening Scholarship 2027",
+  "guardar": "Save",
+  "enQuePunto": "Where are you at?",
+  "estados": {
+   "pensando": "Interested",
+   "preparando": "Preparing documents",
+   "enviada": "Application sent",
+   "entrevista": "Interview or test",
+   "espera": "Waiting for an answer",
+   "admitido": "Admitted",
+   "rechazado": "Not admitted"
+  },
+  "estadosTexto": {
+   "pensando": "Still thinking about it",
+   "preparando": "Gathering papers, letter or exam",
+   "enviada": "Already submitted",
+   "entrevista": "I have an interview, exam or test",
+   "espera": "Results pending",
+   "admitido": "They accepted me!",
+   "rechazado": "Not this time, there are more options"
+  },
+  "plazo": "Deadline",
+  "plazoTexto": "We remind you 7 days and 1 day before. Always confirm it on the official website.",
+  "fechaMal": "Write the date like this: 31/03/2027",
+  "nota": "Notes (documents, contacts...)",
+  "historial": "History",
+  "verUni": "See university",
+  "web": "Official website",
+  "quitar": "Remove",
+  "quedan": "{{n}} days left · {{fecha}}",
+  "vencido": "Deadline passed · {{fecha}}",
+  "aviso7": "7 days left until your deadline",
+  "aviso1": "Your deadline ends tomorrow",
+  "avisoCuerpo": "Check your documents in My plan.",
+  "seguirUni": "Track my application to this university",
+  "verMiSolicitud": "See my application",
+  "seguirBeca": "Track this scholarship",
+  "formatoFecha": "DD/MM/YYYY"
  }
 }

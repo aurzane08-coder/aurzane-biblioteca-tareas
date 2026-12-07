@@ -224,7 +224,8 @@
     "favoritos": "Favoritos",
     "solicitudes": "Pasos",
     "calendario": "Calendario",
-    "documentos": "Documentos"
+    "documentos": "Documentos",
+    "seguimiento": "Mis solicitudes"
    },
    "vacio": {
     "favoritos": "Guarda carreras y universidades para compararlas después.",
@@ -723,5 +724,57 @@
    "t": "Afina tus recomendaciones",
    "d": "Añade países, idiomas y presupuesto a tu perfil"
   }
+ },
+ "seguimiento": {
+  "texto": "Apunta cada universidad, beca o programa al que te presentas y marca en qué punto está. Con fecha límite, te avisamos 7 días y 1 día antes.",
+  "anadir": "Añadir solicitud",
+  "vacio": "Aún no sigues ninguna solicitud",
+  "vacioTexto": "Añade una desde aquí, desde la ficha de una universidad o desde Becas.",
+  "deFavoritos": "De tus universidades guardadas",
+  "otra": "Otra beca, universidad o programa",
+  "tipos": {
+   "universidad": "Universidad",
+   "beca": "Beca",
+   "programa": "Programa"
+  },
+  "nombre": "Nombre",
+  "nombreEjemplo": "Ej.: Beca Fundación Carolina 2027",
+  "guardar": "Guardar",
+  "enQuePunto": "¿En qué punto estás?",
+  "estados": {
+   "pensando": "Me interesa",
+   "preparando": "Preparando documentos",
+   "enviada": "Solicitud enviada",
+   "entrevista": "Entrevista o prueba",
+   "espera": "Esperando respuesta",
+   "admitido": "Admitido",
+   "rechazado": "No admitido"
+  },
+  "estadosTexto": {
+   "pensando": "Todavía lo estoy valorando",
+   "preparando": "Reuniendo papeles, carta o examen",
+   "enviada": "Ya la presenté",
+   "entrevista": "Tengo entrevista, examen o prueba",
+   "espera": "Pendiente de resultados",
+   "admitido": "¡Me aceptaron!",
+   "rechazado": "Esta vez no, hay más opciones"
+  },
+  "plazo": "Fecha límite",
+  "plazoTexto": "Te avisamos 7 días y 1 día antes. Confírmala siempre en la web oficial.",
+  "fechaMal": "Escribe la fecha así: 31/03/2027",
+  "nota": "Notas (documentos, contactos...)",
+  "historial": "Historial",
+  "verUni": "Ver universidad",
+  "web": "Web oficial",
+  "quitar": "Quitar",
+  "quedan": "Quedan {{n}} días · {{fecha}}",
+  "vencido": "Plazo pasado · {{fecha}}",
+  "aviso7": "Quedan 7 días para tu plazo",
+  "aviso1": "Mañana termina tu plazo",
+  "avisoCuerpo": "Revisa tus documentos en Mi plan.",
+  "seguirUni": "Seguir mi solicitud a esta universidad",
+  "verMiSolicitud": "Ver mi solicitud",
+  "seguirBeca": "Seguir esta beca",
+  "formatoFecha": "DD/MM/AAAA"
  }
 }
