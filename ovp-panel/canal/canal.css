@@ -1,7 +1,9 @@
 /* Canal del colegio (AURZANE OVP). Lo usan colegio.html (DECE) y portal.html (estudiantes). */
 .cn{--cn-bg:var(--navy-2,#12251F);--cn-bg2:var(--navy-3,#152C24);--cn-bg3:var(--navy-4,#19332B);--cn-ink:var(--ink,#F5F3EE);--cn-ink2:var(--ink-2,#CACDCC);
-  --cn-ink3:#A9ABA6;--cn-line:var(--line,rgba(202,205,204,.09));--cn-line2:var(--line-2,rgba(202,205,204,.16));--cn-oro:var(--gold-light,#DDD1B9);--cn-oro2:var(--gold,#C7B99B);
-  --cn-osc:#0E1513;color:var(--cn-ink);font-family:'Instrument Sans',sans-serif}
+  --cn-ink3:var(--ink-3,#A9ABA6);--cn-line:var(--line,rgba(202,205,204,.09));--cn-line2:var(--line-2,rgba(202,205,204,.16));--cn-oro:var(--gold-light,#DDD1B9);--cn-oro2:var(--gold,#C7B99B);
+  --cn-osc:var(--navy,#0E1513);--cn-err:#F2B3A7;--cn-on:rgba(221,209,185,.14);color:var(--cn-ink);font-family:'Instrument Sans',sans-serif}
+/* modo claro (por defecto en AURZANE): bordes visibles, rojo legible y acento oscuro */
+html.az-claro:not([data-tema="oscuro"]) .cn{--cn-line2:rgba(37,39,36,.2);--cn-err:#A3392B;--cn-on:rgba(24,61,50,.09)}
 .cn *{box-sizing:border-box}
 .cn [hidden]{display:none!important}
 .cn h2,.cn h3,.cn h4{font-family:'Bodoni Moda',serif;font-weight:500;line-height:1.2;margin:0}
@@ -17,9 +19,9 @@
 .cn-b svg{width:16px;height:16px;flex:none}
 .cn-b.p{background:linear-gradient(135deg,var(--cn-oro),var(--cn-oro2));color:var(--cn-osc);border-color:transparent}
 .cn-b.p:hover{filter:brightness(1.06);color:var(--cn-osc)}
-.cn-b.on{background:rgba(221,209,185,.14);border-color:var(--cn-oro);color:var(--cn-oro)}
+.cn-b.on{background:var(--cn-on);border-color:var(--cn-oro);color:var(--cn-oro)}
 .cn-b.s{min-height:36px;padding:7px 12px;font-size:.8rem}
-.cn-b.peligro:hover{border-color:#E59A8C;color:#F2B3A7}
+.cn-b.peligro:hover{border-color:var(--cn-err);color:var(--cn-err)}
 .cn-b[disabled]{opacity:.55;cursor:wait}
 .cn-b .n{font-variant-numeric:tabular-nums;opacity:.85}
 
@@ -44,7 +46,7 @@
 /* tarjetas */
 .cn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 .cn-card{background:var(--cn-bg);border:1px solid var(--cn-line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-.cn-card.fij{border-color:rgba(221,209,185,.45);box-shadow:0 0 0 1px rgba(221,209,185,.12)}
+.cn-card.fij{border-color:var(--cn-oro)}
 .cn-card.ret{opacity:.62}
 .cn-foto{position:relative;aspect-ratio:16/8;background:var(--cn-bg3);overflow:hidden}
 .cn-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -107,7 +109,7 @@
 .cn-form .chk input{width:20px;height:20px;accent-color:var(--cn-oro2);flex:none}
 .cn-cuenta{font-size:.72rem;color:var(--cn-ink3);text-align:right;margin-top:-4px}
 .cn-msg{font-size:.84rem;min-height:1.2em}
-.cn-msg.err{color:#F2B3A7}
+.cn-msg.err{color:var(--cn-err)}
 .cn-msg.ok{color:var(--cn-oro)}
 .cn-preg{background:var(--cn-bg2);border-radius:14px;padding:12px;display:grid;gap:8px}
 .cn-preg p.nota{font-size:.76rem;color:var(--cn-ink3)}
@@ -120,7 +122,7 @@
 .cn-fotos{display:flex;gap:8px;flex-wrap:wrap}
 .cn-fotos button{width:92px;height:58px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:var(--cn-bg3)}
 .cn-fotos button img{width:100%;height:100%;object-fit:cover;display:block}
-.cn-fotos button[aria-pressed=true]{border-color:var(--cn-oro);box-shadow:0 0 0 2px rgba(221,209,185,.3)}
+.cn-fotos button[aria-pressed=true]{border-color:var(--cn-oro);box-shadow:0 0 0 2px var(--cn-on)}
 .cn-editor{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:22px;align-items:start;background:var(--cn-bg2);border:1px solid var(--cn-line2);border-radius:18px;padding:20px;margin-bottom:22px}
 .cn-editor .prev{position:sticky;top:16px}
 .cn-editor .prev>p{font-size:.76rem;color:var(--cn-ink3);margin-bottom:8px;font-weight:600}
@@ -137,14 +139,14 @@
 /* preguntas del DECE */
 .cn-pq{display:grid;gap:14px}
 .cn-pq article{background:var(--cn-bg);border:1px solid var(--cn-line);border-radius:16px;padding:16px;display:grid;gap:10px}
-.cn-pq article.pend{border-color:rgba(221,209,185,.4)}
+.cn-pq article.pend{border-color:var(--cn-oro)}
 .cn-pq .quien{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.8rem;color:var(--cn-ink2)}
 .cn-pq .quien b{color:var(--cn-ink);font-size:.92rem}
 .cn-pq blockquote{margin:0;font-size:.96rem;line-height:1.55;border-left:3px solid var(--cn-oro);padding:2px 0 2px 12px;color:var(--cn-ink);white-space:pre-line;overflow-wrap:anywhere}
 .cn-pq .resp{background:var(--cn-bg2);border-radius:12px;padding:10px 12px;font-size:.88rem;color:var(--cn-ink2);white-space:pre-line}
 .cn-estado{font:700 .72rem 'Instrument Sans',sans-serif;padding:3px 9px;border-radius:99px;border:1px solid var(--cn-line2);color:var(--cn-ink2)}
 .cn-estado.pend{background:var(--cn-oro);color:var(--cn-osc);border-color:var(--cn-oro)}
-.cn-estado.ok{border-color:rgba(221,209,185,.5);color:var(--cn-oro)}
+.cn-estado.ok{border-color:var(--cn-oro);color:var(--cn-oro)}
 
 /* mis preguntas (estudiante) */
 .cn-mis{display:grid;gap:10px}
@@ -163,13 +165,13 @@
 .cn-nota{font-size:.78rem;color:var(--cn-ink3);margin-top:12px;display:flex;gap:8px;align-items:flex-start}
 .cn-nota svg{width:15px;height:15px;flex:none;margin-top:2px}
 .cn-pop{position:relative;display:inline-block}
-.cn-pop-m{position:absolute;bottom:calc(100% + 6px);left:0;z-index:20;background:#F7F4EC;color:#0E1513;border-radius:12px;padding:6px;display:grid;gap:2px;min-width:220px;box-shadow:0 14px 34px -10px rgba(0,0,0,.6)}
+.cn-pop-m{border:1px solid rgba(14,21,19,.15);position:absolute;bottom:calc(100% + 6px);left:0;z-index:20;background:#F7F4EC;color:#0E1513;border-radius:12px;padding:6px;display:grid;gap:2px;min-width:220px;box-shadow:0 14px 34px -10px rgba(0,0,0,.6)}
 .cn-pop-m a,.cn-pop-m button{display:block;text-align:left;padding:9px 11px;border-radius:8px;color:#0E1513;text-decoration:none;font:600 .84rem 'Instrument Sans',sans-serif;background:none;border:0;cursor:pointer;width:100%}
 .cn-pop-m a:hover,.cn-pop-m button:hover{background:rgba(14,21,19,.08)}
-.cn-confirma{display:inline-flex;gap:6px;align-items:center;font-size:.8rem;color:#F2B3A7}
+.cn-confirma{display:inline-flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:.8rem;color:var(--cn-err)}
 
 /* tira de novedades en el Inicio del portal */
-.cn-tira{display:flex;align-items:center;gap:14px;background:var(--cn-bg2);border:1px solid rgba(221,209,185,.4);border-radius:16px;padding:12px 14px;margin:0 0 22px;cursor:pointer;width:100%;text-align:left;color:var(--cn-ink);font-family:inherit}
+.cn-tira{display:flex;align-items:center;gap:14px;background:var(--cn-bg2);border:1px solid var(--cn-oro);border-radius:16px;padding:12px 14px;margin:0 0 22px;cursor:pointer;width:100%;text-align:left;color:var(--cn-ink);font-family:inherit}
 .cn-tira:hover{border-color:var(--cn-oro)}
 .cn-tira img{width:54px;height:54px;border-radius:12px;object-fit:cover;flex:none}
 .cn-tira b{display:block;font-size:.95rem}
@@ -182,7 +184,7 @@
 @media (prefers-reduced-motion:reduce){.cn *{transition:none!important}}
 
 /* aviso flotante del panel del colegio */
-.cn-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:1000;max-width:min(92vw,520px);
+.cn-toast{border:1px solid rgba(14,21,19,.18);position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:1000;max-width:min(92vw,520px);
   background:#F7F4EC;color:#0E1513;border-radius:12px;padding:12px 18px;font:600 .9rem 'Instrument Sans',sans-serif;box-shadow:0 14px 34px -10px rgba(0,0,0,.6);transition:opacity .2s,transform .2s}
 .cn-toast.ver{opacity:1;transform:translate(-50%,0)}
 .cn-toast.err{background:#F6D5CE}
