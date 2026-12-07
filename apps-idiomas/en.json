@@ -776,5 +776,55 @@
   "verMiSolicitud": "See my application",
   "seguirBeca": "Track this scholarship",
   "formatoFecha": "DD/MM/YYYY"
+ },
+ "becasFichas": {
+  "titulo": "Scholarships for your profile",
+  "texto": "International scholarships matched to your profile. We look for {{nivel}} scholarships, based on your latest degree. Tap a scholarship to see why it fits and what it asks for.",
+  "completaPerfil": "Add your nationality, degree and languages to your profile to improve the match.",
+  "filtro": {
+   "todas": "All",
+   "alta": "Good match",
+   "media": "Check requirements"
+  },
+  "nivel": {
+   "alta": "Good match",
+   "media": "Check",
+   "no": "Not a match"
+  },
+  "cobertura": {
+   "completa": "Fully funded",
+   "parcial": "Partial funding",
+   "variable": "Funding depends on the call"
+  },
+  "destinos": {
+   "eu": "Several European countries",
+   "varios": "Several countries"
+  },
+  "motivos": {
+   "destino": "It is in {{pais}}, one of your countries of interest.",
+   "nivel": "It does not offer {{nivel}} scholarships, which is your next step.",
+   "pais": "Your nationality is not among the eligible countries.",
+   "socios": "Only for countries with an open call: check that yours is on the list.",
+   "sinNacionalidad": "Add your nationality to know whether you can apply.",
+   "idioma": "Studies are in {{idiomas}} and your profile does not show that language at B2 or higher yet.",
+   "idiomaOk": "You speak one of its study languages ({{idiomas}})."
+  },
+  "requisitos": "What they usually ask for",
+  "req": {
+   "titulo": "A previous university degree",
+   "experiencia": "Work experience",
+   "idioma": "A language certificate",
+   "retorno": "A commitment to return to your country afterwards",
+   "edad": "An age limit",
+   "universidad": "Nomination by a university in the host country"
+  },
+  "aviso": "Requirements change every year: always confirm them in the official call.",
+  "convocatoria": "See the official call",
+  "siguiendo": "Following",
+  "vacio": "We could not load the scholarships. Check your connection.",
+  "entrada": {
+   "t": "International scholarships for your profile",
+   "d": "Chevening, Fulbright, DAAD, Erasmus Mundus and more, with your match"
+  }
  }
 }

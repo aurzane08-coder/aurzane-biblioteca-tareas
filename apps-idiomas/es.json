@@ -776,5 +776,55 @@
   "verMiSolicitud": "Ver mi solicitud",
   "seguirBeca": "Seguir esta beca",
   "formatoFecha": "DD/MM/AAAA"
+ },
+ "becasFichas": {
+  "titulo": "Becas para tu perfil",
+  "texto": "Becas internacionales cruzadas con tu perfil. Buscamos becas de {{nivel}}, según tu último título. Toca una beca para ver por qué encaja y qué piden.",
+  "completaPerfil": "Completa tu nacionalidad, título e idiomas en tu perfil para afinar la compatibilidad.",
+  "filtro": {
+   "todas": "Todas",
+   "alta": "Encajan contigo",
+   "media": "Revisa requisitos"
+  },
+  "nivel": {
+   "alta": "Encaja",
+   "media": "Revisa",
+   "no": "No encaja"
+  },
+  "cobertura": {
+   "completa": "Cubre todo",
+   "parcial": "Ayuda parcial",
+   "variable": "Cobertura según la convocatoria"
+  },
+  "destinos": {
+   "eu": "Varios países de Europa",
+   "varios": "Varios países"
+  },
+  "motivos": {
+   "destino": "Es en {{pais}}, uno de tus países de interés.",
+   "nivel": "No ofrece becas de {{nivel}}, que es lo que te toca estudiar.",
+   "pais": "Tu nacionalidad no está entre los países que pueden pedirla.",
+   "socios": "Solo para países con convocatoria abierta: comprueba que el tuyo esté en la lista.",
+   "sinNacionalidad": "Añade tu nacionalidad para saber si puedes pedirla.",
+   "idioma": "Piden estudiar en {{idiomas}} y aún no tienes ese idioma con nivel B2 o más en tu perfil.",
+   "idiomaOk": "Hablas uno de sus idiomas de estudio ({{idiomas}})."
+  },
+  "requisitos": "Qué suelen pedir",
+  "req": {
+   "titulo": "Título universitario previo",
+   "experiencia": "Experiencia laboral",
+   "idioma": "Certificado de idioma",
+   "retorno": "Compromiso de volver a tu país al terminar",
+   "edad": "Límite de edad",
+   "universidad": "La propone una universidad del país de destino"
+  },
+  "aviso": "Los requisitos cambian cada año: confírmalos siempre en la convocatoria oficial.",
+  "convocatoria": "Ver la convocatoria oficial",
+  "siguiendo": "La sigues",
+  "vacio": "No pudimos cargar las becas. Revisa tu conexión.",
+  "entrada": {
+   "t": "Becas internacionales para tu perfil",
+   "d": "Chevening, Fulbright, DAAD, Erasmus Mundus y más, con su compatibilidad"
+  }
  }
 }
