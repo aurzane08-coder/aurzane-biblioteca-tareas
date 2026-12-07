@@ -636,7 +636,8 @@
   "requisitosUni": "Requisitos de tus universidades",
   "consejoFavoritos": "Guarda universidades en Explorar y aquí aparecerán los pasos de cada país.",
   "anadirPais": "Añadir un país a mi plan",
-  "quitarPais": "Quitar"
+  "quitarPais": "Quitar",
+  "avisarme": "Avisarme de esta fecha"
  },
  "paraTi": {
   "titulo": "Para ti",
@@ -742,7 +743,8 @@
   "tipos": {
    "universidad": "Universidad",
    "beca": "Beca",
-   "programa": "Programa"
+   "programa": "Programa",
+   "plazo": "Fecha del calendario"
   },
   "nombre": "Nombre",
   "nombreEjemplo": "Ej.: Beca Fundación Carolina 2027",
@@ -873,6 +875,103 @@
   "entrada": {
    "t": "Programas: intercambios, voluntariado y prácticas",
    "d": "Erasmus+, AFS, IAESTE, AIESEC, Naciones Unidas y más"
+  }
+ },
+ "vida": {
+  "titulo": "Vivir y estudiar fuera",
+  "texto": "Lo que hay que preparar para estudiar en otro país. Elige el país para ver sus webs oficiales.",
+  "oficiales": "Webs oficiales de {{pais}}",
+  "sinEnlaces": "Aún no tenemos webs oficiales de este país. Consulta la embajada o el consulado en tu país.",
+  "aviso": "Los requisitos cambian: confírmalos siempre en la web oficial o en la embajada.",
+  "tipos": {
+   "visado": "Visado",
+   "estudiar": "Estudiar en el país",
+   "trabajo": "Trabajo y normas",
+   "salud": "Salud"
+  },
+  "entrada": "Vivir y estudiar en {{pais}}",
+  "s": {
+   "visado": {
+    "t": "Visado o permiso de estudios",
+    "p1": "Casi todos los países piden un visado o permiso de estudiante si vienes de fuera. Se pide en la embajada o el consulado, o en línea.",
+    "p2": "Normalmente piden la carta de admisión de la universidad, el pasaporte vigente, dinero suficiente para vivir y un seguro médico.",
+    "p3": "Empieza en cuanto tengas la admisión: la cita y la respuesta pueden tardar semanas o meses.",
+    "p4": "Guarda copias digitales de todo y revisa si tienes que traducir o legalizar documentos (apostilla)."
+   },
+   "seguro": {
+    "t": "Seguro médico",
+    "p1": "Suele ser obligatorio para el visado. Algunos países tienen un seguro público para estudiantes y otros piden uno privado.",
+    "p2": "Comprueba que cubra hospitalización, urgencias y repatriación, y que valga desde el primer día.",
+    "p3": "Pregunta en la universidad: muchas tienen un seguro para estudiantes o recomiendan uno."
+   },
+   "alojamiento": {
+    "t": "Alojamiento",
+    "p1": "Opciones habituales: residencias universitarias, piso compartido o familia anfitriona.",
+    "p2": "Las residencias se llenan pronto: solicítalas en cuanto te admitan.",
+    "p3": "Desconfía de quien pide pagar antes de ver el piso o firmar un contrato. Usa las bolsas de vivienda de la universidad."
+   },
+   "trabajo": {
+    "t": "Trabajar mientras estudias",
+    "p1": "Muchos países dejan trabajar a los estudiantes extranjeros unas horas a la semana, pero cada país tiene sus límites.",
+    "p2": "Consulta las normas en la web oficial de inmigración antes de aceptar un trabajo: incumplirlas puede costarte el visado.",
+    "p3": "Las prácticas de la propia carrera suelen tener reglas distintas: pregunta en la universidad."
+   },
+   "dinero": {
+    "t": "Dinero y coste de vida",
+    "p1": "Calcula matrícula, alojamiento, comida, transporte, seguro y material para todo el curso.",
+    "p2": "Muchos visados piden demostrar que tienes ese dinero en una cuenta o con una beca.",
+    "p3": "Abre una cuenta en el país al llegar y evita comisiones de cambio usando cuentas o tarjetas para viajeros."
+   },
+   "llegar": {
+    "t": "Al llegar",
+    "p1": "Registra tu domicilio y tu permiso de residencia si el país lo exige, normalmente en las primeras semanas.",
+    "p2": "Ve a la oficina internacional de tu universidad: te guían con trámites, alojamiento y actividades.",
+    "p3": "Ten a mano los teléfonos de emergencia y de tu embajada."
+   }
+  }
+ },
+ "guiaSolicitud": {
+  "titulo": "Prepara tu solicitud",
+  "texto": "Cómo preparar los documentos que piden las universidades y becas.",
+  "entrada": {
+   "t": "Carta de motivación, CV y entrevista",
+   "d": "Cómo prepararlos paso a paso"
+  },
+  "europass": "Crear tu CV con Europass",
+  "s": {
+   "carta": {
+    "t": "Carta de motivación",
+    "p1": "Primer párrafo: quién eres y a qué programa o beca te presentas.",
+    "p2": "Cuerpo: por qué ese programa y esa universidad, con ejemplos concretos de lo que has hecho (proyectos, voluntariado, logros).",
+    "p3": "Explica qué harás después y cómo te ayuda este paso a conseguirlo.",
+    "p4": "Escríbela para cada programa: una carta genérica se nota. Una página suele bastar.",
+    "p5": "Pide a alguien que la lea y revisa la ortografía antes de enviarla."
+   },
+   "cv": {
+    "t": "Currículum académico",
+    "p1": "Orden habitual: datos de contacto, formación, experiencia, idiomas, competencias y logros.",
+    "p2": "Empieza por lo más reciente y pon fechas claras.",
+    "p3": "Incluye proyectos, premios, voluntariado y actividades, aunque no sean trabajos pagados.",
+    "p4": "En Europa se usa mucho el formato Europass. En otros países basta un CV claro de una o dos páginas."
+   },
+   "recomendacion": {
+    "t": "Cartas de recomendación",
+    "p1": "Pídelas a profesores o jefes que te conozcan bien, no solo a quien tenga el cargo más alto.",
+    "p2": "Pídelas con varias semanas de margen y dales tu CV y la descripción del programa.",
+    "p3": "Agradece siempre y cuéntales el resultado."
+   },
+   "entrevista": {
+    "t": "Entrevista",
+    "p1": "Prepara respuestas sobre por qué ese programa, tus metas y un reto que hayas superado.",
+    "p2": "Investiga la universidad y ten dos o tres preguntas propias.",
+    "p3": "Si es en línea, prueba la conexión, la cámara y el sonido antes, en un lugar tranquilo."
+   },
+   "idioma": {
+    "t": "Certificados de idioma",
+    "p1": "Muchas universidades y becas piden un certificado oficial (por ejemplo, de inglés, francés o alemán) con un nivel mínimo.",
+    "p2": "Mira qué examen aceptan y qué nivel piden antes de inscribirte.",
+    "p3": "Reserva la fecha con tiempo: los resultados pueden tardar semanas."
+   }
   }
  }
 }

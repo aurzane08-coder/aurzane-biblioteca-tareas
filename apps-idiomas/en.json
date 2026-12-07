@@ -636,7 +636,8 @@
   "requisitosUni": "Requirements of your universities",
   "consejoFavoritos": "Save universities in Explore and the steps for each country will appear here.",
   "anadirPais": "Add a country to my plan",
-  "quitarPais": "Remove"
+  "quitarPais": "Remove",
+  "avisarme": "Remind me of this date"
  },
  "paraTi": {
   "titulo": "For you",
@@ -742,7 +743,8 @@
   "tipos": {
    "universidad": "University",
    "beca": "Scholarship",
-   "programa": "Programme"
+   "programa": "Programme",
+   "plazo": "Calendar date"
   },
   "nombre": "Name",
   "nombreEjemplo": "E.g. Chevening Scholarship 2027",
@@ -873,6 +875,103 @@
   "entrada": {
    "t": "Programmes: exchanges, volunteering and internships",
    "d": "Erasmus+, AFS, IAESTE, AIESEC, the United Nations and more"
+  }
+ },
+ "vida": {
+  "titulo": "Living and studying abroad",
+  "texto": "What to prepare to study in another country. Choose the country to see its official websites.",
+  "oficiales": "Official websites of {{pais}}",
+  "sinEnlaces": "We do not have official websites for this country yet. Check with its embassy or consulate in your country.",
+  "aviso": "Requirements change: always confirm them on the official website or with the embassy.",
+  "tipos": {
+   "visado": "Visa",
+   "estudiar": "Studying in the country",
+   "trabajo": "Work and rules",
+   "salud": "Health"
+  },
+  "entrada": "Living and studying in {{pais}}",
+  "s": {
+   "visado": {
+    "t": "Student visa or permit",
+    "p1": "Almost every country asks for a student visa or permit if you come from abroad. You apply at the embassy or consulate, or online.",
+    "p2": "They usually ask for the university's admission letter, a valid passport, enough money to live on and health insurance.",
+    "p3": "Start as soon as you are admitted: the appointment and the decision can take weeks or months.",
+    "p4": "Keep digital copies of everything and check whether documents must be translated or legalised (apostille)."
+   },
+   "seguro": {
+    "t": "Health insurance",
+    "p1": "It is usually required for the visa. Some countries have public insurance for students and others ask for private cover.",
+    "p2": "Check that it covers hospital care, emergencies and repatriation, and that it is valid from day one.",
+    "p3": "Ask the university: many have student insurance or recommend one."
+   },
+   "alojamiento": {
+    "t": "Accommodation",
+    "p1": "Common options: university residences, shared flats or a host family.",
+    "p2": "Residences fill up quickly: apply as soon as you are admitted.",
+    "p3": "Be wary of anyone asking for payment before you see the flat or sign a contract. Use the university's housing service."
+   },
+   "trabajo": {
+    "t": "Working while you study",
+    "p1": "Many countries let international students work some hours a week, but each country has its own limits.",
+    "p2": "Check the rules on the official immigration website before accepting a job: breaking them can cost you your visa.",
+    "p3": "Internships that are part of your degree often have different rules: ask the university."
+   },
+   "dinero": {
+    "t": "Money and cost of living",
+    "p1": "Budget for tuition, accommodation, food, transport, insurance and materials for the whole year.",
+    "p2": "Many visas ask you to prove you have that money in an account or through a scholarship.",
+    "p3": "Open a local account when you arrive and avoid exchange fees with accounts or cards for travellers."
+   },
+   "llegar": {
+    "t": "When you arrive",
+    "p1": "Register your address and residence permit if the country requires it, usually in the first weeks.",
+    "p2": "Visit your university's international office: they help with paperwork, housing and activities.",
+    "p3": "Keep emergency numbers and your embassy's contact at hand."
+   }
+  }
+ },
+ "guiaSolicitud": {
+  "titulo": "Prepare your application",
+  "texto": "How to prepare the documents universities and scholarships ask for.",
+  "entrada": {
+   "t": "Motivation letter, CV and interview",
+   "d": "How to prepare them step by step"
+  },
+  "europass": "Create your CV with Europass",
+  "s": {
+   "carta": {
+    "t": "Motivation letter",
+    "p1": "First paragraph: who you are and which programme or scholarship you are applying for.",
+    "p2": "Body: why that programme and that university, with concrete examples of what you have done (projects, volunteering, achievements).",
+    "p3": "Explain what you will do next and how this step helps you get there.",
+    "p4": "Write it for each programme: a generic letter shows. One page is usually enough.",
+    "p5": "Ask someone to read it and check the spelling before sending it."
+   },
+   "cv": {
+    "t": "Academic CV",
+    "p1": "Usual order: contact details, education, experience, languages, skills and achievements.",
+    "p2": "Start with the most recent and use clear dates.",
+    "p3": "Include projects, awards, volunteering and activities, even if they were not paid jobs.",
+    "p4": "In Europe the Europass format is widely used. Elsewhere a clear one or two page CV is enough."
+   },
+   "recomendacion": {
+    "t": "Recommendation letters",
+    "p1": "Ask teachers or managers who know you well, not just whoever has the highest title.",
+    "p2": "Ask several weeks in advance and give them your CV and the programme description.",
+    "p3": "Always thank them and tell them the result."
+   },
+   "entrevista": {
+    "t": "Interview",
+    "p1": "Prepare answers about why that programme, your goals and a challenge you have overcome.",
+    "p2": "Research the university and have two or three questions of your own.",
+    "p3": "If it is online, test your connection, camera and sound beforehand, somewhere quiet."
+   },
+   "idioma": {
+    "t": "Language certificates",
+    "p1": "Many universities and scholarships ask for an official certificate (for example in English, French or German) at a minimum level.",
+    "p2": "Check which exam they accept and which level they ask for before you register.",
+    "p3": "Book your date early: results can take weeks."
+   }
   }
  }
 }
