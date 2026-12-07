@@ -13,6 +13,10 @@
     feria: [['photo-1523240795612-9a054b0db644', 'Priscilla Du Preez'], ['photo-1562774053-701939374585', 'Michael Marsh'], ['photo-1522202176988-66273c2fd55f', 'Brooke Cagle']],
     beca: [['photo-1607013407627-6ee814329547', 'Leon Wu'], ['photo-1541339907198-e08756dedf3f', 'Pang Yuhao'], ['photo-1525921429624-479b6a26d84d', 'Charles DeLoye']],
     plazo: [['photo-1612367980327-7454a7276aa7', 'Kelly Sikkema'], ['photo-1550592704-6c76defa9985', 'lilartsy'], ['photo-1483546416237-76fd26bbcdd1', 'Jan Kahánek']],
+    // accesos rápidos del panel: fotos propias, que nunca coinciden con las de las publicaciones
+    rapido_charla: [['photo-1596522354195-e84ae3c98731', 'National Asian Culture Center']], rapido_feria: [['photo-1606761568499-6d2451b23c66', 'Dom Fou']],
+    rapido_beca: [['photo-1498079022511-d15614cb1c02', 'Cole Keister']], rapido_plazo: [['photo-1462642109801-4ac2971a3a51', 'Aaron Burden']],
+    rapido_aviso: [['photo-1577896851231-70ef18881754', 'National Cancer Institute']],
     portada: [['photo-1594122230689-45899d9e6f69', 'Wan San Yip'], ['photo-1583373834259-46cc92173cb7', 'Camilo Botia'], ['photo-1633734973050-d6499a977c17', 'Emmanuel Offei']],
     orienta: [['photo-1758600435260-0ff6e67f42a9', 'Vitaly Gariev'], ['photo-1509029032154-54ba8b3216d4', 'Laurenz Kleinheider']],
     aviso: [['photo-1580582932707-520aed937b7b', 'Ivan Aleksic'], ['photo-1543269865-cbf427effbad', 'Brooke Cagle'], ['photo-1503676260728-1c00da094a0b', 'Element5 Digital']]
@@ -368,7 +372,7 @@
         '<button type="button" data-tab="preg" class="' + (np ? 'alerta' : '') + '"><b>' + np + '</b><span>' + (np === 1 ? 'pregunta sin responder' : 'preguntas sin responder') + '</span></button>' +
         '<div><b>' + (D.estudiantes || 0) + '</b><span>' + (D.estudiantes === 1 ? 'estudiante lo ve' : 'estudiantes lo ven') + '</span></div></div></div></header><div class="cn-in">';
       if (!edit) h += '<div class="cn-rapido"><p class="cn-sub" style="margin:0 0 10px">¿Qué quieres anunciar?</p><div class="cn-rapido-g">' + ORDEN.map(function (k) {
-        var f2 = foto(k, 2, 500);   // la tercera foto de cada tipo: así no se repite con las publicaciones
+        var f2 = foto('rapido_' + k, 0, 500);
         return '<button type="button" class="cn-rap" data-nueva="' + k + '" style="' + vars(k) + '"><img src="' + f2.url + '" alt="" loading="lazy" onerror="this.style.display=\'none\'"><span class="et">' + I[k] + E(TIPOS[k].n) + '</span><small>' + E(TIPOS[k].ayuda) + '</small></button>';
       }).join('') + '</div></div>';
       h += '<div class="cn-tabs" role="tablist" aria-label="Canal del colegio">' +
@@ -391,7 +395,7 @@
     /* ----- editor con vista previa ----- */
     function fotoLibre(tipo, sin) {   // la foto de ese tipo menos usada en lo que ya está publicado, para no repetir
       var n = (FOTOS[tipo] || FOTOS.aviso).length, uso = [];
-      for (var i = 0; i < n; i++) uso.push(i === 2 ? 0.5 : 0);
+      for (var i = 0; i < n; i++) uso.push(0);
       ((D && D.publicaciones) || []).forEach(function (p) { if (p.tipo === tipo && !p.retirado && p.id !== sin) uso[(p.foto || 0) % n]++; });
       var m = 0; for (var j = 1; j < n; j++) if (uso[j] < uso[m]) m = j; return m;
     }
