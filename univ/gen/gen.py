@@ -810,6 +810,9 @@ def region_app(iso, u):
 
 def apps_catalogo():
     paises = []
+    # enlaces oficiales de admisión, precios y becas de cada universidad (univ/enlaces_uni.py, semanal)
+    try: _ENL = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'enlaces_uni.json'), encoding='utf-8'))
+    except Exception: _ENL = {}
     for p in ORDEN_P:
         iso = PAISES[p][0]
         if not iso: continue
@@ -827,6 +830,8 @@ def apps_catalogo():
                 'oferta': [[c['n'], c.get('grupo') or '', ambito(c), c.get('mod') or [], c.get('titulo') or '', c.get('cred') or '']
                            for c in u['carreras']] if u['nivel'] == 'programas' else [],
             })
+            _e = {k: v for k, v in (_ENL.get(u['slug']) or {}).items() if k in ('a', 'p', 'b')}
+            if _e: us[-1]['enl'] = _e
         cuerpo = json.dumps({'pais': p, 'iso': iso, 'u': us}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
         version = hashlib.md5(cuerpo.encode()).hexdigest()[:10]
         escribir(f'datos/app/{iso}.json', cuerpo)

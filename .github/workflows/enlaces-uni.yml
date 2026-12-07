@@ -1,0 +1,23 @@
+name: Enlaces oficiales de universidades (admisión, precios, becas)
+# Punto 9 de la app: busca en la web de cada universidad sus páginas de admisión, precios y becas. Por tandas, cada noche.
+on:
+  workflow_dispatch:
+    inputs:
+      minutos: { description: 'minutos de trabajo', default: '50' }
+  schedule:
+    - cron: '17 2 * * *'
+permissions: { contents: write }
+concurrency: enlaces-uni
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/enlaces_uni.py ${{ github.event.inputs.minutos || '50' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/enlaces_uni.json && git commit -m "univ: enlaces oficiales de admisión, precios y becas" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
