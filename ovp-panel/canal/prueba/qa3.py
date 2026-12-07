@@ -4,7 +4,7 @@ sys.path.insert(0,'/tmp/qa/canal'); from qa import rutas
 Q='/tmp/qa/canal'
 CLARO="""(()=>{const h=document.documentElement;h.classList.add('az-claro');h.removeAttribute('data-tema');
 const v={'--bg':'#F2F1ED','--gold':'#183D32','--gold-light':'#183D32','--ink':'#252724','--ink-2':'#45473F','--ink-3':'#5E605A','--line':'rgba(82,84,80,.16)','--line-2':'rgba(202,205,204,.16)','--navy':'#F6F5F0','--navy-2':'#FFFFFF','--navy-3':'#EFEDE6','--navy-4':'#E4E1D8'};
-for(const k in v) h.style.setProperty(k,v[k]); document.body.style.background='#F6F5F0'; document.body.style.color='#252724';})()"""
+const st=document.createElement('style'); st.textContent='html,body,.cw,.main,.app,.shell{'+Object.entries(v).map(([k,x])=>k+':'+x+' !important').join(';')+'} body{background:#F6F5F0!important;color:#252724!important}'; document.head.appendChild(st);})()"""
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
@@ -13,7 +13,7 @@ async def main():
             await pg.goto('http://127.0.0.1:8765/colegio.html?qa=dece'); await pg.wait_for_selector('#canalCol .cn-card')
             await pg.evaluate(CLARO); await pg.evaluate("document.getElementById('cajaCanal').scrollIntoView()")
             await pg.screenshot(path=f'{Q}/c-{suf}-dece.png')
-            await pg.click('#canalCol [data-acc=nueva]'); await pg.wait_for_timeout(400); await pg.click('#cnEd [type=submit]'); await pg.wait_for_timeout(300)
+            await pg.click('#canalCol [data-nueva=charla]'); await pg.wait_for_timeout(400); await pg.click('#cnEd [type=submit]'); await pg.wait_for_timeout(300)
             await (await pg.query_selector('#cnEd')).screenshot(path=f'{Q}/c-{suf}-editor.png')
             await pg.click('#canalCol [data-tab=preg]'); await pg.wait_for_timeout(300)
             await (await pg.query_selector('#cajaCanal')).screenshot(path=f'{Q}/c-{suf}-preg.png')

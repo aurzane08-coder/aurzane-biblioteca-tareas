@@ -49,14 +49,15 @@ def rep(s, ant, nuevo, marca, aviso):
 f = os.path.join(pub, 'colegio.html'); s = open(f, encoding='utf-8').read(); s0 = s
 s = etiquetas(s, r'<script src="informe-export\.js[^"]*"></script>')
 
-CAJA = '''<!-- canal: caja -->
-    <section class="caja" aria-labelledby="tCanal" id="cajaCanal">
-      <h2 id="tCanal" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">Canal del colegio <span id="canalPend" class="cn cn-num" hidden title="Preguntas sin responder"></span></h2>
+BLOQUE = '''<!-- canal: caja -->
+    <section class="caja" aria-label="Canal del colegio" id="cajaCanal" style="padding:0;overflow:hidden">
       <div id="canalCol"></div>
     </section>
-<!-- /canal: caja -->
-    <section class="caja" aria-labelledby="tEst">'''
-s = rep(s, '    <section class="caja" aria-labelledby="tEst">', CAJA, '<!-- canal: caja -->', 'no encuentro la caja «Tus estudiantes» en colegio.html')
+<!-- /canal: caja -->'''
+if '<!-- canal: caja -->' in s:   # versión anterior: se cambia por la nueva (portada con foto dentro del canal)
+    s = re.sub(r'<!-- canal: caja -->.*?<!-- /canal: caja -->', lambda m: BLOQUE, s, count=1, flags=re.S)
+else:
+    s = rep(s, '    <section class="caja" aria-labelledby="tEst">', BLOQUE + '\n    <section class="caja" aria-labelledby="tEst">', '<!-- canal: caja -->', 'no encuentro la caja «Tus estudiantes» en colegio.html')
 s = rep(s, '</main>', '</main>\n<div id="canalToast" class="cn-toast" role="status" aria-live="polite"></div>', 'id="canalToast"', 'no encuentro </main> en colegio.html')
 
 ANT = '      pintar(); colegios(); intereses(id);\n'
@@ -73,11 +74,12 @@ NUEVO2 = '''    /* canal-dece: publicaciones y preguntas de estudiantes (canal.j
       if (!window.AurzaneCanal || !col) { $('cajaCanal').hidden = true; return; }
       $('cajaCanal').hidden = false;
       AurzaneCanal.dece({ sb: sb, el: $('canalCol'), col: col, cursos: cursos, toast: canalAviso,
-        alPendientes: function (n) { var b = $('canalPend'); b.hidden = !n; b.textContent = n ? n + (n === 1 ? ' pregunta' : ' preguntas') : ''; } });
+        alPendientes: function (n) { var b = $('canalPend'); if (!b) return; b.hidden = !n; b.textContent = n ? n + (n === 1 ? ' pregunta' : ' preguntas') : ''; } });
       if (location.hash === '#canal') setTimeout(function () { $('cajaCanal').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300);
     }
 
     // Alta de colegios y accesos: solo en el admin'''
+s = re.sub(r'    /\* canal-dece: publicaciones.*?\n(?=    // Alta de colegios)', '', s, count=1, flags=re.S)   # versión anterior fuera
 s = rep(s, ANT2, NUEVO2, 'function canal(cursos)', 'no encuentro dónde definir el canal en colegio.html')
 guardar('colegio.html', s, s0, 'canal del colegio en el panel')
 

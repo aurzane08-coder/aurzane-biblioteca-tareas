@@ -13,6 +13,7 @@
     feria: [['photo-1523240795612-9a054b0db644', 'Priscilla Du Preez'], ['photo-1562774053-701939374585', 'Michael Marsh'], ['photo-1522202176988-66273c2fd55f', 'Brooke Cagle']],
     beca: [['photo-1607013407627-6ee814329547', 'Leon Wu'], ['photo-1541339907198-e08756dedf3f', 'Pang Yuhao'], ['photo-1525921429624-479b6a26d84d', 'Charles DeLoye']],
     plazo: [['photo-1612367980327-7454a7276aa7', 'Kelly Sikkema'], ['photo-1550592704-6c76defa9985', 'lilartsy'], ['photo-1483546416237-76fd26bbcdd1', 'Jan Kahánek']],
+    orienta: [['photo-1758600435260-0ff6e67f42a9', 'Vitaly Gariev'], ['photo-1509029032154-54ba8b3216d4', 'Laurenz Kleinheider']],
     aviso: [['photo-1580582932707-520aed937b7b', 'Ivan Aleksic'], ['photo-1543269865-cbf427effbad', 'Brooke Cagle'], ['photo-1503676260728-1c00da094a0b', 'Element5 Digital']]
   };
   function foto(tipo, i, w) { var L = FOTOS[tipo] || FOTOS.aviso, f = L[(i || 0) % L.length]; return { url: U + f[0] + '?auto=format&fit=crop&w=' + (w || 900) + '&q=70', autor: f[1] }; }
@@ -37,13 +38,17 @@
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/></svg>'
   };
   var TIPOS = {
-    charla: { n: 'Charla', pl: 'Charlas', c: '#A9C6F5', ayuda: 'Una universidad, un profesional o un exalumno viene a contar algo.' },
-    feria: { n: 'Feria', pl: 'Ferias', c: '#F2D06B', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
-    beca: { n: 'Beca', pl: 'Becas', c: '#C9B2F7', ayuda: 'Becas, ayudas o programas para seguir estudiando.' },
-    plazo: { n: 'Plazo', pl: 'Plazos', c: '#F5A05A', ayuda: 'Una fecha límite: inscripciones, exámenes o entrega de papeles.' },
-    aviso: { n: 'Aviso', pl: 'Avisos', c: '#E8DFC9', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
+    charla: { n: 'Charla', pl: 'Charlas', c: '#A9C6F5', c2: '#2457B0', ayuda: 'Una universidad, un profesional o un exalumno viene a contar algo.' },
+    feria: { n: 'Feria', pl: 'Ferias', c: '#F2D06B', c2: '#7A5B00', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
+    beca: { n: 'Beca', pl: 'Becas', c: '#C9B2F7', c2: '#6A41C4', ayuda: 'Becas, ayudas o programas para seguir estudiando.' },
+    plazo: { n: 'Plazo', pl: 'Plazos', c: '#F5A05A', c2: '#A84B0C', ayuda: 'Una fecha límite: inscripciones, exámenes o entrega de papeles.' },
+    aviso: { n: 'Aviso', pl: 'Avisos', c: '#E8DFC9', c2: '#6B5E40', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
   };
   var ORDEN = ['charla', 'feria', 'beca', 'plazo', 'aviso'];
+  function vars(tipo) { var t = TIPOS[tipo] || TIPOS.aviso; return '--t:' + t.c + ';--t2:' + t.c2; }
+  function iniciales(n) { var p = String(n || '?').trim().split(/\s+/); return ((p[0] || '?')[0] + (p[1] ? p[1][0] : '')).toUpperCase(); }
+  var AVC = ['#2457B0', '#6A41C4', '#A84B0C', '#1F6B52', '#7A5B00', '#8A3B5E'];
+  function avatar(n) { var h = 0; String(n || '').split('').forEach(function (c) { h = (h * 31 + c.charCodeAt(0)) >>> 0; }); return '<span class="cn-av" style="background:' + AVC[h % AVC.length] + '" aria-hidden="true">' + E(iniciales(n)) + '</span>'; }
   var MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 
   function d0(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
@@ -122,12 +127,12 @@
     if (p.lugar) meta += '<span>' + I.lugar + E(p.lugar) + '</span>';
     if (modo !== 'est' && p.curso) meta += '<span>' + I.curso + 'Solo ' + E(p.curso) + '</span>';
     var largo = (p.cuerpo || '').length > 260 || (p.cuerpo || '').split('\n').length > 5;
-    var h = '<article class="cn-card' + (p.fijada ? ' fij' : '') + (p.retirado ? ' ret' : '') + '" data-id="' + E(p.id || '') + '">' +
+    var h = '<article class="cn-card' + (modo === 'est' && o.dest ? ' dest' : '') + (p.fijada ? ' fij' : '') + (p.retirado ? ' ret' : '') + '" data-id="' + E(p.id || '') + '" style="' + vars(p.tipo) + '">' +
       '<div class="cn-foto"><img src="' + f.url + '" alt="" loading="lazy" decoding="async" onerror="this.style.display=\'none\'">' +
       '<span class="cn-tipo" style="background:' + t.c + '">' + (I[p.tipo] || I.aviso) + E(t.n) + '</span>' +
       (marcas ? '<span class="cn-marcas">' + marcas + '</span>' : '') + ticket +
       '<span class="cn-credito">Foto: ' + E(f.autor) + ' / Unsplash</span></div>' +
-      '<div class="cn-cuerpo"><h3>' + E(p.titulo || 'Título de la publicación') + '</h3>' + (meta ? '<div class="cn-meta">' + meta + '</div>' : '') +
+      '<div class="cn-cuerpo">' + (modo === 'est' && o.dest ? '<p class="cn-prox">' + I[p.tipo] + 'Lo próximo en tu colegio</p>' : '') + '<h3>' + E(p.titulo || 'Título de la publicación') + '</h3>' + (meta ? '<div class="cn-meta">' + meta + '</div>' : '') +
       (p.cuerpo ? '<p class="cn-texto' + (largo && modo !== 'prev' ? ' corto' : '') + '">' + E(p.cuerpo) + '</p>' + (largo && modo !== 'prev' ? '<button type="button" class="cn-mas" data-acc="mas">Leer todo</button>' : '') : '');
     if (modo === 'est') h += accionesEst(p, past, o);
     else if (modo === 'dece') h += accionesDece(p, o);
@@ -145,7 +150,7 @@
     a += '<button type="button" class="cn-b s" data-acc="preguntar" aria-expanded="false">' + I.preg + 'Preguntar</button></div>';
     a += '<div class="cn-preg" data-form hidden></div>';
     if (p.faq && p.faq.length) a += '<details><summary>Dudas resueltas por tu DECE (' + p.faq.length + ')</summary><div class="cn-faq">' +
-      p.faq.map(function (x) { return '<div><b>' + E(x.p) + '</b><p>' + E(x.r) + '</p></div>'; }).join('') + '</div></details>';
+      p.faq.map(faqHtml).join('') + '</div></details>';
     a += '<p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado' : '') + '</p>';
     return a;
   }
@@ -172,6 +177,7 @@
     return a;
   }
 
+  function faqHtml(x) { return '<div class="cn-qa"><p class="q"><span class="cn-qi" aria-hidden="true">?</span>' + E(x.p) + '</p><p class="r">' + E(x.r) + '</p></div>'; }
   function ver(elm, on) { if (!elm) return; elm.hidden = !on; elm.style.display = on ? '' : 'none'; }
   function cerrarPops(root) { root.querySelectorAll('.cn-pop-m').forEach(function (m) { m.remove(); }); root.querySelectorAll('[data-acc=cal]').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); }
 
@@ -191,7 +197,7 @@
       if (!C || (!n && !r)) { o.tira.innerHTML = ''; ver(o.tira, false); return; }
       var partes = []; if (n) partes.push(n === 1 ? '1 publicación nueva' : n + ' publicaciones nuevas'); if (r) partes.push(r === 1 ? '1 respuesta de tu DECE' : r + ' respuestas de tu DECE');
       ver(o.tira, true);
-      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img src="' + foto('charla', 0, 160).url + '" alt=""><div><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></div><span class="ir">Ver ahora</span></button>';
+      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img class="fondo" src="' + foto('charla', 0, 900).url + '" alt="" onerror="this.style.display=\'none\'"><span class="tx"><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></span><span class="ir">Ver ahora</span></button>';
       o.tira.querySelector('button').onclick = function () { if (o.irA) o.irA(); };
     }
 
@@ -218,30 +224,40 @@
       var cuentas = {}; P.forEach(function (p) { if (!pasado(p)) cuentas[p.tipo] = (cuentas[p.tipo] || 0) + 1; });
       var act = P.filter(function (p) { return !pasado(p) && (filtro === 'todo' || p.tipo === filtro); });
       var pas = P.filter(function (p) { return pasado(p); });
-      var fc = foto('feria', 1, 1400);
+      var fc = foto('feria', 1, 1600), nNuevas = P.filter(function (p) { return !p.vista; }).length;
+      var prox = P.filter(function (p) { return p.fecha && !pasado(p); }).sort(function (a, b) { return new Date(a.fecha) - new Date(b.fecha); })[0];
       var h = '<header class="cn-cab"><img class="fondo" src="' + fc.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fc.autor) + ' / Unsplash</span><div class="cn-cab-in">' +
         (C.escudo ? '<img class="esc" src="' + E(C.escudo) + '" alt="Escudo de ' + E(nom) + '">' : '') +
-        '<div><h2>Canal de ' + E(nom) + '</h2><p>Charlas, ferias, becas y plazos que publica tu DECE para ti. Pregunta lo que quieras: solo te lee tu orientador.</p></div></div></header>';
+        '<div class="txt"><h2>Canal de ' + E(nom) + '</h2><p>Charlas, ferias, becas y plazos que publica tu DECE para ti. Pregunta lo que quieras: solo te lee tu orientador.</p>' +
+        '<div class="cn-cab-datos">' + (nNuevas ? '<span><b>' + nNuevas + '</b> ' + (nNuevas === 1 ? 'novedad' : 'novedades') + '</span>' : '<span>Estás al día</span>') +
+        (prox ? '<span>' + I[prox.tipo] + E(TIPOS[prox.tipo].n) + ': ' + E(relativo(prox).toLowerCase()) + '</span>' : '') +
+        '<span>' + P.filter(function (p) { return !pasado(p); }).length + ' en el canal</span></div></div></div></header>';
       var tipos = ORDEN.filter(function (k) { return cuentas[k]; });
       if (tipos.length > 1) h += '<div class="cn-chips" role="group" aria-label="Filtrar publicaciones">' +
         '<button type="button" class="cn-chip" data-filtro="todo" aria-pressed="' + (filtro === 'todo') + '">Todo<i>' + P.filter(function (p) { return !pasado(p); }).length + '</i></button>' +
-        tipos.map(function (k) { return '<button type="button" class="cn-chip" data-filtro="' + k + '" aria-pressed="' + (filtro === k) + '">' + TIPOS[k].pl + '<i>' + cuentas[k] + '</i></button>'; }).join('') + '</div>';
+        tipos.map(function (k) { return '<button type="button" class="cn-chip punto" style="' + vars(k) + '" data-filtro="' + k + '" aria-pressed="' + (filtro === k) + '">' + TIPOS[k].pl + '<i>' + cuentas[k] + '</i></button>'; }).join('') + '</div>';
       if (!P.length) h += '<div class="cn-vacio"><h3>Tu colegio aún no ha publicado nada</h3><p>Cuando tu DECE anuncie una charla, una feria de universidades, una beca o un plazo, aparecerá aquí y te lo marcaremos como nuevo.</p></div>';
       else if (!act.length) h += '<div class="cn-vacio"><h3>Nada pendiente por ahora</h3><p>Todo lo publicado ya pasó. Lo tienes abajo, en «Ya pasaron».</p></div>';
-      else h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'est'); }).join('') + '</div>';
+      else {
+        var dest = filtro === 'todo' && prox && act.length > 1 ? prox : null;
+        if (dest) h += tarjeta(dest, 'est', { dest: true });
+        var resto = act.filter(function (p) { return p !== dest; });
+        if (resto.length) h += (dest ? '<h3 class="cn-sub">Todo lo publicado</h3>' : '') + '<div class="cn-grid">' + resto.map(function (p) { return tarjeta(p, 'est'); }).join('') + '</div>';
+      }
       if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0 4px">' + pas.map(function (p) { return tarjeta(p, 'est'); }).join('') + '</div></details>';
       var faq = (DATOS && DATOS.faq_general) || [];
-      if (faq.length) h += '<section class="cn-sec"><h3>Dudas que ya respondió tu DECE</h3><p>Preguntas de otros estudiantes, sin nombres, que tu orientador decidió compartir.</p><div class="cn-faq">' +
-        faq.map(function (x) { return '<div><b>' + E(x.p) + '</b><p>' + E(x.r) + '</p></div>'; }).join('') + '</div></section>';
-      h += '<section class="cn-sec" id="cnMias"><div class="cn-barra-sup"><div><h3>Tus preguntas al DECE</h3><p style="margin-top:4px">Sobre universidades, carreras, becas o lo que necesites. Te respondemos aquí mismo.</p></div>' +
-        '<button type="button" class="cn-b p" data-acc="preguntar-general" aria-expanded="false">' + I.preg + 'Hacer una pregunta</button></div>' +
+      if (faq.length) h += '<section class="cn-sec cn-faqsec"><h3>Dudas que ya respondió tu DECE</h3><p>Preguntas de otros estudiantes, sin nombres, que tu orientador decidió compartir.</p><div class="cn-faq">' +
+        faq.map(faqHtml).join('') + '</div></section>';
+      var fo = foto('orienta', 0, 1400);
+      h += '<section class="cn-sec" id="cnMias"><div class="cn-banda"><img class="fondo" src="' + fo.url + '" alt="" onerror="this.style.display=\'none\'"><div class="in"><div><h3>Tus preguntas al DECE</h3><p>Sobre universidades, carreras, becas o lo que necesites. Te respondemos aquí mismo y nadie más ve quién pregunta.</p></div>' +
+        '<button type="button" class="cn-b claro" data-acc="preguntar-general" aria-expanded="false">' + I.preg + 'Hacer una pregunta</button></div><span class="credito">Foto: ' + E(fo.autor) + ' / Unsplash</span></div>' +
         '<div class="cn-preg" data-form-general hidden></div>' +
         (MIAS.length ? '<div class="cn-mis">' + MIAS.map(function (q) {
           return '<article class="' + (q.nueva ? 'nueva' : '') + '"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="cn-estado ' + (q.respuesta ? 'ok' : 'pend') + '">' +
             (q.respuesta ? (q.nueva ? 'Respuesta nueva' : 'Respondida') : 'Esperando respuesta') + '</span><span class="cn-pie">' + hace(q.creado) + '</span></div>' +
             '<p class="q">' + E(q.texto) + '</p>' + (q.sobre ? '<p class="sobre">Sobre: ' + E(q.sobre) + '</p>' : '') +
-            (q.respuesta ? '<div class="cn-faq"><div><b>Tu DECE respondió</b><p>' + E(q.respuesta) + '</p></div></div>' : '') + '</article>';
-        }).join('') + '</div>' : '<p class="cn-pie">Todavía no has hecho preguntas.</p>') +
+            (q.respuesta ? '<div class="cn-resp"><b>Tu DECE respondió</b><p>' + E(q.respuesta) + '</p></div>' : '') + '</article>';
+        }).join('') + '</div>' : '<p class="cn-pie" style="margin-top:12px">Todavía no has hecho preguntas.</p>') +
         '<p class="cn-nota">' + I.candado + '<span>Tus preguntas solo las lee el DECE de tu colegio. Ningún otro estudiante ve quién pregunta. Por tu seguridad, no escribas teléfonos, correos ni redes sociales.</span></p></section>';
       el.innerHTML = h;
       if (abierto) marcar();
@@ -344,19 +360,27 @@
     function pintar() {
       var np = pendientes(), P = D.publicaciones || [], act = P.filter(function (p) { return !p.retirado && !pasado(p); }), ret = P.filter(function (p) { return p.retirado; }),
         pas = P.filter(function (p) { return !p.retirado && pasado(p); });
-      var h = '<div class="cn-tabs" role="tablist" aria-label="Canal del colegio">' +
+      var fh = foto('charla', 0, 1800), nom = (col.nombre || '') + (col.subtitulo ? ' ' + col.subtitulo : '');
+      var h = '<header class="cn-hero"><img class="fondo" src="' + fh.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fh.autor) + ' / Unsplash</span>' +
+        '<div class="cn-hero-in"><div class="txt"><p class="cn-hero-sup">' + E(nom) + '</p><h2>Canal del colegio</h2><p>Publica charlas, ferias, becas y plazos. Tus estudiantes los ven al momento en su portal, se apuntan y te preguntan en privado.</p></div>' +
+        '<div class="cn-hero-datos"><div><b>' + act.length + '</b><span>' + (act.length === 1 ? 'publicación activa' : 'publicaciones activas') + '</span></div>' +
+        '<button type="button" data-tab="preg" class="' + (np ? 'alerta' : '') + '"><b>' + np + '</b><span>' + (np === 1 ? 'pregunta sin responder' : 'preguntas sin responder') + '</span></button>' +
+        '<div><b>' + (D.estudiantes || 0) + '</b><span>' + (D.estudiantes === 1 ? 'estudiante lo ve' : 'estudiantes lo ven') + '</span></div></div></div></header><div class="cn-in">';
+      if (!edit) h += '<div class="cn-rapido"><p class="cn-sub" style="margin:0 0 10px">¿Qué quieres anunciar?</p><div class="cn-rapido-g">' + ORDEN.map(function (k) {
+        var f2 = foto(k, 0, 500);
+        return '<button type="button" class="cn-rap" data-nueva="' + k + '" style="' + vars(k) + '"><img src="' + f2.url + '" alt="" loading="lazy" onerror="this.style.display=\'none\'"><span class="et">' + I[k] + E(TIPOS[k].n) + '</span><small>' + E(TIPOS[k].ayuda) + '</small></button>';
+      }).join('') + '</div></div>';
+      h += '<div class="cn-tabs" role="tablist" aria-label="Canal del colegio">' +
         '<button type="button" role="tab" id="cnTabPub" aria-controls="cnPanPub" aria-selected="' + (tab === 'pub') + '" data-tab="pub">Publicaciones <span class="cn-num" style="background:var(--cn-bg3);color:var(--cn-ink)">' + act.length + '</span></button>' +
         '<button type="button" role="tab" id="cnTabPreg" aria-controls="cnPanPreg" aria-selected="' + (tab === 'preg') + '" data-tab="preg">Preguntas' + (np ? ' <span class="cn-num">' + np + '</span>' : '') + '</button></div>';
       h += '<div id="cnPanPub" role="tabpanel" aria-labelledby="cnTabPub"' + (tab === 'pub' ? '' : ' hidden') + '>';
-      h += '<div class="cn-barra-sup"><p>Lo que publiques aquí lo ven al momento tus ' + (D.estudiantes || 0) + ' estudiantes en su portal, con aviso de «Nuevo». Pueden marcar «Me sirve», apuntarse a charlas y ferias y preguntarte en privado.</p>' +
-        (edit ? '' : '<button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button>') + '</div>';
       if (edit) h += editorHtml();
       if (!act.length && !edit && P.length) h += '<div class="cn-vacio"><h3>Nada próximo publicado</h3><p>Lo anterior está abajo, en «Ya pasaron» o «Retiradas».</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button></div>';
-      else if (!act.length && !edit) h += '<div class="cn-vacio"><h3>Tu canal está vacío</h3><p>Empieza por la próxima charla, feria o plazo de inscripción. Elige el tipo, pon la fecha y en un minuto lo verán todos tus estudiantes.</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Crear la primera publicación</button></div>';
+      else if (!act.length && !edit) h += '<div class="cn-vacio"><h3>Tu canal está vacío</h3><p>Elige arriba qué quieres anunciar: la próxima charla, una feria o un plazo de inscripción. En un minuto lo verán todos tus estudiantes.</p></div>';
       else if (act.length) h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div>';
       if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0">' + pas.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
       if (ret.length) h += '<details class="cn-sec"><summary>Retiradas (' + ret.length + '): no las ven tus estudiantes</summary><div class="cn-grid" style="padding:8px 0">' + ret.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
-      h += '</div><div id="cnPanPreg" role="tabpanel" aria-labelledby="cnTabPreg"' + (tab === 'preg' ? '' : ' hidden') + '>' + preguntasHtml() + '</div>';
+      h += '</div><div id="cnPanPreg" role="tabpanel" aria-labelledby="cnTabPreg"' + (tab === 'preg' ? '' : ' hidden') + '>' + preguntasHtml() + '</div></div>';
       el.innerHTML = h;
       if (edit) iniciarEditor(tab === 'pub' && edit._foco);
       if (edit) edit._foco = false;
@@ -368,10 +392,10 @@
     function localDT(f) { if (!f) return ''; var d = new Date(f), z = function (n) { return ('0' + n).slice(-2); }; return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()) + 'T' + z(d.getHours()) + ':' + z(d.getMinutes()); }
     function editorHtml() {
       var cursos = o.cursos || [];
-      return '<form class="cn-editor" id="cnEd" novalidate><div class="cn-form">' +
+      return '<form class="cn-editor" id="cnEd" novalidate style="' + vars(edit.tipo) + '"><div class="cn-form">' +
         '<h3 style="font-size:1.2rem">' + (edit.id ? 'Editar publicación' : 'Nueva publicación') + '</h3>' +
         '<div><span style="font-size:.84rem;font-weight:600;color:var(--cn-ink2)">¿Qué quieres publicar?</span><div class="cn-tipos" role="group" aria-label="Tipo de publicación" style="margin-top:6px">' +
-        ORDEN.map(function (k) { return '<button type="button" data-tipo="' + k + '" aria-pressed="' + (edit.tipo === k) + '"' + (edit.tipo === k ? ' style="background:' + TIPOS[k].c + '"' : '') + '>' + I[k] + TIPOS[k].n + '</button>'; }).join('') +
+        ORDEN.map(function (k) { return '<button type="button" data-tipo="' + k + '" aria-pressed="' + (edit.tipo === k) + '" style="' + vars(k) + '">' + I[k] + TIPOS[k].n + '</button>'; }).join('') +
         '</div><p class="cn-pie" id="cnAyuda" style="margin-top:6px">' + E(TIPOS[edit.tipo].ayuda) + '</p></div>' +
         '<label>Título<input id="cnTit" maxlength="120" required value="' + E(edit.titulo) + '" placeholder="Ej.: Charla de la Universidad Central sobre Medicina"></label><div class="cn-cuenta" id="cnTitN"></div>' +
         '<label><span>Texto <small>(qué es, a quién va dirigido y qué tienen que hacer)</small></span><textarea id="cnCue" maxlength="2000" rows="5" placeholder="Ej.: Vienen dos estudiantes de último año a contar cómo es la carrera. Trae tus dudas.">' + E(edit.cuerpo) + '</textarea></label><div class="cn-cuenta" id="cnCueN"></div>' +
@@ -410,8 +434,8 @@
         var t = ev.target.closest('[data-tipo]');
         if (t) {
           leerEd(); edit.tipo = t.dataset.tipo;
-          f.querySelectorAll('[data-tipo]').forEach(function (b) { var on = b.dataset.tipo === edit.tipo; b.setAttribute('aria-pressed', on); b.style.background = on ? TIPOS[b.dataset.tipo].c : ''; });
-          document.getElementById('cnAyuda').textContent = TIPOS[edit.tipo].ayuda; previa(); return;
+          f.querySelectorAll('[data-tipo]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tipo === edit.tipo); });
+          document.getElementById('cnAyuda').textContent = TIPOS[edit.tipo].ayuda; f.setAttribute('style', vars(edit.tipo)); previa(); return;
         }
         var fo = ev.target.closest('[data-foto]'); if (fo) { leerEd(); edit.foto = +fo.dataset.foto; previa(); }
       });
@@ -445,7 +469,7 @@
         (filtroQ === 'pend' ? 'Cuando un estudiante te pregunte desde su portal, aparecerá aquí.' : 'No hay preguntas en este apartado.') + '</p></div>';
       return h + '<div class="cn-pq">' + L.map(function (q) {
         var pend = !q.respuesta && !q.oculta;
-        return '<article class="' + (pend ? 'pend' : '') + '" data-q="' + q.id + '"><div class="quien"><span><b>' + E(q.estudiante || 'Estudiante') + '</b>' + (q.curso ? ' · ' + E(q.curso) : '') + '</span><span>' + hace(q.creado) + '</span></div>' +
+        return '<article class="' + (pend ? 'pend' : '') + '" data-q="' + q.id + '"><div class="quien">' + avatar(q.estudiante) + '<span class="nm"><b>' + E(q.estudiante || 'Estudiante') + '</b>' + (q.curso ? '<small>' + E(q.curso) + '</small>' : '') + '</span><span class="cuando">' + hace(q.creado) + '</span></div>' +
           (q.sobre ? '<p class="cn-pie">Sobre: ' + E(q.sobre) + '</p>' : '<p class="cn-pie">Pregunta general</p>') +
           '<blockquote>' + E(q.texto) + '</blockquote>' +
           (q.respuesta && !q.editando ? '<div class="resp"><b style="color:var(--cn-ink)">Tu respuesta' + (q.publica ? ' (publicada sin nombre)' : '') + '</b><br>' + E(q.respuesta) + '</div>' : '') +
@@ -479,7 +503,8 @@
     });
 
     el.addEventListener('click', async function (ev) {
-      var t = ev.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; pintar(); var nt = el.querySelector('[data-tab=' + tab + ']'); if (nt) nt.focus(); return; }
+      var t = ev.target.closest('[data-tab]'); if (t) { tab = t.dataset.tab; pintar(); var nt = el.querySelector('[role=tab][data-tab=' + tab + ']'); if (nt) { nt.focus({ preventScroll: true }); if (t.closest('.cn-hero')) nt.scrollIntoView({ behavior: 'smooth', block: 'start' }); } return; }
+      var rn = ev.target.closest('[data-nueva]'); if (rn) { edit = vacioEd(); edit.tipo = rn.dataset.nueva; edit._foco = true; tab = 'pub'; pintar(); return; }
       var fq = ev.target.closest('[data-fq]'); if (fq) { filtroQ = fq.dataset.fq; pintar(); return; }
       var qa = ev.target.closest('[data-qacc]');
       if (qa) {
