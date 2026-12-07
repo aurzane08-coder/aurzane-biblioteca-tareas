@@ -169,3 +169,15 @@ blockquote.caso p{font-style:italic}
 .cap.compacta .num{font-size:40pt;margin-top:0}
 .cap.compacta h2{font-size:22pt}
 .nota.consejo{background:transparent;border:1px solid var(--linea)}
+/* Hojas de trabajo de los cuadernos (07/12/2026): recuadro imprimible con tabla, casillas y líneas para escribir */
+.hoja-trabajo{border:1.2px solid var(--violeta);border-radius:3mm;padding:5mm 6mm 4mm;margin:6mm 0;break-inside:auto;background:#fff}
+.hoja-trabajo .ht-titulo{font:700 10.5pt 'Manrope',sans-serif;color:#fff;background:var(--violeta);margin:-5mm -6mm 4mm;padding:3mm 6mm;border-radius:2.6mm 2.6mm 0 0}
+.hoja-trabajo p{font-size:10pt;margin:1.5mm 0;text-align:left}
+.hoja-trabajo .ht-sub{font:700 9pt 'Manrope',sans-serif;color:var(--violeta);margin-top:4mm}
+.hoja-trabajo .ht-casilla{padding-left:1mm}
+.hoja-trabajo .ht-linea{display:flex;align-items:flex-end;gap:2mm}
+.hoja-trabajo .ht-linea span{flex:1;border-bottom:1px solid #9AA3B5;min-height:6mm}
+.ht-tabla{width:100%;border-collapse:collapse;font:8.5pt 'Manrope',sans-serif;margin:3mm 0}
+.ht-tabla th{background:var(--lavanda);color:var(--tinta);text-align:left;padding:1.8mm 2mm;font-weight:700;border:1px solid #CBD2DE}
+.ht-tabla td{padding:1.8mm 2mm;border:1px solid #CBD2DE;vertical-align:top;height:6mm}
+.ht-tabla tr{break-inside:avoid}

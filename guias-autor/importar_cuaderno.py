@@ -62,8 +62,89 @@ def a_html(md):
     return h.strip()
 
 
+SEP_EQ = re.compile(r'^\s*={15,}\s*$')
+SEP_GUION = re.compile(r'^\s*(\\?-){15,}\s*$')
+
+
+def parrafos_docx(docx):
+    """Párrafos del Word con los espacios tal cual (pandoc los junta y las tablas de texto de las hojas de trabajo se pierden)."""
+    import zipfile
+    x = zipfile.ZipFile(docx).read('word/document.xml').decode('utf-8')
+    return [html.unescape(''.join(a or ('    ' if b else '') for a, b in re.findall(r'<w:t[^>]*>([^<]*)</w:t>|(<w:tab/>)', m.group(0))))
+            for m in re.finditer(r'<w:p[ >].*?</w:p>', x, re.S)]
+
+
+def bloques_hoja(lineas):
+    """Rangos [inicio, fin] de cada hoja de trabajo: ===, título, ===, contenido y === de cierre. Si falta el cierre, la hoja
+    termina donde empieza la siguiente o donde aparece un título (capítulo, apartado)."""
+    eq = [i for i, l in enumerate(lineas) if SEP_EQ.match(l)]
+    def abre(i):   # === + título + === (con líneas vacías entre medias)
+        sig = [j for j in eq if i < j <= i + 4]
+        return bool(sig) and sum(1 for j in range(i + 1, sig[0]) if lineas[j].strip()) == 1
+    titulo = re.compile(r'^(#{1,3}\s|\s*Capítulo\s+\d+|\*\*\d+\.|\s*(Módulo|Conclusión|Cuándo pedir ayuda|Señales))')
+    out, i = [], 0
+    while i < len(lineas):
+        if i in eq and abre(i):
+            b = next(j for j in eq if i < j <= i + 4)
+            j = b + 1
+            while j < len(lineas):
+                if j in eq: fin = j - 1 if abre(j) else j; break
+                if titulo.match(lineas[j]): fin = j - 1; break
+                j += 1
+            else: fin = len(lineas) - 1
+            out.append((i, fin)); i = fin + 1
+        else: i += 1
+    return out
+
+
+def celdas(linea, n, cortes):
+    xs = [x.strip() for x in re.split(r'\s{2,}', linea.strip())]
+    if len(xs) == n: return xs
+    if len(xs) > n: return xs[:n - 1] + [' '.join(xs[n - 1:])]
+    return [linea[cortes[i]:(cortes[i + 1] if i + 1 < len(cortes) else None)].strip() for i in range(len(cortes))]
+
+
+def hoja_html(ls):
+    """Hoja de trabajo como recuadro imprimible: título, tablas, casillas y líneas para escribir."""
+    e = lambda s: html.escape(EMOJI.sub('', s).strip())
+    titulo = next((l for l in ls if l.strip() and not SEP_EQ.match(l)), '')
+    cuerpo = ls[ls.index(titulo) + 1:] if titulo in ls else ls
+    h, i = [f'<div class="hoja-trabajo"><div class="ht-titulo">{e(frase(titulo.lower()))}</div>'], 0
+    cuerpo = [l for l in cuerpo if not SEP_EQ.match(l)]
+    while i < len(cuerpo):
+        l = cuerpo[i]
+        if not l.strip(): i += 1; continue
+        if i + 1 < len(cuerpo) and SEP_GUION.match(cuerpo[i + 1]) and len(re.split(r'\s{2,}', l.strip())) >= 2:
+            cab = [x.strip() for x in re.split(r'\s{2,}', l.strip())]
+            cortes = [m.start() for m in re.finditer(r'(?:^|(?<=\s{2}))\S', l)]
+            filas, i = [], i + 2
+            while i < len(cuerpo) and cuerpo[i].strip() and not SEP_GUION.match(cuerpo[i]) and not SEP_EQ.match(cuerpo[i]):
+                filas.append(celdas(cuerpo[i], len(cab), cortes)); i += 1
+            h.append('<table class="ht-tabla"><thead><tr>' + ''.join(f'<th>{e(frase(c.lower()))}</th>' for c in cab) + '</tr></thead><tbody>'
+                     + ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in f) + '</tr>' for f in filas)
+                     + ''.join('<tr>' + '<td>&nbsp;</td>' * len(cab) + '</tr>' for _ in range(3)) + '</tbody></table>')
+            continue
+        if SEP_GUION.match(l): i += 1; continue
+        s = l.strip()
+        if re.match(r'^(\(\s?\)|\[\s?\]|☐)', s): h.append(f'<p class="ht-casilla">☐ {e(re.sub(r"^(\(\s?\)|\[\s?\]|☐)\s*", "", s))}</p>')
+        elif re.fullmatch(r'[A-ZÁÉÍÓÚÑ0-9 :()/\-.,]{6,}', s): h.append(f'<p class="ht-sub">{e(frase(s.lower()))}</p>')
+        elif re.search(r'_{8,}', s): h.append(f'<p class="ht-linea">{e(re.sub(r"_{8,}", "", s))}<span></span></p>')
+        else: h.append(f'<p>{e(s)}</p>')
+        i += 1
+    return '\n'.join(h) + '</div>'
+
+
 def importar(docx, slug, tema):
     md = subprocess.run(['pandoc', docx, '-t', 'markdown', '--wrap=none'], capture_output=True, text=True, check=True).stdout
+    # hojas de trabajo: se rehacen desde el Word (con sus columnas) y se meten como HTML en el mismo sitio
+    pd = parrafos_docx(docx); hojas_d = bloques_hoja(pd)
+    ml = md.split('\n'); hojas_m = bloques_hoja(ml)
+    if len(hojas_d) == len(hojas_m):
+        for (a, c), (ma, mc) in reversed(list(zip(hojas_d, hojas_m))):
+            ml[ma:mc + 1] = ['', hoja_html(pd[a:c + 1]).replace('\n', ''), '']
+        md = '\n'.join(ml)
+    else:
+        print(f'  aviso: {len(hojas_d)} hojas en el Word y {len(hojas_m)} en el texto; se dejan como texto', file=sys.stderr)
     md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
     lineas = md.split('\n')
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
