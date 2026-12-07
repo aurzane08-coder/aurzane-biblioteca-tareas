@@ -51,6 +51,18 @@ if MARCA not in t:
 })();
 """
     t = t.rstrip() + '\n' + extra
+M3 = '/*menu-mundos-estilo*/'
+if M3 not in t:
+    # la hoja aurzane-ds.css va con versión fija en el HTML de cada página (caché de un año): el estilo nuevo se inyecta desde el JS
+    t = t.rstrip() + '\n' + M3 + r""";(function () {
+  var s = document.createElement('style');
+  s.textContent = '.az-trad .az-mundos a{display:inline-grid;grid-template-columns:auto auto;column-gap:7px;row-gap:1px;padding:5px 9px;line-height:1.1}' +
+    '.az-trad .az-mundos a i{grid-column:1;grid-row:1}.az-trad .az-mundos a span{grid-column:2;grid-row:1}' +
+    '.az-trad .az-mundos small{display:block;grid-column:2;grid-row:2;font-size:10.5px;font-weight:500;letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap}' +
+    '@media (max-width:1180px){.az-trad .az-mundos small{max-width:92px;overflow:hidden;text-overflow:ellipsis}}';
+  (document.head || document.documentElement).appendChild(s);
+})();
+"""
 print('aurzane-ds.js:', guardar(js, t))
 
 css = os.path.join(pub, 'aurzane-ds.css')
