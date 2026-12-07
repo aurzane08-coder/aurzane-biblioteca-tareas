@@ -1,5 +1,5 @@
 {
- "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar.",
+ "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar. «fichas»: becas internacionales con nivel, cobertura, quién puede pedirla, idioma y requisitos; la app calcula la compatibilidad con el perfil.",
  "_todos": [
   {
    "t": "Erasmus+ (Unión Europea)",
@@ -313,5 +313,297 @@
     "url": "https://www.sbfi.admin.ch/"
    }
   ]
- }
+ },
+ "fichas": [
+  {
+   "id": "chevening",
+   "t": "Becas Chevening",
+   "url": "https://www.chevening.org/",
+   "destino": "gb",
+   "niveles": [
+    "master"
+   ],
+   "cobertura": "completa",
+   "elegibles": "socios",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "titulo",
+    "experiencia",
+    "idioma",
+    "retorno"
+   ]
+  },
+  {
+   "id": "fulbright",
+   "t": "Becas Fulbright",
+   "url": "https://foreign.fulbrightonline.org/",
+   "destino": "us",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "variable",
+   "elegibles": "socios",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "titulo",
+    "idioma",
+    "retorno"
+   ]
+  },
+  {
+   "id": "daad",
+   "t": "Becas DAAD",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "destino": "de",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "variable",
+   "elegibles": "todos",
+   "idiomas": [
+    "de",
+    "en"
+   ],
+   "req": [
+    "titulo",
+    "idioma"
+   ]
+  },
+  {
+   "id": "erasmus-mundus",
+   "t": "Erasmus Mundus (másteres conjuntos)",
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "destino": "eu",
+   "niveles": [
+    "master"
+   ],
+   "cobertura": "completa",
+   "elegibles": "todos",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "titulo",
+    "idioma"
+   ]
+  },
+  {
+   "id": "mext",
+   "t": "Beca MEXT del Gobierno de Japón",
+   "url": "https://www.studyinjapan.go.jp/",
+   "destino": "jp",
+   "niveles": [
+    "grado",
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "completa",
+   "elegibles": "todos",
+   "idiomas": [
+    "ja",
+    "en"
+   ],
+   "req": [
+    "edad",
+    "idioma"
+   ]
+  },
+  {
+   "id": "gks",
+   "t": "Global Korea Scholarship (GKS)",
+   "url": "https://www.studyinkorea.go.kr/",
+   "destino": "kr",
+   "niveles": [
+    "grado",
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "completa",
+   "elegibles": "socios",
+   "idiomas": [
+    "ko",
+    "en"
+   ],
+   "req": [
+    "edad"
+   ]
+  },
+  {
+   "id": "csc",
+   "t": "Beca del Gobierno de China (CSC)",
+   "url": "https://www.campuschina.org/",
+   "destino": "cn",
+   "niveles": [
+    "grado",
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "variable",
+   "elegibles": "todos",
+   "idiomas": [
+    "zh",
+    "en"
+   ],
+   "req": [
+    "edad"
+   ]
+  },
+  {
+   "id": "turkiye",
+   "t": "Türkiye Bursları",
+   "url": "https://www.turkiyeburslari.gov.tr/",
+   "destino": "tr",
+   "niveles": [
+    "grado",
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "completa",
+   "elegibles": "todos",
+   "idiomas": [
+    "tr",
+    "en"
+   ],
+   "req": [
+    "edad"
+   ]
+  },
+  {
+   "id": "hungaricum",
+   "t": "Stipendium Hungaricum",
+   "url": "https://stipendiumhungaricum.hu/",
+   "destino": "hu",
+   "niveles": [
+    "grado",
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "completa",
+   "elegibles": "socios",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "idioma"
+   ]
+  },
+  {
+   "id": "eiffel",
+   "t": "Becas Eiffel (Francia)",
+   "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "destino": "fr",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "completa",
+   "elegibles": "todos",
+   "idiomas": [
+    "fr",
+    "en"
+   ],
+   "req": [
+    "universidad",
+    "idioma"
+   ]
+  },
+  {
+   "id": "holland",
+   "t": "Holland Scholarship",
+   "url": "https://www.studyinnl.org/finances/holland-scholarship",
+   "destino": "nl",
+   "niveles": [
+    "grado",
+    "master"
+   ],
+   "cobertura": "parcial",
+   "elegibles": "todos",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "idioma"
+   ]
+  },
+  {
+   "id": "sisgp",
+   "t": "Swedish Institute Scholarships for Global Professionals",
+   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "destino": "se",
+   "niveles": [
+    "master"
+   ],
+   "cobertura": "completa",
+   "elegibles": "socios",
+   "idiomas": [
+    "en"
+   ],
+   "req": [
+    "experiencia",
+    "idioma"
+   ]
+  },
+  {
+   "id": "carolina",
+   "t": "Becas Fundación Carolina",
+   "url": "https://www.fundacioncarolina.es/",
+   "destino": "es",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "variable",
+   "elegibles": "iberoamerica",
+   "idiomas": [
+    "es"
+   ],
+   "req": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "oea",
+   "t": "Becas académicas de la OEA",
+   "url": "https://www.oas.org/es/becas/",
+   "destino": "varios",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "parcial",
+   "elegibles": "oea",
+   "idiomas": [
+    "es",
+    "en"
+   ],
+   "req": [
+    "titulo"
+   ]
+  },
+  {
+   "id": "auip",
+   "t": "Becas de movilidad AUIP",
+   "url": "https://auip.org/",
+   "destino": "varios",
+   "niveles": [
+    "master",
+    "doctorado"
+   ],
+   "cobertura": "parcial",
+   "elegibles": "iberoamerica",
+   "idiomas": [
+    "es",
+    "pt"
+   ],
+   "req": [
+    "titulo"
+   ]
+  }
+ ]
 }
