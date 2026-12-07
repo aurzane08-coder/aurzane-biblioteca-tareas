@@ -1,5 +1,5 @@
 {
- "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar. «fichas»: becas internacionales con nivel, cobertura, quién puede pedirla, idioma y requisitos; la app calcula la compatibilidad con el perfil.",
+ "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar. «fichas»: becas internacionales con nivel, cobertura, quién puede pedirla, idioma y requisitos; la app calcula la compatibilidad con el perfil. «programas»: intercambios, voluntariado, prácticas e investigación; los textos de cada uno están en la app (traducibles).",
  "_todos": [
   {
    "t": "Erasmus+ (Unión Europea)",
@@ -604,6 +604,101 @@
    "req": [
     "titulo"
    ]
+  }
+ ],
+ "programas": [
+  {
+   "id": "erasmus",
+   "t": "Erasmus+",
+   "url": "https://erasmus-plus.ec.europa.eu/",
+   "tipo": "intercambio",
+   "para": [
+    "uni",
+    "graduado"
+   ],
+   "coste": "beca"
+  },
+  {
+   "id": "esc",
+   "t": "Cuerpo Europeo de Solidaridad",
+   "url": "https://youth.europa.eu/solidarity_es",
+   "tipo": "voluntariado",
+   "para": [
+    "graduado",
+    "uni"
+   ],
+   "coste": "gratis"
+  },
+  {
+   "id": "iaeste",
+   "t": "IAESTE",
+   "url": "https://iaeste.org/",
+   "tipo": "practicas",
+   "para": [
+    "uni"
+   ],
+   "coste": "pagadas"
+  },
+  {
+   "id": "aiesec",
+   "t": "AIESEC",
+   "url": "https://aiesec.org/",
+   "tipo": "voluntariado",
+   "para": [
+    "uni",
+    "graduado"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "afs",
+   "t": "AFS Intercultural Programs",
+   "url": "https://afs.org/",
+   "tipo": "intercambio",
+   "para": [
+    "colegio"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "yfu",
+   "t": "Youth For Understanding (YFU)",
+   "url": "https://www.yfu.org/",
+   "tipo": "intercambio",
+   "para": [
+    "colegio"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "rotary",
+   "t": "Intercambio de Jóvenes de Rotary",
+   "url": "https://www.rotary.org/es/our-programs/youth-exchanges",
+   "tipo": "intercambio",
+   "para": [
+    "colegio"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "unv",
+   "t": "Voluntarios de las Naciones Unidas",
+   "url": "https://www.unv.org/",
+   "tipo": "voluntariado",
+   "para": [
+    "graduado"
+   ],
+   "coste": "pagadas"
+  },
+  {
+   "id": "cern",
+   "t": "CERN Summer Student Programme",
+   "url": "https://careers.cern/summer",
+   "tipo": "investigacion",
+   "para": [
+    "uni"
+   ],
+   "coste": "pagadas"
   }
  ]
 }
