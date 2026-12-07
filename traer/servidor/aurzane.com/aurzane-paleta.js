@@ -769,7 +769,7 @@
 (function (d) {
   if (window.AurzaneIdiomas || d.querySelector('script[data-azi]')) return;
   var s = d.createElement('script');
-  s.src = 'https://aurzane.com/aurzane-idiomas.js?v=h709aab54'; s.defer = true; s.setAttribute('data-azi', '1');
+  s.src = 'https://aurzane.com/aurzane-idiomas.js?v=hdc5cf0c4'; s.defer = true; s.setAttribute('data-azi', '1');
   (d.head || d.documentElement).appendChild(s);
 })(document);
 
