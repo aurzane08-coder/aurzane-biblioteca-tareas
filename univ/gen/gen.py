@@ -1115,7 +1115,7 @@ BUSC_EST = cargar_json('buscadores_estado.json') or {}
 
 
 def buscadores(iso):
-    return [(n, u) for n, u in BUSC.get(iso, []) if not BUSC_EST or BUSC_EST.get(u) in range(200, 400) or BUSC_EST.get(u) in (401, 403, 405, 429)]
+    return [(n, u) for n, u in BUSC.get(iso, []) if not BUSC_EST or BUSC_EST.get(u) in range(200, 400) or BUSC_EST.get(u) in (401, 403, 405, 412, 429, 503)]   # 403/412/503: protección antibots, la web funciona para personas
 
 
 def fuente_pais(p):
