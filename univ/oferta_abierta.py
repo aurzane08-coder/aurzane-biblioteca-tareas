@@ -250,9 +250,54 @@ def paises_bajos():
             'Grados y másteres reconocidos oficialmente en los Países Bajos.', list(por.values()))
 
 
+# ---------------------------------------------------------------- Noruega
+DBH = 'https://dbh-data.dataporten-api.no/Tabeller/hentJSONTabellData'
+
+
+def dbh(tabell, variabler=('*',), filtro=None):
+    q = {'tabell_id': tabell, 'api_versjon': 1, 'statuslinje': 'N', 'begrensning': '100000', 'kodetekst': 'J', 'desimal_separator': '.',
+         'variabler': list(variabler), 'filter': filtro or []}
+    r = urllib.request.Request(DBH, data=json.dumps(q).encode(), headers={**UA, 'Content-Type': 'application/json'})
+    return json.loads(urllib.request.urlopen(r, timeout=180).read())
+
+
+def noruega():
+    """DBH (HK-dir), datos abiertos con licencia NLOD. La tabla de programas se busca en la tabla 1 (índice del API)."""
+    ind = dbh(1)
+    filas_ind = ind if isinstance(ind, list) else ind.get('data') or ind
+    cand = [f for f in filas_ind if re.search(r'studieprogram', json.dumps(f, ensure_ascii=False), re.I)]
+    print('Tablas con «studieprogram»:', [{k: v for k, v in f.items() if re.search(r'(id|navn|tabell)', k, re.I)} for f in cand][:8])
+    tid = next((int(v) for f in cand for k, v in f.items() if re.search(r'tabell.?id', k, re.I) and str(v).isdigit()), 347)
+    fs = dbh(tid)
+    fs = fs if isinstance(fs, list) else fs.get('data') or []
+    print('Tabla', tid, len(fs), 'filas. Columnas:', list(fs[0]) if fs else '-')
+    if not fs: return
+    f0 = fs[0]
+    kin, kinn, kprog, kniv, kaar, ksprak = (col(f0, 'Institusjonskode'), col(f0, 'Institusjonsnavn'), col(f0, 'Studieprogramnavn', 'Programnavn'),
+                                            col(f0, 'Nivåkode', 'Nivå'), col(f0, 'Årstall'), col(f0, 'Undervisningsspråk', 'Språk'))
+    kstatus = col(f0, 'Status', 'Aktiv')
+    if kaar:
+        ultimo = max(str(f[kaar]) for f in fs); fs = [f for f in fs if str(f[kaar]) == ultimo]; print('Año', ultimo)
+    niv = lambda s: ('Máster' if re.search(r'(^M|master|HN)', s, re.I) else 'Doctorado' if re.search(r'(PH|doktor|FU)', s, re.I)
+                     else 'Bachelor (grado)' if re.search(r'(^B|bachelor|LN|HK)', s, re.I) else 'Otros')
+    por = {}
+    for f in fs:
+        if kstatus and str(f.get(kstatus, '')).strip().lower() in ('nedlagt', 'avsluttet', 'n', '0'): continue
+        nombre_p = (f.get(kprog) or '').strip()
+        if not nombre_p: continue
+        x = por.setdefault(f[kin], {'cod': str(f[kin]), 'nombre': (f.get(kinn) or str(f[kin])).strip(), 'tipo': '', 'tipo_ies': 'Universidad', 'ciudad': '', 'region': '',
+                                    'web': '', 'extra': {}, 'carreras': []})
+        x['carreras'].append({'n': nombre_p, 'grupo': niv(str(f.get(kniv, ''))), 'area': '', 'mod': [f'Docencia en {f[ksprak].lower()}'] if ksprak and f.get(ksprak) else [],
+                              'sedes': [], 'cred': ''})
+    for x in por.values():
+        x['web'], x['ciudad'] = openalex_web(x['nombre'], 'no'); time.sleep(0.15)
+    guardar('no', 'Noruega', 'DBH, Direktoratet for høyere utdanning og kompetanse (HK-dir), Norsk lisens for offentlige data', 'https://dbh.hkdir.no',
+            'Programas de estudio de las universidades y escuelas superiores de Noruega.', list(por.values()))
+
+
 if __name__ == '__main__':
-    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au', 'nl'}
-    for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia), ('nl', paises_bajos)):
+    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au', 'nl', 'no'}
+    for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia), ('nl', paises_bajos), ('no', noruega)):
         if iso not in pedir: continue
         try: f()
         except Exception as e: print('ERROR', iso, repr(e), flush=True)
