@@ -60,7 +60,11 @@ def main(minutos=45):
     for iso in PRIORIDAD:
         try:   # el servidor corta a urllib desde GitHub; con curl responde bien
             import subprocess
-            _r = subprocess.run(['curl', '-sSLf', '--compressed', '--max-time', '120', '-A', UA['User-Agent'], f'{APP}/{iso}.json'], capture_output=True, check=True).stdout
+            if os.environ.get('SSH_EU'):   # la web no responde a GitHub: se lee el archivo publicado directamente en el servidor
+                import shlex
+                _r = subprocess.run(shlex.split(os.environ['SSH_EU']) + [f'cat www/nexus.aurzane.com/public_html/universidades/datos/app/{iso}.json'], capture_output=True, check=True, timeout=120).stdout
+            else:
+                _r = subprocess.run(['curl', '-sSLf', '--compressed', '--max-time', '120', '-A', UA['User-Agent'], f'{APP}/{iso}.json'], capture_output=True, check=True).stdout
             if _r[:2] == b'\x1f\x8b': import gzip; _r = gzip.decompress(_r)
             d = json.loads(_r)
         except Exception as e: print(iso, 'sin catálogo:', str(e)[:80], flush=True); continue
