@@ -342,7 +342,10 @@
    "presencial": "Presencial",
    "online": "En línea",
    "hibrida": "Híbrida"
-  }
+  },
+  "historial": "Visto recientemente",
+  "historialTexto": "Las universidades y carreras que abriste hace poco. Solo se guarda en este móvil.",
+  "historialBorrar": "Borrar historial"
  },
  "bienvenida": {
   "titulo": "Crea tu perfil",
@@ -411,7 +414,14 @@
   "fuente": "Datos oficiales de cada país, los mismos de nexus.aurzane.com",
   "ofertaEnWeb": "Carreras en su web oficial",
   "ofertaEnWebTexto": "Esta universidad no publica su oferta en las fuentes oficiales que usamos. Puedes ver todas sus carreras y posgrados en su web.",
-  "verCarrerasWeb": "Ver carreras en su web"
+  "verCarrerasWeb": "Ver carreras en su web",
+  "oficial": {
+   "t": "En la web de la universidad",
+   "d": "Precios, requisitos y fechas cambian cada año: aquí tienes sus páginas oficiales.",
+   "a": "Admisión y requisitos",
+   "p": "Precios y matrícula",
+   "b": "Becas de la universidad"
+  }
  },
  "legal": {
   "titulo": "Legal y privacidad",
@@ -834,7 +844,23 @@
   "entrada": {
    "t": "Becas internacionales para tu perfil",
    "d": "Chevening, Fulbright, DAAD, Erasmus Mundus y más, con su compatibilidad"
-  }
+  },
+  "meses": {
+   "m1": "enero",
+   "m2": "febrero",
+   "m3": "marzo",
+   "m4": "abril",
+   "m5": "mayo",
+   "m6": "junio",
+   "m7": "julio",
+   "m8": "agosto",
+   "m9": "septiembre",
+   "m10": "octubre",
+   "m11": "noviembre",
+   "m12": "diciembre"
+  },
+  "abre": "Suele abrir en {{mes}} (orientativo: confírmalo en la web oficial).",
+  "avisarAbra": "Avisarme antes de que abra"
  },
  "programas": {
   "titulo": "Programas internacionales",
@@ -844,7 +870,11 @@
    "intercambio": "Intercambio",
    "voluntariado": "Voluntariado",
    "practicas": "Prácticas",
-   "investigacion": "Investigación"
+   "investigacion": "Investigación",
+   "idiomas": "Idiomas",
+   "verano": "Verano",
+   "campamento": "Campamentos",
+   "deporte": "Deporte"
   },
   "coste": {
    "gratis": "Gastos cubiertos",
@@ -870,7 +900,14 @@
    "yfu": "Intercambios escolares de un semestre o un año con familia anfitriona, para estudiantes de secundaria.",
    "rotary": "Intercambios cortos o de un año académico para jóvenes de secundaria, patrocinados por los clubes Rotary de cada ciudad.",
    "unv": "Voluntariado profesional con agencias de Naciones Unidas en todo el mundo, con ayuda para vivir. Pide titulación y, en muchos puestos, experiencia.",
-   "cern": "Unas semanas de verano en el laboratorio de física de partículas más grande del mundo, en Ginebra, para estudiantes de física, ingeniería e informática."
+   "cern": "Unas semanas de verano en el laboratorio de física de partículas más grande del mundo, en Ginebra, para estudiantes de física, ingeniería e informática.",
+   "goethe": "El instituto oficial de la lengua alemana: cursos intensivos en Alemania y exámenes oficiales que piden universidades y becas.",
+   "alliance": "La red de escuelas de francés en todo el mundo, con cursos y certificados oficiales (DELF y DALF) para estudiar en países francófonos.",
+   "britishcouncil": "La institución cultural británica: cursos de inglés y exámenes oficiales como IELTS, que piden muchas universidades.",
+   "summerschools": "Buscador de cursos de verano en universidades europeas, de una a varias semanas, sobre casi cualquier materia.",
+   "yygs": "Programa de verano de la Universidad de Yale para estudiantes de secundaria de todo el mundo, con ayudas económicas según la situación de cada familia.",
+   "spacecamp": "Campamento de ciencia y espacio en Alabama, EE. UU., para estudiantes de colegio interesados en ciencia e ingeniería.",
+   "ncaa": "Registro oficial para quien quiere competir en deporte universitario en EE. UU. y optar a becas deportivas: revisa allí los requisitos académicos."
   },
   "entrada": {
    "t": "Programas: intercambios, voluntariado y prácticas",

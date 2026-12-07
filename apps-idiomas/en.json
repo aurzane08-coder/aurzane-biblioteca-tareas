@@ -342,7 +342,10 @@
    "presencial": "On campus",
    "online": "Online",
    "hibrida": "Hybrid"
-  }
+  },
+  "historial": "Recently viewed",
+  "historialTexto": "Universities and degrees you opened recently. Only saved on this phone.",
+  "historialBorrar": "Clear history"
  },
  "bienvenida": {
   "titulo": "Create your profile",
@@ -411,7 +414,14 @@
   "fuente": "Official data from each country, as on nexus.aurzane.com",
   "ofertaEnWeb": "Programmes on its official website",
   "ofertaEnWebTexto": "This university doesn't publish its programmes in the official sources we use. You can see them all on its website.",
-  "verCarrerasWeb": "See programmes on its website"
+  "verCarrerasWeb": "See programmes on its website",
+  "oficial": {
+   "t": "On the university's website",
+   "d": "Fees, requirements and dates change every year: here are its official pages.",
+   "a": "Admissions and requirements",
+   "p": "Fees and enrolment",
+   "b": "University scholarships"
+  }
  },
  "legal": {
   "titulo": "Legal and privacy",
@@ -834,7 +844,23 @@
   "entrada": {
    "t": "International scholarships for your profile",
    "d": "Chevening, Fulbright, DAAD, Erasmus Mundus and more, with your match"
-  }
+  },
+  "meses": {
+   "m1": "January",
+   "m2": "February",
+   "m3": "March",
+   "m4": "April",
+   "m5": "May",
+   "m6": "June",
+   "m7": "July",
+   "m8": "August",
+   "m9": "September",
+   "m10": "October",
+   "m11": "November",
+   "m12": "December"
+  },
+  "abre": "It usually opens in {{mes}} (approximate: confirm it on the official website).",
+  "avisarAbra": "Remind me before it opens"
  },
  "programas": {
   "titulo": "International programmes",
@@ -844,7 +870,11 @@
    "intercambio": "Exchange",
    "voluntariado": "Volunteering",
    "practicas": "Internships",
-   "investigacion": "Research"
+   "investigacion": "Research",
+   "idiomas": "Languages",
+   "verano": "Summer",
+   "campamento": "Camps",
+   "deporte": "Sport"
   },
   "coste": {
    "gratis": "Costs covered",
@@ -870,7 +900,14 @@
    "yfu": "School exchanges of a semester or a year with a host family, for secondary school students.",
    "rotary": "Short or full academic year exchanges for secondary school students, sponsored by local Rotary clubs.",
    "unv": "Professional volunteering with United Nations agencies worldwide, with a living allowance. A degree and, for many posts, experience are required.",
-   "cern": "A few summer weeks at the world's largest particle physics laboratory, in Geneva, for physics, engineering and computing students."
+   "cern": "A few summer weeks at the world's largest particle physics laboratory, in Geneva, for physics, engineering and computing students.",
+   "goethe": "The official German language institute: intensive courses in Germany and official exams that universities and scholarships ask for.",
+   "alliance": "The worldwide network of French schools, with courses and official certificates (DELF and DALF) to study in French-speaking countries.",
+   "britishcouncil": "The UK's cultural institution: English courses and official exams such as IELTS, required by many universities.",
+   "summerschools": "A search engine for summer courses at European universities, from one to several weeks, on almost any subject.",
+   "yygs": "Yale University's summer programme for secondary school students from around the world, with financial aid depending on each family's situation.",
+   "spacecamp": "A science and space camp in Alabama, USA, for school students interested in science and engineering.",
+   "ncaa": "The official registration for anyone who wants to compete in US college sport and apply for athletic scholarships: check the academic requirements there."
   },
   "entrada": {
    "t": "Programmes: exchanges, volunteering and internships",
