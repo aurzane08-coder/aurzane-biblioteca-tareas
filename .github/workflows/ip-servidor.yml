@@ -1,0 +1,17 @@
+name: IP de salida del servidor
+on: workflow_dispatch
+jobs:
+  ip:
+    runs-on: ubuntu-latest
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+    steps:
+      - run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          ip=$(ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new "$SG_USER@$SG_HOST" 'curl -s https://api.ipify.org; echo; curl -s https://api64.ipify.org')
+          echo "::notice title=IP del servidor::$(echo $ip | tr '.' '·' | tr ':' '¦')"
