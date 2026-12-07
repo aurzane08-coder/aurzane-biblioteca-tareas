@@ -19548,6 +19548,106 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-la-cancion-de-aquiles-madeline-miller",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-cancion-de-aquiles-madeline-miller/",
+   "titulo": "La canción de Aquiles",
+   "autor": "Madeline Miller",
+   "ganchos": [
+    "Libro recomendado: La canción de Aquiles",
+    "La canción de Aquiles, de Madeline Miller",
+    "¿Qué leer este mes? La canción de Aquiles"
+   ],
+   "texto": "Este libro es para quienes disfrutan de las historias de amor trágico y la mitología griega contada desde la cercanía emocional.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "lectura-los-abismos-pilar-quintana",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/los-abismos-pilar-quintana/",
+   "titulo": "Los abismos",
+   "autor": "Pilar Quintana",
+   "ganchos": [
+    "Libro recomendado: Los abismos",
+    "Los abismos, de Pilar Quintana",
+    "¿Qué leer este mes? Los abismos"
+   ],
+   "texto": "Este libro es para lectores interesados en explorar las complejidades de la familia y la mirada infantil ante el mundo adulto.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "lectura-breves-respuestas-a-las-grandes-preguntas-stephen-hawking",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/breves-respuestas-a-las-grandes-preguntas-stephen-hawking/",
+   "titulo": "Breves respuestas a las grandes preguntas",
+   "autor": "Stephen Hawking",
+   "ganchos": [
+    "Libro recomendado: Breves respuestas a las grandes preguntas",
+    "Breves respuestas a las grandes preguntas, de Stephen Hawking",
+    "¿Qué leer este mes? Breves respuestas a las grandes preguntas"
+   ],
+   "texto": "Este libro es para cualquier persona curiosa por entender el universo sin necesidad de conocimientos científicos previos.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "lectura-roma-soy-yo-santiago-posteguillo",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/roma-soy-yo-santiago-posteguillo/",
+   "titulo": "Roma soy yo",
+   "autor": "Santiago Posteguillo",
+   "ganchos": [
+    "Libro recomendado: Roma soy yo",
+    "Roma soy yo, de Santiago Posteguillo",
+    "¿Qué leer este mes? Roma soy yo"
+   ],
+   "texto": "Este libro es para los apasionados de la novela histórica y las intrigas políticas de la antigüedad. Aporta un relato riguroso y vibrante sobre los primeros años y los retos que marcaron la vida de Julio César.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-07"
+  },
+  {
    "id": "lectura-cien-anos-de-soledad-gabriel-garcia-marquez",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -28892,66 +28992,6 @@
    "alta": "2026-11-17"
   },
   {
-   "id": "frase-dacd6695",
-   "tipo": "frase",
-   "mundo": "build",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "El hábito es una segunda naturaleza.",
-   "autor": "Aristóteles (vía Wikiquote)",
-   "ganchos": [
-    "El hábito es una segunda naturaleza.",
-    "El hábito es una segunda naturaleza.",
-    "El hábito es una segunda naturaleza."
-   ],
-   "texto": "El hábito es una segunda naturaleza.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "sunrise mountains",
-   "alta": "2026-11-17"
-  },
-  {
-   "id": "frase-e108282d",
-   "tipo": "frase",
-   "mundo": "aurzane",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "El ignorante afirma, el sabio duda y reflexiona.",
-   "autor": "Aristóteles (vía Wikiquote)",
-   "ganchos": [
-    "El ignorante afirma, el sabio duda y reflexiona.",
-    "El ignorante afirma, el sabio duda y reflexiona.",
-    "El ignorante afirma, el sabio duda y reflexiona."
-   ],
-   "texto": "El ignorante afirma, el sabio duda y reflexiona.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "sunrise mountains",
-   "alta": "2026-11-17"
-  },
-  {
    "id": "frase-b22429f4",
    "tipo": "frase",
    "mundo": "nexus",
@@ -29190,6 +29230,66 @@
    "emoji": "",
    "foto_q": "waterfall nature",
    "alta": "2026-11-17"
+  },
+  {
+   "id": "frase-42bc3606",
+   "tipo": "frase",
+   "mundo": "mind",
+   "origen": "frases",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "La felicidad no necesita de ningún bien exterior, sino que se basta a sí misma.",
+   "autor": "Aristóteles (vía Wikiquote)",
+   "ganchos": [
+    "La felicidad no necesita de ningún bien exterior, sino que se basta a sí misma.",
+    "La felicidad no necesita de ningún bien exterior, sino que se basta a sí misma.",
+    "La felicidad no necesita de ningún bien exterior, sino que se basta a sí misma."
+   ],
+   "texto": "La felicidad no necesita de ningún bien exterior, sino que se basta a sí misma.",
+   "hashtags": [
+    "FrasesMotivadoras",
+    "Superación",
+    "SaludMental",
+    "CrecimientoPersonal",
+    "Psicología",
+    "Bienestar",
+    "Motivación",
+    "FrasesDeLaVida"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "snowy mountain peak",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "frase-bf9be741",
+   "tipo": "frase",
+   "mundo": "build",
+   "origen": "frases",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "La verdadera felicidad consiste en hacer el bien.",
+   "autor": "Aristóteles (vía Wikiquote)",
+   "ganchos": [
+    "La verdadera felicidad consiste en hacer el bien.",
+    "La verdadera felicidad consiste en hacer el bien.",
+    "La verdadera felicidad consiste en hacer el bien."
+   ],
+   "texto": "La verdadera felicidad consiste en hacer el bien.",
+   "hashtags": [
+    "FrasesMotivadoras",
+    "Superación",
+    "SaludMental",
+    "CrecimientoPersonal",
+    "Psicología",
+    "Bienestar",
+    "Motivación",
+    "FrasesDeLaVida"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "calm ocean waves",
+   "alta": "2026-12-07"
   },
   {
    "id": "frase-0d1e51cf",
@@ -33602,36 +33702,6 @@
    "alta": "2026-11-23"
   },
   {
-   "id": "frase-a81ed81f",
-   "tipo": "frase",
-   "mundo": "live",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "¡Cómo pinta el deseo los colores del arco iris en las nieblas de la vida!.",
-   "autor": "Rabindranath Tagore (vía Wikiquote)",
-   "ganchos": [
-    "¡Cómo pinta el deseo los colores del arco iris en las nieblas de la vida!.",
-    "¡Cómo pinta el deseo los colores del arco iris en las nieblas de la vida!.",
-    "¡Cómo pinta el deseo los colores del arco iris en las nieblas de la vida!."
-   ],
-   "texto": "¡Cómo pinta el deseo los colores del arco iris en las nieblas de la vida!.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "sunrise mountains",
-   "alta": "2026-11-17"
-  },
-  {
    "id": "frase-5fd931b0",
    "tipo": "frase",
    "mundo": "learn",
@@ -33900,6 +33970,36 @@
    "emoji": "",
    "foto_q": "clouds above",
    "alta": "2026-11-17"
+  },
+  {
+   "id": "frase-a4e376fb",
+   "tipo": "frase",
+   "mundo": "build",
+   "origen": "frases",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "La vida es la constante sorpresa de ver que existo.",
+   "autor": "Rabindranath Tagore (vía Wikiquote)",
+   "ganchos": [
+    "La vida es la constante sorpresa de ver que existo.",
+    "La vida es la constante sorpresa de ver que existo.",
+    "La vida es la constante sorpresa de ver que existo."
+   ],
+   "texto": "La vida es la constante sorpresa de ver que existo.",
+   "hashtags": [
+    "FrasesMotivadoras",
+    "Superación",
+    "SaludMental",
+    "CrecimientoPersonal",
+    "Psicología",
+    "Bienestar",
+    "Motivación",
+    "FrasesDeLaVida"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "lavender field",
+   "alta": "2026-12-07"
   },
   {
    "id": "frase-ccce810e",
@@ -37469,36 +37569,6 @@
    "img": null,
    "emoji": "",
    "foto_q": "misty lake morning",
-   "alta": "2026-11-17"
-  },
-  {
-   "id": "frase-c1f67354",
-   "tipo": "frase",
-   "mundo": "mind",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "En el arte como en el amor la ternura es lo que da la fuerza.",
-   "autor": "Oscar Wilde (vía Wikiquote)",
-   "ganchos": [
-    "En el arte como en el amor la ternura es lo que da la fuerza.",
-    "En el arte como en el amor la ternura es lo que da la fuerza.",
-    "En el arte como en el amor la ternura es lo que da la fuerza."
-   ],
-   "texto": "En el arte como en el amor la ternura es lo que da la fuerza.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "clouds above",
    "alta": "2026-11-17"
   },
   {
@@ -55823,6 +55893,37 @@
    "alta": "2026-12-06"
   },
   {
+   "id": "frase-ee9880ea",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-e667aa2d86",
+   "titulo": "La poesía es un recuerdo de los mejores y más felices momentos de los mejores y más felices ingenios.",
+   "autor": "Percy Bysshe Shelley",
+   "libro": "",
+   "ganchos": [
+    "La poesía es un recuerdo de los mejores y más felices momentos de los mejores y más felices ingenios.",
+    "La poesía es un recuerdo de los mejores y más felices momentos de los mejores y más felices ingenios.",
+    "La poesía es un recuerdo de los mejores y más felices momentos de los mejores y más felices ingenios."
+   ],
+   "texto": "La poesía es un recuerdo de los mejores y más felices momentos de los mejores y más felices ingenios.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "snowy mountain peak",
+   "alta": "2026-12-07"
+  },
+  {
    "id": "cur-50a8d33dd0",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -58089,6 +58190,48 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
+  },
+  {
+   "id": "auto-aurzane-com-novedades",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/novedades/",
+   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+   "ganchos": [
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
+   ],
+   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-07"
+  },
+  {
+   "id": "auto-aurzane-com-mapa",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/mapa/",
+   "titulo": "Mapa de AURZANE: todas las páginas",
+   "ganchos": [
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas"
+   ],
+   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-07"
   }
  ]
 }
