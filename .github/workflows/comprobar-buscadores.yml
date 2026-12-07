@@ -1,0 +1,22 @@
+name: Comprobar buscadores oficiales de carreras
+on:
+  push:
+    branches: [main]
+    paths: ['univ/data/buscadores.json', 'univ/comprobar_buscadores.py']
+  schedule:
+    - cron: '41 5 * * 1'   # cada lunes
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/comprobar_buscadores.py
+      - run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/buscadores_estado.json
+          git commit -m "univ: estado de los buscadores oficiales" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done

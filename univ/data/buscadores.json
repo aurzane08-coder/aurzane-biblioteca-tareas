@@ -1,0 +1,311 @@
+{
+ "_nota": "Buscadores oficiales de carreras por país (07/12/2026). Los comprueba .github/workflows/comprobar-buscadores.yml",
+ "paises": {
+  "gb": [
+   [
+    "UCAS: buscador de grados",
+    "https://www.ucas.com/explore/search/courses"
+   ],
+   [
+    "Discover Uni (Gobierno del Reino Unido)",
+    "https://discoveruni.gov.uk/"
+   ]
+  ],
+  "it": [
+   [
+    "Universitaly (Ministerio de Universidad)",
+    "https://www.universitaly.it/"
+   ]
+  ],
+  "de": [
+   [
+    "Hochschulkompass (todas las carreras)",
+    "https://www.hochschulkompass.de/"
+   ],
+   [
+    "DAAD: carreras en inglés",
+    "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/"
+   ]
+  ],
+  "cn": [
+   [
+    "Campus China (Gobierno de China)",
+    "https://www.campuschina.org/"
+   ],
+   [
+    "Study in China",
+    "https://www.studyinchina.com.cn/"
+   ]
+  ],
+  "jp": [
+   [
+    "Study in Japan (JASSO)",
+    "https://www.studyinjapan.go.jp/"
+   ]
+  ],
+  "kr": [
+   [
+    "Study in Korea (Gobierno de Corea)",
+    "https://www.studyinkorea.go.kr/"
+   ]
+  ],
+  "in": [
+   [
+    "Study in India (Gobierno de la India)",
+    "https://www.studyinindia.gov.in/"
+   ]
+  ],
+  "ca": [
+   [
+    "EduCanada (Gobierno de Canadá)",
+    "https://www.educanada.ca/"
+   ]
+  ],
+  "ie": [
+   [
+    "CAO: carreras de grado de Irlanda",
+    "https://www.cao.ie/"
+   ]
+  ],
+  "nl": [
+   [
+    "Studiekeuze123 (todas las carreras)",
+    "https://www.studiekeuze123.nl/"
+   ],
+   [
+    "Study in NL",
+    "https://www.studyinnl.org/"
+   ]
+  ],
+  "se": [
+   [
+    "University Admissions in Sweden",
+    "https://www.universityadmissions.se/"
+   ],
+   [
+    "Study in Sweden",
+    "https://studyinsweden.se/"
+   ]
+  ],
+  "no": [
+   [
+    "Study in Norway",
+    "https://www.studyinnorway.no/"
+   ]
+  ],
+  "fi": [
+   [
+    "Studyinfo.fi (todas las carreras)",
+    "https://studyinfo.fi/"
+   ],
+   [
+    "Study in Finland",
+    "https://www.studyinfinland.fi/"
+   ]
+  ],
+  "dk": [
+   [
+    "Study in Denmark",
+    "https://studyindenmark.dk/"
+   ]
+  ],
+  "at": [
+   [
+    "Study in Austria",
+    "https://studyinaustria.at/"
+   ]
+  ],
+  "ch": [
+   [
+    "swissuniversities",
+    "https://www.swissuniversities.ch/"
+   ]
+  ],
+  "be": [
+   [
+    "Study in Belgium",
+    "https://www.studyinbelgium.be/"
+   ]
+  ],
+  "pl": [
+   [
+    "Study in Poland (NAWA)",
+    "https://www.study.gov.pl/"
+   ]
+  ],
+  "pt": [
+   [
+    "DGES: acceso a la enseñanza superior",
+    "https://www.dges.gov.pt/"
+   ],
+   [
+    "Study in Portugal",
+    "https://www.study-research.pt/"
+   ]
+  ],
+  "tr": [
+   [
+    "Study in Türkiye",
+    "https://www.studyinturkiye.gov.tr/"
+   ]
+  ],
+  "ru": [
+   [
+    "Education in Russia (Gobierno de Rusia)",
+    "https://education-in-russia.com/"
+   ]
+  ],
+  "nz": [
+   [
+    "Study with New Zealand",
+    "https://www.studywithnewzealand.govt.nz/"
+   ]
+  ],
+  "au": [
+   [
+    "Study Australia (Gobierno de Australia)",
+    "https://www.studyaustralia.gov.au/"
+   ],
+   [
+    "CRICOS: todos los cursos",
+    "https://cricos.education.gov.au/"
+   ]
+  ],
+  "my": [
+   [
+    "Education Malaysia",
+    "https://educationmalaysia.gov.my/"
+   ]
+  ],
+  "tw": [
+   [
+    "Study in Taiwan",
+    "https://www.studyintaiwan.org/"
+   ]
+  ],
+  "hk": [
+   [
+    "Study in Hong Kong",
+    "https://www.studyinhongkong.edu.hk/"
+   ]
+  ],
+  "cz": [
+   [
+    "Study in the Czech Republic",
+    "https://www.studyin.cz/"
+   ]
+  ],
+  "hu": [
+   [
+    "Study in Hungary",
+    "https://studyinhungary.hu/"
+   ]
+  ],
+  "ro": [
+   [
+    "Study in Romania",
+    "https://studyinromania.gov.ro/"
+   ]
+  ],
+  "lt": [
+   [
+    "Study in Lithuania",
+    "https://studyin.lt/"
+   ]
+  ],
+  "ee": [
+   [
+    "Study in Estonia",
+    "https://www.studyinestonia.ee/"
+   ]
+  ],
+  "lv": [
+   [
+    "Study in Latvia",
+    "https://www.studyinlatvia.lv/"
+   ]
+  ],
+  "sg": [
+   [
+    "Study in Singapore (Ministerio de Educación)",
+    "https://www.moe.gov.sg/post-secondary"
+   ]
+  ],
+  "fr": [
+   [
+    "Campus France",
+    "https://www.campusfrance.org/es"
+   ],
+   [
+    "Parcoursup",
+    "https://www.parcoursup.gouv.fr/"
+   ]
+  ],
+  "us": [
+   [
+    "College Navigator (Gobierno de EE. UU.)",
+    "https://nces.ed.gov/collegenavigator/"
+   ],
+   [
+    "EducationUSA",
+    "https://educationusa.state.gov/"
+   ]
+  ],
+  "mx": [
+   [
+    "Estudiar en México (Gobierno de México)",
+    "https://www.gob.mx/sep"
+   ]
+  ],
+  "ar": [
+   [
+    "Guía de carreras (Ministerio de Capital Humano)",
+    "https://guiadecarreras.siu.edu.ar/"
+   ]
+  ],
+  "cl": [
+   [
+    "Mi Futuro (Ministerio de Educación)",
+    "https://www.mifuturo.cl/"
+   ],
+   [
+    "Acceso Mineduc",
+    "https://acceso.mineduc.cl/"
+   ]
+  ],
+  "co": [
+   [
+    "SNIES (Ministerio de Educación)",
+    "https://hecaa.mineducacion.gov.co/consultaspublicas/programas"
+   ]
+  ],
+  "pe": [
+   [
+    "Ponte en Carrera (Gobierno del Perú)",
+    "https://www.ponteencarrera.pe/"
+   ]
+  ],
+  "ec": [
+   [
+    "Senescyt: oferta académica",
+    "https://siau.senescyt.gob.ec/"
+   ]
+  ],
+  "br": [
+   [
+    "e-MEC (Ministerio de Educación)",
+    "https://emec.mec.gov.br/"
+   ]
+  ],
+  "es": [
+   [
+    "QEDU: qué estudiar y dónde (Ministerio de Universidades)",
+    "https://www.universidades.gob.es/qedu/"
+   ],
+   [
+    "RUCT",
+    "https://www.educacion.gob.es/ruct/home"
+   ]
+  ]
+ }
+}

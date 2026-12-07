@@ -1080,6 +1080,11 @@ def estudiar_en(p, us):
         top = ('<h3>Las mejor situadas en el ranking mundial</h3><ol class="top-rank">' + ''.join(
             f'<li><a href="{BASE}{PSLUG[p]}/{u["slug"]}/">{e(u["nombre"])}</a> <small>n.º {fmt(r[0])} del mundo</small></li>' for r, u in rk) +
             f'</ol><p class="sub">Ranking abierto por citas científicas (OpenAlex). <a href="{BASE}acerca/#ranking">Cómo se calcula</a>.</p>')
+    bus = buscadores(iso)
+    if bus:
+        top += (f'<h3>Buscador oficial de carreras de {e(p)}</h3><p class="sub">' + ('Aquí aún no tenemos el listado de carreras de cada universidad: ' if nivel_pais(p) != 'programas' else '')
+                + 'el buscador oficial del país tiene todas las carreras, requisitos y plazos.</p><p class="buscadores">' + ''.join(
+                f'<a class="btn btn-claro" href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a> ' for n, u in bus) + '</p>')
     pasos = (f'<p class="pasos"><a class="btn btn-luz" href="https://ovp.aurzane.com/">Haz el test vocacional gratis</a> '
              f'<a class="btn btn-claro" href="{BASE}comparar/">Compara universidades</a></p>')
     return f'<section class="card estudiar-en" style="margin-top:24px"><h2>Estudiar en {e(p)}: lo esencial</h2>{datos_h}{top}{pasos}</section>' + esim(p)
@@ -1102,6 +1107,15 @@ def esim(p):
             f'<p class="esim-cod">Código <b>AURZANE15</b>: 15&nbsp;% de descuento</p>'
             f'<a class="btn btn-luz" href="{e(url)}" rel="sponsored noopener" target="_blank">Ver la eSIM para {e(con_art)}</a></div></aside>')
 
+
+
+# Buscadores oficiales de carreras por país (07/12/2026): solo los que responden (univ/comprobar_buscadores.py)
+BUSC = (cargar_json('buscadores.json') or {}).get('paises', {})
+BUSC_EST = cargar_json('buscadores_estado.json') or {}
+
+
+def buscadores(iso):
+    return [(n, u) for n, u in BUSC.get(iso, []) if not BUSC_EST or BUSC_EST.get(u) in range(200, 400) or BUSC_EST.get(u) in (401, 403, 405, 429)]
 
 
 def fuente_pais(p):
@@ -1622,7 +1636,11 @@ def acerca():
 
 
 # ---------------------------------------------------------------- fotos reales del banco de AURZANE (Unsplash/Pexels con autor)
-try: _BANCO_NX = json.load(open(os.path.join(os.path.dirname(os.path.dirname(AQUI)), 'banco', 'banco.json'), encoding='utf-8')).get('nexus', {})
+try:   # todos los mundos del banco: NEXUS primero y, para temas de trabajo (oficina, obra...), los de BUILD, LIVE o LEARN (07/12/2026)
+    _b = json.load(open(os.path.join(os.path.dirname(os.path.dirname(AQUI)), 'banco', 'banco.json'), encoding='utf-8'))
+    _BANCO_NX = dict(_b.get('nexus', {}))
+    for _m in ('build', 'learn', 'live', 'general'):
+        for _k, _v in (_b.get(_m) or {}).items(): _BANCO_NX.setdefault(_k, _v)
 except Exception: _BANCO_NX = {}
 _BANCO_USADAS = set()
 def foto_banco(temas, ancho=1200, sin_gente=False):
@@ -1771,6 +1789,32 @@ def _js_pais(id_sel, cls):
             f"function ver(){{document.querySelectorAll('.{cls}').forEach(function(x){{x.hidden=x.dataset.p!==s.value}})}}s.addEventListener('change',ver);ver();}})();</script>")
 
 
+# Mosaico de fotos por tipo de trabajo (07/12/2026, petición de Adrián: que las secciones no vayan en blanco).
+_GRUPO_FOTO = {'1': (['oficina'], '#283593'), '2': (['laboratorio', 'investigacion'], '#1F6F8B'), '3': (['tecnologia'], '#00796B'),
+               '4': (['oficina', 'trabajo'], '#455A64'), '5': (['cocina', 'ciudad'], '#B26A00'), '6': (['naturaleza', 'bosque'], '#2E7D32'),
+               '7': (['obra', 'arquitectura'], '#6D4C41'), '8': (['energia', 'obra'], '#5D4037'), '9': (['trabajo', 'ciudad'], '#37474F')}
+_MOSAICO_CSS = ('<style>.sx-mosaico{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin:26px 0 8px}'
+                '.sx-tile{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--c);box-shadow:var(--sombra)}'
+                '.sx-tile img{width:100%;height:100%;object-fit:cover;display:block}'
+                '.sx-tile figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;color:#fff;font-weight:600;font-size:.92rem;line-height:1.25;'
+                'background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--c) 88%,#000) 70%);text-shadow:0 1px 2px rgba(0,0,0,.35)}'
+                '.sx-tile small{display:block;font-weight:500;opacity:.9;font-size:.8rem}</style>')
+
+
+def _mosaico(items):
+    """items: [(titulo, subtitulo, temas, color)] → fotos reales redondeadas con el color de cada grupo."""
+    h = []
+    for tit, sub, temas, col in items:
+        ff, fc = foto_banco(temas, 520, sin_gente=False)
+        img = f'<img src="{ff}" alt="" loading="lazy" title="Foto: {e(fc)}">' if ff else ''
+        h.append(f'<figure class="sx-tile" style="--c:{col}">{img}<figcaption>{e(tit)}{f"<small>{e(sub)}</small>" if sub else ""}</figcaption></figure>')
+    return _MOSAICO_CSS + '<div class="sx-mosaico">' + ''.join(h) + '</div>'
+
+
+def _mosaico_grupos(G, marca=('2', '3')):
+    return _mosaico([(G.get(g, g), 'Salida de carreras universitarias y técnicas' if g in marca else '', *_GRUPO_FOTO[g]) for g in sorted(_GRUPO_FOTO) if g in G])
+
+
 def pagina_salarios():
     S = _sec('salarios.json')
     if not S or not S.get('paises'): return 0
@@ -1784,7 +1828,7 @@ def pagina_salarios():
         bloques.append(f'<section class="card sx-p" data-p="{c}" hidden><h2>{e(_NOM_ISO3[c])}: ingreso medio mensual por tipo de trabajo ({anio})</h2>'
                        f'<p>En moneda local{" y en dólares de paridad de poder adquisitivo (PPA), para comparar entre países" if any(x.get("ppa") for _, x in filas) else ""}. ⭐ marca los grupos a los que llevan las carreras universitarias y técnicas.</p><div class="sx-barras">{barras}</div></section>')
     leyenda = ''.join(f'<div><b>⭐ {e(G[g])}</b><br>{e(t)}</div>' for g, t in _GRUPO_NIVEL.items())
-    cuerpo = sel + ''.join(bloques) + f'<h2 class="t" style="margin-top:34px">Cómo leerlo</h2><div class="sx-leyenda">{leyenda}</div>' + \
+    cuerpo = _mosaico_grupos(G) + sel + ''.join(bloques) + f'<h2 class="t" style="margin-top:34px">Cómo leerlo</h2><div class="sx-leyenda">{leyenda}</div>' + \
         '<details class="faq"><summary>¿Por qué no sale el sueldo de cada carrera?</summary><p>La Organización Internacional del Trabajo publica los ingresos por grandes grupos de ocupación, que es el dato oficial comparable entre países. Dentro de cada grupo hay sueldos muy distintos según la profesión, la experiencia y la ciudad: tómalo como una referencia de partida.</p></details>' + \
         '<details class="faq"><summary>¿Qué es el dólar PPA?</summary><p>Es una moneda de referencia que tiene en cuenta lo que cuestan las cosas en cada país. Sirve para comparar el poder de compra de un sueldo entre países, no para convertirlo al cambio del día.</p></details>'
     _sec_pagina('salarios', 'Cuánto se gana según el tipo de trabajo en cada país | AURZANE NEXUS',
@@ -1808,7 +1852,7 @@ def pagina_demanda():
         a0, a1 = filas[0][1]['antes'], filas[0][1]['anio']
         bloques.append(f'<section class="card sx-d" data-p="{c}" hidden><h2>{e(_NOM_ISO3[c])}: cómo ha cambiado el empleo entre {a0} y {a1}</h2>'
                        f'<p>Variación del número de personas que trabajan en cada tipo de ocupación. ⭐ marca los grupos a los que llevan las carreras universitarias y técnicas.</p><div class="sx-barras">{barras}</div></section>')
-    cuerpo = sel + ''.join(bloques) + '<details class="faq"><summary>¿Qué significa que un grupo crezca?</summary><p>Que hoy trabajan en él más personas que hace unos cinco años: hay más puestos. No mide cuánto cuesta encontrar trabajo, que depende también de cuánta gente estudia lo mismo.</p></details>'
+    cuerpo = _mosaico_grupos(G) + sel + ''.join(bloques) + '<details class="faq"><summary>¿Qué significa que un grupo crezca?</summary><p>Que hoy trabajan en él más personas que hace unos cinco años: hay más puestos. No mide cuánto cuesta encontrar trabajo, que depende también de cuánta gente estudia lo mismo.</p></details>'
     _sec_pagina('demanda', 'Qué trabajos crecen en cada país | AURZANE NEXUS', 'Cómo ha cambiado el empleo por tipo de ocupación en los últimos años, país por país, con datos oficiales de la OIT.',
                 'Qué trabajos <em>crecen</em>', f'Cómo ha cambiado el empleo por tipo de trabajo en los últimos años en {len(orden)} países, con datos oficiales de la Organización Internacional del Trabajo.',
                 ['ciudad-universitaria', 'tecnologia', 'investigacion'], cuerpo, f'Fuente: {e(S["fuente"])}. Datos descargados el {e(S.get("fecha", ""))}.', _js_pais('sxPaisD', 'sx-d'))
@@ -1962,7 +2006,9 @@ def pagina_crecimiento():
                        f'<div class="sx-barras">{bar("Técnicos y profesionales de nivel medio", t3)}{bar("Profesionales científicos e intelectuales", t2)}{bar("Directores y gerentes", t1)}</div>'
                        + (f'<p><b>Para seguir formándote:</b> el catálogo de NEXUS reúne {mas(pos)} posgrados (másteres, especializaciones y doctorados) en {e(p)}. Los que más ofrecen:</p><ul class="sx-enl">{tops}</ul>' if pos else '')
                        + '</section>')
-    cuerpo = sel + ''.join(bloques) + '<details class="faq"><summary>¿Cómo se sube de nivel?</summary><p>Con experiencia, con formación de posgrado (máster, especialización o doctorado) y con certificaciones reconocidas. Los puestos de dirección casi siempre piden años de experiencia además del título.</p></details>'
+    cuerpo = _mosaico([('Técnico', 'Carreras técnicas y tecnológicas', ['tecnologia'], '#00796B'), ('Profesional', 'Grado, máster o doctorado', ['laboratorio', 'investigacion'], '#1F6F8B'),
+                       ('Dirección', 'Con experiencia y posgrado', ['oficina'], '#283593'), ('Posgrado', 'Seguir formándote', ['graduacion', 'biblioteca'], '#6B7F2A')]) + \
+        sel + ''.join(bloques) + '<details class="faq"><summary>¿Cómo se sube de nivel?</summary><p>Con experiencia, con formación de posgrado (máster, especialización o doctorado) y con certificaciones reconocidas. Los puestos de dirección casi siempre piden años de experiencia además del título.</p></details>'
     _sec_pagina('crecimiento-profesional', 'Crecimiento profesional: cuánto crece el sueldo y dónde seguir formándote | AURZANE NEXUS',
                 'Cuánto más se gana al pasar de técnico a profesional y a dirección en cada país, con datos de la OIT, y los posgrados del catálogo de NEXUS.',
                 'Crecimiento <em>profesional</em>', 'Cuánto crece el sueldo al avanzar en tu carrera y dónde seguir formándote, país por país.',

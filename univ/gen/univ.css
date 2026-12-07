@@ -337,6 +337,7 @@ table.tnc td.num{color:var(--text-dim);width:32px}
 .estudiar-en .datos{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:6px 0 10px}
 .estudiar-en .datos dt{color:var(--text-dim)}
 .estudiar-en .top-rank{margin:6px 0;padding-left:1.3em;line-height:1.8}
+.estudiar-en .buscadores{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
 .estudiar-en .top-rank small{color:var(--text-dim)}
 .estudiar-en .pasos{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
 

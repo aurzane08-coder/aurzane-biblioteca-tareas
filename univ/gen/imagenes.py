@@ -10,6 +10,9 @@ SALIDA = sys.argv[1]
 src = open(os.path.join(AQUI, 'gen.py'), encoding='utf-8').read()
 bloque = src[src.index('PAISES = {'):src.index('}', src.index('PAISES = {'))]
 ISOS = list(dict.fromkeys(re.findall(r"\('([a-z]{2})'", bloque)))
+try:   # 07/12/2026: también los países que añade univ/mundo.py (paises_extra.json)
+    ISOS += [v[0] for v in json.load(open(os.path.join(os.path.dirname(AQUI), 'data', 'paises_extra.json'), encoding='utf-8')).values() if v[0] not in ISOS]
+except Exception as ex: print('sin paises_extra.json', ex)
 print(len(ISOS), 'países')
 
 EP = 'https://query.wikidata.org/sparql'
