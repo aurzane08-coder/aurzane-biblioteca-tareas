@@ -183,3 +183,7 @@ blockquote.caso p{font-style:italic}
 .ht-tabla tr{break-inside:avoid}
 .hoja-trabajo .ht-casilla{display:flex;gap:2.5mm;align-items:flex-start}
 .hoja-trabajo .ht-casilla i{flex:none;width:3.4mm;height:3.4mm;border:1.2px solid var(--violeta);border-radius:.8mm;margin-top:.9mm}
+/* foto de cabecera de capítulo (cuadernos) */
+.cap-foto{position:relative;height:58mm;border-radius:3mm;background-size:cover;background-position:center;margin:0 0 2mm}
+.cap-foto span{position:absolute;right:3mm;bottom:2mm;font:6pt 'Manrope',sans-serif;color:rgba(255,255,255,.85)}
+.cap-foto+.num{margin-top:3mm;font-size:54pt}

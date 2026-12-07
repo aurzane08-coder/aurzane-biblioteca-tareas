@@ -59,7 +59,47 @@ def a_html(md):
     h = re.sub(r'<p>\s*</p>', '', h)
     # un párrafo que es solo una negrita numerada («**1. ¿Qué es...?**») es un subtítulo
     h = re.sub(r'<p><strong>\s*(\d+\.\s*)?([^<]{3,140}?)\s*</strong></p>', lambda m: f'<h3>{frase(html.unescape(m.group(2)))}</h3>', h)
-    return h.strip()
+    return hojas_en_html(h).strip()
+
+
+def hojas_en_html(h):
+    """Hojas de trabajo escritas como apartado («Hoja de trabajo 3: ...»): lo que sigue hasta el siguiente apartado del mismo
+    nivel va dentro del recuadro imprimible; casillas, líneas para escribir y tablas con filas en blanco."""
+    from bs4 import BeautifulSoup
+    s = BeautifulSoup(h, 'html.parser')
+    for tit in [x for x in s.find_all(['h3', 'h4']) if re.match(r'^\s*([\d.]+\s*)?(hoja de trabajo|tarjeta de|checklist)\b', x.get_text(), re.I)]:
+        if tit.find_parent(class_='hoja-trabajo') or not tit.parent: continue
+        nivel = int(tit.name[1])
+        caja = s.new_tag('div', attrs={'class': 'hoja-trabajo'})
+        cab = s.new_tag('div', attrs={'class': 'ht-titulo'}); cab.string = tit.get_text().strip()
+        caja.append(cab)
+        nodo = tit.next_sibling
+        tit.replace_with(caja)
+        while nodo is not None:
+            sig = nodo.next_sibling
+            if getattr(nodo, 'name', None) in ('h1', 'h2', 'h3', 'h4') and int(nodo.name[1]) <= nivel: break
+            if getattr(nodo, 'name', None) == 'div' and 'hoja-trabajo' in (nodo.get('class') or []): break
+            caja.append(nodo.extract()); nodo = sig
+        for x in caja.find_all(['h4', 'h5', 'h6']):
+            x.name = 'p'; x['class'] = 'ht-sub'
+        for p in caja.find_all('p'):
+            if 'ht-sub' in (p.get('class') or []): continue
+            txt = p.get_text()
+            if re.match(r'^\s*(\[\s?\]|\(\s?\)|☐)', txt):
+                for n in p.find_all(string=re.compile(r'^\s*(\[\s?\]|\(\s?\)|☐)')): n.replace_with(re.sub(r'^\s*(\[\s?\]|\(\s?\)|☐)\s*', '', n))
+                p['class'] = 'ht-casilla'; p.insert(0, s.new_tag('i'))
+            elif re.search(r'_{6,}', txt):
+                for n in p.find_all(string=re.compile(r'_{6,}')): n.replace_with(re.sub(r'\s*_{6,}\s*', ' ', n))
+                p['class'] = 'ht-linea'; p.append(s.new_tag('span'))
+        for tb in caja.find_all('table'):
+            tb['class'] = 'ht-tabla'
+            fila = tb.find('tr'); n = len(fila.find_all(['th', 'td'])) if fila else 0
+            cuerpo = tb.find('tbody') or tb
+            for _ in range(3 if n else 0):
+                tr = s.new_tag('tr')
+                for _ in range(n): td = s.new_tag('td'); td.string = '\u00a0'; tr.append(td)
+                cuerpo.append(tr)
+    return str(s)
 
 
 SEP_EQ = re.compile(r'^\s*={15,}\s*$')
@@ -145,6 +185,9 @@ def importar(docx, slug, tema):
         md = '\n'.join(ml)
     else:
         print(f'  aviso: {len(hojas_d)} hojas en el Word y {len(hojas_m)} en el texto; se dejan como texto', file=sys.stderr)
+    md = re.sub(r'\\text\{([^}]*)\}', r'\1', md)
+    md = md.replace('\\approx', '≈').replace('\\times', '×').replace('\\leq', '≤').replace('\\geq', '≥')
+    md = re.sub(r'_\{([^}]*)\}', r' \1', md)
     md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
     lineas = md.split('\n')
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
@@ -173,7 +216,7 @@ def importar(docx, slug, tema):
     sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
     intro = [p for p in sinopsis if not re.match(r'^(En esta obra|A través de)', p)][:3]
     return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
-            'mundo': 'learn', 'fecha': '2026-12-07', 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
+            'mundo': 'learn', 'fecha': '2026-12-07', 'fotos_capitulos': True, 'pausas': [{'tras': 4}, {'tras': 9}], 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
             'fuentes': fuentes, 'contra': (cita.group(1).strip() if cita else ''), 'sinopsis': sinopsis}
 
 

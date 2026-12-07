@@ -27,8 +27,8 @@ TEMAS = {
     'burnout':     {'acento': '#B04A3E', 'tinta': '#2B1512', 'claro': '#F7E7E3', 'pizarra': '#6A4F4A', 'portada': ['estres'], 'pausas': ['calma', 'meditacion'], 'frases': ['trabajo', 'tiempo', 'paciencia']},
     'autoestima':  {'acento': '#B7801C', 'tinta': '#2C2210', 'claro': '#FAF0DC', 'pizarra': '#6A5B3E', 'portada': ['autoestima'], 'pausas': ['autoestima', 'esperanza'], 'frases': ['confianza', 'caracter', 'valor']},
     'sueno':       {'acento': '#3D4AA0', 'tinta': '#111532', 'claro': '#E6E8F6', 'pizarra': '#4A5078', 'portada': ['sueno'], 'pausas': ['sueno', 'calma'], 'frases': ['naturaleza', 'tiempo', 'paciencia']},
-    'estudio':     {'acento': '#2F5D9A', 'tinta': '#13213A', 'claro': '#E5EDF8', 'pizarra': '#46566E', 'portada': ['learn/estudiar', 'learn/biblioteca', 'learn/libros'], 'pausas': ['learn/concentracion', 'learn/libros', 'calma'], 'frases': ['conocimiento', 'perseverancia', 'paciencia']},
-    'ansiedad-examenes': {'acento': '#2B7A8A', 'tinta': '#0F2A30', 'claro': '#E1F0F2', 'pizarra': '#3E5F66', 'portada': ['learn/estudiar', 'calma'], 'pausas': ['calma', 'meditacion', 'learn/concentracion'], 'frases': ['paciencia', 'valor', 'esperanza']},
+    'estudio':     {'acento': '#2F5D9A', 'tinta': '#13213A', 'claro': '#E5EDF8', 'pizarra': '#46566E', 'portada': ['learn/estudiar', 'nexus/biblioteca', 'learn/libros'], 'pausas': ['nexus/biblioteca', 'learn/libros', 'learn/estudiar', 'learn/lectura', 'calma'], 'frases': ['conocimiento', 'perseverancia', 'paciencia']},
+    'ansiedad-examenes': {'acento': '#2B7A8A', 'tinta': '#0F2A30', 'claro': '#E1F0F2', 'pizarra': '#3E5F66', 'portada': ['learn/estudiar', 'calma'], 'pausas': ['calma', 'meditacion', 'nexus/biblioteca', 'learn/lectura', 'esperanza'], 'frases': ['paciencia', 'valor', 'esperanza']},
     'tdah':        {'acento': '#C9632A', 'tinta': '#2A170A', 'claro': '#FBE9DC', 'pizarra': '#6A5444', 'portada': ['emociones'], 'pausas': ['calma', 'esperanza'], 'frases': ['perseverancia', 'conocimiento', 'paciencia']},
     'soledad':     {'acento': '#41779E', 'tinta': '#13243A', 'claro': '#E3EDF5', 'pizarra': '#4A6075', 'portada': ['soledad'], 'pausas': ['amistad', 'esperanza'], 'frases': ['soledad', 'amistad']},
     'personalidad': {'acento': '#8A4FB0', 'tinta': '#24143A', 'claro': '#F1E7F8', 'pizarra': '#5D4E70', 'portada': ['emociones'], 'pausas': ['amistad', 'calma'], 'frases': ['caracter', 'pensamiento']},
@@ -147,6 +147,9 @@ def completar(g):
         po['foto'], po['credito'] = _fotos(e['portada'] + ['esperanza', 'calma', 'meditacion', 'resiliencia'], g['slug'], usadas, solo_paisaje=True)
         if not po['foto']: po['foto'], po['credito'] = _fotos(e['portada'], g['slug'], usadas)
     else: usadas.add(po['foto'])
+    if g.get('fotos_capitulos'):   # cuadernos (07/12/2026): una foto real en la cabecera de cada capítulo, distinta en cada uno
+        for i, c in enumerate(g.get('capitulos') or []):
+            if not c.get('foto'): c['foto'], c['credito'] = _fotos(e['pausas'] + e['portada'], g['slug'] + 'c' + str(i), usadas)
     lista = [s.get('pausa') for s in g.get('secciones') or []] + list(g.get('pausas') or [])
     for i, p in enumerate(lista):
         if p is None: continue
@@ -313,7 +316,7 @@ def guia(g):
              f'<h4>Cómo citar esta guía</h4><p>{t(cita)}</p>'
              '<h4>Aviso importante</h4><p>Esta guía es informativa y educativa. No sustituye una evaluación, un diagnóstico ni un tratamiento profesional. '
              'Si estás pasando un mal momento, habla con un profesional de la salud. En España, si tienes pensamientos de hacerte daño, llama al 024 (gratuito, 24 horas); ante una emergencia, al 112.</p>'
-             + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] + [p.get("credito") for p in g.get("pausas") or []] if x})) or "AURZANE")}.</p>'
+             + f'<h4>Edición</h4><p>Primera edición: {fecha_larga(fecha)}. Revisado por {t(a["nombre"])}, {t(a.get("rol", "").lower())}.<br>Fotografías: {t(", ".join(sorted({x for x in [po.get("credito")] + [(s.get("pausa") or {}).get("credito") for s in secs] + [p.get("credito") for p in g.get("pausas") or []] + [c.get("credito") for c in g.get("capitulos") or []] if x})) or "AURZANE")}.</p>'
              + (f'<p>Edita: AURZANE ({t(g["coleccion"])}). Autor: {t(a["nombre"])}.</p>' if g.get('coleccion') else '')
              + '<p>AURZANE · aurzane.com · hola@aurzane.com</p></div></section>')
     # 3. índice
@@ -336,7 +339,8 @@ def guia(g):
         if g.get('compacta'): clase += ' compacta'
         if c.get('uso'): cuerpo += f'<div class="nota"><h4>Cuándo usarlo</h4><p>{t(c["uso"])}</p></div>'
         if c.get('consejo'): cuerpo += f'<div class="nota consejo"><h4>Un consejo</h4><p>{t(c["consejo"])}</p></div>'
-        h.append(f'<section class="cap{clase}"><div class="num">{i:02d}</div><h2>{t(c["titulo"], False)}</h2>'
+        foto = (f'<div class="cap-foto" style="background-image:url(\'{html.escape(c["foto"])}\')"><span>Foto: {t(c.get("credito", ""))}</span></div>') if c.get('foto') else ''
+        h.append(f'<section class="cap{clase}">{foto}<div class="num">{i:02d}</div><h2>{t(c["titulo"], False)}</h2>'
                  + (f'<p class="entrada">{t(c["entrada"])}</p>' if c.get('entrada') else '') + cuerpo + ayuda + '</section>')
         if pausas.get(i): h.append(pausa(pausas[i]))
     # 8. conclusión, 9. fuentes, 10. autor
