@@ -1,5 +1,5 @@
 {
- "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar. «fichas»: becas internacionales con nivel, cobertura, quién puede pedirla, idioma y requisitos; la app calcula la compatibilidad con el perfil. «programas»: intercambios, voluntariado, prácticas e investigación; los textos de cada uno están en la app (traducibles).",
+ "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar. «fichas»: becas internacionales con nivel, cobertura, quién puede pedirla, idioma y requisitos; la app calcula la compatibilidad con el perfil. «programas»: intercambios, voluntariado, prácticas e investigación; los textos de cada uno están en la app (traducibles). «vida»: enlaces oficiales por país de destino (visado, estudiar, trabajo, salud) para la guía «Vivir y estudiar fuera».",
  "_todos": [
   {
    "t": "Erasmus+ (Unión Europea)",
@@ -700,5 +700,173 @@
    ],
    "coste": "pagadas"
   }
- ]
+ ],
+ "vida": {
+  "es": [
+   {
+    "tipo": "visado",
+    "t": "Visados (Ministerio de Asuntos Exteriores)",
+    "url": "https://www.exteriores.gob.es/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study in Spain",
+    "url": "https://www.studyinspain.info/"
+   }
+  ],
+  "us": [
+   {
+    "tipo": "visado",
+    "t": "Visado de estudiante F-1 (Departamento de Estado)",
+    "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "EducationUSA",
+    "url": "https://educationusa.state.gov/"
+   },
+   {
+    "tipo": "trabajo",
+    "t": "Study in the States (normas para estudiantes)",
+    "url": "https://studyinthestates.dhs.gov/"
+   }
+  ],
+  "gb": [
+   {
+    "tipo": "visado",
+    "t": "Student visa (GOV.UK)",
+    "url": "https://www.gov.uk/student-visa"
+   },
+   {
+    "tipo": "salud",
+    "t": "Recargo sanitario de inmigración (GOV.UK)",
+    "url": "https://www.gov.uk/healthcare-immigration-application"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study UK (British Council)",
+    "url": "https://study-uk.britishcouncil.org/"
+   }
+  ],
+  "de": [
+   {
+    "tipo": "estudiar",
+    "t": "Study in Germany (DAAD)",
+    "url": "https://www.study-in-germany.de/en/"
+   },
+   {
+    "tipo": "visado",
+    "t": "Make it in Germany",
+    "url": "https://www.make-it-in-germany.com/en/"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "visado",
+    "t": "France-Visas",
+    "url": "https://france-visas.gouv.fr/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Campus France",
+    "url": "https://www.campusfrance.org/es"
+   }
+  ],
+  "it": [
+   {
+    "tipo": "visado",
+    "t": "Visto per l'Italia",
+    "url": "https://vistoperitalia.esteri.it/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Universitaly",
+    "url": "https://www.universitaly.it/"
+   }
+  ],
+  "pt": [
+   {
+    "tipo": "visado",
+    "t": "Vistos (Ministério dos Negócios Estrangeiros)",
+    "url": "https://vistos.mne.gov.pt/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study & Research in Portugal",
+    "url": "https://www.study-research.pt/"
+   }
+  ],
+  "ca": [
+   {
+    "tipo": "visado",
+    "t": "Study permit (Gobierno de Canadá)",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "EduCanada",
+    "url": "https://www.educanada.ca/"
+   }
+  ],
+  "au": [
+   {
+    "tipo": "visado",
+    "t": "Student visa subclass 500 (Home Affairs)",
+    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study Australia",
+    "url": "https://www.studyaustralia.gov.au/"
+   }
+  ],
+  "nl": [
+   {
+    "tipo": "visado",
+    "t": "Permiso de residencia para estudiar (IND)",
+    "url": "https://ind.nl/en/residence-permits/study"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study in NL",
+    "url": "https://www.studyinnl.org/"
+   }
+  ],
+  "ie": [
+   {
+    "tipo": "visado",
+    "t": "Irish Immigration Service",
+    "url": "https://www.irishimmigration.ie/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Education in Ireland",
+    "url": "https://www.educationinireland.com/"
+   }
+  ],
+  "jp": [
+   {
+    "tipo": "visado",
+    "t": "Visados (Ministerio de Exteriores de Japón)",
+    "url": "https://www.mofa.go.jp/j_info/visit/visa/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study in Japan",
+    "url": "https://www.studyinjapan.go.jp/"
+   }
+  ],
+  "kr": [
+   {
+    "tipo": "visado",
+    "t": "Korea Visa Portal",
+    "url": "https://www.visa.go.kr/"
+   },
+   {
+    "tipo": "estudiar",
+    "t": "Study in Korea",
+    "url": "https://www.studyinkorea.go.kr/"
+   }
+  ]
+ }
 }
