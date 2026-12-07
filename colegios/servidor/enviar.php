@@ -8,7 +8,7 @@
 // plan gratis de Brevo (300/día); solo corre si existe el archivo «activo» (lo pone el admin), salvo la prueba.
 $dir = __DIR__;
 $modo = $argv[1] ?? 'estado';
-$TOPE_DIA = 280;
+$TOPE_DIA = 50;   // decisión de Adrián (07/12/2026): 50 al día, repartidos entre países para tener presencia en varios
 $sec_f = "$dir/secreto.txt";
 if (!is_file($sec_f)) { file_put_contents($sec_f, bin2hex(random_bytes(32))); chmod($sec_f, 0600); }
 $sec = trim(file_get_contents($sec_f));
@@ -122,10 +122,19 @@ if ($modo === 'lote') {
   }
   $n = max(0, min((int)($argv[2] ?? 30), $TOPE_DIA - $hoy_n));
   $ok = 0; $fallos = 0;
-  foreach ($cat as $c) {
+  // reparto entre países: cada vez se elige el país al que hoy se le ha enviado menos
+  $colas = [];
+  foreach ($cat as $c) { $m = strtolower($c['correo']); if (!isset($env[$m]) && !isset($bajas[$m])) $colas[$c['pais']][] = $c; }
+  $hoyPais = []; foreach ($env as $x) if (substr($x['fecha'] ?? '', 0, 10) === $hoy) $hoyPais[$x['pais']] = ($hoyPais[$x['pais']] ?? 0) + 1;
+  $orden = [];
+  for ($i = 0; $i < $n && $colas; $i++) {
+    $p = null; foreach (array_keys($colas) as $k) if ($p === null || ($hoyPais[$k] ?? 0) < ($hoyPais[$p] ?? 0)) $p = $k;
+    $orden[] = array_shift($colas[$p]); $hoyPais[$p] = ($hoyPais[$p] ?? 0) + 1;
+    if (!$colas[$p]) unset($colas[$p]);
+  }
+  foreach ($orden as $c) {
     if ($ok >= $n) break;
     $m = strtolower($c['correo']);
-    if (isset($env[$m]) || isset($bajas[$m])) continue;
     [$code, $r] = brevo(correo($c, $sec), $key);
     if ($code >= 200 && $code < 300) {
       $env[$m] = ['fecha' => gmdate('Y-m-d H:i'), 'pais' => $c['pais'], 'id' => $r['messageId'] ?? ''];

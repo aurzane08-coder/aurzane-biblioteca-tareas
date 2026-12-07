@@ -12,7 +12,7 @@ on:
         description: 'cuántos correos en un lote manual'
         default: '30'
   schedule:
-    - cron: '7 13-22 * * 1-5'   # lunes a viernes, horario escolar de Latinoamérica (UTC-6 a UTC-3)
+    - cron: '7 13-22 * * 1-5'   # lunes a viernes, horario escolar de Latinoamérica (UTC-6 a UTC-3): 10 tandas de 5 = 50 al día
 concurrency: { group: colegios-envio, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -27,7 +27,7 @@ jobs:
       SG_PORT: ${{ secrets.SG_PORT }}
       BREVO: ${{ secrets.BREVO_API_KEY }}
       ACCION: ${{ github.event.inputs.accion || 'lote' }}
-      N: ${{ github.event.inputs.n || '30' }}
+      N: ${{ github.event.inputs.n || '5' }}
       PRIV: www/aurzane.com/privado-colegios
     steps:
       - uses: actions/checkout@v4
