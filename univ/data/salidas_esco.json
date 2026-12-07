@@ -37767,6 +37767,334 @@
 "http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
 "ingeniero técnico civil/ingeniera técnica civil"
 ]
+],
+"bachelor of business": [
+[
+"http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016",
+"business valuer"
+],
+[
+"http://data.europa.eu/esco/occupation/b76178c0-a03a-4793-b079-1e61e636c521",
+"business developer"
+],
+[
+"http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+"business manager"
+],
+[
+"http://data.europa.eu/esco/occupation/db3da11f-67a0-415f-b785-81f33d3be810",
+"business journalist"
+],
+[
+"http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97",
+"business consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/586fe133-1987-41f4-b89a-f39d4bc58e1e",
+"eBusiness manager"
+],
+[
+"http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f",
+"ICT business analysis manager"
+],
+[
+"http://data.europa.eu/esco/occupation/3db35c88-bcb7-4de4-914a-9a9839a3c911",
+"business administration vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/30058b71-fe16-45ea-a2b8-d5461c706372",
+"business lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/207d7b18-6540-432e-8aa6-785ed434572f",
+"business intelligence manager"
+],
+[
+"http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
+"ICT business analyst"
+],
+[
+"http://data.europa.eu/esco/occupation/291da1ab-1f90-426d-bbc5-60d0fa7d608b",
+"travel consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/102e75c8-3b47-4964-9b47-30a980aed25c",
+"ICT disaster recovery analyst"
+],
+[
+"http://data.europa.eu/esco/occupation/3c136897-4e0e-41ef-bb57-d8152323b93a",
+"business service manager"
+],
+[
+"http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed",
+"business analyst"
+],
+[
+"http://data.europa.eu/esco/occupation/d9612966-e295-4d81-ba2b-9f36bad0b392",
+"business coach"
+],
+[
+"http://data.europa.eu/esco/occupation/57b459d4-655c-4053-b189-3c249ce33faf",
+"ICT business development manager"
+],
+[
+"http://data.europa.eu/esco/occupation/4ed22a87-8478-4731-be11-5942eacb2e16",
+"public funding advisor"
+],
+[
+"http://data.europa.eu/esco/occupation/12ff7f9c-c5b5-4d4a-b585-c350dd1400eb",
+"business economics researcher"
+],
+[
+"http://data.europa.eu/esco/occupation/bf89925d-00a1-4f94-ab3b-2148c887af33",
+"retail entrepreneur"
+]
+],
+"bachelor of information technology": [
+[
+"http://data.europa.eu/esco/occupation/7b1b5da8-573a-49bb-a38e-68725a949f4f",
+"chief technology officer"
+],
+[
+"http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4",
+"ICT security consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/9db7d74c-b46d-45c0-b611-6bcb7456ecc6",
+"ICT research manager"
+],
+[
+"http://data.europa.eu/esco/occupation/7a3996d8-b90d-4b81-bd5e-e37f005b2683",
+"director of compliance and information security in gambling"
+],
+[
+"http://data.europa.eu/esco/occupation/1bdb7d70-1769-4338-aa90-d25a90fe8a6d",
+"geological engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d",
+"IT auditor"
+],
+[
+"http://data.europa.eu/esco/occupation/76a1a76c-b014-4600-8901-56cb936de7ed",
+"ICT auditor manager"
+],
+[
+"http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+"computer scientist"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"engineering assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/d2e63d7e-2605-4af1-bb7d-b1ed9ad08825",
+"statistical assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/35cf772d-bbc9-4eb4-9ca6-5f982649d436",
+"wood technology engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/b1c80369-067e-4041-84c8-dbe65640a5d8",
+"ICT consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/fde4372d-8293-42de-afbb-8b5a9b274fe7",
+"application engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/b176e5d7-1f94-495c-907f-80a7f61aed59",
+"remote sensing technician"
+],
+[
+"http://data.europa.eu/esco/occupation/0d595b87-a1fc-410c-abbe-88b92cb0d334",
+"ICT teacher secondary school"
+],
+[
+"http://data.europa.eu/esco/occupation/734bb387-ea3a-4c62-abc1-05f894d51921",
+"medical laboratory technology vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/90a73720-642d-4f45-88e7-8f593a5e0df2",
+"transport technology vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/03632d98-0ae3-4dd2-941c-3b48de9a0219",
+"performance production manager"
+],
+[
+"http://data.europa.eu/esco/occupation/555235ce-8c45-409b-a6c9-83e69c2d2bce",
+"military engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/3765a20d-5160-4e8f-82f1-ad7872b9db24",
+"information manager"
+]
+],
+"bachelor of arts": [
+[
+"http://data.europa.eu/esco/occupation/54361270-bc5e-40fb-8f84-a0023a85cdf7",
+"fine arts instructor"
+],
+[
+"http://data.europa.eu/esco/occupation/6040c941-ab83-44b2-84e7-5cbfa1eafcdc",
+"art handler"
+],
+[
+"http://data.europa.eu/esco/occupation/72bcb223-da77-4ed5-a03a-796fd5ece728",
+"visual arts teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/78ed3811-f421-45e5-9574-31364c76af67",
+"performing arts school dance instructor"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"design and applied arts vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/46f9d58f-11bd-4d96-b000-ff4490d3009b",
+"industrial arts vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/5fe1b340-9b02-4c40-bbc9-ffd4d5fb5699",
+"cultural policy officer"
+],
+[
+"http://data.europa.eu/esco/occupation/b6c851d1-bf09-40aa-aa50-47dde84e7d50",
+"circus arts teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/2c8a4b72-21f4-4ab1-9dbd-1cae779211b7",
+"commercial art gallery manager"
+],
+[
+"http://data.europa.eu/esco/occupation/ce6230b8-154f-4e0b-ac03-dca3a269a19c",
+"cultural centre director"
+],
+[
+"http://data.europa.eu/esco/occupation/66527cdc-b7a5-4996-9448-7e327b68d08d",
+"art studies lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/c2efadc4-6f47-4f34-997b-dd80aba609dd",
+"arts education officer"
+],
+[
+"http://data.europa.eu/esco/occupation/00747307-6341-4266-a061-25416f7c6a96",
+"performing arts theatre instructor"
+],
+[
+"http://data.europa.eu/esco/occupation/4efdf62f-a1d9-450e-aebc-2d6a6110f05d",
+"community artist"
+],
+[
+"http://data.europa.eu/esco/occupation/cbde2432-cb7f-451f-a686-b22cad3957a6",
+"drama teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/f6ca9392-708d-46cb-a2e9-51519595baa2",
+"drama teacher secondary school"
+],
+[
+"http://data.europa.eu/esco/occupation/d3570716-cc0d-4a61-b9a0-9b3081050e9d",
+"entertainment journalist"
+],
+[
+"http://data.europa.eu/esco/occupation/76deb33d-f9bc-4ca2-a5cc-49c8f5a17f38",
+"variety artist"
+],
+[
+"http://data.europa.eu/esco/occupation/46db7e2e-d44d-412a-9a80-02d43111aca8",
+"photography teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/d6a395eb-6664-47f1-9be5-91aa2e8ba87d",
+"fight director"
+]
+],
+"bachelor of nursing": [
+[
+"http://data.europa.eu/esco/occupation/1bbaf82c-67ae-4beb-9a55-7298acf5b2af",
+"nursing lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/8289625a-c1c1-4a49-8ddd-37be4c3cd3fc",
+"auxiliary nursing and midwifery vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7",
+"nurse assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4",
+"veterinary nurse"
+],
+[
+"http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+"specialist nurse"
+],
+[
+"http://data.europa.eu/esco/occupation/b3ebf55f-5e50-4262-946a-f08d7fbe29b2",
+"healthcare specialist lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/eea2b5c6-48d1-4612-957e-585783b3c7bb",
+"elderly home manager"
+],
+[
+"http://data.europa.eu/esco/occupation/36494988-69d2-4420-9db4-eb56605ac983",
+"advanced nurse practitioner"
+],
+[
+"http://data.europa.eu/esco/occupation/9ab80ce6-504f-474f-bb91-98163e9d45fd",
+"diet cook"
+],
+[
+"http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082",
+"healthcare assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/be6d7fd3-2e51-499f-a31d-8aa0bbd32f2a",
+"palliative care social worker"
+],
+[
+"http://data.europa.eu/esco/occupation/30194ac4-93b8-4450-8a15-f6f7cbe351cb",
+"maternity support worker"
+],
+[
+"http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+"nurse responsible for general care"
+],
+[
+"http://data.europa.eu/esco/occupation/5fd099da-218a-460e-bd5b-b42f1b76c67c",
+"hospital pharmacist"
+],
+[
+"http://data.europa.eu/esco/occupation/bdc74965-1d1a-4f8e-a490-9cf71f494e02",
+"dental chairside assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/95cda6a9-a70a-4a93-9442-11d573cb4a02",
+"midwife"
+],
+[
+"http://data.europa.eu/esco/occupation/789517fb-95ee-43d1-9530-c2860be1a439",
+"health and safety officer"
+],
+[
+"http://data.europa.eu/esco/occupation/3f74aad8-2d60-4be2-b059-8dba5568d530",
+"child day care worker"
+],
+[
+"http://data.europa.eu/esco/occupation/31854d78-3615-43a4-aa3a-c597ecb20ceb",
+"legal consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/7ceb2340-339c-4367-bc4e-e08f57c992f6",
+"animal shelter worker"
+]
 ]
 },
 "ocupaciones": {
