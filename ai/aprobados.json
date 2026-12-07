@@ -1,5 +1,34 @@
 [
  {
+  "id": "oa-W7242797786",
+  "tipo": "libro",
+  "titulo": "La arquitectura del aprendizaje y la construcción del conocimiento escolar",
+  "url": "https://doi.org/10.70577/05bwcw68",
+  "autores": "Ricardo Geovanni Lalangui Sarango, Efraín Eduardo Ordóñez González, Fanny Rocío Changoluisa Timbila",
+  "anio": 2026,
+  "editorial": "",
+  "doi": "10.70577/05bwcw68",
+  "pdf": "https://cidproseditorial.com/index.php/file/catalog/download/69/71/243",
+  "pdfs": [
+   "https://cidproseditorial.com/index.php/file/catalog/download/69/71/243"
+  ],
+  "landings": [
+   "https://doi.org/10.70577/05bwcw68"
+  ],
+  "lic": "cc-by",
+  "idioma": "es",
+  "tema": "Educational methodologies and cognitive development",
+  "resumen": "La arquitectura del aprendizaje y la construcción del conocimiento escolar presenta una perspectiva integral sobre los fundamentos, procesos y condiciones que intervienen en la formación de los estudiantes. La obra examina el aprendizaje como una construcción dinámica en la que convergen dimensiones cognitivas, pedagógicas, sociales y culturales, superando las concepciones centradas exclusivamente en la transmisión de contenidos. A través de seis capítulos, se analizan las teorías fundamentales del aprendizaje, los procesos cognitivos que sustentan la construcción del conocimiento y las características de los ambientes educativos. Asimismo, se profundiza en las estrategias pedagógicas orientadas hacia el aprendizaje significativo, destacando la resolución de problemas, los proyectos, la indagación y la evaluación formativa. La motivación, las emociones, las relaciones educativas y el pro",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY, de una editorial académica.",
+  "pdf_origen": "https://cidproseditorial.com/index.php/file/catalog/download/69/71/243",
+  "paginas": 210,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7242797786.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/oa-W7242797786.pdf",
+  "publicado": "2026-12-07",
+  "nota": 9,
+  "auto": true
+ },
+ {
   "id": "ia-aurzane-bib-orientacion-e-intervencion-familiar-contexto-educativo",
   "tipo": "libro",
   "titulo": "Orientación e intervención familiar en el contexto educativo desde el enfoque ecosistémico",
