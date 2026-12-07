@@ -67,23 +67,24 @@ def unis_por_clase(I):
 
 
 for iso in ISOS:
-    if out['u'].get(iso) and out['c'].get(iso):
+    pocas = len(out['u'].get(iso) or []) < 10   # 07/12/2026: con menos de 10 fotos se repite (Países Bajos se quedó con 1)
+    if not pocas and out['c'].get(iso):
         continue
     I = iso.upper()
     filas = q(f'''SELECT ?item ?itemLabel ?web ?img ?logo WHERE {{
   ?pais wdt:P297 "{I}". ?item wdt:P17 ?pais; wdt:P31/wdt:P279? ?cl. VALUES ?cl {{ {CLASES} }}
   OPTIONAL {{ ?item wdt:P856 ?web }} OPTIONAL {{ ?item wdt:P18 ?img }} OPTIONAL {{ ?item wdt:P154 ?logo }}
   FILTER(BOUND(?img) || BOUND(?logo))
-  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "es,en". }} }}''') if not out['u'].get(iso) else []
-    if not filas and not out['u'].get(iso):
-        filas = unis_por_clase(I)
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "es,en". }} }}''') if pocas else []
+    if pocas and len(filas) < 10:
+        filas += unis_por_clase(I)
     vistos, us = set(), []
     for f in filas:
         it = f['item']['value']
         if it in vistos: continue
         vistos.add(it)
         us.append([f.get('itemLabel', {}).get('value', ''), dominio(f.get('web', {}).get('value')), archivo(f.get('img', {}).get('value')), archivo(f.get('logo', {}).get('value'))])
-    if us or not out['u'].get(iso): out['u'][iso] = us
+    if len(us) > len(out['u'].get(iso) or []): out['u'][iso] = us
     time.sleep(1.5)
     cs = [] if out['c'].get(iso) else q(f'''SELECT ?c ?cLabel ?img ?pop WHERE {{
   ?pais wdt:P297 "{I}". ?c wdt:P17 ?pais; wdt:P18 ?img; wdt:P1082 ?pop. FILTER(?pop > 15000)
