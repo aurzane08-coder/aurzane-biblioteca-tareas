@@ -221,8 +221,11 @@ def australia():
 
 # ---------------------------------------------------------------- Países Bajos
 def paises_bajos():
-    pk = json.loads(bajar('https://onderwijsdata.duo.nl/api/3/action/package_show?id=26171cc6-8bcd-4294-9a29-70b542aa2b01'))
-    rs = [r for r in pk['result']['resources'] if (r.get('format') or '').lower() == 'csv' or (r.get('url') or '').lower().endswith('.csv')]
+    bus = json.loads(bajar('https://onderwijsdata.duo.nl/api/3/action/package_search?' + urllib.parse.urlencode({'q': 'erkenningen ho', 'rows': 20})))
+    pks = bus['result']['results']
+    print('Conjuntos DUO:', [(x.get('name'), x.get('title')) for x in pks][:10])
+    pks.sort(key=lambda x: 0 if re.search(r'erkenningen.*ho|ho.*erkenningen', (x.get('title') or '') + ' ' + (x.get('name') or ''), re.I) else 1)
+    rs = [r for x in pks[:1] for r in x['resources'] if (r.get('format') or '').lower() == 'csv' or (r.get('url') or '').lower().endswith('.csv')]
     print('Recursos DUO:', [(r.get('name'), r.get('url')) for r in rs][:6])
     fs = filas(bajar(rs[0]['url']))
     f0 = fs[0]; print('Columnas:', list(f0))
