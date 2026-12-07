@@ -402,5 +402,533 @@
     "url": "https://www.ucas.com"
    }
   ]
+ },
+ "fr": {
+  "examen": "Parcoursup (o Études en France si vienes de fuera de la Unión Europea)",
+  "pasos": [
+   "Crea tu cuenta en Parcoursup o en Études en France",
+   "Elige hasta 10 deseos de carrera",
+   "Completa cada expediente con tu carta de motivación",
+   "Confirma tus deseos antes del plazo",
+   "Responde a las propuestas de admisión"
+  ],
+  "documentos": [
+   "Pasaporte o documento de identidad",
+   "Título de bachiller y notas de los últimos cursos",
+   "Certificado de francés (DELF, DALF o TCF) si no es tu idioma",
+   "Carta de motivación",
+   "Traducciones oficiales de tus documentos"
+  ],
+  "calendario": [
+   {
+    "cuando": "Diciembre",
+    "que": "Se puede consultar la oferta de carreras"
+   },
+   {
+    "cuando": "Enero a marzo",
+    "que": "Inscripción y elección de deseos"
+   },
+   {
+    "cuando": "Principios de abril",
+    "que": "Último día para completar los expedientes"
+   },
+   {
+    "cuando": "Junio y julio",
+    "que": "Respuestas de las universidades"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "enlaces": []
+ },
+ "de": {
+  "examen": "Solicitud a cada universidad, por uni-assist o por Hochschulstart",
+  "pasos": [
+   "Comprueba si tu título da acceso directo o necesitas un curso preparatorio (Studienkolleg)",
+   "Elige carrera y semestre (invierno o verano)",
+   "Consigue el certificado de alemán o inglés que pida la carrera",
+   "Envía la solicitud a la universidad, a uni-assist o a Hochschulstart",
+   "Acepta la admisión y matricúlate"
+  ],
+  "documentos": [
+   "Pasaporte",
+   "Título de bachiller y notas, con traducción y legalización",
+   "Certificado de idioma (TestDaF, DSH, IELTS o TOEFL)",
+   "Carta de motivación y currículum si los piden",
+   "Prueba de medios económicos para el visado (cuenta bloqueada)"
+  ],
+  "calendario": [
+   {
+    "cuando": "15 de enero",
+    "que": "Plazo habitual para el semestre de verano"
+   },
+   {
+    "cuando": "Abril",
+    "que": "Empieza el semestre de verano"
+   },
+   {
+    "cuando": "15 de julio",
+    "que": "Plazo habitual para el semestre de invierno"
+   },
+   {
+    "cuando": "Octubre",
+    "que": "Empieza el semestre de invierno"
+   }
+  ],
+  "enlaces": []
+ },
+ "it": {
+  "examen": "Preinscripción (Universitaly para estudiantes de fuera de la UE) y prueba de acceso en las carreras con plazas limitadas",
+  "pasos": [
+   "Elige carrera y universidad en Universitaly",
+   "Haz la preinscripción en la universidad (y en Universitaly si vienes de fuera de la UE)",
+   "Presenta la prueba de acceso si la carrera tiene plazas limitadas",
+   "Pide la declaración de valor o la certificación CIMEA de tu título",
+   "Matricúlate cuando salga la lista de admitidos"
+  ],
+  "documentos": [
+   "Pasaporte",
+   "Título de bachiller y notas, traducidos y legalizados",
+   "Declaración de valor o certificado CIMEA",
+   "Certificado de italiano o inglés según la carrera"
+  ],
+  "calendario": [
+   {
+    "cuando": "Febrero a julio",
+    "que": "Preinscripciones de estudiantes de fuera de la UE"
+   },
+   {
+    "cuando": "Primavera y verano",
+    "que": "Pruebas de acceso de cada universidad"
+   },
+   {
+    "cuando": "Septiembre y octubre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "enlaces": []
+ },
+ "pt": {
+  "examen": "Concurso Nacional de Acceso (exámenes nacionales) o concurso especial para estudiantes internacionales",
+  "calendario": [
+   {
+    "cuando": "Junio y julio",
+    "que": "Exámenes nacionales de secundaria"
+   },
+   {
+    "cuando": "Julio y agosto",
+    "que": "Primera fase del concurso nacional de acceso"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Resultados y matrícula"
+   },
+   {
+    "cuando": "Septiembre y octubre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "nl": {
+  "examen": "Solicitud por Studielink",
+  "pasos": [
+   "Elige carrera en Studiekeuze123 o Study in NL",
+   "Comprueba los requisitos de acceso de la carrera",
+   "Solicita la carrera en Studielink",
+   "Completa los pasos que te pida la universidad",
+   "Matricúlate cuando te admitan"
+  ],
+  "calendario": [
+   {
+    "cuando": "15 de enero",
+    "que": "Plazo de las carreras con plazas limitadas"
+   },
+   {
+    "cuando": "1 de mayo",
+    "que": "Plazo general recomendado en Studielink"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "documentos": [],
+  "enlaces": []
+ },
+ "ie": {
+  "examen": "Solicitud por CAO",
+  "calendario": [
+   {
+    "cuando": "1 de febrero",
+    "que": "Plazo normal de CAO"
+   },
+   {
+    "cuando": "1 de mayo",
+    "que": "Plazo de solicitud tardía"
+   },
+   {
+    "cuando": "Julio",
+    "que": "Último cambio de opciones"
+   },
+   {
+    "cuando": "Agosto",
+    "que": "Primeras ofertas"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "ca": {
+  "examen": "Solicitud a cada universidad o al centro de solicitudes de la provincia (OUAC en Ontario)",
+  "calendario": [
+   {
+    "cuando": "Octubre a enero",
+    "que": "Plazos de solicitud"
+   },
+   {
+    "cuando": "Febrero a mayo",
+    "que": "Ofertas de admisión"
+   },
+   {
+    "cuando": "Junio",
+    "que": "Fecha habitual para aceptar la oferta"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "au": {
+  "examen": "Solicitud al centro de admisiones de cada estado (UAC, VTAC, QTAC...) o directa a la universidad",
+  "calendario": [
+   {
+    "cuando": "Agosto y septiembre",
+    "que": "Abren las solicitudes"
+   },
+   {
+    "cuando": "Diciembre y enero",
+    "que": "Ofertas principales"
+   },
+   {
+    "cuando": "Febrero y marzo",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "jp": {
+  "examen": "Examen de cada universidad; para estudiantes extranjeros, el EJU",
+  "calendario": [
+   {
+    "cuando": "Junio y noviembre",
+    "que": "EJU, examen para estudiantes internacionales"
+   },
+   {
+    "cuando": "Enero",
+    "que": "Prueba común nacional (estudiantes japoneses)"
+   },
+   {
+    "cuando": "Febrero y marzo",
+    "que": "Exámenes de cada universidad"
+   },
+   {
+    "cuando": "Abril",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "kr": {
+  "examen": "Suneung (CSAT) o admisión directa para estudiantes extranjeros",
+  "calendario": [
+   {
+    "cuando": "Septiembre",
+    "que": "Solicitudes anticipadas"
+   },
+   {
+    "cuando": "Noviembre",
+    "que": "Examen Suneung"
+   },
+   {
+    "cuando": "Diciembre y enero",
+    "que": "Solicitudes ordinarias"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "cn": {
+  "examen": "Gaokao para estudiantes chinos; solicitud directa a la universidad para extranjeros",
+  "calendario": [
+   {
+    "cuando": "Febrero a junio",
+    "que": "Solicitudes de estudiantes extranjeros"
+   },
+   {
+    "cuando": "Junio",
+    "que": "Gaokao"
+   },
+   {
+    "cuando": "Septiembre",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "in": {
+  "examen": "Exámenes nacionales: JEE (ingenierías), NEET (medicina) y CUET (universidades centrales)",
+  "calendario": [
+   {
+    "cuando": "Enero y abril",
+    "que": "JEE Main"
+   },
+   {
+    "cuando": "Mayo",
+    "que": "NEET y CUET"
+   },
+   {
+    "cuando": "Julio y agosto",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "se": {
+  "examen": "Solicitud por University Admissions in Sweden",
+  "calendario": [
+   {
+    "cuando": "Mediados de octubre a mediados de enero",
+    "que": "Solicitudes para el semestre de otoño"
+   },
+   {
+    "cuando": "Agosto",
+    "que": "Inicio del semestre de otoño"
+   },
+   {
+    "cuando": "Mediados de agosto",
+    "que": "Solicitudes para el semestre de primavera"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "fi": {
+  "examen": "Solicitud conjunta en Studyinfo.fi",
+  "calendario": [
+   {
+    "cuando": "Enero",
+    "que": "Solicitud conjunta de carreras en inglés"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Solicitud conjunta de carreras en finés y sueco"
+   },
+   {
+    "cuando": "Agosto y septiembre",
+    "que": "Inicio del curso"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "bo": {
+  "examen": "Prueba de suficiencia académica o curso preuniversitario de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Noviembre a enero",
+    "que": "Inscripción y pruebas de admisión"
+   },
+   {
+    "cuando": "Febrero y marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "uy": {
+  "examen": "En la Universidad de la República no hay examen de ingreso: basta con el bachillerato completo",
+  "calendario": [
+   {
+    "cuando": "Diciembre a febrero",
+    "que": "Inscripciones"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "py": {
+  "examen": "Curso probatorio o examen de ingreso de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Noviembre a febrero",
+    "que": "Cursillo de ingreso y exámenes"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "ve": {
+  "examen": "Registro en el Sistema Nacional de Ingreso (OPSU) y pruebas internas de cada universidad",
+  "pasos": [],
+  "documentos": [],
+  "calendario": [],
+  "enlaces": []
+ },
+ "cr": {
+  "examen": "Prueba de admisión de cada universidad pública (UCR, TEC, UNA) o requisitos de cada privada",
+  "calendario": [
+   {
+    "cuando": "Marzo a mayo",
+    "que": "Inscripción a la prueba de admisión"
+   },
+   {
+    "cuando": "Agosto a octubre",
+    "que": "Pruebas de admisión"
+   },
+   {
+    "cuando": "Diciembre y enero",
+    "que": "Resultados y elección de carrera"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "pa": {
+  "examen": "Pruebas de ingreso de la Universidad de Panamá o de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Agosto a diciembre",
+    "que": "Inscripción y pruebas de ingreso"
+   },
+   {
+    "cuando": "Marzo y abril",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "gt": {
+  "examen": "Pruebas de orientación y de conocimientos básicos (USAC) o examen de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Julio a diciembre",
+    "que": "Pruebas de ingreso"
+   },
+   {
+    "cuando": "Enero",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "hn": {
+  "examen": "Prueba de Aptitud Académica (PAA) de la UNAH o examen de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Varias veces al año",
+    "que": "Convocatorias de la PAA"
+   },
+   {
+    "cuando": "Enero y febrero",
+    "que": "Inicio del primer periodo"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "sv": {
+  "examen": "Proceso de ingreso de la Universidad de El Salvador o de cada universidad privada",
+  "calendario": [
+   {
+    "cuando": "Agosto a noviembre",
+    "que": "Pruebas de ingreso"
+   },
+   {
+    "cuando": "Febrero y marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "ni": {
+  "examen": "Examen de admisión de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Noviembre a enero",
+    "que": "Exámenes de admisión"
+   },
+   {
+    "cuando": "Marzo",
+    "que": "Inicio de clases"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
+ },
+ "do": {
+  "examen": "Prueba de Orientación y Medición Académica (POMA) en la UASD o prueba de cada universidad",
+  "calendario": [
+   {
+    "cuando": "Enero y agosto",
+    "que": "Inicio de los periodos académicos"
+   }
+  ],
+  "pasos": [],
+  "documentos": [],
+  "enlaces": []
  }
 }

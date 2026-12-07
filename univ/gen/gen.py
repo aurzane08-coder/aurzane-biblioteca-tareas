@@ -881,6 +881,13 @@ def apps_catalogo():
                 for x in _v['enlaces']:
                     if x not in _ok: print('::warning::Mi plan', _k, 'enlace que no responde (se deja fuera):', x['url'])
                 _v['enlaces'] = _ok
+        # 07/12/2026: todos los países con buscador oficial de carreras lo tienen también en Mi plan de la app
+        for _iso in BUSC:
+            _b = buscadores(_iso)
+            if not _b: continue
+            _e = _acc.setdefault(_iso, {})
+            _ya = {x['url'] for x in _e.get('enlaces', [])}
+            _e['enlaces'] = _e.get('enlaces', []) + [{'t': n, 'url': u} for n, u in _b if u not in _ya]
         escribir('datos/app/acceso.json', json.dumps(_acc, ensure_ascii=False, separators=(',', ':')))
     except Exception as ex:
         print('::warning::acceso_app.json:', ex)
@@ -1670,8 +1677,12 @@ def acceso_pagina():
     por_iso = {v[0]: k for k, v in PAISES.items()}
     li = lambda xs: ''.join(f'<li>{e(x)}</li>' for x in xs)
     tarjetas, n = [], 0
+    G0 = A.get('_general') or {}   # países sin pasos propios: los generales (07/12/2026)
     for iso, d in A.items():
         if iso.startswith('_') or not isinstance(d, dict): continue
+        d = dict(d, pasos=d.get('pasos') or G0.get('pasos') or [], documentos=d.get('documentos') or G0.get('documentos') or [])
+        _ya = {x['url'] for x in d.get('enlaces') or []}
+        d['enlaces'] = (d.get('enlaces') or []) + [{'t': nn, 'url': uu} for nn, uu in buscadores(iso) if uu not in _ya]
         p = por_iso.get(iso)
         if not p or p not in por_pais: continue
         n += 1
