@@ -109,12 +109,12 @@ if ($modo === 'prueba') {
 
 if ($modo === 'lote') {
   if (!is_file("$dir/activo")) { echo "Envío en pausa (no existe el archivo activo). No se envía nada.\n"; exit; }
-  // Freno de seguridad: si en los últimos 7 días rebotan más del 4 % o hay quejas de spam, se pausa solo y avisa.
+  // Freno de seguridad (límites de Brevo): más del 2 % de rebotes definitivos, 1 % de bajas o 0,2 % de quejas de spam en 7 días: se pausa solo y avisa.
   $ch = curl_init('https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=7&tag=colegios-latam');
   curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_HTTPHEADER => ["api-key: $key", 'accept: application/json']]);
   $st = json_decode((string)curl_exec($ch), true) ?: []; curl_close($ch);
-  $req = (int)($st['requests'] ?? 0); $reb = (int)($st['hardBounces'] ?? 0) + (int)($st['softBounces'] ?? 0); $spam = (int)($st['spamReports'] ?? 0);
-  if ($req >= 50 && ($reb / $req > 0.04 || $spam / $req > 0.002)) {
+  $req = (int)($st['requests'] ?? 0); $reb = (int)($st['hardBounces'] ?? 0); $spam = (int)($st['spamReports'] ?? 0); $bajas7 = (int)($st['unsubscribed'] ?? 0);
+  if ($req >= 50 && ($reb / $req > 0.02 || $spam / $req > 0.002 || $bajas7 / $req > 0.01)) {
     @unlink("$dir/activo");
     echo "PAUSADO por seguridad: $reb rebotes y $spam quejas de spam en $req envíos (7 días).\n";
     @mail('aurzane08@gmail.com', '=?UTF-8?B?' . base64_encode('AURZANE: envío a colegios pausado') . '?=', "Se pausó el envío a colegios: $reb rebotes y $spam quejas de spam en $req envíos de los últimos 7 días. Revisa antes de reactivarlo.", "From: AURZANE <hola@aurzane.com>\r\nContent-Type: text/plain; charset=UTF-8\r\n", '-fhola@aurzane.com');
