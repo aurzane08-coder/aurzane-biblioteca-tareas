@@ -308,6 +308,8 @@ for _f in sorted(os.listdir(DATOS)):
     _vie = [u for u in UNIS if u['pais'] == _p]
     _por_dom = {_dom(u['web']): u for u in _vie if u['web'] and _dom(u['web'])}
     _por_nom = {_nrm(re.sub(r'\(.*?\)', '', u['nombre'])): u for u in _vie}
+    for u in _vie:   # nombres en otros idiomas (univ/mundo.py): «Universiteit van Amsterdam» = «Universidad de Ámsterdam»
+        for _a in u.get('alias') or []: _por_nom.setdefault(_nrm(re.sub(r'\(.*?\)', '', _a)), u)
     _usadas, _n_nuevas, _n_casan = set(), 0, 0
 
     def _pareja(x):
@@ -329,6 +331,7 @@ for _f in sorted(os.listdir(DATOS)):
                 u['carreras'] += [c for c in cs if (_nrm(c['n']), c['grupo']) not in _ya]
             elif cs: u['carreras'], u['nivel'] = cs, 'programas'
             u['web'] = u['web'] or x.get('web', '')
+            if x.get('alias'): u['alias'] = sorted(set(u.get('alias') or []) | set(x['alias']))
             if x.get('tipo'): u['tipo_raw'] = x['tipo']   # el registro oficial manda sobre el dato antiguo (p. ej. la Católica es privada)
             if x.get('tipo_ies'): u['tipo_ies'] = x['tipo_ies']
             u['ciudad'] = u['ciudad'] or x.get('ciudad', ''); u['region'] = u['region'] or x.get('region', '')
@@ -338,7 +341,7 @@ for _f in sorted(os.listdir(DATOS)):
             _n_nuevas += 1
             u = {'id': f'ofi-{_f[8:10]}-{x["cod"]}', 'pais': _p, 'nombre': x['nombre'], 'tipo_raw': x['tipo'], 'tipo_ies': x['tipo_ies'], 'web': x.get('web', ''), 'logo': '',
                  'ciudad': x.get('ciudad', ''), 'region': x.get('region', ''), 'nivel': 'programas' if cs else 'basico', 'carreras': cs, 'descripcion': '', 'destacada': False,
-                 'extra': dict(x.get('extra') or {})}
+                 'extra': dict(x.get('extra') or {}), 'alias': x.get('alias') or []}
             UNIS.append(u)
         u['fuente'] = _o['fuente']; u['extra']['fuente_url'] = _o.get('fuente_url', ''); u['extra']['fuente_fecha'] = _o.get('fecha', '')
         if _o.get('nota'): u['extra']['fuente_nota'] = _o['nota']

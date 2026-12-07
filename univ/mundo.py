@@ -95,7 +95,9 @@ if __name__ == '__main__':
                     if not web.startswith('http'): web = 'https://' + web
                     inst.append({'cod': x['id'].rsplit('/', 1)[-1], 'nombre': nombre_es(x), 'tipo': '', 'tipo_ies': 'Universidad',
                                  'ciudad': (x.get('geo') or {}).get('city') or '', 'region': (x.get('geo') or {}).get('region') or '',
-                                 'web': web, 'extra': {}, 'carreras': []})
+                                 'web': web, 'extra': {}, 'carreras': [],
+                                 # nombres en otros idiomas: casan esta ficha con los registros oficiales de carreras (DUO, DBH...)
+                                 'alias': sorted({v for v in ((x.get('international') or {}).get('display_name') or {}).values() if v and v != nombre_es(x)} | {x['display_name']} - {nombre_es(x)})[:12]})
                 if len(r['results']) < 200: break
                 time.sleep(0.2)
         except Exception as ex:
