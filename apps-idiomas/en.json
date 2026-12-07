@@ -826,5 +826,46 @@
    "t": "International scholarships for your profile",
    "d": "Chevening, Fulbright, DAAD, Erasmus Mundus and more, with your match"
   }
+ },
+ "programas": {
+  "titulo": "International programmes",
+  "texto": "Exchanges, volunteering, internships and research abroad. Those that fit your stage come first.",
+  "tipos": {
+   "todos": "All",
+   "intercambio": "Exchange",
+   "voluntariado": "Volunteering",
+   "practicas": "Internships",
+   "investigacion": "Research"
+  },
+  "coste": {
+   "gratis": "Costs covered",
+   "beca": "With a grant",
+   "pagadas": "Paid or with an allowance",
+   "pago": "Participants pay a fee"
+  },
+  "etapas": {
+   "colegio": "high school students",
+   "uni": "university students",
+   "graduado": "recent graduates"
+  },
+  "paraTi": "Fits your stage",
+  "para": "For {{quien}}",
+  "web": "See the official website",
+  "seguir": "Follow this programme",
+  "items": {
+   "erasmus": "The European Union programme to study, do an internship or volunteer in another European country. From outside Europe you take part through partner universities.",
+   "esc": "Volunteering in social, environmental or cultural projects in Europe and beyond, with accommodation, travel and expenses covered. For young people aged 18 to 30. Only some countries outside Europe can take part: check on its website.",
+   "iaeste": "Paid internships at companies and universities abroad for science, engineering and technology students, run by each country's committee.",
+   "aiesec": "Volunteering and internships abroad organised by students, with projects linked to the Sustainable Development Goals.",
+   "afs": "School exchanges: live with a host family and study for a period at a school in another country.",
+   "yfu": "School exchanges of a semester or a year with a host family, for secondary school students.",
+   "rotary": "Short or full academic year exchanges for secondary school students, sponsored by local Rotary clubs.",
+   "unv": "Professional volunteering with United Nations agencies worldwide, with a living allowance. A degree and, for many posts, experience are required.",
+   "cern": "A few summer weeks at the world's largest particle physics laboratory, in Geneva, for physics, engineering and computing students."
+  },
+  "entrada": {
+   "t": "Programmes: exchanges, volunteering and internships",
+   "d": "Erasmus+, AFS, IAESTE, AIESEC, the United Nations and more"
+  }
  }
 }

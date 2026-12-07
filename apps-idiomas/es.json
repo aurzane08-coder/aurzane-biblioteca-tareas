@@ -826,5 +826,46 @@
    "t": "Becas internacionales para tu perfil",
    "d": "Chevening, Fulbright, DAAD, Erasmus Mundus y más, con su compatibilidad"
   }
+ },
+ "programas": {
+  "titulo": "Programas internacionales",
+  "texto": "Intercambios, voluntariado, prácticas e investigación en otros países. Primero, los que van con tu etapa.",
+  "tipos": {
+   "todos": "Todos",
+   "intercambio": "Intercambio",
+   "voluntariado": "Voluntariado",
+   "practicas": "Prácticas",
+   "investigacion": "Investigación"
+  },
+  "coste": {
+   "gratis": "Gastos cubiertos",
+   "beca": "Con ayuda económica",
+   "pagadas": "Con remuneración o ayuda",
+   "pago": "Tiene coste para el participante"
+  },
+  "etapas": {
+   "colegio": "estudiantes de colegio",
+   "uni": "universitarios",
+   "graduado": "recién titulados"
+  },
+  "paraTi": "Va con tu etapa",
+  "para": "Para {{quien}}",
+  "web": "Ver la web oficial",
+  "seguir": "Seguir este programa",
+  "items": {
+   "erasmus": "El programa de la Unión Europea para estudiar, hacer prácticas o voluntariado en otro país europeo. Desde fuera de Europa se participa a través de universidades socias.",
+   "esc": "Voluntariado en proyectos sociales, ambientales o culturales en Europa y otros países, con alojamiento, viaje y gastos cubiertos. Para jóvenes de 18 a 30 años. Desde fuera de Europa solo pueden participar algunos países: compruébalo en su web.",
+   "iaeste": "Prácticas remuneradas en empresas y universidades de otros países para estudiantes de ciencias, ingeniería y tecnología, gestionadas por los comités de cada país.",
+   "aiesec": "Voluntariado y prácticas en otros países organizados por estudiantes, con proyectos ligados a los Objetivos de Desarrollo Sostenible.",
+   "afs": "Intercambios escolares: vivir con una familia anfitriona y estudiar un periodo en un colegio de otro país.",
+   "yfu": "Intercambios escolares de un semestre o un año con familia anfitriona, para estudiantes de secundaria.",
+   "rotary": "Intercambios cortos o de un año académico para jóvenes de secundaria, patrocinados por los clubes Rotary de cada ciudad.",
+   "unv": "Voluntariado profesional con agencias de Naciones Unidas en todo el mundo, con ayuda para vivir. Pide titulación y, en muchos puestos, experiencia.",
+   "cern": "Unas semanas de verano en el laboratorio de física de partículas más grande del mundo, en Ginebra, para estudiantes de física, ingeniería e informática."
+  },
+  "entrada": {
+   "t": "Programas: intercambios, voluntariado y prácticas",
+   "d": "Erasmus+, AFS, IAESTE, AIESEC, Naciones Unidas y más"
+  }
  }
 }
