@@ -5,12 +5,14 @@
   "fuente": ""
  },
  "salario": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/salarios/",
+  "fuente": "",
+  "requiere": "salarios/index.html"
  },
  "demanda": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/demanda/",
+  "fuente": "",
+  "requiere": "demanda/index.html"
  },
  "paises": {
   "url": "https://nexus.aurzane.com/universidades/paises/",
@@ -21,16 +23,18 @@
   "fuente": ""
  },
  "ia": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/carreras-ia/",
+  "fuente": "",
+  "requiere": "carreras-ia/index.html"
  },
  "crecimiento": {
   "url": "",
   "fuente": ""
  },
  "necesitas": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/competencias/",
+  "fuente": "",
+  "requiere": "competencias/index.html"
  },
  "cursos": {
   "url": "https://learn.aurzane.com/cursos/",

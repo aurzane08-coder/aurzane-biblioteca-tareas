@@ -1698,6 +1698,190 @@ def acceso_pagina():
     URLS.append((SITIO + BASE + 'acceso/', '0.6'))
     return n
 
+
+
+# ---------------------------------------------------------------- secciones de la app con datos reales (07/12/2026)
+# Datos: univ/data/secciones/ (univ/secciones_datos.py, cada semana). Sin datos, la página no se crea y la sección sigue «Pronto».
+def _sec(nombre):
+    try: return json.load(open(os.path.join(DATOS, 'secciones', nombre), encoding='utf-8'))
+    except Exception: return None
+
+
+_SEC_CSS = ('<style>.sx-lista{display:grid;gap:14px;margin-top:24px}'
+            '.sx-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radio);box-shadow:var(--sombra);overflow:hidden}'
+            '.sx-card>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:120px 1fr auto;gap:16px;align-items:center;padding-right:18px}'
+            '.sx-card>summary::-webkit-details-marker{display:none}.sx-card>summary::after{content:"▾";color:var(--accent-text);transition:transform .2s}'
+            '.sx-card[open]>summary::after{transform:rotate(180deg)}.sx-foto{display:block;height:92px;background:var(--surface-2);overflow:hidden}'
+            '.sx-foto img{width:100%;height:100%;object-fit:cover;display:block}.sx-tit{display:flex;flex-direction:column;gap:3px;padding:10px 0}'
+            '.sx-tit b{font-size:1.08rem;display:flex;gap:8px;align-items:center}.sx-tit small{color:var(--text-dim);font-size:.88rem}'
+            '.sx-in{padding:4px 22px 20px;border-top:1px solid var(--border)}.sx-in p{margin:12px 0 6px}'
+            '.sx-barras{display:grid;gap:9px;margin:14px 0}.sx-b{display:grid;grid-template-columns:minmax(120px,38%) 1fr auto;gap:10px;align-items:center;font-size:.9rem}'
+            '.sx-b i{display:block;height:12px;border-radius:6px;background:var(--accent);min-width:3px}.sx-b em{font-style:normal;font-variant-numeric:tabular-nums;color:var(--text-dim)}'
+            '.sx-b i.baja{background:#B26A00}.sx-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px;padding:0;list-style:none}'
+            '.sx-chips li{background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.84rem}'
+            '.sx-niv{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700;color:#fff}'
+            '.sx-buscar{width:100%;max-width:520px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;margin-top:18px}'
+            '.sx-leyenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:18px}'
+            '.sx-leyenda div{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;font-size:.88rem}'
+            '.sx-sel{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;min-width:220px}'
+            '@media (max-width:640px){.sx-card>summary{grid-template-columns:84px 1fr auto;gap:10px}.sx-foto{height:76px}.sx-b{grid-template-columns:1fr auto}.sx-b i{grid-column:1/-1;order:3}}</style>')
+
+
+def _sec_pagina(ruta, titulo, desc, h1, lead, temas, cuerpo, fuente, js=''):
+    hf, hc = foto_banco(temas, 1400)
+    h = cabeza(titulo, desc, SITIO + BASE + ruta + '/', og_img=hf or None) + _SEC_CSS + topbar() + f'''
+<main><section class="hero{' con-foto' if hf else ''}"{f' style="--foto:url({chr(39)}{hf}{chr(39)})"' if hf else ''}><div class="wrap">{migas(("Universidades", BASE), (re.sub('<[^>]+>', '', h1), ""))}
+<h1>{h1}</h1><p class="lead">{lead}</p>{f'<span class="credito-foto">📷 {e(hc)}</span>' if hc else ''}</div></section>
+<div class="wrap" style="max-width:1000px">{cuerpo}<p class="fuente">{fuente}</p></div></main>{js}''' + pie()
+    escribir(ruta + '/index.html', h)
+    URLS.append((SITIO + BASE + ruta + '/', '0.6'))
+
+
+_ZONAS_JS = ("var z={'Europe/Madrid':'ESP','Atlantic/Canary':'ESP','America/Guayaquil':'ECU','America/Lima':'PER','America/Mexico_City':'MEX','America/Monterrey':'MEX',"
+             "'America/Bogota':'COL','America/Argentina/Buenos_Aires':'ARG','America/Buenos_Aires':'ARG','America/Santiago':'CHL','America/Sao_Paulo':'BRA',"
+             "'America/New_York':'USA','America/Chicago':'USA','America/Los_Angeles':'USA','Europe/London':'GBR','America/Costa_Rica':'CRI','America/Panama':'PAN',"
+             "'America/Montevideo':'URY','America/Asuncion':'PRY','America/La_Paz':'BOL','America/Caracas':'VEN','America/Guatemala':'GTM','America/El_Salvador':'SLV',"
+             "'America/Tegucigalpa':'HND','America/Managua':'NIC','America/Santo_Domingo':'DOM','Europe/Lisbon':'PRT','Europe/Paris':'FRA','Europe/Berlin':'DEU','Europe/Rome':'ITA'};")
+_NOM_ISO3 = {'ESP': 'España', 'ECU': 'Ecuador', 'PER': 'Perú', 'MEX': 'México', 'COL': 'Colombia', 'ARG': 'Argentina', 'CHL': 'Chile', 'BRA': 'Brasil', 'USA': 'Estados Unidos',
+             'GBR': 'Reino Unido', 'CRI': 'Costa Rica', 'PAN': 'Panamá', 'URY': 'Uruguay', 'PRY': 'Paraguay', 'BOL': 'Bolivia', 'VEN': 'Venezuela', 'GTM': 'Guatemala',
+             'SLV': 'El Salvador', 'HND': 'Honduras', 'NIC': 'Nicaragua', 'DOM': 'República Dominicana', 'PRT': 'Portugal', 'FRA': 'Francia', 'DEU': 'Alemania',
+             'ITA': 'Italia', 'CAN': 'Canadá', 'AUS': 'Australia', 'NLD': 'Países Bajos', 'BEL': 'Bélgica', 'CHE': 'Suiza', 'AUT': 'Austria', 'IRL': 'Irlanda',
+             'SWE': 'Suecia', 'NOR': 'Noruega', 'DNK': 'Dinamarca', 'FIN': 'Finlandia', 'POL': 'Polonia', 'GRC': 'Grecia', 'CZE': 'Chequia', 'HUN': 'Hungría',
+             'ROU': 'Rumanía', 'JPN': 'Japón', 'KOR': 'Corea del Sur', 'CHN': 'China', 'IND': 'India', 'ZAF': 'Sudáfrica', 'MAR': 'Marruecos', 'TUR': 'Turquía',
+             'PHL': 'Filipinas', 'IDN': 'Indonesia', 'THA': 'Tailandia', 'VNM': 'Vietnam', 'MYS': 'Malasia', 'EGY': 'Egipto', 'NZL': 'Nueva Zelanda', 'ISR': 'Israel'}
+# qué grandes grupos de ocupación son la salida típica de cada nivel de estudios (CIUO-08 de la OIT)
+_GRUPO_NIVEL = {'2': 'Salida típica de una carrera universitaria (grado, máster o doctorado)', '3': 'Salida típica de una carrera técnica o tecnológica',
+                '1': 'Puestos de dirección: se llega con experiencia, a menudo tras una carrera universitaria'}
+
+
+def _selector_pais(paises, id_sel):
+    ops = sorted(((c, _NOM_ISO3[c]) for c in paises if c in _NOM_ISO3), key=lambda x: x[1])
+    return f'<p style="margin-top:20px"><label for="{id_sel}"><b>País:</b></label> <select class="sx-sel" id="{id_sel}">' + ''.join(f'<option value="{c}">{e(n)}</option>' for c, n in ops) + '</select></p>', [c for c, _ in ops]
+
+
+def _js_pais(id_sel, cls):
+    return ('<script>(function(){' + _ZONAS_JS + f"var s=document.getElementById('{id_sel}');if(!s)return;var q=new URLSearchParams(location.search).get('pais');"
+            "var d=(q||'').toUpperCase();if(!d){try{d=z[Intl.DateTimeFormat().resolvedOptions().timeZone]||''}catch(e){}}"
+            "if(d&&s.querySelector('option[value=\"'+d+'\"]'))s.value=d;else if(s.querySelector('option[value=\"ESP\"]'))s.value='ESP';"
+            f"function ver(){{document.querySelectorAll('.{cls}').forEach(function(x){{x.hidden=x.dataset.p!==s.value}})}}s.addEventListener('change',ver);ver();}})();</script>")
+
+
+def pagina_salarios():
+    S = _sec('salarios.json')
+    if not S or not S.get('paises'): return 0
+    G = S['grupos']; bloques = []
+    paises = {c: v for c, v in S['paises'].items() if c in _NOM_ISO3 and sum(1 for g in v.values() if g.get('local')) >= 5}
+    sel, orden = _selector_pais(paises, 'sxPais')
+    for c in orden:
+        v = paises[c]; filas = sorted(((g, x) for g, x in v.items() if x.get('local') and g != '0'), key=lambda t: -t[1]['local'])
+        mx = max(x['local'] for _, x in filas); anio = max(x.get('local_anio', 0) for _, x in filas)
+        barras = ''.join(f'<div class="sx-b"><span>{e(G.get(g, g))}{" ⭐" if g in ("2", "3") else ""}</span><i style="width:{max(3, round(x["local"] / mx * 100))}%"></i><em>{fmt(x["local"])}{(" · " + fmt(x["ppa"]) + " $ PPA") if x.get("ppa") else ""}</em></div>' for g, x in filas)
+        bloques.append(f'<section class="card sx-p" data-p="{c}" hidden><h2>{e(_NOM_ISO3[c])}: ingreso medio mensual por tipo de trabajo ({anio})</h2>'
+                       f'<p>En moneda local{" y en dólares de paridad de poder adquisitivo (PPA), para comparar entre países" if any(x.get("ppa") for _, x in filas) else ""}. ⭐ marca los grupos a los que llevan las carreras universitarias y técnicas.</p><div class="sx-barras">{barras}</div></section>')
+    leyenda = ''.join(f'<div><b>⭐ {e(G[g])}</b><br>{e(t)}</div>' for g, t in _GRUPO_NIVEL.items())
+    cuerpo = sel + ''.join(bloques) + f'<h2 class="t" style="margin-top:34px">Cómo leerlo</h2><div class="sx-leyenda">{leyenda}</div>' + \
+        '<details class="faq"><summary>¿Por qué no sale el sueldo de cada carrera?</summary><p>La Organización Internacional del Trabajo publica los ingresos por grandes grupos de ocupación, que es el dato oficial comparable entre países. Dentro de cada grupo hay sueldos muy distintos según la profesión, la experiencia y la ciudad: tómalo como una referencia de partida.</p></details>' + \
+        '<details class="faq"><summary>¿Qué es el dólar PPA?</summary><p>Es una moneda de referencia que tiene en cuenta lo que cuestan las cosas en cada país. Sirve para comparar el poder de compra de un sueldo entre países, no para convertirlo al cambio del día.</p></details>'
+    _sec_pagina('salarios', 'Cuánto se gana según el tipo de trabajo en cada país | AURZANE NEXUS',
+                'Ingreso medio mensual por tipo de ocupación en España, Latinoamérica y más de 50 países, con datos oficiales de la OIT.',
+                'Cuánto se <em>gana</em>', f'Ingreso medio mensual por tipo de trabajo en {len(orden)} países, con datos oficiales de la Organización Internacional del Trabajo.',
+                ['tecnologia', 'ciudad-universitaria', 'campus'], cuerpo,
+                f'Fuente: {e(S["fuente"])}. Último año disponible en cada país. Datos descargados el {e(S.get("fecha", ""))}.', _js_pais('sxPais', 'sx-p'))
+    return len(orden)
+
+
+def pagina_demanda():
+    S = _sec('empleo.json')
+    if not S or not S.get('paises'): return 0
+    G = S['grupos']; bloques = []
+    paises = {c: v for c, v in S['paises'].items() if c in _NOM_ISO3 and sum(1 for g in v.values() if 'var_pct' in g) >= 5}
+    sel, orden = _selector_pais(paises, 'sxPaisD')
+    for c in orden:
+        v = paises[c]; filas = sorted(((g, x) for g, x in v.items() if 'var_pct' in x and g != '0'), key=lambda t: -t[1]['var_pct'])
+        mx = max(abs(x['var_pct']) for _, x in filas) or 1
+        barras = ''.join(f'<div class="sx-b"><span>{e(G.get(g, g))}{" ⭐" if g in ("2", "3") else ""}</span><i class="{"baja" if x["var_pct"] < 0 else ""}" style="width:{max(3, round(abs(x["var_pct"]) / mx * 100))}%"></i><em>{"+" if x["var_pct"] >= 0 else ""}{str(x["var_pct"]).replace(".", ",")} %</em></div>' for g, x in filas)
+        a0, a1 = filas[0][1]['antes'], filas[0][1]['anio']
+        bloques.append(f'<section class="card sx-d" data-p="{c}" hidden><h2>{e(_NOM_ISO3[c])}: cómo ha cambiado el empleo entre {a0} y {a1}</h2>'
+                       f'<p>Variación del número de personas que trabajan en cada tipo de ocupación. ⭐ marca los grupos a los que llevan las carreras universitarias y técnicas.</p><div class="sx-barras">{barras}</div></section>')
+    cuerpo = sel + ''.join(bloques) + '<details class="faq"><summary>¿Qué significa que un grupo crezca?</summary><p>Que hoy trabajan en él más personas que hace unos cinco años: hay más puestos. No mide cuánto cuesta encontrar trabajo, que depende también de cuánta gente estudia lo mismo.</p></details>'
+    _sec_pagina('demanda', 'Qué trabajos crecen en cada país | AURZANE NEXUS', 'Cómo ha cambiado el empleo por tipo de ocupación en los últimos años, país por país, con datos oficiales de la OIT.',
+                'Qué trabajos <em>crecen</em>', f'Cómo ha cambiado el empleo por tipo de trabajo en los últimos años en {len(orden)} países, con datos oficiales de la Organización Internacional del Trabajo.',
+                ['ciudad-universitaria', 'tecnologia', 'investigacion'], cuerpo, f'Fuente: {e(S["fuente"])}. Datos descargados el {e(S.get("fecha", ""))}.', _js_pais('sxPaisD', 'sx-d'))
+    return len(orden)
+
+
+_GRAD = [  # orden de menos a más expuesta; etiqueta, color y explicación (OIT 2025)
+    (r'not exposed', 'Sin exposición', '#2E7D32', 'Casi todas sus tareas quedan fuera del alcance de la IA generativa.'),
+    (r'minimal', 'Exposición mínima', '#558B2F', 'Algunas tareas se pueden apoyar en la IA, pero el trabajo en conjunto cambia poco.'),
+    (r'gradient 1', 'Expuesta, nivel 1', '#9E9D24', 'Parte de las tareas cambiará con la IA; el resto sigue siendo humano.'),
+    (r'gradient 2', 'Expuesta, nivel 2', '#F9A825', 'Exposición moderada: la IA transformará varias tareas del día a día.'),
+    (r'gradient 3', 'Expuesta, nivel 3', '#EF6C00', 'Exposición alta en muchas tareas, aunque otras siguen siendo humanas.'),
+    (r'gradient 4', 'Expuesta, nivel 4', '#C62828', 'La exposición más alta y constante: gran parte de las tareas puede automatizarse o cambiar mucho.')]
+
+
+def _grad(txt):
+    t = (txt or '').lower()
+    for i, (p, et, col, ex) in enumerate(_GRAD):
+        if re.search(p, t): return i, et, col, ex
+    return None
+
+
+def pagina_ia():
+    I, E = _sec('ia_ilo.json'), _sec('esco.json')
+    if not I or not E or not I.get('isco'): return 0
+    por_grupo = collections.defaultdict(list)
+    for u, o in E['ocupaciones'].items():
+        x = I['isco'].get(o.get('isco') or '')
+        g = _grad(x.get('gradiente')) if x else None
+        if not g or not o.get('t'): continue
+        por_grupo[g[0]].append((o['t'].split('/')[0].strip(), o['isco']))
+    if sum(len(v) for v in por_grupo.values()) < 50: return 0
+    fotos = {0: ['laboratorio', 'investigacion'], 1: ['clase', 'estudiantes'], 2: ['campus'], 3: ['biblioteca'], 4: ['tecnologia'], 5: ['tecnologia', 'edificio-historico']}
+    tarj = []
+    for i in sorted(por_grupo):
+        _, et, col, ex = _GRAD[i]; xs = sorted(set(por_grupo[i]))
+        ff, fc = foto_banco(fotos.get(i, ['campus']), 480, sin_gente=True)
+        img = f'<img src="{ff}" alt="" loading="lazy">' if ff else ''
+        tarj.append(f'<details class="sx-card sx-ia"><summary><span class="sx-foto">{img}</span><span class="sx-tit"><b><span class="sx-niv" style="background:{col}">{e(et)}</span></b><small>{e(ex)} {fmt(len(xs))} profesiones.</small></span></summary>'
+                    f'<div class="sx-in"><ul class="sx-chips">{"".join(f"<li>{e(t[0].upper() + t[1:])}</li>" for t, _ in xs)}</ul>{f"<small class=ac-cred>Foto: {e(fc)}</small>" if fc else ""}</div></details>')
+    js = ("<script>(function(){var b=document.getElementById('sxBuscarIA');if(!b)return;var n=function(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()};"
+          "b.addEventListener('input',function(){var q=n(b.value.trim());document.querySelectorAll('.sx-ia').forEach(function(d){var hay=0;d.querySelectorAll('li').forEach(function(li){var s=!q||n(li.textContent).indexOf(q)>=0;li.hidden=!s;if(s)hay++});d.hidden=q&&!hay;if(q&&hay)d.open=true})})})();</script>")
+    cuerpo = ('<input class="sx-buscar" id="sxBuscarIA" type="search" placeholder="Busca una profesión: psicólogo, enfermero, programador…" aria-label="Buscar profesión">'
+              f'<div class="sx-lista">{"".join(tarj)}</div>'
+              '<details class="faq"><summary>¿Estar expuesta significa que esa profesión va a desaparecer?</summary><p>No. La Organización Internacional del Trabajo insiste en que la exposición mide cuántas tareas puede hacer o apoyar la IA generativa, no cuántos empleos se pierden: en la mayoría de profesiones la IA transforma el trabajo más que sustituirlo.</p></details>'
+              '<details class="faq"><summary>¿Cómo se calcula?</summary><p>Se puntuó cada tarea de cada ocupación de la clasificación internacional CIUO-08 según cuánto podría automatizarla la IA generativa, con encuestas a trabajadores y la revisión de expertos. Con la media y la variación de esas puntuaciones, cada ocupación queda en uno de los niveles.</p></details>')
+    _sec_pagina('carreras-ia', 'Tu profesión y la inteligencia artificial | AURZANE NEXUS', 'Cuánto puede cambiar la IA generativa cada profesión, según el índice mundial de la OIT de 2025.',
+                'Tu profesión y la <em>IA</em>', 'Cuánto puede cambiar la inteligencia artificial generativa cada profesión, según el índice mundial de la Organización Internacional del Trabajo.',
+                ['tecnologia', 'investigacion', 'laboratorio'], cuerpo,
+                f'Fuente: {e(I["fuente"])}. Profesiones y sus códigos CIUO-08 de ESCO (Comisión Europea). Datos descargados el {e(I.get("fecha", ""))}.', js)
+    return sum(len(v) for v in por_grupo.values())
+
+
+def pagina_competencias():
+    E = _sec('esco.json')
+    if not E or len(E.get('ocupaciones') or {}) < 50: return 0
+    try: sal = json.load(open(os.path.join(DATOS, 'salidas_esco.json'), encoding='utf-8'))
+    except Exception: return 0
+    tarj = []
+    for car, us in sorted((sal.get('carreras') or {}).items()):
+        os_ = [E['ocupaciones'][u] for u in us if u in E['ocupaciones'] and E['ocupaciones'][u].get('esenciales')]
+        if not os_: continue
+        cuenta = collections.Counter(s for o in os_ for s in o['esenciales'])
+        top = [s for s, _ in cuenta.most_common(14)]
+        prof = ''.join(f'<li>{e(t[:1].upper() + t[1:])}</li>' for t in dict.fromkeys(o['t'].split('/')[0].strip() for o in os_[:6]))
+        tarj.append(f'<details class="sx-card sx-co"><summary><span class="sx-tit" style="padding:14px 0 14px 20px"><b>{e(car[:1].upper() + car[1:])}</b><small>{len(top)} competencias clave · {len(os_)} profesiones</small></span><span></span></summary>'
+                    f'<div class="sx-in"><p><b>Competencias que piden sus profesiones</b></p><ul class="sx-chips">{"".join(f"<li>{e(s)}</li>" for s in top)}</ul>'
+                    f'<p><b>Profesiones a las que lleva</b></p><ul class="sx-chips">{prof}</ul></div></details>')
+    if len(tarj) < 10: return 0
+    js = ("<script>(function(){var b=document.getElementById('sxBuscarCo');if(!b)return;var n=function(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()};"
+          "b.addEventListener('input',function(){var q=n(b.value.trim());document.querySelectorAll('.sx-co').forEach(function(d){d.hidden=q&&n(d.textContent).indexOf(q)<0})})})();</script>")
+    cuerpo = ('<input class="sx-buscar" id="sxBuscarCo" type="search" placeholder="Busca tu carrera o una competencia…" aria-label="Buscar carrera">'
+              f'<div class="sx-lista" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">{"".join(tarj)}</div>')
+    _sec_pagina('competencias', 'Lo que necesitas para cada carrera: competencias clave | AURZANE NEXUS', 'Las competencias que piden las profesiones a las que lleva cada carrera, según la clasificación europea ESCO.',
+                'Lo que <em>necesitas</em>', 'Las competencias que piden las profesiones a las que lleva cada carrera, según la clasificación oficial europea ESCO.',
+                ['clase', 'estudiantes', 'biblioteca'], cuerpo, f'Fuente: ESCO, clasificación europea de capacidades, competencias, cualificaciones y ocupaciones (Comisión Europea). Datos descargados el {e(E.get("fecha", ""))}.', js)
+    return len(tarj)
+
 def sitemap():
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'<url><loc>{e(u)}</loc><lastmod>{HOY.isoformat()}</lastmod><priority>{pr}</priority></url>\n' for u, pr in URLS) + '</urlset>\n'
@@ -1755,6 +1939,16 @@ comparar()
 anunciate()
 acerca()
 print("Preparar el acceso:", acceso_pagina(), "países")
+print('Secciones: salarios', pagina_salarios(), '· demanda', pagina_demanda(), '· IA', pagina_ia(), '· competencias', pagina_competencias())
+# una sección de la app con «requiere» solo se activa si su página se ha generado (sin datos sigue «Pronto»)
+try:
+    _conf = json.load(open(os.path.join(AQUI, 'modulos.json'), encoding='utf-8'))
+    _mp = os.path.join(SALIDA, 'datos', 'app', 'modulos.json'); _mods = json.load(open(_mp, encoding='utf-8'))
+    for _k, _v in _conf.items():
+        if isinstance(_v, dict) and _v.get('requiere') and not os.path.exists(os.path.join(SALIDA, _v['requiere'])): _mods[_k] = {'n': 0}
+    open(_mp, 'w', encoding='utf-8').write(json.dumps(_mods, ensure_ascii=False, separators=(',', ':')))
+    print('Secciones de la app activas:', sorted(k for k, v in _mods.items() if v.get('n')))
+except Exception as _ex: print('modulos:', _ex)
 sitemap()
 print('fichas casi vacías fuera de Google:', len(FINAS))
 htaccess()
