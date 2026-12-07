@@ -1,0 +1,24 @@
+name: Brevo - probar clave (sin enviar)
+on: workflow_dispatch
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      BREVO: ${{ secrets.BREVO_API_KEY }}
+    steps:
+      - run: |
+          [ -n "$BREVO" ] || { echo "::error::Falta el secreto BREVO_API_KEY"; exit 1; }
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          # Solo lectura: estadisticas de transaccional. No envia nada. La clave va por stdin.
+          r=$(printf 'api-key: %s\naccept: application/json\n' "$BREVO" | ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new "$SG_USER@$SG_HOST" \
+            'curl -s -H @- -w "\n%{http_code}" "https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=7"')
+          code=$(echo "$r" | tail -1); body=$(echo "$r" | head -n -1 | head -c 300)
+          echo "HTTP $code"; echo "$body" | sed -E 's/[A-Za-z0-9_-]{30,}/[oculto]/g'
+          echo "::notice title=Brevo::HTTP $code"
+          [ "$code" = "200" ]
