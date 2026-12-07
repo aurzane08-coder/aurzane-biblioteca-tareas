@@ -91,7 +91,7 @@ def importar(docx, slug, tema):
     sin = re.split(r'(?i)sinopsis[^\n]*\n', resto)
     sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
     intro = [p for p in sinopsis if not re.match(r'^(En esta obra|A través de)', p)][:3]
-    return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
+    return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
             'mundo': 'learn', 'fecha': '2026-12-07', 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
             'fuentes': fuentes, 'contra': (cita.group(1).strip() if cita else ''), 'sinopsis': sinopsis}
 
