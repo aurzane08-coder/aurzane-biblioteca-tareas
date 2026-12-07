@@ -13,10 +13,11 @@ PRIORIDAD = 'es pe ec mx co ar cl bo py uy ve cr pa do gt hn sv ni br us gb de f
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', 'Accept-Language': 'es,en;q=0.8,pt;q=0.6'}
 CLAVES = {
     'a': r'admisi[oó]n|admisiones|admissions?|ingreso|ingresar|apply|aplica|postula|inscripci[oó]n|vestibular|acceso-a-la-universidad|future-students|como-ingresar',
-    'p': r'precios?|tasas|matr[ií]cula|aranceles?|tuition|fees|costos?|pensi[oó]n(es)?|mensualidad|valores|cuotas',
-    'b': r'becas?|scholarships?|financial-aid|ayudas-al-estudio|bolsas?|financiamiento|cr[eé]dito-educativo',
+    'p': r'precios?|tasas|matr[ií]cula|aranceles?|tuition|fees|costos?|pensi[oó]n(es)?|mensualidad|cuotas',
+    'b': r'becas?|scholarships?|financial-aid|ayudas-al-estudio|bolsas?[ -]de[ -]estudo|cr[eé]dito-educativo',
 }
-NO = re.compile(r'\.(pdf|jpg|jpeg|png|docx?|xlsx?|zip)(\?|$)|mailto:|tel:|javascript:|facebook|twitter|instagram|youtube|linkedin|whatsapp', re.I)
+VERSION = 2   # sube al cambiar las reglas: se vuelve a revisar todo
+NO = re.compile(r'noticia|news|blog|evento|agenda|convenio|bolsa-de-(empleo|trabajo|valores)|\.(pdf|jpg|jpeg|png|docx?|xlsx?|zip)(\?|$)|mailto:|tel:|javascript:|facebook|twitter|instagram|youtube|linkedin|whatsapp', re.I)
 
 
 def leer(url, t=15):
@@ -46,7 +47,8 @@ def enlaces(web):
         for k, rx in CLAVES.items():
             en_texto, en_url = bool(re.search(rx, txt, re.I)), bool(re.search(rx, urllib.parse.urlparse(u).path, re.I))
             if not (en_texto or en_url): continue
-            puntos = 2 * en_texto + en_url - len(urllib.parse.urlparse(u).path) / 200
+            ruta = urllib.parse.urlparse(u).path
+            puntos = 2 * en_texto + en_url - len(ruta) / 200 - (ruta.count('-') > 5)   # las páginas de sección ganan a las noticias
             if k not in mejores or puntos > mejores[k][0]: mejores[k] = (puntos, u.replace('http://', 'https://', 1) if final.startswith('https') else u)
     return {k: v[1] for k, v in mejores.items()}
 
@@ -69,7 +71,8 @@ def main(minutos=45):
             d = json.loads(_r)
         except Exception as e: print(iso, 'sin catálogo:', str(e)[:80], flush=True); continue
         for u in d.get('u', []):
-            if u.get('web') and (u['id'] not in datos or datos[u['id']].get('f', '') < vence): cola.append((iso, u['id'], u['web']))
+            x = datos.get(u['id'], {})
+            if u.get('web') and (x.get('v') != VERSION or x.get('f', '') < vence): cola.append((iso, u['id'], u['web']))
     print('Universidades por revisar:', len(cola), flush=True)
     hechas = con = 0
     with cf.ThreadPoolExecutor(12) as ex:
@@ -78,7 +81,7 @@ def main(minutos=45):
             tanda = cola[i:i + 60]
             for (iso, uid, web), r in zip(tanda, ex.map(lambda x: enlaces(x[2]), tanda)):
                 hechas += 1
-                datos[uid] = {**(r or {}), 'f': hoy.isoformat()}
+                datos[uid] = {**(r or {}), 'f': hoy.isoformat(), 'v': VERSION}
                 if r: con += 1
             json.dump(datos, open(SAL, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     total = sum(1 for v in datos.values() if len(v) > 1)
