@@ -6,7 +6,7 @@ en univ/data/secciones/:
   ia_ilo.json   Exposición de cada ocupación ISCO-08 (4 dígitos) a la IA generativa: gradiente y puntuación media del índice
                 de la OIT 2025 (Gmyrek y otros, Working Paper 140), descargado del repositorio público de sus autores.
   salarios.json Ingreso medio mensual de los asalariados por gran grupo de ocupación (ISCO-08, 1 dígito) y país, último año
-                disponible, en moneda local y en dólares PPA (ILOSTAT, OIT, indicador EAR_4MTH_SEX_OCU_CUR_NB_A).
+                disponible, en moneda local y en dólares PPA (ILOSTAT, OIT, indicador EAR_EMTA_SEX_OCU_CUR_NB_A).
   empleo.json   Personas ocupadas por gran grupo de ocupación y país, último año y cinco años antes, con la variación (ILOSTAT,
                 EMP_TEMP_SEX_OCU_NB_A). Sirve para la sección «Demanda».
 Cada archivo lleva su fuente, su fecha y la URL de descarga. Si una fuente falla, se conserva el archivo anterior.
@@ -168,8 +168,9 @@ def _ids_ilostat(patron):
 
 
 def salarios():
-    filas, url = ilostat('EAR_4MTH_SEX_OCU_CUR_NB_A')
-    for ind in ([] if filas else _ids_ilostat(r'^EAR_4MTH_SEX_OCU_CUR_NB_A$|^EAR_.*OCU.*CUR.*_A$')):
+    # EAR_EMTA: ingreso MENSUAL medio de los asalariados (el antiguo EAR_4MTH ya no existe en ILOSTAT); EMTM es la mediana
+    filas, url = ilostat('EAR_EMTA_SEX_OCU_CUR_NB_A')
+    for ind in ([] if filas else ['EAR_EMTM_SEX_OCU_CUR_NB_A']):
         filas, url = ilostat(ind)
         if filas: break
     if not filas: print('::warning::Salarios: ILOSTAT no respondió'); return
