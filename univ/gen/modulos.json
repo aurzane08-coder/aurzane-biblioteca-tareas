@@ -19,8 +19,9 @@
   "fuente": ""
  },
  "emergentes": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/profesiones-emergentes/",
+  "fuente": "",
+  "requiere": "profesiones-emergentes/index.html"
  },
  "ia": {
   "url": "https://nexus.aurzane.com/universidades/carreras-ia/",
@@ -28,8 +29,9 @@
   "requiere": "carreras-ia/index.html"
  },
  "crecimiento": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/crecimiento-profesional/",
+  "fuente": "",
+  "requiere": "crecimiento-profesional/index.html"
  },
  "necesitas": {
   "url": "https://nexus.aurzane.com/universidades/competencias/",
@@ -41,16 +43,19 @@
   "fuente": ""
  },
  "idiomas": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/idiomas/",
+  "fuente": "",
+  "requiere": "idiomas/index.html"
  },
  "digitales": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/competencias-digitales/",
+  "fuente": "",
+  "requiere": "competencias-digitales/index.html"
  },
  "certificaciones": {
-  "url": "",
-  "fuente": ""
+  "url": "https://nexus.aurzane.com/universidades/certificaciones/",
+  "fuente": "",
+  "requiere": "certificaciones/index.html"
  },
  "acceso": {
   "url": "https://nexus.aurzane.com/universidades/acceso/",

@@ -1858,29 +1858,112 @@ def pagina_ia():
 
 
 def pagina_competencias():
-    E = _sec('esco.json')
+    """Lo que necesitas: las competencias esenciales de cada profesión (ESCO, en español), agrupadas por tipo de trabajo (CIUO-08)."""
+    E = _sec('esco.json'); S = _sec('salarios.json') or {}
     if not E or len(E.get('ocupaciones') or {}) < 50: return 0
-    try: sal = json.load(open(os.path.join(DATOS, 'salidas_esco.json'), encoding='utf-8'))
-    except Exception: return 0
+    G = S.get('grupos') or {'1': 'Directores y gerentes', '2': 'Profesionales científicos e intelectuales', '3': 'Técnicos y profesionales de nivel medio'}
+    temas = {'1': ['campus'], '2': ['investigacion', 'laboratorio'], '3': ['laboratorio', 'tecnologia'], '4': ['biblioteca'], '5': ['estudiantes'], '6': ['campus'], '7': ['tecnologia'], '8': ['tecnologia'], '9': ['campus'], '0': ['edificio-historico']}
+    grupos = collections.defaultdict(dict)
+    for o in E['ocupaciones'].values():
+        t = (o.get('t') or '').split('/')[0].strip()
+        if not t or not o.get('esenciales') or not (o.get('isco') or '')[:1]: continue
+        grupos[o['isco'][:1]].setdefault(t[:1].upper() + t[1:], o['esenciales'][:10])
     tarj = []
-    for car, us in sorted((sal.get('carreras') or {}).items()):
-        os_ = [E['ocupaciones'][u] for u in us if u in E['ocupaciones'] and E['ocupaciones'][u].get('esenciales')]
-        if not os_: continue
-        cuenta = collections.Counter(s for o in os_ for s in o['esenciales'])
-        top = [s for s, _ in cuenta.most_common(14)]
-        prof = ''.join(f'<li>{e(t[:1].upper() + t[1:])}</li>' for t in dict.fromkeys(o['t'].split('/')[0].strip() for o in os_[:6]))
-        tarj.append(f'<details class="sx-card sx-co"><summary><span class="sx-tit" style="padding:14px 0 14px 20px"><b>{e(car[:1].upper() + car[1:])}</b><small>{len(top)} competencias clave · {len(os_)} profesiones</small></span><span></span></summary>'
-                    f'<div class="sx-in"><p><b>Competencias que piden sus profesiones</b></p><ul class="sx-chips">{"".join(f"<li>{e(s)}</li>" for s in top)}</ul>'
-                    f'<p><b>Profesiones a las que lleva</b></p><ul class="sx-chips">{prof}</ul></div></details>')
-    if len(tarj) < 10: return 0
+    for g in sorted(grupos, key=lambda g: (g not in ('2', '3'), g)):
+        profs = grupos[g]
+        dentro = ''.join(f'<details class="sx-prof"><summary>{e(t)}</summary><ul class="sx-chips">{"".join(f"<li>{e(x)}</li>" for x in sk)}</ul></details>' for t, sk in sorted(profs.items()))
+        tarj.append(_tarjeta(G.get(g, 'Otras ocupaciones'), f'{fmt(len(profs))} profesiones' + (' · salida típica de carreras universitarias' if g == '2' else ' · salida típica de carreras técnicas' if g == '3' else ''), temas.get(g), dentro, 'sx-co'))
+    if sum(len(v) for v in grupos.values()) < 50: return 0
     js = ("<script>(function(){var b=document.getElementById('sxBuscarCo');if(!b)return;var n=function(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase()};"
-          "b.addEventListener('input',function(){var q=n(b.value.trim());document.querySelectorAll('.sx-co').forEach(function(d){d.hidden=q&&n(d.textContent).indexOf(q)<0})})})();</script>")
-    cuerpo = ('<input class="sx-buscar" id="sxBuscarCo" type="search" placeholder="Busca tu carrera o una competencia…" aria-label="Buscar carrera">'
-              f'<div class="sx-lista" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">{"".join(tarj)}</div>')
-    _sec_pagina('competencias', 'Lo que necesitas para cada carrera: competencias clave | AURZANE NEXUS', 'Las competencias que piden las profesiones a las que lleva cada carrera, según la clasificación europea ESCO.',
-                'Lo que <em>necesitas</em>', 'Las competencias que piden las profesiones a las que lleva cada carrera, según la clasificación oficial europea ESCO.',
+          "b.addEventListener('input',function(){var q=n(b.value.trim());document.querySelectorAll('.sx-co').forEach(function(c){var hay=0;c.querySelectorAll('.sx-prof').forEach(function(d){var s=!q||n(d.textContent).indexOf(q)>=0;d.hidden=!s;if(s)hay++;d.open=!!q&&s&&hay<4});c.hidden=q&&!hay;c.open=!!q&&hay>0})})})();</script>")
+    cuerpo = ('<style>.sx-prof{border-top:1px solid var(--border);padding:8px 0}.sx-prof>summary{cursor:pointer;font-weight:600}.sx-prof .sx-chips{margin-top:8px}</style>'
+              '<input class="sx-buscar" id="sxBuscarCo" type="search" placeholder="Busca una profesión o una competencia: enfermero, programador, negociar…" aria-label="Buscar profesión">'
+              f'<div class="sx-lista">{"".join(tarj)}</div>')
+    _sec_pagina('competencias', 'Lo que necesitas: competencias de cada profesión | AURZANE NEXUS', 'Las competencias esenciales que pide cada profesión, según la clasificación europea ESCO.',
+                'Lo que <em>necesitas</em>', 'Las competencias esenciales que pide cada profesión, según la clasificación oficial europea ESCO.',
                 ['clase', 'estudiantes', 'biblioteca'], cuerpo, f'Fuente: ESCO, clasificación europea de capacidades, competencias, cualificaciones y ocupaciones (Comisión Europea). Datos descargados el {e(E.get("fecha", ""))}.', js)
+    return sum(len(v) for v in grupos.values())
+
+
+
+# ---------------------------------------------------------------- secciones de guía de la app (07/12/2026): univ/gen/secciones_guias.json
+def _guias():
+    try: return json.load(open(os.path.join(AQUI, 'secciones_guias.json'), encoding='utf-8'))
+    except Exception as ex: print('Guías:', ex); return {}
+
+
+def _tarjeta(titulo, sub, temas, dentro, extra_cls=''):
+    ff, fc = foto_banco(temas or ['campus'], 480, sin_gente=True)
+    img = ('<img src="' + ff + '" alt="" loading="lazy">') if ff else ''
+    cred = ('<small class="ac-cred">Foto: ' + e(fc) + '</small>') if fc else ''
+    return (f'<details class="sx-card {extra_cls}"><summary><span class="sx-foto">{img}</span><span class="sx-tit"><b>{e(titulo)}</b><small>{e(sub)}</small></span></summary>'
+            f'<div class="sx-in">{dentro}{cred}</div></details>')
+
+
+def _enlaces(xs):
+    return '<ul class="sx-enl">' + ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a></li>' for t, u in xs) + '</ul>' if xs else ''
+
+
+_GUIA_CSS = '<style>.sx-enl{margin:6px 0 10px;padding-left:20px;line-height:1.7}.sx-niveles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:20px 0}.sx-niveles div{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px}.sx-niveles b{font-size:1.4rem;color:var(--accent-text);display:block}.sx-intro{font-size:1.05rem;margin:22px 0 4px;max-width:760px}</style>'
+
+
+def pagina_guia(clave):
+    g = _guias().get(clave)
+    if not g: return 0
+    tarj = []
+    for b in g.get('bloques') or []:
+        dentro = f'<p>{e(b.get("p", ""))}</p>'
+        if b.get('carreras'): dentro += '<p><b>Carreras que llevan a ella</b></p><ul class="sx-chips">' + ''.join(f'<li>{e(c)}</li>' for c in b['carreras']) + '</ul>'
+        if b.get('examenes'): dentro += '<p><b>Exámenes oficiales</b></p>' + _enlaces(b['examenes'])
+        if b.get('gratis'): dentro += '<p><b>Para practicar gratis</b></p>' + _enlaces(b['gratis'])
+        if b.get('certs'): dentro += '<p><b>Certificaciones</b></p>' + _enlaces(b['certs'])
+        tarj.append(_tarjeta(b['t'], b.get('s', ''), b.get('temas'), dentro))
+    cuerpo = _GUIA_CSS + f'<p class="sx-intro">{e(g.get("intro", ""))}</p>'
+    if g.get('niveles'):
+        cuerpo += '<div class="sx-niveles">' + ''.join(f'<div><b>{e(n)}</b><strong>{e(t)}</strong><br><small>{e(d)}</small></div>' for n, t, d in g['niveles']) + '</div>'
+    cuerpo += f'<div class="sx-lista">{"".join(tarj)}</div>'
+    if g.get('recursos'): cuerpo += '<h2 class="t" style="margin-top:30px">Mide tu nivel y aprende gratis</h2>' + _enlaces(g['recursos'])
+    for x in g.get('extra') or []:
+        cuerpo += f'<details class="faq" open><summary>{e(x["t"])}</summary><p>{e(x["p"])}</p></details>'
+    _sec_pagina(g['ruta'], g['titulo'], g['desc'], g['h1'], g['lead'], g.get('temas') or ['campus'], cuerpo, g.get('fuente', ''))
     return len(tarj)
+
+
+def pagina_crecimiento():
+    """Crecimiento profesional: cuánto se gana al subir de técnico a profesional y a dirección (ILOSTAT) y cuántos posgrados
+    hay en cada país para seguir formándose (catálogo de NEXUS)."""
+    S = _sec('salarios.json')
+    if not S or not S.get('paises'): return 0
+    iso3 = {'España': 'ESP', 'Ecuador': 'ECU', 'Perú': 'PER', 'México': 'MEX', 'Colombia': 'COL', 'Argentina': 'ARG', 'Chile': 'CHL', 'Brasil': 'BRA',
+            'Estados Unidos': 'USA', 'Reino Unido': 'GBR', 'Costa Rica': 'CRI', 'Panamá': 'PAN', 'Uruguay': 'URY', 'Paraguay': 'PRY', 'Bolivia': 'BOL',
+            'Guatemala': 'GTM', 'El Salvador': 'SLV', 'Honduras': 'HND', 'República Dominicana': 'DOM', 'Portugal': 'PRT', 'Francia': 'FRA', 'Alemania': 'DEU', 'Italia': 'ITA'}
+    filas = []
+    for p, c in iso3.items():
+        v = S['paises'].get(c) or {}
+        t3, t2, t1 = (v.get(g, {}).get('local') for g in ('3', '2', '1'))
+        if not (t3 and t2 and t1) or p not in por_pais: continue
+        pos = sum(u.get('n_pos', 0) for u in por_pais[p])
+        top = sorted((u for u in por_pais[p] if u.get('n_pos')), key=lambda u: -u['n_pos'])[:3]
+        filas.append((p, c, t3, t2, t1, pos, top, v['2'].get('local_anio')))
+    if len(filas) < 5: return 0
+    sel = '<p style="margin-top:20px"><label for="sxPaisC"><b>País:</b></label> <select class="sx-sel" id="sxPaisC">' + ''.join(f'<option value="{c}">{e(p)}</option>' for p, c, *_ in sorted(filas)) + '</select></p>'
+    bloques = []
+    for p, c, t3, t2, t1, pos, top, anio in filas:
+        mx = max(t1, t2, t3)
+        bar = lambda et, v: f'<div class="sx-b"><span>{et}</span><i style="width:{max(3, round(v / mx * 100))}%"></i><em>{fmt(v)}</em></div>'
+        tops = ''.join(f'<li><a href="{BASE}{PSLUG[p]}/{u["slug"]}/">{e(u["nombre"])}</a></li>' for u in top)
+        bloques.append(f'<section class="card sx-c" data-p="{c}" hidden><h2>{e(p)}: cómo crece una carrera</h2>'
+                       f'<p>Ingreso medio mensual en moneda local ({anio}). Al pasar de un puesto técnico a uno profesional, se gana un {round((t2 / t3 - 1) * 100)} % más; al llegar a la dirección, un {round((t1 / t2 - 1) * 100)} % más que como profesional.</p>'
+                       f'<div class="sx-barras">{bar("Técnicos y profesionales de nivel medio", t3)}{bar("Profesionales científicos e intelectuales", t2)}{bar("Directores y gerentes", t1)}</div>'
+                       + (f'<p><b>Para seguir formándote:</b> el catálogo de NEXUS reúne {mas(pos)} posgrados (másteres, especializaciones y doctorados) en {e(p)}. Los que más ofrecen:</p><ul class="sx-enl">{tops}</ul>' if pos else '')
+                       + '</section>')
+    cuerpo = sel + ''.join(bloques) + '<details class="faq"><summary>¿Cómo se sube de nivel?</summary><p>Con experiencia, con formación de posgrado (máster, especialización o doctorado) y con certificaciones reconocidas. Los puestos de dirección casi siempre piden años de experiencia además del título.</p></details>'
+    _sec_pagina('crecimiento-profesional', 'Crecimiento profesional: cuánto crece el sueldo y dónde seguir formándote | AURZANE NEXUS',
+                'Cuánto más se gana al pasar de técnico a profesional y a dirección en cada país, con datos de la OIT, y los posgrados del catálogo de NEXUS.',
+                'Crecimiento <em>profesional</em>', 'Cuánto crece el sueldo al avanzar en tu carrera y dónde seguir formándote, país por país.',
+                ['graduacion', 'campus', 'biblioteca'], cuerpo,
+                f'Sueldos: {e(S["fuente"])}, último año disponible. Posgrados: catálogo de universidades de AURZANE NEXUS. Datos descargados el {e(S.get("fecha", ""))}.', _js_pais('sxPaisC', 'sx-c'))
+    return len(filas)
 
 def sitemap():
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
@@ -1940,6 +2023,7 @@ anunciate()
 acerca()
 print("Preparar el acceso:", acceso_pagina(), "países")
 print('Secciones: salarios', pagina_salarios(), '· demanda', pagina_demanda(), '· IA', pagina_ia(), '· competencias', pagina_competencias())
+print('Guías: emergentes', pagina_guia('emergentes'), '· idiomas', pagina_guia('idiomas'), '· digitales', pagina_guia('digitales'), '· certificaciones', pagina_guia('certificaciones'), '· crecimiento', pagina_crecimiento())
 # una sección de la app con «requiere» solo se activa si su página se ha generado (sin datos sigue «Pronto»)
 try:
     _conf = json.load(open(os.path.join(AQUI, 'modulos.json'), encoding='utf-8'))
