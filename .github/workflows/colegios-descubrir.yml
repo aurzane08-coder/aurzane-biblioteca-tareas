@@ -1,0 +1,24 @@
+name: Colegios de Latinoamérica (buscar directorios oficiales con correo)
+# Solo descubre fuentes y cuenta correos: no guarda ninguno en el repositorio (es público).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['colegios/descubrir.py', '.github/workflows/colegios-descubrir.yml']
+permissions:
+  contents: write
+jobs:
+  descubrir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q openpyxl
+      - run: python3 -u colegios/descubrir.py
+      - name: Guardar fuentes (sin correos)
+        if: always()
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add colegios/fuentes.json || true
+          git commit -m "colegios: fuentes oficiales con correo" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
