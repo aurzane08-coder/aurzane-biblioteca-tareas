@@ -3442,5 +3442,17 @@
   "publicados": 347,
   "pruebas_ok": 0,
   "pruebas_total": 0
+ },
+ {
+  "fecha": "2026-12-07T22:32",
+  "estado": "ok",
+  "avisos": 0,
+  "arreglos": 3,
+  "errores_24h": 0,
+  "redes_ok_24h": 56,
+  "cola": 0,
+  "publicados": 347,
+  "pruebas_ok": 57,
+  "pruebas_total": 57
  }
 ]

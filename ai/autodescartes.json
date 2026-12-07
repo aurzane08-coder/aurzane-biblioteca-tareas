@@ -1,6 +1,116 @@
 [
  {
   "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-06-en",
+  "tipo": "libro",
+  "titulo": "Art. 6, Vol. 1. – Internal Validity Criteria (IVC) in the TCCR: Inter-level Coherence, Relational Effectiveness, and Relational Justice as a Methodological Stan",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-06-en",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-en/JOC_Vol01_2026_Art03_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-07-en",
+  "tipo": "libro",
+  "titulo": "Art. 7, Vol. 1. – The TCCR RSS/SSM Macrosocial Model: Society as Psychosocial Co-Emergence",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-07-en",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-en/JOC_Vol01_2026_Art03_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-06-es",
+  "tipo": "libro",
+  "titulo": "Art. 6, Vol. 1. – Criterios Internos de Validez (CIV) en la TCCR: Coherencia inter-niveles, Eficacia vincular y Justicia relacional como estándar metodológico d",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-06-es",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-en/JOC_Vol01_2026_Art03_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-07-es",
+  "tipo": "libro",
+  "titulo": "Art. 7, Vol. 1. – El modelo macrosocial SSR/SSS de la TCCR: La sociedad como co-emergencia psicosocial",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-07-es",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-en/JOC_Vol01_2026_Art03_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-03-en",
+  "tipo": "libro",
+  "titulo": "Art. 3, Vol. 1. – A Three-Dimensional Proposal for Social Work from the TCCR: Narrative-Relational/Ecosystemic Ontology, Cognosystemic Epistemology, and Ecosyst",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-03-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-en/JOC_Vol01_2026_Art03_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-04-en",
+  "tipo": "libro",
+  "titulo": "Art. 4, Vol. 1. – The Operational Model of the \"Cognosystemic Narrative System\" (CNS) in the TCCR: Architecture, Dynamics, and Second-Order Regulators",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-04-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-04-en/JOC_Vol01_2026_Art04_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-05-en",
+  "tipo": "libro",
+  "titulo": "Art. 5, Vol. 1. – The TCCR as a Scientific Research Programme (SRP): Hard Core, Protective Belt, and Progressive Heuristic for Cognosystemic Development",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-05-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-05-en/JOC_Vol01_2026_Art05_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-02-es",
+  "tipo": "libro",
+  "titulo": "Art. 2, Vol. 1. – Fundamentos empíricos y plausibilidad científica de la TCCR: Revisión integrativa de evidencias fenomenológico‑constructivistas, cognitivo‑nar",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-02-es",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-02-es/JOC_Vol01_2026_Art02_ES.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-03-es",
+  "tipo": "libro",
+  "titulo": "Art. 3, Vol. 1. – Una Propuesta Tridimensional para el Trabajo Social desde la TCCR: Ontología narrativa-relacional/ecosistémica, epistemología cognosistémica y",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-03-es",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-03-es/JOC_Vol01_2026_Art03_ES.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "ia-joc-vol-01-2026-art-04-es",
+  "tipo": "libro",
+  "titulo": "Art. 4, Vol. 1. – El Modelo de Funcionamiento del \"Sistema Narrativo Cognosistémico\" (SNC) en la TCCR: Arquitectura, dinámica y reguladores de segundo orden",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-04-es",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-04-es/JOC_Vol01_2026_Art04_ES.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
   "id": "ia-joc-vol-01-2026-art-01-en",
   "tipo": "libro",
   "titulo": "Art. 1, Vol. 1. – Cognosystemic Theory of Human Psychosocial Relational Construction (TCCR): Foundations and Core Conceptual Framework for Contemporary Social W",
@@ -3176,116 +3286,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-habia-e-s-i-cuentos-promover",
-  "tipo": "libro",
-  "titulo": "Había una E.S.I. - Cuentos para promover derechos",
-  "url": "https://archive.org/details/aurzane-bib-habia-e-s-i-cuentos-promover",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-mercados-conductas-septiembre-2013",
-  "tipo": "libro",
-  "titulo": "Mercados y conductas, septiembre 2013",
-  "url": "https://archive.org/details/aurzane-bib-mercados-conductas-septiembre-2013",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-base-iceberg-fundamentacion-psicobiologica-factores-riesgo/base-icebe"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-propaganda-digital-comunicacion-tiempos-desinformacion",
-  "tipo": "libro",
-  "titulo": "Propaganda digital. Comunicación en tiempos de desinformación",
-  "url": "https://archive.org/details/aurzane-bib-propaganda-digital-comunicacion-tiempos-desinformacion",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-base-iceberg-fundamentacion-psicobiologica-factores-riesgo/base-icebe"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-protocolo-diagnostico-e-intervencion-psicopedagogica-guia",
-  "tipo": "libro",
-  "titulo": "Protocolo de diagnóstico e intervención psicopedagógica: Guía No.4 de diagnóstico rápido; consejería en adolescencia",
-  "url": "https://archive.org/details/aurzane-bib-protocolo-diagnostico-e-intervencion-psicopedagogica-guia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 39 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-protocolo-diagnostico-e-intervencion-psicopedagogica-guia/protocolo-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-psicologia-educacional-plan-ano-1985-2016",
-  "tipo": "libro",
-  "titulo": "Psicología educacional (plan año 1985-2016)",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-educacional-plan-ano-1985-2016",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-educacional-plan-ano-1985-2016/psicologia-educacional-plan"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-sombra-migrante-abordaje-psicosocial-familias-migrantes",
-  "tipo": "libro",
-  "titulo": "A la sombra del migrante. Un abordaje psicosocial a las familias de migrantes en el lugar de origen",
-  "url": "https://archive.org/details/aurzane-bib-sombra-migrante-abordaje-psicosocial-familias-migrantes",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-avanza-joven-estudio-diagnostico-propuesta-intervencion/avanza-joven-"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-dando-cuenta-estudios-sobre-testimonio-violencia",
-  "tipo": "libro",
-  "titulo": "Dando cuenta : estudios sobre el testimonio de la violencia política en el Perú (1980-2000)",
-  "url": "https://archive.org/details/aurzane-bib-dando-cuenta-estudios-sobre-testimonio-violencia",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-resiliencia-educacion-emocional-duelo-formacion-futuros/resiliencia-e"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-trabajo-subjetividad-indagaciones-clinicas",
-  "tipo": "libro",
-  "titulo": "Trabajo y subjetividad: indagaciones clínicas",
-  "url": "https://archive.org/details/aurzane-bib-trabajo-subjetividad-indagaciones-clinicas",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-privaciones-libertad-razones-salud-mental-latinoamerica/privaciones-l"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-nuevos-tiempos-familias-familias-nuevos-tiempos",
-  "tipo": "libro",
-  "titulo": "Nuevos tiempos para las familias, familias para los nuevos tiempos. De las sociedades tradicionales a las sociedades burguesas: perspectivas comparadas entre Ar",
-  "url": "https://archive.org/details/aurzane-bib-nuevos-tiempos-familias-familias-nuevos-tiempos",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-privaciones-libertad-razones-salud-mental-latinoamerica/privaciones-l"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-salud-mental-derecho-derechos-sociales-e",
-  "tipo": "libro",
-  "titulo": "Salud mental y derecho. Derechos Sociales e Intersectorialidad.",
-  "url": "https://archive.org/details/aurzane-bib-salud-mental-derecho-derechos-sociales-e",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-obra-freud/introduccion-obra-freud.pdf"
   ]
  }
 ]
