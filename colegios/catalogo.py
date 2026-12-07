@@ -5,7 +5,7 @@ NUNCA guarda ni imprime correos en el repositorio (es público): el resultado se
 workflow sube al servidor (carpeta privada, fuera de la web) y luego se borra. En el registro solo salen cifras.
 Si un portal bloquea a GitHub, se descarga desde nuestro servidor (variable SSH_EU que prepara el workflow).
 Uso: python3 colegios/catalogo.py salida.json"""
-import csv, io, json, os, re, shlex, subprocess, sys, time, urllib.parse, urllib.request, zipfile
+import csv, io, json, os, re, shlex, ssl, subprocess, sys, time, urllib.parse, urllib.request, zipfile
 
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}
 CORREO = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}')
@@ -34,6 +34,11 @@ def bajar(url, t=120):
         if len(b) <= MAX: return b
     except Exception as e:
         err = str(e)
+        if 'CERTIFICATE_VERIFY_FAILED' in err:   # portal oficial con el certificado caducado (datos públicos, solo lectura)
+            try:
+                b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t, context=ssl._create_unverified_context()).read(MAX + 1)
+                if len(b) <= MAX: return b
+            except Exception as e2: err += f' | sin verificar: {e2}'
     else:
         err = 'demasiado grande'
     if os.environ.get('SSH_EU') and err != 'demasiado grande':
