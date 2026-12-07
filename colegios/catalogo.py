@@ -188,8 +188,10 @@ def main(salida):
     for pais in OSM_PAISES:
         q = (f'[out:json][timeout:300];area["ISO3166-1"="{pais.upper()}"][admin_level=2]->.a;'
              'nwr(area.a)["amenity"="school"][~"^(contact:)?email$"~"@"];out tags;')
-        try:
-            d = json.loads(bajar('https://overpass-api.de/api/interpreter?' + urllib.parse.urlencode({'data': q}), 330))
+        try:   # Overpass pide un agente que diga quién consulta (con el de navegador responde 406) y la consulta por POST
+            req = urllib.request.Request('https://overpass-api.de/api/interpreter', data=urllib.parse.urlencode({'data': q}).encode(),
+                                         headers={'User-Agent': 'AURZANE-colegios/1.0 (hola@aurzane.com)', 'Accept': '*/*'})
+            d = json.loads(urllib.request.urlopen(req, timeout=330).read())
         except Exception as e:
             print(f'  {pais} OpenStreetMap: {str(e)[:120]}', flush=True); continue
         lista = []
