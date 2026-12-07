@@ -1,0 +1,317 @@
+{
+ "_nota": "Becas de la app y de NEXUS (07/12/2026): portal oficial de becas del país (nacional), becas del país para estudiantes de fuera (extranjeros) y becas internacionales para todos. Cada enlace se comprueba al publicar.",
+ "_todos": [
+  {
+   "t": "Erasmus+ (Unión Europea)",
+   "url": "https://erasmus-plus.ec.europa.eu/"
+  }
+ ],
+ "_latam": [
+  {
+   "t": "Becas de la OEA",
+   "url": "https://www.oas.org/es/becas/"
+  },
+  {
+   "t": "Fundación Carolina (estudiar en España)",
+   "url": "https://www.fundacioncarolina.es/"
+  },
+  {
+   "t": "AUIP (posgrados en Iberoamérica)",
+   "url": "https://auip.org/"
+  }
+ ],
+ "pe": {
+  "nacional": [
+   {
+    "t": "PRONABEC",
+    "url": "https://www.pronabec.gob.pe/"
+   }
+  ]
+ },
+ "mx": {
+  "nacional": [
+   {
+    "t": "Becas Benito Juárez",
+    "url": "https://www.gob.mx/becasbenitojuarez"
+   }
+  ]
+ },
+ "ar": {
+  "nacional": [
+   {
+    "t": "Becas Progresar",
+    "url": "https://www.argentina.gob.ar/educacion/progresar"
+   }
+  ]
+ },
+ "cl": {
+  "nacional": [
+   {
+    "t": "Beneficios Estudiantiles",
+    "url": "https://www.beneficiosestudiantiles.cl/"
+   }
+  ]
+ },
+ "ec": {
+  "nacional": [
+   {
+    "t": "Instituto de Fomento al Talento Humano",
+    "url": "https://www.fomentoacademico.gob.ec/"
+   }
+  ]
+ },
+ "co": {
+  "nacional": [
+   {
+    "t": "ICETEX",
+    "url": "https://web.icetex.gov.co/"
+   }
+  ]
+ },
+ "br": {
+  "nacional": [
+   {
+    "t": "Prouni",
+    "url": "https://acessounico.mec.gov.br/prouni"
+   }
+  ]
+ },
+ "es": {
+  "nacional": [
+   {
+    "t": "Becas del Ministerio de Educación",
+    "url": "https://www.becaseducacion.gob.es/"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Fundación Carolina",
+    "url": "https://www.fundacioncarolina.es/"
+   }
+  ]
+ },
+ "uy": {
+  "nacional": [
+   {
+    "t": "Fondo de Solidaridad",
+    "url": "https://www.fondodesolidaridad.edu.uy/"
+   }
+  ]
+ },
+ "py": {
+  "nacional": [
+   {
+    "t": "BECAL",
+    "url": "https://www.becal.gov.py/"
+   }
+  ]
+ },
+ "cr": {
+  "nacional": [
+   {
+    "t": "CONAPE (crédito educativo)",
+    "url": "https://www.conape.go.cr/"
+   }
+  ]
+ },
+ "pa": {
+  "nacional": [
+   {
+    "t": "IFARHU",
+    "url": "https://www.ifarhu.gob.pa/"
+   }
+  ]
+ },
+ "do": {
+  "nacional": [
+   {
+    "t": "MESCYT",
+    "url": "https://mescyt.gob.do/"
+   }
+  ]
+ },
+ "us": {
+  "nacional": [
+   {
+    "t": "Federal Student Aid",
+    "url": "https://studentaid.gov/"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Becas Fulbright",
+    "url": "https://foreign.fulbrightonline.org/"
+   },
+   {
+    "t": "EducationUSA",
+    "url": "https://educationusa.state.gov/"
+   }
+  ]
+ },
+ "gb": {
+  "nacional": [
+   {
+    "t": "Student Finance",
+    "url": "https://www.gov.uk/student-finance"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Becas Chevening",
+    "url": "https://www.chevening.org/"
+   }
+  ]
+ },
+ "fr": {
+  "nacional": [
+   {
+    "t": "Becas del Crous",
+    "url": "https://www.messervices.etudiant.gouv.fr/"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Campus Bourses (Campus France)",
+    "url": "https://campusbourses.campusfrance.org/"
+   }
+  ]
+ },
+ "de": {
+  "nacional": [
+   {
+    "t": "BAföG",
+    "url": "https://www.bafoeg.de/"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Base de datos de becas del DAAD",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+   }
+  ]
+ },
+ "it": {
+  "extranjeros": [
+   {
+    "t": "Study in Italy: becas del Gobierno de Italia",
+    "url": "https://studyinitaly.esteri.it/"
+   }
+  ]
+ },
+ "pt": {
+  "nacional": [
+   {
+    "t": "DGES: becas de estudio",
+    "url": "https://www.dges.gov.pt/"
+   }
+  ]
+ },
+ "ca": {
+  "nacional": [
+   {
+    "t": "Ayudas a estudiantes del Gobierno de Canadá",
+    "url": "https://www.canada.ca/en/services/benefits/education/student-aid.html"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "EduCanada: becas",
+    "url": "https://www.educanada.ca/"
+   }
+  ]
+ },
+ "au": {
+  "nacional": [
+   {
+    "t": "Study Assist",
+    "url": "https://www.studyassist.gov.au/"
+   }
+  ],
+  "extranjeros": [
+   {
+    "t": "Australia Awards",
+    "url": "https://www.dfat.gov.au/people-to-people/australia-awards"
+   }
+  ]
+ },
+ "jp": {
+  "extranjeros": [
+   {
+    "t": "Becas MEXT y JASSO (Study in Japan)",
+    "url": "https://www.studyinjapan.go.jp/"
+   }
+  ]
+ },
+ "kr": {
+  "extranjeros": [
+   {
+    "t": "Beca del Gobierno de Corea (GKS)",
+    "url": "https://www.studyinkorea.go.kr/"
+   }
+  ]
+ },
+ "cn": {
+  "extranjeros": [
+   {
+    "t": "Beca del Gobierno de China (Campus China)",
+    "url": "https://www.campuschina.org/"
+   }
+  ]
+ },
+ "tr": {
+  "extranjeros": [
+   {
+    "t": "Türkiye Burslari",
+    "url": "https://www.turkiyeburslari.gov.tr/"
+   }
+  ]
+ },
+ "hu": {
+  "extranjeros": [
+   {
+    "t": "Stipendium Hungaricum",
+    "url": "https://stipendiumhungaricum.hu/"
+   }
+  ]
+ },
+ "se": {
+  "extranjeros": [
+   {
+    "t": "Becas del Swedish Institute",
+    "url": "https://si.se/en/apply/scholarships/"
+   }
+  ]
+ },
+ "nl": {
+  "extranjeros": [
+   {
+    "t": "Study in NL: becas",
+    "url": "https://www.studyinnl.org/"
+   }
+  ]
+ },
+ "nz": {
+  "extranjeros": [
+   {
+    "t": "Becas Manaaki de Nueva Zelanda",
+    "url": "https://www.nzscholarships.govt.nz/"
+   }
+  ]
+ },
+ "ie": {
+  "extranjeros": [
+   {
+    "t": "Becas del Gobierno de Irlanda (HEA)",
+    "url": "https://hea.ie/"
+   }
+  ]
+ },
+ "ch": {
+  "extranjeros": [
+   {
+    "t": "Becas de excelencia del Gobierno suizo",
+    "url": "https://www.sbfi.admin.ch/"
+   }
+  ]
+ }
+}

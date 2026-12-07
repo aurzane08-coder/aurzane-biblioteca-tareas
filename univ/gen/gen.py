@@ -789,6 +789,25 @@ def estado_us(u):
     return ''
 
 
+# 07/12/2026: México y Brasil también se bajan en la app por estados (mx.json pesaba 7,5 MB y tardaba en abrir)
+BR_UF = {'AC': 'Acre', 'AL': 'Alagoas', 'AP': 'Amapá', 'AM': 'Amazonas', 'BA': 'Bahia', 'CE': 'Ceará', 'DF': 'Distrito Federal', 'ES': 'Espírito Santo',
+         'GO': 'Goiás', 'MA': 'Maranhão', 'MT': 'Mato Grosso', 'MS': 'Mato Grosso do Sul', 'MG': 'Minas Gerais', 'PA': 'Pará', 'PB': 'Paraíba', 'PR': 'Paraná',
+         'PE': 'Pernambuco', 'PI': 'Piauí', 'RJ': 'Rio de Janeiro', 'RN': 'Rio Grande do Norte', 'RS': 'Rio Grande do Sul', 'RO': 'Rondônia', 'RR': 'Roraima',
+         'SC': 'Santa Catarina', 'SP': 'São Paulo', 'SE': 'Sergipe', 'TO': 'Tocantins'}
+POR_ESTADOS = ('us', 'mx', 'br')
+
+
+def region_app(iso, u):
+    """(id, nombre) de la región con la que se trocea el país en la app."""
+    if iso == 'us':
+        e = estado_us(u) or 'otros'
+        return e, ESTADOS_US.get(e.upper(), 'Otros territorios')
+    r = (u.get('region') or '').strip()
+    if iso == 'br': r = BR_UF.get(r.upper(), r)
+    if not r: return 'otros', 'Otras regiones'
+    return re.sub(r'[^a-z0-9]+', '', unicodedata.normalize('NFKD', r.lower()).encode('ascii', 'ignore').decode())[:30] or 'otros', r
+
+
 def apps_catalogo():
     paises = []
     for p in ORDEN_P:
@@ -813,19 +832,21 @@ def apps_catalogo():
         escribir(f'datos/app/{iso}.json', cuerpo)
         entrada = {'iso': iso, 'nombre': p, 'slug': PSLUG[p], 'version': version, 'instituciones': len(us),
                    'opciones': sum(len(x['oferta']) or (x['carreras'] + x['posgrados']) for x in us)}
-        if iso == 'us':
-            # un archivo por estado (us-ct.json…); las que no tienen estado conocido van en «otros»
-            grupos = collections.defaultdict(list)
+        if iso in POR_ESTADOS:
+            # un archivo por estado (us-ct.json, mx-jalisco.json…); las que no tienen estado conocido van en «otros»
+            grupos, nombres = collections.defaultdict(list), {}
             por_id = {u['slug']: u for u in por_pais[p]}
-            for x in us: grupos[estado_us(por_id[x['id']]) or 'otros'].append(x)
+            for x in us:
+                rid, rn = region_app(iso, por_id[x['id']])
+                grupos[rid].append(x); nombres[rid] = rn
             regiones = []
-            for e, xs in sorted(grupos.items(), key=lambda kv: ESTADOS_US.get(kv[0].upper(), 'zzz')):
-                c = json.dumps({'pais': p, 'iso': f'us-{e}', 'u': xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
-                escribir(f'datos/app/us-{e}.json', c)
-                regiones.append({'id': e, 'nombre': ESTADOS_US.get(e.upper(), 'Otros territorios'), 'version': hashlib.md5(c.encode()).hexdigest()[:10], 'instituciones': len(xs)})
+            for e, xs in sorted(grupos.items(), key=lambda kv: (kv[0] == 'otros', nombres[kv[0]])):
+                c = json.dumps({'pais': p, 'iso': f'{iso}-{e}', 'u': xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+                escribir(f'datos/app/{iso}-{e}.json', c)
+                regiones.append({'id': e, 'nombre': nombres[e], 'version': hashlib.md5(c.encode()).hexdigest()[:10], 'instituciones': len(xs)})
             entrada['regiones'] = regiones
-            # qué estado tiene cada universidad: para abrir favoritos y enlaces antiguos que solo dicen «us»
-            escribir('datos/app/us-mapa.json', json.dumps({x['id']: e for e, xs in grupos.items() for x in xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True))
+            # qué estado tiene cada universidad: para abrir favoritos y enlaces antiguos que solo dicen el país
+            escribir(f'datos/app/{iso}-mapa.json', json.dumps({x['id']: e for e, xs in grupos.items() for x in xs}, ensure_ascii=False, separators=(',', ':'), sort_keys=True))
         paises.append(entrada)
     indice = {'generado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
               'instituciones': TOTAL_U, 'opciones': TOTAL_C, 'paises': paises}
@@ -837,7 +858,7 @@ def apps_catalogo():
         for u in por_pais[p]:
             rk = rank_de(u) or []
             if rk and u.get('foto_archivo'):
-                top.append({'iso': f'us-{estado_us(u) or "otros"}' if iso == 'us' else iso, 'pais': p, 'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'foto': commons(u['foto_archivo'], 1280),
+                top.append({'iso': f'{iso}-{region_app(iso, u)[0]}' if iso in POR_ESTADOS else iso, 'pais': p, 'id': u['slug'], 'n': u['nombre'], 'ciudad': u['ciudad'], 'foto': commons(u['foto_archivo'], 1280),
                             'credito': 'Wikimedia Commons', 'logo': u.get('logo') or '', 'ranking': rk[0], 'carreras': u['n']})
     top.sort(key=lambda x: x['ranking'])
     escribir('datos/app/destacadas.json', json.dumps({'mundo': top[:30]}, ensure_ascii=False, separators=(',', ':')))
@@ -873,6 +894,8 @@ def apps_catalogo():
                 try:
                     with _ur.urlopen(_ur.Request(u, method=m, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AURZANE'}), timeout=20) as r:
                         if r.status < 400: return True
+                except _ur.HTTPError as _he:
+                    if _he.code in (401, 403, 405, 412, 429, 503) and m == 'GET': return True   # protección antibots: la web funciona para personas
                 except Exception: pass
             return False
         for _k, _v in _acc.items():
@@ -889,6 +912,18 @@ def apps_catalogo():
             _ya = {x['url'] for x in _e.get('enlaces', [])}
             _e['enlaces'] = _e.get('enlaces', []) + [{'t': n, 'url': u} for n, u in _b if u not in _ya]
         escribir('datos/app/acceso.json', json.dumps(_acc, ensure_ascii=False, separators=(',', ':')))
+        # Becas de la app (07/12/2026): mismos enlaces comprobados; los que no responden no llegan
+        _bec = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'becas_app.json'), encoding='utf-8'))
+        _vistos = {}
+        def _ok(x):
+            if x['url'] not in _vistos: _vistos[x['url']] = _vivo(x['url'])
+            if not _vistos[x['url']]: print('::warning::Becas: enlace que no responde (se deja fuera):', x['url'])
+            return _vistos[x['url']]
+        for _k, _v in _bec.items():
+            if _k == '_nota': continue
+            if isinstance(_v, list): _bec[_k] = [x for x in _v if _ok(x)]
+            else: _bec[_k] = {g: [x for x in xs if _ok(x)] for g, xs in _v.items()}
+        escribir('datos/app/becas.json', json.dumps(_bec, ensure_ascii=False, separators=(',', ':')))
     except Exception as ex:
         print('::warning::acceso_app.json:', ex)
 
