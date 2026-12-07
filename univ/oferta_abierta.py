@@ -3,6 +3,7 @@ Fuentes oficiales en datos abiertos:
   gb  Discover Uni dataset (HESA / Office for Students, Open Government Licence): todos los grados del Reino Unido.
   it  MUR, Ufficio di Statistica, «Offerta formativa» (dominio público): todos los corsi di laurea de Italia.
   au  CRICOS (Department of Education, CC BY 2.5 AU): todos los cursos de educación superior de Australia.
+  nl  DUO «Overzicht Erkenningen ho» (registro RIO, datos abiertos): grados y másteres reconocidos de los Países Bajos.
 Salida: univ/data/oficial_<iso>_cursos.json, que univ/gen/gen.py fusiona con las fichas que ya existen
 (por dominio de la web o por nombre). Uso: python3 univ/oferta_abierta.py [gb it au]"""
 import csv, datetime, io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
@@ -218,9 +219,40 @@ def australia():
             'Cursos de educación superior registrados oficialmente (también los abiertos a estudiantes internacionales).', list(por.values()))
 
 
+# ---------------------------------------------------------------- Países Bajos
+def paises_bajos():
+    pk = json.loads(bajar('https://onderwijsdata.duo.nl/api/3/action/package_show?id=26171cc6-8bcd-4294-9a29-70b542aa2b01'))
+    rs = [r for r in pk['result']['resources'] if (r.get('format') or '').lower() == 'csv' or (r.get('url') or '').lower().endswith('.csv')]
+    print('Recursos DUO:', [(r.get('name'), r.get('url')) for r in rs][:6])
+    fs = filas(bajar(rs[0]['url']))
+    f0 = fs[0]; print('Columnas:', list(f0))
+    kc, kn, ksoort, kopl, kniv, kgraad, kplaats, kvorm = (col(f0, 'INSTELLINGSCODE'), col(f0, 'INSTELLINGSNAAM'), col(f0, 'OPLEIDINGSEENHEID_SOORT'),
+        col(f0, 'OPLEIDINGSEENHEID_NAAM'), col(f0, 'NIVEAU'), col(f0, 'GRAAD'), col(f0, 'PLAATSNAAM'), col(f0, 'VORM'))
+    vorm = {'voltijd': 'Tiempo completo', 'deeltijd': 'Tiempo parcial', 'duaal': 'Dual (estudio y trabajo)'}
+    por = {}
+    for f in fs:
+        if ksoort and 'variant' in (f.get(ksoort) or '').lower(): continue
+        niv, graad = (f.get(kniv) or '').upper(), (f.get(kgraad) or '').lower()
+        if 'master' in graad or niv.endswith('MA'): g = 'Master (máster)'
+        elif 'associate' in graad or niv.endswith('AD'): g = 'Associate degree (título corto)'
+        elif niv.startswith('WO'): g = 'Bachelor universitario (WO)'
+        elif niv.startswith('HBO'): g = 'Bachelor profesional (HBO)'
+        else: continue
+        x = por.setdefault(f[kc], {'cod': f[kc], 'nombre': f[kn].strip(), 'tipo': '', 'tipo_ies': 'Universidad' if niv.startswith('WO') else 'Universidad de ciencias aplicadas',
+                                   'ciudad': (f.get(kplaats) or '').strip().title(), 'region': '', 'web': '', 'extra': {}, 'carreras': []})
+        if niv.startswith('WO'): x['tipo_ies'] = 'Universidad'
+        x['carreras'].append({'n': f[kopl].strip(), 'grupo': g, 'area': '', 'mod': [vorm.get((f.get(kvorm) or '').strip().lower(), (f.get(kvorm) or '').strip())] if f.get(kvorm) else [],
+                              'sedes': [(f.get(kplaats) or '').strip().title()] if f.get(kplaats) else [], 'cred': ''})
+    for x in por.values():
+        x['web'], c = openalex_web(x['nombre'], 'nl'); time.sleep(0.15)
+        x['ciudad'] = x['ciudad'] or c
+    guardar('nl', 'Países Bajos', 'DUO, Overzicht Erkenningen ho (registro oficial RIO del Ministerio de Educación, datos abiertos)', 'https://onderwijsdata.duo.nl',
+            'Grados y másteres reconocidos oficialmente en los Países Bajos.', list(por.values()))
+
+
 if __name__ == '__main__':
-    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au'}
-    for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia)):
+    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au', 'nl'}
+    for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia), ('nl', paises_bajos)):
         if iso not in pedir: continue
         try: f()
         except Exception as e: print('ERROR', iso, repr(e), flush=True)
