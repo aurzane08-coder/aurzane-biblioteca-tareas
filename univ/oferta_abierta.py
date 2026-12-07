@@ -1,0 +1,214 @@
+"""Oferta de carreras de países que solo tenían el nombre de sus universidades (07/12/2026).
+Fuentes oficiales en datos abiertos:
+  gb  Discover Uni dataset (HESA / Office for Students, Open Government Licence): todos los grados del Reino Unido.
+  it  MUR, Ufficio di Statistica, «Offerta formativa» (dominio público): todos los corsi di laurea de Italia.
+  au  CRICOS (Department of Education, CC BY 2.5 AU): todos los cursos de educación superior de Australia.
+Salida: univ/data/oficial_<iso>_cursos.json, que univ/gen/gen.py fusiona con las fichas que ya existen
+(por dominio de la web o por nombre). Uso: python3 univ/oferta_abierta.py [gb it au]"""
+import csv, datetime, io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
+
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+UA = {'User-Agent': 'Mozilla/5.0 AURZANE-datos/1.0 (mailto:hola@aurzane.com)'}
+csv.field_size_limit(10 ** 8)
+
+
+def bajar(url, intentos=5):
+    for i in range(intentos):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()
+        except Exception as e:
+            print('  reintento', url[:90], e, flush=True); time.sleep(4 * (i + 1))
+    raise RuntimeError(url)
+
+
+def filas(datos, sep=None):
+    t = datos.decode('utf-8-sig', errors='replace')
+    if sep is None: sep = ';' if t[:2000].count(';') > t[:2000].count(',') else ','
+    return list(csv.DictReader(io.StringIO(t), delimiter=sep))
+
+
+def col(fila, *claves):
+    """Columna por nombre aproximado (los ficheros cambian de mayúsculas o de orden entre años)."""
+    ks = {re.sub(r'[^a-z0-9]', '', k.lower()): k for k in fila}
+    for c in claves:
+        c2 = re.sub(r'[^a-z0-9]', '', c.lower())
+        if c2 in ks: return ks[c2]
+    for c in claves:
+        c2 = re.sub(r'[^a-z0-9]', '', c.lower())
+        for k2, k in ks.items():
+            if c2 in k2: return k
+    return None
+
+
+def dominio(url):
+    h = urllib.parse.urlparse(url if '//' in url else 'http://' + url).netloc.lower().split(':')[0]
+    h = re.sub(r'^www\d?\.', '', h)
+    p = h.split('.')
+    n = 3 if len(p) >= 3 and p[-2] in ('ac', 'edu', 'co', 'gov', 'org', 'com') and len(p[-1]) == 2 else 2
+    return '.'.join(p[-n:]) if h else ''
+
+
+def openalex_web(nombre, iso):
+    """Web oficial de una universidad (OpenAlex) para casarla con la ficha que ya existe."""
+    try:
+        r = json.loads(bajar('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
+            {'search': nombre, 'filter': f'country_code:{iso.upper()}', 'per_page': 1, 'select': 'display_name,homepage_url,geo'}), 3))
+        x = (r.get('results') or [None])[0]
+        return (x.get('homepage_url') or '', (x.get('geo') or {}).get('city') or '') if x else ('', '')
+    except Exception:
+        return '', ''
+
+
+def guardar(iso, pais, fuente, url, nota, inst):
+    inst = [i for i in inst if i['carreras']]
+    for i in inst:
+        vistos, cs = set(), []
+        for c in sorted(i['carreras'], key=lambda c: (c['grupo'], c['n'])):
+            k = (c['n'].lower(), c['grupo'])
+            if k in vistos: continue
+            vistos.add(k); cs.append(c)
+        i['carreras'] = cs
+    json.dump({'pais': pais, 'fuente': fuente, 'fuente_url': url, 'fecha': datetime.date.today().isoformat(), 'nota': nota, 'instituciones': inst},
+              open(os.path.join(D, f'oficial_{iso}_cursos.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(f'{pais}: {len(inst)} instituciones, {sum(len(i["carreras"]) for i in inst)} carreras', flush=True)
+
+
+# ---------------------------------------------------------------- Reino Unido
+def reino_unido():
+    pag = bajar('https://www.hesa.ac.uk/kisdata').decode('utf-8', 'replace')
+    zips = re.findall(r'href="([^"]+\.zip[^"]*)"', pag, re.I)
+    if not zips:
+        print('Sin enlace .zip en la página de HESA. Enlaces de descarga vistos:', re.findall(r'href="([^"]*download[^"]*)"', pag, re.I)[:20]); return
+    url = urllib.parse.urljoin('https://www.hesa.ac.uk/kisdata', zips[0].replace('&amp;', '&'))
+    print('Discover Uni:', url, flush=True)
+    z = zipfile.ZipFile(io.BytesIO(bajar(url)))
+    nombres = {os.path.basename(n).upper(): n for n in z.namelist()}
+    print('Ficheros:', sorted(nombres)[:40])
+    leer = lambda n: filas(z.read(nombres[n]), ',') if n in nombres else []
+    cursos, insts, aims, locs, cloc = leer('KISCOURSE.CSV'), leer('INSTITUTION.CSV'), leer('KISAIM.CSV'), leer('LOCATION.CSV'), leer('COURSELOCATION.CSV')
+    if not cursos: print('No está KISCOURSE.csv'); return
+    print('Columnas KISCOURSE:', list(cursos[0])[:40]); print('Columnas INSTITUTION:', list(insts[0]) if insts else '-')
+    c0 = cursos[0]
+    k_ukprn, k_tit, k_url, k_aim, k_modo, k_id = col(c0, 'PUBUKPRN', 'UKPRN'), col(c0, 'TITLE'), col(c0, 'CRSEURL'), col(c0, 'KISAIMCODE', 'KISAIM'), col(c0, 'KISMODE'), col(c0, 'KISCOURSEID')
+    etiqueta = {}
+    if aims: a0 = aims[0]; etiqueta = {a[col(a0, 'KISAIMCODE', 'KISAIM')]: a[col(a0, 'KISAIMLABEL', 'LABEL')] for a in aims}
+    nom_inst = {}
+    if insts:
+        i0 = insts[0]; ki = col(i0, 'PUBUKPRN', 'UKPRN'); kn = col(i0, 'LEGAL_NAME', 'FIRST_TRADING_NAME', 'NAME')
+        if kn: nom_inst = {i[ki]: i[kn] for i in insts}
+    # ciudad: la sede principal de cada curso
+    ciudad_loc = {}
+    if locs:
+        l0 = locs[0]; kl = col(l0, 'LOCID'); kn2 = col(l0, 'LOCNAME'); kp = col(l0, 'UKPRN')
+        ciudad_loc = {(l[kp], l[kl]): l[kn2] for l in locs if kl and kn2 and kp}
+    sede = {}
+    if cloc:
+        q0 = cloc[0]; kc = col(q0, 'KISCOURSEID'); kl2 = col(q0, 'LOCID'); kp2 = col(q0, 'UKPRN')
+        for q in cloc: sede.setdefault((q[kp2], q[kc]), set()).add(ciudad_loc.get((q[kp2], q[kl2]), ''))
+    modo = {'1': 'Presencial', '2': 'Presencial (tiempo parcial)', '3': 'Presencial'}
+    por, dom = {}, {}
+    for c in cursos:
+        u = c.get(k_ukprn, ''); t = (c.get(k_tit) or '').strip()
+        if not u or not t: continue
+        lab = etiqueta.get(c.get(k_aim, ''), '') or c.get(k_aim, '')
+        if re.match(r'^(B|LLB|MB|BM)', lab) or 'Bachelor' in lab: g = 'Grado (Bachelor)'
+        elif re.match(r'^M', lab): g = 'Máster integrado'
+        else: g = 'Formación superior corta (HND, Foundation, CertHE)'
+        x = por.setdefault(u, {'cod': u, 'nombre': nom_inst.get(u, ''), 'tipo': '', 'tipo_ies': 'Universidad', 'ciudad': '', 'region': '', 'web': '', 'extra': {}, 'carreras': []})
+        sedes = sorted(s for s in sede.get((u, c.get(k_id, '')), set()) if s)
+        x['carreras'].append({'n': f'{t} ({lab})' if lab and lab not in t else t, 'grupo': g, 'area': '', 'mod': [modo.get(c.get(k_modo, ''), 'Presencial')], 'sedes': sedes, 'cred': ''})
+        d = dominio(c.get(k_url) or '')
+        if d: dom.setdefault(u, {}).setdefault(d, 0); dom[u][d] += 1
+    for u, x in por.items():
+        if dom.get(u): x['web'] = 'https://' + max(dom[u].items(), key=lambda kv: kv[1])[0]
+        if not x['nombre']:
+            x['nombre'] = x['web'].split('//')[-1] or u
+    guardar('gb', 'Reino Unido', 'Discover Uni dataset (HESA y Office for Students, Open Government Licence)', 'https://www.hesa.ac.uk/kisdata',
+            'Grados que se ofrecen el próximo curso según el registro oficial del Reino Unido. Másteres y doctorados: web de cada universidad.', list(por.values()))
+
+
+# ---------------------------------------------------------------- Italia
+def italia():
+    url = 'https://dati-ustat.mur.gov.it/dataset/bed0c71e-9f86-4a0f-a266-963b6f7bbbd2/resource/c0e63906-7190-4568-892b-0cf399f56071/download/corsidilaurea_2010-2024.csv'
+    try:
+        pk = json.loads(bajar('https://dati-ustat.mur.gov.it/api/3/action/package_show?id=bed0c71e-9f86-4a0f-a266-963b6f7bbbd2', 3))
+        rs = [r for r in pk['result']['resources'] if re.search(r'(corsi|offerta)', (r.get('url') or '') + (r.get('name') or ''), re.I) and (r.get('url') or '').endswith('.csv')]
+        rs.sort(key=lambda r: max([int(a) for a in re.findall(r'20\d\d', r['url'])] or [0]))
+        if rs: url = rs[-1]['url']
+    except Exception as e:
+        print('  sin catálogo CKAN de MUR, uso el enlace fijo:', e)
+    print('MUR:', url, flush=True)
+    fs = filas(bajar(url))
+    f0 = fs[0]; print('Columnas:', list(f0))
+    ka, kc, kn, kcl, ks, kl = col(f0, 'AnnoA'), col(f0, 'AteneoCOD'), col(f0, 'AteneoNOME'), col(f0, 'ClasseNUMERO'), col(f0, 'SedeC'), col(f0, 'CorsoLingua')
+    knom, kcn = col(f0, 'CorsoNOME'), col(f0, 'ClasseNOME')
+    ultimo = max(f[ka] for f in fs)
+    print('Curso más reciente:', ultimo)
+    unico = {'LM-41', 'LM-42', 'LM-46', 'LM-13', 'LMG/01', 'LM-85 bis', 'LM-4 c.u.', 'LM-4 C.U.'}
+    por = {}
+    for f in fs:
+        if f[ka] != ultimo: continue
+        cl = (f.get(kcl) or '').strip()
+        if cl in unico or 'ciclo unico' in (f.get(kcn) or '').lower(): g = 'Laurea magistrale a ciclo unico (grado largo)'
+        elif cl.upper().startswith('LM'): g = 'Laurea magistrale (máster)'
+        elif cl.upper().startswith('L'): g = 'Laurea (grado)'
+        else: g = 'Otros'
+        x = por.setdefault(f[kc], {'cod': f[kc], 'nombre': f[kn].strip(), 'tipo': '', 'tipo_ies': 'Universidad', 'ciudad': '', 'region': '', 'web': '', 'extra': {}, 'carreras': []})
+        lengua = (f.get(kl) or '').strip()
+        x['carreras'].append({'n': f[knom].strip().capitalize() if f[knom].isupper() else f[knom].strip(), 'grupo': g, 'area': (f.get(kcn) or '').strip().capitalize(),
+                              'mod': [f'Docencia en {lengua.lower()}'] if lengua and lengua.lower() not in ('italiano', 'ita') else [],
+                              'sedes': [(f.get(ks) or '').strip().title()] if f.get(ks) else [], 'cred': ''})
+    for x in por.values():
+        x['web'], x['ciudad'] = openalex_web(x['nombre'], 'it'); time.sleep(0.15)
+        if not x['ciudad']:
+            ss = [s for c in x['carreras'] for s in c['sedes']]
+            x['ciudad'] = max(set(ss), key=ss.count) if ss else ''
+    guardar('it', 'Italia', 'MUR, Ufficio di Statistica: Offerta formativa (datos abiertos, dominio público)', 'https://dati-ustat.mur.gov.it',
+            f'Corsi di laurea del curso {ultimo} según el Ministerio de Universidad e Investigación de Italia.', list(por.values()))
+
+
+# ---------------------------------------------------------------- Australia
+def australia():
+    pk = json.loads(bajar('https://data.gov.au/data/api/3/action/package_show?id=cricos'))
+    rs = {r.get('name', ''): r['url'] for r in pk['result']['resources']}
+    print('Recursos CRICOS:', [n for n in rs][:12])
+    u_c = next(v for k, v in rs.items() if re.search(r'^CRICOS Courses', k, re.I))
+    u_i = next(v for k, v in rs.items() if re.search(r'^CRICOS Institutions', k, re.I))
+    u_cl = next((v for k, v in rs.items() if re.search(r'^CRICOS Course Locations', k, re.I)), None)
+    cs, ins = filas(bajar(u_c), ','), filas(bajar(u_i), ',')
+    cls = filas(bajar(u_cl), ',') if u_cl else []
+    print('Columnas cursos:', list(cs[0])); print('Columnas instituciones:', list(ins[0]))
+    i0 = ins[0]; kp, kn, kt, kw = col(i0, 'CRICOS Provider Code'), col(i0, 'Institution Name'), col(i0, 'Institution Type'), col(i0, 'Website')
+    kcity = col(i0, 'Postal Address City', 'City')
+    c0 = cs[0]; kcp, kcn, klev, kfield, kexp = col(c0, 'CRICOS Provider Code'), col(c0, 'Course Name'), col(c0, 'Course Level'), col(c0, 'Field of Education 1 Broad Field', 'Broad Field'), col(c0, 'Expired')
+    kcc = col(c0, 'CRICOS Course Code')
+    sedes = {}
+    if cls:
+        l0 = cls[0]; kq, kcity2 = col(l0, 'CRICOS Course Code'), col(l0, 'Location City', 'City')
+        for l in cls:
+            if kq and kcity2 and l.get(kcity2): sedes.setdefault(l[kq], set()).add(l[kcity2].strip().title())
+    niveles = {'bachelor': 'Bachelor (grado)', 'masters': 'Master (máster)', 'doctoral': 'Doctorado', 'graduate diploma': 'Graduate diploma (posgrado)',
+               'graduate certificate': 'Graduate certificate (posgrado)', 'associate degree': 'Associate degree (título corto)'}
+    info = {i[kp]: i for i in ins}
+    por = {}
+    for c in cs:
+        if kexp and (c.get(kexp) or '').strip().lower() in ('yes', 'true', 'y'): continue
+        lev = (c.get(klev) or '').lower()
+        g = next((v for k, v in niveles.items() if k in lev), None)
+        if not g: continue   # solo educación superior (no cursos de inglés ni formación profesional)
+        p = c[kcp]; i = info.get(p) or {}
+        x = por.setdefault(p, {'cod': p, 'nombre': (i.get(kn) or p).strip(), 'tipo': (i.get(kt) or '').strip(), 'tipo_ies': 'Universidad' if 'universit' in (i.get(kn) or '').lower() else 'Instituto de educación superior',
+                               'ciudad': (i.get(kcity) or '').strip().title() if kcity else '', 'region': '', 'web': (i.get(kw) or '').strip() if kw else '', 'extra': {}, 'carreras': []})
+        if x['web'] and not x['web'].startswith('http'): x['web'] = 'https://' + x['web']
+        x['carreras'].append({'n': c[kcn].strip(), 'grupo': g, 'area': (c.get(kfield) or '').strip().capitalize() if kfield else '', 'mod': [],
+                              'sedes': sorted(sedes.get(c.get(kcc, ''), [])), 'cred': ''})
+    guardar('au', 'Australia', 'CRICOS, Department of Education del Gobierno de Australia (CC BY 2.5 AU)', 'https://cricos.education.gov.au',
+            'Cursos de educación superior registrados oficialmente (también los abiertos a estudiantes internacionales).', list(por.values()))
+
+
+if __name__ == '__main__':
+    pedir = set(sys.argv[1:]) or {'gb', 'it', 'au'}
+    for iso, f in (('gb', reino_unido), ('it', italia), ('au', australia)):
+        if iso not in pedir: continue
+        try: f()
+        except Exception as e: print('ERROR', iso, repr(e), flush=True)

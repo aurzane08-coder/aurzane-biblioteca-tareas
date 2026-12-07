@@ -71,6 +71,11 @@ PAISES = {  # nombre: (iso, continente)
  'Túnez': ('tn', 'África y Oriente Medio'), 'Argelia': ('dz', 'África y Oriente Medio'),
  'Jamaica': ('jm', 'América Latina y el Caribe'), 'Trinidad y Tobago': ('tt', 'América Latina y el Caribe'),
 }
+# 07/12/2026: el resto de países del mundo (univ/mundo.py los saca de OpenAlex con su nombre en español y continente)
+try:
+    for _n, (_iso, _cn) in json.load(open(os.path.join(os.path.dirname(AQUI), 'data', 'paises_extra.json'), encoding='utf-8')).items():
+        if _n not in PAISES and _iso not in {v[0] for v in PAISES.values()}: PAISES[_n] = (_iso, _cn)
+except Exception: pass
 CONTINENTES = ['América Latina y el Caribe', 'Europa', 'América del Norte', 'Asia', 'África y Oriente Medio', 'Oceanía']
 EN_LINEA_ES = {'028', '054', '074', '076', '077', '080', '094', '108'}  # UNED, UOC, UDIMA, VIU, UNIR, Isabel I, UNIE, UNINDE
 
@@ -296,7 +301,7 @@ if PRIN:
 # Completan las fichas que ya existen (misma dirección: se conserva el nombre y el id) con la oferta oficial vigente y añaden las que faltan.
 OFICIAL = {}
 for _f in sorted(os.listdir(DATOS)):
-    if not re.match(r'^oficial_[a-z]{2}\.json$', _f): continue
+    if not re.match(r'^oficial_[a-z]{2}(_[a-z]+)?\.json$', _f): continue   # oficial_gb.json (OpenAlex) + oficial_gb_cursos.json (oferta)
     _o = cargar_json(_f)
     if not _o or not _o.get('instituciones'): continue
     _p = _o['pais']; OFICIAL[_p] = _o

@@ -1,8 +1,8 @@
-name: Universidades de más países (OpenAlex)
+name: Universidades de todos los países (OpenAlex) y oferta abierta (Reino Unido, Italia, Australia)
 on:
   push:
     branches: [main]
-    paths: ['univ/mundo.py']
+    paths: ['univ/mundo.py', 'univ/oferta_abierta.py']
   schedule:
     - cron: '53 4 4 * *'   # una vez al mes
   workflow_dispatch:
@@ -12,13 +12,17 @@ concurrency: univ-mundo
 jobs:
   mundo:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - run: pip install babel
       - run: python3 -u univ/mundo.py
+      - if: always()
+        run: python3 -u univ/oferta_abierta.py
       - name: Guardar
+        if: always()
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
-          git add -A univ/data/oficial_*.json
-          git commit -m "univ: universidades de más países (OpenAlex)" || exit 0
+          git add -A univ/data/oficial_*.json; git add -A univ/data/paises_extra.json 2>/dev/null || true
+          git commit -m "univ: universidades de todos los países y oferta abierta" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
