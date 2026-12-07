@@ -333,7 +333,8 @@
     "experiencia",
     "idioma",
     "retorno"
-   ]
+   ],
+   "abre": 8
   },
   {
    "id": "fulbright",
@@ -432,7 +433,8 @@
    ],
    "req": [
     "edad"
-   ]
+   ],
+   "abre": 2
   },
   {
    "id": "csc",
@@ -472,7 +474,8 @@
    ],
    "req": [
     "edad"
-   ]
+   ],
+   "abre": 1
   },
   {
    "id": "hungaricum",
@@ -491,7 +494,8 @@
    ],
    "req": [
     "idioma"
-   ]
+   ],
+   "abre": 11
   },
   {
    "id": "eiffel",
@@ -699,6 +703,83 @@
     "uni"
    ],
    "coste": "pagadas"
+  },
+  {
+   "id": "goethe",
+   "t": "Goethe-Institut (cursos de alemán en Alemania)",
+   "url": "https://www.goethe.de/",
+   "tipo": "idiomas",
+   "para": [
+    "colegio",
+    "uni",
+    "graduado"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "alliance",
+   "t": "Alliance Française (cursos de francés)",
+   "url": "https://www.fondation-alliancefr.org/",
+   "tipo": "idiomas",
+   "para": [
+    "colegio",
+    "uni",
+    "graduado"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "britishcouncil",
+   "t": "British Council (inglés y exámenes oficiales)",
+   "url": "https://www.britishcouncil.org/",
+   "tipo": "idiomas",
+   "para": [
+    "colegio",
+    "uni",
+    "graduado"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "summerschools",
+   "t": "Summer Schools in Europe",
+   "url": "https://www.summerschoolsineurope.eu/",
+   "tipo": "verano",
+   "para": [
+    "uni",
+    "graduado"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "yygs",
+   "t": "Yale Young Global Scholars",
+   "url": "https://globalscholars.yale.edu/",
+   "tipo": "verano",
+   "para": [
+    "colegio"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "spacecamp",
+   "t": "Space Camp (campamento espacial, EE. UU.)",
+   "url": "https://www.spacecamp.com/",
+   "tipo": "campamento",
+   "para": [
+    "colegio"
+   ],
+   "coste": "pago"
+  },
+  {
+   "id": "ncaa",
+   "t": "NCAA Eligibility Center (becas deportivas en EE. UU.)",
+   "url": "https://web3.ncaa.org/ecwr3/",
+   "tipo": "deporte",
+   "para": [
+    "colegio"
+   ],
+   "coste": "beca"
   }
  ],
  "vida": {
