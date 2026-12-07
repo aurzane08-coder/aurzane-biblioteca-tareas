@@ -1,0 +1,18 @@
+name: Comunidad - revisión con IA de opiniones
+# Segunda capa de moderación de las opiniones de universidades (la primera está en la base de datos). Cada 30 minutos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+concurrency: comunidad-moderar
+jobs:
+  moderar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "ai\ncomunidad", sparse-checkout-cone-mode: false }
+      - env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -u comunidad/moderar.py
