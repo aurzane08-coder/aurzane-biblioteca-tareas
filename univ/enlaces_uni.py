@@ -58,7 +58,9 @@ def main(minutos=45):
     vence = (hoy - datetime.timedelta(days=60)).isoformat()
     cola = []
     for iso in PRIORIDAD:
-        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(f'{APP}/{iso}.json', headers=UA), timeout=60).read())
+        try:   # el servidor corta a urllib desde GitHub; con curl responde bien
+            import subprocess
+            d = json.loads(subprocess.run(['curl', '-sSLf', '--max-time', '120', '-A', UA['User-Agent'], f'{APP}/{iso}.json'], capture_output=True, check=True).stdout)
         except Exception as e: print(iso, 'sin catálogo:', str(e)[:80], flush=True); continue
         for u in d.get('u', []):
             if u.get('web') and (u['id'] not in datos or datos[u['id']].get('f', '') < vence): cola.append((iso, u['id'], u['web']))
