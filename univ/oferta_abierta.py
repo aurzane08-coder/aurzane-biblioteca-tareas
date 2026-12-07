@@ -10,14 +10,26 @@ import csv, datetime, io, json, os, re, sys, time, urllib.parse, urllib.request,
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 UA = {'User-Agent': 'Mozilla/5.0 AURZANE-datos/1.0 (mailto:hola@aurzane.com)'}
 csv.field_size_limit(10 ** 8)
+NAVEGADOR = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 
 
-def bajar(url, intentos=5):
+def bajar(url, intentos=4):
+    """Descarga directa; si el sitio bloquea a GitHub (HESA da 403, MUR no responde fuera de Europa), se descarga
+    desde nuestro servidor de SiteGround en Europa por SSH (variable SSH_EU que prepara el workflow)."""
     for i in range(intentos):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
         except Exception as e:
-            print('  reintento', url[:90], e, flush=True); time.sleep(4 * (i + 1))
+            print('  reintento', url[:90], e, flush=True)
+            if '403' in str(e) or 'timed out' in str(e): break
+            time.sleep(4 * (i + 1))
+    if os.environ.get('SSH_EU'):
+        import shlex, subprocess
+        rem = ' '.join(shlex.quote(a) for a in ['curl', '-sSLf', '--max-time', '900', '-A', NAVEGADOR, url])
+        r = subprocess.run(shlex.split(os.environ['SSH_EU']) + [rem], capture_output=True, timeout=1000)
+        if r.returncode == 0 and r.stdout:
+            print('  descargado desde el servidor europeo:', url[:90], len(r.stdout), 'bytes', flush=True); return r.stdout
+        print('  el servidor europeo tampoco pudo:', r.returncode, r.stderr[:300], flush=True)
     raise RuntimeError(url)
 
 

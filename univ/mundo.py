@@ -72,7 +72,7 @@ if __name__ == '__main__':
     ES = Locale('es').territories
     conocidos = paises_gen()
     grupos = get('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
-        {'filter': f'type:education,works_count:>{MIN_OBRAS_LATAM - 1}', 'group_by': 'country_code', 'per_page': 200}))['group_by']
+        {'filter': f'type:education,works_count:>{MIN_OBRAS_LATAM - 1}', 'group_by': 'country_code', 'per_page': 200, 'mailto': 'hola@aurzane.com'}))['group_by']
     extra = {}
     for g in grupos:
         iso = (g['key'].rsplit('/', 1)[-1] or '').lower()
@@ -83,20 +83,24 @@ if __name__ == '__main__':
             if not pais: continue
             cont = continente(iso)
         minimo = MIN_OBRAS_LATAM if cont == 'América Latina y el Caribe' else MIN_OBRAS
-        inst, cursor = [], '*'
-        while cursor and len(inst) < TOPE:
-            r = get('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
-                {'filter': f'country_code:{iso.upper()},type:education,works_count:>{minimo - 1}', 'sort': 'works_count:desc', 'per_page': 200,
-                 'cursor': cursor, 'select': 'id,display_name,homepage_url,geo,international,works_count'}))
-            for x in r['results']:
-                web = (x.get('homepage_url') or '').strip()
-                if not web: continue
-                if not web.startswith('http'): web = 'https://' + web
-                inst.append({'cod': x['id'].rsplit('/', 1)[-1], 'nombre': nombre_es(x), 'tipo': '', 'tipo_ies': 'Universidad',
-                             'ciudad': (x.get('geo') or {}).get('city') or '', 'region': (x.get('geo') or {}).get('region') or '',
-                             'web': web, 'extra': {}, 'carreras': []})
-            cursor = r['meta'].get('next_cursor') if r['results'] else None
-            time.sleep(0.2)
+        inst = []
+        try:
+            for pag in range(1, TOPE // 200 + 1):   # páginas normales (el «cursor» de OpenAlex pide clave desde 2026)
+                r = get('https://api.openalex.org/institutions?' + urllib.parse.urlencode(
+                    {'filter': f'country_code:{iso.upper()},type:education,works_count:>{minimo - 1}', 'sort': 'works_count:desc', 'per_page': 200,
+                     'page': pag, 'mailto': 'hola@aurzane.com', 'select': 'id,display_name,homepage_url,geo,international,works_count'}))
+                for x in r['results']:
+                    web = (x.get('homepage_url') or '').strip()
+                    if not web: continue
+                    if not web.startswith('http'): web = 'https://' + web
+                    inst.append({'cod': x['id'].rsplit('/', 1)[-1], 'nombre': nombre_es(x), 'tipo': '', 'tipo_ies': 'Universidad',
+                                 'ciudad': (x.get('geo') or {}).get('city') or '', 'region': (x.get('geo') or {}).get('region') or '',
+                                 'web': web, 'extra': {}, 'carreras': []})
+                if len(r['results']) < 200: break
+                time.sleep(0.2)
+        except Exception as ex:
+            print('  aviso', iso, 'se queda con lo descargado:', ex, flush=True)
+            if not inst: continue
         inst = inst[:TOPE]
         if len(inst) < 2 and iso not in conocidos: continue   # países sin universidades reconocibles
         if iso not in conocidos: extra[pais] = [iso, cont]

@@ -18,7 +18,20 @@ jobs:
       - run: pip install babel
       - run: python3 -u univ/mundo.py
       - if: always()
-        run: python3 -u univ/oferta_abierta.py
+        name: Oferta abierta (Reino Unido, Italia, Australia)
+        env:
+          SG_KEY: ${{ secrets.SG_KEY }}
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PASS: ${{ secrets.SG_PASS }}
+        run: |
+          if [ -n "$SG_KEY" ]; then
+            mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+            if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+            export SSH_EU="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          fi
+          python3 -u univ/oferta_abierta.py
       - name: Guardar
         if: always()
         run: |
