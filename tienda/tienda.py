@@ -348,6 +348,26 @@ tendencia = [x for x in pub if x['tend']][:12]
 estrella = next((x for x in tendencia if x['img']), None) or next((x for x in pub if x['img']), None)
 jl = json.dumps({'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Tienda de libros AURZANE', 'numberOfItems': len(todo),
                  'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'url': x['f'], 'name': x['t']} for k, x in enumerate(pub[:60])]}, ensure_ascii=False)
+# Guías propias de AURZANE (07/12/2026): las escritas por Adrián, en la tienda junto a los libros, con su foto y el enlace a la colección
+def guias_propias():
+    try: gs = json.loads(get('https://mind.aurzane.com/guias/indice.json', t=40)[1])
+    except Exception as ex:
+        try: gs = json.load(open(os.path.join(D, '..', 'guias-autor', 'web', 'indice.json'), encoding='utf-8'))
+        except Exception: print('Sin índice de guías:', ex); return ''
+    gs = [g for g in gs if g.get('foto')]
+    if not gs: return ''
+    vistos, el = set(), []
+    for g in gs:   # una por tema para que se vea variado
+        if g.get('tema') in vistos: continue
+        vistos.add(g['tema']); el.append(g)
+    el = (el + [g for g in gs if g not in el])[:8]
+    n = len(gs) // 10 * 10
+    tarj = ''.join(f'<a class="guia-p" href="https://mind.aurzane.com/guias/{E(g["slug"])}/" style="background-image:url(\'{E(g["foto"])}\')"><span><small>{E(g.get("nivel") or "Guía práctica")}</small><b>{E(g["titulo"])}</b></span></a>' for g in el)
+    return (f'<section class="sec guias-propias"><h2>Guías de AURZANE</h2><p class="nota">Escritas y revisadas por Adrián Sánchez Samaniego, psicólogo clínico. '
+            f'Qué significa tu resultado en cada test, qué hacer esta semana y cuándo pedir ayuda. Gratis y en PDF.</p><div class="guias-rej">{tarj}</div>'
+            f'<p><a class="mas" style="display:inline-block" href="https://mind.aurzane.com/guias/">Ver las {n}+ guías</a></p></section>')
+
+
 pag = open(os.path.join(D, 'plantilla.html'), encoding='utf-8').read()
 n_pago = sum(1 for x in todo if x['p'] == 'p')
 for k, v in {'{{N}}': f'{n_gratis + n_pago:,}'.replace(',', '.'), '{{NG}}': f'{n_gratis:,}'.replace(',', '.'), '{{NP}}': f'{n_pago:,}'.replace(',', '.'),
@@ -356,7 +376,7 @@ for k, v in {'{{N}}': f'{n_gratis + n_pago:,}'.replace(',', '.'), '{{NG}}': f'{n
                               f'<span class="dat"><small>LIBRO DE LA SEMANA</small><b>{E(estrella["t"])}</b><span class="au">{E(estrella["a"])}</span>'
                               f'<span class="txt">{E(estrella["tend"] or (cat.get(estrella["id"], {}).get("porque") or estrella["r"])[:200])}</span><span class="ver">Ver el libro</span></span></a>' if estrella else ''),
              '{{TENDENCIA}}': (f'<section class="sec destacada"><h2>Lo más buscado en {MES}</h2><p class="nota">Elegidos a partir de lo que más se busca en España estas semanas.</p><div class="rejilla">{"".join(tarjeta(x) for x in tendencia)}</div></section>' if tendencia else ''),
-             '{{ESTATICO}}': ''.join(tarjeta(x) for x in pub), '{{OCASION}}': OCASION}.items():
+             '{{ESTATICO}}': ''.join(tarjeta(x) for x in pub), '{{OCASION}}': OCASION, '{{GUIAS}}': guias_propias()}.items():
     pag = pag.replace(k, v)
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(pag)
 print(f'::notice title=Tienda::{len(todo)} libros en la tienda ({len(pub)} elegidos, {n_ref} de la biblioteca con Amazon, {n_gratis} gratis); {len(nuevos)} nuevos esta vez ({sum(1 for i in nuevos if cat[i]["origen"] == "tendencia")} por tendencias)')
@@ -385,7 +405,7 @@ if bloques:
     reg = reg.replace('<title>Tienda de libros: gratis y de pago, psicología, novela y más | AURZANE</title>', f'<title>Libros para regalar en {E(OCASION)}: ideas por persona | AURZANE</title>')
     reg = reg.replace('<link rel="canonical" href="https://aurzane.com/libros/">', '<link rel="canonical" href="https://aurzane.com/libros/regalar/">')
     reg = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="Ideas de libros para regalar en {E(OCASION)}: para quien vive con estrés, para estudiantes, para amantes de la novela, para padres y más.">', reg)
-    for k, v in {'{{N}}': '', '{{NG}}': '', '{{NP}}': '', '{{MES}}': MES, '{{FECHA}}': HOY, '{{JSONLD}}': '{}', '{{OCASION}}': OCASION}.items(): reg = reg.replace(k, v)
+    for k, v in {'{{N}}': '', '{{NG}}': '', '{{NP}}': '', '{{MES}}': MES, '{{FECHA}}': HOY, '{{JSONLD}}': '{}', '{{OCASION}}': OCASION, '{{GUIAS}}': ''}.items(): reg = reg.replace(k, v)
     os.makedirs(os.path.join(OUT, 'regalar'), exist_ok=True)
     open(os.path.join(OUT, 'regalar', 'index.html'), 'w', encoding='utf-8').write(reg)
     sm = open(os.path.join(OUT, 'sitemap.xml'), encoding='utf-8').read().replace('</urlset>', f'<url><loc>https://aurzane.com/libros/regalar/</loc><lastmod>{HOY}</lastmod></url></urlset>')
