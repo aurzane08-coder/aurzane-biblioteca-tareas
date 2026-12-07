@@ -20,6 +20,9 @@ CORTES = [   # (expresión de la línea donde empieza la parte, título de la pa
     (r'^#+\s.*Autoevaluación [Ff]inal', 'Autoevaluación final: mide tu progreso'),
     (r'^#+\s*(🏁\s*)?Conclusión\s*$', 'Conclusión y plan para mantenerlo'),
 ]
+# erratas encontradas con el corrector (hunspell) y revisadas una a una: solo faltas claras, nunca cambios de estilo
+CORRECCIONES = {'universiarios': 'universitarios', 'sufri un': 'sufrió un', 'haber reledo': 'haber releído', 'Pr ovoca': 'Provoca',
+                'exámen de admision': 'examen de admisión', 'queel': 'que el', 'sustituyea': 'sustituye a'}
 FIN = r'Referencias [Bb]ibliogr|ANEXX?OS'
 EMOJI = re.compile('[\U0001F300-\U0001FAFF☀-➿️‍]')
 
@@ -138,10 +141,18 @@ def bloques_hoja(lineas):
 
 
 def celdas(linea, n, cortes):
+    """Corta una línea de tabla de texto por las columnas de la cabecera; si una palabra pisa el borde, el corte se mueve al
+    espacio más cercano (las tablas escritas a mano no siempre están bien alineadas)."""
     xs = [x.strip() for x in re.split(r'\s{2,}', linea.strip())]
-    if len(xs) == n: return xs
-    if len(xs) > n: return xs[:n - 1] + [' '.join(xs[n - 1:])]
-    return [linea[cortes[i]:(cortes[i + 1] if i + 1 < len(cortes) else None)].strip() for i in range(len(cortes))]
+    if len(xs) == n and len(linea) - len(linea.lstrip()) < 2: return xs
+    bordes = [0]
+    for c in cortes[1:]:
+        mejor = c
+        for d in (0, -1, 1, -2, 2, -3, 3, -4, 4, -5, 5, -6, 6):
+            q = c + d
+            if q >= len(linea) or (0 < q and linea[q - 1] == ' '): mejor = q; break
+        bordes.append(max(mejor, bordes[-1]))
+    return [linea[bordes[i]:(bordes[i + 1] if i + 1 < len(bordes) else None)].strip() for i in range(len(bordes))]
 
 
 def hoja_html(ls):
@@ -157,9 +168,21 @@ def hoja_html(ls):
         if i + 1 < len(cuerpo) and SEP_GUION.match(cuerpo[i + 1]) and len(re.split(r'\s{2,}', l.strip())) >= 2:
             cab = [x.strip() for x in re.split(r'\s{2,}', l.strip())]
             cortes = [m.start() for m in re.finditer(r'(?:^|(?<=\s{2}))\S', l)]
-            filas, i = [], i + 2
-            while i < len(cuerpo) and cuerpo[i].strip() and not SEP_GUION.match(cuerpo[i]) and not SEP_EQ.match(cuerpo[i]):
-                filas.append(celdas(cuerpo[i], len(cab), cortes)); i += 1
+            # filas: una por línea; si las filas ocupan varias líneas, van separadas por una línea vacía y se juntan por columna
+            filas, i, grupo = [], i + 2, []
+            j = i
+            while j < len(cuerpo) and not SEP_EQ.match(cuerpo[j]) and not SEP_GUION.match(cuerpo[j]) and not re.match(r'^\s*(PARTE|PASO)\b', cuerpo[j]): j += 1
+            tramo = cuerpo[i:j]
+            multilinea = any(not x.strip() for x in tramo[:-1]) and any(x.strip() and x[:3].strip() == '' for x in tramo)
+            if multilinea:
+                for x in tramo + ['']:
+                    if x.strip(): grupo.append(celdas(x, len(cab), cortes))
+                    elif grupo:
+                        filas.append([' '.join(g[k] for g in grupo if k < len(g) and g[k]).strip() for k in range(len(cab))]); grupo = []
+                i = j
+            else:
+                while i < len(cuerpo) and cuerpo[i].strip() and not SEP_GUION.match(cuerpo[i]) and not SEP_EQ.match(cuerpo[i]):
+                    filas.append(celdas(cuerpo[i], len(cab), cortes)); i += 1
             h.append('<table class="ht-tabla"><thead><tr>' + ''.join(f'<th>{e(frase(c.lower()))}</th>' for c in cab) + '</tr></thead><tbody>'
                      + ''.join('<tr>' + ''.join(f'<td>{e(c)}</td>' for c in f) + '</tr>' for f in filas)
                      + ''.join('<tr>' + '<td>&nbsp;</td>' * len(cab) + '</tr>' for _ in range(3)) + '</tbody></table>')
@@ -188,6 +211,8 @@ def importar(docx, slug, tema):
     md = re.sub(r'\\text\{([^}]*)\}', r'\1', md)
     md = md.replace('\\approx', '≈').replace('\\times', '×').replace('\\leq', '≤').replace('\\geq', '≥')
     md = re.sub(r'_\{([^}]*)\}', r' \1', md)
+    md = md.replace('\\rightarrow', '→').replace('\\leftarrow', '←').replace('\\(', '').replace('\\)', '')
+    for mal, bien in CORRECCIONES.items(): md = md.replace(mal, bien)
     md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
     lineas = md.split('\n')
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
