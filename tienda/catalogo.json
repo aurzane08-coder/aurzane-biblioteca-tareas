@@ -76,6 +76,63 @@
   "porque": "Este libro es para los apasionados de la novela histórica y las intrigas políticas de la antigüedad. Aporta un relato riguroso y vibrante sobre los primeros años y los retos que marcaron la vida de Julio César."
  },
  {
+  "id": "una-vida-pequena-hanya-yanagihara",
+  "titulo": "Una vida pequeña",
+  "autor": "Hanya Yanagihara",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9788426403278",
+  "portada": "https://covers.openlibrary.org/b/id/12065783-M.jpg?default=false",
+  "anio": "2008",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un fenómeno literario ideal para regalar o regalarse en invierno por su gran carga emocional.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Es para lectores dispuestos a sumergirse en una intensa exploración de la amistad profunda y el dolor humano. Aporta una mirada devastadora pero conmovedora sobre el trauma y la capacidad de resistencia a lo largo de décadas."
+ },
+ {
+  "id": "los-renglones-torcidos-de-dios-torcuato-luca-de-tena",
+  "titulo": "Los renglones torcidos de Dios",
+  "autor": "Torcuato Luca de Tena",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-07",
+  "isbn": "9788432053986",
+  "portada": "https://covers.openlibrary.org/b/id/5299758-M.jpg?default=false",
+  "anio": "1979",
+  "editorial": "Planeta",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico contemporáneo de misterio y psicología muy apetecible para maratonear en casa en diciembre.",
+  "tendencia_fecha": "2026-12-07",
+  "porque": "Es para quienes disfrutan de las tramas de misterio psicológico ambientadas en entornos cerrados y complejos. Aporta una apasionante inmersión en los límites difusos entre la cordura y la locura dentro de un sanatorio mental."
+ },
+ {
+  "id": "el-infinito-en-un-junco-irene-vallejo",
+  "titulo": "El infinito en un junco",
+  "autor": "Irene Vallejo",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9788466358293",
+  "portada": "https://covers.openlibrary.org/b/id/9689877-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Xerais",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es ideal para los amantes de la lectura y la historia que disfrutan descubriendo el largo viaje de los libros a través del tiempo. Aporta un relato apasionante y cercano sobre cómo el ser humano ha protegido y transmitido la palabra escrita.",
+  "tendencia": "El ensayo perfecto para regalar a los amantes de la lectura en esta campaña navideña.",
+  "tendencia_fecha": "2026-12-07"
+ },
+ {
   "id": "cuento-de-navidad-charles-dickens",
   "titulo": "Cuento de Navidad",
   "autor": "Charles Dickens",
@@ -1217,6 +1274,24 @@
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
  },
  {
+  "id": "el-elemento-lou-aronica-y-ken-robinson",
+  "titulo": "El elemento",
+  "autor": "Lou Aronica y Ken Robinson",
+  "temas": [
+   "vocacional",
+   "satisfaccion"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-07",
+  "isbn": "9788415431213",
+  "portada": "https://covers.openlibrary.org/b/id/14038647-M.jpg?default=false",
+  "anio": "2012",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para cualquier persona que busque reconectar con sus auténticas pasiones y talentos personales. Aporta herramientas prácticas y reflexiones inspiradoras para encontrar el punto exacto donde el talento natural se encuentra con la pasión."
+ },
+ {
   "id": "dejame-llorar-anji-carmelo",
   "titulo": "Déjame llorar",
   "autor": "Anji Carmelo",
@@ -2244,23 +2319,6 @@
   "idioma": "spa",
   "resumen": "",
   "porque": "Va dirigido a cualquier lector apasionado por la ciencia que quiera mirar al cielo con nuevos ojos y comprender nuestro lugar en el universo. Aporta un recorrido amivo y poético por la historia de la astronomía y la ciencia moderna."
- },
- {
-  "id": "el-infinito-en-un-junco-irene-vallejo",
-  "titulo": "El infinito en un junco",
-  "autor": "Irene Vallejo",
-  "temas": [
-   "ensayo"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9788466358293",
-  "portada": "https://covers.openlibrary.org/b/id/9689877-M.jpg?default=false",
-  "anio": "2020",
-  "editorial": "Xerais",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es ideal para los amantes de la lectura y la historia que disfrutan descubriendo el largo viaje de los libros a través del tiempo. Aporta un relato apasionante y cercano sobre cómo el ser humano ha protegido y transmitido la palabra escrita."
  },
  {
   "id": "sobre-el-duelo-y-el-dolor-elisabeth-kubler-ross",
