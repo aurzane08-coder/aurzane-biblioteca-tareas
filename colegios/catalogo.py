@@ -24,6 +24,10 @@ CKAN = {'ar': 'https://datos.gob.ar', 'mx': 'https://www.datos.gob.mx', 'cl': 'h
 CONOCIDOS = {'ar': ['educacion-padron-oficial-establecimientos-educativos'], 'mx': ['catalogo_centros_trabajo_sep']}
 DIRECTOS = [('pe', 'Padrón ESCALE (Minedu)', 'https://escale.minedu.gob.pe/documents/10156/0/Padron_web.zip')]
 SOCRATA = {'co': 'https://www.datos.gov.co'}
+# OpenStreetMap (datos abiertos ODbL): colegios con correo público en el mapa, para los países sin directorio oficial con correo
+OSM_PAISES = 'ar bo br cl co cr cu do ec sv gt hn mx ni pa py pe pr uy ve'.split()
+OSM_SECUNDARIA = re.compile(r'colegio|liceo|bachiller|secundari|preparatori|unidad educativa|instituto|escola estadual|ensino m[eé]dio|'
+                            r'cetis|cbtis|conalep|cecyt|normal|polit[eé]cnico|t[eé]cnico|academia|high school', re.I)
 TOPE_PAIS = 15 * 60   # segundos por país, para que un portal lento no se coma todo el tiempo
 
 
@@ -180,6 +184,24 @@ def main(salida):
                 vistos.add(r['id'])
                 try: anotar(pais, leer(f"{base}/api/views/{r['id']}/rows.csv?accessType=DOWNLOAD", 'x.csv', pais, r.get('name') or ''), r.get('name') or '')
                 except Exception as e: print('  sin leer', r.get('name'), str(e)[:120], flush=True)
+
+    for pais in OSM_PAISES:
+        q = (f'[out:json][timeout:300];area["ISO3166-1"="{pais.upper()}"][admin_level=2]->.a;'
+             'nwr(area.a)["amenity"="school"][~"^(contact:)?email$"~"@"];out tags;')
+        try:
+            d = json.loads(bajar('https://overpass-api.de/api/interpreter?' + urllib.parse.urlencode({'data': q}), 330))
+        except Exception as e:
+            print(f'  {pais} OpenStreetMap: {str(e)[:120]}', flush=True); continue
+        lista = []
+        for el in d.get('elements', []):
+            tg = el.get('tags', {}); nom = tg.get('name') or tg.get('official_name') or ''
+            nivel = ' '.join(str(tg.get(k, '')) for k in ('isced:level', 'school:level', 'school', 'grades', 'school:type'))
+            if not nom or EXCLUIR.search(nom): continue
+            if not (OSM_SECUNDARIA.search(nom) or re.search(r'\b[23]\b|secondary|high|media|secundaria', nivel, re.I)): continue
+            for m in CORREO.findall(tg.get('email', '') + ' ' + tg.get('contact:email', '')):
+                lista.append({'correo': m.lower().strip('.'), 'colegio': nom[:160], 'pais': pais, 'ciudad': (tg.get('addr:city') or '')[:80], 'fuente': 'OpenStreetMap'})
+        anotar(pais, lista, 'OpenStreetMap')
+        time.sleep(5)
 
     # sin duplicados; un mismo correo que aparece en muchos centros es de una oficina (supervisión, distrito): fuera
     usos = {}
