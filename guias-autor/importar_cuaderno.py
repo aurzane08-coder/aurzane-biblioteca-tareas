@@ -126,7 +126,7 @@ def hoja_html(ls):
             continue
         if SEP_GUION.match(l): i += 1; continue
         s = l.strip()
-        if re.match(r'^(\(\s?\)|\[\s?\]|☐)', s): h.append(f'<p class="ht-casilla">☐ {e(re.sub(r"^(\(\s?\)|\[\s?\]|☐)\s*", "", s))}</p>')
+        if re.match(r'^(\(\s?\)|\[\s?\]|☐)', s): h.append(f'<p class="ht-casilla"><i></i>{e(re.sub(r"^(\(\s?\)|\[\s?\]|☐)\s*", "", s))}</p>')
         elif re.fullmatch(r'[A-ZÁÉÍÓÚÑ0-9 :()/\-.,]{6,}', s): h.append(f'<p class="ht-sub">{e(frase(s.lower()))}</p>')
         elif re.search(r'_{8,}', s): h.append(f'<p class="ht-linea">{e(re.sub(r"_{8,}", "", s))}<span></span></p>')
         else: h.append(f'<p>{e(s)}</p>')

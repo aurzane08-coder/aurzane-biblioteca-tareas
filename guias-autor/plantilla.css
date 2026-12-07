@@ -181,3 +181,5 @@ blockquote.caso p{font-style:italic}
 .ht-tabla th{background:var(--lavanda);color:var(--tinta);text-align:left;padding:1.8mm 2mm;font-weight:700;border:1px solid #CBD2DE}
 .ht-tabla td{padding:1.8mm 2mm;border:1px solid #CBD2DE;vertical-align:top;height:6mm}
 .ht-tabla tr{break-inside:avoid}
+.hoja-trabajo .ht-casilla{display:flex;gap:2.5mm;align-items:flex-start}
+.hoja-trabajo .ht-casilla i{flex:none;width:3.4mm;height:3.4mm;border:1.2px solid var(--violeta);border-radius:.8mm;margin-top:.9mm}
