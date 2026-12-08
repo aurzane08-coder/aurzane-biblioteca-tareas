@@ -54,7 +54,8 @@
   for (const b of bloques) {
     const s = getComputedStyle(b), bg = rgb(s.backgroundColor);
     const fotos = [...b.querySelectorAll('img,picture,video,canvas,[style*="background-image"]')].filter(x => vis(x) && x.getBoundingClientRect().width >= 60 && x.getBoundingClientRect().height >= 50).length
-      + ((s.backgroundImage && s.backgroundImage !== 'none') ? 1 : 0);
+      + ((s.backgroundImage && s.backgroundImage !== 'none') ? 1 : 0)
+      + [b, ...b.children].filter(x => ['::before', '::after'].some(ps => /url\(/.test(getComputedStyle(x, ps).backgroundImage || ''))).length;   // fotos puestas con ::before/::after
     let acentos = 0;
     for (const e of b.querySelectorAll('*')) {
       if (!vis(e)) continue; const es = getComputedStyle(e), c1 = rgb(es.backgroundColor), r = e.getBoundingClientRect();
