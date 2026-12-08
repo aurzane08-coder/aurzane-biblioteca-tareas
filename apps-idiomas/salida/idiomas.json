@@ -8,5 +8,80 @@
 "nombre": "Italiano",
 "version": "908919d0aa",
 "cobertura": 1.0
+},
+"de": {
+"nombre": "Deutsch",
+"version": "0ee33cab99",
+"cobertura": 1.0
+},
+"nl": {
+"nombre": "Nederlands",
+"version": "ec7add4238",
+"cobertura": 1.0
+},
+"pl": {
+"nombre": "Polski",
+"version": "945ddd2f8b",
+"cobertura": 0.999
+},
+"ro": {
+"nombre": "Română",
+"version": "e3fffb3918",
+"cobertura": 1.0
+},
+"ca": {
+"nombre": "Català",
+"version": "3d1db6eb94",
+"cobertura": 0.995
+},
+"ru": {
+"nombre": "Русский",
+"version": "8f202ae84e",
+"cobertura": 0.994
+},
+"uk": {
+"nombre": "Українська",
+"version": "7bedd7b8bf",
+"cobertura": 1.0
+},
+"zh": {
+"nombre": "中文 (简体)",
+"version": "c4b548b160",
+"cobertura": 0.998
+},
+"ja": {
+"nombre": "日本語",
+"version": "9de2e3ea2e",
+"cobertura": 1.0
+},
+"ko": {
+"nombre": "한국어",
+"version": "3672031804",
+"cobertura": 0.999
+},
+"hi": {
+"nombre": "हिन्दी",
+"version": "ac3b1dd442",
+"cobertura": 0.998
+},
+"id": {
+"nombre": "Bahasa Indonesia",
+"version": "42d24596d5",
+"cobertura": 1.0
+},
+"tl": {
+"nombre": "Filipino",
+"version": "611d852cc3",
+"cobertura": 0.999
+},
+"sw": {
+"nombre": "Kiswahili",
+"version": "2f52a44dcb",
+"cobertura": 0.999
+},
+"qu": {
+"nombre": "Runasimi",
+"version": "70d1882fbf",
+"cobertura": 0.997
 }
 }
