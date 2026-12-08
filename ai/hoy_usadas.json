@@ -29,7 +29,8 @@
   "fw-e9277c9ea0",
   "fw-31fbc00be1",
   "fw-e10926dbcb",
-  "fw-2007c1826c"
+  "fw-2007c1826c",
+  "cita-a570796d01"
  ],
  "dias": {
   "2026-11-08": {
@@ -894,6 +895,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1241074.mp3",
     "credito": "«Awake», The Dream Pop Project (Jamendo), CC BY"
+   }
+  },
+  "2026-12-08": {
+   "fecha": "2026-12-08",
+   "frase": {
+    "texto": "El verdadero amor es el espiritual, y la única manera de amar es enamorarse de la persona por las prendas del alma.",
+    "autor": "Benito Pérez Galdós",
+    "obra": "Fortunata y Jacinta",
+    "url": "https://aurzane.com/biblioteca/libro/fortunata-y-jacinta.html",
+    "fuente": ""
+   },
+   "curiosidad": {
+    "titulo": "¿El TDAH vulnera ante traumas?",
+    "texto": "Un estudio analiza cómo los adolescentes con TDAH experimentan y responden a situaciones traumáticas y problemas de salud mental. La investigación compara a jóvenes con y sin TDAH para entender mejor sus reacciones específicas frente al trauma, la ansiedad y la depresión. Así, la ciencia busca diferenciar estas respuestas de otros síntomas internos y mejorar la comprensión psicológica.",
+    "fuente": "European journal of psychotraumatology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13463518/"
+   },
+   "ejercicio": {
+    "titulo": "Técnica STOP de mindfulness guiada (1 minuto)",
+    "url": "https://mind.aurzane.com/ejercicios/tecnica-stop/"
+   },
+   "test": {
+    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
+    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1187638.mp3",
+    "credito": "«Come Home», Marc Reeves (Jamendo), CC BY"
    }
   }
  }
