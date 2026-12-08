@@ -3490,5 +3490,17 @@
   "publicados": 347,
   "pruebas_ok": 0,
   "pruebas_total": 0
+ },
+ {
+  "fecha": "2026-12-08T11:05",
+  "estado": "mal",
+  "avisos": 1,
+  "arreglos": 0,
+  "errores_24h": 0,
+  "redes_ok_24h": 35,
+  "cola": 0,
+  "publicados": 347,
+  "pruebas_ok": 0,
+  "pruebas_total": 0
  }
 ]
