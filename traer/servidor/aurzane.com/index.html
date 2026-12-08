@@ -285,6 +285,7 @@
 
 
 
+
 <style>
 /* Portada de aurzane.com · rediseño de noviembre de 2026
    Papel cálido, tinta oscura, oro de la marca y el color de cada mundo. Bodoni Moda para titulares, Instrument Sans para leer.
@@ -519,6 +520,46 @@ details a{color:var(--oro-txt)}
 .p-acc a.p-acc-1:hover{background:#E0D4BC}
 @media (max-width:620px){.p-acc a{flex:1 1 100%;justify-content:center}}
 
+/* ===== Diseño sin secciones planas (08/12/2026, skill diseno-aurzane) ===== */
+/* Calculadoras: cada grupo con su foto y el color de su mundo */
+.h-col{padding:0;overflow:hidden;border-top:4px solid var(--c);background:color-mix(in srgb,var(--c) 6%,var(--sup))}
+.h-foto{position:relative;height:130px;overflow:hidden}
+.h-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.h-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,37,31,0) 20%,rgba(18,37,31,.78) 100%)}
+.h-foto h3{position:absolute;left:22px;bottom:14px;z-index:1;color:#fff;margin:0;font-size:1.3rem}
+.h-col ul{padding:6px 24px 14px}
+.h-col a{text-decoration:none!important}
+.h-col a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:12px;flex:none}
+.h-col a{justify-content:flex-start}
+.h-col a::after{margin-left:auto;border-color:var(--c)}
+.h-col a:hover{color:var(--c)}
+/* Leer: accesos con franja y punto del color de su mundo */
+.l-item{border-left:5px solid var(--c,var(--oro));background:color-mix(in srgb,var(--c,var(--oro)) 7%,var(--sup))}
+.l-item:hover{border-color:var(--c,var(--oro))}
+.l-item b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c,var(--oro));margin-right:10px;vertical-align:2px}
+/* Novedades: banda oscura con foto */
+.p-banda{position:relative;overflow:hidden;background:var(--noche);color:#ECE8DF}
+.p-banda-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.p-banda::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,37,31,.96) 0%,rgba(18,37,31,.82) 60%,rgba(18,37,31,.6) 100%);z-index:0}
+.p-banda .p-in{position:relative;z-index:1}
+.p-banda h2{color:#fff}
+.p-banda .p-cab p{color:#D4D9D7}
+.p-banda .n-lista{gap:12px 18px}
+.p-banda .n-lista li{border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.06)}
+.p-banda .n-lista a{padding:14px 16px;color:#fff}
+.p-banda .n-lista small{color:#C4CAC8}
+.p-banda .n-lista a:hover{background:rgba(255,255,255,.08);border-radius:14px}
+.p-banda .p-enlace{color:#D6CAB2}
+/* Preguntas frecuentes con foto al lado */
+.p-faq{align-items:start}
+.p-faq .p-foto img{width:100%;height:min(520px,100%);max-height:520px;aspect-ratio:auto;object-fit:cover}
+.p-faq details[open]{border-left:4px solid var(--oro);padding-left:14px}
+@media (max-width:820px){.p-faq .p-foto img{aspect-ratio:16/8}}
+/* enlaces de «Ver todo»: flecha y color, sin subrayado (solo al pasar el ratón) */
+.p-enlace{text-decoration:none!important;font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.p-enlace::after{content:"";width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+.p-enlace:hover{text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}
+
 </style>
 </head>
 <body class="portada">
@@ -552,7 +593,7 @@ details a{color:var(--oro-txt)}
   <div class="p-in">
     <h2 id="iT">¿Qué quieres hacer hoy?</h2>
     <ul class="p-int">
-      <li><a href="#tests" style="--c:var(--mind)"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Conocerme mejor</b><small>15 tests validados con el resultado explicado.</small></span></a></li><li><a href="#calma" style="--c:var(--mind)"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Calmarme ahora</b><small>Ejercicios guiados de 1 a 8 minutos.</small></span></a></li><li><a href="#orientacion" style="--c:var(--nexus)"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Decidir qué estudiar</b><small>Test vocacional, universidades y nota de acceso.</small></span></a></li><li><a href="#cursos" style="--c:var(--learn)"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Aprender con un curso</b><small>Cursos gratis, algunos con certificado.</small></span></a></li><li><a href="#herramientas" style="--c:var(--build)"><img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Hacer cuentas</b><small>Calculadoras de salud, dinero y vivienda.</small></span></a></li><li><a href="#leer" style="--c:var(--live)"><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Leer e investigar</b><small>Libros abiertos y artículos científicos.</small></span></a></li>
+      <li><a href="#tests" style="--c:var(--mind)"><img src="https://images.unsplash.com/photo-1581404717261-d2a6e9aa3b8a?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Conocerme mejor</b><small>15 tests validados con el resultado explicado.</small></span></a></li><li><a href="#calma" style="--c:var(--mind)"><img src="https://images.unsplash.com/photo-1557316655-8715fdecd2d1?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Calmarme ahora</b><small>Ejercicios guiados de 1 a 8 minutos.</small></span></a></li><li><a href="#orientacion" style="--c:var(--nexus)"><img src="https://images.unsplash.com/photo-1509029032154-54ba8b3216d4?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Decidir qué estudiar</b><small>Test vocacional, universidades y nota de acceso.</small></span></a></li><li><a href="#cursos" style="--c:var(--learn)"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Aprender con un curso</b><small>Cursos gratis, algunos con certificado.</small></span></a></li><li><a href="#herramientas" style="--c:var(--build)"><img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Hacer cuentas</b><small>Calculadoras de salud, dinero y vivienda.</small></span></a></li><li><a href="#leer" style="--c:var(--live)"><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=560&q=72&auto=format&fit=crop" alt="" loading="lazy" width="560" height="360"><span><b>Leer e investigar</b><small>Libros abiertos y artículos científicos.</small></span></a></li>
     </ul>
   </div>
 </section>
@@ -617,7 +658,7 @@ details a{color:var(--oro-txt)}
 <section class="p-sec" id="herramientas" aria-labelledby="hT">
   <div class="p-in">
     <div class="p-cab"><h2 id="hT">Calculadoras para el día a día</h2><p>Con datos y normas de 2026, calculadas en tu navegador. ¿Tienes una web o un blog? <a href="/insertar/">Insértalas gratis</a>.</p></div>
-    <div class="h-grid"><div class="h-col"><h3>Salud</h3><ul><li><a href="https://live.aurzane.com/calculadora-ovulacion/">Ovulación</a></li><li><a href="https://live.aurzane.com/calculadora-embarazo/">Embarazo</a></li><li><a href="https://live.aurzane.com/calculadora-peso-ideal/">Peso ideal</a></li><li><a href="https://live.aurzane.com/calculadora-imc/">IMC</a></li><li><a href="https://live.aurzane.com/calculadora-calorias/">Calorías</a></li><li><a href="https://live.aurzane.com/calculadora-sueno/">Sueño</a></li><li><a href="https://live.aurzane.com/calculadora-agua/">Agua al día</a></li></ul></div><div class="h-col"><h3>Dinero y vivienda</h3><ul><li><a href="https://build.aurzane.com/calculadora-hipoteca/">Hipoteca</a></li><li><a href="https://build.aurzane.com/calculadora-sueldo-neto/">Sueldo neto</a></li><li><a href="https://build.aurzane.com/calculadora-finiquito/">Finiquito</a></li><li><a href="https://build.aurzane.com/calculadora-ahorro/">Ahorro</a></li><li><a href="https://build.aurzane.com/calculadora-jubilacion/">Jubilación</a></li><li><a href="https://build.aurzane.com/calculadora-rentabilidad-alquiler/">Rentabilidad alquiler</a></li><li><a href="https://build.aurzane.com/calculadora-gastos-compra-vivienda/">Gastos de compra</a></li><li><a href="https://build.aurzane.com/calculadora-interes-compuesto/">Interés compuesto</a></li></ul></div><div class="h-col"><h3>Fechas y números</h3><ul><li><a href="https://live.aurzane.com/calculadora-edad/">Edad exacta</a></li><li><a href="https://live.aurzane.com/calculadora-dias-entre-fechas/">Días entre fechas</a></li><li><a href="https://live.aurzane.com/calculadora-porcentajes/">Porcentajes</a></li></ul></div></div>
+    <div class="h-grid"><div class="h-col" style="--c:var(--live)"><div class="h-foto"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=640&q=72&auto=format&fit=crop" alt="" loading="lazy" width="640" height="300"><h3>Salud</h3></div><ul><li><a href="https://live.aurzane.com/calculadora-ovulacion/">Ovulación</a></li><li><a href="https://live.aurzane.com/calculadora-embarazo/">Embarazo</a></li><li><a href="https://live.aurzane.com/calculadora-peso-ideal/">Peso ideal</a></li><li><a href="https://live.aurzane.com/calculadora-imc/">IMC</a></li><li><a href="https://live.aurzane.com/calculadora-calorias/">Calorías</a></li><li><a href="https://live.aurzane.com/calculadora-sueno/">Sueño</a></li><li><a href="https://live.aurzane.com/calculadora-agua/">Agua al día</a></li></ul></div><div class="h-col" style="--c:var(--build)"><div class="h-foto"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=640&q=72&auto=format&fit=crop" alt="" loading="lazy" width="640" height="300"><h3>Dinero y vivienda</h3></div><ul><li><a href="https://build.aurzane.com/calculadora-hipoteca/">Hipoteca</a></li><li><a href="https://build.aurzane.com/calculadora-sueldo-neto/">Sueldo neto</a></li><li><a href="https://build.aurzane.com/calculadora-finiquito/">Finiquito</a></li><li><a href="https://build.aurzane.com/calculadora-ahorro/">Ahorro</a></li><li><a href="https://build.aurzane.com/calculadora-jubilacion/">Jubilación</a></li><li><a href="https://build.aurzane.com/calculadora-rentabilidad-alquiler/">Rentabilidad alquiler</a></li><li><a href="https://build.aurzane.com/calculadora-gastos-compra-vivienda/">Gastos de compra</a></li><li><a href="https://build.aurzane.com/calculadora-interes-compuesto/">Interés compuesto</a></li></ul></div><div class="h-col" style="--c:var(--nexus)"><div class="h-foto"><img src="https://images.unsplash.com/photo-1612367980327-7454a7276aa7?w=640&q=72&auto=format&fit=crop" alt="" loading="lazy" width="640" height="300"><h3>Fechas y números</h3></div><ul><li><a href="https://live.aurzane.com/calculadora-edad/">Edad exacta</a></li><li><a href="https://live.aurzane.com/calculadora-dias-entre-fechas/">Días entre fechas</a></li><li><a href="https://live.aurzane.com/calculadora-porcentajes/">Porcentajes</a></li></ul></div></div>
   </div>
 </section>
 
@@ -641,16 +682,17 @@ details a{color:var(--oro-txt)}
         <div class="l-cats" id="bhCats"></div>
       </div>
       <div class="l-otros">
-        <a class="l-item" href="/research.html"><b>Research Hub</b><span id="rhTxt">Busca en las 5 bibliotecas del ecosistema a la vez: 25.000 artículos de acceso abierto, de Europe PMC, OpenAlex y PubMed.</span></a>
-        <a class="l-item" href="/articulos/"><b>Artículos</b><span>Guías breves escritas a partir de estudios citados, sin resúmenes inventados.</span></a>
-        <a class="l-item" href="/libros/"><b>Libros recomendados</b><span>Los títulos de psicología que más se leen ahora, con su resumen.</span></a>
-        <a class="l-item" href="/frases/"><b>Frases para pensar</b><span>Citas de autores clásicos, una nueva cada día.</span></a>
+        <a class="l-item" style="--c:var(--nexus)" href="/research.html"><b>Research Hub</b><span id="rhTxt">Busca en las 5 bibliotecas del ecosistema a la vez: 25.000 artículos de acceso abierto, de Europe PMC, OpenAlex y PubMed.</span></a>
+        <a class="l-item" style="--c:var(--mind)" href="/articulos/"><b>Artículos</b><span>Guías breves escritas a partir de estudios citados, sin resúmenes inventados.</span></a>
+        <a class="l-item" style="--c:var(--learn)" href="/libros/"><b>Libros recomendados</b><span>Los títulos de psicología que más se leen ahora, con su resumen.</span></a>
+        <a class="l-item" style="--c:var(--build)" href="/frases/"><b>Frases para pensar</b><span>Citas de autores clásicos, una nueva cada día.</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="p-sec p-suave" id="novedades" aria-labelledby="nT">
+<section class="p-sec p-banda" id="novedades" aria-labelledby="nT">
+  <img class="p-banda-foto" src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1800&q=72&auto=format&fit=crop" alt="" loading="lazy" width="1800" height="900">
   <div class="p-in">
     <div class="p-cab"><h2 id="nT">Lo último en AURZANE</h2><p>Artículos, tests y herramientas nuevos, según se publican.</p></div>
     <ol class="n-lista" id="nLista"><li><a href="/novedades/">Ver todas las novedades</a></li></ol>
@@ -674,10 +716,13 @@ details a{color:var(--oro-txt)}
 </section>
 
 <section class="p-sec p-suave" id="preguntas" aria-labelledby="qT">
-  <div class="p-in p-estrecho">
+  <div class="p-in p-dos p-faq">
+    <div class="p-foto"><img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=1000&q=72&auto=format&fit=crop" alt="Una carretera que se pierde hacia las montañas" loading="lazy" width="1000" height="1300"></div>
+    <div>
     <h2 id="qT">Preguntas frecuentes</h2>
     <details><summary>¿Qué es AURZANE?</summary><p>Un ecosistema de cinco mundos (MIND, NEXUS, LIVE, LEARN y BUILD) más la orientación vocacional OVP, construido sobre ciencia aplicada. Puedes entrar solo por lo que te interese.</p></details><details><summary>¿Los tests sustituyen a un diagnóstico?</summary><p>No. Son cuestionarios validados y orientativos: te ayudan a ponerle nombre a lo que sientes y a decidir si te conviene consultar con un profesional.</p></details><details><summary>¿Tengo que registrarme?</summary><p>Para los tests, ejercicios, calculadoras y la biblioteca, no. La cuenta AURZANE ID solo hace falta para guardar tu progreso en los cursos y para la evaluación vocacional completa.</p></details><details><summary>¿Cómo accedo a la evaluación vocacional (OVP)?</summary><p>Desde ovp.aurzane.com creas tu cuenta y haces las seis pruebas (CHASIDE, Holland, AF5, hábitos de estudio, APT-A y APT-B). El informe integrador aparece en tu portal al terminar y puedes descargarlo en PDF. Por lanzamiento es gratis.</p></details><details><summary>¿Quién está detrás?</summary><p>Un psicólogo clínico titulado prepara y revisa los tests y los cursos. Cada contenido cita sus fuentes y se corrige si alguien encuentra un error. Más detalles en <a href="/sobre-aurzane.html">Sobre AURZANE</a>.</p></details><details><summary>¿Qué pasa con mis datos?</summary><p>Los tests se calculan en tu navegador y no se guardan si no inicias sesión. Todo lo demás está explicado en la <a href="/privacidad.html">política de privacidad</a>.</p></details>
     <p class="p-nota">¿No está tu pregunta? <a href="/contacto.html">Escríbenos</a>.</p>
+    </div>
   </div>
 </section>
 
