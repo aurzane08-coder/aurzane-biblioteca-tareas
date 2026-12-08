@@ -7,7 +7,7 @@ Uso:
 
 Opciones:
   --salida DIR        carpeta del informe (por defecto revision-diseno)
-  --temas claro,oscuro   --anchos 1280,390
+  --temas claro,oscuro   --anchos 1280,820,390
   --espejo DIR        sirve https://*.aurzane.com/... desde la copia local del servidor (traer/servidor): sirve en el sandbox,
                       que no llega a aurzane.com. Las fotos externas se sustituyen por una imagen neutra (solo para la prueba).
   --todo-espejo       revisa TODAS las páginas .html de la copia del servidor (toda la web)
@@ -55,12 +55,12 @@ JS_REND = r"""async () => {
   return r;
 }"""
 GRAVEDAD = {
-    'bloqueante': ['errores_js', 'rotas', 'relleno', 'anclasRotas', 'desborde'],
+    'bloqueante': ['vistaFalsa', 'errores_js', 'rotas', 'relleno', 'anclasRotas', 'desborde'],
     'importante': ['planas', 'contraste', 'repetidas', 'subrayados', 'vacios', 'enlacesMuertos', 'rayas'],
     'mejora': ['mayusculas', 'pequenos', 'inputsPeq', 'sinAlt', 'fuentes', 'lentitud'],
 }
 NOMBRES = {
-    'errores_js': 'Errores de JavaScript', 'rotas': 'Imágenes rotas', 'relleno': 'Textos de relleno o datos sin pintar',
+    'vistaFalsa': 'La página no llegó a mostrarse', 'errores_js': 'Errores de JavaScript', 'rotas': 'Imágenes rotas', 'relleno': 'Textos de relleno o datos sin pintar',
     'anclasRotas': 'Enlaces a secciones que no existen', 'desborde': 'Desborde horizontal', 'planas': 'Secciones planas (sin foto ni color)',
     'contraste': 'Contraste insuficiente', 'repetidas': 'Imágenes repetidas en la página', 'subrayados': 'Subrayados fuera de sitio',
     'vacios': 'Botones o enlaces sin texto', 'enlacesMuertos': 'Enlaces que no llevan a ningún sitio', 'rayas': 'Rayas largas (—)',
@@ -163,6 +163,10 @@ async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('
     try: rend = await pg.evaluate(JS_REND)
     except Exception: rend = {}
     d['rendimiento'] = rend
+    # La vista revisada no es la página que se quería (redirección al inicio de sesión, «Cargando…» eterno): la revisión no vale
+    txt = (await pg.evaluate("document.body ? document.body.innerText.slice(0, 600) : ''")) or ''
+    if 'mi-aurzane' in pg.url or re.search(r'Redirigiendo|Te llevamos a iniciar sesión|^\s*Cargando…\s*$', txt):
+        d['vistaFalsa'] = [{'texto': 'la página no llegó a mostrarse (redirección o carga sin terminar): revisa la URL de prueba o los datos', 'url': pg.url}]
     avisos = []
     if rend:
         if rend.get('cls', 0) > 0.1: avisos.append({'texto': f'la página salta al cargar (CLS {rend["cls"]}; bueno: menos de 0,1)'})
@@ -242,7 +246,7 @@ def informes(res, carpeta):
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('urls', nargs='*'); ap.add_argument('--salida', default='revision-diseno'); ap.add_argument('--lista', default='')
-    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,390'); ap.add_argument('--espejo', default=''); ap.add_argument('--todo-espejo', action='store_true'); ap.add_argument('--muestra', type=int, default=0)
+    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,820,390'); ap.add_argument('--espejo', default=''); ap.add_argument('--todo-espejo', action='store_true'); ap.add_argument('--muestra', type=int, default=0)
     ap.add_argument('--antes', default=''); ap.add_argument('--vistas', default=''); ap.add_argument('--rutas', default=''); ap.add_argument('--esperar', type=int, default=2500)
     args = ap.parse_args()
     urls = list(args.urls)

@@ -45,7 +45,7 @@ Inspirado en las revisiones de diseño de equipos como Stripe, Airbnb o Linear y
 0. **Preparar.** Qué páginas toca el cambio y cuáles comparten estilos con ellas (un CSS común afecta a toda la web). Lista de vistas internas (pestañas del portal, paneles).
 1. **Mapa de la página.** Lanzar el revisor (sección 3) y leer el mapa: cada sección de arriba abajo con su veredicto (con foto, con color, con acentos o **plana**). Abrir la captura de **cada** sección y de **cada** pantalla, de la primera a la última.
 2. **Interacción.** Probar cada botón, enlace, filtro, desplegable y formulario (Playwright con datos de prueba, o en Chrome sin guardar nada real): que lleve a su sitio al momento, que tenga foco visible, que los formularios avisen de todos los errores a la vez.
-3. **Responsive.** 1280 y 390 px como mínimo (y 768 si hay rejillas): sin desborde horizontal, botones de 40 px, letra de campos ≥ 16 px en móvil, menús que se pliegan.
+3. **Responsive.** 1280, 820 y 390 px siempre: entre 400 y 900 px muchas páginas cambian de menú (la barra lateral pasa a barra de pestañas arriba) y ahí salen errores que no se ven ni en ordenador ni en móvil: sin desborde horizontal, botones de 40 px, letra de campos ≥ 16 px en móvil, menús que se pliegan.
 4. **Pulido visual AURZANE.** Las reglas de la sección 1: secciones no planas, colores por categoría, fotos sin repetir, letra, subrayados, mayúsculas, contraste en claro y oscuro.
 5. **Accesibilidad.** Contraste 4,5:1 (3:1 en texto grande y componentes), textos alternativos, botones con texto o etiqueta, orden de tabulación lógico, Escape cierra menús, botones de verdad y no divs.
 6. **Robustez.** Estados vacíos, cargando y error (con «Reintentar»), textos muy largos, listas largas, sin conexión. Nada que gire para siempre.
@@ -63,7 +63,7 @@ Inspirado en las revisiones de diseño de equipos como Stripe, Airbnb o Linear y
 
 ```bash
 # Una o varias páginas, en los dos temas y dos anchos
-python3 scripts/revisar_diseno.py URL [URL...] --salida revision --temas claro,oscuro --anchos 1280,390
+python3 scripts/revisar_diseno.py URL [URL...] --salida revision --temas claro,oscuro --anchos 1280,820,390
 
 # Desde el sandbox (no llega a aurzane.com): servir la copia del servidor que trae cada día traer.yml
 python3 scripts/revisar_diseno.py https://aurzane.com/index.html --espejo /ruta/aurzane-biblioteca-tareas/traer/servidor
@@ -85,12 +85,16 @@ Con `--espejo` las fotos externas se cambian por una imagen neutra de prueba: si
 Cada semana, el workflow `revision-diseno.yml` del repositorio pasa el revisor por toda la web (copia del servidor) y deja el informe como artefacto y el resumen en `diseno/revision/resumen.md`. Antes de trabajar en una página, mira ese resumen: si la página tiene avisos, se arreglan también.
 
 ## 4. Probar con cuentas reales
+**La vista tiene que ser la de verdad.** Una página privada sin sesión redirige al inicio de sesión, y revisar eso no vale (el revisor lo marca como bloqueante «La página no llegó a mostrarse»). Las páginas privadas se revisan con `--rutas` (sesión de prueba) o en el navegador donde Adrian tiene la cuenta abierta. En copias locales sin `aurzane-ds.js` hay que poner el tema claro a mano antes de mirar contrastes.
+
+**Con la cuenta real abierta**: ejecutar `analisis.js` en esa pestaña, al ancho que tenga y en cada apartado del menú, porque es lo que él ve.
+
 
 Las cuentas las abre Adrian: nunca se escriben contraseñas ni se crean cuentas. Si hace falta una sesión (panel del colegio, portal del estudiante), se le pide que entre él en el navegador que se va a usar. Lo que se cree para probar (una tarea, una publicación) lleva «Prueba» en el título, se dice en el informe y se retira al terminar; nada se borra.
 
 ## 5. Antes de entregar
 
-1. Revisor sin bloqueantes ni importantes (y los avisos de rendimiento de las páginas tocadas, resueltos) en las páginas tocadas, en claro y oscuro, 1280 y 390.
+1. Revisor sin bloqueantes ni importantes (y los avisos de rendimiento de las páginas tocadas, resueltos) en las páginas tocadas, en claro y oscuro, 1280, 820 y 390.
 2. Todas las capturas de sección y de pantalla miradas, de arriba abajo.
 3. Botones probados.
 4. Comprobación en la web real con el tema claro y las fotos de verdad.

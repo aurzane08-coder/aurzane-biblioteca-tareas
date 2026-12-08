@@ -111,7 +111,8 @@
       out.vacios.push({el: sel(el), y: yDe(el)});
     if (el.tagName === 'A') {
       const h = (el.getAttribute('href') || '').trim();
-      if (h.startsWith('#') && h.length > 1 && !/[=\/!?]/.test(h) && !ids.has(decodeURIComponent(h.slice(1))))   // #v=todo o #/ruta son rutas internas, no anclas out.anclasRotas.push({el: sel(el), href: h, texto: txt.slice(0, 40), y: yDe(el)});
+      if (h.startsWith('#') && h.length > 1 && !/[=\/!?]/.test(h) && !ids.has(decodeURIComponent(h.slice(1))))   // #v=todo o #/ruta son rutas internas, no anclas
+        out.anclasRotas.push({el: sel(el), href: h, texto: txt.slice(0, 40), y: yDe(el)});
       if ((h === '' || h === '#' || /^javascript:/i.test(h)) && !el.onclick && !el.getAttribute('role') && !el.dataset.acc)
         out.enlacesMuertos.push({el: sel(el), texto: txt.slice(0, 40), href: h || '(vacío)', y: yDe(el)});
     }

@@ -51,7 +51,7 @@ jobs:
           if [ -n "${{ github.event.inputs.paginas }}" ]; then
             python3 $S ${{ github.event.inputs.paginas }} --espejo espejo --salida revision --esperar 1500
           else
-            python3 $S --todo-espejo --muestra 260 --espejo espejo --temas claro,oscuro --anchos 1280,390 --salida revision --esperar 1500
+            python3 $S --todo-espejo --muestra 260 --espejo espejo --temas claro,oscuro --anchos 1280,820,390 --salida revision --esperar 1500
           fi
           python3 diseno/resumen_revision.py revision/informe.json > resumen.md
       - uses: actions/upload-artifact@v4

@@ -42,6 +42,12 @@ for i, (c2, c1) in enumerate(COLS):
     n = f'{len(COLS)}n+{i + 1}'
     css.append(f".test-card:nth-child({n}),.sel-test:nth-child({n}),.ov-tile:nth-child({n}),.ov-herr>*:nth-child({n}),.panel:nth-of-type({n}),"
                f".ov-area:nth-of-type({n}),.ov-area-mini:nth-of-type({n}){{--c1:{c1};--c2:{c2}}}")
+css.append('html.az-claro:not([data-tema="oscuro"]){--ok:#2F6B22}')   # «Completada» legible en claro
+# Barra de pestañas en tablet y móvil (≤ 900 px): el fondo es verde oscuro fijo en los dos temas, así que el texto va claro
+css.append("@media(max-width:900px){.sidebar .nav-item:not(.active){color:rgba(242,239,230,.88)}.sidebar .nav-item:not(.active) svg{opacity:1}"
+           ".sidebar .nav-item:not(.active):hover{background:rgba(255,255,255,.1);color:#fff}"
+           ".sidebar .nav-item .nav-badge{background:#F2C14E;color:#14251F;border-color:transparent}"
+           ".sidebar .nav-item.active{background:#F7F4EC;color:#14251F}}")
 CSS = '\n'.join(css)
 JS = ''
 INI, FIN = '<!-- portal-diseno:inicio -->', '<!-- portal-diseno:fin -->'

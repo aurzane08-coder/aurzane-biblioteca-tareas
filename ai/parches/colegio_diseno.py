@@ -80,6 +80,10 @@ html:not(.az-claro) .aviso-priv::before,html[data-tema="oscuro"] .aviso-priv::be
 #cajaEsc>*{grid-column:2;margin-left:26px!important;margin-right:26px!important}
 #cajaEsc>h2{margin-top:24px}
 #cajaEsc>form{margin-bottom:24px}
+html.az-claro:not([data-tema="oscuro"]){--ok:#2F6B22}
+.per-drop{background:color-mix(in srgb,#A9C6F5 14%,var(--navy-2))!important;border:2px dashed color-mix(in srgb,#2457B0 45%,transparent)!important;color:var(--ink)!important}
+.per-drop span{color:var(--ink-2,var(--ink))!important}
+.per-drop u{text-decoration:none;font-weight:700;color:var(--gold)}
 .cd-ses{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:6px 6px 6px 12px;backdrop-filter:blur(6px)}
 .cd-ses .cd-mail{font-size:.8rem;color:#E7E4DC;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cd-ses button{background:#F7F4EC;color:#0E1513;border:0;border-radius:9px;padding:8px 14px;font:700 .82rem 'Instrument Sans',sans-serif;cursor:pointer;min-height:36px}
@@ -152,7 +156,7 @@ JS = """
   }, 20e3);
   /* Si la cuenta no tiene acceso al panel (#estado visible), también puede cerrar sesión desde ahí */
   function sesionEstado() {
-    var e = d.getElementById('estado'); if (!e || e.querySelector('.cd-salir')) return;
+    var e = d.getElementById('estado'); if (!e || e.hidden || e.querySelector('.cd-salir')) return;
     var c = cliente(); if (!c) return;
     c.auth.getSession().then(function (r) {
       if (!(r && r.data && r.data.session)) return;
