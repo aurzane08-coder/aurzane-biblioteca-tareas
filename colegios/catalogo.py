@@ -185,15 +185,23 @@ def main(salida):
                 try: anotar(pais, leer(f"{base}/api/views/{r['id']}/rows.csv?accessType=DOWNLOAD", 'x.csv', pais, r.get('name') or ''), r.get('name') or '')
                 except Exception as e: print('  sin leer', r.get('name'), str(e)[:120], flush=True)
 
+    OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
+                'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
     for pais in OSM_PAISES:
         q = (f'[out:json][timeout:300];area["ISO3166-1"="{pais.upper()}"][admin_level=2]->.a;'
              'nwr(area.a)["amenity"="school"][~"^(contact:)?email$"~"@"];out tags;')
-        try:   # Overpass pide un agente que diga quién consulta (con el de navegador responde 406) y la consulta por POST
-            req = urllib.request.Request('https://overpass-api.de/api/interpreter', data=urllib.parse.urlencode({'data': q}).encode(),
-                                         headers={'User-Agent': 'AURZANE-colegios/1.0 (hola@aurzane.com)', 'Accept': '*/*'})
-            d = json.loads(urllib.request.urlopen(req, timeout=330).read())
-        except Exception as e:
-            print(f'  {pais} OpenStreetMap: {str(e)[:120]}', flush=True); continue
+        # Overpass pide un agente que diga quién consulta (con el de navegador responde 406) y la consulta por POST.
+        # El servidor principal se satura (502/504): se prueba con espejos públicos y se reintenta con espera.
+        d, fallos = None, []
+        for intento, srv in enumerate(OVERPASS * 2):
+            try:
+                req = urllib.request.Request(srv, data=urllib.parse.urlencode({'data': q}).encode(),
+                                             headers={'User-Agent': 'AURZANE-colegios/1.0 (hola@aurzane.com)', 'Accept': '*/*'})
+                d = json.loads(urllib.request.urlopen(req, timeout=330).read()); break
+            except Exception as e:
+                fallos.append(f'{srv.split("/")[2]}: {str(e)[:60]}'); time.sleep(20 if intento < len(OVERPASS) else 60)
+        if d is None:
+            print(f'  {pais} OpenStreetMap: sin respuesta ({" | ".join(fallos)[:300]})', flush=True); continue
         lista = []
         for el in d.get('elements', []):
             tg = el.get('tags', {}); nom = tg.get('name') or tg.get('official_name') or ''
