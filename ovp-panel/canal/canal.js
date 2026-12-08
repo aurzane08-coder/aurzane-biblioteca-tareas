@@ -391,6 +391,18 @@
       D = r.data; PQ = (q && q.data) || [];
       pintar();
     }
+    /* Una fila por tarea y estudiante: «Hecha» (con la fecha) o «Le falta». Para llevarlo a Excel o al registro del DECE. */
+    function csvTareas() {
+      var f = function (d) { if (!d) return ''; var x = new Date(d), z = function (n) { return ('0' + n).slice(-2); }; return z(x.getDate()) + '/' + z(x.getMonth() + 1) + '/' + x.getFullYear(); }, filas = [['Tarea', 'Entrega', 'Curso de la tarea', 'Estudiante', 'Curso', 'Estado', 'Hecha el']];
+      (D.publicaciones || []).filter(function (p) { return p.tipo === 'tarea' && !p.retirado; }).forEach(function (p) {
+        (p.hicieron || []).forEach(function (x) { filas.push([p.titulo, f(p.fecha), p.curso || 'Todo el colegio', x.nombre || '', x.curso || '', 'Hecha', f(x.cuando)]); });
+        (p.faltan || []).forEach(function (x) { filas.push([p.titulo, f(p.fecha), p.curso || 'Todo el colegio', x.nombre || '', x.curso || '', vencido(p) ? 'Vencida sin hacer' : 'Le falta', '']); });
+      });
+      var csv = '\ufeff' + filas.map(function (r) { return r.map(function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; }).join(';'); }).join('\n');
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+      a.download = 'tareas-' + (col.codigo || 'colegio') + '.csv'; a.click();
+      toast(filas.length > 1 ? 'Descargado: ' + (filas.length - 1) + ' filas.' : 'Aún no hay estudiantes en las tareas.');
+    }
     function pendientes() { return PQ.filter(function (x) { return !x.respuesta && !x.oculta; }).length; }
 
     function pintar() {
@@ -414,6 +426,7 @@
       if (!act.length && !edit && P.length) h += '<div class="cn-vacio"><h3>Nada próximo publicado</h3><p>Lo anterior está abajo, en «Ya pasaron» o «Retiradas».</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button></div>';
       else if (!act.length && !edit) h += '<div class="cn-vacio"><h3>Tu canal está vacío</h3><p>Elige arriba qué quieres anunciar: la próxima charla, una feria o un plazo de inscripción. En un minuto lo verán todos tus estudiantes.</p></div>';
       else if (act.length) h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div>';
+      if (!edit && P.some(function (p) { return p.tipo === 'tarea' && !p.retirado; })) h += '<div class="cn-descargas"><button type="button" class="cn-b s" data-acc="csvTareas">' + I.ir + 'Descargar tareas (CSV): quién la hizo y a quién le falta</button></div>';
       if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0">' + pas.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
       if (ret.length) h += '<details class="cn-sec"><summary>Retiradas (' + ret.length + '): no las ven tus estudiantes</summary><div class="cn-grid" style="padding:8px 0">' + ret.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
       h += '</div><div id="cnPanPreg" role="tabpanel" aria-labelledby="cnTabPreg"' + (tab === 'preg' ? '' : ' hidden') + '>' + preguntasHtml() + '</div></div>';
@@ -561,6 +574,7 @@
         toast(a === 'ocultar' ? 'Pregunta oculta. La encuentras en «Ocultas».' : 'Pregunta visible de nuevo.'); await cargar(); return;
       }
       var b = ev.target.closest('[data-acc]'); if (!b || !el.contains(b)) return;
+      if (b.dataset.acc === 'csvTareas') { csvTareas(); return; }
       var acc = b.dataset.acc, card = b.closest('.cn-card'), pid = card && card.dataset.id, p = pid && D ? D.publicaciones.filter(function (x) { return x.id === pid; })[0] : null;
       if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
       if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
