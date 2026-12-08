@@ -1,69 +1,92 @@
 ---
 name: diseno-aurzane
-description: Reglas de diseño de AURZANE y revisión visual de arriba abajo. Úsala siempre antes de dar por terminada cualquier página, sección, panel, correo o pantalla de app de AURZANE (web, OVP, colegios, apps), y cuando Adrian pida revisar o mejorar el diseño.
+description: Reglas de diseño de AURZANE y revisión visual de cada página entera, de arriba abajo y sección por sección. Úsala antes de dar por terminada cualquier página, sección, panel, correo o pantalla de app de AURZANE (web, OVP, colegios, apps), y siempre que Adrian pida revisar, mejorar o rediseñar algo.
 ---
 
-# Diseño AURZANE: reglas y revisión de arriba abajo
+# Diseño AURZANE: reglas y revisión de la página entera
 
-Adrian no quiere páginas blancas, planas ni monótonas. Cada cosa nueva tiene que verse cuidada en toda su altura, en modo claro y en modo oscuro, en móvil y en ordenador, y todos los botones tienen que llevar a su sitio al momento. Esta skill dice cómo diseñar y cómo comprobarlo antes de entregar.
+Adrian no quiere páginas blancas, planas ni monótonas, ni enlaces subrayados en listas, ni fotos repetidas. El error que más se repite es **revisar solo la parte nueva o solo la de arriba**. Por eso la regla principal es:
 
-## 1. Antes de diseñar
+> **Se revisa y se arregla la página ENTERA, de la primera sección a la última, también lo que no se ha tocado.** Si se toca una sección del panel del colegio, se revisa todo el panel; si se toca un estilo común, se revisa toda la web.
 
-- **El modo claro es el que ve casi todo el mundo** (la web arranca en claro). Diseña pensando primero en claro y comprueba después el oscuro.
-- Usa las variables de la página (`--navy`, `--navy-2…4`, `--ink…`, `--gold`, `--gold-light`), nunca colores de texto fijos sobre fondos que cambian con el tema. En claro, `--gold` es verde oscuro y `--navy` es casi blanco: un texto oscuro fijo sobre `--gold` queda «verde sobre verde».
-- Un botón con fondo de acento lleva el texto en `var(--navy)`; con fondo fijo claro (#F7F4EC), texto #0E1513.
+## 1. Reglas de diseño
 
-## 2. Que no quede blanco ni monótono
+**Tema.** El modo claro es el que ve casi todo el mundo (la web arranca en claro): se diseña primero en claro y se comprueba después el oscuro. Se usan las variables de la página (`--navy`, `--navy-2…4`, `--ink…`, `--gold`, `--gold-light`), nunca colores de texto fijos sobre fondos que cambian con el tema: en claro, `--gold` es verde oscuro y `--navy` casi blanco, así que un texto oscuro fijo sobre `--gold` queda «verde sobre verde». Botón con fondo de acento: texto `var(--navy)`; botón crema fijo (#F7F4EC): texto #0E1513.
 
-Cada sección nueva lleva al menos dos de estos recursos:
-- **Portada con foto real** a lo ancho, con capa oscura en degradado (verde AURZANE `rgba(15,36,29,.95 → .45)`) y el texto en blanco o crema encima.
-- **Datos en la portada** (cifras reales, en cajas translúcidas).
-- **Bloques teñidos por categoría**: cada tipo tiene dos tonos, uno suave para fondos o chips (`--t`) y uno intenso para texto e iconos en claro (`--t2`). Fondo de tarjeta con `color-mix(in srgb, color 9–16 %, fondo)`, franja de 4–5 px del color, iconos del color.
-- **Tarjeta destacada** («Lo próximo», «Recomendado») más grande y con más color que el resto.
-- **Bandas con foto** para las llamadas a la acción (preguntar, inscribirse).
-- **Avatares o iconos de color** en listas de personas o mensajes.
-- **Estados vacíos con imagen o color**, nunca un texto gris solo.
+**Ninguna sección plana.** Cada sección lleva al menos uno de estos recursos, y la página entera alterna varios:
+- portada con foto real a lo ancho, capa en degradado verde AURZANE (`rgba(15,36,29,.95 → .45)`) y texto blanco o crema;
+- cifras reales en cajas de color o translúcidas sobre la foto;
+- bloques teñidos por categoría: tono suave `--t` (fondos, chips) e intenso `--t2` (texto e iconos en claro); tarjeta con `color-mix(in srgb, color 9–16 %, fondo)`, franja de 4–5 px e iconos del color;
+- tarjeta destacada («Lo próximo», «Recomendado») más grande y con más color;
+- bandas con foto para las llamadas a la acción;
+- avatares o iconos de color en listas de personas, mensajes o enlaces;
+- estados vacíos con foto o color, nunca un texto gris solo.
 
-Colores de categoría ya probados (suave / intenso): azul #A9C6F5 / #2457B0, ámbar #F2D06B / #7A5B00, violeta #C9B2F7 / #6A41C4, naranja #F5A05A / #A84B0C, arena #E8DFC9 / #6B5E40. **Nunca rosa.** Estrellas y notas: dorado #C98A0B (claro) / #F2C14E (oscuro).
+Colores de categoría (suave / intenso): azul #A9C6F5 / #2457B0, ámbar #F2D06B / #7A5B00, violeta #C9B2F7 / #6A41C4, naranja #F5A05A / #A84B0C, arena #E8DFC9 / #6B5E40. **Nunca rosa.** Estrellas y notas en dorado #C98A0B (claro) / #F2C14E (oscuro). Nada de verde sobre verde.
 
-Menos ruido: lo secundario o largo va en desplegables (`details`), y lo que ya pasó, lo retirado o lo antiguo, en un desplegable al final.
+**Menos ruido.** Lo secundario o largo va en desplegables; lo pasado, retirado o antiguo, en un desplegable al final.
 
-## 3. Imágenes
+**Imágenes.** Solo fotos reales de la web (banco `aurzane-biblioteca-tareas/banco/banco.json`, Unsplash, Pexels) con crédito «Foto: Autor / Unsplash»; nunca IA ni dibujos propios. **Ninguna foto se repite en la misma página**: portadas, accesos y tarjetas usan listas distintas, y si el usuario no elige foto se pone la menos usada. Portadas de guías: sin retratos ni rosa, color que contraste con la foto. Temas sensibles: paisajes, manos u objetos.
 
-- Solo fotos reales de la web (banco de AURZANE: `aurzane-biblioteca-tareas/banco/banco.json`, Unsplash o Pexels), con el crédito «Foto: Autor / Unsplash». Nunca imágenes hechas por IA ni dibujos propios.
-- **Ninguna foto se repite en la misma página.** Portadas, accesos rápidos y tarjetas usan listas distintas; cuando el usuario no elige foto, se toma la menos usada de su tipo.
-- En portadas de guías y libros: sin retratos, sin rosa, color de portada que contraste con la foto.
-- Temas sensibles: paisajes, manos u objetos; nunca una persona presentada como enferma.
+**Letra.** La pareja de toda la web: Instrument Serif (en CSS «Bodoni Moda») para títulos y cifras, Manrope (en CSS «Instrument Sans») para texto. No se añaden fuentes. Títulos 1,2–2,5 rem; texto 0,88–0,95 rem, interlineado 1,5–1,6, líneas de menos de 70 caracteres. Sin mayúsculas sostenidas en etiquetas («NOMBRE», «EDAD»): sentence case. En móvil, campos de formulario con letra de 16 px o más.
 
-## 4. Letra
+**Subrayados.** Solo se subraya un enlace dentro de un párrafo de texto corrido, con línea fina (1 px, separada 3 px, color atenuado). Nunca en listas de enlaces, tarjetas, tablas, menús, botones ni títulos: ahí el enlace se distingue por el peso, una flecha o un icono, y se subraya solo al pasar el ratón. El arreglo común está en `ai/parches/subrayados.py`.
 
-Se mantiene la pareja de toda la web, que ya funciona bien y da unidad: **Instrument Serif** (en CSS se llama «Bodoni Moda») para títulos y cifras grandes, y **Manrope** (en CSS «Instrument Sans») para el texto. No añadir otras fuentes. Títulos de sección 1,2–2,5 rem; texto 0,88–0,95 rem con interlineado 1,5–1,6; líneas de menos de 70 caracteres. Sin mayúsculas sostenidas en etiquetas.
+**Texto.** Sin rayas largas (—). Cifras reales redondeadas a la baja («1000+») y entendibles. Otros idiomas con traducción automática, sin archivos duplicados.
 
-## 5. Subrayados y texto
+**Botones.** Cada botón hace lo que dice y lleva a su sitio al momento. Alto de 40 px en botones (24 px es el mínimo absoluto de accesibilidad, el que vigila el revisor), texto con verbo («Publicar»), sin `alert()` ni `confirm()`: confirmaciones en la página. Errores juntos y junto al botón que los provoca. Estados: normal, encima, pulsado, foco visible y desactivado.
 
-- Solo se subrayan los enlaces dentro de un párrafo. Nada de subrayado en títulos, botones, tarjetas, menús ni texto que no es enlace.
-- Sin rayas largas (—): comas, puntos o palabras de unión.
-- Cifras reales y redondeadas hacia abajo («1000+»), dichas de forma que se entiendan.
-- Traducción automática para otros idiomas; nunca archivos duplicados por idioma.
+## 2. Método de revisión (fases)
 
-## 6. Botones y funcionamiento
+Inspirado en las revisiones de diseño de equipos como Stripe, Airbnb o Linear y en las guías de interfaz de Vercel, adaptado a AURZANE.
 
-- Cada botón hace lo que dice y lleva a su sitio al momento (sin pasos intermedios ni pantallas que cargan para siempre).
-- Mínimo 40 px de alto para tocar con el dedo; texto del botón con verbo («Publicar», «Hacer una pregunta»).
-- Nada de `alert()` ni `confirm()`: confirmaciones dentro de la página.
-- Errores juntos y claros, junto al botón que los provoca.
+0. **Preparar.** Qué páginas toca el cambio y cuáles comparten estilos con ellas (un CSS común afecta a toda la web). Lista de vistas internas (pestañas del portal, paneles).
+1. **Mapa de la página.** Lanzar el revisor (sección 3) y leer el mapa: cada sección de arriba abajo con su veredicto (con foto, con color, con acentos o **plana**). Abrir la captura de **cada** sección y de **cada** pantalla, de la primera a la última.
+2. **Interacción.** Probar cada botón, enlace, filtro, desplegable y formulario (Playwright con datos de prueba, o en Chrome sin guardar nada real): que lleve a su sitio al momento, que tenga foco visible, que los formularios avisen de todos los errores a la vez.
+3. **Responsive.** 1280 y 390 px como mínimo (y 768 si hay rejillas): sin desborde horizontal, botones de 40 px, letra de campos ≥ 16 px en móvil, menús que se pliegan.
+4. **Pulido visual AURZANE.** Las reglas de la sección 1: secciones no planas, colores por categoría, fotos sin repetir, letra, subrayados, mayúsculas, contraste en claro y oscuro.
+5. **Accesibilidad.** Contraste 4,5:1 (3:1 en texto grande y componentes), textos alternativos, botones con texto o etiqueta, orden de tabulación lógico, Escape cierra menús, botones de verdad y no divs.
+6. **Robustez.** Estados vacíos, cargando y error (con «Reintentar»), textos muy largos, listas largas, sin conexión. Nada que gire para siempre.
+7. **Contenido y consola.** Ortografía, sin textos de relleno ni «undefined», sin rayas largas, cifras reales; consola sin errores de JavaScript ni peticiones fallidas.
 
-## 7. Revisión obligatoria antes de entregar (de arriba abajo)
+**Gravedad** (la misma que usa el revisor):
+- **Bloqueante**: errores de JavaScript, imágenes rotas, textos de relleno, anclas rotas, desborde horizontal, funciones principales que no van. No se entrega con uno solo.
+- **Importante**: secciones planas, contraste, fotos repetidas, subrayados, rayas largas, botones vacíos o sin destino. Se corrigen antes de entregar.
+- **Mejora**: mayúsculas en etiquetas, botones pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca. Se corrigen si son de la página tocada; si no, se listan.
 
-1. **Script** `scripts/revisar_diseno.py` sobre cada página tocada, en los dos temas y dos anchos:
-   ```bash
-   python3 scripts/revisar_diseno.py URL [URL...] --salida revision --temas claro,oscuro --anchos 1280,390 \
-       [--rutas rutas.py] [--antes "js tras cargar"]
-   ```
-   Corta la página entera en pantallas y avisa de: contraste insuficiente, **imágenes repetidas**, imágenes rotas, **zonas planas** (casi un solo color, sin foto), **subrayados** fuera de sitio, rayas largas, desbordes, botones pequeños o vacíos y errores de JavaScript. En local (el sandbox no llega a aurzane.com) se sirve la copia del servidor y `--rutas` apunta a un archivo con `async def rutas(page, errores)` que da fuentes, fotos y datos de prueba.
-2. **Mirar cada pantalla** que genera (`…-pantallaNN.png`), de la primera a la última, no solo la de arriba. El informe no sustituye mirar.
-3. **En la web real**, con Claude in Chrome: abrir la página, pegar `scripts/analisis.js` con `javascript_tool` (devuelve los mismos avisos) y bajar haciendo capturas hasta el final. Así se ve el tema claro real y las fotos reales.
-4. **Probar los botones** con un guion de Playwright (o en Chrome sin guardar datos reales): cada botón, formulario, filtro y desplegable.
-5. Corregir, repetir 1 a 4 hasta que no queden avisos importantes, y solo entonces entregar.
+## 3. El revisor automático
 
-Si algo no se puede comprobar (por ejemplo, la vista de un estudiante real), decirlo y dar a Adrian la prueba que debe hacer él, con lo que debería ver.
+`scripts/revisar_diseno.py` recorre la página entera, recorta cada sección y escribe `informe.html` (con todas las capturas), `informe.md` e `informe.json`.
+
+```bash
+# Una o varias páginas, en los dos temas y dos anchos
+python3 scripts/revisar_diseno.py URL [URL...] --salida revision --temas claro,oscuro --anchos 1280,390
+
+# Desde el sandbox (no llega a aurzane.com): servir la copia del servidor que trae cada día traer.yml
+python3 scripts/revisar_diseno.py https://aurzane.com/index.html --espejo /ruta/aurzane-biblioteca-tareas/traer/servidor
+
+# TODA la web de una vez (todas las páginas que hay en la copia del servidor)
+python3 scripts/revisar_diseno.py --todo-espejo --espejo traer/servidor --salida revision-web --temas claro --anchos 1280
+
+# Páginas privadas de OVP (portal del estudiante, panel del colegio) con datos de prueba y cada apartado interno
+python3 scripts/revisar_diseno.py "https://ovp.aurzane.com/portal.html?qa=estudiante" --espejo traer/servidor \
+  --rutas ejemplos/rutas_ovp.py --vistas "inicio=goToPage('resumen');colegio=goToPage('colegio');cuenta=goToPage('cuenta')"
+```
+
+Avisa de: secciones planas, contraste, fotos repetidas (misma foto aunque cambie el tamaño) y rotas, subrayados fuera de un párrafo, rayas largas, mayúsculas sostenidas, textos de relleno, anclas rotas y enlaces sin destino, botones vacíos o pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca, desbordes y errores de JavaScript.
+
+Con `--espejo` las fotos externas se cambian por una imagen neutra de prueba: sirve para la estructura, los colores y los avisos, no para juzgar las fotos. Las fotos y el tema real se miran en la web real (siguiente paso).
+
+**En la web real** (Claude in Chrome o el navegador integrado): abrir la página, ejecutar con `javascript_tool` el contenido de `scripts/analisis.js` como `(FUNCIÓN)()` (devuelve el mapa de secciones y los avisos) y bajar haciendo capturas hasta el final. No se guarda ni publica nada real para probar.
+
+Cada semana, el workflow `revision-diseno.yml` del repositorio pasa el revisor por toda la web (copia del servidor) y deja el informe como artefacto y el resumen en `diseno/revision/resumen.md`. Antes de trabajar en una página, mira ese resumen: si la página tiene avisos, se arreglan también.
+
+## 4. Antes de entregar
+
+1. Revisor sin bloqueantes ni importantes en las páginas tocadas, en claro y oscuro, 1280 y 390.
+2. Todas las capturas de sección y de pantalla miradas, de arriba abajo.
+3. Botones probados.
+4. Comprobación en la web real con el tema claro y las fotos de verdad.
+5. Lo que no se pueda comprobar (la vista de un estudiante real, un móvil concreto) se dice, con la prueba que debe hacer Adrian y lo que debería ver.
+
+El informe para Adrian: qué se revisó (páginas, temas, anchos), lo corregido y lo que queda, por gravedad, con capturas de antes y después de lo importante.

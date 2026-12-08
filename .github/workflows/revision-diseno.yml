@@ -1,0 +1,47 @@
+name: Revisión de diseño de toda la web
+# Cada lunes pasa el revisor de la skill diseno-aurzane por TODAS las páginas de la copia del servidor (traer/servidor),
+# en modo claro y oscuro, ordenador y móvil. Deja el informe completo (con capturas) como artefacto
+# y el resumen en diseno/revision/resumen.md para trabajar sobre lo que falla.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      paginas:
+        description: 'Páginas concretas (URLs separadas por espacios). Vacío = toda la web'
+        required: false
+permissions:
+  contents: write
+concurrency: revision-diseno
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Preparar
+        run: |
+          pip install -q playwright pillow
+          python -m playwright install --with-deps chromium >/dev/null
+      - name: Revisar
+        run: |
+          S=diseno/skill/diseno-aurzane/scripts/revisar_diseno.py
+          if [ -n "${{ github.event.inputs.paginas }}" ]; then
+            python3 $S ${{ github.event.inputs.paginas }} --espejo traer/servidor --salida revision --esperar 1500
+          else
+            python3 $S --todo-espejo --espejo traer/servidor --salida revision --esperar 1500
+          fi
+          python3 diseno/resumen_revision.py revision/informe.json > resumen.md
+      - uses: actions/upload-artifact@v4
+        with: { name: revision-diseno, path: revision, retention-days: 30 }
+      - name: Guardar resumen
+        run: |
+          mkdir -p diseno/revision && mv resumen.md diseno/revision/resumen.md
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add diseno/revision/resumen.md
+          git commit -qm "Revisión de diseño semanal" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done

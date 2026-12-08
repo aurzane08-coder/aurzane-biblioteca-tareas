@@ -1,119 +1,237 @@
 #!/usr/bin/env python3
-"""Revisión de diseño de AURZANE de arriba abajo (no solo la parte superior).
+"""Revisión de diseño de AURZANE: la página ENTERA, de arriba abajo, sección por sección.
 
 Uso:
-  python3 revisar_diseno.py URL [URL ...] [--salida carpeta] [--temas claro,oscuro] [--anchos 1280,390]
-          [--antes "js a ejecutar tras cargar"] [--rutas rutas.py] [--esperar 2500]
+  python3 revisar_diseno.py URL [URL ...] [opciones]
+  python3 revisar_diseno.py --lista traer/lista.txt --espejo traer/servidor [opciones]   # toda la web, desde la copia del servidor
 
-Para cada página, tema y ancho:
-  1. Captura la página entera y la corta en pantallas (arriba → abajo), para mirarlas una a una.
-  2. Contraste: cada texto visible contra su fondo real (WCAG: 4,5 texto normal, 3 texto grande).
-  3. Imágenes repetidas en la misma página (misma foto aunque cambie el tamaño) y rotas.
-  4. Zonas planas: tramos de pantalla casi de un solo color y sin imagen (lo «todo blanco» o monótono).
-  5. Subrayados: texto subrayado que no es un enlace, y enlaces subrayados en botones o tarjetas.
-  6. Rayas largas (—) en el texto, desbordes horizontales, botones demasiado pequeños para el dedo,
-     enlaces y botones vacíos, errores de JavaScript.
-Escribe informe.md + informe.json + las capturas en la carpeta de salida.
+Opciones:
+  --salida DIR        carpeta del informe (por defecto revision-diseno)
+  --temas claro,oscuro   --anchos 1280,390
+  --espejo DIR        sirve https://*.aurzane.com/... desde la copia local del servidor (traer/servidor): sirve en el sandbox,
+                      que no llega a aurzane.com. Las fotos externas se sustituyen por una imagen neutra (solo para la prueba).
+  --todo-espejo       revisa TODAS las páginas .html de la copia del servidor (toda la web)
+  --lista ARCHIVO     una página por línea: URL completa o «dominio/ruta.html» (formato de traer/lista.txt)
+  --rutas ARCHIVO     .py con `async def rutas(page, errores)` para dar datos de prueba (sesión, Supabase…); manda sobre --espejo
+  --antes "JS"        código a ejecutar tras cargar (abrir una pestaña, una página interna…)
+  --esperar MS        espera tras cargar (por defecto 2500)
+  --vistas "a=JS;b=JS"   en páginas con apartados internos (portal, paneles), revisa cada uno por separado:
+                      p. ej. --vistas "inicio=goToPage('resumen');cuenta=goToPage('cuenta')"
+
+Qué hace en cada página, tema y ancho:
+  1. Baja hasta el final (carga lo perezoso) y captura la página entera.
+  2. Mapa de secciones: recorta CADA bloque de la página y le da un veredicto (con foto, con fondo de color, con acentos o PLANA).
+  3. Avisos por gravedad (bloqueante, importante, mejora): errores de JavaScript, imágenes rotas o repetidas, textos de relleno,
+     anclas rotas, desbordes, contraste, secciones planas, subrayados fuera de sitio, rayas largas, botones vacíos o sin destino,
+     mayúsculas sostenidas, botones pequeños, campos con letra < 16 px en móvil, imágenes sin alt y fuentes fuera de la marca.
+  4. Escribe informe.html (para mirar con las capturas), informe.md e informe.json.
 """
-import argparse, asyncio, json, os, re, sys, statistics
+import argparse, asyncio, json, os, re, sys, html, statistics, mimetypes, subprocess
 from playwright.async_api import async_playwright
-from PIL import Image
+from PIL import Image, ImageDraw
 
-JS_ANALISIS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'analisis.js'), encoding='utf-8').read().split('*/', 1)[1].strip()
+AQUI = os.path.dirname(os.path.abspath(__file__))
+JS = open(os.path.join(AQUI, 'analisis.js'), encoding='utf-8').read().split('*/', 1)[1].strip()
+GRAVEDAD = {
+    'bloqueante': ['errores_js', 'rotas', 'relleno', 'anclasRotas', 'desborde'],
+    'importante': ['planas', 'contraste', 'repetidas', 'subrayados', 'vacios', 'enlacesMuertos', 'rayas'],
+    'mejora': ['mayusculas', 'pequenos', 'inputsPeq', 'sinAlt', 'fuentes'],
+}
+NOMBRES = {
+    'errores_js': 'Errores de JavaScript', 'rotas': 'Imágenes rotas', 'relleno': 'Textos de relleno o datos sin pintar',
+    'anclasRotas': 'Enlaces a secciones que no existen', 'desborde': 'Desborde horizontal', 'planas': 'Secciones planas (sin foto ni color)',
+    'contraste': 'Contraste insuficiente', 'repetidas': 'Imágenes repetidas en la página', 'subrayados': 'Subrayados fuera de sitio',
+    'vacios': 'Botones o enlaces sin texto', 'enlacesMuertos': 'Enlaces que no llevan a ningún sitio', 'rayas': 'Rayas largas (—)',
+    'mayusculas': 'Etiquetas en mayúsculas sostenidas', 'pequenos': 'Botones pequeños para el dedo', 'inputsPeq': 'Campos con letra menor de 16 px en móvil',
+    'sinAlt': 'Imágenes sin texto alternativo', 'fuentes': 'Fuentes fuera de la marca',
+}
 
 
 def clave_foto(u):
-    """Misma foto aunque cambie el tamaño: Unsplash por su id, el resto sin parámetros ni sufijos de tamaño."""
-    m = re.search(r'unsplash\.com/(?:flagged/)?(photo-[\w-]+)', u)
+    """Misma foto aunque cambie el tamaño: Unsplash y Pexels por su id; el resto sin parámetros ni sufijos de tamaño."""
+    m = re.search(r'unsplash\.com/(?:flagged/)?(photo-[\w-]+)', u) or re.search(r'pexels\.com/photos/(\d+)', u)
     if m: return m.group(1)
-    u = u.split('?')[0]
-    return re.sub(r'-\d{2,4}x\d{2,4}(?=\.\w+$)|-(?:\d{3,4})w(?=\.\w+$)', '', u)
+    return re.sub(r'-\d{2,4}x\d{2,4}(?=\.\w+$)|-(?:\d{3,4})w(?=\.\w+$)', '', u.split('?')[0])
 
-def zonas_planas(png, alto_vista, carpeta, base):
-    """Corta la captura completa en pantallas y marca los tramos casi de un solo color."""
-    im = Image.open(png).convert('RGB'); W, H = im.size; out = []; n = 0
-    for y in range(0, H, alto_vista):
-        n += 1; tramo = im.crop((0, y, W, min(H, y + alto_vista)))
-        tramo.save(os.path.join(carpeta, f'{base}-pantalla{n:02d}.png'))
-        peq = tramo.resize((64, max(1, int(64 * tramo.size[1] / W)))); px = list(peq.get_flattened_data() if hasattr(peq, 'get_flattened_data') else peq.getdata())
-        cuenta = {}
-        for p in px: k = (p[0] // 12, p[1] // 12, p[2] // 12); cuenta[k] = cuenta.get(k, 0) + 1
-        dominante = max(cuenta.values()) / len(px)
-        # variación de luz: una foto o un bloque de color suben la desviación
-        luz = [(.3 * p[0] + .59 * p[1] + .11 * p[2]) for p in px]
-        desv = statistics.pstdev(luz) if len(luz) > 1 else 0
-        out.append({'pantalla': n, 'desde_px': y, 'color_dominante_pct': round(dominante * 100), 'variacion': round(desv, 1),
-                    'plana': dominante > .82 and desv < 28})
+
+def imagen_neutra(ruta):
+    """Sustituto de foto para probar en local: degradado con textura, claramente de prueba (no se publica nunca)."""
+    if os.path.exists(ruta): return
+    im = Image.new('RGB', (960, 640)); d = ImageDraw.Draw(im)
+    for y in range(640): d.line([(0, y), (960, y)], fill=(70 + y // 12, 92 + y // 14, 84 + y // 10))
+    for x in range(-640, 960, 48): d.line([(x, 0), (x + 640, 640)], fill=(120, 140, 128), width=2)
+    im.save(ruta, quality=80)
+
+
+def fuentes_locales():
+    """Manrope e Instrument Serif desde npm (una vez) para que las capturas se parezcan a la web real."""
+    dest = os.path.expanduser('~/.cache/aurzane-fuentes')
+    m = os.path.join(dest, 'node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2')
+    if not os.path.exists(m) or not os.path.exists(os.path.join(dest, 'node_modules/@supabase/supabase-js/dist/umd/supabase.js')):
+        os.makedirs(dest, exist_ok=True)
+        subprocess.run(['npm', 'i', '--silent', '--prefix', dest, '@fontsource-variable/manrope', '@fontsource/instrument-serif', '@supabase/supabase-js@2'], capture_output=True)
+    s = os.path.join(dest, 'node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-')
+    sb = os.path.join(dest, 'node_modules/@supabase/supabase-js/dist/umd/supabase.js')
+    return (m if os.path.exists(m) else None), (s if os.path.exists(s + 'normal.woff2') else None), (sb if os.path.exists(sb) else None)
+
+
+async def rutas_espejo(page, espejo, neutra, fuentes):
+    manrope, serif, supa = fuentes
+    async def r(route):
+        u = route.request.url; host = re.sub(r'^https?://', '', u).split('/')[0].split(':')[0]
+        if supa and '@supabase/supabase-js' in u: return await route.fulfill(path=supa, content_type='application/javascript')
+        if 'manrope' in u and manrope and u.endswith('.woff2'): return await route.fulfill(path=manrope, content_type='font/woff2')
+        if 'instrument-serif' in u and serif and u.endswith('.woff2'): return await route.fulfill(path=serif + ('italic' if 'italic' in u else 'normal') + '.woff2', content_type='font/woff2')
+        if re.search(r'images\.unsplash\.com|images\.pexels\.com|upload\.wikimedia\.org', u): return await route.fulfill(path=neutra, content_type='image/jpeg')
+        if host == 'aurzane.com' or host.endswith('.aurzane.com'):
+            ruta = u.split(host, 1)[1].split('?')[0].split('#')[0] or '/'
+            if ruta.endswith('/'): ruta += 'index.html'
+            f = os.path.join(espejo, host, ruta.lstrip('/'))
+            if not os.path.splitext(f)[1] and os.path.exists(f + '.html'): f += '.html'
+            if os.path.isfile(f): return await route.fulfill(path=f, content_type=mimetypes.guess_type(f)[0] or 'text/html')
+            if ruta.endswith(('.js', '.mjs')): return await route.fulfill(body='', content_type='application/javascript')
+            if ruta.endswith('.css'): return await route.fulfill(body='', content_type='text/css')
+            if re.search(r'\.(jpe?g|png|webp|avif|gif)$', ruta): return await route.fulfill(path=neutra, content_type='image/jpeg')
+            return await route.fulfill(status=404, body='')
+        if 'supabase.co' in u: return await route.fulfill(status=200, content_type='application/json', body='[]')
+        if route.request.resource_type == 'image': return await route.fulfill(path=neutra, content_type='image/jpeg')   # fotos de otros sitios (portadas de libros…)
+        if re.search(r'\.(js)(\?|$)', u): return await route.fulfill(body='', content_type='application/javascript')
+        return await route.abort()
+    await page.route('**/*', r)
+
+
+def tramos(png, alto_vista, carpeta, base):
+    """Corta la captura completa en pantallas, de arriba abajo, para mirarlas una a una."""
+    im = Image.open(png).convert('RGB'); W, H = im.size; out = []
+    for i, y in enumerate(range(0, H, alto_vista), 1):
+        f = f'{base}-pantalla{i:02d}.png'; im.crop((0, y, W, min(H, y + alto_vista))).save(os.path.join(carpeta, f)); out.append(f)
     return out
 
-async def revisar(url, tema, ancho, args, pw, carpeta):
+
+def recortes(png, secciones, carpeta, base):
+    im = Image.open(png).convert('RGB'); W, H = im.size
+    for i, s in enumerate(secciones, 1):
+        y0 = max(0, s['y'] - 8); y1 = min(H, s['y'] + min(s['alto'], 1600) + 8)
+        if y1 - y0 < 20: continue
+        f = f'{base}-seccion{i:02d}.png'; im.crop((0, y0, W, y1)).save(os.path.join(carpeta, f)); s['captura'] = f
+
+
+async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('', '')):
     alto = 844 if ancho < 600 else 900
     nav = await pw.chromium.launch()
-    ctx = await nav.new_context(viewport={'width': ancho, 'height': alto}, device_scale_factor=1)
-    if tema in ('claro', 'oscuro'):
-        await ctx.add_cookies([{'name': 'az_tema', 'value': tema, 'domain': '.aurzane.com', 'path': '/'}])
+    ctx = await nav.new_context(viewport={'width': ancho, 'height': alto}, device_scale_factor=1, locale='es-ES')
+    await ctx.add_cookies([{'name': 'az_tema', 'value': tema, 'domain': '.aurzane.com', 'path': '/'}])
     pg = await ctx.new_page(); errores = []
     pg.on('pageerror', lambda e: errores.append(str(e)[:200]))
+    if args.espejo: await rutas_espejo(pg, args.espejo, neutra, fuentes)
     if args.rutas:
         ns = {}; exec(open(args.rutas).read(), ns); await ns['rutas'](pg, errores)
-    await pg.goto(url, wait_until='load'); await pg.wait_for_timeout(args.esperar)
-    if args.antes: await pg.evaluate(args.antes); await pg.wait_for_timeout(800)
-    if tema in ('claro', 'oscuro'):   # por si la página no lee la cookie (pruebas en local)
-        await pg.evaluate("t => { try { window.AurzaneTema && AurzaneTema.poner && AurzaneTema.poner(t); } catch (e) {} }", tema)
-        await pg.wait_for_timeout(300)
-    # bajar hasta el final para que carguen las imágenes perezosas
+    try: await pg.goto(url, wait_until='load', timeout=45000)
+    except Exception as e: errores.append('no carga: ' + str(e)[:150])
+    await pg.wait_for_timeout(args.esperar)
+    for js in (args.antes, vista[1]):
+        if not js: continue
+        try: await pg.evaluate(js); await pg.wait_for_timeout(900)
+        except Exception as e: errores.append('JS previo: ' + str(e)[:150])
     h = await pg.evaluate('document.documentElement.scrollHeight')
-    for y in range(0, h, alto // 2): await pg.evaluate(f'scrollTo(0,{y})'); await pg.wait_for_timeout(120)
+    for y in range(0, h, alto // 2): await pg.evaluate(f'scrollTo(0,{y})'); await pg.wait_for_timeout(110)
     await pg.evaluate('scrollTo(0,0)'); await pg.wait_for_timeout(500)
-    datos = await pg.evaluate(JS_ANALISIS)
-    nombre = re.sub(r'[^\w]+', '-', url.split('//')[-1])[:60].strip('-') + f'-{tema}-{ancho}'
-    png = os.path.join(carpeta, nombre + '-completa.png')
+    d = await pg.evaluate(JS)
+    base = re.sub(r'[^\w]+', '-', url.split('//')[-1])[:70].strip('-') + (f'-{vista[0]}' if vista[0] else '') + f'-{tema}-{ancho}'
+    png = os.path.join(carpeta, base + '-completa.png')
     await pg.screenshot(path=png, full_page=True)
-    datos['zonas'] = zonas_planas(png, alto, carpeta, nombre)
-    datos['errores_js'] = errores
+    d['pantallas'] = tramos(png, alto, carpeta, base)
+    recortes(png, d['secciones'], carpeta, base)
+    externos = [e for e in errores if args.espejo and re.search(r'is not defined|Cannot read properties of undefined', e) and re.search(r'QRCode|Chart|gtag|google|lottie|Swiper|marked|DOMPurify|pdfjs', e)]
+    d['errores_js'] = [e for e in errores if e not in externos]; d['avisos_espejo'] = externos
     grupos = {}
-    for im in datos['imagenes']: grupos.setdefault(clave_foto(im['src']), []).append(im)
-    datos['repetidas'] = [{'foto': k, 'veces': len(v), 'alturas_px': [x['y'] for x in v]} for k, v in grupos.items() if len(v) > 1 and not k.startswith('data:')]
-    datos['rotas'] = [im['src'] for im in datos['imagenes'] if im['rota']]
+    for im in d['imagenes']: grupos.setdefault(clave_foto(im['src']), []).append(im)
+    d['repetidas'] = [{'foto': k, 'veces': len(v), 'y': [x['y'] for x in v]} for k, v in grupos.items() if len(v) > 1 and not k.startswith('data:')]
+    d['rotas'] = [{'src': im['src'][:120], 'y': im['y']} for im in d['imagenes'] if im['rota']]
+    d['planas'] = [s for s in d['secciones'] if s['veredicto'] == 'plana']
+    d['desborde'] = [{'px': d['desborde']}] if d['desborde'] else []
+    d['fuentes'] = [{'fuente': k, 'textos': v} for k, v in d['fuentes'].items()]
+    d['base'] = base
     await nav.close()
-    return nombre, datos
+    return d
 
-def informe_md(res):
-    L = ['# Revisión de diseño (de arriba abajo)\n']
-    total = 0
-    for (url, tema, ancho), (nombre, d) in res.items():
-        planas = [z for z in d['zonas'] if z['plana']]
-        prob = len(d['contraste']) + len(d['repetidas']) + len(d['rotas']) + len(planas) + len(d['subrayados']) + len(d['rayas']) + (1 if d['desborde'] else 0) + len(d['errores_js'])
-        total += prob
-        L.append(f'## {url} · {tema} · {ancho}px · {len(d["zonas"])} pantallas · {prob} avisos\n')
-        if d['contraste']: L.append('**Contraste insuficiente**\n' + '\n'.join(f'- `{c["el"]}` «{c["texto"]}» {c["ratio"]}:1 (mínimo {c["minimo"]}) color {c["color"]} sobre {c["fondo"]}, a {c["y"]} px' for c in d['contraste'][:40]) + '\n')
-        if d['repetidas']: L.append('**Imágenes repetidas**\n' + '\n'.join(f'- {r["foto"]} aparece {r["veces"]} veces (a {r["alturas_px"]} px)' for r in d['repetidas']) + '\n')
-        if d['rotas']: L.append('**Imágenes rotas**\n' + '\n'.join('- ' + r for r in d['rotas']) + '\n')
-        if planas: L.append('**Zonas planas o monótonas** (casi un solo color, sin foto ni bloque de color)\n' + '\n'.join(f'- pantalla {z["pantalla"]} (desde {z["desde_px"]} px): {z["color_dominante_pct"]} % del mismo color' for z in planas) + '\n')
-        if d['subrayados']: L.append('**Subrayados**\n' + '\n'.join(f'- `{s["el"]}` «{s["texto"]}»: {s["motivo"]}' for s in d['subrayados'][:30]) + '\n')
-        if d['rayas']: L.append('**Rayas largas (—) en el texto**\n' + '\n'.join(f'- `{r["el"]}» «{r["texto"]}»' for r in d['rayas'][:30]) + '\n')
-        if d['desborde']: L.append(f'**Desborde horizontal**: la página es {d["desborde"]} px más ancha que la pantalla.\n')
-        if d['pequenos']: L.append('**Botones o enlaces pequeños para el dedo** (menos de 32 px)\n' + '\n'.join(f'- `{p["el"]}` «{p["texto"]}» {p["ancho"]}×{p["alto"]}' for p in d['pequenos'][:20]) + '\n')
-        if d['vacios']: L.append('**Botones o enlaces sin texto ni etiqueta**\n' + '\n'.join(f'- `{v["el"]}`' for v in d['vacios'][:20]) + '\n')
-        if d['errores_js']: L.append('**Errores de JavaScript**\n' + '\n'.join('- ' + e for e in d['errores_js']) + '\n')
-        L.append(f'Capturas: `{nombre}-pantallaNN.png` (una por pantalla, de arriba abajo).\n')
-    L.insert(1, f'Total de avisos: **{total}**. Mira también cada captura: este informe no sustituye mirar la página.\n')
-    return '\n'.join(L)
+
+def linea(k, x):
+    if k == 'contraste': return f'«{x["texto"]}» {x["ratio"]}:1 (mín. {x["minimo"]}), {x["color"]} sobre {x["fondo"]} · {x["el"]} · y={x["y"]}'
+    if k == 'repetidas': return f'{x["foto"]} aparece {x["veces"]} veces (y={x["y"]})'
+    if k == 'planas': return f'«{x["titulo"]}» · {x["el"]} · y={x["y"]}, {x["alto"]} px de alto'
+    if k == 'errores_js': return str(x)
+    if k == 'desborde': return f'la página es {x["px"]} px más ancha que la pantalla'
+    if k == 'fuentes': return f'{x["fuente"]} ({x["textos"]} textos)'
+    if k == 'pequenos': return f'«{x["texto"]}» {x["ancho"]}×{x["alto"]} · {x["el"]} · y={x["y"]}'
+    partes = [f'«{x[c]}»' for c in ('texto',) if x.get(c)] + [x.get('motivo', ''), x.get('href', ''), x.get('src', ''), x.get('tam', ''), x.get('el', ''), f'y={x["y"]}' if 'y' in x else '']
+    return ' · '.join(p for p in partes if p)
+
+
+def informes(res, carpeta):
+    md = ['# Revisión de diseño de arriba abajo\n']; tot = {'bloqueante': 0, 'importante': 0, 'mejora': 0}
+    hh = ['<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Revisión de diseño</title><style>body{font:15px/1.5 system-ui;margin:0;background:#F4F2EC;color:#222}'
+          'main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px}h2{margin-top:40px;padding:12px 16px;background:#16392E;color:#fff;border-radius:12px;font-size:18px}'
+          '.g{display:inline-block;border-radius:99px;padding:2px 10px;font-weight:700;font-size:12px;margin-right:6px}.bloqueante{background:#B3261E;color:#fff}.importante{background:#E8A33C}.mejora{background:#D9D4C7}'
+          '.sec{display:grid;grid-template-columns:320px 1fr;gap:14px;align-items:start;background:#fff;border-radius:12px;padding:10px;margin:8px 0}.sec img{width:320px;border-radius:8px;border:1px solid #ddd}'
+          '.plana{outline:3px solid #B3261E}details{background:#fff;border-radius:12px;padding:8px 14px;margin:8px 0}li{margin:3px 0}</style><main><h1>Revisión de diseño de arriba abajo</h1>']
+    for (url, tema, ancho), d in res.items():
+        n = {g: sum(len(d.get(k) or []) for k in ks) for g, ks in GRAVEDAD.items()}
+        for g in n: tot[g] += n[g]
+        cab = f'{url} · {tema} · {ancho}px · {len(d["pantallas"])} pantallas · {len(d["secciones"])} secciones'
+        md.append(f'## {cab}\nBloqueantes {n["bloqueante"]} · Importantes {n["importante"]} · Mejoras {n["mejora"]}\n')
+        hh.append(f'<h2>{html.escape(cab)}</h2><p><span class="g bloqueante">{n["bloqueante"]} bloqueantes</span><span class="g importante">{n["importante"]} importantes</span><span class="g mejora">{n["mejora"]} mejoras</span></p>')
+        md.append('**Mapa de secciones** (de arriba abajo)\n' + '\n'.join(f'{i}. «{s["titulo"]}» → {s["veredicto"]} (y={s["y"]}, captura {s.get("captura", "-")})' for i, s in enumerate(d['secciones'], 1)) + '\n')
+        hh.append('<details open><summary><b>Mapa de secciones</b></summary>' + ''.join(
+            f'<div class="sec {"plana" if s["veredicto"] == "plana" else ""}"><img src="{s.get("captura", "")}" alt=""><div><b>{i}. {html.escape(s["titulo"] or s["el"])}</b><br>{s["veredicto"]} · {s["fotos"]} fotos · {s["acentos"]} acentos · y={s["y"]}</div></div>'
+            for i, s in enumerate(d['secciones'], 1)) + '</details>')
+        for g, ks in GRAVEDAD.items():
+            for k in ks:
+                xs = d.get(k) or []
+                if not xs: continue
+                md.append(f'**[{g}] {NOMBRES[k]}** ({len(xs)})\n' + '\n'.join('- ' + linea(k, x) for x in xs[:40]) + '\n')
+                hh.append(f'<details><summary><span class="g {g}">{g}</span><b>{NOMBRES[k]}</b> ({len(xs)})</summary><ul>' + ''.join(f'<li>{html.escape(linea(k, x))}</li>' for x in xs[:60]) + '</ul></details>')
+        hh.append('<details><summary><b>Pantallas de arriba abajo</b></summary>' + ''.join(f'<img src="{f}" style="width:100%;max-width:{ancho}px;display:block;margin:8px 0;border:1px solid #ccc" alt="">' for f in d['pantallas']) + '</details>')
+    md.insert(1, f'Total: **{tot["bloqueante"]} bloqueantes, {tot["importante"]} importantes, {tot["mejora"]} mejoras**. Mira además cada sección y cada pantalla: el informe no sustituye mirar.\n')
+    hh.insert(1, f'<p>Total: <span class="g bloqueante">{tot["bloqueante"]} bloqueantes</span><span class="g importante">{tot["importante"]} importantes</span><span class="g mejora">{tot["mejora"]} mejoras</span></p>')
+    open(os.path.join(carpeta, 'informe.md'), 'w', encoding='utf-8').write('\n'.join(md))
+    open(os.path.join(carpeta, 'informe.html'), 'w', encoding='utf-8').write(''.join(hh) + '</main></html>')
+    json.dump({f'{k[0]} | {k[1]} | {k[2]}': v for k, v in res.items()}, open(os.path.join(carpeta, 'informe.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return tot
+
 
 async def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('urls', nargs='+'); ap.add_argument('--salida', default='revision-diseno')
-    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,390')
-    ap.add_argument('--antes', default=''); ap.add_argument('--rutas', default=''); ap.add_argument('--esperar', type=int, default=2500)
-    args = ap.parse_args(); os.makedirs(args.salida, exist_ok=True); res = {}
+    ap.add_argument('urls', nargs='*'); ap.add_argument('--salida', default='revision-diseno'); ap.add_argument('--lista', default='')
+    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,390'); ap.add_argument('--espejo', default=''); ap.add_argument('--todo-espejo', action='store_true')
+    ap.add_argument('--antes', default=''); ap.add_argument('--vistas', default=''); ap.add_argument('--rutas', default=''); ap.add_argument('--esperar', type=int, default=2500)
+    args = ap.parse_args()
+    urls = list(args.urls)
+    if args.lista:
+        for l in open(args.lista, encoding='utf-8'):
+            l = l.strip()
+            if l and not l.startswith('#') and re.search(r'\.html?$|/$', l): urls.append(l if l.startswith('http') else 'https://' + l)
+    if args.todo_espejo and args.espejo:   # todas las páginas que hay en la copia del servidor
+        for raiz, _, fs in os.walk(args.espejo):
+            for f in sorted(fs):
+                if f.endswith('.html'): urls.append('https://' + os.path.relpath(os.path.join(raiz, f), args.espejo).replace(os.sep, '/'))
+    if not urls: sys.exit('Sin páginas: pasa URLs, --lista o --todo-espejo')
+    os.makedirs(args.salida, exist_ok=True)
+    neutra = os.path.join(args.salida, '_foto-de-prueba.jpg'); imagen_neutra(neutra)
+    fuentes = fuentes_locales() if args.espejo else (None, None, None)
+    res = {}
     async with async_playwright() as pw:
-        for u in args.urls:
-            for t in args.temas.split(','):
-                for a in args.anchos.split(','):
-                    res[(u, t, int(a))] = await revisar(u, t, int(a), args, pw, args.salida)
-    open(os.path.join(args.salida, 'informe.md'), 'w', encoding='utf-8').write(informe_md(res))
-    json.dump({f'{k[0]} | {k[1]} | {k[2]}': v[1] for k, v in res.items()}, open(os.path.join(args.salida, 'informe.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(open(os.path.join(args.salida, 'informe.md'), encoding='utf-8').read()[:6000])
+        for u in urls:
+            vistas = [tuple(v.split('=', 1)) for v in args.vistas.split(';') if '=' in v] or [('', '')]
+            for v in vistas:
+                for t in args.temas.split(','):
+                    for a in args.anchos.split(','):
+                        clave = (u + (f' [{v[0]}]' if v[0] else ''), t, int(a))
+                        res[clave] = await revisar(u, t, int(a), args, pw, args.salida, neutra, fuentes, v)
+                        print('revisada', *clave, flush=True)
+    tot = informes(res, args.salida)
+    print(f'\nTotal: {tot["bloqueante"]} bloqueantes, {tot["importante"]} importantes, {tot["mejora"]} mejoras. Informe: {args.salida}/informe.html')
+
 
 if __name__ == '__main__':
     asyncio.run(main())
