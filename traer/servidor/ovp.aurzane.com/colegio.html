@@ -573,9 +573,15 @@ html:not(.az-claro) .aviso-priv::before,html[data-tema="oscuro"] .aviso-priv::be
 #cajaEsc>*{grid-column:2;margin-left:26px!important;margin-right:26px!important}
 #cajaEsc>h2{margin-top:24px}
 #cajaEsc>form{margin-bottom:24px}
+.cd-ses{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:6px 6px 6px 12px;backdrop-filter:blur(6px)}
+.cd-ses .cd-mail{font-size:.8rem;color:#E7E4DC;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cd-ses button{background:#F7F4EC;color:#0E1513;border:0;border-radius:9px;padding:8px 14px;font:700 .82rem 'Instrument Sans',sans-serif;cursor:pointer;min-height:36px}
+.cd-ses button:hover{background:#fff}
+.cd-aviso-ses{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:1000;background:#F7F4EC;color:#0E1513;border-radius:12px;padding:12px 16px;font:600 .9rem 'Instrument Sans',sans-serif;box-shadow:0 14px 34px -10px rgba(0,0,0,.6);display:flex;gap:12px;align-items:center}
+.cd-aviso-ses button{background:#16392E;color:#fff;border:0;border-radius:9px;padding:8px 12px;font:700 .82rem 'Instrument Sans',sans-serif;cursor:pointer}
 #admNota{background:color-mix(in srgb,#C7B99B 12%,var(--navy-2));border-left:5px solid #C7B99B}
 #admNota a{font-weight:600}
-@media (max-width:760px){.cab{padding:26px 18px 20px}.cab select{margin-left:0;width:100%}
+@media (max-width:760px){.cab{padding:26px 18px 20px}.cab select{margin-left:0;width:100%}.cd-ses{width:100%;justify-content:space-between}
   #cajaEsc{grid-template-columns:1fr}#cajaEsc::before{grid-row:auto;min-height:150px}#cajaEsc>*{grid-column:1}
   .cd-banda{margin:-24px -24px 16px}}
 </style><script>
@@ -606,7 +612,47 @@ html:not(.az-claro) .aviso-priv::before,html[data-tema="oscuro"] .aviso-priv::be
       td.style.whiteSpace = 'nowrap'; td.insertBefore(s, td.firstChild);
     });
   }
-  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', montar); else montar();
+  /* Sesión: correo de quien entra, botón «Cerrar sesión» y cierre automático tras 45 min sin usar el panel
+     (datos de menores en ordenadores compartidos del colegio). Avisa 2 min antes. */
+  var INACT = 45 * 60e3, AVISO = 2 * 60e3, ultima = Date.now(), cli = null, avisoEl = null;
+  function cliente() { if (!cli && window.crearClienteAurzaneID) { try { cli = crearClienteAurzaneID('https://chtfpqwrrarfdjcivlad.supabase.co', 'sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw'); } catch (e) {} } return cli; }
+  async function salir(motivo) {
+    try { var c = cliente(); if (c) await c.auth.signOut(); } catch (e) {}
+    location.replace('https://aurzane.com/mi-aurzane.html?' + (motivo ? 'motivo=' + motivo + '&' : '') + 'next=' + encodeURIComponent('https://ovp.aurzane.com/colegio.html'));
+  }
+  function sesion() {
+    var cab = d.querySelector('.cab'); if (!cab || cab.querySelector('.cd-ses')) return;
+    var b = d.createElement('div'); b.className = 'cd-ses';
+    b.innerHTML = '<span class="cd-mail"></span><button type="button">Cerrar sesión</button>';
+    cab.appendChild(b);
+    b.querySelector('button').onclick = function () { this.disabled = true; this.textContent = 'Cerrando…'; salir(''); };
+    var c = cliente();
+    if (c) c.auth.getSession().then(function (r) { var u = r && r.data && r.data.session && r.data.session.user; b.querySelector('.cd-mail').textContent = u ? u.email : ''; }).catch(function () {});
+  }
+  ['click', 'keydown', 'mousemove', 'scroll', 'touchstart'].forEach(function (ev) { d.addEventListener(ev, function () { ultima = Date.now(); if (avisoEl) { avisoEl.remove(); avisoEl = null; } }, { passive: true }); });
+  setInterval(function () {
+    var pasado = Date.now() - ultima;
+    if (pasado >= INACT) salir('inactividad');
+    else if (pasado >= INACT - AVISO && !avisoEl) {
+      avisoEl = d.createElement('div'); avisoEl.className = 'cd-aviso-ses'; avisoEl.setAttribute('role', 'alert');
+      avisoEl.innerHTML = '<span>Por seguridad, la sesión se cerrará en 2 minutos si no usas el panel.</span><button type="button">Seguir aquí</button>';
+      d.body.appendChild(avisoEl);
+    }
+  }, 20e3);
+  /* Si la cuenta no tiene acceso al panel (#estado visible), también puede cerrar sesión desde ahí */
+  function sesionEstado() {
+    var e = d.getElementById('estado'); if (!e || e.querySelector('.cd-salir')) return;
+    var c = cliente(); if (!c) return;
+    c.auth.getSession().then(function (r) {
+      if (!(r && r.data && r.data.session)) return;
+      var b = d.createElement('p'); b.className = 'cd-salir'; b.style.marginTop = '14px';
+      b.innerHTML = '<button type="button" class="btn">Cerrar sesión</button>';
+      b.querySelector('button').onclick = function () { salir(''); };
+      e.appendChild(b);
+    }).catch(function () {});
+  }
+  function iniciar() { montar(); sesion(); setTimeout(sesionEstado, 2500); }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
   var tb = d.getElementById('tabla'); if (tb && window.MutationObserver) new MutationObserver(avatares).observe(tb, { childList: true });
 })();
 </script><!-- colegio-diseno:fin -->
