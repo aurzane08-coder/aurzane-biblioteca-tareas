@@ -45,7 +45,7 @@
   function bajar(el, prof) {
     const hs = hijosCand(el); if (prof > 6 || hs.length < 2) return [el];
     const filas = new Set(hs.map(h => Math.round(h.getBoundingClientRect().top / 40))).size;
-    if (new Set(hs.map(h => h.className)).size === 1 && hs.length >= 3) return [el];   // tarjetas repetidas (carrusel, rejilla): una sola sección
+    if (new Set(hs.map(h => h.className)).size === 1 && hs.length >= 3 && filas < hs.length) return [el];   // tarjetas repetidas lado a lado (carrusel, rejilla): una sola sección
     const cubre = hs.reduce((a, h) => a + h.getBoundingClientRect().height, 0) / filas / Math.max(1, el.getBoundingClientRect().height) * filas;
     return (filas >= 2 && cubre > 0.55) ? hs.flatMap(h => bajar(h, prof + 1)) : [el];
   }
@@ -64,7 +64,8 @@
       const bl = rgb(es.borderLeftColor); if (bl && parseFloat(es.borderLeftWidth) >= 3 && sat(bl) > .18) acentos++;
       if (acentos > 6) break;
     }
-    const fondoColor = bg && bg.a > .3 && (sat(bg) > .12 || Math.abs(lum(bg) - lum(fondoPagina)) > .25);
+    const franja = ['Left', 'Top'].some(l => { const c = rgb(s['border' + l + 'Color']); return c && parseFloat(s['border' + l + 'Width']) >= 3 && sat(c) > .18; });
+    const fondoColor = bg && bg.a > .3 && (sat(bg) > .12 || Math.abs(lum(bg) - lum(fondoPagina)) > .25 || (franja && sat(bg) > .03));
     const r = b.getBoundingClientRect();
     const veredicto = fotos ? 'con foto' : fondoColor ? 'con fondo de color' : acentos >= 3 ? 'con acentos de color' : 'plana';
     out.secciones.push({el: sel(b), titulo: titulo(b), y: yDe(b), alto: Math.round(r.height), fotos, acentos, veredicto});
