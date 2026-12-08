@@ -46,6 +46,7 @@ CURSOS = [  # el bloque de cada curso lleva c=<slug>: cifras/cifras.py actualiza
  ('ansiedad-dia-a-dia', 'Gestionar la ansiedad en el día a día', 'Bienestar emocional', 'Calma el cuerpo, revisa tus pensamientos y recupera lo que dejaste de hacer, con técnicas de la terapia cognitivo conductual.', 'portada-ansiedad.webp', 4, 12, 48, 'Gratis y con certificado'),
  ('neuroanatomia-funcional', 'Organización morfofuncional del Sistema Nervioso', 'Neurociencias', 'Del desarrollo y la médula a la corteza y las grandes vías, tema a tema.', 'portada-neuro.webp', 13, 67, 466, 'Gratis con tu cuenta AURZANE ID'),
  ('tecnicas-neurociencias', 'Metodología y técnicas de investigación en Neurociencias', 'Métodos de investigación', 'Estereotaxia, optogenética y terapia celular, con mapas, tarjetas y tests.', 'portada-metodologia.webp', 2, 9, 61, 'Gratis con tu cuenta AURZANE ID')]
+HC = {'Salud': ('live', '1512621776951-a57141f2eefd'), 'Dinero y vivienda': ('build', '1570129477492-45c003edd2be'), 'Fechas y números': ('nexus', '1612367980327-7454a7276aa7')}   # grupo: (color del mundo, foto)
 FAQ = [('¿Qué es AURZANE?', 'Un ecosistema de cinco mundos (MIND, NEXUS, LIVE, LEARN y BUILD) más la orientación vocacional OVP, construido sobre ciencia aplicada. Puedes entrar solo por lo que te interese.'),
        ('¿Los tests sustituyen a un diagnóstico?', 'No. Son cuestionarios validados y orientativos: te ayudan a ponerle nombre a lo que sientes y a decidir si te conviene consultar con un profesional.'),
        ('¿Tengo que registrarme?', 'Para los tests, ejercicios, calculadoras y la biblioteca, no. La cuenta AURZANE ID solo hace falta para guardar tu progreso en los cursos y para la evaluación vocacional completa.'),
@@ -73,9 +74,9 @@ def tarjeta_test(t):
     return (f'<a class="t-card" href="{u}" style="--c:var(--{m})"><span class="t-img"><img src="{U(f, 480)}" alt="" loading="lazy" width="480" height="300"></span>'
             f'<span class="t-txt"><b>{E(n)}</b><span>{E(q)}</span><small>{d} · {m.upper()}</small></span></a>')
 
-intenciones = [('#tests', 'Conocerme mejor', '15 tests validados con el resultado explicado.', '1517841905240-472988babdf9', 'mind'),
-               ('#calma', 'Calmarme ahora', 'Ejercicios guiados de 1 a 8 minutos.', '1544367567-0f2fcb009e0b', 'mind'),
-               ('#orientacion', 'Decidir qué estudiar', 'Test vocacional, universidades y nota de acceso.', '1541339907198-e08756dedf3f', 'nexus'),
+intenciones = [('#tests', 'Conocerme mejor', '15 tests validados con el resultado explicado.', '1581404717261-d2a6e9aa3b8a', 'mind'),
+               ('#calma', 'Calmarme ahora', 'Ejercicios guiados de 1 a 8 minutos.', '1557316655-8715fdecd2d1', 'mind'),
+               ('#orientacion', 'Decidir qué estudiar', 'Test vocacional, universidades y nota de acceso.', '1509029032154-54ba8b3216d4', 'nexus'),
                ('#cursos', 'Aprender con un curso', 'Cursos gratis, algunos con certificado.', '1522202176988-66273c2fd55f', 'learn'),
                ('#herramientas', 'Hacer cuentas', 'Calculadoras de salud, dinero y vivienda.', '1579621970563-ebec7560ff3e', 'build'),
                ('#leer', 'Leer e investigar', 'Libros abiertos y artículos científicos.', '1532012197267-da84d127e765', 'live')]
@@ -174,7 +175,7 @@ cuerpo = f'''
 <section class="p-sec" id="herramientas" aria-labelledby="hT">
   <div class="p-in">
     <div class="p-cab"><h2 id="hT">Calculadoras para el día a día</h2><p>Con datos y normas de 2026, calculadas en tu navegador. ¿Tienes una web o un blog? <a href="/insertar/">Insértalas gratis</a>.</p></div>
-    <div class="h-grid">{''.join(f'<div class="h-col"><h3>{E(g)}</h3><ul>' + ''.join(f'<li><a href="{u}">{E(n)}</a></li>' for n, u in L) + '</ul></div>' for g, L in CALC)}</div>
+    <div class="h-grid">{''.join(f'<div class="h-col" style="--c:var(--{HC.get(g, ("nexus", ""))[0]})"><div class="h-foto"><img src="{U(HC.get(g, ("", "1612367980327-7454a7276aa7"))[1], 640)}" alt="" loading="lazy" width="640" height="300"><h3>{E(g)}</h3></div><ul>' + ''.join(f'<li><a href="{u}">{E(n)}</a></li>' for n, u in L) + '</ul></div>' for g, L in CALC)}</div>
   </div>
 </section>
 
@@ -198,16 +199,17 @@ cuerpo = f'''
         <div class="l-cats" id="bhCats"></div>
       </div>
       <div class="l-otros">
-        <a class="l-item" href="/research.html"><b>Research Hub</b><span id="rhTxt">Busca en las 5 bibliotecas del ecosistema a la vez: 25.000 artículos de acceso abierto, de Europe PMC, OpenAlex y PubMed.</span></a>
-        <a class="l-item" href="/articulos/"><b>Artículos</b><span>Guías breves escritas a partir de estudios citados, sin resúmenes inventados.</span></a>
-        <a class="l-item" href="/libros/"><b>Libros recomendados</b><span>Los títulos de psicología que más se leen ahora, con su resumen.</span></a>
-        <a class="l-item" href="/frases/"><b>Frases para pensar</b><span>Citas de autores clásicos, una nueva cada día.</span></a>
+        <a class="l-item" style="--c:var(--nexus)" href="/research.html"><b>Research Hub</b><span id="rhTxt">Busca en las 5 bibliotecas del ecosistema a la vez: 25.000 artículos de acceso abierto, de Europe PMC, OpenAlex y PubMed.</span></a>
+        <a class="l-item" style="--c:var(--mind)" href="/articulos/"><b>Artículos</b><span>Guías breves escritas a partir de estudios citados, sin resúmenes inventados.</span></a>
+        <a class="l-item" style="--c:var(--learn)" href="/libros/"><b>Libros recomendados</b><span>Los títulos de psicología que más se leen ahora, con su resumen.</span></a>
+        <a class="l-item" style="--c:var(--build)" href="/frases/"><b>Frases para pensar</b><span>Citas de autores clásicos, una nueva cada día.</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="p-sec p-suave" id="novedades" aria-labelledby="nT">
+<section class="p-sec p-banda" id="novedades" aria-labelledby="nT">
+  <img class="p-banda-foto" src="{U('1457369804613-52c61a468e7d', 1800)}" alt="" loading="lazy" width="1800" height="900">
   <div class="p-in">
     <div class="p-cab"><h2 id="nT">Lo último en AURZANE</h2><p>Artículos, tests y herramientas nuevos, según se publican.</p></div>
     <ol class="n-lista" id="nLista"><li><a href="/novedades/">Ver todas las novedades</a></li></ol>
@@ -231,10 +233,13 @@ cuerpo = f'''
 </section>
 
 <section class="p-sec p-suave" id="preguntas" aria-labelledby="qT">
-  <div class="p-in p-estrecho">
+  <div class="p-in p-dos p-faq">
+    <div class="p-foto"><img src="{U('1494783367193-149034c05e8f', 1000)}" alt="Una carretera que se pierde hacia las montañas" loading="lazy" width="1000" height="1300"></div>
+    <div>
     <h2 id="qT">Preguntas frecuentes</h2>
     {''.join(f'<details><summary>{E(q)}</summary><p>{a}</p></details>' for q, a in FAQ)}
     <p class="p-nota">¿No está tu pregunta? <a href="/contacto.html">Escríbenos</a>.</p>
+    </div>
   </div>
 </section>
 

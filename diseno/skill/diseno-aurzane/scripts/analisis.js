@@ -67,7 +67,10 @@
     const franja = ['Left', 'Top'].some(l => { const c = rgb(s['border' + l + 'Color']); return c && parseFloat(s['border' + l + 'Width']) >= 3 && sat(c) > .18; });
     const fondoColor = bg && bg.a > .3 && (sat(bg) > .12 || Math.abs(lum(bg) - lum(fondoPagina)) > .25 || (franja && sat(bg) > .03));
     const r = b.getBoundingClientRect();
-    const veredicto = fotos ? 'con foto' : fondoColor ? 'con fondo de color' : acentos >= 3 ? 'con acentos de color' : 'plana';
+    // un panel interior de otro tono (oscuro sobre claro o al revés) que ocupa buena parte del bloque también le da color
+    const panel = [...b.querySelectorAll('*')].some(e => { if (!vis(e)) return false; const c = rgb(getComputedStyle(e).backgroundColor), q = e.getBoundingClientRect();
+      return c && c.a > .8 && q.width * q.height > r.width * r.height * .2 && Math.abs(lum(c) - lum(fondoPagina)) > .3; });
+    const veredicto = fotos ? 'con foto' : (fondoColor || panel) ? 'con fondo de color' : acentos >= 3 ? 'con acentos de color' : 'plana';
     out.secciones.push({el: sel(b), titulo: titulo(b), y: yDe(b), alto: Math.round(r.height), fotos, acentos, veredicto});
   }
 

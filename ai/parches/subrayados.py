@@ -12,6 +12,7 @@ CSS = ("main li>a:not([class]),main :is(nav,td,dd,dt,[class*=card],[class*=tarje
        "main li>a:not([class]),main :is([class*=card],[class*=tarjeta],[class*=lista],[class*=caja],[class*=panel]) li a:not([class]){font-weight:600}"
        "main li>a:not([class]):is(:hover,:focus-visible),main :is(nav,td,dd,dt,[class*=card],[class*=tarjeta],[class*=lista],[class*=grid],[class*=caja],[class*=panel],[class*=kpi]) a:not([class]):is(:hover,:focus-visible)"
        "{text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}"
+       "button.az-fallo{text-decoration:none!important}button.az-fallo:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px}"
        "main p>a:not([class]){text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}")
 INI, FIN = '/*subrayados:inicio*/', '/*subrayados:fin*/'
 
