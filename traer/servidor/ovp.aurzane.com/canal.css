@@ -348,3 +348,7 @@ html.az-claro:not([data-tema="oscuro"]) .cn-card .cn-b.hecho{color:#fff}
 .cn-card .cn-b.hecho.on svg{color:var(--ac)}
 .cn-cab-datos span.tareas{background:#8FD9C9;color:#0E1513;border-color:#8FD9C9}
 @media (max-width:1100px){.cn-rapido-g{grid-template-columns:repeat(6,minmax(150px,1fr));overflow-x:auto}}
+
+/* «Hecha» marcada: texto oscuro también en el tema claro (la regla de arriba lo dejaba blanco sobre verde claro) */
+html.az-claro:not([data-tema="oscuro"]) .cn-card .cn-b.hecho.on{color:var(--cn-ink)}
+.cn-descargas{display:flex;justify-content:flex-end;margin:14px 0 0}
