@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "conectado": true,
  "periodo": [
-  "2026-11-07",
-  "2026-12-04"
+  "2026-11-08",
+  "2026-12-05"
  ],
- "clics": 58,
- "impresiones": 105583,
+ "clics": 60,
+ "impresiones": 104059,
  "consultas": [
   [
    "umich",
@@ -17,7 +17,7 @@
   [
    "ecpi university",
    0,
-   2384,
+   2373,
    7.2
   ],
   [
@@ -29,7 +29,7 @@
   [
    "desales university",
    0,
-   1935,
+   1932,
    3.2
   ],
   [
@@ -113,7 +113,7 @@
   [
    "millsaps college",
    0,
-   865,
+   864,
    6.0
   ],
   [
@@ -137,13 +137,13 @@
   [
    "viterbo university",
    0,
-   787,
+   781,
    8.2
   ],
   [
    "hood college",
    0,
-   776,
+   775,
    7.7
   ],
   [
@@ -185,7 +185,7 @@
   [
    "thomas university",
    0,
-   558,
+   557,
    7.9
   ]
  ],
@@ -193,8 +193,8 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    3,
-   235,
-   9.4
+   240,
+   9.5
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
@@ -206,49 +206,49 @@
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    3,
    49,
-   7.6
+   7.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   511,
-   10.1
+   519,
+   10.3
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2471,
+   2459,
    7.8
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    2,
-   182,
+   178,
    7.5
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   87,
+   92,
    9.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    2,
-   66,
+   79,
    10.2
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/tormento.html",
-   2,
-   40,
-   7.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
    2,
    9,
    14.1
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-abrazame-fuerte.html",
+   2,
+   5,
+   29.8
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
@@ -259,7 +259,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/desales-university/",
    0,
-   1935,
+   1932,
    3.2
   ],
   [
@@ -277,8 +277,8 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
    0,
-   1481,
-   16.8
+   1479,
+   16.7
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/middlebury-college/",
@@ -293,16 +293,16 @@
    8.0
   ],
   [
-   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
-   1,
-   294,
-   42.0
-  ],
-  [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   290,
+   294,
    9.2
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
+   1,
+   293,
+   42.1
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
@@ -313,43 +313,43 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   204,
+   205,
    8.9
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
-   1,
-   181,
-   26.7
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   180,
-   8.0
+   193,
+   8.4
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
+   1,
+   177,
+   26.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
    1,
-   147,
-   30.9
+   142,
+   30.6
   ],
   [
-   "https://nexus.aurzane.com/universidades/notas-de-corte/derecho/",
+   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
    1,
-   124,
-   24.1
+   123,
+   11.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   116,
-   10.1
+   114,
+   10.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   96,
+   95,
    10.3
   ],
   [
@@ -374,177 +374,177 @@
  "paises": [
   [
    "ESP",
-   146,
-   25144,
-   28.7
+   139,
+   24491,
+   28.6
   ],
   [
    "BRA",
    1,
-   20377,
-   16.4
+   20068,
+   15.6
   ],
   [
    "MEX",
-   111,
-   14114,
-   18.6
+   110,
+   13816,
+   18.4
   ],
   [
    "USA",
-   28,
-   10134,
-   20.4
+   26,
+   9929,
+   20.0
   ],
   [
    "ECU",
-   71,
-   8600,
-   13.3
-  ],
-  [
-   "COL",
-   42,
-   5835,
-   21.7
+   66,
+   8305,
+   13.4
   ],
   [
    "ARG",
-   36,
-   5823,
-   20.2
+   38,
+   5731,
+   20.0
   ],
   [
    "PER",
-   59,
-   5757,
+   56,
+   5726,
    11.4
   ],
   [
+   "COL",
+   40,
+   5670,
+   21.5
+  ],
+  [
    "CHL",
-   24,
-   3572,
-   21.7
+   23,
+   3458,
+   21.1
   ],
   [
    "VEN",
-   19,
-   2138,
-   18.9
+   18,
+   2087,
+   18.4
   ],
   [
    "RUS",
    2,
-   1937,
-   16.4
+   1895,
+   15.4
   ],
   [
    "BGD",
    0,
-   1871,
-   10.5
+   1852,
+   9.9
   ],
   [
    "BOL",
-   14,
-   1627,
-   12.1
+   15,
+   1600,
+   12.0
   ],
   [
    "MAR",
    1,
-   1464,
-   7.0
+   1462,
+   6.9
   ],
   [
    "ITA",
    1,
-   1364,
-   23.1
+   1351,
+   22.8
   ],
   [
    "DEU",
-   1,
-   1241,
-   22.5
+   2,
+   1223,
+   22.1
   ],
   [
    "DOM",
    14,
-   1152,
-   10.3
+   1149,
+   9.9
   ],
   [
    "UKR",
    1,
-   838,
-   15.4
-  ],
-  [
-   "GBR",
-   2,
-   817,
-   18.5
+   832,
+   15.2
   ],
   [
    "BEL",
    0,
-   812,
+   811,
    6.9
+  ],
+  [
+   "GBR",
+   2,
+   800,
+   18.1
   ],
   [
    "PRY",
    7,
-   788,
-   13.1
+   770,
+   12.9
   ],
   [
    "PAN",
    6,
-   663,
-   13.9
+   647,
+   13.5
   ],
   [
    "GTM",
    9,
-   635,
-   16.4
+   621,
+   16.3
   ],
   [
    "URY",
    9,
-   620,
-   12.9
-  ],
-  [
-   "CRI",
-   8,
-   551,
-   16.3
+   608,
+   13.0
   ],
   [
    "CAN",
    2,
-   548,
-   18.5
+   537,
+   18.3
+  ],
+  [
+   "CRI",
+   7,
+   535,
+   16.0
   ],
   [
    "NLD",
    2,
-   530,
-   24.2
+   525,
+   23.8
   ],
   [
    "BGR",
    0,
-   495,
-   6.8
+   494,
+   6.7
   ],
   [
    "SLV",
    4,
-   490,
-   17.4
+   476,
+   17.6
   ],
   [
    "TUN",
@@ -554,6 +554,31 @@
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-08",
+   "Puerto Rico",
+   "Carreras técnicas universitarias en Puerto Rico: guía y opciones"
+  ],
+  [
+   "2026-12-08",
+   "Puerto Rico",
+   "Lista de carreras universitarias en Puerto Rico: cómo elegir carrera"
+  ],
+  [
+   "2026-12-08",
+   "Nicaragua",
+   "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión"
+  ],
+  [
+   "2026-12-08",
+   "Guatemala",
+   "Exámenes de admisión en la universidad en Guatemala: Guía y claves"
+  ],
+  [
+   "2026-12-08",
+   "Guatemala",
+   "Cómo elegir carrera universitaria en Guatemala sin equivocarte"
+  ],
   [
    "2026-12-07",
    "Honduras",
@@ -588,34 +613,9 @@
    "2026-12-06",
    "El Salvador",
    "Cómo superar el perfeccionismo y ganar bienestar en El Salvador"
-  ],
-  [
-   "2026-12-06",
-   "El Salvador",
-   "Guía de universidades en El Salvador: opciones públicas y privadas"
-  ],
-  [
-   "2026-12-06",
-   "Venezuela",
-   "Cómo manejar la ansiedad y el estrés diario en Venezuela"
-  ],
-  [
-   "2026-12-06",
-   "Venezuela",
-   "Prueba de orientación vocacional en Venezuela: ¿Qué carrera estudiar?"
-  ],
-  [
-   "2026-12-06",
-   "Chile",
-   "Cómo elegir carrera universitaria en Chile: guía vocacional y test práctico"
-  ],
-  [
-   "2026-12-06",
-   "Chile",
-   "Guía de universidades en Concepción y opciones para elegir carrera en Chile"
   ]
  ],
- "fichas_ampliadas": 35,
+ "fichas_ampliadas": 37,
  "cambios_titulos": [
   [
    "2026-12-07",
@@ -740,54 +740,54 @@
  ],
  "temas_nuevos": [
   [
-   "2026-12-07",
-   "oral roberts university carreras",
-   "Cómo elegir carrera universitaria en Honduras con éxito"
+   "2026-12-08",
+   "carreras tecnicas universitarias puerto rico",
+   "Carreras técnicas universitarias en Puerto Rico: guía y opciones"
   ],
   [
-   "2026-12-07",
-   "el camino de las lagrimas",
-   "Cómo superar el duelo y la pérdida: guía psicológica en Honduras"
+   "2026-12-08",
+   "lista de carreras universitarias en puerto rico",
+   "Lista de carreras universitarias en Puerto Rico: cómo elegir carrera"
   ],
   [
-   "2026-12-07",
-   "un grito desesperado carlos cuauhtémoc sánchez",
-   "Cómo elegir carrera universitaria en Bolivia sin caer en la presión familiar"
+   "2026-12-08",
+   "dass 21",
+   "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión"
   ],
   [
-   "2026-12-07",
-   "cuantas universidades hay en santa cruz",
-   "Universidades en Santa Cruz de la Sierra: guía para bachilleres de Bolivia"
+   "2026-12-08",
+   "universidad guatemala",
+   "Exámenes de admisión en la universidad en Guatemala: Guía y claves"
   ],
   [
-   "2026-12-07",
-   "relajación muscular progresiva",
-   "Técnica de relajación muscular progresiva de Jacobson en España"
+   "2026-12-08",
+   "carreras universitarias en guatemala",
+   "Cómo elegir carrera universitaria en Guatemala sin equivocarte"
   ],
   [
-   "2026-12-07",
-   "influencia la psicología de la persuasión",
-   "Psicología de la persuasión en España: Claves y técnicas efectivas"
+   "2026-12-08",
+   "midland university",
+   "Midland University: Programas académicos y orientación universitaria"
   ],
   [
-   "2026-12-07",
-   "faculdades em sao paulo",
-   "Estudiar en São Paulo: Mejores Universidades y Carreras"
+   "2026-12-08",
+   "eureka college",
+   "Eureka College: Historia, carreras y guía de admisión universitaria"
   ],
   [
-   "2026-12-07",
-   "faculdades em campinas",
-   "Universidades en Campinas: Oferta Académica y Guía"
+   "2026-12-08",
+   "daly college",
+   "Daly College: Oferta educativa, requisitos y programas de estudio"
   ],
   [
-   "2026-12-07",
-   "certificación leed ahorro agua (muy buscado en este sector)",
-   "Certificación LEED: Eficiencia Hídrica y Sostenibilidad"
+   "2026-12-08",
+   "catawba college",
+   "Catawba College: Carreras, becas y proceso de admisión"
   ],
   [
-   "2026-12-07",
-   "doble grado en ade y derecho nota de corte",
-   "Doble Grado en ADE y Derecho: Notas de Corte y Salidas"
+   "2026-12-08",
+   "kilgore college",
+   "Kilgore College: Oferta académica, admisión y vida en el campus"
   ]
  ]
 }
