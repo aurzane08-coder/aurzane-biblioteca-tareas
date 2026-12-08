@@ -84,7 +84,7 @@
   "receta": "relanzar_marketing",
   "motivo": "El script de Python para Telegram ha fallado y el reintento automático no lo ha solucionado.",
   "explicacion": "Causa probable: un error temporal en la API de Telegram o un fallo en la lectura del archivo JSON con los libros diarios. Para solucionarlo a mano, accede al repositorio en GitHub, revisa los logs detallados del flujo en GitHub Actions, comprueba que el token de la API de Telegram sigue siendo válido y ejecuta el script manualmente desde tu terminal local.",
-  "ok": 0,
+  "ok": 1,
   "fallo": 1,
   "fecha": "2026-11-16",
   "ejemplo": "La automatización «Telegram libro del día» falla y el reintento no lo arregló."
