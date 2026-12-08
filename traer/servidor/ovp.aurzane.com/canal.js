@@ -44,15 +44,15 @@
   };
   var TIPOS = {
     charla: { n: 'Charla', pl: 'Charlas', c: '#A9C6F5', c2: '#2457B0', ayuda: 'Una universidad, un profesional o un exalumno viene a contar algo.' },
-    feria: { n: 'Feria', pl: 'Ferias', c: '#F2D06B', c2: '#7A5B00', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
+    feria: { n: 'Feria', pl: 'Ferias', c: '#DED2BA', c2: '#6C5F43', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
     beca: { n: 'Beca', pl: 'Becas', c: '#C9B2F7', c2: '#6A41C4', ayuda: 'Becas, ayudas o programas para seguir estudiando.' },
     plazo: { n: 'Plazo', pl: 'Plazos', c: '#F5A05A', c2: '#A84B0C', ayuda: 'Una fecha límite: inscripciones, exámenes o entrega de papeles.' },
-    aviso: { n: 'Aviso', pl: 'Avisos', c: '#E8DFC9', c2: '#6B5E40', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
+    aviso: { n: 'Aviso', pl: 'Avisos', c: '#E2E0D8', c2: '#6B5E40', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
   };
   var ORDEN = ['charla', 'feria', 'beca', 'plazo', 'aviso'];
   function vars(tipo) { var t = TIPOS[tipo] || TIPOS.aviso; return '--t:' + t.c + ';--t2:' + t.c2; }
   function iniciales(n) { var p = String(n || '?').trim().split(/\s+/); return ((p[0] || '?')[0] + (p[1] ? p[1][0] : '')).toUpperCase(); }
-  var AVC = ['#2457B0', '#6A41C4', '#A84B0C', '#1F6B52', '#7A5B00', '#8A3B5E'];
+  var AVC = ['#2457B0', '#6A41C4', '#A84B0C', '#1F6B52', '#6C5F43', '#8A3B5E'];
   function avatar(n) { var h = 0; String(n || '').split('').forEach(function (c) { h = (h * 31 + c.charCodeAt(0)) >>> 0; }); return '<span class="cn-av" style="background:' + AVC[h % AVC.length] + '" aria-hidden="true">' + E(iniciales(n)) + '</span>'; }
   var MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 
