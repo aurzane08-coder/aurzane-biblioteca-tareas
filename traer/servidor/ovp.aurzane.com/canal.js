@@ -18,6 +18,8 @@
     rapido_beca: [['photo-1498079022511-d15614cb1c02', 'Cole Keister']], rapido_plazo: [['photo-1462642109801-4ac2971a3a51', 'Aaron Burden']],
     rapido_aviso: [['photo-1577896851231-70ef18881754', 'National Cancer Institute']],
     portada: [['photo-1594122230689-45899d9e6f69', 'Wan San Yip'], ['photo-1583373834259-46cc92173cb7', 'Camilo Botia'], ['photo-1633734973050-d6499a977c17', 'Emmanuel Offei']],
+    tarea: [['photo-1585336261022-680e295ce3fe', 'Liviu C.'], ['photo-1639705124644-d9e8f0ae0cab', 'Derek Prince Ministries'], ['photo-1531087131490-07836ca4341d', 'Trey Gibson']],
+    rapido_tarea: [['photo-1496181133206-80ce9b88a853', 'Kari Shea']],
     orienta: [['photo-1758600435260-0ff6e67f42a9', 'Vitaly Gariev'], ['photo-1509029032154-54ba8b3216d4', 'Laurenz Kleinheider']],
     aviso: [['photo-1580582932707-520aed937b7b', 'Ivan Aleksic'], ['photo-1543269865-cbf427effbad', 'Brooke Cagle'], ['photo-1503676260728-1c00da094a0b', 'Element5 Digital']]
   };
@@ -29,6 +31,7 @@
     feria: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2 10l10-7 10 7"/></svg>',
     beca: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>',
     plazo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>',
+    tarea: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 12l2 2 4-4"/></svg>',
     reloj: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
     lugar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',
     curso: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4a3.5 3.5 0 010 7M22 20c0-3-2-5-5-5.7"/></svg>',
@@ -43,13 +46,14 @@
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/></svg>'
   };
   var TIPOS = {
+    tarea: { n: 'Tarea', pl: 'Tareas', c: '#8FD9C9', c2: '#0F6B5C', ayuda: 'Algo que deben hacer o entregar en una fecha. Lo marcan como hecho y ves quién falta.' },
     charla: { n: 'Charla', pl: 'Charlas', c: '#A9C6F5', c2: '#2457B0', ayuda: 'Una universidad, un profesional o un exalumno viene a contar algo.' },
     feria: { n: 'Feria', pl: 'Ferias', c: '#DED2BA', c2: '#6C5F43', ayuda: 'Feria de universidades, casa abierta o visita a un campus.' },
     beca: { n: 'Beca', pl: 'Becas', c: '#C9B2F7', c2: '#6A41C4', ayuda: 'Becas, ayudas o programas para seguir estudiando.' },
     plazo: { n: 'Plazo', pl: 'Plazos', c: '#F5A05A', c2: '#A84B0C', ayuda: 'Una fecha límite: inscripciones, exámenes o entrega de papeles.' },
     aviso: { n: 'Aviso', pl: 'Avisos', c: '#E2E0D8', c2: '#6B5E40', ayuda: 'Cualquier otra cosa que tus estudiantes deban saber.' }
   };
-  var ORDEN = ['charla', 'feria', 'beca', 'plazo', 'aviso'];
+  var ORDEN = ['tarea', 'charla', 'feria', 'beca', 'plazo', 'aviso'];
   function vars(tipo) { var t = TIPOS[tipo] || TIPOS.aviso; return '--t:' + t.c + ';--t2:' + t.c2; }
   function iniciales(n) { var p = String(n || '?').trim().split(/\s+/); return ((p[0] || '?')[0] + (p[1] ? p[1][0] : '')).toUpperCase(); }
   var AVC = ['#2457B0', '#6A41C4', '#A84B0C', '#1F6B52', '#6C5F43', '#8A3B5E'];
@@ -58,7 +62,9 @@
 
   function d0(d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
   function dias(f) { return Math.round((d0(f) - d0(new Date())) / 864e5); }
-  function pasado(p) { return p.fecha && new Date(p.fecha).getTime() < Date.now() - 3 * 36e5; }
+  function vencido(p) { return p.fecha && new Date(p.fecha).getTime() < Date.now() - 3 * 36e5; }
+  // una tarea sin hacer nunca pasa al desplegable de «Ya pasaron»: sigue a la vista, marcada como vencida
+  function pasado(p) { return vencido(p) && !(p.tipo === 'tarea' && p.mi_hecho === false); }
   function hora(f) { var d = new Date(f); return (d.getHours() || d.getMinutes()) ? d.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : ''; }
   function fechaLarga(f) {
     var d = new Date(f), t = d.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }), h = hora(f);
@@ -67,6 +73,11 @@
   }
   function relativo(p) {
     var n = dias(p.fecha);
+    if (p.tipo === 'tarea') {
+      if (p.mi_hecho) return 'Hecha';
+      if (n < 0) return 'Entrega vencida';
+      if (n === 0) return 'Se entrega hoy'; if (n === 1) return 'Se entrega mañana'; return 'Se entrega en ' + n + ' días';
+    }
     if (p.tipo === 'plazo') {
       if (n < 0) return 'Plazo cerrado';
       if (n === 0) return 'Cierra hoy'; if (n === 1) return 'Cierra mañana'; return 'Cierra en ' + n + ' días';
@@ -119,6 +130,7 @@
     var marcas = '';
     if (p.fijada) marcas += '<span class="cn-marca">Fijado</span>';
     if (modo === 'est' && !p.vista) marcas += '<span class="cn-marca nuevo">Nuevo</span>';
+    if (modo === 'est' && p.tipo === 'tarea') marcas += p.mi_hecho ? '<span class="cn-marca hecha">Hecha</span>' : vencido(p) ? '<span class="cn-marca vencida">Vencida</span>' : '';
     if (modo === 'dece' && p.retirado) marcas += '<span class="cn-marca">Retirado</span>';
     if (modo === 'dece' && p.curso) marcas += '<span class="cn-marca">' + E(p.curso) + '</span>';
     var ticket = '';
@@ -147,6 +159,7 @@
 
   function accionesEst(p, past, o) {
     var a = '<div class="cn-acc">';
+    if (p.tipo === 'tarea') a += '<button type="button" class="cn-b s hecho' + (p.mi_hecho ? ' on' : '') + '" data-acc="hecho" aria-pressed="' + !!p.mi_hecho + '">' + I.ir + (p.mi_hecho ? 'Hecha' : 'Marcar como hecha') + '</button>';
     a += '<button type="button" class="cn-b s' + (p.mi_util ? ' on' : '') + '" data-acc="util" aria-pressed="' + !!p.mi_util + '">' + I.util + 'Me sirve' + (p.util ? ' <span class="n">' + p.util + '</span>' : '') + '</button>';
     if ((p.tipo === 'charla' || p.tipo === 'feria') && !past)
       a += '<button type="button" class="cn-b s' + (p.mi_asistire ? ' on' : '') + '" data-acc="asistire" aria-pressed="' + !!p.mi_asistire + '">' + I.ir + (p.mi_asistire ? 'Me apunté' : 'Voy a ir') + (p.asistire ? ' <span class="n">' + p.asistire + '</span>' : '') + '</button>';
@@ -160,8 +173,31 @@
     return a;
   }
 
+  function accionesDeceBotones(p) {
+    var a = '';
+    a += '<div class="cn-acc">';
+    if (p.retirado) a += '<button type="button" class="cn-b s" data-acc="recuperar">Volver a publicar</button>';
+    else {
+      a += '<button type="button" class="cn-b s" data-acc="editar">' + I.lapiz + 'Editar</button>';
+      a += '<button type="button" class="cn-b s" data-acc="' + (p.fijada ? 'desfijar' : 'fijar') + '">' + I.pin + (p.fijada ? 'Quitar de arriba' : 'Fijar arriba') + '</button>';
+      a += '<span data-conf><button type="button" class="cn-b s peligro" data-acc="retirar">Retirar</button></span>';
+    }
+    a += '</div><p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado ' + hace(p.editado) : '') + '</p>';
+        return a;
+  }
+
   function accionesDece(p, o) {
     var tot = o.total || 0, pct = tot ? Math.min(100, Math.round(p.vistas / tot * 100)) : 0, evento = p.tipo === 'charla' || p.tipo === 'feria';
+    if (p.tipo === 'tarea') {
+      var dest = p.destinatarios || 0, pctH = dest ? Math.min(100, Math.round(p.hecho / dest * 100)) : 0;
+      var t = '<div class="cn-stats" role="group" aria-label="Cómo va esta tarea" style="grid-template-columns:repeat(3,minmax(0,1fr))">' +
+        '<div><b>' + p.hecho + '<small style="font-size:.7em;color:var(--cn-ink3)">/' + dest + '</small></b><span>la hicieron</span></div>' +
+        '<div><b>' + p.vistas + '</b><span>la vieron</span></div><div><b>' + p.preguntas + '</b><span>' + (p.preguntas === 1 ? 'pregunta' : 'preguntas') + '</span></div></div>' +
+        '<div class="cn-barra" aria-hidden="true"><i style="width:' + pctH + '%"></i></div>';
+      if (p.hicieron && p.hicieron.length) t += '<details><summary>Quién la hizo (' + p.hicieron.length + ')</summary><ul class="cn-lista">' + p.hicieron.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
+      if (p.faltan && p.faltan.length) t += '<details><summary>Les falta (' + p.faltan.length + ')</summary><ul class="cn-lista">' + p.faltan.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
+      return t + accionesDeceBotones(p);
+    }
     var a = '<div class="cn-stats" role="group" aria-label="Cómo va esta publicación" style="grid-template-columns:repeat(' + (evento ? 4 : 3) + ',minmax(0,1fr))">' +
       '<div><b>' + p.vistas + (tot ? '<small style="font-size:.7em;color:var(--cn-ink3)">/' + tot + '</small>' : '') + '</b><span>la vieron</span></div>' +
       '<div><b>' + p.util + '</b><span>les sirve</span></div>' +
@@ -171,14 +207,7 @@
     if (evento && p.asistentes && p.asistentes.length)
       a += '<details><summary>Quién va a ir (' + p.asistentes.length + ')</summary><ul class="cn-lista">' +
         p.asistentes.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
-    a += '<div class="cn-acc">';
-    if (p.retirado) a += '<button type="button" class="cn-b s" data-acc="recuperar">Volver a publicar</button>';
-    else {
-      a += '<button type="button" class="cn-b s" data-acc="editar">' + I.lapiz + 'Editar</button>';
-      a += '<button type="button" class="cn-b s" data-acc="' + (p.fijada ? 'desfijar' : 'fijar') + '">' + I.pin + (p.fijada ? 'Quitar de arriba' : 'Fijar arriba') + '</button>';
-      a += '<span data-conf><button type="button" class="cn-b s peligro" data-acc="retirar">Retirar</button></span>';
-    }
-    a += '</div><p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado ' + hace(p.editado) : '') + '</p>';
+    a += accionesDeceBotones(p);
     return a;
   }
 
@@ -198,11 +227,11 @@
     }
     function tira() {
       if (!o.tira) return;
-      var n = (C && C.nuevas) || 0, r = (C && C.respuestas) || 0;
-      if (!C || (!n && !r)) { o.tira.innerHTML = ''; ver(o.tira, false); return; }
-      var partes = []; if (n) partes.push(n === 1 ? '1 publicación nueva' : n + ' publicaciones nuevas'); if (r) partes.push(r === 1 ? '1 respuesta de tu DECE' : r + ' respuestas de tu DECE');
+      var n = (C && C.nuevas) || 0, r = (C && C.respuestas) || 0, tz = (C && C.tareas) || 0;
+      if (!C || (!n && !r && !tz)) { o.tira.innerHTML = ''; ver(o.tira, false); return; }
+      var partes = []; if (tz) partes.push(tz === 1 ? '1 tarea por hacer' : tz + ' tareas por hacer'); if (n) partes.push(n === 1 ? '1 publicación nueva' : n + ' publicaciones nuevas'); if (r) partes.push(r === 1 ? '1 respuesta de tu DECE' : r + ' respuestas de tu DECE');
       ver(o.tira, true);
-      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img class="fondo" src="' + foto('portada', 2, 900).url + '" alt="" onerror="this.style.display=\'none\'"><span class="tx"><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(' y ')) + '</span></span><span class="ir">Ver ahora</span></button>';
+      o.tira.innerHTML = '<button type="button" class="cn-tira cn"><img class="fondo" src="' + foto('portada', 2, 900).url + '" alt="" onerror="this.style.display=\'none\'"><span class="tx"><b>Novedades de ' + E(C.nombre + (C.subtitulo ? ' ' + C.subtitulo : '')) + '</b><span>' + E(partes.join(', ').replace(/, ([^,]*)$/, ' y $1')) + '</span></span><span class="ir">Ver ahora</span></button>';
       o.tira.querySelector('button').onclick = function () { if (o.irA) o.irA(); };
     }
 
@@ -230,11 +259,12 @@
       var act = P.filter(function (p) { return !pasado(p) && (filtro === 'todo' || p.tipo === filtro); });
       var pas = P.filter(function (p) { return pasado(p); });
       var fc = foto('portada', 1, 1600), nNuevas = P.filter(function (p) { return !p.vista; }).length;
-      var prox = P.filter(function (p) { return p.fecha && !pasado(p); }).sort(function (a, b) { return new Date(a.fecha) - new Date(b.fecha); })[0];
+      var prox = P.filter(function (p) { return p.fecha && !pasado(p) && !(p.tipo === 'tarea' && p.mi_hecho); }).sort(function (a, b) { return new Date(a.fecha) - new Date(b.fecha); })[0];
       var h = '<header class="cn-cab"><img class="fondo" src="' + fc.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fc.autor) + ' / Unsplash</span><div class="cn-cab-in">' +
         (C.escudo ? '<img class="esc" src="' + E(C.escudo) + '" alt="Escudo de ' + E(nom) + '">' : '') +
-        '<div class="txt"><h2>Canal de ' + E(nom) + '</h2><p>Charlas, ferias, becas y plazos que publica tu DECE para ti. Pregunta lo que quieras: solo te lee tu orientador.</p>' +
+        '<div class="txt"><h2>Canal de ' + E(nom) + '</h2><p>Tareas, charlas, ferias, becas y plazos que publica tu DECE para ti. Pregunta lo que quieras: solo te lee tu orientador.</p>' +
         '<div class="cn-cab-datos">' + (nNuevas ? '<span><b>' + nNuevas + '</b> ' + (nNuevas === 1 ? 'novedad' : 'novedades') + '</span>' : '<span>Estás al día</span>') +
+        (function () { var nt = P.filter(function (p) { return p.tipo === 'tarea' && !p.mi_hecho; }).length; return nt ? '<span class="tareas">' + I.tarea + nt + (nt === 1 ? ' tarea por hacer' : ' tareas por hacer') + '</span>' : ''; })() +
         (prox ? '<span>' + I[prox.tipo] + E(TIPOS[prox.tipo].n) + ': ' + E(relativo(prox).toLowerCase()) + '</span>' : '') +
         '<span>' + P.filter(function (p) { return !pasado(p); }).length + ' en el canal</span></div></div></div></header>';
       var tipos = ORDEN.filter(function (k) { return cuentas[k]; });
@@ -309,12 +339,13 @@
       if (acc !== 'cal') cerrarPops(el);
       if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
       if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
-      if (acc === 'util' || acc === 'asistire') {
+      if (acc === 'util' || acc === 'asistire' || acc === 'hecho') {
         if (!p) return; var on = !(acc === 'util' ? p.mi_util : p.mi_asistire);
         bloquear(b, true);
         var r = await sb.rpc('canal_reaccionar', { p_id: id, p_tipo: acc, p_on: on });
         if (r.error) { bloquear(b, false); toast(errTxt(r.error), 'error'); return; }
         p['mi_' + acc] = on; p[acc] = r.data.total;
+        if (acc === 'hecho') { toast(on ? 'Tarea marcada como hecha. Tu orientador lo verá.' : 'Tarea marcada como pendiente.'); if (C) { C.tareas = Math.max(0, (C.tareas || 0) + (on ? -1 : 1)); tira(); } if (pasado(p) !== !!card.closest('details')) { pintar(); return; } }
         if (acc === 'asistire') toast(on ? 'Apuntado. Tu orientador sabrá que vas a ir.' : 'Ya no estás apuntado.');
         var nueva = document.createElement('div'); nueva.innerHTML = tarjeta(p, 'est'); card.replaceWith(nueva.firstChild);
         var nb = el.querySelector('.cn-card[data-id="' + id + '"] [data-acc=' + acc + ']'); if (nb) nb.focus();
@@ -367,7 +398,7 @@
         pas = P.filter(function (p) { return !p.retirado && pasado(p); });
       var fh = foto('portada', 0, 1800), nom = (col.nombre || '') + (col.subtitulo ? ' ' + col.subtitulo : '');
       var h = '<header class="cn-hero"><img class="fondo" src="' + fh.url + '" alt="" onerror="this.style.display=\'none\'"><span class="credito">Foto: ' + E(fh.autor) + ' / Unsplash</span>' +
-        '<div class="cn-hero-in"><div class="txt"><p class="cn-hero-sup">' + E(nom) + '</p><h2>Canal del colegio</h2><p>Publica charlas, ferias, becas y plazos. Tus estudiantes los ven al momento en su portal, se apuntan y te preguntan en privado.</p></div>' +
+        '<div class="cn-hero-in"><div class="txt"><p class="cn-hero-sup">' + E(nom) + '</p><h2>Canal del colegio</h2><p>Publica tareas, charlas, ferias, becas y plazos. Tus estudiantes los ven al momento en su portal, se apuntan y te preguntan en privado.</p></div>' +
         '<div class="cn-hero-datos"><div><b>' + act.length + '</b><span>' + (act.length === 1 ? 'publicación activa' : 'publicaciones activas') + '</span></div>' +
         '<button type="button" data-tab="preg" class="' + (np ? 'alerta' : '') + '"><b>' + np + '</b><span>' + (np === 1 ? 'pregunta sin responder' : 'preguntas sin responder') + '</span></button>' +
         '<div><b>' + (D.estudiantes || 0) + '</b><span>' + (D.estudiantes === 1 ? 'estudiante lo ve' : 'estudiantes lo ven') + '</span></div></div></div></header><div class="cn-in">';
@@ -433,7 +464,7 @@
       document.getElementById('cnPrev').innerHTML = tarjeta(p, 'prev');
       document.getElementById('cnTitN').textContent = edit.titulo.length + ' / 120';
       document.getElementById('cnCueN').textContent = edit.cuerpo.length + ' / 2000';
-      document.getElementById('cnFechaL').textContent = edit.tipo === 'plazo' ? 'Fecha límite' : (edit.tipo === 'charla' || edit.tipo === 'feria') ? 'Fecha y hora' : 'Fecha (opcional)';
+      document.getElementById('cnFechaL').textContent = edit.tipo === 'tarea' ? 'Fecha de entrega' : edit.tipo === 'plazo' ? 'Fecha límite' : (edit.tipo === 'charla' || edit.tipo === 'feria') ? 'Fecha y hora' : 'Fecha (opcional)';
       var fs = FOTOS[edit.tipo] || FOTOS.aviso;
       document.getElementById('cnFotos').innerHTML = fs.map(function (x, i) { return '<button type="button" data-foto="' + i + '" aria-pressed="' + ((edit.foto % fs.length) === i) + '" aria-label="Foto ' + (i + 1) + ' de ' + E(x[1]) + '"><img src="' + foto(edit.tipo, i, 200).url + '" alt=""></button>'; }).join('');
     }
@@ -454,7 +485,8 @@
         ev.preventDefault(); leerEd();
         var msg = document.getElementById('cnEdMsg'), errs = [];
         if (edit.titulo.trim().length < 4) errs.push(['cnTit', 'Escribe un título (mínimo 4 letras).']);
-        if ((edit.tipo === 'charla' || edit.tipo === 'feria' || edit.tipo === 'plazo') && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha: tus estudiantes la necesitan para no perdérsela.']);
+        if (edit.tipo === 'tarea' && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha de entrega de la tarea.']);
+        else if ((edit.tipo === 'charla' || edit.tipo === 'feria' || edit.tipo === 'plazo') && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha: tus estudiantes la necesitan para no perdérsela.']);
         if (edit.enlace && !/^(https?:\/\/)?[^\s\/$.?#][^\s]*\.[^\s]+$/i.test(edit.enlace)) errs.push(['cnEnl', 'El enlace no parece una dirección web. Cópialo desde la barra del navegador.']);
         if (errs.length) { msg.className = 'cn-msg err'; msg.textContent = errs.map(function (x) { return x[1]; }).join(' '); document.getElementById(errs[0][0]).focus(); return; }
         var b = f.querySelector('[type=submit]'); bloquear(b, true, edit.id ? 'Guardando…' : 'Publicando…');
