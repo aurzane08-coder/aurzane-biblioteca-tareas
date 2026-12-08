@@ -16,7 +16,7 @@ concurrency: revision-diseno
 jobs:
   revisar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,13 +27,31 @@ jobs:
         run: |
           pip install -q playwright pillow
           python -m playwright install --with-deps chromium >/dev/null
+      - name: Copia completa de la web (HTML, JS, CSS, JSON y SVG) desde el servidor
+        env:
+          SG_KEY: ${{ secrets.SG_KEY }}
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PASS: ${{ secrets.SG_PASS }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          for dom in aurzane.com mind.aurzane.com nexus.aurzane.com live.aurzane.com learn.aurzane.com build.aurzane.com ovp.aurzane.com; do
+            mkdir -p "espejo/$dom"
+            rsync -az --max-size=4m -e "$SSH" --exclude='eliminar/' --exclude='privado*' --exclude='.well-known/' \
+              --include='*/' --include='*.html' --include='*.js' --include='*.mjs' --include='*.css' --include='*.json' --include='*.svg' --include='*.webmanifest' \
+              --exclude='*' --prune-empty-dirs "$SG_USER@$SG_HOST:www/$dom/public_html/" "espejo/$dom/" || echo "copia incompleta de $dom"
+          done
+          du -sh espejo; find espejo -name '*.html' | wc -l
       - name: Revisar
         run: |
           S=diseno/skill/diseno-aurzane/scripts/revisar_diseno.py
           if [ -n "${{ github.event.inputs.paginas }}" ]; then
-            python3 $S ${{ github.event.inputs.paginas }} --espejo traer/servidor --salida revision --esperar 1500
+            python3 $S ${{ github.event.inputs.paginas }} --espejo espejo --salida revision --esperar 1500
           else
-            python3 $S --todo-espejo --espejo traer/servidor --salida revision --esperar 1500
+            python3 $S --todo-espejo --muestra 260 --espejo espejo --temas claro,oscuro --anchos 1280,390 --salida revision --esperar 1500
           fi
           python3 diseno/resumen_revision.py revision/informe.json > resumen.md
       - uses: actions/upload-artifact@v4

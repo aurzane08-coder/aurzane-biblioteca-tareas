@@ -11,6 +11,7 @@ Opciones:
   --espejo DIR        sirve https://*.aurzane.com/... desde la copia local del servidor (traer/servidor): sirve en el sandbox,
                       que no llega a aurzane.com. Las fotos externas se sustituyen por una imagen neutra (solo para la prueba).
   --todo-espejo       revisa TODAS las páginas .html de la copia del servidor (toda la web)
+  --muestra N         con muchas páginas de la misma plantilla, revisa como mucho N, unas pocas de cada tipo
   --lista ARCHIVO     una página por línea: URL completa o «dominio/ruta.html» (formato de traer/lista.txt)
   --rutas ARCHIVO     .py con `async def rutas(page, errores)` para dar datos de prueba (sesión, Supabase…); manda sobre --espejo
   --antes "JS"        código a ejecutar tras cargar (abrir una pestaña, una página interna…)
@@ -75,7 +76,7 @@ def fuentes_locales():
     return (m if os.path.exists(m) else None), (s if os.path.exists(s + 'normal.woff2') else None), (sb if os.path.exists(sb) else None)
 
 
-async def rutas_espejo(page, espejo, neutra, fuentes):
+async def rutas_espejo(page, espejo, neutra, fuentes, faltan):
     manrope, serif, supa = fuentes
     async def r(route):
         u = route.request.url; host = re.sub(r'^https?://', '', u).split('/')[0].split(':')[0]
@@ -89,9 +90,10 @@ async def rutas_espejo(page, espejo, neutra, fuentes):
             f = os.path.join(espejo, host, ruta.lstrip('/'))
             if not os.path.splitext(f)[1] and os.path.exists(f + '.html'): f += '.html'
             if os.path.isfile(f): return await route.fulfill(path=f, content_type=mimetypes.guess_type(f)[0] or 'text/html')
+            if re.search(r'\.(jpe?g|png|webp|avif|gif|svg|ico)$', ruta): return await route.fulfill(path=neutra, content_type='image/jpeg')
+            faltan.append(host + ruta)   # la copia del servidor no tiene este archivo: lo que falle por él no es un fallo de la web
             if ruta.endswith(('.js', '.mjs')): return await route.fulfill(body='', content_type='application/javascript')
             if ruta.endswith('.css'): return await route.fulfill(body='', content_type='text/css')
-            if re.search(r'\.(jpe?g|png|webp|avif|gif)$', ruta): return await route.fulfill(path=neutra, content_type='image/jpeg')
             return await route.fulfill(status=404, body='')
         if 'supabase.co' in u: return await route.fulfill(status=200, content_type='application/json', body='[]')
         if route.request.resource_type == 'image': return await route.fulfill(path=neutra, content_type='image/jpeg')   # fotos de otros sitios (portadas de libros…)
@@ -121,9 +123,9 @@ async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('
     nav = await pw.chromium.launch()
     ctx = await nav.new_context(viewport={'width': ancho, 'height': alto}, device_scale_factor=1, locale='es-ES')
     await ctx.add_cookies([{'name': 'az_tema', 'value': tema, 'domain': '.aurzane.com', 'path': '/'}])
-    pg = await ctx.new_page(); errores = []
+    pg = await ctx.new_page(); errores = []; faltan = []
     pg.on('pageerror', lambda e: errores.append(str(e)[:200]))
-    if args.espejo: await rutas_espejo(pg, args.espejo, neutra, fuentes)
+    if args.espejo: await rutas_espejo(pg, args.espejo, neutra, fuentes, faltan)
     if args.rutas:
         ns = {}; exec(open(args.rutas).read(), ns); await ns['rutas'](pg, errores)
     try: await pg.goto(url, wait_until='load', timeout=45000)
@@ -143,6 +145,9 @@ async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('
     d['pantallas'] = tramos(png, alto, carpeta, base)
     recortes(png, d['secciones'], carpeta, base)
     externos = [e for e in errores if args.espejo and re.search(r'is not defined|Cannot read properties of undefined', e) and re.search(r'QRCode|Chart|gtag|google|lottie|Swiper|marked|DOMPurify|pdfjs', e)]
+    if faltan:   # con archivos que faltan en la copia, los errores y las imágenes vacías no son de fiar: van aparte
+        externos = errores[:]; d['faltan_en_copia'] = sorted(set(faltan))[:30]
+        d['imagenes'] = [im for im in d['imagenes'] if not (im.get('rota') and im['src'].split('#')[0].rstrip('/') == url.split('#')[0].rstrip('/'))]
     d['errores_js'] = [e for e in errores if e not in externos]; d['avisos_espejo'] = externos
     grupos = {}
     for im in d['imagenes']: grupos.setdefault(clave_foto(im['src']), []).append(im)
@@ -203,7 +208,7 @@ def informes(res, carpeta):
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('urls', nargs='*'); ap.add_argument('--salida', default='revision-diseno'); ap.add_argument('--lista', default='')
-    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,390'); ap.add_argument('--espejo', default=''); ap.add_argument('--todo-espejo', action='store_true')
+    ap.add_argument('--temas', default='claro,oscuro'); ap.add_argument('--anchos', default='1280,390'); ap.add_argument('--espejo', default=''); ap.add_argument('--todo-espejo', action='store_true'); ap.add_argument('--muestra', type=int, default=0)
     ap.add_argument('--antes', default=''); ap.add_argument('--vistas', default=''); ap.add_argument('--rutas', default=''); ap.add_argument('--esperar', type=int, default=2500)
     args = ap.parse_args()
     urls = list(args.urls)
@@ -215,6 +220,16 @@ async def main():
         for raiz, _, fs in os.walk(args.espejo):
             for f in sorted(fs):
                 if f.endswith('.html'): urls.append('https://' + os.path.relpath(os.path.join(raiz, f), args.espejo).replace(os.sep, '/'))
+    if args.muestra and len(urls) > args.muestra:
+        # páginas hechas con la misma plantilla (fichas de libros, de universidades…): se revisan unas pocas de cada tipo
+        grupos = {}
+        for u in urls:
+            partes = u.split('//', 1)[1].split('/')
+            clave = (partes[0], partes[1] if len(partes) > 2 else '', len(partes))
+            grupos.setdefault(clave, []).append(u)
+        por = max(1, args.muestra // max(1, len(grupos)))
+        urls = [u for g in grupos.values() for u in sorted(g, key=len)[:max(2, por)]][:args.muestra]
+        print(f'Muestra: {len(urls)} páginas de {sum(len(g) for g in grupos.values())} ({len(grupos)} tipos de página)')
     if not urls: sys.exit('Sin páginas: pasa URLs, --lista o --todo-espejo')
     os.makedirs(args.salida, exist_ok=True)
     neutra = os.path.join(args.salida, '_foto-de-prueba.jpg'); imagen_neutra(neutra)
