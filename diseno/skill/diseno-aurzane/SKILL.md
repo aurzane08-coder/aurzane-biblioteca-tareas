@@ -34,6 +34,8 @@ Colores de categoría (suave / intenso): azul #A9C6F5 / #2457B0, ámbar #F2D06B 
 
 **Texto.** Sin rayas largas (—). Cifras reales redondeadas a la baja («1000+») y entendibles. Otros idiomas con traducción automática, sin archivos duplicados.
 
+**Rendimiento.** La web tiene que ir rápida en un móvil normal: lo principal visible en menos de 2,5 s (LCP), sin saltos al cargar (CLS menor de 0,1), menos de 1800 elementos por página. Fotos con `width` y `height` (o `aspect-ratio`), con `loading="lazy"` las que están más abajo de la primera pantalla y del tamaño en que se ven (Unsplash con `w=` ajustado; nada de fotos de 3000 px en una tarjeta de 300). Scripts con `defer` salvo `aurzane-paleta.js`, que va sin `defer` a propósito para que no parpadee el tema. Nada de librerías nuevas si se puede hacer con lo que ya hay.
+
 **Botones.** Cada botón hace lo que dice y lleva a su sitio al momento. Alto de 40 px en botones (24 px es el mínimo absoluto de accesibilidad, el que vigila el revisor), texto con verbo («Publicar»), sin `alert()` ni `confirm()`: confirmaciones en la página. Errores juntos y junto al botón que los provoca. Estados: normal, encima, pulsado, foco visible y desactivado.
 
 ## 2. Método de revisión (fases)
@@ -47,7 +49,8 @@ Inspirado en las revisiones de diseño de equipos como Stripe, Airbnb o Linear y
 4. **Pulido visual AURZANE.** Las reglas de la sección 1: secciones no planas, colores por categoría, fotos sin repetir, letra, subrayados, mayúsculas, contraste en claro y oscuro.
 5. **Accesibilidad.** Contraste 4,5:1 (3:1 en texto grande y componentes), textos alternativos, botones con texto o etiqueta, orden de tabulación lógico, Escape cierra menús, botones de verdad y no divs.
 6. **Robustez.** Estados vacíos, cargando y error (con «Reintentar»), textos muy largos, listas largas, sin conexión. Nada que gire para siempre.
-7. **Contenido y consola.** Ortografía, sin textos de relleno ni «undefined», sin rayas largas, cifras reales; consola sin errores de JavaScript ni peticiones fallidas.
+7. **Rendimiento.** Los avisos de «Rendimiento» del revisor (saltos al cargar, fotos sin medidas o demasiado grandes, imágenes de abajo sin `lazy`, scripts que frenan, páginas con demasiados elementos) y, en la web real, el tiempo hasta ver lo principal.
+8. **Contenido y consola.** Ortografía, sin textos de relleno ni «undefined», sin rayas largas, cifras reales; consola sin errores de JavaScript ni peticiones fallidas.
 
 **Gravedad** (la misma que usa el revisor):
 - **Bloqueante**: errores de JavaScript, imágenes rotas, textos de relleno, anclas rotas, desborde horizontal, funciones principales que no van. No se entrega con uno solo.
@@ -73,7 +76,7 @@ python3 scripts/revisar_diseno.py "https://ovp.aurzane.com/portal.html?qa=estudi
   --rutas ejemplos/rutas_ovp.py --vistas "inicio=goToPage('resumen');colegio=goToPage('colegio');cuenta=goToPage('cuenta')"
 ```
 
-Avisa de: secciones planas, contraste, fotos repetidas (misma foto aunque cambie el tamaño) y rotas, subrayados fuera de un párrafo, rayas largas, mayúsculas sostenidas, textos de relleno, anclas rotas y enlaces sin destino, botones vacíos o pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca, desbordes y errores de JavaScript.
+Avisa de: secciones planas, rendimiento (saltos al cargar, fotos sin medidas o enormes, imágenes sin lazy, scripts que frenan), contraste, fotos repetidas (misma foto aunque cambie el tamaño) y rotas, subrayados fuera de un párrafo, rayas largas, mayúsculas sostenidas, textos de relleno, anclas rotas y enlaces sin destino, botones vacíos o pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca, desbordes y errores de JavaScript.
 
 Con `--espejo` las fotos externas se cambian por una imagen neutra de prueba: sirve para la estructura, los colores y los avisos, no para juzgar las fotos. Las fotos y el tema real se miran en la web real (siguiente paso).
 
@@ -81,9 +84,13 @@ Con `--espejo` las fotos externas se cambian por una imagen neutra de prueba: si
 
 Cada semana, el workflow `revision-diseno.yml` del repositorio pasa el revisor por toda la web (copia del servidor) y deja el informe como artefacto y el resumen en `diseno/revision/resumen.md`. Antes de trabajar en una página, mira ese resumen: si la página tiene avisos, se arreglan también.
 
-## 4. Antes de entregar
+## 4. Probar con cuentas reales
 
-1. Revisor sin bloqueantes ni importantes en las páginas tocadas, en claro y oscuro, 1280 y 390.
+Las cuentas las abre Adrian: nunca se escriben contraseñas ni se crean cuentas. Si hace falta una sesión (panel del colegio, portal del estudiante), se le pide que entre él en el navegador que se va a usar. Lo que se cree para probar (una tarea, una publicación) lleva «Prueba» en el título, se dice en el informe y se retira al terminar; nada se borra.
+
+## 5. Antes de entregar
+
+1. Revisor sin bloqueantes ni importantes (y los avisos de rendimiento de las páginas tocadas, resueltos) en las páginas tocadas, en claro y oscuro, 1280 y 390.
 2. Todas las capturas de sección y de pantalla miradas, de arriba abajo.
 3. Botones probados.
 4. Comprobación en la web real con el tema claro y las fotos de verdad.

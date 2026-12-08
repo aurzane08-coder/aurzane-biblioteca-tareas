@@ -33,10 +33,31 @@ from PIL import Image, ImageDraw
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 JS = open(os.path.join(AQUI, 'analisis.js'), encoding='utf-8').read().split('*/', 1)[1].strip()
+# Rendimiento: lo que hace lenta o inestable una página (vale en local y en la web real)
+JS_REND = r"""async () => {
+  const r = {cls: 0, lcp: null, nodos: document.getElementsByTagName('*').length, peticiones: performance.getEntriesByType('resource').length,
+    pesoKB: Math.round(performance.getEntriesByType('resource').reduce((a, e) => a + (e.transferSize || e.encodedBodySize || 0), 0) / 1024),
+    sinMedidas: [], grandes: [], sinLazy: [], bloqueantes: []};
+  await new Promise(ok => { try {
+    new PerformanceObserver(l => l.getEntries().forEach(e => { if (!e.hadRecentInput) r.cls += e.value; })).observe({type: 'layout-shift', buffered: true});
+    new PerformanceObserver(l => { const e = l.getEntries().pop(); if (e) r.lcp = Math.round(e.startTime); }).observe({type: 'largest-contentful-paint', buffered: true});
+  } catch (e) {} setTimeout(ok, 400); });
+  r.cls = Math.round(r.cls * 1000) / 1000;
+  const alto = innerHeight;
+  for (const im of document.images) {
+    const b = im.getBoundingClientRect(); if (!b.width) continue;
+    if (!im.getAttribute('width') && !im.getAttribute('height') && !im.style.aspectRatio && getComputedStyle(im).position !== 'absolute' && getComputedStyle(im).aspectRatio === 'auto')
+      r.sinMedidas.push((im.currentSrc || im.src).slice(0, 90));
+    if (im.naturalWidth > Math.max(1600, b.width * 2.5 * devicePixelRatio)) r.grandes.push({src: (im.currentSrc || im.src).slice(0, 90), real: im.naturalWidth, se_ve: Math.round(b.width)});
+    if (b.top + scrollY > alto * 1.5 && im.loading !== 'lazy') r.sinLazy.push((im.currentSrc || im.src).slice(0, 90));
+  }
+  for (const sc of document.head.querySelectorAll('script[src]:not([async]):not([defer]):not([type=module])')) r.bloqueantes.push(sc.src.slice(0, 90));
+  return r;
+}"""
 GRAVEDAD = {
     'bloqueante': ['errores_js', 'rotas', 'relleno', 'anclasRotas', 'desborde'],
     'importante': ['planas', 'contraste', 'repetidas', 'subrayados', 'vacios', 'enlacesMuertos', 'rayas'],
-    'mejora': ['mayusculas', 'pequenos', 'inputsPeq', 'sinAlt', 'fuentes'],
+    'mejora': ['mayusculas', 'pequenos', 'inputsPeq', 'sinAlt', 'fuentes', 'lentitud'],
 }
 NOMBRES = {
     'errores_js': 'Errores de JavaScript', 'rotas': 'Imágenes rotas', 'relleno': 'Textos de relleno o datos sin pintar',
@@ -44,7 +65,7 @@ NOMBRES = {
     'contraste': 'Contraste insuficiente', 'repetidas': 'Imágenes repetidas en la página', 'subrayados': 'Subrayados fuera de sitio',
     'vacios': 'Botones o enlaces sin texto', 'enlacesMuertos': 'Enlaces que no llevan a ningún sitio', 'rayas': 'Rayas largas (—)',
     'mayusculas': 'Etiquetas en mayúsculas sostenidas', 'pequenos': 'Botones pequeños para el dedo', 'inputsPeq': 'Campos con letra menor de 16 px en móvil',
-    'sinAlt': 'Imágenes sin texto alternativo', 'fuentes': 'Fuentes fuera de la marca',
+    'sinAlt': 'Imágenes sin texto alternativo', 'fuentes': 'Fuentes fuera de la marca', 'lentitud': 'Rendimiento (velocidad y saltos al cargar)',
 }
 
 
@@ -139,6 +160,19 @@ async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('
     for y in range(0, h, alto // 2): await pg.evaluate(f'scrollTo(0,{y})'); await pg.wait_for_timeout(110)
     await pg.evaluate('scrollTo(0,0)'); await pg.wait_for_timeout(500)
     d = await pg.evaluate(JS)
+    try: rend = await pg.evaluate(JS_REND)
+    except Exception: rend = {}
+    d['rendimiento'] = rend
+    avisos = []
+    if rend:
+        if rend.get('cls', 0) > 0.1: avisos.append({'texto': f'la página salta al cargar (CLS {rend["cls"]}; bueno: menos de 0,1)'})
+        if rend.get('lcp') and not args.espejo and rend['lcp'] > 2500: avisos.append({'texto': f'lo principal tarda {rend["lcp"]} ms en verse (bueno: menos de 2500)'})
+        if rend.get('nodos', 0) > 1800: avisos.append({'texto': f'{rend["nodos"]} elementos en la página (bueno: menos de 1800)'})
+        for x in rend.get('grandes', [])[:10]: avisos.append({'texto': f'imagen de {x["real"]} px que se ve a {x["se_ve"]} px', 'src': x['src']})
+        for x in rend.get('sinMedidas', [])[:10]: avisos.append({'texto': 'imagen sin ancho ni alto (hace saltar la página)', 'src': x})
+        for x in rend.get('sinLazy', [])[:10]: avisos.append({'texto': 'imagen de abajo que carga de entrada (falta loading="lazy")', 'src': x})
+        for x in rend.get('bloqueantes', [])[:10]: avisos.append({'texto': 'script en la cabecera que frena la carga (falta defer)', 'src': x})
+    d['lentitud'] = avisos
     base = re.sub(r'[^\w]+', '-', url.split('//')[-1])[:70].strip('-') + (f'-{vista[0]}' if vista[0] else '') + f'-{tema}-{ancho}'
     png = os.path.join(carpeta, base + '-completa.png')
     await pg.screenshot(path=png, full_page=True)
