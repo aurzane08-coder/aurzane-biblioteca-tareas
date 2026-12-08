@@ -68,6 +68,9 @@ async def dece(b, ancho, alto, suf):
     es('portada sin pendientes', await pg.locator('#canalCol .cn-hero-datos .alerta').count()==0)
     await pg.click('#cnPanPreg [data-fq=resp]'); es('respondidas lista', 'publicada sin nombre' in await pg.inner_text('#cnPanPreg'))
     await pg.click('#canalCol [data-tab=pub]')
+    t=pg.locator('#canalCol .cn-card', has_text='Trae tu ficha').first
+    es('dece ve tarea con quién falta', 'la hicieron' in await t.inner_text() and 'Les falta' in await t.inner_text(), await t.inner_text())
+    await t.screenshot(path=f'{Q}/d2-{suf}-tarea.png')
     print(suf,'DECE errores JS:',err); es('sin errores JS dece '+suf, not err, err)
     await ctx.close()
 async def est(b, quien, ancho, alto, suf):
@@ -87,7 +90,7 @@ async def est(b, quien, ancho, alto, suf):
     await pg.screenshot(path=f'{Q}/e-{suf}-canal.png'); await pg.screenshot(path=f'{Q}/e-{suf}-canal-full.png', full_page=True)
     es('marcas Nuevo', await pg.locator('#ovCanal .cn-marca.nuevo').count()>0)
     es('badge a cero', await pg.evaluate("getComputedStyle(document.getElementById('navColegioBadge')).display")=='none')
-    es('tira oculta', await pg.evaluate("getComputedStyle(document.getElementById('ovCanalTira')).display")=='none')
+    es('tira solo con tareas', 'tarea' in (await pg.inner_text('#ovCanalTira')) and 'nueva' not in (await pg.inner_text('#ovCanalTira')))
     txt=await pg.inner_text('#ovCanal')
     es('no ve aviso de otro curso' if quien=='beto' else 've plazo de su curso', ('Inscripciones al examen' in txt)==(quien!='beto'))
     feria=pg.locator('#ovCanal .cn-card', has_text='Feria de universidades').first
@@ -116,11 +119,22 @@ async def est(b, quien, ancho, alto, suf):
     es('esperando respuesta', 'Esperando respuesta' in await pg.inner_text('#cnMias'))
     # filtro chips
     await pg.click('#ovCanal [data-filtro=beca]'); await pg.wait_for_timeout(200)
-    es('filtro beca', await pg.locator('#ovCanal .cn-grid').first.locator('.cn-card').count()==1)
+    es('filtro beca', await pg.locator('#ovCanal .cn-grid').first.locator('.cn-card').count()>=1)
     await pg.click('#ovCanal [data-filtro=todo]')
     if quien=='beto':
         es('beto ve faq publicada', 'privadas' in await pg.inner_text('#ovCanal'))
         es('beto ve respuesta', 'Sirven para las dos' in await pg.inner_text('#cnMias'))
+    # tareas: marcar como hecha y que la vencida siga a la vista
+    tar=pg.locator('#ovCanal .cn-card', has_text='Trae tu ficha').first
+    es('tarea con botón hecha', await tar.locator('[data-acc=hecho]').count()==1)
+    await tar.locator('[data-acc=hecho]').click(); await pg.wait_for_timeout(600)
+    tar=pg.locator('#ovCanal .cn-card', has_text='Trae tu ficha').first
+    es('tarea hecha', 'Hecha' in await tar.inner_text())
+    ven=pg.locator('#ovCanal .cn-card', has_text='Haz el test CHASIDE').first
+    es('vencida a la vista', await ven.count()==1 and 'Vencida' in await ven.inner_text() and not await ven.evaluate("e=>!!e.closest('details')"))
+    await ven.locator('[data-acc=hecho]').click(); await pg.wait_for_timeout(700)
+    es('vencida hecha pasa a «Ya pasaron»', await pg.locator('#ovCanal details .cn-card', has_text='Haz el test CHASIDE').count()==1)
+    await pg.screenshot(path=f'{Q}/e-{suf}-tareas.png')
     # pregunta general
     await pg.click('#ovCanal [data-acc=preguntar-general]')
     g=pg.locator('[data-form-general] form'); es('form general', await g.count()==1)

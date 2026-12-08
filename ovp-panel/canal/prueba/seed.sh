@@ -3,6 +3,8 @@ $P -c "truncate canal_vistas, canal_reacciones, canal_preguntas, canal_publicaci
 D="set role authenticated; set request.jwt.claim.sub='00000000-0000-0000-0000-0000000000e5'; set request.jwt.claim.email='dece@col.ec';"
 C="'11111111-1111-1111-1111-111111111111'"
 $P -c "$D
+select canal_guardar($C, null, 'tarea', 'Trae tu ficha de intereses completada', 'Completa la ficha que repartimos en clase y entrégala en el DECE. Si la perdiste, descárgala del enlace.', date_trunc('day', now()) + interval '2 days 13 hours', 'Oficina del DECE', null, 0, null, false);
+select canal_guardar($C, null, 'tarea', 'Haz el test CHASIDE en tu portal', 'Entra en Evaluaciones y haz el test CHASIDE antes de la charla.', now() - interval '1 day', null, null, 1, null, false);
 select canal_guardar($C, null, 'charla', 'Charla de la Universidad Central: Medicina y Enfermería', 'Vienen dos estudiantes de último año a contar cómo es la carrera, cuántas horas de prácticas hay y qué nota se pide. Trae tus dudas apuntadas.', date_trunc('day', now()) + interval '3 days 10 hours', 'Salón de actos', 'https://www.uce.edu.ec', 0, null, false);
 select canal_guardar($C, null, 'feria', 'Feria de universidades en Quito', 'Más de 30 universidades públicas y privadas con stands. Salimos en bus a las 8:00 desde la puerta principal. Necesitas la autorización firmada.', date_trunc('day', now()) + interval '12 days 8 hours', 'Centro de Exposiciones Quito', null, 0, null, false);
 select canal_guardar($C, null, 'beca', 'Becas Senescyt 2027 para bachilleres', 'Becas completas para estudiar en universidades del país y del extranjero. Requisito: nota mínima de 8,5 en el examen de acceso. Revisa la convocatoria con tu familia.', null, null, 'senescyt.gob.ec/becas', 0, null, true);

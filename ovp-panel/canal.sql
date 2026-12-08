@@ -1,4 +1,5 @@
--- Canal del colegio (07/12/2026). Re-ejecutable.
+-- Canal del colegio (07/12/2026; tareas 08/12/2026). Re-ejecutable.
+-- Tareas: el DECE pide algo con fecha de entrega, el estudiante la marca como hecha y el DECE ve quién la hizo y quién falta.
 -- El DECE (orientación o dirección del colegio, con acceso activado) publica avisos, charlas, ferias, becas y plazos
 -- para SUS estudiantes. Cada estudiante del colegio los ve en su portal OVP («Mi colegio»), puede marcar «Me sirve» o
 -- «Voy a ir» y preguntar en privado al DECE. Nadie habla con desconocidos: un estudiante nunca ve a otro estudiante,
@@ -13,7 +14,7 @@ create table if not exists public.canal_publicaciones (
   membrete_id uuid not null references public.membretes(id) on delete cascade,
   autor_user uuid default auth.uid(),
   autor_nombre text,
-  tipo text not null check (tipo in ('aviso', 'charla', 'feria', 'beca', 'plazo')),
+  tipo text not null check (tipo in ('aviso', 'charla', 'feria', 'beca', 'plazo', 'tarea')),
   titulo text not null check (char_length(titulo) between 4 and 120),
   cuerpo text not null default '' check (char_length(cuerpo) <= 2000),
   fecha timestamptz,
@@ -32,7 +33,7 @@ create table if not exists public.canal_reacciones (
   publicacion_id uuid not null references public.canal_publicaciones(id) on delete cascade,
   user_id uuid not null,
   cliente_id uuid,
-  tipo text not null check (tipo in ('util', 'asistire')),
+  tipo text not null check (tipo in ('util', 'asistire', 'hecho')),
   creado timestamptz not null default now(),
   primary key (publicacion_id, user_id, tipo)
 );
@@ -62,6 +63,12 @@ create table if not exists public.canal_preguntas (
 );
 create index if not exists canal_preg_membrete on public.canal_preguntas (membrete_id, creado desc);
 create index if not exists canal_preg_user on public.canal_preguntas (user_id, creado desc);
+
+-- tablas ya creadas antes de las tareas: ampliar los tipos permitidos
+alter table public.canal_publicaciones drop constraint if exists canal_publicaciones_tipo_check;
+alter table public.canal_publicaciones add constraint canal_publicaciones_tipo_check check (tipo in ('aviso', 'charla', 'feria', 'beca', 'plazo', 'tarea'));
+alter table public.canal_reacciones drop constraint if exists canal_reacciones_tipo_check;
+alter table public.canal_reacciones add constraint canal_reacciones_tipo_check check (tipo in ('util', 'asistire', 'hecho'));
 
 -- Nadie las lee ni escribe directamente desde la web: solo las funciones de abajo (y la administración).
 do $$ declare t text; begin
@@ -104,13 +111,14 @@ returns uuid language plpgsql security definer set search_path = public as $$
 declare v uuid; n int; e text := nullif(trim(coalesce(p_enlace, '')), ''); nom text;
 begin
   if not public.canal_puede_publicar(p_membrete) then raise exception 'No tienes permiso para publicar en este colegio.'; end if;
-  if p_tipo not in ('aviso', 'charla', 'feria', 'beca', 'plazo') then raise exception 'Elige el tipo de publicación.'; end if;
+  if p_tipo not in ('aviso', 'charla', 'feria', 'beca', 'plazo', 'tarea') then raise exception 'Elige el tipo de publicación.'; end if;
   if char_length(trim(coalesce(p_titulo, ''))) < 4 then raise exception 'Escribe un título (mínimo 4 letras).'; end if;
   if char_length(trim(coalesce(p_titulo, ''))) > 120 then raise exception 'El título es demasiado largo (máximo 120).'; end if;
   if char_length(coalesce(p_cuerpo, '')) > 2000 then raise exception 'El texto es demasiado largo (máximo 2000).'; end if;
   if e is not null and e !~* '^https?://' then e := 'https://' || e; end if;
   if e is not null then e := regexp_replace(e, '^http://', 'https://', 'i'); end if;
   if e is not null and e !~* '^https://[^\s/$.?#][^\s]*\.[^\s]+$' then raise exception 'El enlace no parece una dirección web válida.'; end if;
+  if p_tipo = 'tarea' and p_fecha is null then raise exception 'Pon la fecha de entrega de la tarea.'; end if;
   if p_tipo in ('charla', 'feria', 'plazo') and p_fecha is null then raise exception 'Pon la fecha: los estudiantes la necesitan para no perdérsela.'; end if;
   select coalesce(nullif(trim(cm.nombre), ''), split_part(cm.email, '@', 1)) into nom from colegio_miembros cm
    where cm.membrete_id = p_membrete and cm.email = lower(auth.email()) limit 1;
@@ -164,7 +172,17 @@ begin
         'asistentes', (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso) order by c.nombre), '[]'::jsonb)
                          from canal_reacciones r join clientes c on c.id = r.cliente_id
                         where r.publicacion_id = p.id and r.tipo = 'asistire' and c.membrete_id = p_membrete and c.eliminado_at is null),
-        'preguntas', (select count(*) from canal_preguntas q where q.publicacion_id = p.id and q.oculta_at is null)
+        'preguntas', (select count(*) from canal_preguntas q where q.publicacion_id = p.id and q.oculta_at is null),
+        'hecho', (select count(*) from canal_reacciones r join clientes c on c.id = r.cliente_id
+                   where r.publicacion_id = p.id and r.tipo = 'hecho' and c.membrete_id = p_membrete and c.eliminado_at is null),
+        'destinatarios', case when p.tipo = 'tarea' then (select count(*) from clientes c where c.membrete_id = p_membrete and c.eliminado_at is null
+                           and public.canal_para_curso(p.curso, c.curso)) end,
+        'hicieron', case when p.tipo = 'tarea' then (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso, 'cuando', r.creado) order by r.creado), '[]'::jsonb)
+                      from canal_reacciones r join clientes c on c.id = r.cliente_id
+                     where r.publicacion_id = p.id and r.tipo = 'hecho' and c.membrete_id = p_membrete and c.eliminado_at is null) end,
+        'faltan', case when p.tipo = 'tarea' then (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso) order by c.nombre), '[]'::jsonb)
+                    from clientes c where c.membrete_id = p_membrete and c.eliminado_at is null and public.canal_para_curso(p.curso, c.curso)
+                     and not exists (select 1 from canal_reacciones r where r.publicacion_id = p.id and r.tipo = 'hecho' and r.cliente_id = c.id)) end
       ) order by p.retirado_at is not null, p.fijada desc, p.creado desc)
       from canal_publicaciones p where p.membrete_id = p_membrete), '[]'::jsonb));
   end if;
@@ -178,6 +196,7 @@ begin
       'asistire', (select count(*) from canal_reacciones r where r.publicacion_id = p.id and r.tipo = 'asistire'),
       'mi_util', exists (select 1 from canal_reacciones r where r.publicacion_id = p.id and r.user_id = auth.uid() and r.tipo = 'util'),
       'mi_asistire', exists (select 1 from canal_reacciones r where r.publicacion_id = p.id and r.user_id = auth.uid() and r.tipo = 'asistire'),
+      'mi_hecho', exists (select 1 from canal_reacciones r where r.publicacion_id = p.id and r.user_id = auth.uid() and r.tipo = 'hecho'),
       'vista', exists (select 1 from canal_vistas v where v.publicacion_id = p.id and v.user_id = auth.uid()),
       'faq', (select coalesce(jsonb_agg(jsonb_build_object('p', coalesce(q.texto_publico, q.texto), 'r', q.respuesta) order by q.respondida_at), '[]'::jsonb)
                 from canal_preguntas q where q.publicacion_id = p.id and q.publica and q.respuesta is not null and q.oculta_at is null)
@@ -203,7 +222,9 @@ begin
   return jsonb_build_object('id', c.id, 'nombre', c.nombre_marca, 'subtitulo', c.subtitulo, 'escudo', c.escudo_url, 'color', c.color_acento,
     'nuevas', (select count(*) from canal_publicaciones p where p.membrete_id = c.id and p.retirado_at is null and public.canal_para_curso(p.curso, f.curso)
                  and not exists (select 1 from canal_vistas v where v.publicacion_id = p.id and v.user_id = auth.uid())),
-    'respuestas', (select count(*) from canal_preguntas q where q.user_id = auth.uid() and q.membrete_id = c.id and not q.leida and q.oculta_at is null));
+    'respuestas', (select count(*) from canal_preguntas q where q.user_id = auth.uid() and q.membrete_id = c.id and not q.leida and q.oculta_at is null),
+    'tareas', (select count(*) from canal_publicaciones p where p.membrete_id = c.id and p.tipo = 'tarea' and p.retirado_at is null and public.canal_para_curso(p.curso, f.curso)
+                 and not exists (select 1 from canal_reacciones r where r.publicacion_id = p.id and r.user_id = auth.uid() and r.tipo = 'hecho')));
 end $$;
 
 -- ---------- 5. Estudiante: ver, reaccionar, preguntar ----------
@@ -224,12 +245,13 @@ create or replace function public.canal_reaccionar(p_id uuid, p_tipo text, p_on 
 language plpgsql security definer set search_path = public as $$
 declare p record; f record;
 begin
-  if p_tipo not in ('util', 'asistire') then raise exception 'Reacción no válida.'; end if;
+  if p_tipo not in ('util', 'asistire', 'hecho') then raise exception 'Reacción no válida.'; end if;
   select * into p from canal_publicaciones where id = p_id and retirado_at is null;
   if p.id is null then raise exception 'Esta publicación ya no está disponible.'; end if;
   select * into f from public.canal_mi_ficha(p.membrete_id);
   if f.cliente_id is null or not public.canal_para_curso(p.curso, f.curso) then raise exception 'sin permiso'; end if;
   if p_tipo = 'asistire' and p.tipo not in ('charla', 'feria') then raise exception 'Solo puedes apuntarte a charlas y ferias.'; end if;
+  if p_tipo = 'hecho' and p.tipo <> 'tarea' then raise exception 'Solo las tareas se marcan como hechas.'; end if;
   if p_on then
     insert into canal_reacciones (publicacion_id, user_id, cliente_id, tipo) values (p_id, auth.uid(), f.cliente_id, p_tipo) on conflict do nothing;
   else

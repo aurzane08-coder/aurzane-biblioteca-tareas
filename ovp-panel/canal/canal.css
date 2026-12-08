@@ -336,3 +336,15 @@ html:not(.az-claro) .cn-chip.punto[aria-pressed=true],html[data-tema="oscuro"] .
 .cn-card .cn-b.p:hover{filter:brightness(1.06);color:var(--cn-osc)}
 .cn-card .cn-b.p svg{color:currentColor}
 .cn-card .cn-preg{background:color-mix(in srgb,var(--ac) 8%,var(--cn-bg))}
+
+/* tareas (08/12/2026) */
+.cn-rapido-g{grid-template-columns:repeat(6,minmax(0,1fr))}
+.cn-marca.hecha{background:#0F6B5C;border-color:#0F6B5C;color:#fff}
+.cn-marca.vencida{background:#B3261E;border-color:#B3261E;color:#fff}
+.cn-card .cn-b.hecho{background:var(--ac);color:#0E1513;border-color:var(--ac);font-weight:700}
+html.az-claro:not([data-tema="oscuro"]) .cn-card .cn-b.hecho{color:#fff}
+.cn-card .cn-b.hecho svg{color:currentColor}
+.cn-card .cn-b.hecho.on{background:color-mix(in srgb,var(--ac) 16%,var(--cn-bg));color:var(--cn-ink)}
+.cn-card .cn-b.hecho.on svg{color:var(--ac)}
+.cn-cab-datos span.tareas{background:#8FD9C9;color:#0E1513;border-color:#8FD9C9}
+@media (max-width:1100px){.cn-rapido-g{grid-template-columns:repeat(6,minmax(150px,1fr));overflow-x:auto}}

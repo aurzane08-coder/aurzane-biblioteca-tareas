@@ -145,4 +145,21 @@ for i in range(12):
     o, e = q(f"select canal_preguntar('{C1}',null,'Pregunta número {i} sobre las universidades del país')", 'beto')
 es('límite 10 al día', 'Has hecho 10' in e, e)
 
+# --- tareas (08/12/2026)
+q("delete from colegio_bloqueos")
+o, e = guardar('dece', tipo='tarea', titulo='Trae tu ficha de intereses', fecha='null'); es('tarea sin fecha', 'entrega' in e, e)
+o, e = guardar('dece', tipo='tarea', titulo='Trae tu ficha de intereses', fecha="now() + interval '2 days'"); es('tarea creada', len(o) == 36, e); T1 = o
+o, e = guardar('dece', tipo='tarea', titulo='Tarea solo para segundo', fecha="now() + interval '2 days'", curso="'2.º BGU'"); T2 = o
+o, e = q(f"select canal_mi_colegio()", 'ana'); es('ana tiene 1 tarea pendiente', J(o)['tareas'] == 1, o)
+o, e = q(f"select canal_reaccionar('{T1}','hecho',true)", 'ana'); es('ana marca hecha', J(o)['total'] == 1, (o, e))
+o, e = q(f"select canal_reaccionar('{P2}','hecho',true)", 'ana'); es('hecho solo en tareas', 'tareas' in e, e)
+o, e = q(f"select canal_reaccionar('{T2}','hecho',true)", 'ana'); es('ana no marca tarea de 2.º', 'permiso' in e, e)
+o, e = q(f"select canal_reaccionar('{T1}','hecho',true)", 'caro'); es('caro no marca', 'permiso' in e, e)
+o, e = q(f"select canal_mi_colegio()", 'ana'); es('ana 0 tareas pendientes', J(o)['tareas'] == 0, o)
+o, e = q(f"select canal_listar('{C1}')", 'ana'); t = [x for x in J(o)['publicaciones'] if x['id'] == T1][0]; es('ana ve mi_hecho', t['mi_hecho'] and 'faltan' not in t and 'hicieron' not in t, t)
+o, e = q(f"select canal_listar('{C1}')", 'dece'); t = [x for x in J(o)['publicaciones'] if x['id'] == T1][0]
+es('dece ve hechas y faltan', t['hecho'] == 1 and t['destinatarios'] == 2 and t['hicieron'][0]['nombre'] == 'Ana Pérez' and t['faltan'][0]['nombre'] == 'Beto Ruiz', t)
+t2 = [x for x in J(o)['publicaciones'] if x['id'] == T2][0]; es('tarea de un curso: solo ese curso', t2['destinatarios'] == 1 and t2['faltan'][0]['nombre'] == 'Beto Ruiz', t2)
+o, e = q(f"select canal_reaccionar('{T1}','hecho',false)", 'ana'); es('desmarcar', J(o)['total'] == 0, o)
+
 print(f'{ok} bien, {fallos} fallos')
