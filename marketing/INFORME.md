@@ -1,24 +1,24 @@
 # Informe de marketing
 
-Actualizado: 2026-12-08. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-09. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 171 | 93 |
-| bluesky | 111 | 600 |
-| mastodon | 111 | 534 |
-| instagram | 146 | 0 |
-| facebook | 145 | 190 |
+| telegram | 176 | 94 |
+| bluesky | 114 | 613 |
+| mastodon | 114 | 550 |
+| instagram | 151 | 0 |
+| facebook | 150 | 192 |
 | threads | 0 | 0 |
-| pinterest | 74 | 2 |
+| pinterest | 76 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
 | test-tdah | 23 |
+| calc-sueldo | 23 |
 | test-habitos | 22 |
-| calc-sueldo | 21 |
 | test-sueno | 21 |
 | test-ansiedad | 21 |
 | calc-calorias | 21 |
@@ -26,9 +26,9 @@ Actualizado: 2026-12-08. Clics de personas (sin bots ni vistas previas) que entr
 | curso-neuro | 20 |
 | test-personalidad | 20 |
 | calc-embarazo | 19 |
+| frase-8e70072e | 19 |
 | test-autocompasion | 18 |
 | frase-fe3fa4a3 | 18 |
-| frase-8e70072e | 18 |
 | curso-metod | 17 |
 | calc-pau | 17 |
 | test-autoestima | 16 |

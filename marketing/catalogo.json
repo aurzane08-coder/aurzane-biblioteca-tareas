@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08",
+ "generado": "2026-12-09",
  "productos": [
   {
    "id": "test-personalidad",
@@ -56028,6 +56028,118 @@
    "emoji": "",
    "foto_q": "cherry blossom",
    "alta": "2026-12-08"
+  },
+  {
+   "id": "frase-2b3c7140",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-f83069485e",
+   "titulo": "El error es a veces más generador de acción que la verdad.",
+   "autor": "Gustave Le Bon",
+   "libro": "",
+   "ganchos": [
+    "El error es a veces más generador de acción que la verdad.",
+    "El error es a veces más generador de acción que la verdad.",
+    "El error es a veces más generador de acción que la verdad."
+   ],
+   "texto": "El error es a veces más generador de acción que la verdad.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "waterfall nature",
+   "alta": "2026-12-09"
+  },
+  {
+   "id": "cur-7152e2703b",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que tu cerebro te engaña bajo estrés?",
+   "ganchos": [
+    "¿Sabías que tu cerebro te engaña bajo estrés?",
+    "¿Sabías que tu cerebro te engaña bajo estrés? 🧠",
+    "El estrés crónico reduce físicamente el tamaño de tu hipocampo, alterando tu memoria."
+   ],
+   "texto": "El estrés crónico reduce físicamente el tamaño de tu hipocampo, alterando tu memoria. Según investigaciones neurocientíficas, la exposición prolongada al cortisol daña las conexiones neuronales en esta área clave. Esto dificulta procesar nuevos recuerdos y genera problemas de atención.\n\nFuente: McEwen, 2007",
+   "hashtags": [
+    "psicologia",
+    "estres",
+    "neurociencia",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El estrés crónico reduce físicamente el tamaño de tu hipocampo, alterando tu memoria.",
+   "alta": "2026-12-09"
+  },
+  {
+   "id": "cur-9cd9ce12b0",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13805760/",
+   "titulo": "¿Envejecer bien depende de tu flexibilidad?",
+   "ganchos": [
+    "¿Envejecer bien depende de tu flexibilidad?",
+    "¿Envejecer bien depende de tu flexibilidad? 🧠",
+    "El envejecimiento saludable se basa en la capacidad real de tu cuerpo para recuperarse del"
+   ],
+   "texto": "El envejecimiento saludable se basa en la capacidad real de tu cuerpo para recuperarse del estrés físico. La medicina de la resiliencia estudia cómo nos adaptamos a nivel metabólico. No solo importa no tener enfermedades, sino cómo responde nuestro organismo ante cualquier desafío diario.\n\nFuente: Metabolites",
+   "hashtags": [
+    "psicologia",
+    "envejecimiento",
+    "salud",
+    "ciencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El envejecimiento saludable se basa en la capacidad real de tu cuerpo para recuperarse del estrés físico.",
+   "alta": "2026-12-09"
+  },
+  {
+   "id": "cur-c40f8a328a",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13799534/",
+   "titulo": "¿Sabías que la ansiedad competitiva retrasa la calma?",
+   "ganchos": [
+    "¿Sabías que la ansiedad competitiva retrasa la calma?",
+    "¿Sabías que la ansiedad competitiva retrasa la calma? 🧠",
+    "Las personas con alta ansiedad rasgo tardan más tiempo en recuperar sus niveles basales de"
+   ],
+   "texto": "Las personas con alta ansiedad rasgo tardan más tiempo en recuperar sus niveles basales de cortisol tras una competición. Antes de competir, el organismo eleva el cortisol de forma anticipada. Esta respuesta se asocia a un desequilibrio en el sistema nervioso autónomo, en el que predomina la actividad simpática mientras el sistema parasimpático queda suprimido.\n\nFuente: Behavioral Sciences",
+   "hashtags": [
+    "psicologiadeldeporte",
+    "ansiedad",
+    "cortisol",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Las personas con alta ansiedad rasgo tardan más tiempo en recuperar sus niveles basales de cortisol tras una competición.",
+   "alta": "2026-12-09"
   },
   {
    "id": "cur-2036910a0d",
