@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-09",
+  "id": "pmc-PMC13539789",
+  "tipo": "estudio",
+  "titulo": "Associations of childhood maltreatment types and timing with oxidative stress in formerly out-of-home placed young adults",
+  "url": "https://europepmc.org/article/PMC/PMC13539789",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13539789.1/PMC13539789.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-07",
   "id": "ia-joc-vol-01-2026-art-06-en",
   "tipo": "libro",
@@ -3273,17 +3284,6 @@
   "titulo": "Los costos invisibles del liderazgo femenino",
   "url": "https://archive.org/details/aurzane-bib-costos-invisibles-liderazgo-femenino",
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-aprendizaje-motor-precision-toma-decisiones-deporte",
-  "tipo": "libro",
-  "titulo": "Aprendizaje motor, precisión y toma de decisiones en el deporte",
-  "url": "https://archive.org/details/aurzane-bib-aprendizaje-motor-precision-toma-decisiones-deporte",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
   ]

@@ -30,38 +30,10 @@
   "fw-31fbc00be1",
   "fw-e10926dbcb",
   "fw-2007c1826c",
-  "cita-a570796d01"
+  "cita-a570796d01",
+  "fw-e0921230a3"
  ],
  "dias": {
-  "2026-11-08": {
-   "fecha": "2026-11-08",
-   "frase": {
-    "texto": "En el espíritu de un hombre muy moderado y cándido nada hallarás corrompido, contaminado ni ocultamente lisiado.",
-    "autor": "Marco Aurelio, Epicteto, Teofrasto, Cebes",
-    "obra": "Obras de los moralistas griegos: Marco Aurelio, Teofrasto, Epicteto, Cebes",
-    "url": "https://aurzane.com/biblioteca/libro/moralistas-griegos.html",
-    "fuente": ""
-   },
-   "curiosidad": {
-    "titulo": "¿Influye la cultura en nuestra salud mental?",
-    "texto": "Cuidar la salud mental de mujeres musulmanas y árabes en EE.UU. requiere una atención adaptada a su cultura. Un estudio analiza cómo la resiliencia y el bienestar de estas mujeres están profundamente conectados con sus valores culturales y religiosos. Por ello, la atención psicológica debe ser congruente con su identidad para ser eficaz.",
-    "fuente": "Frontiers in global women's health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13720362/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
-   },
-   "test": {
-    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
-    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
-   },
-   "mas_frases": false,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1288634.mp3",
-    "credito": "«Too Soft To Touch», Blindmoore (Jamendo), CC BY"
-   }
-  },
   "2026-11-09": {
    "fecha": "2026-11-09",
    "frase": {
@@ -924,6 +896,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1187638.mp3",
     "credito": "«Come Home», Marc Reeves (Jamendo), CC BY"
+   }
+  },
+  "2026-12-09": {
+   "fecha": "2026-12-09",
+   "frase": {
+    "texto": "Apocarse es virtud, poder y humildad; dejarse apocar es vileza y delito.",
+    "autor": "Francisco de Quevedo",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-e0921230a3",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿El ejercicio ayuda contra la depresión?",
+    "texto": "Una gran revisión científica confirma que el ejercicio reduce los síntomas de depresión y ansiedad. Este estudio analizó numerosos ensayos clínicos para comprobar cómo el ejercicio actúa como una herramienta eficaz. Los datos muestran beneficios claros en la salud mental a través de distintas modalidades de actividad física.",
+    "fuente": "Depression and anxiety",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13812938/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
+   },
+   "test": {
+    "titulo": "Test de sueño gratis",
+    "url": "https://live.aurzane.com/test-de-sueno/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2323198.mp3",
+    "credito": "«Ghost in Cobalt», Ta pote un peu cheloue (Jamendo), CC BY"
    }
   }
  }
