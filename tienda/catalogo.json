@@ -1,5 +1,24 @@
 [
  {
+  "id": "cuento-de-invierno-mark-helprin",
+  "titulo": "Cuento de invierno",
+  "autor": "Mark Helprin",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-09",
+  "isbn": "9788426422446",
+  "portada": "https://covers.openlibrary.org/b/id/13029441-M.jpg?default=false",
+  "anio": "2014",
+  "editorial": "Lumen",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una lectura perfecta para las frías tardes de diciembre y época navideña.",
+  "tendencia_fecha": "2026-12-09",
+  "porque": "Es un libro ideal para los amantes de la literatura fantástica y los relatos corales ambientados en un Nueva York mítico. Aporta una lectura profundamente poética que explora la persistencia del amor y el destino a través del tiempo."
+ },
+ {
   "id": "la-cancion-de-aquiles-madeline-miller",
   "titulo": "La canción de Aquiles",
   "autor": "Madeline Miller",
