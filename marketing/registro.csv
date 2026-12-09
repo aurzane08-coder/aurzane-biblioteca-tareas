@@ -1566,3 +1566,9 @@
 2026-12-09,5,facebook,cur-cecdcd0def,ok,3094930047526799
 2026-12-09,5,youtube,frase-276319e1,ok,https://youtu.be/DF9O_3tpcOg
 2026-12-09,5,telegram,cur-66a211cf8f,ok,241
+2026-12-09,3,telegram,frase-c0ffa5f4,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-09,3,bluesky,frase-3a3c897e,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n4aguwdxrr2w
+2026-12-09,3,mastodon,frase-df3dcd7e,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-09,3,instagram,frase-353abe5a,ok,18081837125440044
+2026-12-09,3,facebook,frase-b5416ce9,ok,4499812646897990
+2026-12-09,3,pinterest,frase-a3a474fa,feed,
