@@ -1,99 +1,5 @@
 [
  {
-  "consulta": "carreras universitarias en costa rica",
-  "titulo": "Carreras universitarias en Costa Rica: guía para elegir tu futuro",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "carreras utn alajuela",
-  "titulo": "Oferta académica en Costa Rica: claves para decidir tu carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "cuantas universidades publicas hay en guatemala",
-  "titulo": "Guía de universidades públicas y privadas en Guatemala",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "carreras universitarias en guatemala",
-  "titulo": "Cómo elegir carrera universitaria en Guatemala con éxito",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "test",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "cuantas universidades hay en panama",
-  "titulo": "Universidades en Panamá: guía completa para elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "recuerda que vas a morir",
-  "titulo": "Memento Mori: cómo la aceptación de la muerte mejora tu vida",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-14"
- },
- {
-  "consulta": "california universidades",
-  "titulo": "Estudiar en California: Guía de universidades y opciones para latinos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-15"
- },
- {
-  "consulta": "licenciaturas en parís",
-  "titulo": "Licenciaturas en París: Carreras, requisitos y vida universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-15"
- },
- {
-  "consulta": "universidad amsterdam",
-  "titulo": "Universidad de Ámsterdam: Oferta académica y cómo acceder",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-15"
- },
- {
-  "consulta": "notas de corte magisterio infantil",
-  "titulo": "Notas de corte para Magisterio Infantil: Todo lo que debes saber",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-15"
- },
- {
   "consulta": "libros kristin neff",
   "titulo": "Los mejores libros de Kristin Neff sobre autocompasión",
   "mundo": "mind",
@@ -1838,5 +1744,95 @@
   "pais_nombre": "Puerto Rico",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-08"
+ },
+ {
+  "consulta": "el talento de los adolescentes",
+  "titulo": "Cómo descubrir y potenciar el talento en los adolescentes",
+  "mundo": "learn",
+  "test": "vocacional",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "amsterdam universidad",
+  "titulo": "Estudiar en la Universidad de Ámsterdam: oferta y admisiones",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "ibero carreras",
+  "titulo": "Carreras en la Ibero: cómo elegir tu oferta académica",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "foothill college",
+  "titulo": "Guía para estudiar en Foothill College: programas y admisiones",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "fairfield university",
+  "titulo": "Fairfield University: carreras, admisiones y vida universitaria",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "orientacion vocacional en paraguay",
+  "titulo": "Test de orientación vocacional en Paraguay: ¿Qué carrera estudiar?",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "estres y ansiedad en estudiantes",
+  "titulo": "Cómo superar el estrés y la ansiedad por los exámenes en Paraguay",
+  "mundo": "mind",
+  "test": "estres",
+  "oferta": "libros",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "cuantas universidades hay en uruguay",
+  "titulo": "Sistema universitario en Uruguay: Guía completa para elegir carrera",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "el camino de las lágrimas resumen",
+  "titulo": "El camino de las lágrimas: guía de duelo en Cuba",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "influencia la psicología de la persuasión",
+  "titulo": "Psicología de la persuasión aplicada al estudio en Cuba",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "test",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-09"
  }
 ]
