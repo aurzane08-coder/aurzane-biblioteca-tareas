@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-09",
+  "id": "oa-W7248860107",
+  "tipo": "libro",
+  "titulo": "Heritage Russian Bilingualism across the Lifespan",
+  "url": "https://doi.org/10.3390/books978-3-7258-9628-8",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://mdpi-res.com/bookfiles/book/13788/Experiences_and_WellBeing_in_Personal_Growth.pdf?v=1796739396"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
   "id": "pmc-PMC13838228",
   "tipo": "estudio",
   "titulo": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and m",
@@ -3273,17 +3284,6 @@
   "titulo": "Más allá de la muerte : hacia una antropología de la memoria y de los objetos",
   "url": "https://archive.org/details/aurzane-bib-mas-alla-muerte-hacia-antropologia-memoria",
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-caracteristicas-dificultades-aprendizaje-ninos-8-11/caracteristicas-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-cartas-cierto-saber-alma-ejercicios-educativos",
-  "tipo": "libro",
-  "titulo": "Cartas para un cierto saber del alma. Ejercicios educativos para el cultivo de sí",
-  "url": "https://archive.org/details/aurzane-bib-cartas-cierto-saber-alma-ejercicios-educativos",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-caracteristicas-dificultades-aprendizaje-ninos-8-11/caracteristicas-d"
   ]

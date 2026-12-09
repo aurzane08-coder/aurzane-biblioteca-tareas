@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  256,
+  257,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -340,7 +340,7 @@
   1
  ],
  "Psychological Well-being and Life Satisfaction": [
-  1,
+  2,
   0
  ],
  "Psychology and Mental Health": [
@@ -1313,6 +1313,10 @@
  ],
  "ed:Alzheimer's & dementia : the journal of the Alzheimer's Association": [
   0,
+  1
+ ],
+ "ed:Multidisciplinary Digital Publishing Institute": [
+  1,
   1
  ]
 }
