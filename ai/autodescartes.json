@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-12-09",
+  "id": "pmc-PMC13836197",
+  "tipo": "estudio",
+  "titulo": "Exercise as a standardized stressor: what post-exercise recovery reveals about physiological resilience in community-dwelling older adults",
+  "url": "https://europepmc.org/article/PMC/PMC13836197",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13836241.1/PMC13836241.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "id": "pmc-PMC13836241",
+  "tipo": "estudio",
+  "titulo": "Abstract Supplement: Basic Science and Pathogenesis",
+  "url": "https://europepmc.org/article/PMC/PMC13836241",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13836241.1/PMC13836241.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "id": "pmc-PMC13837654",
+  "tipo": "estudio",
+  "titulo": "Abstract Supplement: Basic Science and Pathogenesis",
+  "url": "https://europepmc.org/article/PMC/PMC13837654",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13837654.1/PMC13837654.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "id": "pmc-PMC13837534",
+  "tipo": "estudio",
+  "titulo": "Abstract Supplement: Basic Science and Pathogenesis",
+  "url": "https://europepmc.org/article/PMC/PMC13837534",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13837534.1/PMC13837534.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
   "id": "oa-W7248860107",
   "tipo": "libro",
   "titulo": "Heritage Russian Bilingualism across the Lifespan",
@@ -3245,47 +3289,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-neurodidactica-metodologia-docente-binomio-inclusion/neurodidactica-m"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-duelos-migratorios-estres-aculturativo-ninez-adolescencia",
-  "tipo": "libro",
-  "titulo": "Duelos migratorios y estrés aculturativo en la niñez y la adolescencia migrante. Un estudio etnográfico en Oaxaca, México",
-  "url": "https://archive.org/details/aurzane-bib-duelos-migratorios-estres-aculturativo-ninez-adolescencia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-duelos-migratorios-estres-aculturativo-ninez-adolescencia/duelos-migr"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-vivir-sin-recaidas",
-  "tipo": "libro",
-  "titulo": "Vivir sin recaídas",
-  "url": "https://archive.org/details/aurzane-bib-vivir-sin-recaidas",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 43 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-vivir-sin-recaidas/vivir-sin-recaidas.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "cur-b7b494f1ef",
-  "tipo": "curiosidad",
-  "titulo": "¿Por qué duele más el ánimo tras la menopausia?",
-  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13763141/",
-  "motivo": "La verificación encontró un error: La bajada de estrógenos en la menopausia altera la neuroinflamación y la neurotransmisión, pero no debilita el sistema inmune en general, sino que suele desregularlo hacia un estado proinflamatorio."
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-mas-alla-muerte-hacia-antropologia-memoria",
-  "tipo": "libro",
-  "titulo": "Más allá de la muerte : hacia una antropología de la memoria y de los objetos",
-  "url": "https://archive.org/details/aurzane-bib-mas-alla-muerte-hacia-antropologia-memoria",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-caracteristicas-dificultades-aprendizaje-ninos-8-11/caracteristicas-d"
   ]
  }
 ]

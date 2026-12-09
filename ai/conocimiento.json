@@ -394,5 +394,14 @@
   "fallo": 0,
   "fecha": "2026-12-04",
   "ejemplo": "Tienda: portada rota: Elantris; portada rota: Independízate de papá estado; portada rota: Los secretos de la mente millonaria; portada rota: Los patitos feos"
+ },
+ "automatizacion|la automatización «enlaces oficiales de universidades (admisión, precios, becas)» falla y el reintento no lo arregló.": {
+  "receta": "relanzar_enlaces",
+  "motivo": "Error de URL IPv6 inválida durante la comprobación de enlaces oficiales de universidades.",
+  "explicacion": "La causa probable es que uno de los scripts de Python esté intentando parsear una dirección IPv6 mal formada o una URL institucional con sintaxis incorrecta. Para solucionarlo a mano, revise el archivo de configuración de URLs en el repositorio, localice la dirección con formato IP inválido y corrija la sintaxis de la URL afectada.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-12-09",
+  "ejemplo": "La automatización «Enlaces oficiales de universidades (admisión, precios, becas)» falla y el reintento no lo arregló."
  }
 }
