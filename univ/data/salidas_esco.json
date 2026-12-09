@@ -953,7 +953,8 @@
 "http://data.europa.eu/esco/occupation/4a5b3686-eea4-4ba0-b446-33f7b6a95aed",
 "http://data.europa.eu/esco/occupation/11a6d0f6-e692-4774-aa5f-193b67d31022",
 "http://data.europa.eu/esco/occupation/9851c83c-5670-4da0-964a-1ef0e682e30b"
-]
+],
+"biopsychology": []
 },
 "candidatos": {
 "direito": [
@@ -39373,6 +39374,4279 @@
 [
 "http://data.europa.eu/esco/occupation/4bdc4e52-1c9c-4d80-898a-18522d905fee",
 "maatschappelijk werker jeugddelinquentie"
+]
+],
+"bachelor of science": [
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"earth science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"food science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"science teacher secondary school"
+],
+[
+"http://data.europa.eu/esco/occupation/c3b82711-273d-4fa8-8de7-0ac3d99c16fc",
+"computer science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"space science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/441a5b76-2f51-4704-9df7-3b8e715dd3ad",
+"behavioural scientist"
+],
+[
+"http://data.europa.eu/esco/occupation/1bbaf82c-67ae-4beb-9a55-7298acf5b2af",
+"nursing lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/3d7a1284-824c-47d9-8387-b8e1cd5888b5",
+"dentistry lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/5fdfa822-c1ba-477e-87cc-3d742e59310d",
+"biology lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/3c305542-a51b-4b96-8d45-af11ca05eaa2",
+"veterinary medicine lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/c02ee787-c30b-4f0d-9d7f-6eb36fc44a5d",
+"research manager"
+],
+[
+"http://data.europa.eu/esco/occupation/b7b17a85-ccd0-4d2f-92f2-7e99839731b0",
+"biomedical scientist advanced"
+],
+[
+"http://data.europa.eu/esco/occupation/116b4c55-5bd0-41e9-9227-98d7ecffeaf6",
+"sociology lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/e74513c3-8ba8-462f-978c-0450522f4427",
+"chemistry lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/c593ded7-2e97-44a5-a5f3-f6115ff98233",
+"politics lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"engineering lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/c5328083-eda0-4ca8-b9cb-99a46e73a9bc",
+"botanicals specialist"
+],
+[
+"http://data.europa.eu/esco/occupation/3cee6bea-4a19-4511-9bbb-fdf820857555",
+"criminal investigator"
+],
+[
+"http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+"computer scientist"
+],
+[
+"http://data.europa.eu/esco/occupation/8606c0fd-c7cb-404d-887f-3a30ef7a81b4",
+"sensory scientist"
+]
+],
+"cultural studies/critical theory and analysis": [
+[
+"http://data.europa.eu/esco/occupation/f9cbdeb4-1559-4d45-b2d7-edf8aebe400b",
+"aquaculture quality supervisor"
+],
+[
+"http://data.europa.eu/esco/occupation/acf69cab-8629-45c8-ae10-c8fb15f474b6",
+"anthropologist"
+],
+[
+"http://data.europa.eu/esco/occupation/5fe1b340-9b02-4c40-bbc9-ffd4d5fb5699",
+"cultural policy officer"
+],
+[
+"http://data.europa.eu/esco/occupation/6066ed14-ace3-4352-b656-2b621fd7bc88",
+"cultural facilities manager"
+],
+[
+"http://data.europa.eu/esco/occupation/3f7b7ce5-94b6-4e0c-98e7-a4ee5a6accf4",
+"toxicologist"
+],
+[
+"http://data.europa.eu/esco/occupation/ce6230b8-154f-4e0b-ac03-dca3a269a19c",
+"cultural centre director"
+],
+[
+"http://data.europa.eu/esco/occupation/b9b47087-6045-405d-b769-6a0c94e2eb84",
+"mediation and education manager"
+],
+[
+"http://data.europa.eu/esco/occupation/903dc1bf-2da8-477d-83b2-687d360cf1da",
+"intercultural communication consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/99492920-e5a5-4dba-9e5a-93193147198c",
+"economist"
+],
+[
+"http://data.europa.eu/esco/occupation/bac64fa2-dcd6-47bb-8e5c-04e04a86a199",
+"geographer"
+],
+[
+"http://data.europa.eu/esco/occupation/d7380260-1386-4e36-98b5-8115ca4a3536",
+"production engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/66527cdc-b7a5-4996-9448-7e327b68d08d",
+"art studies lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f",
+"ICT business analysis manager"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"education studies lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/f3d8bc61-f812-4106-afd2-a356e4c11fce",
+"literary scholar"
+],
+[
+"http://data.europa.eu/esco/occupation/203ea2ee-bbee-4aaf-83d7-2f2225f916e3",
+"archaeologist"
+],
+[
+"http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+"statistician"
+],
+[
+"http://data.europa.eu/esco/occupation/fb3f5f35-e6f7-4168-aef2-e4dfb7f2a3ee",
+"geology technician"
+],
+[
+"http://data.europa.eu/esco/occupation/d372b694-041a-4978-bd81-efbb763ee70d",
+"crime journalist"
+],
+[
+"http://data.europa.eu/esco/occupation/6d421d34-baa1-44f9-9ea0-231d76e325fd",
+"religion scientific researcher"
+]
+],
+"systems engineering": [
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"water engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/1ff61522-8947-4c95-b589-cb0e0539a62b",
+"energy systems engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/250d6493-68ab-4d69-ba67-c10293a20f49",
+"photonics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/9af8907f-56a7-4170-83b1-3c6ba0997cfa",
+"geographic information systems specialist"
+],
+[
+"http://data.europa.eu/esco/occupation/3046f16d-1f7d-408f-b9a5-155410fbd2ea",
+"pneumatic engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/c36fc197-1f5b-4563-acd8-6f1d06aa1c03",
+"marine engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/4daee8bd-8400-4da6-ba52-30d4c193d1a9",
+"aviation ground systems engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/7f0fe7d3-54c6-41e9-88ba-9d4f0f1a46b4",
+"microsystem engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/551a6797-3ca9-41fc-9dca-9a982a8fd8a6",
+"robotics engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/26e1add0-da3f-4ed6-aa91-791cb550146f",
+"microsystem engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/24161923-e3e6-4096-b377-f1ee8a7ea31b",
+"satellite engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/bb609566-3ab6-44dd-8f48-cf0b15b96827",
+"automation engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/9740933e-e04a-41f6-af1f-a6d58c7eb0ec",
+"wastewater engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/57af9090-55b4-4911-b2d0-86db01c00b02",
+"embedded systems software developer"
+],
+[
+"http://data.europa.eu/esco/occupation/7bc02fa7-7aaa-41a6-be5b-ab7a7b6684d3",
+"gas distribution engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/778c1d37-69f2-4184-ac98-03b7dbfba332",
+"photonics engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/a377fafb-7e6e-4925-bc64-8099b58aafb8",
+"drainage engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/ac37627c-a999-4779-997e-9795cc4f9a3d",
+"power distribution engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+"mechatronics engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/949ed945-f697-415e-b4c5-51d8abf7cfdf",
+"nanoengineer"
+]
+],
+"homeland security, law enforcement, firefighting and related protective services, other": [
+[
+"http://data.europa.eu/esco/occupation/4cbe5a17-056c-489a-9f10-f9d816905000",
+"street warden"
+],
+[
+"http://data.europa.eu/esco/occupation/b8b98b65-7db2-43f8-8ac4-2f1903984e7b",
+"civil enforcement officer"
+],
+[
+"http://data.europa.eu/esco/occupation/6b304370-0112-4881-a1bd-27d8df645d00",
+"police trainer"
+],
+[
+"http://data.europa.eu/esco/occupation/4a39fddb-17e7-4431-be03-613edab8d1c8",
+"tax compliance officer"
+],
+[
+"http://data.europa.eu/esco/occupation/2c83f279-a1d1-4c9f-a6aa-5e5ee1850e46",
+"social security inspector"
+],
+[
+"http://data.europa.eu/esco/occupation/b8139469-92cc-4f57-9e69-a0d9f7fc3817",
+"firefighter instructor"
+],
+[
+"http://data.europa.eu/esco/occupation/4d750b7f-f40d-447c-ba90-f5fb0ee9ef27",
+"social security officer"
+],
+[
+"http://data.europa.eu/esco/occupation/b471350e-23ce-4789-a821-5500b28cffe1",
+"court enforcement officer"
+],
+[
+"http://data.europa.eu/esco/occupation/31808988-fc0a-4bc3-9e47-27216d6759f5",
+"security guard"
+],
+[
+"http://data.europa.eu/esco/occupation/c66b4569-09aa-4d8d-93d9-ac9b9176655d",
+"security consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/7c320679-131d-4828-87ed-94886614b7ed",
+"pump operator"
+],
+[
+"http://data.europa.eu/esco/occupation/9c3cdf9a-f62f-4d73-bb8d-4cfc85c2d271",
+"marine firefighter"
+],
+[
+"http://data.europa.eu/esco/occupation/5e175ee2-6b07-4f1d-8f5e-962c36ab7bb6",
+"court bailiff"
+],
+[
+"http://data.europa.eu/esco/occupation/1cd93859-d796-4559-90c4-4b4597cd6e54",
+"industrial firefighter"
+],
+[
+"http://data.europa.eu/esco/occupation/43ee9c1a-59c2-48ee-afcd-c384dca92162",
+"doorman/doorwoman"
+],
+[
+"http://data.europa.eu/esco/occupation/02609ece-cea3-43fa-bf38-b6fb821f28b2",
+"tour operators manager"
+],
+[
+"http://data.europa.eu/esco/occupation/291da1ab-1f90-426d-bbc5-60d0fa7d608b",
+"travel consultant"
+],
+[
+"http://data.europa.eu/esco/occupation/88721b6c-d2ce-41c6-8878-73c0d3aacf39",
+"firefighter"
+],
+[
+"http://data.europa.eu/esco/occupation/d00b4607-c4fe-4f3e-8974-29401e23223c",
+"social security administrator"
+],
+[
+"http://data.europa.eu/esco/occupation/388155cc-7ab8-46c7-8051-aefc7b276c84",
+"sport official"
+]
+],
+"engineering/engineering-related technologies/technicians, other": [
+[
+"http://data.europa.eu/esco/occupation/38a7f453-a7f0-45d2-a74d-5b92506e4a21",
+"computer hardware engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"water engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/dcfeb6e4-f39d-49fb-96cd-23292fb3e037",
+"optoelectronic engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/ab3c4d3e-3189-47ad-82af-57cdae3cb589",
+"optical engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/250d6493-68ab-4d69-ba67-c10293a20f49",
+"photonics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/77abfaec-a250-4765-95fa-6091e8da1bba",
+"electromechanical engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"surface engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/1bdb7d70-1769-4338-aa90-d25a90fe8a6d",
+"geological engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/9e47c727-5718-48f1-a567-6a4c09397a21",
+"aerodynamics engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"engineering lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/4be368e3-badb-4b9f-9d0a-4d0f7565540a",
+"fire prevention and protection engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/9740933e-e04a-41f6-af1f-a6d58c7eb0ec",
+"wastewater engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/27811419-407f-4868-a388-2f7df7aafd91",
+"electronics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/2ac509e8-2850-42c3-b11d-d24077a7921b",
+"marine engineering drafter"
+],
+[
+"http://data.europa.eu/esco/occupation/608edf30-fe37-4ae5-bdd1-2d3a8fd347bd",
+"flight test engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/994fe880-dc26-4f0f-a3cd-500709b6a665",
+"precision engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"mechanical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"robotics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/11833a96-fc27-4b03-a53d-892ac891a2bb",
+"production engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/04849c5c-9236-4a75-aabb-11c6d03e459c",
+"marine engineering technician"
+]
+],
+"licenciatura en ciencias políticas": [
+[
+"http://data.europa.eu/esco/occupation/c593ded7-2e97-44a5-a5f3-f6115ff98233",
+"profesor universitario de ciencias políticas/profesora universitaria de ciencias políticas"
+],
+[
+"http://data.europa.eu/esco/occupation/4f89b0d2-b666-4890-af01-25d1d60da1f3",
+"politólogo/politóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"profesor universitario de ciencias de la Tierra/profesora universitaria de ciencias de la Tierra"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"profesor de ciencias en educación secundaria/profesora de ciencias en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/4fef1907-cf82-413b-841a-02ef57e299a6",
+"técnico de laboratorio en ciencias de la vida/técnica de laboratorio en ciencias de la vida"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"profesor universitario de ciencias de la alimentación/profesora universitaria de ciencias de la alimentación"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"profesor universitario de ciencias del espacio/profesora universitaria de ciencias del espacio"
+],
+[
+"http://data.europa.eu/esco/occupation/3af4d6be-90b5-41f6-be06-3330dab3df73",
+"investigador de ciencias sociales/investigadora de ciencias sociales"
+],
+[
+"http://data.europa.eu/esco/occupation/64e38ce7-3901-4261-bfee-77c7a77397f2",
+"responsable de políticas"
+],
+[
+"http://data.europa.eu/esco/occupation/976c7f50-7f9e-4347-bbb9-f0dc842046a3",
+"psicólogo de la salud/psicóloga de la salud"
+],
+[
+"http://data.europa.eu/esco/occupation/b5d2db88-9e2b-4efa-8f2f-0e62a494791e",
+"responsable de políticas medioambientales"
+],
+[
+"http://data.europa.eu/esco/occupation/b3e459a2-0103-4182-8882-c255d474a7ff",
+"analista de políticas tributarias"
+],
+[
+"http://data.europa.eu/esco/occupation/643a2225-6a01-4899-81b0-e867ca09b9c9",
+"inspector de planificación de políticas públicas/inspectora de planificación de políticas públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/d4d6842b-27f0-4222-85db-c542acf6d434",
+"responsable de políticas de ámbito sanitario"
+],
+[
+"http://data.europa.eu/esco/occupation/61053604-8091-4a8e-9c63-5151051722e3",
+"consultor sanitario/consultora sanitaria"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+],
+[
+"http://data.europa.eu/esco/occupation/3fa31588-2e4d-49c3-b839-4b615cc62742",
+"asesor en políticas de ayuda humanitaria/asesora en políticas de ayuda humanitaria"
+],
+[
+"http://data.europa.eu/esco/occupation/caf7b8fb-b2d6-46b7-bffa-bea7f8e4aed8",
+"responsable de políticas"
+]
+],
+"engenharia de minas": [
+[
+"http://data.europa.eu/esco/occupation/ad404c6b-291f-439e-9ad4-c93ddabd3c13",
+"Diretor de distribuição de maquinaria de minas, construção e engenharia civil/Diretora de distribuição de maquinaria de minas, construção e engenharia civil"
+],
+[
+"http://data.europa.eu/esco/occupation/84e4c780-ee17-44dd-af6f-d1c06a3e353d",
+"Diretor de importação e exportação de maquinaria para minas, construção e engenharia civil/ Diretora de importação e exportação de maquinaria para minas, construção e engenharia civil"
+],
+[
+"http://data.europa.eu/esco/occupation/efc75d4e-dfbf-4178-929c-0ae198801c36",
+"Engenheiro geoténico/Engenheira geotécnica"
+],
+[
+"http://data.europa.eu/esco/occupation/d4ccb6d4-ea97-47e5-a319-b72cffbf0631",
+"Operador de salvamento em minas/Operadora de salvamento em minas"
+],
+[
+"http://data.europa.eu/esco/occupation/1790c821-c582-4944-8597-d2d4a66f6a6d",
+"Geólogo de minas/Geóloga de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/df66a6e6-2130-4932-8aaf-263dafa569fa",
+"Gestor de produção de minas/Gestora de produção de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/f83f19ca-b816-484a-b8be-92b7785121ea",
+"Inspetor de minas/Inspetora de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/00ab29a3-6d4a-4df9-b46d-de31069e36e8",
+"Topógrafo de minas/Topógrafa de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/fcbb66f5-843b-4152-9ce4-e7b19c2a88d9",
+"Engenheiro mecânico de minas/Engenheira mecânica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/32548f7e-8c25-4c49-9f22-78dee3543704",
+"Engenheiro de minas e geo-ambiente/Engenheira de minas e geo-ambiente"
+],
+[
+"http://data.europa.eu/esco/occupation/c07ab008-79c1-4516-8dcc-8289f797dc34",
+"Eletricista de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/b3855886-bfee-4fd9-827e-2a0b6b4b4441",
+"Engenheiro de minas especialista em sistemas de ventilação/Engenheira de minas especialista em sistemas de ventilação"
+],
+[
+"http://data.europa.eu/esco/occupation/9ce12690-c3bf-4135-b7a5-b666bb8c68f5",
+"Técnico de topografia de minas/Técnica de topografia de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/fdc8adfb-1807-4146-98ae-3a26fbe19996",
+"Técnico de minas e armadilhas/Técnica de minas e armadilhas"
+],
+[
+"http://data.europa.eu/esco/occupation/e69697d0-2639-4aad-b73a-05e0b98357b1",
+"Engenheiro especialista em instalações elétricas em minas/Engenheira especialista em instalações elétricas em minas"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"Técnico de engenharia robótica/Técnica de engenharia robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/7c64479f-7a76-49e9-ac42-bd925f2bf99d",
+"Operador de sala de controlo de minas/Operadora de sala de controlo de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/b5b8c259-7557-4f5f-9f56-155b038946c1",
+"Operador de equipamento pesado em minas a céu aberto/Operadora de equipamento pesado em minas a céu aberto"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"Técnico de engenharia mecatrónica/Técnica de engenharia mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"Técnico de engenharia química/Técnica de engenharia química"
+]
+],
+"psicólogo (a)": [
+[
+"http://data.europa.eu/esco/occupation/4f5bc9a5-e989-409b-bfb5-973b472163cd",
+"psicólogo pedagógico/psicóloga pedagógica"
+],
+[
+"http://data.europa.eu/esco/occupation/d1b8c046-3867-423a-84fd-41f7be3a6d29",
+"ayudante de psicólogo clínico"
+],
+[
+"http://data.europa.eu/esco/occupation/52ded7d7-11df-42e3-b90a-d7f4b70fb4b9",
+"psicólogo/psicóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/c3c8c56c-b3ab-4425-a38a-abcace020d22",
+"psicólogo clínico/psicóloga clínica"
+],
+[
+"http://data.europa.eu/esco/occupation/976c7f50-7f9e-4347-bbb9-f0dc842046a3",
+"psicólogo de la salud/psicóloga de la salud"
+],
+[
+"http://data.europa.eu/esco/occupation/5727b567-993d-4d41-a13d-81a6af1a9a8e",
+"mediador en servicios sociales/mediadora en servicios sociales"
+],
+[
+"http://data.europa.eu/esco/occupation/2412bbb1-29ca-4e17-a2b8-70694f0cb14f",
+"orientador educativo/orientadora educativa"
+],
+[
+"http://data.europa.eu/esco/occupation/3d0f86c1-9bdd-4e84-bc62-93a716128c8d",
+"tutor de apoyo al aprendizaje/tutora de apoyo al aprendizaje"
+],
+[
+"http://data.europa.eu/esco/occupation/fd8b68c0-7341-44bb-855d-9b1254eade33",
+"parapsicólogo/parapsicóloga"
+]
+],
+"licenciatura en enseñanza del inglés": [
+[
+"http://data.europa.eu/esco/occupation/d37cc820-15f5-4a81-88db-af48b0ee6a32",
+"jefe de departamento de centro de enseñanza secundaria/jefa de departamento de centro de enseñanza secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/53db8c0d-7aed-47aa-a339-eb9d485d25dc",
+"director de centro de enseñanza secundaria/directora de centro de enseñanza secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/01649ae9-22ee-4dba-83a8-3a2c51fbbe95",
+"director de instituciones de enseñanza superior/directora de instituciones de enseñanza superior"
+],
+[
+"http://data.europa.eu/esco/occupation/2c1ed9dd-9799-4882-8bfa-40b841f7d4a1",
+"director de centro de enseñanza posobligatoria/directora de centro de enseñanza posobligatoria"
+],
+[
+"http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e",
+"diseñador de contenidos didácticos/diseñadora de contenidos didácticos"
+],
+[
+"http://data.europa.eu/esco/occupation/79c2e54e-26e8-4cdc-a7f1-908e000bfb83",
+"asistente en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/e1587bbb-2d4e-4726-839a-7f4895c440e7",
+"director de centro educativo/directora de centro educativo"
+],
+[
+"http://data.europa.eu/esco/occupation/3a75b477-e151-40fb-9909-b3641401bfed",
+"operador para inspección óptica automatizada/operadora para inspección óptica automatizada"
+],
+[
+"http://data.europa.eu/esco/occupation/abab3d6a-82b9-49bd-8a4b-7bc678130558",
+"asesor académico/asesora académica"
+],
+[
+"http://data.europa.eu/esco/occupation/e8461d2e-3d75-477c-93a2-ea8d342bb55b",
+"técnico en protección ambiental/técnica en protección ambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/2b7d34db-11b6-4c10-b227-3917752e28ac",
+"subdirector de centro educativo/subdirectora de centro educativo"
+],
+[
+"http://data.europa.eu/esco/occupation/ec5b72d1-0206-4179-9abd-570c66bc44b9",
+"diseñador y desarrollador de aprendizaje electrónico/diseñadora y desarrolladora de aprendizaje electrónico"
+],
+[
+"http://data.europa.eu/esco/occupation/189a337d-f6fb-44e2-9e7a-bc27b7b76e0e",
+"coreógrafo/coreógrafa"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/9711dcfc-d9a8-4fba-9c5e-8428d8bcb53e",
+"profesor de escuela de idiomas/profesora de escuela de idiomas"
+],
+[
+"http://data.europa.eu/esco/occupation/684fd8d5-9b40-4b02-a680-438f0082d923",
+"profesor de educación superior/profesora de educación superiora"
+],
+[
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"maestro de educación primaria/maestra de educación primaria"
+],
+[
+"http://data.europa.eu/esco/occupation/3b755cda-c4b0-4fa1-8621-372f28ccc2e9",
+"profesor de colegio Steiner/profesora de colegio Steiner"
+],
+[
+"http://data.europa.eu/esco/occupation/59bce29f-5c8b-47cf-bfd4-6ec003f5323a",
+"profesor particular/profesora particular"
+],
+[
+"http://data.europa.eu/esco/occupation/6e1b1bd7-9eec-4f10-bce7-94a27d9023e8",
+"coordinador de admisiones/coordinadora de admisiones"
+]
+],
+"licenciatura en ingeniería ambiental": [
+[
+"http://data.europa.eu/esco/occupation/e8461d2e-3d75-477c-93a2-ea8d342bb55b",
+"técnico en protección ambiental/técnica en protección ambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/7af81505-6681-49b5-b65e-401884a71f1f",
+"técnico en salud ambiental especializado en aguas subterráneas/técnica en salud ambiental especializada en aguas subterráneas"
+],
+[
+"http://data.europa.eu/esco/occupation/a092cb70-f3e3-4224-98a3-b97c0114de77",
+"inspector de salud ambiental/inspectora de salud ambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/febd4100-9a9b-46a0-b964-8623d79d0f32",
+"técnico en salud ambiental especializado en contaminación del aire/técnica en salud ambiental especializada en contaminación del aire"
+],
+[
+"http://data.europa.eu/esco/occupation/ac1fc6a9-70d2-475c-8fa0-82ef83830968",
+"ingeniero medioambiental/ingeniera medioambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/43d49e27-302b-439d-bce6-86555527edb5",
+"Inspector de sanidad/inspectora de sanidad"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/8d410283-865d-4cbb-acae-ac7f69d9cf26",
+"ingeniero de automoción/ingeniera de automoción"
+],
+[
+"http://data.europa.eu/esco/occupation/351a0eb0-a1d0-49bd-a2f8-6dc447ddf316",
+"jefe de proyecto de impacto medioambiental en la instalación de oleoductos y gasoductos/jefa de proyecto de impacto medioambiental en la instalación de oleoductos y gasoductos"
+],
+[
+"http://data.europa.eu/esco/occupation/bff716c9-42c7-471e-8af0-582f799fb29a",
+"analista medioambiental en materia de acuicultura"
+],
+[
+"http://data.europa.eu/esco/occupation/32548f7e-8c25-4c49-9f22-78dee3543704",
+"ingeniero de minas especializado en el impacto medioambiental de la minería/ingeniera de minas especializada en el impacto medioambiental de la minería"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"ingeniero técnico de mecánica/ingeniera técnica de mecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/92efb42f-6b0a-44d8-94ea-0141555e6c3b",
+"geólogo experto en medio ambiente/geóloga experta en medio ambiente"
+],
+[
+"http://data.europa.eu/esco/occupation/e3cc09ba-7ad5-4411-940c-20613000863a",
+"especialista en conservación medioambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/c0ec3a06-1dac-4c21-9f08-4c9dfbc9d6cf",
+"operario de descontaminación/operaria de descontaminación"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"ingeniero de producción de alimentos/ingeniera de producción de alimentos"
+]
+],
+"licenciatura en educación artística": [
+[
+"http://data.europa.eu/esco/occupation/c2efadc4-6f47-4f34-997b-dd80aba609dd",
+"coordinador educativo de actividades artísticas y culturales en museos y otros centros culturales/coordinadora educativa de actividades artísticas y culturales en museos y otros centros culturales"
+],
+[
+"http://data.europa.eu/esco/occupation/a10849c1-f0d8-4600-bca6-9549c2517650",
+"profesor de educación física en educación secundaria/profesora de educación física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"maestro de educación primaria/maestra de educación primaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f6ca9392-708d-46cb-a2e9-51519595baa2",
+"profesor de teatro en educación secundaria/profesora de teatro en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/58f3f9fc-c9f6-4e14-bedf-a71ace5f27c5",
+"entrenador artístico/entrenadora artística"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/9b51a2d2-999a-43a6-a814-63dd30a585fa",
+"inspector de educación/inspectora de educación"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/e777fb61-16f5-476b-8262-578edfdb4d9d",
+"profesor de formación profesional en educación física/profesora de formación profesional en educación física"
+],
+[
+"http://data.europa.eu/esco/occupation/5efb2c08-ba3a-4659-a2e4-1883f54e77b6",
+"profesor de educación secundaria y bachillerato/profesora de educación secundaria y bachillerato"
+],
+[
+"http://data.europa.eu/esco/occupation/27e16eef-c7a6-4577-bc3f-727d01ec1958",
+"profesor de historia en educación secundaria/profesora de historia en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/570d7e74-5c65-4a9a-95ba-f8c27025c5f4",
+"profesor de física en educación secundaria/profesora de física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"profesor de ciencias en educación secundaria/profesora de ciencias en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/0d595b87-a1fc-410c-abbe-88b92cb0d334",
+"profesor de informática en educación secundaria/profesora de informática en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/8d315e32-73f6-463d-a335-c200e0bac97d",
+"profesor de biología en educación secundaria/profesora de biología en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/35e42c87-faf7-465f-abe4-f26717996dd1",
+"profesor de religión en educación secundaria/profesora de religión en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/e8b93ce7-e39b-4261-a25a-9b84764eb724",
+"profesor de filosofía en educación secundaria/profesora de filosofía en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f0e1cc13-48e0-4995-8699-ee43467bce0d",
+"profesor de matemáticas en educación secundaria/profesora de matemáticas en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/80ec8f3e-2cda-4ea6-a382-ece99589ccdd",
+"profesor de arte en educación secundaria/profesora de arte en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/5b6c0c64-1321-4fe7-a274-3287c13b489c",
+"profesor de música en educación secundaria/profesora de música en educación secundaria"
+]
+],
+"medicina humana": [
+[
+"http://data.europa.eu/esco/occupation/80a2aba7-ef7d-46ef-a8ec-15ff6131c0f1",
+"terapeuta especializado en medicina china tradicional/terapeuta especializada en medicina china tradicional"
+],
+[
+"http://data.europa.eu/esco/occupation/5efb4fff-8c5f-4697-9587-034d9f6af094",
+"técnico de imagen en medicina nuclear/técnica de imagen en medicina nuclear"
+],
+[
+"http://data.europa.eu/esco/occupation/0bf5d25a-2b4d-43b5-b053-beeb210fa43a",
+"profesor universitario de medicina/profesora universitaria de medicina"
+],
+[
+"http://data.europa.eu/esco/occupation/463558cd-6e02-43a8-a675-d4e65af70431",
+"fitoterapeuta"
+],
+[
+"http://data.europa.eu/esco/occupation/bac64fa2-dcd6-47bb-8e5c-04e04a86a199",
+"geógrafo/geógrafa"
+],
+[
+"http://data.europa.eu/esco/occupation/eb6efbb9-9216-4e86-bc3b-de2223cd4667",
+"veterinario general/veterinaria general"
+],
+[
+"http://data.europa.eu/esco/occupation/0cd729a6-ed11-4338-ac4b-d4b924390128",
+"historiador/historiadora"
+],
+[
+"http://data.europa.eu/esco/occupation/a9e54177-a185-404d-b6e6-15663d31137e",
+"técnico en radioterapia/técnica en radioterapia"
+],
+[
+"http://data.europa.eu/esco/occupation/08984bec-31d8-4bb0-aa2f-d557761ff029",
+"veterinario especializado/veterinaria especializada"
+],
+[
+"http://data.europa.eu/esco/occupation/3f7b7ce5-94b6-4e0c-98e7-a4ee5a6accf4",
+"toxicólogo/toxicóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/5fd099da-218a-460e-bd5b-b42f1b76c67c",
+"farmacéutico de hospital/farmacéutica de hospital"
+],
+[
+"http://data.europa.eu/esco/occupation/3c305542-a51b-4b96-8d45-af11ca05eaa2",
+"profesor universitario de veterinaria/profesora universitaria de veterinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/6a3d3d28-0ab6-49b0-9a32-697e5e104bf1",
+"edafólogo/edafóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/c37d0026-989b-4705-9bcb-30cccd8308fa",
+"nutricionista especializado en comidas preparadas/nutricionista especializada en comidas preparadas"
+],
+[
+"http://data.europa.eu/esco/occupation/b0f3f595-4965-4f13-ba5c-f6049b62469f",
+"experto en biometría/experta en biometría"
+],
+[
+"http://data.europa.eu/esco/occupation/cf9b6da9-3a59-4780-bec9-500b148b8878",
+"podólogo/podóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/16e65196-3449-4c88-b379-0aa98f43db2b",
+"enfermero anestesista/enfermera anestesista"
+],
+[
+"http://data.europa.eu/esco/occupation/6833077e-e521-4605-bc1a-893f4b3d811c",
+"especialista en el desarrollo de productos textiles"
+],
+[
+"http://data.europa.eu/esco/occupation/2c5ae1b4-c3ca-4882-b7ce-e346ae5b5b00",
+"técnico en botánica/técnica en botánica"
+],
+[
+"http://data.europa.eu/esco/occupation/acbb7a20-c947-480d-a07e-868a0ab3eab8",
+"investigador especializado en biomedicina/investigadora especializada en biomedicina"
+]
+],
+"computer and information sciences and support services, other": [
+[
+"http://data.europa.eu/esco/occupation/c3b82711-273d-4fa8-8de7-0ac3d99c16fc",
+"computer science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/f470b785-643c-46f9-8b31-6085427ab7b8",
+"aeronautical information specialist"
+],
+[
+"http://data.europa.eu/esco/occupation/b7b75eb6-34bc-462d-b412-eed393cc1397",
+"customer contact centre information clerk"
+],
+[
+"http://data.europa.eu/esco/occupation/b7aa4b4e-dbb6-4f58-b36c-35b9a7267972",
+"computer hardware repair technician"
+],
+[
+"http://data.europa.eu/esco/occupation/f7f8c077-26ec-455f-8311-aeafbc24d9a5",
+"bereavement counsellor"
+],
+[
+"http://data.europa.eu/esco/occupation/a4dd6eae-ca75-456f-829d-333671a7c186",
+"chaplain"
+],
+[
+"http://data.europa.eu/esco/occupation/0c448a27-10ec-43ba-b880-d9938bade424",
+"digital forensics expert"
+],
+[
+"http://data.europa.eu/esco/occupation/2412bbb1-29ca-4e17-a2b8-70694f0cb14f",
+"educational counsellor"
+],
+[
+"http://data.europa.eu/esco/occupation/becbe3ca-e000-40c0-9f67-5c4035b930ea",
+"computer hardware test technician"
+],
+[
+"http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+"computer scientist"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"earth science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/4c89c65c-4e35-44e3-8fa0-5d73e9e15325",
+"family support worker"
+],
+[
+"http://data.europa.eu/esco/occupation/4fa660b3-ab97-4a99-ad73-ce3c2612f2c3",
+"social work assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"food science lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/a9a41b21-8dd4-476f-96c7-85733fa63d3b",
+"migrant social worker"
+],
+[
+"http://data.europa.eu/esco/occupation/68450507-b4a0-40e0-895b-385fe705be10",
+"emergency medical dispatcher"
+],
+[
+"http://data.europa.eu/esco/occupation/4dc6e03f-bfb0-4078-a453-01bd1cb735aa",
+"computer and accessories specialised seller"
+],
+[
+"http://data.europa.eu/esco/occupation/589efb6c-9080-40b2-ab6a-144955675967",
+"verger"
+],
+[
+"http://data.europa.eu/esco/occupation/5fdfa822-c1ba-477e-87cc-3d742e59310d",
+"biology lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/291da1ab-1f90-426d-bbc5-60d0fa7d608b",
+"travel consultant"
+]
+],
+"business operations support and assistant services": [
+[
+"http://data.europa.eu/esco/occupation/6c999fc7-c6b7-4ef3-a4b9-af124a1783a2",
+"office clerk"
+],
+[
+"http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+"business manager"
+],
+[
+"http://data.europa.eu/esco/occupation/b76178c0-a03a-4793-b079-1e61e636c521",
+"business developer"
+],
+[
+"http://data.europa.eu/esco/occupation/5c1eba1e-7820-4287-9746-4c5906320100",
+"sales support assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/045f05f2-4ff8-46b2-9d08-e12a81657498",
+"medical administrative assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/4fa660b3-ab97-4a99-ad73-ce3c2612f2c3",
+"social work assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/47e81c7f-2d04-4a60-a8ff-9913c36d8344",
+"marketing assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/3c136897-4e0e-41ef-bb57-d8152323b93a",
+"business service manager"
+],
+[
+"http://data.europa.eu/esco/occupation/9dbbeb2c-0d51-4c03-8ef6-8dfa7360db22",
+"ship assistant engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/c6bd511a-d966-4df9-a48e-4f800354f268",
+"operations manager"
+],
+[
+"http://data.europa.eu/esco/occupation/79c2e54e-26e8-4cdc-a7f1-908e000bfb83",
+"secondary school teaching assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/54cba39a-5bb8-4e4c-89cd-d6097d3c6c3a",
+"advertising assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/bcc2c1db-f969-4355-bebf-4878ff6c2a94",
+"service manager"
+],
+[
+"http://data.europa.eu/esco/occupation/0c041d1e-1841-4acb-b0a1-2c387a61bf65",
+"doctors' surgery assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/d9004a14-bda2-4c63-ab64-17ca163ac1bd",
+"parliamentary assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"engineering assistant"
+],
+[
+"http://data.europa.eu/esco/occupation/b4bff870-5c8f-4c33-b07f-f04d79830633",
+"airline food service worker"
+],
+[
+"http://data.europa.eu/esco/occupation/b7b75eb6-34bc-462d-b412-eed393cc1397",
+"customer contact centre information clerk"
+],
+[
+"http://data.europa.eu/esco/occupation/30194ac4-93b8-4450-8a15-f6f7cbe351cb",
+"maternity support worker"
+],
+[
+"http://data.europa.eu/esco/occupation/2b7d34db-11b6-4c10-b227-3917752e28ac",
+"deputy head teacher"
+]
+],
+"ingeniería en alimentos": [
+[
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"ingeniero de producción de alimentos/ingeniera de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/afee6a28-f654-4ac7-a665-f758616bc689",
+"técnico/técnica de alimentación"
+],
+[
+"http://data.europa.eu/esco/occupation/2a2da883-8af5-4b98-832e-00e6681b22c3",
+"operador de refrigeración de alimentos/operadora de refrigeración de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/e3dc66de-99c7-4607-a82b-7244036d316d",
+"operario de producción de alimentos/operaria de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/623958d6-775c-4586-b928-86582d9d1b69",
+"planificador/planificadora de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/33fe4c90-c4fd-4860-bdc5-24fcab16f45a",
+"analista de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"ingeniero técnico de mecánica/ingeniera técnica de mecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/68ffc53b-6067-4fe7-bd85-c96f4a6c1e45",
+"biotecnólogo de la industria alimentaria/biotecnóloga de la industria alimentaria"
+],
+[
+"http://data.europa.eu/esco/occupation/b4306d87-7992-47fc-914a-4485a4e7003c",
+"clasificador de alimentos/clasificadora de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/00ab5610-e715-428f-99f6-b1e5e469dbcd",
+"especialista en seguridad alimentaria"
+],
+[
+"http://data.europa.eu/esco/occupation/7d8b3c73-20f8-467e-91e4-00378673a2cd",
+"inspector de seguridad alimentaria/inspectora de seguridad alimentaria"
+],
+[
+"http://data.europa.eu/esco/occupation/8a925aca-f636-437c-8962-5deae170e246",
+"técnico en envasado de alimentos y bebidas/técnica en envasado de alimentos y bebidas"
+],
+[
+"http://data.europa.eu/esco/occupation/4b709f9e-6112-4d58-81b0-2d6e6a69d61b",
+"tecnólogo de alimentos/tecnóloga de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/5f770d3d-5c42-4c22-bc06-23bebd182a37",
+"gerente de tienda de mascotas y de alimentos para mascotas"
+],
+[
+"http://data.europa.eu/esco/occupation/c0386702-0699-4550-920b-1f7027c9a3d9",
+"manipulador de alimentos en pescadería/manipuladora de alimentos en pescadería"
+]
+],
+"licenciatura en ciencias del deporte": [
+[
+"http://data.europa.eu/esco/occupation/11695786-9fb7-4895-b161-0480419107e4",
+"monitor deportivo/monitora deportiva"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"profesor universitario de ciencias de la Tierra/profesora universitaria de ciencias de la Tierra"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"profesor de ciencias en educación secundaria/profesora de ciencias en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/4fef1907-cf82-413b-841a-02ef57e299a6",
+"técnico de laboratorio en ciencias de la vida/técnica de laboratorio en ciencias de la vida"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"profesor universitario de ciencias de la alimentación/profesora universitaria de ciencias de la alimentación"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"profesor universitario de ciencias del espacio/profesora universitaria de ciencias del espacio"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/3af4d6be-90b5-41f6-be06-3330dab3df73",
+"investigador de ciencias sociales/investigadora de ciencias sociales"
+],
+[
+"http://data.europa.eu/esco/occupation/c593ded7-2e97-44a5-a5f3-f6115ff98233",
+"profesor universitario de ciencias políticas/profesora universitaria de ciencias políticas"
+],
+[
+"http://data.europa.eu/esco/occupation/3e9c1262-4fe2-4eb1-bf94-4fe64498393a",
+"entrenador deportivo/entrenadora deportiva"
+],
+[
+"http://data.europa.eu/esco/occupation/7b629a14-09d0-417e-8181-7683923b4e5e",
+"coordinador de programas deportivos/coordinadora de programas deportivos"
+],
+[
+"http://data.europa.eu/esco/occupation/fdf7b000-d923-4086-9660-eb8ee5e77ef0",
+"Responsable de políticas de deporte y actividades recreativas"
+],
+[
+"http://data.europa.eu/esco/occupation/4f89b0d2-b666-4890-af01-25d1d60da1f3",
+"politólogo/politóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/20e39113-05f5-4184-94e2-f5e8e8c8d2ea",
+"gestor de actividades deportivas/gestora de actividades deportivas"
+],
+[
+"http://data.europa.eu/esco/occupation/388155cc-7ab8-46c7-8051-aefc7b276c84",
+"árbitro profesional/árbitra profesional"
+],
+[
+"http://data.europa.eu/esco/occupation/b3086ad2-1f3c-4a60-9bdb-8b4746989d4b",
+"entrenador de tenis/entrenadora de tenis"
+],
+[
+"http://data.europa.eu/esco/occupation/58f3f9fc-c9f6-4e14-bedf-a71ace5f27c5",
+"entrenador artístico/entrenadora artística"
+],
+[
+"http://data.europa.eu/esco/occupation/be235deb-6181-43ca-8127-7010a689643a",
+"quiropráctico especializado/quiropráctica especializada"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+]
+],
+"ingeniería en computación": [
+[
+"http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e",
+"informático teórico/informática teórica"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/0c448a27-10ec-43ba-b880-d9938bade424",
+"especialista en informática forense"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"ingeniero técnico de mecánica/ingeniera técnica de mecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"ingeniero de producción de alimentos/ingeniera de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"ingeniero técnico en robótica/ingeniera técnica en robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"ingeniero técnico de mecatrónica/ingeniera técnica de mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+"ingeniero aeroespacial/ingeniera aeroespacial"
+],
+[
+"http://data.europa.eu/esco/occupation/d84bf1d7-ef99-40c4-a407-3791d6531b44",
+"técnico en ingeniería de las telecomunicaciones/técnica en ingeniería de las telecomunicaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/c44c078d-85e4-40a3-9598-2c333d7a24ca",
+"ingeniero especializado en fabricación de papel/ingeniera especializada en fabricación de papel"
+],
+[
+"http://data.europa.eu/esco/occupation/949ed945-f697-415e-b4c5-51d8abf7cfdf",
+"ingeniero especializado en nanotecnología/ingeniera especializada en nanotecnología"
+],
+[
+"http://data.europa.eu/esco/occupation/b5eaf231-77ad-4a86-8e54-15cc4398aad2",
+"ingeniero de procesos/ingeniera de procesos"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+],
+[
+"http://data.europa.eu/esco/occupation/ba1e5427-46e0-4b6c-b196-5312d136dd3b",
+"especialista en importación y exportación de maquinaria de la minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/ae8b19cc-8c6e-4a16-ada2-c15f97ded133",
+"ingeniero en optomecánica/ingeniera en optomecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/35d41f4f-334b-452e-9e31-99f376302493",
+"ingeniero especialista en optoelectrónica/ingeniera especialista en optoelectrónica"
+]
+],
+"design de moda": [
+[
+"http://data.europa.eu/esco/occupation/77bfd6e7-5598-4818-84cb-31e2651eb046",
+"Designer de moda"
+],
+[
+"http://data.europa.eu/esco/occupation/d1a554d0-7ad6-4d42-897e-ed31d022fb0b",
+"Designer de vestuário de moda"
+],
+[
+"http://data.europa.eu/esco/occupation/06f89f2c-c6e9-40c5-a4a5-0e34d5fbc184",
+"Designer de calçado"
+],
+[
+"http://data.europa.eu/esco/occupation/a142a645-6e9e-4d86-accd-9816df857c90",
+"Designer de marroquinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/9af5fd79-d76e-4343-bc13-ff2d172aec62",
+"Modelo de moda"
+],
+[
+"http://data.europa.eu/esco/occupation/0f7c84c5-1c0d-4fc1-8949-07dbe8bd34ef",
+"Designer têxtil"
+],
+[
+"http://data.europa.eu/esco/occupation/49713da4-4e97-4f82-bd1c-16ce7f9179b7",
+"Caracterizador/Caracterizadora"
+],
+[
+"http://data.europa.eu/esco/occupation/d5ce0c23-6f8a-459f-9bf9-a7cb9768740a",
+"Estilista de imagem"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"Professor de cursos profissionais de design e artes aplicadas/Professora de cursos profissionais de design e artes aplicadas"
+],
+[
+"http://data.europa.eu/esco/occupation/ac80b511-fd22-4edf-8570-e531704778bd",
+"Blogger"
+],
+[
+"http://data.europa.eu/esco/occupation/bc4d1659-6860-488e-bc13-e87eb0e36f67",
+"Designer de mobiliário"
+],
+[
+"http://data.europa.eu/esco/occupation/cb93fd23-1f51-4495-867a-936c1967066b",
+"Diretor de arte/Diretora de arte"
+],
+[
+"http://data.europa.eu/esco/occupation/51ec004e-aec8-4f89-b114-952bcc56b0b0",
+"Vlogger"
+],
+[
+"http://data.europa.eu/esco/occupation/55076d82-52a7-47eb-b882-f12322c42ecd",
+"Químico especialista em têxteis/Química especialista em têxteis"
+],
+[
+"http://data.europa.eu/esco/occupation/ef6020f9-11b4-4d1a-96e0-903331594121",
+"Diretor de desenvolvimento de produtos de calçado/Diretora de desenvolvimento de produtos de calçado"
+],
+[
+"http://data.europa.eu/esco/occupation/a2ff6cc3-15fa-4f02-a457-8fd5df7aa29e",
+"Diretor de logística intermodal/Diretora de logística intermodal"
+],
+[
+"http://data.europa.eu/esco/occupation/d5c4ab26-c293-4f4d-ad89-fe776f49a67f",
+"Artista digital"
+],
+[
+"http://data.europa.eu/esco/occupation/11830794-108c-48fe-a282-2cd7a2945344",
+"Designer de jogos de fortuna e azar, de apostas e lotaria"
+],
+[
+"http://data.europa.eu/esco/occupation/4d4b243f-6c3b-48c3-a564-2e7f2d592a3c",
+"Designer de produção"
+],
+[
+"http://data.europa.eu/esco/occupation/d1b1dfdf-7d60-430a-b569-7dd71b2ebeaa",
+"Designer de guarda-roupa"
+]
+],
+"ingeniería en ciberseguridad": [
+[
+"http://data.europa.eu/esco/occupation/a99b38bc-6e71-4bef-b127-0f2b5e357815",
+"gestor de resistencia de las TIC/gestora de resistencia de las TIC"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"ingeniero técnico de mecánica/ingeniera técnica de mecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"ingeniero de producción de alimentos/ingeniera de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"ingeniero técnico en robótica/ingeniera técnica en robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"ingeniero técnico de mecatrónica/ingeniera técnica de mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+"ingeniero aeroespacial/ingeniera aeroespacial"
+],
+[
+"http://data.europa.eu/esco/occupation/d84bf1d7-ef99-40c4-a407-3791d6531b44",
+"técnico en ingeniería de las telecomunicaciones/técnica en ingeniería de las telecomunicaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/c44c078d-85e4-40a3-9598-2c333d7a24ca",
+"ingeniero especializado en fabricación de papel/ingeniera especializada en fabricación de papel"
+],
+[
+"http://data.europa.eu/esco/occupation/949ed945-f697-415e-b4c5-51d8abf7cfdf",
+"ingeniero especializado en nanotecnología/ingeniera especializada en nanotecnología"
+],
+[
+"http://data.europa.eu/esco/occupation/b5eaf231-77ad-4a86-8e54-15cc4398aad2",
+"ingeniero de procesos/ingeniera de procesos"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+],
+[
+"http://data.europa.eu/esco/occupation/ba1e5427-46e0-4b6c-b196-5312d136dd3b",
+"especialista en importación y exportación de maquinaria de la minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/ae8b19cc-8c6e-4a16-ada2-c15f97ded133",
+"ingeniero en optomecánica/ingeniera en optomecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/35d41f4f-334b-452e-9e31-99f376302493",
+"ingeniero especialista en optoelectrónica/ingeniera especialista en optoelectrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/afee6a28-f654-4ac7-a665-f758616bc689",
+"técnico/técnica de alimentación"
+]
+],
+"licenciado en educación infantil": [
+[
+"http://data.europa.eu/esco/occupation/4d27152a-a8ee-4f5a-9f93-a2fb4fb2b2e3",
+"auxiliar de educación infantil"
+],
+[
+"http://data.europa.eu/esco/occupation/55d60ead-0343-4008-b9e4-fb4b5a179c83",
+"maestro de educación infantil/maestra de educación infantil"
+],
+[
+"http://data.europa.eu/esco/occupation/c269387f-a652-4880-860a-e91ef105bfb7",
+"director de centro de educación preescolar/directora de centro de educación preescolar"
+],
+[
+"http://data.europa.eu/esco/occupation/b6beb46d-9ed2-4a66-9117-7e3f21f234dd",
+"maestro de educación infantil para alumnado con necesidades educativas especiales/maestra de educación infantil para alumnado con necesidades educativas especiales"
+],
+[
+"http://data.europa.eu/esco/occupation/526ba8e1-fc71-4657-8d27-52f03e8ca81d",
+"coordinador de guardería/coordinadora de guardería"
+],
+[
+"http://data.europa.eu/esco/occupation/4d7d2628-1405-4ff2-b5b5-bd0d57ed9bbd",
+"cuidador de residencia infantil/cuidadora de residencia infantil"
+],
+[
+"http://data.europa.eu/esco/occupation/3f74aad8-2d60-4be2-b059-8dba5568d530",
+"cuidador infantil de día/cuidadora infantil de día"
+],
+[
+"http://data.europa.eu/esco/occupation/c4a81f47-6ed8-4a17-ab4a-21a2e67fa1d9",
+"cuidador infantil por horas/cuidadora infantil por horas"
+],
+[
+"http://data.europa.eu/esco/occupation/3413f234-6230-47a8-8cc7-2691fd54ce3a",
+"cuidador infantil/cuidadora infantil"
+],
+[
+"http://data.europa.eu/esco/occupation/f5576c5b-8d03-4a3d-9cb7-b8c4ac07a7ef",
+"director de centros y residencias infantiles y juveniles/directora de centros y residencias infantiles y juveniles"
+],
+[
+"http://data.europa.eu/esco/occupation/fa6bd9e9-9631-4abe-b2f8-fad7bf8a819d",
+"director de guardería/directora de guardería"
+],
+[
+"http://data.europa.eu/esco/occupation/e2e3ecfa-a77b-49df-857e-09dee26e4198",
+"montador de bicicletas/montadora de bicicletas"
+],
+[
+"http://data.europa.eu/esco/occupation/234be692-befb-41df-bdf0-e1b2f4eaf5e7",
+"monitor de ocio y tiempo libre/monitora de ocio y tiempo libre"
+],
+[
+"http://data.europa.eu/esco/occupation/a10849c1-f0d8-4600-bca6-9549c2517650",
+"profesor de educación física en educación secundaria/profesora de educación física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f219f643-4df1-4a9a-b6c5-dc2f48c22806",
+"au pair"
+],
+[
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"maestro de educación primaria/maestra de educación primaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f6ca9392-708d-46cb-a2e9-51519595baa2",
+"profesor de teatro en educación secundaria/profesora de teatro en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/9b51a2d2-999a-43a6-a814-63dd30a585fa",
+"inspector de educación/inspectora de educación"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+]
+],
+"licence - parcours d'accès spécifique santé (pass)": [
+[
+"http://data.europa.eu/esco/occupation/7a031723-2b2c-4fdd-8ed5-30d67088b8b8",
+"directeur des licences/directrices des licences"
+],
+[
+"http://data.europa.eu/esco/occupation/ceda6443-e1dd-4890-b018-42318e3abac2",
+"sophrologue"
+],
+[
+"http://data.europa.eu/esco/occupation/ee646fa1-3f09-4e43-9275-3aa958ca00ae",
+"commandant/commandante"
+],
+[
+"http://data.europa.eu/esco/occupation/95cda6a9-a70a-4a93-9442-11d573cb4a02",
+"maïeuticien/sage-femme"
+],
+[
+"http://data.europa.eu/esco/occupation/21f4eb29-f6e5-4623-acb9-f3ff9c2f525d",
+"coach prise de parole en public"
+],
+[
+"http://data.europa.eu/esco/occupation/8a53f8d3-d995-4c7b-a70d-d79f76bdcb3f",
+"diététicien/diététicienne"
+],
+[
+"http://data.europa.eu/esco/occupation/842d4d83-7e18-493a-a4a6-3f2a36504b18",
+"agent de sécurité chargé du contrôle de l’accès/agente de sécurité chargée du contrôle de l’accès"
+],
+[
+"http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+"infirmier spécialiste/infirmière spécialiste"
+],
+[
+"http://data.europa.eu/esco/occupation/08984bec-31d8-4bb0-aa2f-d557761ff029",
+"vétérinaire spécialisé"
+],
+[
+"http://data.europa.eu/esco/occupation/fa4a3b52-990c-44eb-a912-490f5d689400",
+"éducateur social/éducatrice sociale"
+],
+[
+"http://data.europa.eu/esco/occupation/c28cb56b-003e-499a-8dbf-b654864e7867",
+"colleur d'affiche/colleuse d'affiche"
+],
+[
+"http://data.europa.eu/esco/occupation/976c7f50-7f9e-4347-bbb9-f0dc842046a3",
+"psychologue de la santé"
+],
+[
+"http://data.europa.eu/esco/occupation/ac7c07d1-bc11-4f19-bca5-e468e9b1a53c",
+"spécialiste des travaux en hauteur du bâtiment"
+],
+[
+"http://data.europa.eu/esco/occupation/50af07f0-7a75-424e-a66d-5a9deea10f4c",
+"testeur d’accessibilité/testeuse d’accessibilité"
+],
+[
+"http://data.europa.eu/esco/occupation/61053604-8091-4a8e-9c63-5151051722e3",
+"consultant en santé publique/consultante en santé publique"
+],
+[
+"http://data.europa.eu/esco/occupation/43d49e27-302b-439d-bce6-86555527edb5",
+"inspecteur de santé publique/inspectrice de santé publique"
+],
+[
+"http://data.europa.eu/esco/occupation/0959cd1d-f6c8-4362-939a-ad7d5f75d659",
+"enseignant-chercheur en économie/enseignante-chercheuse en économie"
+],
+[
+"http://data.europa.eu/esco/occupation/a092cb70-f3e3-4224-98a3-b97c0114de77",
+"inspecteur en santé environnementale/inspectrice en santé environnementale"
+],
+[
+"http://data.europa.eu/esco/occupation/c7ad889f-10fc-4346-b740-bd479ad82b47",
+"agent de santé communautaire/agente de santé communautaire"
+],
+[
+"http://data.europa.eu/esco/occupation/01ffb917-98dc-48c1-91ad-93c4104e791d",
+"ingénieur en biotechnologies de la santé/ingénieure en biotechnologies de la santé"
+]
+],
+"licence - droit": [
+[
+"http://data.europa.eu/esco/occupation/7a031723-2b2c-4fdd-8ed5-30d67088b8b8",
+"directeur des licences/directrices des licences"
+],
+[
+"http://data.europa.eu/esco/occupation/974d4eab-fbee-4c52-b16e-73bdd8c25b53",
+"avocat/avocate"
+],
+[
+"http://data.europa.eu/esco/occupation/8801ef16-92a4-4889-8f80-9b78206c7ec0",
+"spécialiste des droits de l’homme"
+],
+[
+"http://data.europa.eu/esco/occupation/5a8835bf-65c7-48e3-ab2f-7ad98b3fdb59",
+"conseiller en droit de la propriété intellectuelle/conseillère en droit de la propriété intellectuelle"
+],
+[
+"http://data.europa.eu/esco/occupation/cb60beab-7afb-4e99-8162-221abea68e6d",
+"conseiller en droit de la consommation/conseillère en droit de la consommation"
+],
+[
+"http://data.europa.eu/esco/occupation/1da55a33-09b3-4ac7-818e-2a0fea68cecc",
+"responsable de la valorisation des droits d’auteur"
+],
+[
+"http://data.europa.eu/esco/occupation/5f16819d-50b9-475b-a2d8-607ee6d99a9d",
+"agent de constatation des douanes et droits indirects/agente de constatation des douanes et droits indirects"
+],
+[
+"http://data.europa.eu/esco/occupation/b65133db-b3de-44d1-88fa-1d3deda08245",
+"enseignant-chercheur en droit/enseignante-chercheuse en droit"
+],
+[
+"http://data.europa.eu/esco/occupation/e19fe26f-0759-4bb1-af71-5bbecf3df69f",
+"conseiller en immigration/conseillère en immigration"
+],
+[
+"http://data.europa.eu/esco/occupation/31854d78-3615-43a4-aa3a-c597ecb20ceb",
+"conseiller juridique/conseillère juridique"
+],
+[
+"http://data.europa.eu/esco/occupation/a47f82d3-4cf7-4abf-bb36-2c8cbad28234",
+"journaliste"
+],
+[
+"http://data.europa.eu/esco/occupation/e047b8f5-9491-4da2-8816-7aa37ad2370d",
+"ingénieur brevets/ingénieure brevets"
+],
+[
+"http://data.europa.eu/esco/occupation/a3ef0728-7540-4676-ad18-cf0a7913b3ce",
+"préposé des douanes/préposée des douanes"
+],
+[
+"http://data.europa.eu/esco/occupation/6d421d34-baa1-44f9-9ea0-231d76e325fd",
+"théologien/théologienne"
+],
+[
+"http://data.europa.eu/esco/occupation/1313aeea-63a9-4b4d-82d1-dbe00ff9ed10",
+"responsable RSE - responsabilité sociale de l'entreprise"
+],
+[
+"http://data.europa.eu/esco/occupation/a9411821-4f54-406e-ba37-4c6e5a39f9fe",
+"auxiliaire juridique - transfert de titres"
+],
+[
+"http://data.europa.eu/esco/occupation/ee646fa1-3f09-4e43-9275-3aa958ca00ae",
+"commandant/commandante"
+],
+[
+"http://data.europa.eu/esco/occupation/27c5097e-a2a3-4b2e-82a6-3b874ebfb092",
+"administrateur des affaires maritimes/administratrice des affaires maritimes"
+],
+[
+"http://data.europa.eu/esco/occupation/6724e558-2d75-4116-a473-91a4c14d4c69",
+"administrateur d’organismes de pension/administratrice d’organismes de pension"
+],
+[
+"http://data.europa.eu/esco/occupation/59c22779-4d89-4bc9-ba8b-d64bea236723",
+"fiscaliste"
+]
+],
+"veterinary/animal health technologies/technicians": [
+[
+"http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4",
+"veterinary nurse"
+],
+[
+"http://data.europa.eu/esco/occupation/4ce42c3c-8a46-40b6-9274-1f5cee3c5cba",
+"official veterinarian"
+],
+[
+"http://data.europa.eu/esco/occupation/08984bec-31d8-4bb0-aa2f-d557761ff029",
+"specialised veterinarian"
+],
+[
+"http://data.europa.eu/esco/occupation/eb6efbb9-9216-4e86-bc3b-de2223cd4667",
+"general veterinarian"
+],
+[
+"http://data.europa.eu/esco/occupation/319f9864-7f13-4b0c-a827-d50295e239ad",
+"animal embryo transfer technician"
+],
+[
+"http://data.europa.eu/esco/occupation/99ebf2c2-1811-4c77-b2e6-7008cba29ea0",
+"veterinary technician"
+],
+[
+"http://data.europa.eu/esco/occupation/ff4c28e2-66b1-4ae7-9053-fba8ec3428be",
+"zoology technician"
+],
+[
+"http://data.europa.eu/esco/occupation/f00154a5-d27f-429e-b9a4-1d65c672cee7",
+"veterinary receptionist"
+],
+[
+"http://data.europa.eu/esco/occupation/0ee5a71a-3c85-48af-bf81-824d3561737a",
+"fur animals breeder"
+],
+[
+"http://data.europa.eu/esco/occupation/be2896db-9ab7-4719-a558-96b18c93027d",
+"animal chiropractor"
+],
+[
+"http://data.europa.eu/esco/occupation/0abed785-00f8-4692-9f5f-f2b56efdb829",
+"animal massage therapist"
+],
+[
+"http://data.europa.eu/esco/occupation/e81269d8-f301-4c82-9235-ba33ec9b0434",
+"animal osteopath"
+],
+[
+"http://data.europa.eu/esco/occupation/8467dda9-34c6-4c6f-aa37-e7bddffac007",
+"aquatic animal health professional"
+],
+[
+"http://data.europa.eu/esco/occupation/0b2d3242-22a3-4de5-bd29-efd39cdf2c31",
+"animal therapist"
+],
+[
+"http://data.europa.eu/esco/occupation/952aa13c-731f-4add-98d1-66b59f70e607",
+"live animal transporter"
+],
+[
+"http://data.europa.eu/esco/occupation/f4f671d5-208f-4423-a250-c049de8d9adc",
+"animal hydrotherapist"
+],
+[
+"http://data.europa.eu/esco/occupation/0b14d5d7-1bbe-4403-b9e6-7b0f37fc44fc",
+"animal care attendant"
+],
+[
+"http://data.europa.eu/esco/occupation/5beafebe-9211-4b3a-adf1-6161097a3975",
+"animal physiotherapist"
+],
+[
+"http://data.europa.eu/esco/occupation/5a940ae0-3fa4-40f9-8ca4-17bf792da243",
+"animal groomer"
+],
+[
+"http://data.europa.eu/esco/occupation/15cc27b1-7358-48ed-9fb8-69ffe9f1fc98",
+"animal artificial insemination technician"
+]
+],
+"outdoor education": [
+[
+"http://data.europa.eu/esco/occupation/a1b32703-a2e5-4e0a-910f-7cdd0293b52d",
+"specialised outdoor animator"
+],
+[
+"http://data.europa.eu/esco/occupation/e777fb61-16f5-476b-8262-578edfdb4d9d",
+"physical education vocational teacher"
+],
+[
+"http://data.europa.eu/esco/occupation/4dceca8d-9faf-487b-b342-c9d7dc209533",
+"assistant outdoor animator"
+],
+[
+"http://data.europa.eu/esco/occupation/55af6be8-039a-419c-b278-55b3f7d9ef92",
+"outdoor activities instructor"
+],
+[
+"http://data.europa.eu/esco/occupation/67d8c64f-e0d9-4e0b-be8b-510f9e20e698",
+"outdoor animator"
+],
+[
+"http://data.europa.eu/esco/occupation/6e298596-882b-4687-a0cf-3eb37f8fd328",
+"outdoor activities coordinator"
+],
+[
+"http://data.europa.eu/esco/occupation/d23f4d59-2bea-4bd8-bcdb-5e23b1c50552",
+"education programme coordinator"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"educational researcher"
+],
+[
+"http://data.europa.eu/esco/occupation/86e8e172-234d-4e85-b9ae-6a4aecc2c321",
+"mountain guide"
+],
+[
+"http://data.europa.eu/esco/occupation/c822ca35-6c36-4eab-97fa-90f2775091c3",
+"market vendor"
+],
+[
+"http://data.europa.eu/esco/occupation/9703fe09-51fd-4d00-a2a1-99ba809521ac",
+"sporting and outdoor accessories shop manager"
+],
+[
+"http://data.europa.eu/esco/occupation/cadbf9af-1da0-406f-8282-b6d27a7e1a74",
+"ground rigger"
+],
+[
+"http://data.europa.eu/esco/occupation/75fb7771-0403-4116-9c01-9c5717bec600",
+"furniture shop manager"
+],
+[
+"http://data.europa.eu/esco/occupation/b059d331-2dd9-4d7d-923e-1dd029d2e58c",
+"hawker"
+],
+[
+"http://data.europa.eu/esco/occupation/f817aab2-ec8a-45ec-88ef-c11e0f19fd85",
+"education policy officer"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"education studies lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/b9b47087-6045-405d-b769-6a0c94e2eb84",
+"mediation and education manager"
+],
+[
+"http://data.europa.eu/esco/occupation/a424aa0f-b3f1-41fb-901f-85e05fed83ed",
+"landscape designer"
+],
+[
+"http://data.europa.eu/esco/occupation/9a26d76b-b9e3-46ae-ab4b-057a1262138b",
+"special educational needs coordinator"
+],
+[
+"http://data.europa.eu/esco/occupation/55b4faa3-286f-4fc8-ac67-8bbb97d08820",
+"education administrator"
+]
+],
+"quality control and safety technologies/technicians": [
+[
+"http://data.europa.eu/esco/occupation/774ad663-2124-4ac2-a287-5fb2e478906e",
+"nuclear technician"
+],
+[
+"http://data.europa.eu/esco/occupation/00ab5610-e715-428f-99f6-b1e5e469dbcd",
+"food safety specialist"
+],
+[
+"http://data.europa.eu/esco/occupation/bcc21c63-7eee-4520-8fa7-43eefd389668",
+"industrial engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/7d8b3c73-20f8-467e-91e4-00378673a2cd",
+"food safety inspector"
+],
+[
+"http://data.europa.eu/esco/occupation/dacaa18b-93f6-48b4-b4f2-cb33e21804e7",
+"chemical manufacturing quality technician"
+],
+[
+"http://data.europa.eu/esco/occupation/f0978ec0-ae7d-4c4a-8f80-3fd200edddac",
+"construction quality inspector"
+],
+[
+"http://data.europa.eu/esco/occupation/326027fc-5408-47cd-9b32-fbe770dbbe80",
+"construction quality manager"
+],
+[
+"http://data.europa.eu/esco/occupation/ed976196-3d5d-4121-9367-e1022af603fa",
+"footwear quality control laboratory technician"
+],
+[
+"http://data.europa.eu/esco/occupation/cbdbe324-81fe-48da-a8f7-0106dd94a05b",
+"gas processing plant supervisor"
+],
+[
+"http://data.europa.eu/esco/occupation/f9cbdeb4-1559-4d45-b2d7-edf8aebe400b",
+"aquaculture quality supervisor"
+],
+[
+"http://data.europa.eu/esco/occupation/8a0c1556-f616-4d41-a03c-8a093a644807",
+"footwear quality technician"
+],
+[
+"http://data.europa.eu/esco/occupation/7bf11599-d0bb-4789-9886-55c87f5da449",
+"leather goods quality technician"
+],
+[
+"http://data.europa.eu/esco/occupation/0022f466-426c-41a4-ac96-a235c945cf97",
+"air traffic safety technician"
+],
+[
+"http://data.europa.eu/esco/occupation/45f8504d-24ac-4bcd-8692-a93acc74204c",
+"leather goods quality control laboratory technician"
+],
+[
+"http://data.europa.eu/esco/occupation/753939ad-b03e-47cd-913b-56f30b5ae8fc",
+"product assembly inspector"
+],
+[
+"http://data.europa.eu/esco/occupation/0f845e64-de8b-431e-9fe3-1bccf8e1c5b9",
+"pharmaceutical quality specialist"
+],
+[
+"http://data.europa.eu/esco/occupation/109e0a5d-203d-4af6-8f70-692111335ec3",
+"quality services manager"
+],
+[
+"http://data.europa.eu/esco/occupation/41d609a1-62df-4cec-ac71-6434e545a729",
+"corrosion technician"
+],
+[
+"http://data.europa.eu/esco/occupation/1f8967ce-9faa-4d56-a656-50e041f7d07e",
+"leather goods quality manager"
+],
+[
+"http://data.europa.eu/esco/occupation/fdb16700-109e-4d02-949e-3213f278df93",
+"industrial quality manager"
+]
+],
+"diseñador gráfico": [
+[
+"http://data.europa.eu/esco/occupation/69bcbb0a-8d80-4ecd-b0a4-9adea2a40de2",
+"diseñador gráfico/diseñadora gráfica"
+],
+[
+"http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56",
+"diseñador de vídeo/diseñadora de vídeo"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"profesor de formación profesional en diseño y artes aplicadas/profesora de formación profesional en diseño y artes aplicadas"
+],
+[
+"http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890",
+"diseñador de interfaces de usuario/diseñadora de interfaces de usuario"
+],
+[
+"http://data.europa.eu/esco/occupation/1d8f8111-79dd-41dc-aa2a-12f3192dde3c",
+"diseñador de automóviles/diseñadora de automóviles"
+],
+[
+"http://data.europa.eu/esco/occupation/d5a43cd3-230e-46d0-ba05-d67d61e5cfbb",
+"diseñador de medios digitales/diseñadora de medios digitales"
+],
+[
+"http://data.europa.eu/esco/occupation/5589e8e0-48d9-4193-8c85-86ba9f17e0e9",
+"modisto/modista"
+],
+[
+"http://data.europa.eu/esco/occupation/0f7c84c5-1c0d-4fc1-8949-07dbe8bd34ef",
+"diseñador textil/diseñadora textil"
+],
+[
+"http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e",
+"diseñador de contenidos didácticos/diseñadora de contenidos didácticos"
+],
+[
+"http://data.europa.eu/esco/occupation/a424aa0f-b3f1-41fb-901f-85e05fed83ed",
+"diseñador paisajístico/diseñadora paisajística"
+],
+[
+"http://data.europa.eu/esco/occupation/d68ff35f-e34d-4e32-88ab-d6c06a6c25b9",
+"diseñador de juegos digitales/diseñadora de juegos digitales"
+],
+[
+"http://data.europa.eu/esco/occupation/10469d70-78a3-4650-9e29-d04de13c62c1",
+"diseñador de sistemas empotrados/diseñadora de sistemas empotrados"
+],
+[
+"http://data.europa.eu/esco/occupation/bc4d1659-6860-488e-bc13-e87eb0e36f67",
+"diseñador de muebles/diseñadora de muebles"
+],
+[
+"http://data.europa.eu/esco/occupation/77bfd6e7-5598-4818-84cb-31e2651eb046",
+"diseñador de moda/diseñadora de moda"
+],
+[
+"http://data.europa.eu/esco/occupation/98af7387-3974-457a-aa57-5397d1ea3949",
+"diseñador de espacios verdes interiores/diseñadora de espacios verdes interiores"
+],
+[
+"http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84",
+"diseñador de almacenes de datos/diseñadora de almacenes de datos"
+],
+[
+"http://data.europa.eu/esco/occupation/73e776fb-4d99-4031-bad4-7716f121155d",
+"diseñador de interiores/diseñadora de interiores"
+],
+[
+"http://data.europa.eu/esco/occupation/ab7bccb2-6f81-4a3d-a0c0-fca5d47d2775",
+"diseñador industrial/diseñadora industrial"
+],
+[
+"http://data.europa.eu/esco/occupation/8d9ec84d-cf2d-4179-87bc-335cda54a427",
+"diseñador de bases de datos/diseñadora de bases de datos"
+],
+[
+"http://data.europa.eu/esco/occupation/91e35fd9-ac59-48ef-8416-c06a201b2da8",
+"diseñador de placas de circuitos impresos/diseñadora de placas de circuitos impresos"
+]
+],
+"engenharia biomédica": [
+[
+"http://data.europa.eu/esco/occupation/01ffb917-98dc-48c1-91ad-93c4104e791d",
+"Engenheiro biomédico/Engenheira biomédica"
+],
+[
+"http://data.europa.eu/esco/occupation/b7b17a85-ccd0-4d2f-92f2-7e99839731b0",
+"Cientista biomédico/Cientista biomédica"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"Técnico de engenharia robótica/Técnica de engenharia robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"Técnico de engenharia mecatrónica/Técnica de engenharia mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"Técnico de engenharia química/Técnica de engenharia química"
+],
+[
+"http://data.europa.eu/esco/occupation/acbb7a20-c947-480d-a07e-868a0ab3eab8",
+"Especialista em ciências biomédicas"
+],
+[
+"http://data.europa.eu/esco/occupation/27811419-407f-4868-a388-2f7df7aafd91",
+"Técnico de engenharia eletrónica/Técnica de engenharia eletrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/d2af4f6b-c990-4d8e-bb17-befca23a307a",
+"Técnico de engenharia optomecânica/Técnica de engenharia optomecânica"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"Professor de Engenharia/Professora de Engenharia"
+],
+[
+"http://data.europa.eu/esco/occupation/bcc21c63-7eee-4520-8fa7-43eefd389668",
+"Técnico de engenharia industrial/Técnica de engenharia industrial"
+],
+[
+"http://data.europa.eu/esco/occupation/53be4843-8f31-4645-b25c-9a5bbb04f6b6",
+"Técnico de engenharia de processos/Técnica de engenharia de processos"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"Técnico de engenharia mecânica/Técnica de engenharia mecânica"
+],
+[
+"http://data.europa.eu/esco/occupation/3046f16d-1f7d-408f-b9a5-155410fbd2ea",
+"Técnico de engenharia pnmeumática/Técnica de engenharia pneumática"
+],
+[
+"http://data.europa.eu/esco/occupation/11833a96-fc27-4b03-a53d-892ac891a2bb",
+"Técnico de engenharia de produção/Técnica de engenharia de produção"
+],
+[
+"http://data.europa.eu/esco/occupation/04849c5c-9236-4a75-aabb-11c6d03e459c",
+"Técnico de engenharia naval/Técnica de engenharia naval"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"Técnico de engenharia hidráulica/ Técnica de engenharia hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/0f2c04f1-9001-4a77-884f-1ea16949f6f6",
+"Técnico de engenharia de material rolante/Técnica de engenharia de material rolante"
+],
+[
+"http://data.europa.eu/esco/occupation/84e4c780-ee17-44dd-af6f-d1c06a3e353d",
+"Diretor de importação e exportação de maquinaria para minas, construção e engenharia civil/ Diretora de importação e exportação de maquinaria para minas, construção e engenharia civil"
+],
+[
+"http://data.europa.eu/esco/occupation/91d0f74b-8612-49cc-a7da-83ee3c4b94d9",
+"Técnico de engenharia industrial na marroquinaria/Técnica de engenharia industrial na marroquinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/47300afa-5496-484c-8f65-14247a98b2b8",
+"Operário da construção civil/Operária da construção civil"
+]
+],
+"finanzas": [
+[
+"http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+"estadístico/estadística"
+],
+[
+"http://data.europa.eu/esco/occupation/cc937d5f-4072-4fe7-bc23-2c9a465b8754",
+"director de museo/directora de museo"
+],
+[
+"http://data.europa.eu/esco/occupation/4c715719-3c3f-4058-ba00-9b2ef34848e8",
+"director de relaciones con los inversores/directora de relaciones con los inversores"
+],
+[
+"http://data.europa.eu/esco/occupation/db4f28ff-c208-4830-ab8b-4b07776db134",
+"director de programación artística o cultural/directora de programación artística o cultural"
+],
+[
+"http://data.europa.eu/esco/occupation/3f6fc9db-18c1-45e8-819e-baf7b6cfe372",
+"letrado de la Administración de Justicia/letrada de la Administración de Justicia"
+],
+[
+"http://data.europa.eu/esco/occupation/53cdd34e-22f2-41bd-b3c7-de22bf9bbcae",
+"director de establecimiento de hostelería/directora de establecimiento de hostelería"
+],
+[
+"http://data.europa.eu/esco/occupation/1a87e487-6761-4374-b6db-100ac5a9ad5a",
+"asesor crediticio/asesora crediticia"
+]
+],
+"negocios internacionales": [
+[
+"http://data.europa.eu/esco/occupation/db3da11f-67a0-415f-b785-81f33d3be810",
+"periodista económico y de negocios"
+],
+[
+"http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
+"analista de negocios de TIC"
+],
+[
+"http://data.europa.eu/esco/occupation/30058b71-fe16-45ea-a2b8-d5461c706372",
+"profesor de escuela de negocios/profesora de escuela de negocios"
+],
+[
+"http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed",
+"analista de negocios"
+],
+[
+"http://data.europa.eu/esco/occupation/fcaab37b-ada2-4832-a2fd-9d64362e0280",
+"coordinador de programas internacionales de intercambio de alumnos/coordinadora de programas internacionales de intercambio de alumnos"
+],
+[
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff",
+"responsable de políticas de relaciones internacionales"
+],
+[
+"http://data.europa.eu/esco/occupation/1fb92021-9576-4c85-8759-f6918e9f0ad4",
+"diplomático/diplomática"
+],
+[
+"http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97",
+"consultor empresarial/consultora empresarial"
+],
+[
+"http://data.europa.eu/esco/occupation/b3ce981c-5b32-4de2-8e53-502a6357b2bc",
+"analista de riesgo crediticio"
+],
+[
+"http://data.europa.eu/esco/occupation/522c55ca-ee4a-407d-9fc6-f810c5266523",
+"piloto de aerolínea"
+],
+[
+"http://data.europa.eu/esco/occupation/56fa783a-cca4-42ef-8862-1fb6e43f215c",
+"coordinador de operaciones de transporte internacional/coordinadora de operaciones de transporte internacional"
+],
+[
+"http://data.europa.eu/esco/occupation/5c5b153e-4bf8-4f3d-973d-12fabf306d12",
+"secretario general/secretaria general"
+],
+[
+"http://data.europa.eu/esco/occupation/e1fdca51-a0e1-4bea-822f-82a090ece780",
+"técnico consultor de explotaciones ganaderas/técnica consultora de explotaciones ganaderas"
+],
+[
+"http://data.europa.eu/esco/occupation/21f4eb29-f6e5-4623-acb9-f3ff9c2f525d",
+"preparador en técnicas para hablar en público/preparadora en técnicas para hablar en público"
+],
+[
+"http://data.europa.eu/esco/occupation/903dc1bf-2da8-477d-83b2-687d360cf1da",
+"consultor en comunicación intercultural/consultora en comunicación intercultural"
+],
+[
+"http://data.europa.eu/esco/occupation/c418ed9a-132f-48cd-ae5c-dd375070ee0e",
+"responsable del desarrollo de las relaciones comerciales"
+],
+[
+"http://data.europa.eu/esco/occupation/d9004a14-bda2-4c63-ab64-17ca163ac1bd",
+"asistente parlamentario/asistente parlamentaria"
+],
+[
+"http://data.europa.eu/esco/occupation/2a04a1df-a3b9-403e-a245-e7f93fdddd44",
+"asistente de dirección"
+],
+[
+"http://data.europa.eu/esco/occupation/fdf7b000-d923-4086-9660-eb8ee5e77ef0",
+"Responsable de políticas de deporte y actividades recreativas"
+],
+[
+"http://data.europa.eu/esco/occupation/a3ef0728-7540-4676-ad18-cf0a7913b3ce",
+"agente y comisionista de aduanas"
+]
+],
+"ciencias ambientales": [
+[
+"http://data.europa.eu/esco/occupation/4fef1907-cf82-413b-841a-02ef57e299a6",
+"técnico de laboratorio en ciencias de la vida/técnica de laboratorio en ciencias de la vida"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"profesor universitario de ciencias de la Tierra/profesora universitaria de ciencias de la Tierra"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"profesor de ciencias en educación secundaria/profesora de ciencias en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/3af4d6be-90b5-41f6-be06-3330dab3df73",
+"investigador de ciencias sociales/investigadora de ciencias sociales"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"profesor universitario de ciencias de la alimentación/profesora universitaria de ciencias de la alimentación"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"profesor universitario de ciencias del espacio/profesora universitaria de ciencias del espacio"
+],
+[
+"http://data.europa.eu/esco/occupation/c593ded7-2e97-44a5-a5f3-f6115ff98233",
+"profesor universitario de ciencias políticas/profesora universitaria de ciencias políticas"
+],
+[
+"http://data.europa.eu/esco/occupation/351a0eb0-a1d0-49bd-a2f8-6dc447ddf316",
+"jefe de proyecto de impacto medioambiental en la instalación de oleoductos y gasoductos/jefa de proyecto de impacto medioambiental en la instalación de oleoductos y gasoductos"
+],
+[
+"http://data.europa.eu/esco/occupation/bff716c9-42c7-471e-8af0-582f799fb29a",
+"analista medioambiental en materia de acuicultura"
+],
+[
+"http://data.europa.eu/esco/occupation/4f89b0d2-b666-4890-af01-25d1d60da1f3",
+"politólogo/politóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/6cd08cbe-7611-4d70-8886-6c59c0385442",
+"especialista en ciencias de la comunicación"
+],
+[
+"http://data.europa.eu/esco/occupation/ac1fc6a9-70d2-475c-8fa0-82ef83830968",
+"ingeniero medioambiental/ingeniera medioambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+],
+[
+"http://data.europa.eu/esco/occupation/acbb7a20-c947-480d-a07e-868a0ab3eab8",
+"investigador especializado en biomedicina/investigadora especializada en biomedicina"
+],
+[
+"http://data.europa.eu/esco/occupation/32548f7e-8c25-4c49-9f22-78dee3543704",
+"ingeniero de minas especializado en el impacto medioambiental de la minería/ingeniera de minas especializada en el impacto medioambiental de la minería"
+],
+[
+"http://data.europa.eu/esco/occupation/c5328083-eda0-4ca8-b9cb-99a46e73a9bc",
+"especialista en botánica"
+],
+[
+"http://data.europa.eu/esco/occupation/30058b71-fe16-45ea-a2b8-d5461c706372",
+"profesor de escuela de negocios/profesora de escuela de negocios"
+],
+[
+"http://data.europa.eu/esco/occupation/b0cb4f78-c361-48cf-97aa-25104ac2647c",
+"operario del tratamiento de la madera/operaria del tratamiento de la madera"
+]
+],
+"licenciatura en terapia física y rehabilitación": [
+[
+"http://data.europa.eu/esco/occupation/33da5532-8c4e-4d1b-b52e-c201ee1bc7ab",
+"terapeuta ocupacional"
+],
+[
+"http://data.europa.eu/esco/occupation/5beafebe-9211-4b3a-adf1-6161097a3975",
+"fisioterapeuta de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/f88124d7-ee7e-4d21-9036-0658b496c119",
+"auxiliar de fisioterapia"
+],
+[
+"http://data.europa.eu/esco/occupation/463558cd-6e02-43a8-a675-d4e65af70431",
+"fitoterapeuta"
+],
+[
+"http://data.europa.eu/esco/occupation/789d9781-8724-4367-936a-3a4cb7c54315",
+"experto en danzaterapia/experta en danzaterapia"
+],
+[
+"http://data.europa.eu/esco/occupation/394bdd9b-3ee8-43a9-b943-442ce146bb21",
+"terapeuta deportivo/terapeuta deportiva"
+],
+[
+"http://data.europa.eu/esco/occupation/cf9b6da9-3a59-4780-bec9-500b148b8878",
+"podólogo/podóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/754c349d-67d5-48e5-81c1-e84d2fab59d0",
+"aromaterapeuta"
+],
+[
+"http://data.europa.eu/esco/occupation/dc69f2ed-ebe9-43da-bf9d-31aac874d4c2",
+"especialista en apoyo a la rehabilitación"
+],
+[
+"http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7",
+"auxiliar de enfermería"
+],
+[
+"http://data.europa.eu/esco/occupation/289c7385-2342-4a4e-b0b1-7b2e977aea79",
+"especialista en terapias alternativas para animales"
+],
+[
+"http://data.europa.eu/esco/occupation/7b8b6118-6876-4a71-81a6-4b5fa9bfa221",
+"técnico/técnica en terapias respiratorias"
+],
+[
+"http://data.europa.eu/esco/occupation/a9bcc9e0-5be7-47a0-818b-acad10fe90d9",
+"técnico de laboratorio físico/técnica de laboratorio físico"
+],
+[
+"http://data.europa.eu/esco/occupation/59a02420-91df-4e46-b37b-22e3fd8c11f0",
+"profesor universitario de física/profesora universitaria de física"
+],
+[
+"http://data.europa.eu/esco/occupation/570d7e74-5c65-4a9a-95ba-f8c27025c5f4",
+"profesor de física en educación secundaria/profesora de física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/7f2761eb-4edc-48ad-9fbf-eed0a0db9a21",
+"físico/física"
+],
+[
+"http://data.europa.eu/esco/occupation/f9395e4d-d66f-49ce-a8f5-721991139e79",
+"experto en terapia recreativa/experta en terapia recreativa"
+],
+[
+"http://data.europa.eu/esco/occupation/e777fb61-16f5-476b-8262-578edfdb4d9d",
+"profesor de formación profesional en educación física/profesora de formación profesional en educación física"
+],
+[
+"http://data.europa.eu/esco/occupation/82cbe20d-967c-4161-9ecd-eafc724d171c",
+"asistente de terapia ocupacional"
+],
+[
+"http://data.europa.eu/esco/occupation/e6023abf-ced3-4ac9-9437-cc79e4396e3e",
+"experto en terapia asistida con animales/experta en terapia asistida con animales"
+]
+],
+"licenciatura en contador público": [
+[
+"http://data.europa.eu/esco/occupation/2bdf0696-776c-47e6-9259-6460af224dac",
+"lector de contadores/lectora de contadores"
+],
+[
+"http://data.europa.eu/esco/occupation/fddb7bd8-f176-4dc8-9d12-32b6072452c9",
+"técnico de contadores eléctricos/técnica de contadores eléctricos"
+],
+[
+"http://data.europa.eu/esco/occupation/95d69048-3a4b-4cce-a155-584aaecfe403",
+"supervisor de montaje de calzado/supervisora de montaje de calzado"
+],
+[
+"http://data.europa.eu/esco/occupation/070e94a8-a933-4557-9b95-fefe7f4f1763",
+"director de servicio público de empleo/directora de servicio público de empleo"
+],
+[
+"http://data.europa.eu/esco/occupation/13427968-250b-4967-a682-afac5cd0af4f",
+"activista de campaña política"
+],
+[
+"http://data.europa.eu/esco/occupation/dec7ed73-8688-4328-bc50-c72d31b25956",
+"montador de instrumentos de precisión/montadora de instrumentos de precisión"
+],
+[
+"http://data.europa.eu/esco/occupation/21f4eb29-f6e5-4623-acb9-f3ff9c2f525d",
+"preparador en técnicas para hablar en público/preparadora en técnicas para hablar en público"
+],
+[
+"http://data.europa.eu/esco/occupation/c0489e22-6a1b-4e52-974a-eb71bbb42134",
+"encargado de relaciones públicas/encargada de relaciones públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/6cc19251-763b-4de1-b4f7-526c9ff732d2",
+"director de relaciones públicas/directora de relaciones públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/8fc3d559-d61c-418c-ad4a-bf4c6b2909e3",
+"vigilante de seguridad en espectáculos públicos y eventos deportivos"
+],
+[
+"http://data.europa.eu/esco/occupation/9e285322-2cfa-430f-9b66-41be57d698e2",
+"asesor especializado en asuntos públicos/asesora especializada en asuntos públicos"
+],
+[
+"http://data.europa.eu/esco/occupation/f2ee2cda-9d02-49c3-8280-da5892d0055b",
+"electricista de alumbrado viario"
+],
+[
+"http://data.europa.eu/esco/occupation/a655aff1-e5e9-4c64-bc85-b902568a3dfb",
+"artista intérprete"
+],
+[
+"http://data.europa.eu/esco/occupation/0ba95ace-bdf5-4ee6-92af-32e1ec9c0de6",
+"ingeniero especializado en máquinas de vapor/ingeniera especializada en máquinas de vapor"
+],
+[
+"http://data.europa.eu/esco/occupation/4ce42c3c-8a46-40b6-9274-1f5cee3c5cba",
+"veterinario oficial/veterinaria oficial"
+],
+[
+"http://data.europa.eu/esco/occupation/3765a20d-5160-4e8f-82f1-ad7872b9db24",
+"responsable de información"
+],
+[
+"http://data.europa.eu/esco/occupation/db4057de-0c5a-4f68-8f81-2c0765978afb",
+"responsable de recepción y acogida del público"
+],
+[
+"http://data.europa.eu/esco/occupation/4bef1707-a251-427e-9d8b-96595ec38d45",
+"editor de libros/editora de libros"
+],
+[
+"http://data.europa.eu/esco/occupation/9af5fd79-d76e-4343-bc13-ff2d172aec62",
+"modelo de moda"
+],
+[
+"http://data.europa.eu/esco/occupation/5f45a1ea-4d1b-43c3-b6a8-53b2276b3eb3",
+"genealogista"
+]
+],
+"cirujano dentista": [
+[
+"http://data.europa.eu/esco/occupation/a580e79a-b752-49c1-b033-b5ab2b34bfba",
+"dentista especializado/dentista especializada"
+],
+[
+"http://data.europa.eu/esco/occupation/e52b5707-7097-4dbc-ac61-054e917da241",
+"odontólogo/odontóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/32ef07df-1b0a-439a-916e-8289eb9f4895",
+"técnico dental equino/técnica dental equina"
+],
+[
+"http://data.europa.eu/esco/occupation/17c02096-05d6-4a5a-ba93-9f22d68df0d3",
+"montador de instrumental dental/montadora de instrumental dental"
+],
+[
+"http://data.europa.eu/esco/occupation/7b8b6118-6876-4a71-81a6-4b5fa9bfa221",
+"técnico/técnica en terapias respiratorias"
+]
+],
+"ingeniería en agricultura sustentable y protegida": [
+[
+"http://data.europa.eu/esco/occupation/f9433fdb-dde1-46cf-9e91-b49d243946a7",
+"bioingeniero/bioingeniera"
+],
+[
+"http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+"ingeniero agrícola/ingeniera agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/91ba2935-f5c9-426d-8573-997b8b91e5ed",
+"profesor de formación profesional en agricultura, silvicultura y pesca/profesora de formación profesional en agricultura, silvicultura y pesca"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/1f8314c2-01bd-4af4-babc-04d7034591b8",
+"técnico agrícola/técnica agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"ingeniero técnico de mecánica/ingeniera técnica de mecánica"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/c418ed9a-132f-48cd-ae5c-dd375070ee0e",
+"responsable del desarrollo de las relaciones comerciales"
+],
+[
+"http://data.europa.eu/esco/occupation/3b018148-8e92-4177-9267-5f090386f6a3",
+"asesor en materia pesquera/asesora en materia pesquera"
+],
+[
+"http://data.europa.eu/esco/occupation/e97ce81a-cf24-4012-b39e-f87bedc5b450",
+"nutricionista animal"
+],
+[
+"http://data.europa.eu/esco/occupation/c40ef517-d4ab-4932-b184-9c2ea5b24fe2",
+"ingeniero técnico agrícola/ingeniera técnica agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/e3cc09ba-7ad5-4411-940c-20613000863a",
+"especialista en conservación medioambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"ingeniero de producción de alimentos/ingeniera de producción de alimentos"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"ingeniero técnico en robótica/ingeniera técnica en robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"ingeniero técnico de mecatrónica/ingeniera técnica de mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+"ingeniero aeroespacial/ingeniera aeroespacial"
+],
+[
+"http://data.europa.eu/esco/occupation/d84bf1d7-ef99-40c4-a407-3791d6531b44",
+"técnico en ingeniería de las telecomunicaciones/técnica en ingeniería de las telecomunicaciones"
+]
+],
+"agricultural and domestic animal services": [
+[
+"http://data.europa.eu/esco/occupation/449f6aef-a8e6-4edc-aea4-802a7b773e00",
+"agricultural raw materials, seeds and animal feeds distribution manager"
+],
+[
+"http://data.europa.eu/esco/occupation/322635c9-3d93-4280-a359-0b693df21e93",
+"import export specialist in agricultural raw materials, seeds and animal feeds"
+],
+[
+"http://data.europa.eu/esco/occupation/8c0524b8-f878-4c68-8293-698d07c1807c",
+"wholesale merchant in agricultural raw materials, seeds and animal feeds"
+],
+[
+"http://data.europa.eu/esco/occupation/dc2a924c-653a-4922-9226-f6909dd64580",
+"import export manager in agricultural raw materials, seeds and animal feeds"
+],
+[
+"http://data.europa.eu/esco/occupation/c25b3700-6095-42b7-99fc-b87dc326c044",
+"agricultural scientist"
+],
+[
+"http://data.europa.eu/esco/occupation/e6023abf-ced3-4ac9-9437-cc79e4396e3e",
+"animal assisted therapist"
+],
+[
+"http://data.europa.eu/esco/occupation/4552095e-3396-4831-86ad-4fc34ec39a19",
+"farm manager"
+],
+[
+"http://data.europa.eu/esco/occupation/7ceb2340-339c-4367-bc4e-e08f57c992f6",
+"animal shelter worker"
+],
+[
+"http://data.europa.eu/esco/occupation/e97ce81a-cf24-4012-b39e-f87bedc5b450",
+"animal feed nutritionist"
+],
+[
+"http://data.europa.eu/esco/occupation/84cdc2ef-ee7c-42b1-be19-5e1c6b537f8f",
+"pet sitter"
+],
+[
+"http://data.europa.eu/esco/occupation/1765f9b2-8483-490d-8df6-6e39db30ad82",
+"land-based machinery supervisor"
+],
+[
+"http://data.europa.eu/esco/occupation/b972feaa-e2a6-4b22-9de4-18040f3f04eb",
+"rental service representative in agricultural machinery and equipment"
+],
+[
+"http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+"agricultural engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/f7145f87-5940-43f5-bc98-aa1a2b872b47",
+"agricultural machinery technician"
+],
+[
+"http://data.europa.eu/esco/occupation/399afb40-d58b-4f4a-aa52-a0378fccaf65",
+"pet and pet food specialised seller"
+],
+[
+"http://data.europa.eu/esco/occupation/952aa13c-731f-4add-98d1-66b59f70e607",
+"live animal transporter"
+],
+[
+"http://data.europa.eu/esco/occupation/a5dc92b4-9712-4bc5-a08a-f6efa07b855f",
+"agricultural equipment design engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/e40e4a07-4246-4c6f-a51c-89d35b6fe75e",
+"waste broker"
+],
+[
+"http://data.europa.eu/esco/occupation/5dbb9cf0-b226-402c-a295-2f42ef05ff8b",
+"domestic electrician"
+],
+[
+"http://data.europa.eu/esco/occupation/715b902f-b1b6-4366-afc6-ddb8ab715229",
+"agricultural inspector"
+]
+],
+"architectural engineering": [
+[
+"http://data.europa.eu/esco/occupation/364cb5ca-3002-425f-b815-aefa513df78a",
+"architectural drafter"
+],
+[
+"http://data.europa.eu/esco/occupation/4e8a5d3e-66de-4661-9927-ef3123cc79e9",
+"architecture lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/1f97f6e6-0ac7-4e77-88ab-2e3801c5a223",
+"heating, ventilation, air conditioning engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/d8e502b4-1be6-4d10-a224-151688f8f0c8",
+"land surveyor"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"engineering lecturer"
+],
+[
+"http://data.europa.eu/esco/occupation/3dab5c3f-84d0-4d52-901d-dd262eaea509",
+"research engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"surface engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/1f958638-066f-470c-9549-a9070ba280a6",
+"component engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"water engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/b5eaf231-77ad-4a86-8e54-15cc4398aad2",
+"process engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/a950e88b-cb5e-4a7d-8a94-3f9460b487d7",
+"compliance engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/ab3c4d3e-3189-47ad-82af-57cdae3cb589",
+"optical engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/f9433fdb-dde1-46cf-9e91-b49d243946a7",
+"bioengineer"
+],
+[
+"http://data.europa.eu/esco/occupation/11833a96-fc27-4b03-a53d-892ac891a2bb",
+"production engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/27811419-407f-4868-a388-2f7df7aafd91",
+"electronics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/0ba95ace-bdf5-4ee6-92af-32e1ec9c0de6",
+"steam engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"mechanical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+"agricultural engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644",
+"mechanical engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/836f0a96-7546-4003-9fc8-714fc79199d4",
+"contract engineer"
+]
+],
+"licenciatura en periodismo": [
+[
+"http://data.europa.eu/esco/occupation/479ede81-bd51-4f3b-9d30-4910699fd211",
+"profesor universitario de periodismo/profesora universitaria de periodismo"
+],
+[
+"http://data.europa.eu/esco/occupation/26ca1895-2047-4c76-a678-831c85824f61",
+"verificador de información periodística/verificadora de información periodística"
+],
+[
+"http://data.europa.eu/esco/occupation/1a07bd7d-2e1d-4930-a84a-1a442b8f2a44",
+"traductor/traductora"
+],
+[
+"http://data.europa.eu/esco/occupation/3b46ee4d-a220-4c83-ad90-937456596889",
+"operario de máquina de fabricación de chicle/operaria de máquina de fabricación de chicle"
+],
+[
+"http://data.europa.eu/esco/occupation/3ce4691e-ecea-4278-939e-b89ab01087b8",
+"gestor de telecomunicaciones/gestora de telecomunicaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/1a1ea837-0103-4230-8756-533a77c5f9f4",
+"montador de recipientes contenedores/montadora de recipientes contenedores"
+],
+[
+"http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016",
+"valorador de empresas/valoradora de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/7dbb116c-a4e7-41e8-9f28-c8a738d93e28",
+"técnico de filtración de bebidas/técnica de filtración de bebidas"
+],
+[
+"http://data.europa.eu/esco/occupation/e31c83ac-cb74-4936-88f1-90ed0997b29b",
+"encargado de entretenimiento y recreo/encargada de entretenimiento y recreo"
+],
+[
+"http://data.europa.eu/esco/occupation/2be85651-c94a-4531-9df8-3cc56932960e",
+"operador de máquina termoselladora/operadora de máquina termoselladora"
+],
+[
+"http://data.europa.eu/esco/occupation/976f752c-5f10-42ca-84fb-89aa529af04f",
+"conductor de servicios de transporte de enfermos/conductora de servicios de transporte de enfermos"
+],
+[
+"http://data.europa.eu/esco/occupation/ca2da084-3bfa-47d8-84ba-ef890191708d",
+"fabricante de vermú"
+],
+[
+"http://data.europa.eu/esco/occupation/9161b2df-624c-4f5e-ad6c-0392439fa5c3",
+"operario de extracción de fécula/operaria de extracción de fécula"
+],
+[
+"http://data.europa.eu/esco/occupation/0fdc5efb-d38e-4019-bede-0ce55404549d",
+"operario/operaria de máquina de fabricación de dulces"
+],
+[
+"http://data.europa.eu/esco/occupation/9ae8251e-cb8e-4324-9d77-d967d43e6b46",
+"operario de purificación de grasas/operaria de purificación de grasas"
+],
+[
+"http://data.europa.eu/esco/occupation/d23fbcdc-d5e9-4724-a83f-99a0cfa8adb0",
+"repetidor/repetidora"
+],
+[
+"http://data.europa.eu/esco/occupation/4c86c7c1-0839-456e-856f-65396d1f39d7",
+"operador de máquina bobinadora de fibras textiles/operadora de máquina bobinadora de fibras textiles"
+],
+[
+"http://data.europa.eu/esco/occupation/1f1a45a8-8f5c-4b66-a8a1-e02490addc55",
+"encargado de vestuarios/encargada de vestuarios"
+],
+[
+"http://data.europa.eu/esco/occupation/4bef1707-a251-427e-9d8b-96595ec38d45",
+"editor de libros/editora de libros"
+],
+[
+"http://data.europa.eu/esco/occupation/b69d9b94-a40c-434d-af8f-e584257314f6",
+"operario de procesos de tratamiento térmico de la leche/operaria de procesos de tratamiento térmico de la leche"
+]
+],
+"licenciatura en educación inicial": [
+[
+"http://data.europa.eu/esco/occupation/a1b86a8b-ad91-4192-b386-bbf89bb11699",
+"recepcionista de restaurante"
+],
+[
+"http://data.europa.eu/esco/occupation/a10849c1-f0d8-4600-bca6-9549c2517650",
+"profesor de educación física en educación secundaria/profesora de educación física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/659b0ffd-337c-4a1f-82e3-2730812279de",
+"inversor en capital riesgo/inversora en capital riesgo"
+],
+[
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"maestro de educación primaria/maestra de educación primaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f6ca9392-708d-46cb-a2e9-51519595baa2",
+"profesor de teatro en educación secundaria/profesora de teatro en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/8188136d-df82-4910-91e1-b185ec17c3c9",
+"receptor de leche/receptora de leche"
+],
+[
+"http://data.europa.eu/esco/occupation/9b51a2d2-999a-43a6-a814-63dd30a585fa",
+"inspector de educación/inspectora de educación"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"investigador en ciencias de la educación/investigadora en ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/e777fb61-16f5-476b-8262-578edfdb4d9d",
+"profesor de formación profesional en educación física/profesora de formación profesional en educación física"
+],
+[
+"http://data.europa.eu/esco/occupation/5efb2c08-ba3a-4659-a2e4-1883f54e77b6",
+"profesor de educación secundaria y bachillerato/profesora de educación secundaria y bachillerato"
+],
+[
+"http://data.europa.eu/esco/occupation/27e16eef-c7a6-4577-bc3f-727d01ec1958",
+"profesor de historia en educación secundaria/profesora de historia en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/570d7e74-5c65-4a9a-95ba-f8c27025c5f4",
+"profesor de física en educación secundaria/profesora de física en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"profesor de ciencias en educación secundaria/profesora de ciencias en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/0d595b87-a1fc-410c-abbe-88b92cb0d334",
+"profesor de informática en educación secundaria/profesora de informática en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/8d315e32-73f6-463d-a335-c200e0bac97d",
+"profesor de biología en educación secundaria/profesora de biología en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/35e42c87-faf7-465f-abe4-f26717996dd1",
+"profesor de religión en educación secundaria/profesora de religión en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/e8b93ce7-e39b-4261-a25a-9b84764eb724",
+"profesor de filosofía en educación secundaria/profesora de filosofía en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/f0e1cc13-48e0-4995-8699-ee43467bce0d",
+"profesor de matemáticas en educación secundaria/profesora de matemáticas en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/80ec8f3e-2cda-4ea6-a382-ece99589ccdd",
+"profesor de arte en educación secundaria/profesora de arte en educación secundaria"
+]
+],
+"ingeniería de minas": [
+[
+"http://data.europa.eu/esco/occupation/efd5d3cb-3716-43b7-b21b-98e17f00e9eb",
+"peón de minas/peona de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/5fd69ee2-2042-4280-85e1-8f1462886987",
+"ingeniero de minas especialista en proyección y desarrollo/ingeniera de minas especialista en proyección y desarrollo"
+],
+[
+"http://data.europa.eu/esco/occupation/62d3f108-ade2-44b5-beeb-d63d0b21268f",
+"ingeniero de minas especializado en procesamiento del mineral/ingeniera de minas especializada en procesamiento del mineral"
+],
+[
+"http://data.europa.eu/esco/occupation/7b99007f-c6bf-4703-85d3-f168bc6a9f28",
+"ingeniero de minas especialista en planificación/ingeniera de minas especialista en planificación"
+],
+[
+"http://data.europa.eu/esco/occupation/d6d1af75-7811-4914-b16f-50441bcb0e74",
+"ingeniero de minas especialista en salud y seguridad/ingeniera de minas especialista en salud y seguridad"
+],
+[
+"http://data.europa.eu/esco/occupation/32548f7e-8c25-4c49-9f22-78dee3543704",
+"ingeniero de minas especializado en el impacto medioambiental de la minería/ingeniera de minas especializada en el impacto medioambiental de la minería"
+],
+[
+"http://data.europa.eu/esco/occupation/b3855886-bfee-4fd9-827e-2a0b6b4b4441",
+"ingeniero de minas especialista en ventilación/ingeniera de minas especialista en ventilación"
+],
+[
+"http://data.europa.eu/esco/occupation/03b2f112-a891-461d-a8d4-effb9dcf2df6",
+"ingeniero de minas especialista en canteras/ingeniera de minas especialista en canteras"
+],
+[
+"http://data.europa.eu/esco/occupation/1790c821-c582-4944-8597-d2d4a66f6a6d",
+"geólogo de minas/geóloga de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/e69697d0-2639-4aad-b73a-05e0b98357b1",
+"ingeniero eléctrico de minas/ingeniera eléctrica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/fcbb66f5-843b-4152-9ce4-e7b19c2a88d9",
+"ingeniero mecánico de minas/ingeniera mecánica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/c07ab008-79c1-4516-8dcc-8289f797dc34",
+"electricista de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"técnico de ingeniería hidráulica/técnica de ingeniería hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/364e61ab-1631-4fe1-a170-e88797aad6f9",
+"barrenero/barrenera"
+],
+[
+"http://data.europa.eu/esco/occupation/9ce12690-c3bf-4135-b7a5-b666bb8c68f5",
+"ingeniero técnico de minas/ingeniera técnica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+"ingeniero aeroespacial/ingeniera aeroespacial"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"ingeniero de materiales de superficie/ingeniera de materiales de superficie"
+],
+[
+"http://data.europa.eu/esco/occupation/5c14982e-375d-47c5-9ea1-e9bcf3884643",
+"supervisor de mina/supervisora de mina"
+]
+],
+"ingeniería en energía": [
+[
+"http://data.europa.eu/esco/occupation/114e1eff-215e-47df-8e10-45a5b72f8197",
+"consultor sobre energías renovables/consultora sobre energías renovables"
+],
+[
+"http://data.europa.eu/esco/occupation/b2cede50-82bb-4684-9f11-1930e12ad672",
+"ingeniero en energía/ingeniera en energía"
+],
+[
+"http://data.europa.eu/esco/occupation/42dbb769-4c91-47dc-bd16-ec8e70c4180f",
+"ingeniero en energía solar/ingeniera en energía solar"
+],
+[
+"http://data.europa.eu/esco/occupation/1ff61522-8947-4c95-b589-cb0e0539a62b",
+"ingeniero en sistemas de energía/ingeniera en sistemas de energía"
+],
+[
+"http://data.europa.eu/esco/occupation/ff3a164d-4045-4511-a472-49093dabf9fc",
+"comercial de compañías eléctricas de energías renovables"
+],
+[
+"http://data.europa.eu/esco/occupation/0e99c929-364f-4b0a-8a64-2aab42420f00",
+"ingeniero en energías renovables/ingeniera en energías renovables"
+],
+[
+"http://data.europa.eu/esco/occupation/cb446db8-e8b3-418c-a21c-2d10faea42a5",
+"director de central de producción de energía/directora de central de producción de energía"
+],
+[
+"http://data.europa.eu/esco/occupation/58db3ac6-5217-4d46-8a4c-126598be1d13",
+"ingeniero especializado en generación de energía eléctrica/ingeniera especializada en generación de energía eléctrica"
+],
+[
+"http://data.europa.eu/esco/occupation/fd4b90ed-6bb4-447e-b13a-afb8015700b3",
+"asesor comercial para venta de productos relacionados con la energía solar/asesora comercial para venta de productos relacionados con la energía solar"
+],
+[
+"http://data.europa.eu/esco/occupation/75b63949-1b93-4bf2-a777-ccf978dc3e8a",
+"técnico en energía solar/técnica en energía solar"
+],
+[
+"http://data.europa.eu/esco/occupation/1b99cad3-27c6-4e19-83b6-7b5f8338ed2b",
+"ingeniero especializado en energía eólica/ingeniera especializada en energía eólica"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"profesor universitario de ingeniería/profesora universitaria de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/46354077-416f-4440-a0c3-dddee9031c05",
+"profesor de formación profesional en electricidad y energía/profesora de formación profesional en electricidad y energía"
+],
+[
+"http://data.europa.eu/esco/occupation/de74eb4e-c95e-425a-9b3a-7be805ec0321",
+"agente en materia de energía"
+],
+[
+"http://data.europa.eu/esco/occupation/7ef064b1-aab8-4818-a468-8f17acbfd995",
+"técnico en energía hidráulica/técnica en energía hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/a005f8a2-2d8a-433e-8d89-13575f822fd4",
+"director de eficiencia energética/directora de eficiencia energética"
+],
+[
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723",
+"ayudante técnico de ingeniería/ayudante técnica de ingeniería"
+],
+[
+"http://data.europa.eu/esco/occupation/74332fd0-4a50-464e-9116-98fa9b8127ac",
+"responsable técnico de redes y centros de distribución de energía eléctrica/responsable técnica de redes y centros de distribución de energía eléctrica"
+],
+[
+"http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22",
+"ingeniero eléctrico/ingeniera eléctrica"
+],
+[
+"http://data.europa.eu/esco/occupation/72381086-cb6e-455e-a40b-ccb26550aab6",
+"operador en instalaciones de producción de energía/operadora en instalaciones de producción de energía"
+]
+],
+"artes cênicas": [
+[
+"http://data.europa.eu/esco/occupation/54361270-bc5e-40fb-8f84-a0023a85cdf7",
+"Professor de Belas Artes/Professora de Belas Artes"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"Professor de cursos profissionais de design e artes aplicadas/Professora de cursos profissionais de design e artes aplicadas"
+],
+[
+"http://data.europa.eu/esco/occupation/72bcb223-da77-4ed5-a03a-796fd5ece728",
+"Professor de artes visuais/Professora de artes visuais"
+],
+[
+"http://data.europa.eu/esco/occupation/46f9d58f-11bd-4d96-b000-ff4490d3009b",
+"Professor de cursos profissionais de Artes Industriais/Professora de cursos profissionais de Artes Industriais"
+],
+[
+"http://data.europa.eu/esco/occupation/b6c851d1-bf09-40aa-aa50-47dde84e7d50",
+"Professor de artes circenses/Professora de artes circenses"
+],
+[
+"http://data.europa.eu/esco/occupation/d0341f2c-f797-4306-b847-411dee1058a9",
+"Modelo vivo para artes visuais"
+],
+[
+"http://data.europa.eu/esco/occupation/ebff4fcf-6b69-4290-a55c-9bfe4cc7a1ef",
+"Fabricante de redes de pesca"
+],
+[
+"http://data.europa.eu/esco/occupation/76deb33d-f9bc-4ca2-a5cc-49c8f5a17f38",
+"Artista de variedades"
+],
+[
+"http://data.europa.eu/esco/occupation/cbde2432-cb7f-451f-a686-b22cad3957a6",
+"Professor de teatro/Professora de teatro"
+],
+[
+"http://data.europa.eu/esco/occupation/2e46a2a3-4d33-469e-8d50-588cc17e6bed",
+"Contramestre/Contramestra"
+],
+[
+"http://data.europa.eu/esco/occupation/969f8af0-3c0d-403a-9c16-a6fb76c6b443",
+"Artista conceptual"
+],
+[
+"http://data.europa.eu/esco/occupation/a63733fa-f7ff-4733-8961-1ec4eeaab00b",
+"Museólogo/Museóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/4efdf62f-a1d9-450e-aebc-2d6a6110f05d",
+"Animador artístico/Animadora artística"
+],
+[
+"http://data.europa.eu/esco/occupation/18dafd4f-8c37-4276-b4b3-cfa31059b2b6",
+"Marinheiro de convés de navio pesqueiro/Marinheira de convés de navio pesqueiro"
+],
+[
+"http://data.europa.eu/esco/occupation/c3fc5265-6333-483f-9339-b4b860efa08d",
+"Observador de pescas/Observadora de pescas"
+],
+[
+"http://data.europa.eu/esco/occupation/d6a395eb-6664-47f1-9be5-91aa2e8ba87d",
+"Diretor de combate cénico/Diretora de combate cénico"
+],
+[
+"http://data.europa.eu/esco/occupation/2d6d4cb2-5d46-4d1f-939b-7f55c02c64cb",
+"Caldeireiro artesanal/Caldeireira artesanal"
+],
+[
+"http://data.europa.eu/esco/occupation/72d03aad-2003-404e-ae71-a37206e3566b",
+"Artesão de artigos de marroquinaria/Artesã de artigos de marroquinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/9efbe0de-37c0-4cc2-a1e6-a916eb4ecaa2",
+"Fabricante de papel artesanal"
+],
+[
+"http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56",
+"Video designer"
+]
+],
+"ciências da saúde": [
+[
+"http://data.europa.eu/esco/occupation/976c7f50-7f9e-4347-bbb9-f0dc842046a3",
+"Psicólogo da saúde/Psicóloga da saúde"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"Professor de Ciências da Educação/Professora de Ciências da Educação"
+],
+[
+"http://data.europa.eu/esco/occupation/49023c69-302f-4671-b26f-7229d1a53915",
+"Professor de Ciências da Comunicação/Professora de Ciências da Comunicação"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"Professor de Ciências da Nutrição e Alimentação/Professora de Ciências da Nutrição e Alimentação"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad4012e-30e3-492c-b42c-09cff3047574",
+"Professor de Ciências do ensino secundário/Professora de Ciências do ensino secundário"
+],
+[
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"Investigador em Ciências da Educação/Investigadora em Ciências da Educação"
+],
+[
+"http://data.europa.eu/esco/occupation/1bbaf82c-67ae-4beb-9a55-7298acf5b2af",
+"Professor de ciências de enfermagem/Professora de ciências de enfermagem"
+],
+[
+"http://data.europa.eu/esco/occupation/6cd08cbe-7611-4d70-8886-6c59c0385442",
+"Especialista em ciências da comunicação"
+],
+[
+"http://data.europa.eu/esco/occupation/c3b82711-273d-4fa8-8de7-0ac3d99c16fc",
+"Professor de Ciências Informáticas/Professora de Ciências Informáticas"
+],
+[
+"http://data.europa.eu/esco/occupation/30058b71-fe16-45ea-a2b8-d5461c706372",
+"Professor de Ciências Empresariais/Professora de Ciências Empresariais"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"Professor de Ciências Espaciais/Professora de Ciências Espaciais"
+],
+[
+"http://data.europa.eu/esco/occupation/3d7a1284-824c-47d9-8387-b8e1cd5888b5",
+"Professor de Ciências Dentárias/Professora de Ciências Dentárias"
+],
+[
+"http://data.europa.eu/esco/occupation/55a785db-0636-41b8-950f-0b65abe5e81b",
+"Professor de Ciências Farmacêuticas/Professora de Ciências Farmacêuticas"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"Professor de Ciências Naturais/Professora de Ciências Naturais"
+],
+[
+"http://data.europa.eu/esco/occupation/a092cb70-f3e3-4224-98a3-b97c0114de77",
+"Inspetor de saúde ambiental/Inspetora de saúde ambiental"
+],
+[
+"http://data.europa.eu/esco/occupation/87775d69-ae88-449e-ad71-6f9875711816",
+"Técnico das ciências químicas/Técnica das ciências químicas"
+],
+[
+"http://data.europa.eu/esco/occupation/b3ebf55f-5e50-4262-946a-f08d7fbe29b2",
+"Professor de Ciências Médicas/Professora de Ciências Médicas"
+],
+[
+"http://data.europa.eu/esco/occupation/2b31f745-f04f-4d2c-9692-4715e1448f80",
+"Inspetor de saúde e segurança/Inspetora de saúde e segurança"
+],
+[
+"http://data.europa.eu/esco/occupation/43d49e27-302b-439d-bce6-86555527edb5",
+"Inspetor de cuidados de saúde/Inspetora de cuidados de saúde"
+],
+[
+"http://data.europa.eu/esco/occupation/d4d6842b-27f0-4222-85db-c542acf6d434",
+"Especialista em política de saúde pública"
+]
+],
+"química y farmacia": [
+[
+"http://data.europa.eu/esco/occupation/7b74626d-b487-48a1-9e80-47faf9928210",
+"técnico en farmacia/técnica en farmacia"
+],
+[
+"http://data.europa.eu/esco/occupation/c1a86d6d-7785-43e1-994b-958eba58fff7",
+"técnico auxiliar de farmacia/técnica auxiliar de farmacia"
+],
+[
+"http://data.europa.eu/esco/occupation/55a785db-0636-41b8-950f-0b65abe5e81b",
+"profesor universitario de farmacia/profesora universitaria de farmacia"
+],
+[
+"http://data.europa.eu/esco/occupation/1b3e150f-8ec1-47e2-a2ef-d02632efe0d5",
+"gerente de farmacia y tienda de productos médicos"
+],
+[
+"http://data.europa.eu/esco/occupation/b21aac17-8237-4264-bc2c-0e315346fd8f",
+"operador de sala de control de planta química/operadora de sala de control de planta química"
+],
+[
+"http://data.europa.eu/esco/occupation/574f3232-1d07-4034-8cac-c57ddbfff192",
+"químico analista/química analista"
+],
+[
+"http://data.europa.eu/esco/occupation/8db28ebf-8818-4639-aa49-30324901836e",
+"farmacéutico especialista/farmacéutica especialista"
+],
+[
+"http://data.europa.eu/esco/occupation/ec21ce88-ce14-49b6-be0a-cc53cf5a3a67",
+"ingeniero químico/ingeniera química"
+],
+[
+"http://data.europa.eu/esco/occupation/f5aa06b0-745e-4eb1-b050-3e15d11e5eb5",
+"supervisor de procesos químicos/supervisora de procesos químicos"
+],
+[
+"http://data.europa.eu/esco/occupation/87775d69-ae88-449e-ad71-6f9875711816",
+"técnico de laboratorio de industrias químicas/técnica de laboratorio de industrias químicas"
+],
+[
+"http://data.europa.eu/esco/occupation/95324a4a-a5ea-4d89-8ede-4422ccb46a28",
+"técnico en bioquímica/técnica en bioquímica"
+],
+[
+"http://data.europa.eu/esco/occupation/5b3ef95b-7d99-4af9-b2d0-41c6bc33f58c",
+"operador de mezcladora de sustancias químicas/operadora de mezcladora de sustancias químicas"
+],
+[
+"http://data.europa.eu/esco/occupation/0d93706d-32fd-4de3-aa08-be1003e325da",
+"químico/química"
+],
+[
+"http://data.europa.eu/esco/occupation/e027434f-8aa4-4d87-a070-b1d5c57749e6",
+"químico perfumista/química perfumista"
+],
+[
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"ingeniero técnico químico/ingeniera técnica química"
+],
+[
+"http://data.europa.eu/esco/occupation/81cc1583-3614-4207-8e54-00b8cd4ddf09",
+"director de planta química/directora de planta química"
+],
+[
+"http://data.europa.eu/esco/occupation/e74513c3-8ba8-462f-978c-0450522f4427",
+"profesor universitario de química/profesora universitaria de química"
+],
+[
+"http://data.europa.eu/esco/occupation/ff142063-f89d-446d-92ac-9a3a124210a0",
+"profesor de química en educación secundaria/profesora de química en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/dacaa18b-93f6-48b4-b4f2-cb33e21804e7",
+"técnico en control de calidad de productos químicos/técnica en control de calidad de productos químicos"
+],
+[
+"http://data.europa.eu/esco/occupation/16bc69b8-5abc-49e4-a860-befb734d54d3",
+"técnico en control de calidad de química textil/técnica en control de calidad de química textil"
+]
+],
+"contador público y auditor": [
+[
+"http://data.europa.eu/esco/occupation/2bdf0696-776c-47e6-9259-6460af224dac",
+"lector de contadores/lectora de contadores"
+],
+[
+"http://data.europa.eu/esco/occupation/fddb7bd8-f176-4dc8-9d12-32b6072452c9",
+"técnico de contadores eléctricos/técnica de contadores eléctricos"
+],
+[
+"http://data.europa.eu/esco/occupation/76a1a76c-b014-4600-8901-56cb936de7ed",
+"gestor auditor de TIC/gestora auditora de TIC"
+],
+[
+"http://data.europa.eu/esco/occupation/cbde1a3a-406d-4d17-b30b-03981925035d",
+"auditor energético/auditora energética"
+],
+[
+"http://data.europa.eu/esco/occupation/6e6e44ba-d9f0-403b-93d4-a8d4bd67787a",
+"auditor nocturno/auditora nocturna"
+],
+[
+"http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d",
+"auditor informático/auditora informática"
+],
+[
+"http://data.europa.eu/esco/occupation/c7f5cab7-7cfb-47d7-890c-6b9c00a9eaaf",
+"asesor energético/asesora energética"
+],
+[
+"http://data.europa.eu/esco/occupation/1f665529-96e9-46c1-99f4-9ffbf9ffa036",
+"auditor/auditora"
+],
+[
+"http://data.europa.eu/esco/occupation/a04eedcf-8424-475a-8dc5-f30a9da4b151",
+"auditor forense/auditora forense"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad59946-d13e-441e-9b36-56e1df055e21",
+"auditor de cuentas/auditora de cuentas"
+],
+[
+"http://data.europa.eu/esco/occupation/cd4f41a5-87a6-4b3c-8ee3-14e6f457c365",
+"supervisor de auditoría/supervisora de auditoría"
+],
+[
+"http://data.europa.eu/esco/occupation/dec7ed73-8688-4328-bc50-c72d31b25956",
+"montador de instrumentos de precisión/montadora de instrumentos de precisión"
+],
+[
+"http://data.europa.eu/esco/occupation/95d69048-3a4b-4cce-a155-584aaecfe403",
+"supervisor de montaje de calzado/supervisora de montaje de calzado"
+],
+[
+"http://data.europa.eu/esco/occupation/070e94a8-a933-4557-9b95-fefe7f4f1763",
+"director de servicio público de empleo/directora de servicio público de empleo"
+],
+[
+"http://data.europa.eu/esco/occupation/13427968-250b-4967-a682-afac5cd0af4f",
+"activista de campaña política"
+],
+[
+"http://data.europa.eu/esco/occupation/9e285322-2cfa-430f-9b66-41be57d698e2",
+"asesor especializado en asuntos públicos/asesora especializada en asuntos públicos"
+],
+[
+"http://data.europa.eu/esco/occupation/db4057de-0c5a-4f68-8f81-2c0765978afb",
+"responsable de recepción y acogida del público"
+],
+[
+"http://data.europa.eu/esco/occupation/21f4eb29-f6e5-4623-acb9-f3ff9c2f525d",
+"preparador en técnicas para hablar en público/preparadora en técnicas para hablar en público"
+],
+[
+"http://data.europa.eu/esco/occupation/8fc3d559-d61c-418c-ad4a-bf4c6b2909e3",
+"vigilante de seguridad en espectáculos públicos y eventos deportivos"
+],
+[
+"http://data.europa.eu/esco/occupation/c0489e22-6a1b-4e52-974a-eb71bbb42134",
+"encargado de relaciones públicas/encargada de relaciones públicas"
+]
+],
+"licenciatura en diseño gráfico digital": [
+[
+"http://data.europa.eu/esco/occupation/33e4f026-a823-4ffc-99e4-60d3fe597a1e",
+"probador de videojuegos/probadora de videojuegos"
+],
+[
+"http://data.europa.eu/esco/occupation/d68ff35f-e34d-4e32-88ab-d6c06a6c25b9",
+"diseñador de juegos digitales/diseñadora de juegos digitales"
+],
+[
+"http://data.europa.eu/esco/occupation/77de6c7d-27bf-4bc2-8c80-5d6f6d9811f4",
+"técnico de reprografía/técnica de reprografía"
+],
+[
+"http://data.europa.eu/esco/occupation/b09ffdec-b04c-41a8-bacc-2c71d7a3e5ac",
+"cajista"
+],
+[
+"http://data.europa.eu/esco/occupation/d5a43cd3-230e-46d0-ba05-d67d61e5cfbb",
+"diseñador de medios digitales/diseñadora de medios digitales"
+],
+[
+"http://data.europa.eu/esco/occupation/9ebaf3f0-0be0-47b7-b2b1-b3b04130fa81",
+"desarrollador de videojuegos/desarrolladora de videojuegos"
+],
+[
+"http://data.europa.eu/esco/occupation/c52129d9-4656-4ce8-ba13-8a72a51d5400",
+"ingeniero técnico en desarrollo de productos especializado en diseño/ingeniera técnica en desarrollo de productos especializada en diseño"
+],
+[
+"http://data.europa.eu/esco/occupation/4e4a1aa1-ca53-406e-9ca6-889d4621a0ed",
+"encargado de los archivos de macrodatos/encargada de los archivos de macrodatos"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"profesor de formación profesional en diseño y artes aplicadas/profesora de formación profesional en diseño y artes aplicadas"
+],
+[
+"http://data.europa.eu/esco/occupation/4588cd69-e6a5-4668-94c7-f02a3d86a649",
+"profesor de alfabetización digital/profesora de alfabetización digital"
+],
+[
+"http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56",
+"diseñador de vídeo/diseñadora de vídeo"
+],
+[
+"http://data.europa.eu/esco/occupation/62979364-6fac-41f2-87ca-202bca19a6ab",
+"operador de diseño de productos asistido por ordenador/operadora de diseño productos asistido por ordenador"
+],
+[
+"http://data.europa.eu/esco/occupation/196a4c75-9591-436f-9677-67252df34c22",
+"creador de prototipos digitales/creadora de prototipos digitales"
+],
+[
+"http://data.europa.eu/esco/occupation/1d8f8111-79dd-41dc-aa2a-12f3192dde3c",
+"diseñador de automóviles/diseñadora de automóviles"
+],
+[
+"http://data.europa.eu/esco/occupation/6175b828-026d-4fb4-8be7-418394e1add0",
+"impresor digital/impresora digital"
+],
+[
+"http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890",
+"diseñador de interfaces de usuario/diseñadora de interfaces de usuario"
+],
+[
+"http://data.europa.eu/esco/occupation/d5c4ab26-c293-4f4d-ad89-fe776f49a67f",
+"artista digital"
+],
+[
+"http://data.europa.eu/esco/occupation/978ae3a2-0831-415a-8396-b84dde656fc5",
+"sastre/sastra"
+],
+[
+"http://data.europa.eu/esco/occupation/30aef4c6-49ca-4464-bf82-78ed88b3eb9b",
+"ingeniero técnico civil especializado en diseño técnico/ingeniera técnica civil especializada en diseño técnico"
+],
+[
+"http://data.europa.eu/esco/occupation/ab4086a0-0e2f-436e-80f8-a3291e594bd1",
+"litógrafo/litógrafa"
+]
+],
+"engineering-related technologies/technicians": [
+[
+"http://data.europa.eu/esco/occupation/13331bd9-0599-47c0-9812-29650c218de3",
+"water engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/38a7f453-a7f0-45d2-a74d-5b92506e4a21",
+"computer hardware engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/dca305c8-d665-462c-bdc9-c3a19734ba18",
+"surface engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/624986f9-21ef-4cdf-8cf6-8407a337ec2f",
+"surveying technician"
+],
+[
+"http://data.europa.eu/esco/occupation/27811419-407f-4868-a388-2f7df7aafd91",
+"electronics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"robotics engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/e2a495fb-68a3-46f9-8753-6ce566a7a085",
+"pharmaceutical engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/26e1add0-da3f-4ed6-aa91-791cb550146f",
+"microsystem engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/04849c5c-9236-4a75-aabb-11c6d03e459c",
+"marine engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"chemical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/16cb1f72-3d8c-4404-84ec-9c31fbd7c86c",
+"welding engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/51c7015c-dc81-4fcb-b15f-619a4656a9fe",
+"electromechanical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"mechanical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/11833a96-fc27-4b03-a53d-892ac891a2bb",
+"production engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/998a0bf4-b1be-42ab-aee5-0096c9be3319",
+"quality engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/2bb8adee-2b84-4d7b-84f9-0620bc09ada8",
+"instrumentation engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/5791a961-4717-4230-a245-a4082a675f04",
+"automation engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/35cf772d-bbc9-4eb4-9ca6-5f982649d436",
+"wood technology engineer"
+],
+[
+"http://data.europa.eu/esco/occupation/9aa2a36f-296e-45fe-9798-b7839e0ed389",
+"electrical engineering technician"
+],
+[
+"http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
+"civil engineering technician"
+]
+],
+"biopsychology": [],
+"licenciatura en administración de recursos humanos": [
+[
+"http://data.europa.eu/esco/occupation/f605bcd2-90b6-45a0-a558-d05016d68a77",
+"director de recursos humanos/directora de recursos humanos"
+],
+[
+"http://data.europa.eu/esco/occupation/d8ed1703-9c03-4ea0-83cc-b6169bc54ffd",
+"ayudante de recursos humanos"
+],
+[
+"http://data.europa.eu/esco/occupation/d3e32e5e-7f24-48e3-b939-e4f800eb62fb",
+"responsable de recursos humanos"
+],
+[
+"http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d",
+"personal directivo de la administración pública"
+],
+[
+"http://data.europa.eu/esco/occupation/6d03eaef-1ce5-4a1e-bb41-0908e1af1b65",
+"analista de ocupaciones y del mercado de trabajo"
+],
+[
+"http://data.europa.eu/esco/occupation/8801ef16-92a4-4889-8f80-9b78206c7ec0",
+"especialista en defensa de los derechos humanos"
+],
+[
+"http://data.europa.eu/esco/occupation/bb609566-3ab6-44dd-8f48-cf0b15b96827",
+"ingeniero de automatización/ingeniera de automatización"
+],
+[
+"http://data.europa.eu/esco/occupation/3db35c88-bcb7-4de4-914a-9a9839a3c911",
+"profesor de formación profesional en administración de empresas/profesora de formación profesional en administración de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/6e6839b6-099c-4802-906e-7f2c8203ee69",
+"director de departamento de administración/directora de departamento de administración"
+],
+[
+"http://data.europa.eu/esco/occupation/262f21a3-ae78-46f4-a5f9-5a1f502caa90",
+"oficial de la Armada"
+],
+[
+"http://data.europa.eu/esco/occupation/d37cc820-15f5-4a81-88db-af48b0ee6a32",
+"jefe de departamento de centro de enseñanza secundaria/jefa de departamento de centro de enseñanza secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/9f12704c-5e6c-47b0-a866-3b92663e6a4b",
+"director de recursos/directora de recursos"
+],
+[
+"http://data.europa.eu/esco/occupation/c6bd511a-d966-4df9-a48e-4f800354f268",
+"director de operaciones/directora de operaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/6e298596-882b-4687-a0cf-3eb37f8fd328",
+"coordinador de actividades al aire libre/coordinadora de actividades al aire libre"
+],
+[
+"http://data.europa.eu/esco/occupation/53cdd34e-22f2-41bd-b3c7-de22bf9bbcae",
+"director de establecimiento de hostelería/directora de establecimiento de hostelería"
+],
+[
+"http://data.europa.eu/esco/occupation/c3c8c56c-b3ab-4425-a38a-abcace020d22",
+"psicólogo clínico/psicóloga clínica"
+],
+[
+"http://data.europa.eu/esco/occupation/91d0f74b-8612-49cc-a7da-83ee3c4b94d9",
+"ingeniero industrial especializado en artículos de piel y cuero/ingeniera industrial especializada en artículos de piel y cuero"
+],
+[
+"http://data.europa.eu/esco/occupation/974d4eab-fbee-4c52-b16e-73bdd8c25b53",
+"abogado/abogada"
+],
+[
+"http://data.europa.eu/esco/occupation/fab474ea-a4a9-4c11-9548-1d50ad594a34",
+"asesor en recursos naturales/asesora en recursos naturales"
+],
+[
+"http://data.europa.eu/esco/occupation/b73c752b-9858-4f53-82de-f3a340cbcae9",
+"epidemiólogo/epidemióloga"
+]
+],
+"artes": [
+[
+"http://data.europa.eu/esco/occupation/54361270-bc5e-40fb-8f84-a0023a85cdf7",
+"Professor de Belas Artes/Professora de Belas Artes"
+],
+[
+"http://data.europa.eu/esco/occupation/9e1a31bf-2963-40f4-95af-cedc3fbac537",
+"Professor de cursos profissionais de design e artes aplicadas/Professora de cursos profissionais de design e artes aplicadas"
+],
+[
+"http://data.europa.eu/esco/occupation/46f9d58f-11bd-4d96-b000-ff4490d3009b",
+"Professor de cursos profissionais de Artes Industriais/Professora de cursos profissionais de Artes Industriais"
+],
+[
+"http://data.europa.eu/esco/occupation/72bcb223-da77-4ed5-a03a-796fd5ece728",
+"Professor de artes visuais/Professora de artes visuais"
+],
+[
+"http://data.europa.eu/esco/occupation/b6c851d1-bf09-40aa-aa50-47dde84e7d50",
+"Professor de artes circenses/Professora de artes circenses"
+],
+[
+"http://data.europa.eu/esco/occupation/d0341f2c-f797-4306-b847-411dee1058a9",
+"Modelo vivo para artes visuais"
+],
+[
+"http://data.europa.eu/esco/occupation/76deb33d-f9bc-4ca2-a5cc-49c8f5a17f38",
+"Artista de variedades"
+],
+[
+"http://data.europa.eu/esco/occupation/ebff4fcf-6b69-4290-a55c-9bfe4cc7a1ef",
+"Fabricante de redes de pesca"
+],
+[
+"http://data.europa.eu/esco/occupation/2e46a2a3-4d33-469e-8d50-588cc17e6bed",
+"Contramestre/Contramestra"
+],
+[
+"http://data.europa.eu/esco/occupation/969f8af0-3c0d-403a-9c16-a6fb76c6b443",
+"Artista conceptual"
+],
+[
+"http://data.europa.eu/esco/occupation/a63733fa-f7ff-4733-8961-1ec4eeaab00b",
+"Museólogo/Museóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/cbde2432-cb7f-451f-a686-b22cad3957a6",
+"Professor de teatro/Professora de teatro"
+],
+[
+"http://data.europa.eu/esco/occupation/d6a395eb-6664-47f1-9be5-91aa2e8ba87d",
+"Diretor de combate cénico/Diretora de combate cénico"
+],
+[
+"http://data.europa.eu/esco/occupation/4efdf62f-a1d9-450e-aebc-2d6a6110f05d",
+"Animador artístico/Animadora artística"
+],
+[
+"http://data.europa.eu/esco/occupation/18dafd4f-8c37-4276-b4b3-cfa31059b2b6",
+"Marinheiro de convés de navio pesqueiro/Marinheira de convés de navio pesqueiro"
+],
+[
+"http://data.europa.eu/esco/occupation/c3fc5265-6333-483f-9339-b4b860efa08d",
+"Observador de pescas/Observadora de pescas"
+],
+[
+"http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56",
+"Video designer"
+],
+[
+"http://data.europa.eu/esco/occupation/2d6d4cb2-5d46-4d1f-939b-7f55c02c64cb",
+"Caldeireiro artesanal/Caldeireira artesanal"
+],
+[
+"http://data.europa.eu/esco/occupation/72d03aad-2003-404e-ae71-a37206e3566b",
+"Artesão de artigos de marroquinaria/Artesã de artigos de marroquinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/9efbe0de-37c0-4cc2-a1e6-a916eb4ecaa2",
+"Fabricante de papel artesanal"
+]
+],
+"engenharia de petróleo": [
+[
+"http://data.europa.eu/esco/occupation/21a42cfb-68c7-4f84-bdd7-81de07a6fff3",
+"Aferidor de petróleo/Aferidora de petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/7569f423-2c37-49aa-947e-41acb66ec909",
+"Engenheiro do petróleo/Engenheira do petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/a4c5fb46-1d72-47de-b349-f579a0f1edfb",
+"Supervisor de operações - petróleo e gás/Supervisora de operações - petróleo e gás"
+],
+[
+"http://data.europa.eu/esco/occupation/0633ec3f-91f1-4038-bc29-e0ec4cd7f1e9",
+"Gestor de produção de petróleo e gás/Gestora de produção de petróleo e gás"
+],
+[
+"http://data.europa.eu/esco/occupation/310ad9e0-ffc9-4980-b47c-1e856a404eff",
+"Operador de destilação de petróleo/Operadora de destilação de petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"Técnico de engenharia robótica/Técnica de engenharia robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/86c49d9c-b37d-4a14-8e9d-d0357005a48d",
+"Operador de manutenção de poços de petróleo/Operadora de manutenção de poços de petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"Técnico de engenharia mecatrónica/Técnica de engenharia mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/217e7ae2-605d-4225-afd2-6319c2408116",
+"Operador de sala de controlo de refinaria de petróleo/Operadora de sala de controlo de refinaria de petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/026a5233-cad9-4b1d-8852-22c2685ab34e",
+"Operador de sistema de bombas de petróleo/Operadora de sistemas de bombas de petróleo"
+],
+[
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"Técnico de engenharia química/Técnica de engenharia química"
+],
+[
+"http://data.europa.eu/esco/occupation/d2af4f6b-c990-4d8e-bb17-befca23a307a",
+"Técnico de engenharia optomecânica/Técnica de engenharia optomecânica"
+],
+[
+"http://data.europa.eu/esco/occupation/8d765d88-c8d6-406e-8dfe-e37c5aa89be6",
+"Plataformista"
+],
+[
+"http://data.europa.eu/esco/occupation/27811419-407f-4868-a388-2f7df7aafd91",
+"Técnico de engenharia eletrónica/Técnica de engenharia eletrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/53be4843-8f31-4645-b25c-9a5bbb04f6b6",
+"Técnico de engenharia de processos/Técnica de engenharia de processos"
+],
+[
+"http://data.europa.eu/esco/occupation/11833a96-fc27-4b03-a53d-892ac891a2bb",
+"Técnico de engenharia de produção/Técnica de engenharia de produção"
+],
+[
+"http://data.europa.eu/esco/occupation/bcc21c63-7eee-4520-8fa7-43eefd389668",
+"Técnico de engenharia industrial/Técnica de engenharia industrial"
+],
+[
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"Técnico de engenharia mecânica/Técnica de engenharia mecânica"
+],
+[
+"http://data.europa.eu/esco/occupation/3046f16d-1f7d-408f-b9a5-155410fbd2ea",
+"Técnico de engenharia pnmeumática/Técnica de engenharia pneumática"
+],
+[
+"http://data.europa.eu/esco/occupation/e9f50268-4dab-4579-90c2-2ff219eb56f1",
+"Professor de Engenharia/Professora de Engenharia"
+]
+],
+"engenharia agrícola": [
+[
+"http://data.europa.eu/esco/occupation/a5dc92b4-9712-4bc5-a08a-f6efa07b855f",
+"Engenheiro projetista de equipamento agrícola/ Engenheira projetista de equipamento agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+"Engenheiro agrónomo/Engenheira agrónoma"
+],
+[
+"http://data.europa.eu/esco/occupation/c9191f7f-28b5-4df8-991d-804c53009b83",
+"Trabalhador de produção agrícola/Trabalhadora de produção agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/1b5ccfe7-1cc3-4f02-974c-f852d3faf57e",
+"Técnico de produção agrícola/Técnica de produção agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/449f6aef-a8e6-4edc-aea4-802a7b773e00",
+"Diretor de distribuição — setor agrícola/Diretora de distribuição — setor agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/abc849b6-9e75-41ce-b1aa-4d488280a8a3",
+"Controlador de leite da exploração agrícola/Controladora de leite da exploração agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/dc2a924c-653a-4922-9226-f6909dd64580",
+"Diretor de importação e exportação do setor agrícola/Diretora de importação e exportação do setor agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/4552095e-3396-4831-86ad-4fc34ec39a19",
+"Agricultor responsável por exploração agrícola/Agricultora responsável por exploração agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/1f8314c2-01bd-4af4-babc-04d7034591b8",
+"Técnico agrícola/Técnica agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/e04bca7b-c0c7-454d-9d15-dfb64a30dc0a",
+"Diretor de distribuição — máquinas e equipamento agrícola/Diretora de distribuição — máquinas e equipamento agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/e5e3ea36-4ed9-4c57-987c-9974385551a8",
+"Trabalhador agrícola do setor vinícola/Trabalhadora agrícola do setor vinícola"
+],
+[
+"http://data.europa.eu/esco/occupation/1765f9b2-8483-490d-8df6-6e39db30ad82",
+"Supervisor de máquinas agrícolas/Supervisora de máquinas agrícolas"
+],
+[
+"http://data.europa.eu/esco/occupation/0cbfa809-2d71-44e5-b736-c4da3c8fe09d",
+"Diretor de importação e exportação de maquinaria e equipamento agrícola/Diretora de importação e exportação de maquinaria e equipamento agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/715b902f-b1b6-4366-afc6-ddb8ab715229",
+"Inspetor agrícola/Inspetora agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/1b8c75a9-407b-4554-a7d6-df391672c6b1",
+"Operador de máquinas agrícolas/Operadora de máquinas agrícolas"
+],
+[
+"http://data.europa.eu/esco/occupation/f5e80af5-eebe-4133-878a-5dc5ef34fe93",
+"Chefe de equipa de produção agrícola"
+],
+[
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"Técnico de engenharia robótica/Técnica de engenharia robótica"
+],
+[
+"http://data.europa.eu/esco/occupation/a1acd539-c359-4af3-8a4a-07f1b611e368",
+"Trabalhador agrícola do setor da avicultura/Trabalhadora agrícola do setor da avicultura"
+],
+[
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"Técnico de engenharia mecatrónica/Técnica de engenharia mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/916d989e-0c5b-4c35-8d43-62ba65bebd30",
+"Especialista em import-export de máquinas e equipamento agrícola"
+]
+],
+"licenciatura en matemáticas": [
+[
+"http://data.europa.eu/esco/occupation/dab9c6dd-8efb-4fe2-8b10-477ef2bcfd8b",
+"profesor universitario de matemáticas/profesora universitaria de matemáticas"
+],
+[
+"http://data.europa.eu/esco/occupation/f0e1cc13-48e0-4995-8699-ee43467bce0d",
+"profesor de matemáticas en educación secundaria/profesora de matemáticas en educación secundaria"
+],
+[
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"matemático/matemática"
+],
+[
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"maestro de educación primaria/maestra de educación primaria"
+],
+[
+"http://data.europa.eu/esco/occupation/114c5a6c-1869-4a67-8ec0-660ec303f8cc",
+"profesor de apoyo educativo/profesora de apoyo educativo"
+],
+[
+"http://data.europa.eu/esco/occupation/6afe39e2-2674-45db-b05c-a6cab02fe25b",
+"profesor de educación permanente para adultos/profesora de educación permanente para adultos"
+],
+[
+"http://data.europa.eu/esco/occupation/203ea2ee-bbee-4aaf-83d7-2f2225f916e3",
+"arqueólogo/arqueóloga"
+],
+[
+"http://data.europa.eu/esco/occupation/ad8ab454-b506-46a5-afd3-66bbffd54115",
+"cartógrafo/cartógrafa"
+],
+[
+"http://data.europa.eu/esco/occupation/99492920-e5a5-4dba-9e5a-93193147198c",
+"economista"
+],
+[
+"http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30",
+"científico de datos/científica de datos"
+],
+[
+"http://data.europa.eu/esco/occupation/30aef4c6-49ca-4464-bf82-78ed88b3eb9b",
+"ingeniero técnico civil especializado en diseño técnico/ingeniera técnica civil especializada en diseño técnico"
+],
+[
+"http://data.europa.eu/esco/occupation/3b46ee4d-a220-4c83-ad90-937456596889",
+"operario de máquina de fabricación de chicle/operaria de máquina de fabricación de chicle"
+],
+[
+"http://data.europa.eu/esco/occupation/3ce4691e-ecea-4278-939e-b89ab01087b8",
+"gestor de telecomunicaciones/gestora de telecomunicaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/1a1ea837-0103-4230-8756-533a77c5f9f4",
+"montador de recipientes contenedores/montadora de recipientes contenedores"
+],
+[
+"http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016",
+"valorador de empresas/valoradora de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/7dbb116c-a4e7-41e8-9f28-c8a738d93e28",
+"técnico de filtración de bebidas/técnica de filtración de bebidas"
+],
+[
+"http://data.europa.eu/esco/occupation/e31c83ac-cb74-4936-88f1-90ed0997b29b",
+"encargado de entretenimiento y recreo/encargada de entretenimiento y recreo"
+],
+[
+"http://data.europa.eu/esco/occupation/2be85651-c94a-4531-9df8-3cc56932960e",
+"operador de máquina termoselladora/operadora de máquina termoselladora"
+],
+[
+"http://data.europa.eu/esco/occupation/976f752c-5f10-42ca-84fb-89aa529af04f",
+"conductor de servicios de transporte de enfermos/conductora de servicios de transporte de enfermos"
+],
+[
+"http://data.europa.eu/esco/occupation/ca2da084-3bfa-47d8-84ba-ef890191708d",
+"fabricante de vermú"
+]
+],
+"trabajador social": [
+[
+"http://data.europa.eu/esco/occupation/4b05bef2-ded4-4b09-ab94-f4c6a555a775",
+"trabajador social/trabajadora social"
+],
+[
+"http://data.europa.eu/esco/occupation/8d703e8f-1e57-4246-8a6b-cb87a760d4ab",
+"trabajador social/trabajadora social"
+],
+[
+"http://data.europa.eu/esco/occupation/39e9fc8f-02bd-4577-b603-2dc96204ce74",
+"agente de desarrollo comunitario"
+],
+[
+"http://data.europa.eu/esco/occupation/c6239b9e-5973-4b0a-a2ed-4c4b41331e04",
+"cuidador de comunidades de adultos/cuidadora de comunidades de adultos"
+],
+[
+"http://data.europa.eu/esco/occupation/5cff1eee-9027-4064-8a26-35b1877e4eb3",
+"director de servicios sociales de vivienda/directora de servicios sociales de vivienda"
+],
+[
+"http://data.europa.eu/esco/occupation/ff2c1183-3fd7-40c7-8ddc-b20b100363c3",
+"trabajador social especializado en desarrollo comunitario/trabajadora social especializada en desarrollo comunitario"
+],
+[
+"http://data.europa.eu/esco/occupation/aff66ae0-d6e1-4de3-b6af-78647defd08c",
+"trabajador social de empresa/trabajadora social de empresa"
+],
+[
+"http://data.europa.eu/esco/occupation/0d423a2e-6fb7-4704-8544-bd6c522b3c62",
+"trabajador social especializado en atención a la infancia/trabajadora social especializada en atención a la infancia"
+],
+[
+"http://data.europa.eu/esco/occupation/50743f62-3d5b-4ef6-b706-00d2b1adfcc3",
+"trabajador social en residencia de personas mayores/trabajadora social en residencia de personas mayores"
+],
+[
+"http://data.europa.eu/esco/occupation/ce53a1b2-2fec-4d04-9390-47fb3dd525f0",
+"trabajador social comunitario/trabajadora social comunitaria"
+],
+[
+"http://data.europa.eu/esco/occupation/3b2229b4-807c-482a-89ca-2d0a542be196",
+"trabajador social para el ámbito gerontológico/trabajadora social para el ámbito gerontológico"
+],
+[
+"http://data.europa.eu/esco/occupation/6a167ceb-f847-4ef0-af47-89454c53770b",
+"trabajador social clínico/trabajadora social clínica"
+],
+[
+"http://data.europa.eu/esco/occupation/738257d3-7e56-4745-9b2e-014e60d41d48",
+"trabajador social en hospitales/trabajadora social en hospitales"
+],
+[
+"http://data.europa.eu/esco/occupation/19f6634f-ec0c-4513-b0d9-d43f9ddeb82d",
+"trabajador social en centros educativos/trabajadora social en centros educativos"
+],
+[
+"http://data.europa.eu/esco/occupation/d6bffef4-f09a-4711-9ecb-92ec04353b21",
+"trabajador social especializado en toxicomanías/trabajadora social especializada en toxicomanías"
+],
+[
+"http://data.europa.eu/esco/occupation/9aa2115d-83cb-4db1-af1d-b426c87c2393",
+"trabajador social en el ámbito de la justicia penal/trabajadora social en el ámbito de la justicia penal"
+],
+[
+"http://data.europa.eu/esco/occupation/7591db5b-ee01-4b6b-b626-ddaf892458d4",
+"trabajador social especializado en situaciones de emergencia/trabajadora social especializada en situaciones de emergencia"
+],
+[
+"http://data.europa.eu/esco/occupation/4bdc4e52-1c9c-4d80-898a-18522d905fee",
+"trabajador social especializado en delincuencia juvenil/trabajadora social especializada en delincuencia juvenil"
+],
+[
+"http://data.europa.eu/esco/occupation/c60ede09-b67b-4173-8991-b9b694149488",
+"trabajador social de apoyo a la búsqueda de empleo/trabajadora social de apoyo a la búsqueda de empleo"
+],
+[
+"http://data.europa.eu/esco/occupation/95d0a616-a4a9-4f56-a8fb-4de43cdb4c82",
+"trabajador social de apoyo a las familias/trabajadora social de apoyo a las familias"
+]
+],
+"software": [
+[
+"http://data.europa.eu/esco/occupation/106f79e4-6264-45f1-9e7a-297435cd684b",
+"probador de software/probadora de software"
+],
+[
+"http://data.europa.eu/esco/occupation/04ba4d6c-957d-417f-bf63-5b9e015a9f86",
+"analista de software"
+],
+[
+"http://data.europa.eu/esco/occupation/d0aa0792-4345-474b-9365-686cf4869d2e",
+"arquitecto de software/arquitecta de software"
+],
+[
+"http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1",
+"desarrollador de software/desarrolladora de software"
+],
+[
+"http://data.europa.eu/esco/occupation/243f3b7e-cd7a-419a-94c0-d4f2040f09af",
+"director de distribución de ordenadores, periféricos y software/directora de distribución de ordenadores, periféricos y software"
+],
+[
+"http://data.europa.eu/esco/occupation/3ff2fdf4-af54-4517-873d-73e9353f112e",
+"vendedor especializado en juegos de ordenador, multimedia y software/vendedora especializada en juegos de ordenador, multimedia y software"
+],
+[
+"http://data.europa.eu/esco/occupation/57af9090-55b4-4911-b2d0-86db01c00b02",
+"desarrollador de software para sistemas empotrados/desarrolladora de software para sistemas empotrados"
+],
+[
+"http://data.europa.eu/esco/occupation/f31f487b-4ce2-40f3-90e8-7d0011b4ef1d",
+"gestor de software/gestora de software"
+],
+[
+"http://data.europa.eu/esco/occupation/bb6198c4-1d3e-40b9-9cc4-ad2dd9d7c74b",
+"desarrollador de software para dispositivos móviles industriales/desarrolladora de software para dispositivos móviles industriales"
+],
+[
+"http://data.europa.eu/esco/occupation/691c86d9-d88f-440f-b885-7ed9726f782c",
+"gerente de tienda de software y multimedia"
+],
+[
+"http://data.europa.eu/esco/occupation/bd272aee-adc9-4a06-a15c-a73b4b4a46a7",
+"desarrollador de aplicaciones de TIC/desarrolladora de aplicaciones de TIC"
+],
+[
+"http://data.europa.eu/esco/occupation/7d9c060a-f280-441d-baf9-7d4a6b520a2a",
+"director de importación y exportación de ordenadores, periféricos y software/directora de importación y exportación de ordenadores, periféricos y software"
+],
+[
+"http://data.europa.eu/esco/occupation/07e60525-1aad-4099-aaf3-2c7014c92212",
+"ingeniero de integración/ingeniera de integración"
+],
+[
+"http://data.europa.eu/esco/occupation/69bcbb0a-8d80-4ecd-b0a4-9adea2a40de2",
+"diseñador gráfico/diseñadora gráfica"
+],
+[
+"http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7",
+"interiorista"
+],
+[
+"http://data.europa.eu/esco/occupation/072279cf-ed39-47e7-af23-ee6df571eb24",
+"patronista escalador textil/patronista escaladora textil"
+],
+[
+"http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+"ingeniero mecatrónico/ingeniera mecatrónica"
+],
+[
+"http://data.europa.eu/esco/occupation/98c3d8f8-e3a8-49b7-9e58-236f25a6f6a0",
+"configurador de sistemas/configuradora de sistemas"
+],
+[
+"http://data.europa.eu/esco/occupation/7324e9f5-0f94-497e-af2f-42142e939a94",
+"bordador/bordadora"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeec9a7-dc57-4485-890c-86b3eef735f9",
+"agente del servicio de asistencia de TIC"
+]
+],
+"publicidad y relaciones públicas": [
+[
+"http://data.europa.eu/esco/occupation/cd7b838c-51f6-41ec-9067-bb974c0f991b",
+"director de comunicación/directora de comunicación"
+],
+[
+"http://data.europa.eu/esco/occupation/c0489e22-6a1b-4e52-974a-eb71bbb42134",
+"encargado de relaciones públicas/encargada de relaciones públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/6cc19251-763b-4de1-b4f7-526c9ff732d2",
+"director de relaciones públicas/directora de relaciones públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/c28cb56b-003e-499a-8dbf-b654864e7867",
+"instalador de publicidad/instaladora de publicidad"
+],
+[
+"http://data.europa.eu/esco/occupation/4ebf2dae-c326-4627-befe-fbc91410f432",
+"director de publicidad/directora de publicidad"
+],
+[
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff",
+"responsable de políticas de relaciones internacionales"
+],
+[
+"http://data.europa.eu/esco/occupation/e01719f4-d7dd-42fe-b504-93128520f84a",
+"especialista en publicidad"
+],
+[
+"http://data.europa.eu/esco/occupation/54cba39a-5bb8-4e4c-89cd-d6097d3c6c3a",
+"ayudante de agencia publicitaria"
+],
+[
+"http://data.europa.eu/esco/occupation/cb93fd23-1f51-4495-867a-936c1967066b",
+"director artístico/director artística"
+],
+[
+"http://data.europa.eu/esco/occupation/d2db926b-8b14-4686-9c98-fb0dc3a38cbb",
+"director creativo/directora creativa"
+],
+[
+"http://data.europa.eu/esco/occupation/e8bbc7fd-cfa2-406f-a664-57e5024cfbc5",
+"gestor de relaciones con los proveedores de TIC/gestora de relaciones con los proveedores de TIC"
+],
+[
+"http://data.europa.eu/esco/occupation/ad404c6b-291f-439e-9ad4-c93ddabd3c13",
+"director de distribución de maquinaria para minería, construcción y obras públicas/directora de distribución de maquinaria para minería, construcción y obras públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/b1ab3572-fa2f-4624-8eac-3c3d986d237b",
+"redactor de anuncios publicitarios/redactora de anuncios publicitarios"
+],
+[
+"http://data.europa.eu/esco/occupation/69bcbb0a-8d80-4ecd-b0a4-9adea2a40de2",
+"diseñador gráfico/diseñadora gráfica"
+],
+[
+"http://data.europa.eu/esco/occupation/643a2225-6a01-4899-81b0-e867ca09b9c9",
+"inspector de planificación de políticas públicas/inspectora de planificación de políticas públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/f5332f2d-3119-4194-8b5c-d0a5d97f55ef",
+"comercial de espacios publicitarios"
+],
+[
+"http://data.europa.eu/esco/occupation/8dded776-dc04-4099-a32c-7c5a41ee00e1",
+"comercial de alquiler de maquinaria de construcción y obras públicas"
+],
+[
+"http://data.europa.eu/esco/occupation/3e213d52-e7a0-4980-99d9-23da1f717f50",
+"asesor de campaña política/asesora de campaña política"
+],
+[
+"http://data.europa.eu/esco/occupation/725090a7-9943-4dae-8079-a6999d21ddba",
+"director de relaciones con los clientes/directora de relaciones con los clientes"
+],
+[
+"http://data.europa.eu/esco/occupation/84e4c780-ee17-44dd-af6f-d1c06a3e353d",
+"director de importación y exportación de maquinaria de minería, construcción y obras públicas/directora de importación y exportación de maquinaria de minería, construcción y obras públicas"
 ]
 ]
 },
