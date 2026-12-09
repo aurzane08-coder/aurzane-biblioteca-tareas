@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-09",
+  "id": "pmc-PMC13838228",
+  "tipo": "estudio",
+  "titulo": "Depression and associated factors among caregivers of children and adolescents with mental and neurodevelopmental disorders in Africa: A systematic review and m",
+  "url": "https://europepmc.org/article/PMC/PMC13838228",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13838228.1/PMC13838228.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
   "id": "pmc-PMC13836499",
   "tipo": "estudio",
   "titulo": "Childhood trauma, unpredictability, and hoarding behaviours: the mediating effects of anxiety and depression",
@@ -3275,17 +3286,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-caracteristicas-dificultades-aprendizaje-ninos-8-11/caracteristicas-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-analisis-teoria-vygotsky-reconstruccion-inteligencia-social",
-  "tipo": "libro",
-  "titulo": "Análisis de la teoría de Vygotsky para la reconstrucción de la inteligencia social",
-  "url": "https://archive.org/details/aurzane-bib-analisis-teoria-vygotsky-reconstruccion-inteligencia-social",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
   ]
  }
 ]
