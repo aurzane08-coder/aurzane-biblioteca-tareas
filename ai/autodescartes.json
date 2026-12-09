@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-09",
+  "id": "pmc-PMC13836499",
+  "tipo": "estudio",
+  "titulo": "Childhood trauma, unpredictability, and hoarding behaviours: the mediating effects of anxiety and depression",
+  "url": "https://europepmc.org/article/PMC/PMC13836499",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13836499.1/PMC13836499.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "id": "pmc-PMC13837194",
+  "tipo": "estudio",
+  "titulo": "Abstract Supplement: Basic Science and Pathogenesis",
+  "url": "https://europepmc.org/article/PMC/PMC13837194",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13837194.1/PMC13837194.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
   "id": "pmc-PMC13539789",
   "tipo": "estudio",
   "titulo": "Associations of childhood maltreatment types and timing with oxidative stress in formerly out-of-home placed young adults",
@@ -3262,28 +3284,6 @@
   "titulo": "Análisis de la teoría de Vygotsky para la reconstrucción de la inteligencia social",
   "url": "https://archive.org/details/aurzane-bib-analisis-teoria-vygotsky-reconstruccion-inteligencia-social",
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-metodologia-investigacion-lector-divulgador",
-  "tipo": "libro",
-  "titulo": "Metodología de la investigación: de lector a divulgador",
-  "url": "https://archive.org/details/aurzane-bib-metodologia-investigacion-lector-divulgador",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-costos-invisibles-liderazgo-femenino",
-  "tipo": "libro",
-  "titulo": "Los costos invisibles del liderazgo femenino",
-  "url": "https://archive.org/details/aurzane-bib-costos-invisibles-liderazgo-femenino",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-escala-cavidace-evaluacion-calidad-vida-personas/escala-cavidace-eval"
   ]
