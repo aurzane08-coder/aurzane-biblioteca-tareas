@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09",
+ "generado": "2026-12-10",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19546,6 +19546,31 @@
    "img": null,
    "emoji": "📖",
    "alta": "2026-10-26"
+  },
+  {
+   "id": "lectura-cuento-de-invierno-mark-helprin",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cuento-de-invierno-mark-helprin/",
+   "titulo": "Cuento de invierno",
+   "autor": "Mark Helprin",
+   "ganchos": [
+    "Libro recomendado: Cuento de invierno",
+    "Cuento de invierno, de Mark Helprin",
+    "¿Qué leer este mes? Cuento de invierno"
+   ],
+   "texto": "Es un libro ideal para los amantes de la literatura fantástica y los relatos corales ambientados en un Nueva York mítico.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-09"
   },
   {
    "id": "lectura-la-cancion-de-aquiles-madeline-miller",
@@ -56059,6 +56084,87 @@
    "emoji": "",
    "foto_q": "waterfall nature",
    "alta": "2026-12-09"
+  },
+  {
+   "id": "cur-106fca8314",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que la soledad puede hacerte sentir frío real?",
+   "ganchos": [
+    "¿Sabías que la soledad puede hacerte sentir frío real?",
+    "¿Sabías que la soledad puede hacerte sentir frío real? 🧠",
+    "Recordar una experiencia de soledad hace que percibas la temperatura de la habitación vari"
+   ],
+   "texto": "Recordar una experiencia de soledad hace que percibas la temperatura de la habitación varios grados por debajo de la real. En 2008, un experimento demostró que el aislamiento social induce una sensación física de frío y aumenta el deseo de tomar bebidas calientes. Esto ocurre porque el cerebro procesa de forma vinculada el calor térmico y la cercanía interpersonal.\n\nFuente: Zhong y Leonardelli (2008)",
+   "hashtags": [
+    "psicologia",
+    "soledad",
+    "aurzane",
+    "ciencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Recordar una experiencia de soledad hace que percibas la temperatura de la habitación varios grados por debajo de la real.",
+   "alta": "2026-12-10"
+  },
+  {
+   "id": "cur-3426cc337d",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845947/",
+   "titulo": "El ejercicio alivia la ansiedad",
+   "ganchos": [
+    "El ejercicio alivia la ansiedad",
+    "El ejercicio alivia la ansiedad 🧠",
+    "Diferentes tipos y dosis de ejercicio reducen los síntomas de ansiedad en universitarios."
+   ],
+   "texto": "Diferentes tipos y dosis de ejercicio reducen los síntomas de ansiedad en universitarios. Una revisión sistemática analizó cómo distintos entrenamientos afectan a la salud mental. Los resultados muestran que la actividad física es una herramienta útil para regular la ansiedad en esta etapa.\n\nFuente: Frontiers in Psychology",
+   "hashtags": [
+    "psicologia",
+    "ansiedad",
+    "universitarios",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Diferentes tipos y dosis de ejercicio reducen los síntomas de ansiedad en universitarios.",
+   "alta": "2026-12-10"
+  },
+  {
+   "id": "cur-2e0043ea13",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845600/",
+   "titulo": "¿Sabías que mente y corazón se coordinan al ejercitarte?",
+   "ganchos": [
+    "¿Sabías que mente y corazón se coordinan al ejercitarte?",
+    "¿Sabías que mente y corazón se coordinan al ejercitarte? 🧠",
+    "Un metaanálisis revela que los ejercicios mente-cuerpo reducen síntomas de depresión y mej"
+   ],
+   "texto": "Un metaanálisis revela que los ejercicios mente-cuerpo reducen síntomas de depresión y mejoran la variabilidad de la frecuencia cardiaca. Esta revisión sistemática analizó prácticas que combinan cuerpo y mente en personas con depresión. Los resultados muestran mejoras en los síntomas depresivos y en la variabilidad cardiaca. Esto evidencia la conexión directa entre la respuesta fisiológica y el estado emocional.\n\nFuente: Frontiers in Psychiatry",
+   "hashtags": [
+    "psicologia",
+    "depresion",
+    "ciencia",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un metaanálisis revela que los ejercicios mente-cuerpo reducen síntomas de depresión y mejoran la variabilidad de la frecuencia cardiaca.",
+   "alta": "2026-12-10"
   },
   {
    "id": "cur-7152e2703b",
