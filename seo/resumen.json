@@ -1,12 +1,12 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "conectado": true,
  "periodo": [
-  "2026-11-09",
-  "2026-12-06"
+  "2026-11-10",
+  "2026-12-07"
  ],
- "clics": 63,
- "impresiones": 102400,
+ "clics": 61,
+ "impresiones": 100716,
  "consultas": [
   [
    "umich",
@@ -17,7 +17,7 @@
   [
    "ecpi university",
    0,
-   2353,
+   2339,
    7.2
   ],
   [
@@ -63,12 +63,6 @@
    8.1
   ],
   [
-   "berkeley",
-   0,
-   1096,
-   9.9
-  ],
-  [
    "naropa university",
    0,
    1073,
@@ -91,6 +85,12 @@
    0,
    992,
    6.3
+  ],
+  [
+   "berkeley",
+   0,
+   962,
+   10.0
   ],
   [
    "macalester college",
@@ -135,16 +135,16 @@
    8.3
   ],
   [
-   "viterbo university",
-   0,
-   776,
-   8.2
-  ],
-  [
    "hood college",
    0,
    775,
    7.7
+  ],
+  [
+   "viterbo university",
+   0,
+   769,
+   8.2
   ],
   [
    "emmanuel university",
@@ -153,16 +153,16 @@
    6.4
   ],
   [
-   "crowder college",
-   0,
-   740,
-   10.0
-  ],
-  [
    "cunef university",
    0,
    740,
    6.4
+  ],
+  [
+   "crowder college",
+   0,
+   739,
+   10.0
   ],
   [
    "davidson college",
@@ -193,62 +193,56 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   260,
+   270,
    9.4
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
    0,
-   3092,
+   3091,
    8.1
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
-   3,
-   52,
-   7.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   529,
+   542,
    10.3
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2439,
+   2424,
    7.8
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    2,
-   175,
+   171,
    7.5
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   96,
+   98,
    9.2
   ],
   [
-   "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
+   "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    2,
-   89,
-   10.1
+   50,
+   8.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
    2,
-   9,
-   14.1
+   11,
+   12.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-abrazame-fuerte.html",
    2,
-   6,
-   27.0
+   7,
+   23.6
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
@@ -287,28 +281,28 @@
    8.0
   ],
   [
-   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
-   0,
-   1331,
-   17.2
-  ],
-  [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   294,
+   289,
    9.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
    1,
-   286,
-   42.7
+   265,
+   43.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
    0,
-   1226,
+   1224,
    8.3
+  ],
+  [
+   "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
+   1,
+   218,
+   9.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
@@ -317,46 +311,52 @@
    8.9
   ],
   [
-   "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
-   1,
-   205,
-   8.9
+   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
+   0,
+   1177,
+   17.8
   ],
   [
    "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
    1,
-   172,
+   169,
    26.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-influencia.html",
    1,
-   135,
-   11.5
+   146,
+   11.7
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
    1,
-   131,
-   31.6
+   122,
+   32.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   114,
-   10.4
+   117,
+   10.3
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
+   1,
+   98,
+   10.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   92,
-   10.4
+   93,
+   10.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    1,
-   92,
-   8.6
+   90,
+   8.7
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/naropa-university/",
@@ -374,183 +374,183 @@
  "paises": [
   [
    "ESP",
-   144,
-   23643,
-   28.3
+   138,
+   22919,
+   28.2
   ],
   [
    "BRA",
    1,
-   19819,
-   15.1
+   19547,
+   14.5
   ],
   [
    "MEX",
-   114,
-   13467,
-   18.1
+   112,
+   13029,
+   17.9
   ],
   [
    "USA",
-   26,
-   9757,
-   19.4
+   25,
+   9557,
+   19.0
   ],
   [
    "ECU",
-   61,
-   7958,
-   13.5
+   59,
+   7619,
+   13.6
   ],
   [
    "PER",
-   58,
-   5699,
+   57,
+   5621,
    11.4
   ],
   [
    "ARG",
    38,
-   5601,
-   19.6
+   5479,
+   19.3
   ],
   [
    "COL",
    38,
-   5473,
-   21.2
+   5304,
+   21.1
   ],
   [
    "CHL",
    23,
-   3389,
-   20.9
+   3173,
+   19.0
   ],
   [
    "VEN",
    19,
-   2025,
-   18.1
+   1972,
+   17.7
   ],
   [
    "RUS",
    2,
-   1864,
-   14.5
+   1831,
+   13.7
   ],
   [
    "BGD",
    0,
-   1837,
-   9.6
+   1807,
+   8.8
   ],
   [
    "BOL",
-   15,
-   1566,
-   11.8
+   16,
+   1530,
+   11.6
   ],
   [
    "MAR",
    1,
-   1463,
+   1462,
    6.9
   ],
   [
    "ITA",
    1,
-   1324,
-   22.3
+   1295,
+   21.6
   ],
   [
    "DEU",
    2,
-   1202,
-   21.8
+   1182,
+   21.7
   ],
   [
    "DOM",
    14,
-   1145,
+   1127,
    9.9
   ],
   [
    "UKR",
    1,
-   817,
-   14.3
+   811,
+   13.8
   ],
   [
    "BEL",
    0,
-   808,
+   810,
    6.9
   ],
   [
    "GBR",
    2,
-   795,
-   17.6
+   785,
+   17.2
   ],
   [
    "PRY",
    7,
-   741,
+   731,
    12.3
   ],
   [
    "PAN",
    5,
-   634,
+   617,
    13.3
+  ],
+  [
+   "GTM",
+   6,
+   591,
+   15.7
   ],
   [
    "URY",
    9,
-   602,
+   585,
    12.8
   ],
   [
-   "GTM",
-   7,
-   600,
-   15.9
-  ],
-  [
    "CAN",
-   2,
-   536,
+   3,
+   531,
    17.8
   ],
   [
    "NLD",
    2,
-   522,
-   23.6
+   508,
+   22.9
   ],
   [
    "CRI",
-   7,
-   514,
+   6,
+   503,
    16.0
   ],
   [
    "BGR",
    0,
-   493,
+   492,
    6.7
   ],
   [
    "SLV",
    4,
-   463,
-   17.4
+   452,
+   17.2
   ],
   [
-   "TUN",
+   "POL",
    1,
-   426,
-   7.3
+   381,
+   21.7
   ]
  ],
  "paises_trabajados": [
@@ -615,8 +615,24 @@
    "Cómo superar el duelo y la pérdida: guía psicológica en Honduras"
   ]
  ],
- "fichas_ampliadas": 38,
+ "fichas_ampliadas": 41,
  "cambios_titulos": [
+  [
+   "2026-12-10",
+   "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
+   "Romancero gitano (Federico García Lorca)",
+   "Romancero gitano de Federico García Lorca",
+   null,
+   0.0102
+  ],
+  [
+   "2026-12-10",
+   "https://aurzane.com/biblioteca/libro/ref-creemos-mierdas.html",
+   "Por qué creemos en mierdas, de Ramón Nogueras",
+   "Por qué creemos en mierdas, de Ramón Nogueras | Aurzane",
+   null,
+   0.0
+  ],
   [
    "2026-12-07",
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
@@ -720,25 +736,24 @@
    "Thiel College: admisión, costes y becas | AURZANE",
    null,
    0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/chattanooga-state-community-college/",
-   "Chattanooga State Community College: admisión, costes",
-   "Chattanooga State Community College: admisión y costes",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/union-university/",
-   "Union University: admisión 60 %, costes y becas",
-   "Union University: admisión, costes y carreras | AURZANE",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
+  [
+   "2026-12-10",
+   "california universidades",
+   "Universidades en California: Oferta académica y cómo elegir"
+  ],
+  [
+   "2026-12-10",
+   "motivacion pdf",
+   "Claves de la motivación y recursos prácticos para el estudio"
+  ],
+  [
+   "2026-12-10",
+   "licenciaturas en parís",
+   "Estudiar en París: Guía completa de licenciaturas y universidades"
+  ],
   [
    "2026-12-09",
    "influencia la psicología de la persuasión",
@@ -773,21 +788,6 @@
    "2026-12-09",
    "foothill college",
    "Guía para estudiar en Foothill College: programas y admisiones"
-  ],
-  [
-   "2026-12-09",
-   "ibero carreras",
-   "Carreras en la Ibero: cómo elegir tu oferta académica"
-  ],
-  [
-   "2026-12-09",
-   "amsterdam universidad",
-   "Estudiar en la Universidad de Ámsterdam: oferta y admisiones"
-  ],
-  [
-   "2026-12-09",
-   "el talento de los adolescentes",
-   "Cómo descubrir y potenciar el talento en los adolescentes"
   ]
  ]
 }

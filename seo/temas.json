@@ -1,34 +1,5 @@
 [
  {
-  "consulta": "libros kristin neff",
-  "titulo": "Los mejores libros de Kristin Neff sobre autocompasión",
-  "mundo": "mind",
-  "test": "autocompasion",
-  "fecha": "2026-11-15"
- },
- {
-  "consulta": "universidades privadas en paraguay",
-  "titulo": "Universidades privadas en Paraguay: cómo elegir carrera y centro de estudio",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-15"
- },
- {
-  "consulta": "ansiedad por el estatus",
-  "titulo": "Ansiedad por el estatus en Paraguay: claves psicológicas para superarla",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-15"
- },
- {
   "consulta": "licenciaturas en madrid",
   "titulo": "Licenciaturas en Madrid: Guía completa para elegir carrera y universidad",
   "mundo": "nexus",
@@ -1834,5 +1805,26 @@
   "pais_nombre": "Cuba",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-09"
+ },
+ {
+  "consulta": "licenciaturas en parís",
+  "titulo": "Estudiar en París: Guía completa de licenciaturas y universidades",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-10"
+ },
+ {
+  "consulta": "motivacion pdf",
+  "titulo": "Claves de la motivación y recursos prácticos para el estudio",
+  "mundo": "learn",
+  "test": "",
+  "fecha": "2026-12-10"
+ },
+ {
+  "consulta": "california universidades",
+  "titulo": "Universidades en California: Oferta académica y cómo elegir",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-10"
  }
 ]
