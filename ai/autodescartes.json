@@ -1,6 +1,57 @@
 [
  {
   "fecha": "2026-12-10",
+  "id": "pmc-PMC13848157",
+  "tipo": "estudio",
+  "titulo": "Chinese herbal decoctions for post-stroke depression: a systematic review and Bayesian network meta-analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13848157",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13848157.1/PMC13848157.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "pmc-PMC13848146",
+  "tipo": "estudio",
+  "titulo": "Mapping the microbiota-gut-brain axis in comorbid functional bowel disorders and anxiety/depression: a bibliometric analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13848146",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13848157.1/PMC13848157.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "pmc-PMC13849459",
+  "tipo": "estudio",
+  "titulo": "Associations between alarm fatigue and burnout dimensions among intensive care unit nurses: a systematic review and meta-analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13849459",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13848157.1/PMC13848157.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "oa-W7249760746",
+  "tipo": "libro",
+  "titulo": "Creative Writing and Wellbeing: Research, Theory, and Practice Beyond Words",
+  "url": "https://doi.org/10.4324/9781003653936",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "oa-W7168078634",
+  "tipo": "libro",
+  "titulo": "Sensory Psycholinguistics",
+  "url": "https://doi.org/10.31234/osf.io/ak6bj_v2",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-10",
   "id": "pmc-PMC13833492",
   "tipo": "estudio",
   "titulo": "From reproduction to resilience: new frameworks for managing crop diversity",
@@ -3231,61 +3282,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-linguistica-clinica-aproximaciones-trastornos-c/introduc"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-traductologia-neurocognicion-como-se-organiza-sistema",
-  "tipo": "libro",
-  "titulo": "Traductología y neurocognición : cómo se organiza el sistema lingüístico del traductor",
-  "url": "https://archive.org/details/aurzane-bib-traductologia-neurocognicion-como-se-organiza-sistema",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-patio-ciudad-transformar-espacios-entornos-inclusivos",
-  "tipo": "libro",
-  "titulo": "Del patio a la ciudad: transformar los espacios en entornos inclusivos y de bienestar",
-  "url": "https://archive.org/details/aurzane-bib-patio-ciudad-transformar-espacios-entornos-inclusivos",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-dolor-cronico-consecuencias-salud-mujeres",
-  "tipo": "libro",
-  "titulo": "Dolor crónico: consecuencias en la salud de las mujeres",
-  "url": "https://archive.org/details/aurzane-bib-dolor-cronico-consecuencias-salud-mujeres",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-tela-arana-violencias-contra-infancia-lucha",
-  "tipo": "libro",
-  "titulo": "En la tela de araña. Las violencias contra la infancia y la lucha de las madres protectoras.",
-  "url": "https://archive.org/details/aurzane-bib-tela-arana-violencias-contra-infancia-lucha",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-proyecto-apego-sobre-evaluacion-promocion-competencias",
-  "tipo": "libro",
-  "titulo": "Proyecto Apego sobre evaluación y promoción de competencias parentales en el sistema sanitario público andaluz. Parte 2",
-  "url": "https://archive.org/details/aurzane-bib-proyecto-apego-sobre-evaluacion-promocion-competencias",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
   ]
  }
 ]
