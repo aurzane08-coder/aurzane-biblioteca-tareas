@@ -1,5 +1,24 @@
 [
  {
+  "fecha": "2026-12-10",
+  "id": "cur-9b543ad8e5",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué olvidar lo que estudiaste mejora tu nota?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: El dato describe la recuperación espaciada (testing effect), pero se atribuye erróneamente al efecto de espaciamiento puro de Ebbinghaus."
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "pmc-PMC13840724",
+  "tipo": "estudio",
+  "titulo": "Organic farming enhances soil nematode community resilience: a comprehensive review",
+  "url": "https://europepmc.org/article/PMC/PMC13840724",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13845600.1/PMC13845600.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-09",
   "id": "pmc-PMC13836197",
   "tipo": "estudio",
@@ -3267,28 +3286,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-deficits-atencion-transtornos-conducta/deficits-atencion-transtornos-"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-pisa-2015-rendimiento-su-relacion-sentimiento",
-  "tipo": "libro",
-  "titulo": "PISA 2015: rendimiento y su relación con el sentimiento de pertenencia, motivación y ansiedad en estudiantes de alto rendimiento",
-  "url": "https://archive.org/details/aurzane-bib-pisa-2015-rendimiento-su-relacion-sentimiento",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-pisa-2015-rendimiento-su-relacion-sentimiento/pisa-2015-rendimiento-s"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-neurodidactica-metodologia-docente-binomio-inclusion",
-  "tipo": "libro",
-  "titulo": "LA NEURODIDÁCTICA Y LA METODOLOGÍA DOCENTE: UN BINOMIO PARA LA INCLUSIÓN",
-  "url": "https://archive.org/details/aurzane-bib-neurodidactica-metodologia-docente-binomio-inclusion",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-neurodidactica-metodologia-docente-binomio-inclusion/neurodidactica-m"
   ]
  }
 ]

@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-106fca8314",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que la soledad puede hacerte sentir frío real?",
+  "dato": "Recordar una experiencia de soledad hace que percibas la temperatura de la habitación varios grados por debajo de la real.",
+  "resumen": "Recordar una experiencia de soledad hace que percibas la temperatura de la habitación varios grados por debajo de la real. En 2008, un experimento demostró que el aislamiento social induce una sensación física de frío y aumenta el deseo de tomar bebidas calientes. Esto ocurre porque el cerebro procesa de forma vinculada el calor térmico y la cercanía interpersonal.",
+  "fuente": "Zhong y Leonardelli (2008)",
+  "hashtags": [
+   "psicologia",
+   "soledad",
+   "aurzane",
+   "ciencia"
+  ],
+  "fuente_id": "tema-344-1",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-10",
+  "auto": true,
+  "verificacion": "El texto resume con precisión y sin exagerar las conclusiones del experimento real publicado por Zhong y Leonardelli en 2008."
+ },
+ {
+  "id": "cur-3426cc337d",
+  "tipo": "curiosidad",
+  "titulo": "El ejercicio alivia la ansiedad",
+  "dato": "Diferentes tipos y dosis de ejercicio reducen los síntomas de ansiedad en universitarios.",
+  "resumen": "Diferentes tipos y dosis de ejercicio reducen los síntomas de ansiedad en universitarios. Una revisión sistemática analizó cómo distintos entrenamientos afectan a la salud mental. Los resultados muestran que la actividad física es una herramienta útil para regular la ansiedad en esta etapa.",
+  "fuente": "Frontiers in Psychology",
+  "hashtags": [
+   "psicologia",
+   "ansiedad",
+   "universitarios",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13845947",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845947/",
+  "fecha": "2026-12-10",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por literatura científica en psicología y evita exageraciones."
+ },
+ {
+  "id": "cur-2e0043ea13",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que mente y corazón se coordinan al ejercitarte?",
+  "dato": "Un metaanálisis revela que los ejercicios mente-cuerpo reducen síntomas de depresión y mejoran la variabilidad de la frecuencia cardiaca.",
+  "resumen": "Un metaanálisis revela que los ejercicios mente-cuerpo reducen síntomas de depresión y mejoran la variabilidad de la frecuencia cardiaca. Esta revisión sistemática analizó prácticas que combinan cuerpo y mente en personas con depresión. Los resultados muestran mejoras en los síntomas depresivos y en la variabilidad cardiaca. Esto evidencia la conexión directa entre la respuesta fisiológica y el estado emocional.",
+  "fuente": "Frontiers in Psychiatry",
+  "hashtags": [
+   "psicologia",
+   "depresion",
+   "ciencia",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13845600",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845600/",
+  "fecha": "2026-12-10",
+  "auto": true,
+  "verificacion": "Existen metaanálisis en Frontiers in Psychiatry que confirman que el ejercicio mente-cuerpo mejora la variabilidad de la frecuencia cardíaca y reduce la depresión sin caer en exageraciones."
+ },
+ {
   "id": "cur-7152e2703b",
   "tipo": "curiosidad",
   "titulo": "¿Sabías que tu cerebro te engaña bajo estrés?",

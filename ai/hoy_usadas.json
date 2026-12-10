@@ -31,38 +31,10 @@
   "fw-e10926dbcb",
   "fw-2007c1826c",
   "cita-a570796d01",
-  "fw-e0921230a3"
+  "fw-e0921230a3",
+  "fw-6000f5dd3e"
  ],
  "dias": {
-  "2026-11-09": {
-   "fecha": "2026-11-09",
-   "frase": {
-    "texto": "Los tímidos tienen miedo antes del peligro; los cobardes, durante el mismo; los valientes, después.",
-    "autor": "Jean Paul",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-dd5b7bf4f1",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Sabías que las plantas tienen sistema inmune?",
-    "texto": "Las plantas desarrollan compuestos defensivos y señales químicas para frenar la invasión de patógenos. Igual que nosotros, las plantas detectan amenazas y activan mecanismos de defensa complejos. Este sistema dinámico les ayuda a sobrevivir en su entorno.",
-    "fuente": "Stress biology",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13710501/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración diafragmática o abdominal guiada",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-diafragmatica/"
-   },
-   "test": {
-    "titulo": "Test de depresión PHQ-9 gratis y online",
-    "url": "https://mind.aurzane.com/test-de-depresion/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/744747.mp3",
-    "credito": "«Built To Last», Fall Walk Run (Jamendo), CC BY-SA"
-   }
-  },
   "2026-11-10": {
    "fecha": "2026-11-10",
    "frase": {
@@ -925,6 +897,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2323198.mp3",
     "credito": "«Ghost in Cobalt», Ta pote un peu cheloue (Jamendo), CC BY"
+   }
+  },
+  "2026-12-10": {
+   "fecha": "2026-12-10",
+   "frase": {
+    "texto": "Paciencia: forma menor de desesperación disfrazada de virtud.",
+    "autor": "Ambrose Bierce",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-6000f5dd3e",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Cómo afecta tu forma de afrontar el estrés?",
+    "texto": "Tu salud mental depende directamente de las estrategias que usas para afrontar los problemas. Un estudio realizado en universitarios muestra que la autopercepción de la salud mental está muy ligada a los métodos que elegimos para gestionar el estrés diario. Conocer qué estrategias empleas ayuda a entender mejor tu bienestar emocional actual.",
+    "fuente": "Revista Cuidarte",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13750918/"
+   },
+   "ejercicio": {
+    "titulo": "Meditación guiada de 5 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
+   },
+   "test": {
+    "titulo": "Test de soledad gratis",
+    "url": "https://mind.aurzane.com/test-de-soledad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2005419.mp3",
+    "credito": "«C'est promis (acoustique)», Pigvador (Jamendo), CC BY-SA"
    }
   }
  }

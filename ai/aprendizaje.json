@@ -36,7 +36,7 @@
   9
  ],
  "ed:Frontiers in psychiatry": [
-  7,
+  8,
   12
  ],
  "ed:Advances in rheumatology (London, England)": [
@@ -48,7 +48,7 @@
   2
  ],
  "ed:Frontiers in psychology": [
-  7,
+  8,
   10
  ],
  "ed:Frontiers in sleep": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  61,
+  63,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  91,
+  93,
   33
  ],
  "ed:Stress biology": [
@@ -1320,6 +1320,10 @@
   1
  ],
  "ed:Frontiers in physiology": [
+  0,
+  1
+ ],
+ "ed:PeerJ": [
   0,
   1
  ]
