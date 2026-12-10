@@ -1,5 +1,57 @@
 [
  {
+  "id": "pmc-PMC13834851",
+  "tipo": "estudio",
+  "titulo": "Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mechanistic framework for clinical translation",
+  "autores": "Muscat SA, Hartelius G",
+  "anio": "2026",
+  "editorial": "Frontiers in psychiatry",
+  "doi": "10.3389/fpsyt.2026.1966279",
+  "url": "https://europepmc.org/article/PMC/PMC13834851",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.3389/fpsyt.2026.1966279"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Ketamine is increasingly understood to exert therapeutic effects through multiple interacting biological and experiential processes rather than a single pharmacological mechanism. In treatment-resistant depression (TRD), where conventional monoaminergic antidepressants often fail, ketamine's rapid effects are thought to emerge through the coordinated, temporally structured engagement of five interacting domains: NMDAR modulation, neuroplastogenic processes, anti-inflammatory signaling, entropic brain state modulation, and psychedelic/mystical phenomenology. Building on the previously proposed systems-level model, this narrative review integrates foundational mechanistic evidence with peer-reviewed research published through April 2026, with particular emphasis on advances since the 2021 framework. It further considers how chronic stress, developmental trauma, and attachment disruption ma",
+  "motivo": "Revisión científica en acceso abierto publicado en Frontiers in psychiatry hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13834851.1/PMC13834851.1.pdf",
+  "paginas": 24,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13834851.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13834851.pdf",
+  "publicado": "2026-12-10",
+  "nota": 8,
+  "auto": true
+ },
+ {
+  "id": "pmc-PMC13846748",
+  "tipo": "estudio",
+  "titulo": "Depression Detection Using Deep Learning-Based Multimodal Fusion: Systematic Review and Meta-Analysis",
+  "autores": "Wang F, Yang X, Hu H y otros",
+  "anio": "2026",
+  "editorial": "Journal of medical Internet research",
+  "doi": "10.2196/105439",
+  "url": "https://europepmc.org/article/PMC/PMC13846748",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.2196/105439"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Background Deep learning (DL)-based multimodal fusion has emerged as a promising approach to depression identification by integrating complementary physiological and behavioral information. Although a growing number of studies have reported encouraging results, existing systematic evidence regarding the overall performance of these models and the methodological factors potentially associated with between-study variability remains limited. Objective This study aimed to systematically evaluate the accuracy of DL-based multimodal fusion models for depression identification and to explore potential methodological contributors to between-study heterogeneity. Methods Following the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines, we systematically searched 9 electronic databases-China National Knowledge Infrastructure, VIP Database, Wanfang Data, SinoMed, ",
+  "motivo": "Revisión científica en acceso abierto publicado en Journal of medical Internet research hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13846748.1/PMC13846748.1.pdf",
+  "paginas": 18,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13846748.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13846748.pdf",
+  "publicado": "2026-12-10",
+  "nota": 7,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13845600",
   "tipo": "estudio",
   "titulo": "Effects of mind–body exercise on depressive symptoms and heart rate variability in individuals with depression: a systematic review and meta-analysis",

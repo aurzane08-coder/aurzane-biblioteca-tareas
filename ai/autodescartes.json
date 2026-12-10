@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-10",
+  "id": "pmc-PMC13833492",
+  "tipo": "estudio",
+  "titulo": "From reproduction to resilience: new frameworks for managing crop diversity",
+  "url": "https://europepmc.org/article/PMC/PMC13833492",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13834851.1/PMC13834851.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "pmc-PMC13847366",
+  "tipo": "estudio",
+  "titulo": "Mediating roles of sleep quality and psychological resilience in the relationship between physical activity and depressive symptoms in college students: A syste",
+  "url": "https://europepmc.org/article/PMC/PMC13847366",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13847366.1/pone.0363694.s002.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
   "id": "cur-9b543ad8e5",
   "tipo": "curiosidad",
   "titulo": "¿Por qué olvidar lo que estudiaste mejora tu nota?",
@@ -3264,28 +3286,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-fundamentos-psicologia-salud/fundamentos-psicologia-salud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-decada-envejecimiento-saludable-informe-referencia",
-  "tipo": "libro",
-  "titulo": "Década del Envejecimiento Saludable: Informe de referencia",
-  "url": "https://archive.org/details/aurzane-bib-decada-envejecimiento-saludable-informe-referencia",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-enfrentar-problemas-plus-ep-grupal-ayuda/enfrentar-problemas-plus-ep-"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-recetas-liderazgo",
-  "tipo": "libro",
-  "titulo": "Recetas de Liderazgo",
-  "url": "https://archive.org/details/aurzane-bib-recetas-liderazgo",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-deficits-atencion-transtornos-conducta/deficits-atencion-transtornos-"
   ]
  }
 ]

@@ -1,13 +1,29 @@
 [
  {
   "fecha": "2026-12-10",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13834851/",
+  "titulo": "Estudio reciente: Mechanism-aligned ketamine therapy for treatment-resistant depression: a 2026 update-toward an integrative mec"
+ },
+ {
+  "fecha": "2026-12-10",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13846748/",
+  "titulo": "Estudio reciente: Depression Detection Using Deep Learning-Based Multimodal Fusion: Systematic Review and Meta-Analysis"
+ },
+ {
+  "fecha": "2026-12-10",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845600/",
-  "titulo": "Estudio reciente: Effects of mind–body exercise on depressive symptoms and heart rate variability in individuals with depression"
+  "titulo": "Estudio reciente: Effects of mind–body exercise on depressive symptoms and heart rate variability in individuals with depression",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13845600.jpg",
+  "desc": "Effects of mind–body exercise on depressive symptoms and heart rate variability in individuals with depression: a systematic review and meta-analysis. Song G, Liu Z, Zhou T y otros, Frontiers in psych",
+  "titulo_completo": "Effects of mind–body exercise on depressive symptoms and heart rate variability in individ"
  },
  {
   "fecha": "2026-12-10",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13845947/",
-  "titulo": "Estudio reciente: Effects of exercise type and dose on anxiety symptoms in university students: a systematic review, Bayesian ne"
+  "titulo": "Estudio reciente: Effects of exercise type and dose on anxiety symptoms in university students: a systematic review, Bayesian ne",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13845947.jpg",
+  "desc": "Effects of exercise type and dose on anxiety symptoms in university students: a systematic review, Bayesian network meta-analysis, and dose–response meta-analysis of randomized controlled trials. Zhan",
+  "titulo_completo": "Effects of exercise type and dose on anxiety symptoms in university students: a systematic"
  },
  {
   "fecha": "2026-12-09",
@@ -936,21 +952,5 @@
   "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-instrumentos-evaluacion-salud-mental-desarrollo-positivo.jpg",
   "desc": "Copia de la Biblioteca AURZANE (aurzane.com/biblioteca).",
   "titulo_completo": "Instrumentos para la evaluación de la salud mental y el desarrollo positivo adolescente y "
- },
- {
-  "fecha": "2026-11-24",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-aportes-psicopatologia/",
-  "titulo": "Libro abierto: Aportes interdisciplinarios en Psicopatología",
-  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-aportes-psicopatologia.jpg",
-  "desc": "Material de cátedra que cruza psiquiatría, psicoanálisis y clínica para pensar la psicopatología desde varias miradas. Copia de la Biblioteca AURZANE (aurzane.com/biblioteca).",
-  "titulo_completo": "Aportes interdisciplinarios en Psicopatología"
- },
- {
-  "fecha": "2026-11-24",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-desinserciones-lazo-social-practica-orientada-singularidad/",
-  "titulo": "Libro abierto: Desinserciones y lazo social: una práctica orientada por la singularidad",
-  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-desinserciones-lazo-social-practica-orientada-singularidad.jpg",
-  "desc": "¿Cómo situarnos frente a las paradojas y contradicciones que habitan en la relación asistencial? Este libro interroga algunas de las relaciones posibles entre el sujeto, la institución y la ética",
-  "titulo_completo": "Desinserciones y lazo social: una práctica orientada por la singularidad"
  }
 ]
