@@ -1,5 +1,43 @@
 [
  {
+  "id": "fuego-y-sangre-george-r-r-martin",
+  "titulo": "Fuego y sangre",
+  "autor": "George R. R. Martin",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-10",
+  "isbn": "9788401024061",
+  "portada": "https://covers.openlibrary.org/b/id/12063529-M.jpg?default=false",
+  "anio": "2014",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Lectura épica perfecta para regalar y disfrutar durante las largas tardes de diciembre.",
+  "tendencia_fecha": "2026-12-10",
+  "porque": "Este libro es para los seguidores de la fantasía épica que desean profundizar en el pasado de la casa Targaryen. Aporta un relato detallado sobre las intrigas políticas, las guerras civiles y los dragones que marcaron la historia de Poniente."
+ },
+ {
+  "id": "la-biblioteca-de-la-medianoche-matt-haig",
+  "titulo": "La biblioteca de la medianoche",
+  "autor": "Matt Haig",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-10",
+  "isbn": "9788413621654",
+  "portada": "https://covers.openlibrary.org/b/id/10701377-M.jpg?default=false",
+  "anio": "2021",
+  "editorial": "Alianza Editorial",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Una novela reconfortante sobre segundas oportunidades y el sentido de la vida para estas fechas.",
+  "tendencia_fecha": "2026-12-10",
+  "porque": "Esta lectura está dirigida a quienes disfrutan de las novelas de ficción especulativa sobre las decisiones vitales y los caminos no tomados. Aporta una reflexión emotiva acerca del valor de la vida cotidiana y las distintas posibilidades que componen la existencia."
+ },
+ {
   "id": "cuento-de-invierno-mark-helprin",
   "titulo": "Cuento de invierno",
   "autor": "Mark Helprin",
@@ -1291,6 +1329,40 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "la-muerte-un-amanecer-elisabeth-kubler-ross",
+  "titulo": "La muerte un amanecer",
+  "autor": "Elisabeth Kübler-Ross",
+  "temas": [
+   "duelo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-10",
+  "isbn": "9788449441653",
+  "portada": "https://covers.openlibrary.org/b/id/12342737-M.jpg?default=false",
+  "anio": "2010",
+  "editorial": "LUCIERNAGA",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Este libro es para lectores interesados en comprender el proceso del final de la vida desde una perspectiva humana y espiritual. Aporta testimonios y reflexiones orientadas a reducir el miedo a la muerte y a encontrar consuelo ante la pérdida."
+ },
+ {
+  "id": "en-busca-del-sentido-viktor-e-frankl",
+  "titulo": "En busca del sentido",
+  "autor": "Viktor E. Frankl",
+  "temas": [
+   "resiliencia"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-10",
+  "isbn": "9781684114252",
+  "portada": "https://covers.openlibrary.org/b/id/15142440-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "WWW.Snowballpublishing.com",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Esta obra es para cualquier persona que busque comprender la resiliencia humana a través de la experiencia directa en los campos de concentración. Aporta una valiosa perspectiva psicológica sobre cómo encontrar un propósito incluso en las circunstancias más adversas."
  },
  {
   "id": "el-elemento-lou-aronica-y-ken-robinson",
