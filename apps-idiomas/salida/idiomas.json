@@ -21,8 +21,8 @@
 },
 "pl": {
 "nombre": "Polski",
-"version": "945ddd2f8b",
-"cobertura": 0.999
+"version": "0f75f48df1",
+"cobertura": 1.0
 },
 "ro": {
 "nombre": "Română",
@@ -77,6 +77,11 @@
 "vi": {
 "nombre": "Tiếng Việt",
 "version": "938c8a26c6",
+"cobertura": 1.0
+},
+"th": {
+"nombre": "ไทย",
+"version": "d7d53cf307",
 "cobertura": 1.0
 },
 "tl": {
