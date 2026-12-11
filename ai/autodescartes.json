@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-11",
+  "id": "oa-W7250242623",
+  "tipo": "libro",
+  "titulo": "Frontline Criminal Investigation under Productivity Pressure",
+  "url": "https://trepo.tuni.fi/handle/10024/242555",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=u https://trepo.tuni.fi/bitstream/10024/242555/2/978-952-359-080-9.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
   "id": "cur-65b0276634",
   "tipo": "curiosidad",
   "titulo": "¿Por qué crees que ganas todas las discusiones?",
@@ -3265,17 +3276,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 10 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-perspectiva-cognitiva-estudio-desarrollo-escritura-sus/perspectiva-co"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-infancia-control-social-derechos-humanos",
-  "tipo": "libro",
-  "titulo": "Infancia, control social y derechos humanos",
-  "url": "https://archive.org/details/aurzane-bib-infancia-control-social-derechos-humanos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-infancia-control-social-derechos-humanos/infancia-control-social-dere"
   ]
  }
 ]
