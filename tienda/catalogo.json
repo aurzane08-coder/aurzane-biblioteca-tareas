@@ -1,5 +1,63 @@
 [
  {
+  "id": "el-heroe-de-las-mil-caras-joseph-campbell",
+  "titulo": "El héroe de las mil caras",
+  "autor": "Joseph Campbell",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-11",
+  "isbn": "9788412213003",
+  "portada": "https://covers.openlibrary.org/b/id/10554198-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Atalanta",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Conecta con la fascinación por las grandes epopeyas cinematográficas y narrativas épicas.",
+  "tendencia_fecha": "2026-12-11",
+  "porque": "Este libro es para quienes buscan comprender los patrones universales ocultos en los mitos y las historias universales. Aporta una profunda exploración del viaje del héroe que enriquece la creación narrativa y el crecimiento personal."
+ },
+ {
+  "id": "futbol-dinamica-de-lo-impensado-dante-panzeri",
+  "titulo": "Fútbol: Dinámica de lo impensado",
+  "autor": "Dante Panzeri",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-11",
+  "isbn": "9788493898588",
+  "portada": "https://covers.openlibrary.org/b/id/12341487-M.jpg?default=false",
+  "anio": "1967",
+  "editorial": "Paidos",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Ideal para los aficionados que viven el deporte rey y la emoción de cada jornada de liga.",
+  "tendencia_fecha": "2026-12-11",
+  "porque": "Este libro es para los amantes del fútbol que ven este deporte como una expresión libre y creativa más allá de la fría táctica. Aporta una mirada crítica y apasionada que reivindica la improvisación y el talento por encima de todo."
+ },
+ {
+  "id": "cartas-a-un-joven-poeta-rainer-maria-rilke",
+  "titulo": "Cartas a un joven poeta",
+  "autor": "Rainer Maria Rilke",
+  "temas": [
+   "autoestima",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-11",
+  "isbn": "9781530527281",
+  "portada": "",
+  "anio": "2015",
+  "editorial": "CreateSpace Independent Publishing Platform",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico atemporal perfecto para regalar y buscar inspiración vocacional y personal.",
+  "tendencia_fecha": "2026-12-11",
+  "porque": "Este libro es para cualquier creador que necesite orientación sincera sobre el arte, la soledad y la vocación literaria. Aporta consejos íntimos y atemporales que invitan a mirar hacia el interior para encontrar la verdadera voz poética."
+ },
+ {
   "id": "fuego-y-sangre-george-r-r-martin",
   "titulo": "Fuego y sangre",
   "autor": "George R. R. Martin",
