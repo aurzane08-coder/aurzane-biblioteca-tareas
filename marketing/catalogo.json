@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10",
+ "generado": "2026-12-11",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,56 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-fuego-y-sangre-george-r-r-martin",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/fuego-y-sangre-george-r-r-martin/",
+   "titulo": "Fuego y sangre",
+   "autor": "George R. R. Martin",
+   "ganchos": [
+    "Libro recomendado: Fuego y sangre",
+    "Fuego y sangre, de George R. R. Martin",
+    "¿Qué leer este mes? Fuego y sangre"
+   ],
+   "texto": "Este libro es para los seguidores de la fantasía épica que desean profundizar en el pasado de la casa Targaryen. Aporta un relato detallado sobre las intrigas políticas, las guerras civiles y los dragones que marcaron la historia…",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-10"
+  },
+  {
+   "id": "lectura-la-biblioteca-de-la-medianoche-matt-haig",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-biblioteca-de-la-medianoche-matt-haig/",
+   "titulo": "La biblioteca de la medianoche",
+   "autor": "Matt Haig",
+   "ganchos": [
+    "Libro recomendado: La biblioteca de la medianoche",
+    "La biblioteca de la medianoche, de Matt Haig",
+    "¿Qué leer este mes? La biblioteca de la medianoche"
+   ],
+   "texto": "Esta lectura está dirigida a quienes disfrutan de las novelas de ficción especulativa sobre las decisiones vitales y los caminos no tomados.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-10"
+  },
+  {
    "id": "lectura-cuento-de-invierno-mark-helprin",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -21146,6 +21196,56 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-la-muerte-un-amanecer-elisabeth-kubler-ross",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-muerte-un-amanecer-elisabeth-kubler-ross/",
+   "titulo": "La muerte un amanecer",
+   "autor": "Elisabeth Kübler-Ross",
+   "ganchos": [
+    "Libro recomendado: La muerte un amanecer",
+    "La muerte un amanecer, de Elisabeth Kübler-Ross",
+    "¿Qué leer este mes? La muerte un amanecer"
+   ],
+   "texto": "Este libro es para lectores interesados en comprender el proceso del final de la vida desde una perspectiva humana y espiritual.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-10"
+  },
+  {
+   "id": "lectura-en-busca-del-sentido-viktor-e-frankl",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/en-busca-del-sentido-viktor-e-frankl/",
+   "titulo": "En busca del sentido",
+   "autor": "Viktor E. Frankl",
+   "ganchos": [
+    "Libro recomendado: En busca del sentido",
+    "En busca del sentido, de Viktor E. Frankl",
+    "¿Qué leer este mes? En busca del sentido"
+   ],
+   "texto": "Esta obra es para cualquier persona que busque comprender la resiliencia humana a través de la experiencia directa en los campos de concentración.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-10"
   },
   {
    "id": "lectura-el-elemento-lou-aronica-y-ken-robinson",
@@ -56084,6 +56184,33 @@
    "emoji": "",
    "foto_q": "waterfall nature",
    "alta": "2026-12-09"
+  },
+  {
+   "id": "cur-e3d996253e",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13846748/",
+   "titulo": "¿Puede una IA detectar tu depresión combinando datos?",
+   "ganchos": [
+    "¿Puede una IA detectar tu depresión combinando datos?",
+    "¿Puede una IA detectar tu depresión combinando datos? 🧠",
+    "Una revisión científica analiza cómo modelos de aprendizaje profundo combinan información "
+   ],
+   "texto": "Una revisión científica analiza cómo modelos de aprendizaje profundo combinan información fisiológica y conductual para identificar la depresión. Este estudio examina el rendimiento de modelos que unen diferentes tipos de datos sobre salud mental. La investigación busca entender qué factores metodológicos influyen en la precisión de estas nuevas herramientas tecnológicas.\n\nFuente: Journal of Medical Internet Research",
+   "hashtags": [
+    "psicologia",
+    "ciencia",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una revisión científica analiza cómo modelos de aprendizaje profundo combinan información fisiológica y conductual para identificar la depresión.",
+   "alta": "2026-12-11"
   },
   {
    "id": "cur-106fca8314",

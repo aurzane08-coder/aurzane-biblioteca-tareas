@@ -1,16 +1,16 @@
 # Informe de marketing
 
-Actualizado: 2026-12-10. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-11. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 177 | 94 |
-| bluesky | 114 | 613 |
-| mastodon | 114 | 557 |
-| instagram | 152 | 0 |
-| facebook | 151 | 192 |
+| telegram | 181 | 95 |
+| bluesky | 117 | 629 |
+| mastodon | 117 | 570 |
+| instagram | 156 | 0 |
+| facebook | 155 | 193 |
 | threads | 0 | 0 |
-| pinterest | 76 | 2 |
+| pinterest | 78 | 2 |
 
 ## Productos con más clics
 
@@ -18,20 +18,20 @@ Actualizado: 2026-12-10. Clics de personas (sin bots ni vistas previas) que entr
 |---|---|
 | test-tdah | 23 |
 | calc-sueldo | 23 |
+| curso-neuro | 23 |
 | test-habitos | 23 |
 | test-sueno | 21 |
+| test-personalidad | 21 |
 | test-ansiedad | 21 |
 | calc-calorias | 21 |
 | calc-hipoteca | 21 |
-| curso-neuro | 20 |
-| test-personalidad | 20 |
 | calc-embarazo | 19 |
 | frase-8e70072e | 19 |
 | test-autocompasion | 18 |
 | frase-fe3fa4a3 | 18 |
+| calc-pau | 18 |
+| test-autoestima | 17 |
 | curso-metod | 17 |
-| calc-pau | 17 |
-| test-autoestima | 16 |
 | ovp | 16 |
 | calc-reforma | 16 |
 | test-satisfaccion | 16 |
