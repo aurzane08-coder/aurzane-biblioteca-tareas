@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "conectado": true,
  "periodo": [
-  "2026-11-10",
-  "2026-12-07"
+  "2026-11-11",
+  "2026-12-08"
  ],
  "clics": 61,
- "impresiones": 100716,
+ "impresiones": 98823,
  "consultas": [
   [
    "umich",
    0,
-   3077,
+   3057,
    7.9
   ],
   [
    "ecpi university",
    0,
-   2339,
+   2336,
    7.2
   ],
   [
@@ -29,7 +29,7 @@
   [
    "desales university",
    0,
-   1931,
+   1929,
    3.2
   ],
   [
@@ -65,8 +65,8 @@
   [
    "naropa university",
    0,
-   1073,
-   8.0
+   1071,
+   7.9
   ],
   [
    "nazareth university",
@@ -77,7 +77,7 @@
   [
    "bentley university",
    0,
-   1035,
+   1034,
    6.1
   ],
   [
@@ -89,7 +89,7 @@
   [
    "berkeley",
    0,
-   962,
+   961,
    10.0
   ],
   [
@@ -143,7 +143,7 @@
   [
    "viterbo university",
    0,
-   769,
+   764,
    8.2
   ],
   [
@@ -179,8 +179,8 @@
   [
    "tusculum university",
    0,
-   629,
-   8.1
+   628,
+   8.0
   ],
   [
    "thomas university",
@@ -193,50 +193,50 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   270,
-   9.4
+   279,
+   9.3
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
    0,
-   3091,
-   8.1
+   3068,
+   8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   542,
+   546,
    10.3
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2424,
+   2421,
    7.8
-  ],
-  [
-   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
-   2,
-   171,
-   7.5
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   98,
-   9.2
+   110,
+   9.3
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
+   2,
+   87,
+   8.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    2,
-   50,
+   51,
    8.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
    2,
-   11,
-   12.7
+   12,
+   11.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-abrazame-fuerte.html",
@@ -253,7 +253,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/desales-university/",
    0,
-   1931,
+   1929,
    3.2
   ],
   [
@@ -283,26 +283,26 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   289,
+   294,
    9.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
    1,
-   265,
-   43.2
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
-   0,
-   1224,
-   8.3
+   248,
+   42.8
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   218,
-   9.3
+   238,
+   10.0
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
+   0,
+   1223,
+   8.2
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
@@ -311,228 +311,216 @@
    8.9
   ],
   [
-   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
-   0,
-   1177,
-   17.8
+   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
+   1,
+   172,
+   11.8
+  ],
+  [
+   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
+   1,
+   167,
+   7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
    1,
-   169,
-   26.2
+   163,
+   26.5
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
-   1,
-   146,
-   11.7
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
-   1,
-   122,
-   32.2
+   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
+   0,
+   1152,
+   17.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   117,
+   115,
+   10.7
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
+   1,
+   111,
    10.3
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
+   1,
+   106,
+   33.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    1,
-   98,
-   10.1
+   97,
+   10.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   93,
+   92,
    10.5
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
-   1,
-   90,
-   8.7
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/naropa-university/",
    0,
-   1080,
+   1078,
    8.0
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-paradoja-chimpance.html",
-   1,
-   74,
-   9.4
   ]
  ],
  "paises": [
   [
    "ESP",
-   138,
-   22919,
-   28.2
+   132,
+   22115,
+   27.8
   ],
   [
    "BRA",
-   1,
-   19547,
-   14.5
+   2,
+   19281,
+   13.9
   ],
   [
    "MEX",
    112,
-   13029,
-   17.9
+   12710,
+   17.5
   ],
   [
    "USA",
-   25,
-   9557,
-   19.0
+   24,
+   9207,
+   18.7
   ],
   [
    "ECU",
-   59,
-   7619,
-   13.6
+   56,
+   7096,
+   13.4
   ],
   [
    "PER",
    57,
-   5621,
-   11.4
+   5498,
+   11.0
   ],
   [
    "ARG",
-   38,
-   5479,
-   19.3
+   36,
+   5227,
+   18.0
   ],
   [
    "COL",
-   38,
-   5304,
-   21.1
+   36,
+   5111,
+   20.8
   ],
   [
    "CHL",
-   23,
-   3173,
-   19.0
+   22,
+   3029,
+   18.1
   ],
   [
    "VEN",
-   19,
-   1972,
-   17.7
+   18,
+   1933,
+   17.2
   ],
   [
    "RUS",
    2,
-   1831,
-   13.7
+   1806,
+   13.0
   ],
   [
    "BGD",
    0,
-   1807,
-   8.8
+   1791,
+   8.4
   ],
   [
    "BOL",
-   16,
-   1530,
-   11.6
-  ],
-  [
-   "MAR",
-   1,
-   1462,
-   6.9
+   15,
+   1506,
+   11.7
   ],
   [
    "ITA",
-   1,
-   1295,
-   21.6
+   2,
+   1280,
+   21.1
   ],
   [
    "DEU",
    2,
-   1182,
-   21.7
+   1142,
+   20.9
   ],
   [
    "DOM",
-   14,
-   1127,
-   9.9
-  ],
-  [
-   "UKR",
-   1,
-   811,
-   13.8
+   13,
+   1114,
+   9.8
   ],
   [
    "BEL",
    0,
-   810,
+   807,
    6.9
+  ],
+  [
+   "UKR",
+   1,
+   797,
+   12.9
   ],
   [
    "GBR",
    2,
-   785,
-   17.2
+   781,
+   17.0
   ],
   [
    "PRY",
-   7,
-   731,
-   12.3
+   6,
+   712,
+   12.1
   ],
   [
    "PAN",
    5,
-   617,
-   13.3
+   606,
+   13.2
   ],
   [
    "GTM",
    6,
-   591,
-   15.7
+   575,
+   15.8
   ],
   [
    "URY",
-   9,
-   585,
-   12.8
+   10,
+   571,
+   12.7
   ],
   [
    "CAN",
    3,
-   531,
-   17.8
+   522,
+   17.5
   ],
   [
    "NLD",
    2,
-   508,
-   22.9
-  ],
-  [
-   "CRI",
-   6,
-   503,
-   16.0
+   496,
+   22.4
   ],
   [
    "BGR",
@@ -541,19 +529,51 @@
    6.7
   ],
   [
+   "CRI",
+   6,
+   485,
+   14.9
+  ],
+  [
    "SLV",
    4,
-   452,
-   17.2
+   447,
+   17.0
   ],
   [
    "POL",
    1,
-   381,
-   21.7
+   373,
+   20.6
+  ],
+  [
+   "HND",
+   5,
+   370,
+   12.8
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-11",
+   "República Dominicana",
+   "Pruebas Nacionales y universidad: elige tu carrera ideal en RD"
+  ],
+  [
+   "2026-12-11",
+   "República Dominicana",
+   "Cómo superar la adversidad en República Dominicana: guía práctica"
+  ],
+  [
+   "2026-12-11",
+   "Ecuador",
+   "Análisis psicológico y lecciones de Volar sobre el pantano"
+  ],
+  [
+   "2026-12-11",
+   "México",
+   "Los dones de la imperfección: cómo superar el miedo en México"
+  ],
   [
    "2026-12-09",
    "Cuba",
@@ -593,30 +613,42 @@
    "2026-12-08",
    "Nicaragua",
    "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión"
-  ],
-  [
-   "2026-12-08",
-   "Guatemala",
-   "Exámenes de admisión en la universidad en Guatemala: Guía y claves"
-  ],
-  [
-   "2026-12-08",
-   "Guatemala",
-   "Cómo elegir carrera universitaria en Guatemala sin equivocarte"
-  ],
-  [
-   "2026-12-07",
-   "Honduras",
-   "Cómo elegir carrera universitaria en Honduras con éxito"
-  ],
-  [
-   "2026-12-07",
-   "Honduras",
-   "Cómo superar el duelo y la pérdida: guía psicológica en Honduras"
   ]
  ],
- "fichas_ampliadas": 41,
+ "fichas_ampliadas": 42,
  "cambios_titulos": [
+  [
+   "2026-12-11",
+   "https://nexus.aurzane.com/universidades/estados-unidos/schiller-international-university/",
+   "Schiller International University: admisión, costes y becas",
+   "Schiller International University: campus y costes",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-11",
+   "https://aurzane.com/biblioteca/libro/ref-permiso-para-sentir.html",
+   "Permiso para sentir, de Marc Brackett: ficha del libro",
+   "Permiso para sentir, de Marc Brackett | Aurzane",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-11",
+   "https://aurzane.com/biblioteca/libro/ref-paradoja-chimpance.html",
+   "La paradoja del chimpancé, de Steve Peters",
+   "La paradoja del chimpancé | AURZANE",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-11",
+   "https://nexus.aurzane.com/universidades/estados-unidos/columbia-university-in-the-city-of-new-york/",
+   "Columbia University in the City of New York: costes y becas",
+   "Universidad de Columbia: carreras, costes y becas",
+   null,
+   0.0
+  ],
   [
    "2026-12-10",
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
@@ -704,90 +736,58 @@
    "Influencia: la psicología de la persuasión",
    null,
    0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/mission-university/",
-   "Mission University: admisión, costes y becas",
-   "Mission University: admisión, costes y becas",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-chicago/",
-   "University of Chicago: admisión 4 %, costes y becas",
-   "Universidades en Chicago: carreras y costes | Aurzane",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/loras-college/",
-   "Loras College: admisión 100 %, costes y becas",
-   "Loras College: admisión, costes y becas | Aurzane",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-04",
-   "https://nexus.aurzane.com/universidades/estados-unidos/thiel-college/",
-   "Thiel College: admisión 72 %, costes y becas",
-   "Thiel College: admisión, costes y becas | AURZANE",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
   [
+   "2026-12-11",
+   "orientacion vocacional",
+   "Pruebas Nacionales y universidad: elige tu carrera ideal en RD"
+  ],
+  [
+   "2026-12-11",
+   "volar sobre el pantano",
+   "Cómo superar la adversidad en República Dominicana: guía práctica"
+  ],
+  [
+   "2026-12-11",
+   "volar sobre el pantano",
+   "Análisis psicológico y lecciones de Volar sobre el pantano"
+  ],
+  [
+   "2026-12-11",
+   "los dones de la imperfeccion",
+   "Los dones de la imperfección: cómo superar el miedo en México"
+  ],
+  [
+   "2026-12-11",
+   "nueva york universidades",
+   "Estudiar en Nueva York: guía de universidades y carreras"
+  ],
+  [
+   "2026-12-11",
+   "nota de corte arquitectura",
+   "Notas de corte de Arquitectura en España: guía completa"
+  ],
+  [
+   "2026-12-11",
+   "nota de corte ingenieria industrial",
+   "Nota de corte en Ingeniería Industrial: todo lo que necesitas"
+  ],
+  [
+   "2026-12-11",
+   "notas de corte magisterio infantil",
+   "Notas de corte para Magisterio Infantil: guía y accesos"
+  ],
+  [
+   "2026-12-11",
+   "libros kristin neff",
+   "Los mejores libros de Kristin Neff sobre autocompasión"
+  ],
+  [
    "2026-12-10",
    "california universidades",
    "Universidades en California: Oferta académica y cómo elegir"
-  ],
-  [
-   "2026-12-10",
-   "motivacion pdf",
-   "Claves de la motivación y recursos prácticos para el estudio"
-  ],
-  [
-   "2026-12-10",
-   "licenciaturas en parís",
-   "Estudiar en París: Guía completa de licenciaturas y universidades"
-  ],
-  [
-   "2026-12-09",
-   "influencia la psicología de la persuasión",
-   "Psicología de la persuasión aplicada al estudio en Cuba"
-  ],
-  [
-   "2026-12-09",
-   "el camino de las lágrimas resumen",
-   "El camino de las lágrimas: guía de duelo en Cuba"
-  ],
-  [
-   "2026-12-09",
-   "cuantas universidades hay en uruguay",
-   "Sistema universitario en Uruguay: Guía completa para elegir carrera"
-  ],
-  [
-   "2026-12-09",
-   "estres y ansiedad en estudiantes",
-   "Cómo superar el estrés y la ansiedad por los exámenes en Paraguay"
-  ],
-  [
-   "2026-12-09",
-   "orientacion vocacional en paraguay",
-   "Test de orientación vocacional en Paraguay: ¿Qué carrera estudiar?"
-  ],
-  [
-   "2026-12-09",
-   "fairfield university",
-   "Fairfield University: carreras, admisiones y vida universitaria"
-  ],
-  [
-   "2026-12-09",
-   "foothill college",
-   "Guía para estudiar en Foothill College: programas y admisiones"
   ]
  ]
 }

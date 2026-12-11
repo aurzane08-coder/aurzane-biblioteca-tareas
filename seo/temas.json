@@ -1,68 +1,5 @@
 [
  {
-  "consulta": "licenciaturas en madrid",
-  "titulo": "Licenciaturas en Madrid: Guía completa para elegir carrera y universidad",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "hult business school",
-  "titulo": "Hult International Business School: Oferta académica, campus y método",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "columbia university",
-  "titulo": "Columbia University: Admisiones, grados y vida en la universidad de Nueva York",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "glasgow universidad",
-  "titulo": "Universidad de Glasgow: Carreras, admisión y estudiar en Escocia",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "cambridge universidades",
-  "titulo": "Universidad de Cambridge: Cómo acceder, grados y vida estudiantil",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "facultades universitarias",
-  "titulo": "Facultades universitarias: cómo elegir la mejor opción para tu futuro",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "grados universitarios y masters en la uem",
-  "titulo": "Guía de grados y másteres: qué debes evaluar antes de elegir",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "licenciaturas en monterrey",
-  "titulo": "Licenciaturas en Monterrey: opciones y claves para decidir tu carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "hult international business school",
-  "titulo": "Estudiar en escuelas internacionales de negocios: ventajas y retos",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
   "consulta": "carreras tecnicas",
   "titulo": "Carreras técnicas: qué son, ventajas y cómo elegir la mejor opción",
   "mundo": "nexus",
@@ -1826,5 +1763,84 @@
   "mundo": "nexus",
   "test": "vocacional",
   "fecha": "2026-12-10"
+ },
+ {
+  "consulta": "libros kristin neff",
+  "titulo": "Los mejores libros de Kristin Neff sobre autocompasión",
+  "mundo": "mind",
+  "test": "autocompasion",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "notas de corte magisterio infantil",
+  "titulo": "Notas de corte para Magisterio Infantil: guía y accesos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "nota de corte ingenieria industrial",
+  "titulo": "Nota de corte en Ingeniería Industrial: todo lo que necesitas",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "nota de corte arquitectura",
+  "titulo": "Notas de corte de Arquitectura en España: guía completa",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "nueva york universidades",
+  "titulo": "Estudiar en Nueva York: guía de universidades y carreras",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "los dones de la imperfeccion",
+  "titulo": "Los dones de la imperfección: cómo superar el miedo en México",
+  "mundo": "mind",
+  "test": "autocompasion",
+  "oferta": "libros",
+  "pais": "MEX",
+  "pais_nombre": "México",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "volar sobre el pantano",
+  "titulo": "Análisis psicológico y lecciones de Volar sobre el pantano",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "ECU",
+  "pais_nombre": "Ecuador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "volar sobre el pantano",
+  "titulo": "Cómo superar la adversidad en República Dominicana: guía práctica",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "orientacion vocacional",
+  "titulo": "Pruebas Nacionales y universidad: elige tu carrera ideal en RD",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-11"
  }
 ]
