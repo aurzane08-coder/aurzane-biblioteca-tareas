@@ -1,5 +1,21 @@
 [
  {
+  "fecha": "2026-12-11",
+  "id": "cur-65b0276634",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué crees que ganas todas las discusiones?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: El dato describe el sesgo de autoservicio y la memoria selectiva, no el sesgo de confirmación, que trata sobre la búsqueda de información."
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "cur-d33d3d9c51",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué la ketamina actúa de forma tan distinta en depresión?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: La fuente cita un año futuro (2026) y el modelo de cinco procesos es una simplificación no estándar en la literatura actual."
+ },
+ {
   "fecha": "2026-12-10",
   "id": "pmc-PMC13848157",
   "tipo": "estudio",
@@ -3260,28 +3276,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-infancia-control-social-derechos-humanos/infancia-control-social-dere"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-situacion-poblacion-adulta-mayor-peru-camino",
-  "tipo": "libro",
-  "titulo": "La situación de la población adulta mayor en el Perú: camino a una nueva política",
-  "url": "https://archive.org/details/aurzane-bib-situacion-poblacion-adulta-mayor-peru-camino",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-linguistica-clinica-aproximaciones-trastornos-c/introduc"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-no-estoy-viajando-callado-historia-vida",
-  "tipo": "libro",
-  "titulo": "No estoy viajando callado : historia de vida de un maestro bora",
-  "url": "https://archive.org/details/aurzane-bib-no-estoy-viajando-callado-historia-vida",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-introduccion-linguistica-clinica-aproximaciones-trastornos-c/introduc"
   ]
  }
 ]
