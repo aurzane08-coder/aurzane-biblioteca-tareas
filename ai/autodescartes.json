@@ -1,6 +1,72 @@
 [
  {
   "fecha": "2026-12-11",
+  "id": "ia-joc-vol-01-2026-art-08-en",
+  "tipo": "libro",
+  "titulo": "Art. 8, Vol. 1. – Cognosystemic Delimitation and Intercognosystemic Coupling in the TCCR: Threshold of Societality, Non-Subsumption, and Relative Closure of Val",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-08-en",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "ia-the-wisdom-of-reset-atmadeva",
+  "tipo": "libro",
+  "titulo": "The Wisdom of Reset — The Living Wisdom of Arriving, Book 4",
+  "url": "https://archive.org/details/the-wisdom-of-reset-atmadeva",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "ia-the-two-mirrors-of-the-mind-atmadeva",
+  "tipo": "libro",
+  "titulo": "The Two Mirrors of the Mind — The Living Wisdom of Arriving, Book 2",
+  "url": "https://archive.org/details/the-two-mirrors-of-the-mind-atmadeva",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "ia-the-art-of-healing-atmadeva",
+  "tipo": "libro",
+  "titulo": "The Art of Healing — The Living Wisdom of Arriving, Book 3",
+  "url": "https://archive.org/details/the-art-of-healing-atmadeva",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "ia-the-healing-garden-atmadeva",
+  "tipo": "libro",
+  "titulo": "The Healing Garden — The Living Wisdom of Arriving, Book 5",
+  "url": "https://archive.org/details/the-healing-garden-atmadeva",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "ia-joc-vol-01-2026-art-08-es",
+  "tipo": "libro",
+  "titulo": "Art. 8, Vol. 1. – Delimitación Cognosistémica y Acoplamiento Intercognosistémico en la TCCR: Umbral de societalidad, no subsunción y cierre relativo de validaci",
+  "url": "https://archive.org/details/joc-vol-01-2026-art-08-es",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/joc-vol-01-2026-art-08-en/JOC_Vol01_2026_Art08_EN.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
   "id": "ia-the-notebook_202612",
   "tipo": "libro",
   "titulo": "The Notebook",
@@ -3210,72 +3276,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-locura-musas-estudio-fenomenologico-sobre-imaginacion/locura-musas-es"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-docencia-universitaria-clave-neuroeducativa-viejos-problemas",
-  "tipo": "libro",
-  "titulo": "La docencia universitaria en clave neuroeducativa : viejos problemas, nuevos retos: oportunidades para el cambio",
-  "url": "https://archive.org/details/aurzane-bib-docencia-universitaria-clave-neuroeducativa-viejos-problemas",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-salud-laboral-consecuencias-estres-laboral-estrategias/salud-laboral-"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-analisis-desarrollo-competencias-grado-psicologia-capacidad",
-  "tipo": "libro",
-  "titulo": "Análisis y desarrollo de competencias en el Grado en Psicología: Capacidad de describir y medir variables psicológicas",
-  "url": "https://archive.org/details/aurzane-bib-analisis-desarrollo-competencias-grado-psicologia-capacidad",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-promocion-parentalidad-positiva-durante-preparacion-nacimien/promocio"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-caracteristicas-evolucion-chicos-chicas-familias-colaborador",
-  "tipo": "libro",
-  "titulo": "Características y evolución de chicos y chicas con familias colaboradoras y relaciones y contactos con sus familias de origen: Informe descriptivo, comparativo ",
-  "url": "https://archive.org/details/aurzane-bib-caracteristicas-evolucion-chicos-chicas-familias-colaborador",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-practicas-ps1034-evaluacion-e-intervencion-clinica/practicas-ps1034-e"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-desvelando-realidades-estudio-autismo-ciudad-coca",
-  "tipo": "libro",
-  "titulo": "Desvelando realidades: estudio del autismo en la ciudad de El Coca",
-  "url": "https://archive.org/details/aurzane-bib-desvelando-realidades-estudio-autismo-ciudad-coca",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-practicas-ps1034-evaluacion-e-intervencion-clinica/practicas-ps1034-e"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-hijos-e-hijas-victimas-femicidio-aportes",
-  "tipo": "libro",
-  "titulo": "Hijos e hijas de víctimas de femicidio: aportes para una política pública de protección",
-  "url": "https://archive.org/details/aurzane-bib-hijos-e-hijas-victimas-femicidio-aportes",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-practicas-ps1034-evaluacion-e-intervencion-clinica/practicas-ps1034-e"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-educacion-inclusiva-desde-gestos-menores-escenas",
-  "tipo": "libro",
-  "titulo": "La educación inclusiva desde los gestos menores. Escenas escolares",
-  "url": "https://archive.org/details/aurzane-bib-educacion-inclusiva-desde-gestos-menores-escenas",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-ser-adolescente-transicion-o-destino/ser-adolescente-transicion-o-des"
   ]
  }
 ]
