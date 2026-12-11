@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-8fe746b8ca",
+  "tipo": "curiosidad",
+  "titulo": "¿Seguirías al grupo aun sabiendo que están equivocados?",
+  "dato": "En 1951, Solomon Asch demostró que el 75% de las personas acaba dando una respuesta incorrecta por seguir la opinión del grupo.",
+  "resumen": "En 1951, Solomon Asch demostró que el 75% de las personas acaba dando una respuesta incorrecta por seguir la opinión del grupo. Los participantes debían comparar la longitud de varias líneas. La respuesta era obvia, pero cuando varios actores decían una opción falsa con seguridad, la mayoría cedió a la presión social al menos una vez para no sentirse excluidos.",
+  "fuente": "Solomon Asch, 1951",
+  "hashtags": [
+   "psicologia",
+   "experimento",
+   "psicologiasocial",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-345-1",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Solomon Asch, 1951",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-11",
+  "fecha": "2026-12-11",
+  "auto": true,
+  "verificacion": "Los datos estadísticos y metodológicos del clásico experimento de conformidad de Solomon Asch son rigurosamente exactos."
+ },
+ {
   "id": "cur-e3d996253e",
   "tipo": "curiosidad",
   "titulo": "¿Puede una IA detectar tu depresión combinando datos?",
