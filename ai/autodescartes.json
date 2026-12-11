@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-11",
+  "id": "ia-the-notebook_202612",
+  "tipo": "libro",
+  "titulo": "The Notebook",
+  "url": "https://archive.org/details/the-notebook_202612",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-notebook_202612/the%20notebook.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
   "id": "oa-W7250242623",
   "tipo": "libro",
   "titulo": "Frontline Criminal Investigation under Productivity Pressure",
@@ -3265,17 +3276,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-ser-adolescente-transicion-o-destino/ser-adolescente-transicion-o-des"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-perspectiva-cognitiva-estudio-desarrollo-escritura-sus",
-  "tipo": "libro",
-  "titulo": "Perspectiva cognitiva del estudio del desarrollo de la escritura y sus alteraciones",
-  "url": "https://archive.org/details/aurzane-bib-perspectiva-cognitiva-estudio-desarrollo-escritura-sus",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 10 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-perspectiva-cognitiva-estudio-desarrollo-escritura-sus/perspectiva-co"
   ]
  }
 ]
