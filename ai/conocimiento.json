@@ -403,5 +403,14 @@
   "fallo": 0,
   "fecha": "2026-12-09",
   "ejemplo": "La automatización «Enlaces oficiales de universidades (admisión, precios, becas)» falla y el reintento no lo arregló."
+ },
+ "js_error|error repetido # veces en ovp.aurzane.com/portal.html: uncaught referenceerror: xbrowser is not defined": {
+  "receta": "avisar",
+  "motivo": "Error externo provocado por el navegador del visitante o una extensión móvil ajena a AURZANE.",
+  "explicacion": "El identificador xbrowser corresponde a navegadores móviles de terceros (como XBrowser en Android) o extensiones que inyectan scripts en el cliente. El script de observabilidad temprana captura el fallo global en window. Para evitar falsos positivos en Supabase, conviene filtrar 'xbrowser' directamente dentro del capturador en portal.html ignorando errores de scripts de terceros.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-12-11",
+  "ejemplo": "Error repetido 5 veces en ovp.aurzane.com/portal.html: Uncaught ReferenceError: xbrowser is not defined"
  }
 }
