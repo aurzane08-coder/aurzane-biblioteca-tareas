@@ -1,5 +1,63 @@
 [
  {
+  "id": "la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff",
+  "titulo": "La era del capitalismo de la vigilancia",
+  "autor": "Shoshana Zuboff",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-12",
+  "isbn": "9788449336935",
+  "portada": "https://covers.openlibrary.org/b/id/8353262-M.jpg?default=false",
+  "anio": "2018",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "El interés por la vigilancia y la privacidad digital en búsquedas conecta con esta obra de referencia contemporánea.",
+  "tendencia_fecha": "2026-12-12",
+  "porque": "Este libro es perfecto si te preocupa el impacto de la tecnología en tu privacidad y en el futuro de nuestra sociedad. En sus páginas descubrirás un análisis riguroso y revelador sobre cómo las grandes corporaciones digitales recopilan y comercializan nuestra conducta diaria."
+ },
+ {
+  "id": "hygge-la-felicidad-en-las-pequenas-cosas-meik-wiking",
+  "titulo": "Hygge: La felicidad en las pequeñas cosas",
+  "autor": "Meik Wiking",
+  "temas": [
+   "bienestar",
+   "satisfaccion"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-12",
+  "isbn": "9786070758171",
+  "portada": "",
+  "anio": "2019",
+  "editorial": "Editorial Planeta, S. A.",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un superventas idóneo para regalar en diciembre que enseña a crear calidez hogareña y bienestar durante el invierno.",
+  "tendencia_fecha": "2026-12-12",
+  "porque": "Es una lectura pensada para quienes buscan un refugio cotidiano de calma, calidez y sencillez en su día a día. Te aportará ideas prácticas y reconfortantes inspiradas en la cultura danesa para disfrutar más de los pequeños momentos en casa y en buena compañía."
+ },
+ {
+  "id": "mujercitas-louisa-may-alcott",
+  "titulo": "Mujercitas",
+  "autor": "Louisa May Alcott",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-12",
+  "isbn": "9781537122885",
+  "portada": "",
+  "anio": "2015",
+  "editorial": "CreateSpace Independent Publishing Platform",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico atemporal que arranca en época navideña, regalo perfecto para disfrutar de la lectura reconfortante de diciembre.",
+  "tendencia_fecha": "2026-12-12",
+  "porque": "Esta entrañable historia es ideal para quienes disfrutan de los clásicos llenos de corazón sobre la familia, el crecimiento y la búsqueda del propio camino. A través de la vida de las hermanas March, la novela te regalará una mirada tierna sobre la lealtad, los sueños personales y el valor de los afectos sinceros."
+ },
+ {
   "id": "el-heroe-de-las-mil-caras-joseph-campbell",
   "titulo": "El héroe de las mil caras",
   "autor": "Joseph Campbell",
@@ -1387,6 +1445,77 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "trabajos-de-mierda-david-graeber",
+  "titulo": "Trabajos de mierda",
+  "autor": "David Graeber",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-12",
+  "isbn": "9788434428997",
+  "portada": "https://covers.openlibrary.org/b/id/8798647-M.jpg?default=false",
+  "anio": "2018",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es ideal para ti si alguna vez has sentido que las tareas de tu jornada laboral carecen de sentido real o de utilidad social. Su lectura te aportará una mirada crítica y liberadora que cuestiona la burocracia moderna y valida tu propia intuición sobre el trabajo contemporáneo."
+ },
+ {
+  "id": "razones-para-seguir-viviendo-matt-haig",
+  "titulo": "Razones para seguir viviendo",
+  "autor": "Matt Haig",
+  "temas": [
+   "depresion",
+   "resiliencia"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-12",
+  "isbn": "9788432229213",
+  "portada": "https://covers.openlibrary.org/b/id/7444993-M.jpg?default=false",
+  "anio": "2016",
+  "editorial": "Seix Barral",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es una lectura muy cercana para quienes atraviesan épocas oscuras de ansiedad o depresión, así como para aquellos que desean comprender mejor a un ser querido. El autor te ofrece un testimonio honesto y esperanzador que te recuerda que siempre es posible encontrar luz incluso en los momentos más difíciles."
+ },
+ {
+  "id": "sal-de-tu-mente-y-entra-en-tu-vida-steven-c-hayes",
+  "titulo": "Sal de tu mente y entra en tu vida",
+  "autor": "Steven C. Hayes",
+  "temas": [
+   "depresion",
+   "ansiedad"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-12",
+  "isbn": "9788433026439",
+  "portada": "https://covers.openlibrary.org/b/id/12374606-M.jpg?default=false",
+  "anio": "2013",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Está pensado para cualquier persona que se sienta atrapada en el laberinto de sus propios pensamientos negativos o en una lucha constante contra el malestar emocional. A través de la terapia de aceptación y compromiso, te aportará ejercicios prácticos para dejar de pelear con tu mente y empezar a actuar conforme a lo que de verdad valoras."
+ },
+ {
+  "id": "ultralearning-scott-h-young",
+  "titulo": "Ultralearning",
+  "autor": "Scott H. Young",
+  "temas": [
+   "vocacional",
+   "autoeficacia"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-12",
+  "isbn": "9788416883745",
+  "portada": "https://covers.openlibrary.org/b/id/10156205-M.jpg?default=false",
+  "anio": "2019",
+  "editorial": "HarperCollins Publishers",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Este libro resultará muy útil para personas curiosas y profesionales que quieran dominar habilidades complejas o nuevos idiomas de forma autónoma. En él encontrarás estrategias claras y sistemáticas para acelerar tu aprendizaje y tomar las riendas de tu formación con confianza."
  },
  {
   "id": "la-muerte-un-amanecer-elisabeth-kubler-ross",
