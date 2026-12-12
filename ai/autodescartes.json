@@ -18,18 +18,7 @@
   "url": "https://europepmc.org/article/PMC/PMC13861151",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-12",
-  "id": "pmc-PMC13858442",
-  "tipo": "estudio",
-  "titulo": "Rethinking Marine Protected Area Effectiveness: Ecological Recovery, Climate Resilience, and Adaptive Management",
-  "url": "https://europepmc.org/article/PMC/PMC13858442",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13855519.1/PMC13855519.1.pdf"
   ]
  },
  {
@@ -40,7 +29,18 @@
   "url": "https://europepmc.org/article/PMC/PMC13861676",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13855519.1/PMC13855519.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13858442",
+  "tipo": "estudio",
+  "titulo": "Rethinking Marine Protected Area Effectiveness: Ecological Recovery, Climate Resilience, and Adaptive Management",
+  "url": "https://europepmc.org/article/PMC/PMC13858442",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13855519.1/PMC13855519.1.pdf"
   ]
  },
  {
@@ -51,18 +51,7 @@
   "url": "https://europepmc.org/article/PMC/PMC13857749",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-12",
-  "id": "pmc-PMC13855519",
-  "tipo": "estudio",
-  "titulo": "Comparative effectiveness, clinical importance, and certainty of acupuncture-based therapies for post-stroke depression: a systematic review and network meta-an",
-  "url": "https://europepmc.org/article/PMC/PMC13855519",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13855519.1/PMC13855519.1.pdf"
   ]
  },
  {
@@ -73,32 +62,7 @@
   "url": "https://europepmc.org/article/PMC/PMC13847798",
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
-   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-12",
-  "id": "pmc-PMC13857705",
-  "tipo": "estudio",
-  "titulo": "Artificial Intelligence Approaches to EEG-Based Depression Detection: A Scoping Review",
-  "url": "https://europepmc.org/article/PMC/PMC13857705",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
-   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-12",
-  "id": "pmc-PMC13850743",
-  "tipo": "estudio",
-  "titulo": "The Effectiveness of Digital Technology Interventions for Depressive and Anxiety Symptoms: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
-  "url": "https://europepmc.org/article/PMC/PMC13850743",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
-   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13857705.1/PMC13857705.1.pdf"
   ]
  },
  {
@@ -3272,6 +3236,39 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-actividad-fisica-su-relacion-acoso-escolar/actividad-fisica-su-relaci"
+  ]
+ },
+ {
+  "fecha": "2026-11-24",
+  "id": "ia-aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
+  "tipo": "libro",
+  "titulo": "Promoción de la salud en la infancia y la adolescencia, febrero 2020",
+  "url": "https://archive.org/details/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020/promocion-salud-in"
+  ]
+ },
+ {
+  "fecha": "2026-11-24",
+  "id": "ia-aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
+  "tipo": "libro",
+  "titulo": "La incomodidad en la profesión docente: un estudio con profesores de Zacatecas (México) y Cuenca (Ecuador)",
+  "url": "https://archive.org/details/aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
+  ]
+ },
+ {
+  "fecha": "2026-11-24",
+  "id": "ia-aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
+  "tipo": "libro",
+  "titulo": "Sensibilidades en Juego: miradas múltiples desde los estudios sociales de los cuerpos y las emociones.",
+  "url": "https://archive.org/details/aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
   ]
  }
 ]
