@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-c6c07f1a6c",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que oler rosas mientras duermes mejora tu memoria?",
+  "dato": "Un olor percibido durante el aprendizaje y repetido en el sueño profundo ayuda a consolidar lo estudiado.",
+  "resumen": "Un olor percibido durante el aprendizaje y repetido en el sueño profundo ayuda a consolidar lo estudiado. El cerebro reactiva recuerdos durante la fase de sueño lento. Al exponer a los participantes al mismo aroma de rosa mientras dormían, su retención mejoró significativamente al día siguiente.",
+  "fuente": "Rasch et al. (2007), Science",
+  "hashtags": [
+   "psicologia",
+   "sueño",
+   "memoria",
+   "neurociencia"
+  ],
+  "fuente_id": "tema-346-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Rasch et al. (2007), Science",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-12",
+  "fecha": "2026-12-12",
+  "auto": true,
+  "verificacion": "El texto resume con precisión y rigor el estudio de reactivación dirigida de la memoria durante el sueño de ondas lentas publicado por Rasch et al. (2007)."
+ },
+ {
   "id": "cur-cff35475cf",
   "tipo": "curiosidad",
   "titulo": "¿La mente afecta a una operación de corazón?",

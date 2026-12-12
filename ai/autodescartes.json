@@ -1,6 +1,14 @@
 [
  {
   "fecha": "2026-12-12",
+  "id": "cita-d1ee9da431",
+  "tipo": "cita",
+  "titulo": "Están fuera del tiempo, fuera del espacio y no sujetas a las circunstancias: así, en el alma del hombre hay una justicia cuyas retribuciones son instantáneas y ",
+  "url": "https://aurzane.com/biblioteca/recientes/ia-variedades-de-la-experiencia-religiosa-vicente-gabancho/",
+  "motivo": "Gemini le dio 7/10: no tiene fuerza suficiente para redes"
+ },
+ {
+  "fecha": "2026-12-12",
   "id": "cur-f562e21ef8",
   "tipo": "curiosidad",
   "titulo": "¿Por qué la ketamina alivia la depresión tan rápido?",
@@ -3262,17 +3270,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-recursos-intervencion-aprendizaje-escritura/recursos-intervencion-apr"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-mapas-mentales",
-  "tipo": "libro",
-  "titulo": "Los mapas mentales",
-  "url": "https://archive.org/details/aurzane-bib-mapas-mentales",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mapas-mentales/mapas-mentales.pdf"
   ]
  }
 ]
