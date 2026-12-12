@@ -95,7 +95,7 @@
     var m = (e && (e.message || e.msg)) || '';
     if (/fetch|network|Failed/i.test(m)) return 'No hay conexión. Revisa tu internet y vuelve a intentarlo.';
     if (/sin permiso|permission/i.test(m)) return 'No tienes permiso para hacer esto.';
-    return m && m.length < 220 ? m : 'Algo salió mal. Inténtalo de nuevo en un momento.';
+    return m && m.length < 220 ? m : 'No se pudo completar la acción. Inténtalo de nuevo en un momento.';
   }
   function bloquear(b, on, txt) { if (!b) return; if (on) { b.dataset.t = b.innerHTML; b.disabled = true; if (txt) b.textContent = txt; } else { b.disabled = false; if (b.dataset.t) b.innerHTML = b.dataset.t; } }
 
