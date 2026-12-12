@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-12",
+  "id": "oa-W7250173501",
+  "tipo": "libro",
+  "titulo": "Pathways of Care",
+  "url": "http://hdl.handle.net/11427/44050",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf;char https://open.uct.ac.za/bitstreams/dec4bbe9-24ac-4ec1-87e9-a0d5cd182a4c/download"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
   "id": "cita-d1ee9da431",
   "tipo": "cita",
   "titulo": "Están fuera del tiempo, fuera del espacio y no sujetas a las circunstancias: así, en el alma del hombre hay una justicia cuyas retribuciones son instantáneas y ",
@@ -3259,17 +3270,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-escala-kidslife-tea-evaluacion-calidad-vida/escala-kidslife-tea-evalu"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-recursos-intervencion-aprendizaje-escritura",
-  "tipo": "libro",
-  "titulo": "Recursos de intervención en el aprendizaje de la escritura",
-  "url": "https://archive.org/details/aurzane-bib-recursos-intervencion-aprendizaje-escritura",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-recursos-intervencion-aprendizaje-escritura/recursos-intervencion-apr"
   ]
  }
 ]
