@@ -1,75 +1,5 @@
 [
  {
-  "consulta": "carreras tecnicas",
-  "titulo": "Carreras técnicas: qué son, ventajas y cómo elegir la mejor opción",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "licenciaturas en milán",
-  "titulo": "Estudiar en Milán: guía de licenciaturas, universidades y requisitos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "bentley university",
-  "titulo": "Bentley University: programas, admisiones y vida estudiantil",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "naropa university",
-  "titulo": "Naropa University: enfoque educativo y programas académicos",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "lafayette college",
-  "titulo": "Lafayette College: oferta académica, admisiones y costos",
-  "mundo": "nexus",
-  "test": "",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "politecnico di milano",
-  "titulo": "Politecnico di Milano: Carreras, Admisión y Guía para Estudiantes",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "polonia universidades",
-  "titulo": "Estudiar en Polonia: Universidades, Requisitos y Opciones Académicas",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "pratt institute",
-  "titulo": "Pratt Institute: Oferta Académica, Campus y Proceso de Admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "nihon university",
-  "titulo": "Nihon University en Japón: Facultades, Carreras y Acceso",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
-  "consulta": "antioch university",
-  "titulo": "Antioch University: Enfoque Educativo, Programas y Admisiones",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-16"
- },
- {
   "consulta": "universidades en puebla",
   "titulo": "Guía de Universidades en Puebla: Oferta Educativa y Elegir Carrera",
   "mundo": "nexus",
@@ -1842,5 +1772,99 @@
   "pais_nombre": "República Dominicana",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-11"
+ },
+ {
+  "consulta": "presupuesto de reforma",
+  "titulo": "Cómo calcular el presupuesto de una reforma sin sorpresas",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "cambridge universidades",
+  "titulo": "Cómo entrar en la Universidad de Cambridge: Guía completa",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "polonia universidad",
+  "titulo": "Estudiar en Polonia: Guía de universidades y carreras",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "iberoamericana carreras",
+  "titulo": "Oferta académica y carreras en la Universidad Iberoamericana",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "community colleges en estados unidos",
+  "titulo": "Cómo funcionan los Community Colleges en Estados Unidos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "USA",
+  "pais_nombre": "Estados Unidos (hispanohablantes)",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "escuelas tecnicas en estados unidos",
+  "titulo": "Guía de escuelas técnicas y carreras cortas en Estados Unidos",
+  "mundo": "build",
+  "test": "autoeficacia",
+  "oferta": "test",
+  "pais": "USA",
+  "pais_nombre": "Estados Unidos (hispanohablantes)",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "como elegir carrera universitaria test vocacional argentina",
+  "titulo": "Orientación vocacional en Argentina: ¿cómo elegir carrera sin equivocarse?",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "test",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "ansiedad ante examenes ingreso universidad consejos",
+  "titulo": "Superar la ansiedad en exámenes de ingreso a la universidad en Argentina",
+  "mundo": "learn",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "universidades privadas en panama",
+  "titulo": "Cómo elegir entre las universidades privadas en Panamá: guía completa",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "universidad tecnologica de panama",
+  "titulo": "Exámenes de ingreso a la universidad en Panamá: Claves para aprobar",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "test",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-12"
  }
 ]

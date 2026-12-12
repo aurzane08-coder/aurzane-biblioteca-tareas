@@ -1,29 +1,29 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "conectado": true,
  "periodo": [
-  "2026-11-11",
-  "2026-12-08"
+  "2026-11-12",
+  "2026-12-09"
  ],
  "clics": 61,
- "impresiones": 98823,
+ "impresiones": 97267,
  "consultas": [
   [
    "umich",
    0,
-   3057,
+   3056,
    7.9
   ],
   [
    "ecpi university",
    0,
-   2336,
+   2332,
    7.2
   ],
   [
    "bushnell university",
    0,
-   1994,
+   1992,
    6.1
   ],
   [
@@ -35,7 +35,7 @@
   [
    "transylvania university",
    0,
-   1910,
+   1909,
    8.0
   ],
   [
@@ -143,7 +143,7 @@
   [
    "viterbo university",
    0,
-   764,
+   755,
    8.2
   ],
   [
@@ -161,7 +161,7 @@
   [
    "crowder college",
    0,
-   739,
+   737,
    10.0
   ],
   [
@@ -193,44 +193,44 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   279,
-   9.3
+   297,
+   9.4
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
    0,
-   3068,
+   3064,
    8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   546,
+   539,
    10.3
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2421,
+   2417,
    7.8
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   110,
+   118,
    9.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    2,
-   87,
-   8.8
+   85,
+   9.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    2,
-   51,
-   8.1
+   49,
+   8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
@@ -247,7 +247,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
    0,
-   1994,
+   1992,
    6.1
   ],
   [
@@ -259,7 +259,7 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/transylvania-university/",
    0,
-   1913,
+   1912,
    8.0
   ],
   [
@@ -283,20 +283,20 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   294,
+   301,
    9.2
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
-   1,
-   248,
-   42.8
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   238,
-   10.0
+   259,
+   11.3
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
+   1,
+   236,
+   43.4
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
@@ -307,32 +307,38 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   206,
+   208,
    8.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-influencia.html",
    1,
-   172,
-   11.8
-  ],
-  [
-   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
-   1,
-   167,
-   7.5
+   184,
+   11.6
   ],
   [
    "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
    1,
-   163,
-   26.5
+   161,
+   26.4
+  ],
+  [
+   "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
+   1,
+   160,
+   7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
    0,
-   1152,
-   17.1
+   1141,
+   16.8
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
+   1,
+   119,
+   10.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
@@ -341,132 +347,126 @@
    10.7
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
+   "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    1,
-   111,
-   10.3
+   101,
+   10.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
    1,
-   106,
-   33.5
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
-   1,
    97,
-   10.3
+   33.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
    1,
-   92,
+   94,
    10.5
   ],
   [
-   "https://nexus.aurzane.com/universidades/estados-unidos/naropa-university/",
-   0,
-   1078,
-   8.0
+   "https://aurzane.com/biblioteca/libro/ref-delirio.html",
+   1,
+   81,
+   8.8
   ]
  ],
  "paises": [
   [
    "ESP",
-   132,
-   22115,
-   27.8
+   129,
+   21412,
+   27.4
   ],
   [
    "BRA",
    2,
-   19281,
-   13.9
-  ],
-  [
-   "MEX",
-   112,
-   12710,
-   17.5
-  ],
-  [
-   "USA",
-   24,
-   9207,
-   18.7
-  ],
-  [
-   "ECU",
-   56,
-   7096,
+   19075,
    13.4
   ],
   [
+   "MEX",
+   109,
+   12292,
+   16.9
+  ],
+  [
+   "USA",
+   23,
+   9030,
+   18.4
+  ],
+  [
+   "ECU",
+   53,
+   6639,
+   13.6
+  ],
+  [
    "PER",
-   57,
-   5498,
+   56,
+   5398,
    11.0
   ],
   [
    "ARG",
-   36,
-   5227,
-   18.0
+   33,
+   5119,
+   17.6
   ],
   [
    "COL",
-   36,
-   5111,
-   20.8
+   33,
+   4871,
+   20.5
   ],
   [
    "CHL",
-   22,
-   3029,
+   20,
+   2922,
    18.1
   ],
   [
    "VEN",
    18,
-   1933,
-   17.2
+   1864,
+   16.3
   ],
   [
    "RUS",
    2,
-   1806,
-   13.0
+   1782,
+   12.2
   ],
   [
    "BGD",
    0,
-   1791,
-   8.4
+   1774,
+   8.1
   ],
   [
    "BOL",
-   15,
-   1506,
-   11.7
+   14,
+   1468,
+   11.8
   ],
   [
    "ITA",
    2,
-   1280,
-   21.1
+   1252,
+   20.6
   ],
   [
    "DEU",
-   2,
-   1142,
-   20.9
+   3,
+   1111,
+   19.8
   ],
   [
    "DOM",
-   13,
-   1114,
-   9.8
+   12,
+   1098,
+   9.7
   ],
   [
    "BEL",
@@ -477,83 +477,113 @@
   [
    "UKR",
    1,
-   797,
-   12.9
+   783,
+   12.1
   ],
   [
    "GBR",
    2,
-   781,
-   17.0
+   767,
+   16.3
   ],
   [
    "PRY",
    6,
-   712,
+   708,
    12.1
   ],
   [
    "PAN",
    5,
-   606,
-   13.2
-  ],
-  [
-   "GTM",
-   6,
-   575,
-   15.8
+   586,
+   13.1
   ],
   [
    "URY",
    10,
-   571,
-   12.7
+   565,
+   12.6
+  ],
+  [
+   "GTM",
+   6,
+   556,
+   15.1
   ],
   [
    "CAN",
    3,
-   522,
-   17.5
-  ],
-  [
-   "NLD",
-   2,
-   496,
-   22.4
+   519,
+   16.9
   ],
   [
    "BGR",
    0,
-   492,
+   490,
    6.7
+  ],
+  [
+   "NLD",
+   1,
+   482,
+   21.8
   ],
   [
    "CRI",
    6,
-   485,
-   14.9
+   471,
+   14.2
   ],
   [
    "SLV",
    4,
-   447,
-   17.0
+   440,
+   16.6
   ],
   [
    "POL",
    1,
-   373,
-   20.6
+   367,
+   20.2
   ],
   [
    "HND",
    5,
-   370,
-   12.8
+   353,
+   12.7
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-12",
+   "Panamá",
+   "Exámenes de ingreso a la universidad en Panamá: Claves para aprobar"
+  ],
+  [
+   "2026-12-12",
+   "Panamá",
+   "Cómo elegir entre las universidades privadas en Panamá: guía completa"
+  ],
+  [
+   "2026-12-12",
+   "Argentina",
+   "Superar la ansiedad en exámenes de ingreso a la universidad en Argentina"
+  ],
+  [
+   "2026-12-12",
+   "Argentina",
+   "Orientación vocacional en Argentina: ¿cómo elegir carrera sin equivocarse?"
+  ],
+  [
+   "2026-12-12",
+   "Estados Unidos (hispanohablantes)",
+   "Guía de escuelas técnicas y carreras cortas en Estados Unidos"
+  ],
+  [
+   "2026-12-12",
+   "Estados Unidos (hispanohablantes)",
+   "Cómo funcionan los Community Colleges en Estados Unidos"
+  ],
   [
    "2026-12-11",
    "República Dominicana",
@@ -583,40 +613,18 @@
    "2026-12-09",
    "Cuba",
    "El camino de las lágrimas: guía de duelo en Cuba"
-  ],
-  [
-   "2026-12-09",
-   "Uruguay",
-   "Sistema universitario en Uruguay: Guía completa para elegir carrera"
-  ],
-  [
-   "2026-12-09",
-   "Paraguay",
-   "Cómo superar el estrés y la ansiedad por los exámenes en Paraguay"
-  ],
-  [
-   "2026-12-09",
-   "Paraguay",
-   "Test de orientación vocacional en Paraguay: ¿Qué carrera estudiar?"
-  ],
-  [
-   "2026-12-08",
-   "Puerto Rico",
-   "Carreras técnicas universitarias en Puerto Rico: guía y opciones"
-  ],
-  [
-   "2026-12-08",
-   "Puerto Rico",
-   "Lista de carreras universitarias en Puerto Rico: cómo elegir carrera"
-  ],
-  [
-   "2026-12-08",
-   "Nicaragua",
-   "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión"
   ]
  ],
- "fichas_ampliadas": 42,
+ "fichas_ampliadas": 45,
  "cambios_titulos": [
+  [
+   "2026-12-12",
+   "https://nexus.aurzane.com/universidades/estados-unidos/hamilton-college/",
+   "Hamilton College: admisión 14 %, costes y becas",
+   "Hamilton College: admisión, costes y becas | AURZANE",
+   null,
+   0.0
+  ],
   [
    "2026-12-11",
    "https://nexus.aurzane.com/universidades/estados-unidos/schiller-international-university/",
@@ -728,66 +736,58 @@
    "Universidad de Catania: datos y ranking | AURZANE",
    null,
    0.0
-  ],
-  [
-   "2026-12-05",
-   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
-   "Influencia. La psicología de la persuasión",
-   "Influencia: la psicología de la persuasión",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
   [
-   "2026-12-11",
-   "orientacion vocacional",
-   "Pruebas Nacionales y universidad: elige tu carrera ideal en RD"
+   "2026-12-12",
+   "universidad tecnologica de panama",
+   "Exámenes de ingreso a la universidad en Panamá: Claves para aprobar"
   ],
   [
-   "2026-12-11",
-   "volar sobre el pantano",
-   "Cómo superar la adversidad en República Dominicana: guía práctica"
+   "2026-12-12",
+   "universidades privadas en panama",
+   "Cómo elegir entre las universidades privadas en Panamá: guía completa"
   ],
   [
-   "2026-12-11",
-   "volar sobre el pantano",
-   "Análisis psicológico y lecciones de Volar sobre el pantano"
+   "2026-12-12",
+   "ansiedad ante examenes ingreso universidad consejos",
+   "Superar la ansiedad en exámenes de ingreso a la universidad en Argentina"
   ],
   [
-   "2026-12-11",
-   "los dones de la imperfeccion",
-   "Los dones de la imperfección: cómo superar el miedo en México"
+   "2026-12-12",
+   "como elegir carrera universitaria test vocacional argentina",
+   "Orientación vocacional en Argentina: ¿cómo elegir carrera sin equivocarse?"
   ],
   [
-   "2026-12-11",
-   "nueva york universidades",
-   "Estudiar en Nueva York: guía de universidades y carreras"
+   "2026-12-12",
+   "escuelas tecnicas en estados unidos",
+   "Guía de escuelas técnicas y carreras cortas en Estados Unidos"
   ],
   [
-   "2026-12-11",
-   "nota de corte arquitectura",
-   "Notas de corte de Arquitectura en España: guía completa"
+   "2026-12-12",
+   "community colleges en estados unidos",
+   "Cómo funcionan los Community Colleges en Estados Unidos"
   ],
   [
-   "2026-12-11",
-   "nota de corte ingenieria industrial",
-   "Nota de corte en Ingeniería Industrial: todo lo que necesitas"
+   "2026-12-12",
+   "iberoamericana carreras",
+   "Oferta académica y carreras en la Universidad Iberoamericana"
   ],
   [
-   "2026-12-11",
-   "notas de corte magisterio infantil",
-   "Notas de corte para Magisterio Infantil: guía y accesos"
+   "2026-12-12",
+   "polonia universidad",
+   "Estudiar en Polonia: Guía de universidades y carreras"
   ],
   [
-   "2026-12-11",
-   "libros kristin neff",
-   "Los mejores libros de Kristin Neff sobre autocompasión"
+   "2026-12-12",
+   "cambridge universidades",
+   "Cómo entrar en la Universidad de Cambridge: Guía completa"
   ],
   [
-   "2026-12-10",
-   "california universidades",
-   "Universidades en California: Oferta académica y cómo elegir"
+   "2026-12-12",
+   "presupuesto de reforma",
+   "Cómo calcular el presupuesto de una reforma sin sorpresas"
   ]
  ]
 }
