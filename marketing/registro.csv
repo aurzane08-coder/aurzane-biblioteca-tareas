@@ -1665,3 +1665,9 @@
 2026-12-12,6,youtube,frase-f6c68696,ok,https://youtu.be/NkTCGpk4cH0
 2026-12-12,7,tiktok,frase-9a294bd3,ok,v_inbox_file~v2.7718464212049381384 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-12,7,youtube,frase-9a88f280,ok,https://youtu.be/rnBaZDAeOZs
+2026-12-12,2,telegram,lectura-el-collar-del-neandertal-juan-luis-arsuaga,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-12,2,bluesky,lectura-el-inversor-inteligente-benjamin-graham,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n4iikgqsox2s
+2026-12-12,2,mastodon,lectura-el-viento-conoce-mi-nombre-isabel-allende,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-12,2,instagram,lectura-historias-de-la-historia-corrado-augias,ok,18082228733741439
+2026-12-12,2,facebook,lectura-el-demonio-de-la-depresion-andrew-solomon,ok,4615082391971264
+2026-12-12,2,pinterest,lectura-y-julia-reto-a-los-dioses-santiago-posteguillo,feed,
