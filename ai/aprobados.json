@@ -1,5 +1,56 @@
 [
  {
+  "id": "pmc-PMC13854598",
+  "tipo": "estudio",
+  "titulo": "Complex post-traumatic stress disorder symptoms and quality of life after intimate partner violence",
+  "autores": "Hannon O, Makovec Knight J, Ponsford J y otros",
+  "anio": "2026",
+  "editorial": "European journal of psychotraumatology",
+  "doi": "10.1080/20008066.2026.2762954",
+  "url": "https://europepmc.org/article/PMC/PMC13854598",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.1080/20008066.2026.2762954"
+  ],
+  "lic": "cc-by-nc",
+  "idioma": "es",
+  "tema": "estudio:es",
+  "resumen": "Background:  Intimate partner violence (IPV) is associated with traumatic stress symptoms, and complex post-traumatic stress disorder (CPTSD) may capture difficulties associated with prolonged relational trauma. However, little is known about CPTSD prevalence and how post-traumatic stress disorder (PTSD) and disturbances in self-organisation (DSO) symptom domains of CPTSD relate to quality of life (QOL). Objective:  To examine probable PTSD and CPTSD prevalence following IPV and how PTSD and DSO symptom dimensions relate to QOL. Method:  This cross-sectional study included 105 IPV victim-survivors. The International Trauma Questionnaire (ITQ) assessed probable PTSD/CPTSD and symptom severity, while the SF-12 and WHOQOL-BREF assessed QOL. A one-sided binomial test compared diagnostic classifications, and linear regression models examined associations between PTSD and DSO symptom severity ",
+  "motivo": "Artículo en acceso abierto publicado en European journal of psychotraumatology hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854598.1/PMC13854598.1.pdf",
+  "paginas": 14,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13854598.jpg",
+  "publicado": "2026-12-12",
+  "nota": 8,
+  "auto": true
+ },
+ {
+  "id": "pmc-PMC13853485",
+  "tipo": "estudio",
+  "titulo": "Effects of music-based interventions on anxiety among university students: a meta-analysis",
+  "autores": "Song B, Zhao W, Liang Q",
+  "anio": "2026",
+  "editorial": "Frontiers in psychology",
+  "doi": "10.3389/fpsyg.2026.2013795",
+  "url": "https://europepmc.org/article/PMC/PMC13853485",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.3389/fpsyg.2026.2013795"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Background Anxiety is a common mental health concern among university students. Music-based interventions (MBIs) encompass structured interventions in which music or music-related activities serve as the core intervention medium, but evidence specific to university students and different anxiety subtypes remains limited. Methods CNKI, Wanfang Data, PubMed, and Web of Science were searched through March 2026. Randomized controlled trials (RCTs) in university students were eligible when anxiety was a primary outcome. Hedges' g was pooled using a random-effects model. Subgroup analyses compared social anxiety and general anxiety, and sensitivity analyses examined the robustness of the pooled estimate. Results Six RCTs involving 360 university students were included. The pooled estimate favored MBIs (Hedges' g = -0.93, 95% CI [-1.55, -0.31]), with substantial heterogeneity (I2 = 85.09%). The",
+  "motivo": "Revisión científica en acceso abierto publicado en Frontiers in psychology hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853485.1/PMC13853485.1.pdf",
+  "paginas": 14,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13853485.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13853485.pdf",
+  "publicado": "2026-12-12",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13861241",
   "tipo": "estudio",
   "titulo": "The Role of Omega-3 Fatty Acids in Depression: From Biological Mechanisms to Clinical Targets and Evidence in Randomized Controlled Studies",

@@ -1,6 +1,61 @@
 [
  {
   "fecha": "2026-12-12",
+  "id": "pmc-PMC13859789",
+  "tipo": "estudio",
+  "titulo": "Arbuscular mycorrhizal symbiosis: from symbiotic development and plant stress resilience to field performance",
+  "url": "https://europepmc.org/article/PMC/PMC13859789",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13854598.1/PMC13854598.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13852658",
+  "tipo": "estudio",
+  "titulo": "Nurse-led interventions to promote climate resilience and sustainability in healthcare - a scoping review",
+  "url": "https://europepmc.org/article/PMC/PMC13852658",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13859789.1/PMC13859789.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13852258",
+  "tipo": "estudio",
+  "titulo": "Offline-first resilience for safe digital medicine in low-resourced hospitals",
+  "url": "https://europepmc.org/article/PMC/PMC13852258",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13859789.1/PMC13859789.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13851631",
+  "tipo": "estudio",
+  "titulo": "Multi-ancestry genome-wide association study of adolescent-onset depression",
+  "url": "https://europepmc.org/article/PMC/PMC13851631",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13859789.1/PMC13859789.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13854591",
+  "tipo": "estudio",
+  "titulo": "Molecular signatures of stress susceptibility and resilience identified by transcriptomic analysis and experimental validation",
+  "url": "https://europepmc.org/article/PMC/PMC13854591",
+  "motivo": "El PDF solo tiene 1 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13854591.1/ZEPT_A_2765430_SM2040.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
   "id": "pmc-PMC13858881",
   "tipo": "estudio",
   "titulo": "Artificial Intelligence and Machine Learning at the Multi-Omics Frontier of Plant Resilience to Biotic and Abiotic Stress",
@@ -3214,61 +3269,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-ciberacoso-comportamiento-suicida-poblacion-adolescente-revi/ciberaco"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-herramientas-recursos-digitales-como-apoyo-familias",
-  "tipo": "libro",
-  "titulo": "Herramientas y recursos digitales como apoyo a las familias del alumnado con TEA",
-  "url": "https://archive.org/details/aurzane-bib-herramientas-recursos-digitales-como-apoyo-familias",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-herramientas-recursos-digitales-como-apoyo-familias/herramientas-recu"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-actividad-fisica-su-relacion-acoso-escolar",
-  "tipo": "libro",
-  "titulo": "La actividad física y su relación con el acoso escolar",
-  "url": "https://archive.org/details/aurzane-bib-actividad-fisica-su-relacion-acoso-escolar",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-actividad-fisica-su-relacion-acoso-escolar/actividad-fisica-su-relaci"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
-  "tipo": "libro",
-  "titulo": "Promoción de la salud en la infancia y la adolescencia, febrero 2020",
-  "url": "https://archive.org/details/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020/promocion-salud-in"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
-  "tipo": "libro",
-  "titulo": "La incomodidad en la profesión docente: un estudio con profesores de Zacatecas (México) y Cuenca (Ecuador)",
-  "url": "https://archive.org/details/aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
-  "tipo": "libro",
-  "titulo": "Sensibilidades en Juego: miradas múltiples desde los estudios sociales de los cuerpos y las emociones.",
-  "url": "https://archive.org/details/aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
   ]
  }
 ]
