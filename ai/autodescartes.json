@@ -1,5 +1,24 @@
 [
  {
+  "fecha": "2026-12-12",
+  "id": "cur-f562e21ef8",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué la ketamina alivia la depresión tan rápido?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: Es anacrónica y no verificable, ya que estamos en 2024 y no pueden existir revisiones publicadas en 2026."
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "ia-varieties-of-religious-experience-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "The Varieties of Religious Experience",
+  "url": "https://archive.org/details/varieties-of-religious-experience-vicente-gabancho",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/variedades-de-la-experiencia-religiosa-vicente-gabancho/variedades_de_la_experien"
+  ]
+ },
+ {
   "fecha": "2026-12-11",
   "id": "ia-joc-vol-01-2026-art-08-en",
   "tipo": "libro",
@@ -3254,28 +3273,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-mapas-mentales/mapas-mentales.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-educacion-competencia-socioemocional-institucion-escolar-tra",
-  "tipo": "libro",
-  "titulo": "La educación de la competencia socioemocional en la institución escolar a través del pensamiento crítico reflexivo y el aprendizaje cooperativo",
-  "url": "https://archive.org/details/aurzane-bib-educacion-competencia-socioemocional-institucion-escolar-tra",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-educacion-competencia-socioemocional-institucion-escolar-tra/educacio"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-educacion-revisitada-ensayos-hermeneutica-pedagogica",
-  "tipo": "libro",
-  "titulo": "La educación revisitada: ensayos de hermenéutica pedagógica",
-  "url": "https://archive.org/details/aurzane-bib-educacion-revisitada-ensayos-hermeneutica-pedagogica",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-locura-musas-estudio-fenomenologico-sobre-imaginacion/locura-musas-es"
   ]
  }
 ]

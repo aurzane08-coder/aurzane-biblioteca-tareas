@@ -33,38 +33,10 @@
   "cita-a570796d01",
   "fw-e0921230a3",
   "fw-6000f5dd3e",
-  "fw-0e2bd9fe56"
+  "fw-0e2bd9fe56",
+  "cita-000bd88a85"
  ],
  "dias": {
-  "2026-11-11": {
-   "fecha": "2026-11-11",
-   "frase": {
-    "texto": "Cuando se quiere ser agradable en sociedad es preciso resolverse a permitir que muchas cosas que sabemos nos sean enseñadas por personas que las ignoran.",
-    "autor": "Chamfort",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-a2a58ebdb4",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Cómo actúa la estimulación magnética en la depresión?",
-    "texto": "La estimulación magnética transcraneal modula la expresión génica cerebral relacionada con la plasticidad sináptica. Una revisión científica reciente analiza cómo esta técnica afecta a nivel molecular en la depresión resistente al tratamiento. Los datos sugieren cambios en la transcripción y el metabolismo neuronal específicos de cada región.",
-    "fuente": "Frontiers in Psychiatry",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13729381/"
-   },
-   "ejercicio": {
-    "titulo": "Escaneo corporal (body scan) guiado de 7 minutos",
-    "url": "https://mind.aurzane.com/ejercicios/escaneo-corporal/"
-   },
-   "test": {
-    "titulo": "Test de sueño gratis",
-    "url": "https://live.aurzane.com/test-de-sueno/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/962283.mp3",
-    "credito": "«Variatio 16 a 1 Clav. Ouverture - Goldberg Variations BWV 988», Kimiko Ishizaka (Jamendo), CC BY"
-   }
-  },
   "2026-11-12": {
    "fecha": "2026-11-12",
    "frase": {
@@ -927,6 +899,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2004116.mp3",
     "credito": "«Motion Inspired Travel», Sevennotes (Jamendo), CC BY"
+   }
+  },
+  "2026-12-12": {
+   "fecha": "2026-12-12",
+   "frase": {
+    "texto": "¿Acaso, al creer que veo su alma, no es la mía la que veo?",
+    "autor": "Juan Valera",
+    "obra": "Pepita Jiménez",
+    "url": "https://aurzane.com/biblioteca/libro/pepita-jimenez.html",
+    "fuente": ""
+   },
+   "curiosidad": {
+    "titulo": "¿Sabías que la ansiedad puede nacer en tu cuerpo?",
+    "texto": "La inflamación corporal y el sistema nervioso están muy conectados con la ansiedad. Un estudio señala que la inflamación sistémica puede llegar al sistema nervioso central. Esto genera una inestabilidad que se relaciona con problemas como la ansiedad.",
+    "fuente": "Frontiers in endocrinology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13755697/"
+   },
+   "ejercicio": {
+    "titulo": "Visualización guiada del lugar seguro (5 min)",
+    "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/"
+   },
+   "test": {
+    "titulo": "Test de sueño gratis",
+    "url": "https://live.aurzane.com/test-de-sueno/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1174820.mp3",
+    "credito": "«Street Signs and White Lies», madelyn munsell (Jamendo), CC BY"
    }
   }
  }
