@@ -3862,5 +3862,17 @@
   "publicados": 353,
   "pruebas_ok": 57,
   "pruebas_total": 57
+ },
+ {
+  "fecha": "2026-12-12T12:18",
+  "estado": "ok",
+  "avisos": 0,
+  "arreglos": 1,
+  "errores_24h": 0,
+  "redes_ok_24h": 35,
+  "cola": 0,
+  "publicados": 354,
+  "pruebas_ok": 0,
+  "pruebas_total": 0
  }
 ]
