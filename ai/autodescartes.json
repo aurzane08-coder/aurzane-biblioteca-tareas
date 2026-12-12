@@ -1,6 +1,119 @@
 [
  {
   "fecha": "2026-12-12",
+  "id": "pmc-PMC13858881",
+  "tipo": "estudio",
+  "titulo": "Artificial Intelligence and Machine Learning at the Multi-Omics Frontier of Plant Resilience to Biotic and Abiotic Stress",
+  "url": "https://europepmc.org/article/PMC/PMC13858881",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13861241.1/PMC13861241.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13861151",
+  "tipo": "estudio",
+  "titulo": "Interactions of Growth Regulators in Plant Responses to Heavy Metal Stress: From Signaling Networks to Crop Resilience",
+  "url": "https://europepmc.org/article/PMC/PMC13861151",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13858442",
+  "tipo": "estudio",
+  "titulo": "Rethinking Marine Protected Area Effectiveness: Ecological Recovery, Climate Resilience, and Adaptive Management",
+  "url": "https://europepmc.org/article/PMC/PMC13858442",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13861676",
+  "tipo": "estudio",
+  "titulo": "Reproductive Resilience of Cucurbit Crops Under Abiotic Stress: Mechanisms and Implications for Marketable Yield",
+  "url": "https://europepmc.org/article/PMC/PMC13861676",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13857749",
+  "tipo": "estudio",
+  "titulo": "Climate Change and Animal Resilience: The Capacity to Adapt and the Limits of Persistence",
+  "url": "https://europepmc.org/article/PMC/PMC13857749",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13855519",
+  "tipo": "estudio",
+  "titulo": "Comparative effectiveness, clinical importance, and certainty of acupuncture-based therapies for post-stroke depression: a systematic review and network meta-an",
+  "url": "https://europepmc.org/article/PMC/PMC13855519",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858872.1/PMC13858872.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13847798",
+  "tipo": "estudio",
+  "titulo": "Electric networks of infection: a hypothesis linking extracellular electron transfer (EET) with bacterial virulence, biofilm resilience, and cross-species coope",
+  "url": "https://europepmc.org/article/PMC/PMC13847798",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
+   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13857705",
+  "tipo": "estudio",
+  "titulo": "Artificial Intelligence Approaches to EEG-Based Depression Detection: A Scoping Review",
+  "url": "https://europepmc.org/article/PMC/PMC13857705",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
+   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13850743",
+  "tipo": "estudio",
+  "titulo": "The Effectiveness of Digital Technology Interventions for Depressive and Anxiety Symptoms: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+  "url": "https://europepmc.org/article/PMC/PMC13850743",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13858881.1/PMC13858881.1.pdf",
+   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/oa-W7250345093.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "pmc-PMC13850747",
+  "tipo": "estudio",
+  "titulo": "Exclusion of Participants With Suicidal Thoughts and Behaviors in Digital Cognitive Behavioral Therapy Trials for Depression, Anxiety, and Related Disorders, 20",
+  "url": "https://europepmc.org/article/PMC/PMC13850747",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13850747.1/mental-v13-e93695-s001.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
   "id": "oa-W7250173501",
   "tipo": "libro",
   "titulo": "Pathways of Care",
@@ -3159,117 +3272,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-actividad-fisica-su-relacion-acoso-escolar/actividad-fisica-su-relaci"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
-  "tipo": "libro",
-  "titulo": "Promoción de la salud en la infancia y la adolescencia, febrero 2020",
-  "url": "https://archive.org/details/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-promocion-salud-infancia-adolescencia-febrero-2020/promocion-salud-in"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
-  "tipo": "libro",
-  "titulo": "La incomodidad en la profesión docente: un estudio con profesores de Zacatecas (México) y Cuenca (Ecuador)",
-  "url": "https://archive.org/details/aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
-  "tipo": "libro",
-  "titulo": "Sensibilidades en Juego: miradas múltiples desde los estudios sociales de los cuerpos y las emociones.",
-  "url": "https://archive.org/details/aurzane-bib-sensibilidades-juego-miradas-multiples-desde-estudios",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-aplicacion-paradigma-calidad-vida-intervencion-personas/aplicacion-pa"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-celebrando-diversidad-recurso-que-enriquece-educacion",
-  "tipo": "libro",
-  "titulo": "Celebrando la diversidad: Un recurso que enriquece la educación superior. Orientaciones para el profesorado universitario",
-  "url": "https://archive.org/details/aurzane-bib-celebrando-diversidad-recurso-que-enriquece-educacion",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-demencias-febrero-2021/envejecimiento-demencias-febrer"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-aprender-desde-narrativas-resiliencia-educacion-emocional",
-  "tipo": "libro",
-  "titulo": "Aprender desde las narrativas. Resiliencia, educación emocional y bienestar en la formación docente",
-  "url": "https://archive.org/details/aurzane-bib-aprender-desde-narrativas-resiliencia-educacion-emocional",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-demencias-febrero-2021/envejecimiento-demencias-febrer"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-moral-social",
-  "tipo": "libro",
-  "titulo": "Moral social",
-  "url": "https://archive.org/details/aurzane-bib-moral-social",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-demencias-febrero-2021/envejecimiento-demencias-febrer"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-atencion-infancia-adolescencia-riesgo-febrero-2019",
-  "tipo": "libro",
-  "titulo": "Atención a la infancia y a la adolescencia en riesgo, febrero 2019",
-  "url": "https://archive.org/details/aurzane-bib-atencion-infancia-adolescencia-riesgo-febrero-2019",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-envejecimiento-demencias-febrero-2021/envejecimiento-demencias-febrer"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-sociedad-familia-educacion-febrero-2018",
-  "tipo": "libro",
-  "titulo": "Sociedad, familia y educación, febrero 2018",
-  "url": "https://archive.org/details/aurzane-bib-sociedad-familia-educacion-febrero-2018",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-manejo-emociones-adolescencia/manejo-emociones-adolescencia.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-aprendizaje-cooperativo",
-  "tipo": "libro",
-  "titulo": "El aprendizaje cooperativo",
-  "url": "https://archive.org/details/aurzane-bib-aprendizaje-cooperativo",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-incomodidad-profesion-docente-estudio-profesores-zacatecas/incomodida",
-   "202 text/html https://aurzane.com/biblioteca/recientes/pdf/ia-aurzane-bib-practicas-ps1034-evaluacion-e-intervencion-clinica"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-escala-kidslife-tea-evaluacion-calidad-vida",
-  "tipo": "libro",
-  "titulo": "Escala KidsLife-TEA: Evaluación de la calidad de vida de niños y adolescentes con trastorno del espectro del autismo y discapacidad intelectual",
-  "url": "https://archive.org/details/aurzane-bib-escala-kidslife-tea-evaluacion-calidad-vida",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-kidslife-tea-evaluacion-calidad-vida/escala-kidslife-tea-evalu"
   ]
  }
 ]

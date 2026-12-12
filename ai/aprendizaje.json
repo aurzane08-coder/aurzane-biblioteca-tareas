@@ -104,7 +104,7 @@
   3
  ],
  "ed:Journal of clinical medicine": [
-  3,
+  4,
   5
  ],
  "ed:Frontiers in global women's health": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  65,
+  67,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  95,
+  97,
   33
  ],
  "ed:Stress biology": [
@@ -433,7 +433,7 @@
  ],
  "ed:Journal of medical Internet research": [
   3,
-  1
+  2
  ],
  "ed:Journal of multidisciplinary healthcare": [
   1,
@@ -509,7 +509,7 @@
  ],
  "ed:Frontiers in neurology": [
   0,
-  1
+  2
  ],
  "ed:Frontiers in cardiovascular medicine": [
   1,
@@ -520,16 +520,16 @@
   1
  ],
  "ed:Nutrients": [
-  0,
+  1,
   1
  ],
  "ed:Biology": [
   0,
-  1
+  3
  ],
  "ed:International journal of molecular sciences": [
   1,
-  4
+  5
  ],
  "ed:The Indian journal of medical research": [
   1,
@@ -1125,7 +1125,7 @@
  ],
  "ed:Plants (Basel, Switzerland)": [
   0,
-  1
+  3
  ],
  "ed:Current issues in molecular biology": [
   1,
@@ -1336,6 +1336,18 @@
   1
  ],
  "ed:University of Cape Town": [
+  0,
+  1
+ ],
+ "ed:JMIR mental health": [
+  0,
+  1
+ ],
+ "ed:Diagnostics (Basel, Switzerland)": [
+  0,
+  1
+ ],
+ "ed:Frontiers in cellular and infection microbiology": [
   0,
   1
  ]
