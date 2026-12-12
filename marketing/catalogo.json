@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11",
+ "generado": "2026-12-12",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,56 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-el-heroe-de-las-mil-caras-joseph-campbell",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-heroe-de-las-mil-caras-joseph-campbell/",
+   "titulo": "El héroe de las mil caras",
+   "autor": "Joseph Campbell",
+   "ganchos": [
+    "Libro recomendado: El héroe de las mil caras",
+    "El héroe de las mil caras, de Joseph Campbell",
+    "¿Qué leer este mes? El héroe de las mil caras"
+   ],
+   "texto": "Este libro es para quienes buscan comprender los patrones universales ocultos en los mitos y las historias universales.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-11"
+  },
+  {
+   "id": "lectura-futbol-dinamica-de-lo-impensado-dante-panzeri",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/futbol-dinamica-de-lo-impensado-dante-panzeri/",
+   "titulo": "Fútbol: Dinámica de lo impensado",
+   "autor": "Dante Panzeri",
+   "ganchos": [
+    "Libro recomendado: Fútbol: Dinámica de lo impensado",
+    "Fútbol: Dinámica de lo impensado, de Dante Panzeri",
+    "¿Qué leer este mes? Fútbol: Dinámica de lo impensado"
+   ],
+   "texto": "Este libro es para los amantes del fútbol que ven este deporte como una expresión libre y creativa más allá de la fría táctica.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-11"
+  },
+  {
    "id": "lectura-fuego-y-sangre-george-r-r-martin",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -38702,6 +38752,37 @@
    "alta": "2026-11-17"
   },
   {
+   "id": "frase-9da11f1d",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "citas",
+   "url": "https://aurzane.com/biblioteca/recientes/ia-variedades-de-la-experiencia-religiosa-vicente-gabancho/",
+   "titulo": "Lo que anhela es ser consolado en su misma impotencia, sentir que el espíritu del universo lo reconoce y lo asegura, todo decaído y fallido como está.",
+   "autor": "Vicente Gabancho, Juan Diego, Las variedades de la experiencia religiosa",
+   "libro": "Las variedades de la experiencia religiosa",
+   "ganchos": [
+    "Lo que anhela es ser consolado en su misma impotencia, sentir que el espíritu del universo lo reconoce y lo asegura, todo decaído y fallido como está.",
+    "Lo que anhela es ser consolado en su misma impotencia, sentir que el espíritu del universo lo reconoce y lo asegura, todo decaído y fallido como está.",
+    "Lo que anhela es ser consolado en su misma impotencia, sentir que el espíritu del universo lo reconoce y lo asegura, todo decaído y fallido como está."
+   ],
+   "texto": "Lo que anhela es ser consolado en su misma impotencia, sentir que el espíritu del universo lo reconoce y lo asegura, todo decaído y fallido como está.",
+   "hashtags": [
+    "FrasesDeLibros",
+    "Lectura",
+    "LibrosGratis",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "calm ocean waves",
+   "alta": "2026-12-12"
+  },
+  {
    "id": "frase-0eade6af",
    "tipo": "frase",
    "mundo": "aurzane",
@@ -56215,6 +56296,60 @@
    "emoji": "",
    "foto_q": "misty lake morning",
    "alta": "2026-12-11"
+  },
+  {
+   "id": "cur-c6c07f1a6c",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que oler rosas mientras duermes mejora tu memoria?",
+   "ganchos": [
+    "¿Sabías que oler rosas mientras duermes mejora tu memoria?",
+    "¿Sabías que oler rosas mientras duermes mejora tu memoria? 🧠",
+    "Un olor percibido durante el aprendizaje y repetido en el sueño profundo ayuda a consolida"
+   ],
+   "texto": "Un olor percibido durante el aprendizaje y repetido en el sueño profundo ayuda a consolidar lo estudiado. El cerebro reactiva recuerdos durante la fase de sueño lento. Al exponer a los participantes al mismo aroma de rosa mientras dormían, su retención mejoró significativamente al día siguiente.\n\nFuente: Rasch et al. (2007), Science",
+   "hashtags": [
+    "psicologia",
+    "sueño",
+    "memoria",
+    "neurociencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un olor percibido durante el aprendizaje y repetido en el sueño profundo ayuda a consolidar lo estudiado.",
+   "alta": "2026-12-12"
+  },
+  {
+   "id": "cur-cff35475cf",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13804597/",
+   "titulo": "¿La mente afecta a una operación de corazón?",
+   "ganchos": [
+    "¿La mente afecta a una operación de corazón?",
+    "¿La mente afecta a una operación de corazón? 🧠",
+    "Cuidar la psicología tras una cirugía cardíaca reduce la ansiedad y la depresión."
+   ],
+   "texto": "Cuidar la psicología tras una cirugía cardíaca reduce la ansiedad y la depresión. Una revisión científica reciente analizó ensayos clínicos en pacientes de bypass coronario. Los resultados muestran que las intervenciones psicosociales ayudan de forma notable a mejorar su bienestar emocional durante la recuperación.\n\nFuente: Healthcare, 2025",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "saludmental",
+    "divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Cuidar la psicología tras una cirugía cardíaca reduce la ansiedad y la depresión.",
+   "alta": "2026-12-12"
   },
   {
    "id": "cur-8fe746b8ca",
