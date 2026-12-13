@@ -86,6 +86,8 @@
     // El profesional predeterminado firma con su firma manuscrita en lugar de su nombre
     var conFirma = /S[aá]nchez Samaniego/i.test(String(profesional.nombre || ''));
     var aCargo = conFirma ? (firmaTitulo || 'Psicólogo clínico') : firmaNombre;
+    /* informe-firma-colegio */
+    var deColegio = !!(membrete && membrete.id && String(membrete.nombre_marca || '').trim() && !/^AURZANE$/i.test(String(membrete.nombre_marca).trim()));
     var incluidos = Array.isArray(incluidosParam) && incluidosParam.length ? incluidosParam : testsDelInforme(cliente);
     var tiene = function(k){ return incluidos.indexOf(k) !== -1; };
     var report = document.getElementById('reportContent');
@@ -203,7 +205,7 @@
         '<div class="a-item"><div class="a-lbl">Institución</div><div class="a-val">' + institucion + '</div></div>' +
         '<div class="a-item"><div class="a-lbl">Curso</div><div class="a-val">' + curso + '</div></div>' +
       '</div>' +
-      '<p class="section-note" style="margin-top:-24px;margin-bottom:32px;">Profesional a cargo: <b>' + ((membrete.firma_nombre) ? txt(membrete.firma_nombre) + (membrete.firma_cargo ? ', ' + txt(membrete.firma_cargo) : '') + '</b>' + (membrete.firma_registro ? ', ' + txt(membrete.firma_registro) : '') : aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : '')) + '.</p>' /* firma-colegio-cargo */;
+      '<p class="section-note" style="margin-top:-24px;margin-bottom:32px;">Profesional a cargo: <b>' + ((membrete.firma_nombre) ? txt(membrete.firma_nombre) + (membrete.firma_cargo ? ', ' + txt(membrete.firma_cargo) : '') + '</b>' + (membrete.firma_registro ? ', ' + txt(membrete.firma_registro) : '') : (deColegio ? 'Orientación (DECE) de ' + txt(membrete.nombre_marca) + '</b>' : aCargo + '</b>' + (firmaRegistro ? ', ' + firmaRegistro : ''))) + '.</p>' /* firma-colegio-cargo */;
 
     // ---------------- motivo / observación / metodología ----------------
     var html = head + applicant;
@@ -701,7 +703,7 @@
 
     html += '<div class="methodology"><b>Sobre este informe.</b> Este documento integra ' + (incluidos.length === 1 ? 'una fuente de información' : incluidos.length + ' fuentes de información independientes') +
       ' para ofrecer una lectura del perfil vocacional de ' + primerNombre + '. Su mayor valor se obtiene al leerlo con calma y conversarlo en familia o con un profesional de orientación, para que cada hallazgo se contextualice con la historia y las circunstancias de cada caso.</div>' +
-      ((membrete.firma_nombre || membrete.firma_url) ? '<div class="signature-block sig-colegio">' + (membrete.firma_url ? '<img class="sig-img" src="' + esc(membrete.firma_url) + '" alt="Firma de ' + txt(membrete.firma_nombre || marca) + '" crossorigin="anonymous" style="margin:0 auto 6px">' : '<div class="sig-line">' + txt(membrete.firma_nombre) + '</div>') + (membrete.firma_nombre ? '<div class="sig-name">' + txt(membrete.firma_nombre) + '</div>' : '') + '<div class="sig-title">' + (membrete.firma_cargo ? txt(membrete.firma_cargo) + ' · ' : '') + marca + '</div>' + (membrete.firma_registro ? '<div class="sig-reg">' + txt(membrete.firma_registro) + '</div>' : '') + '</div>' : (
+      ((membrete.firma_nombre || membrete.firma_url) ? '<div class="signature-block sig-colegio">' + (membrete.firma_url ? '<img class="sig-img" src="' + esc(membrete.firma_url) + '" alt="Firma de ' + txt(membrete.firma_nombre || marca) + '" crossorigin="anonymous" style="margin:0 auto 6px">' : '<div class="sig-line">' + txt(membrete.firma_nombre) + '</div>') + (membrete.firma_nombre ? '<div class="sig-name">' + txt(membrete.firma_nombre) + '</div>' : '') + '<div class="sig-title">' + (membrete.firma_cargo ? txt(membrete.firma_cargo) + ' · ' : '') + marca + '</div>' + (membrete.firma_registro ? '<div class="sig-reg">' + txt(membrete.firma_registro) + '</div>' : '') + '</div>' : deColegio ? ('<div class="signature-block sig-colegio"><div class="sig-espacio" aria-hidden="true"></div><div class="sig-name">Firma y sello</div><div class="sig-title">Orientación (DECE) · ' + txt(membrete.nombre_marca) + '</div></div>') : (
 '<div class="signature-block">' +
         (conFirma ? '<img class="sig-img" src="/img/firma.png" alt="Firma del psicólogo clínico" width="240" height="91">' : '<div class="sig-line">' + firmaLinea + '</div>' +
         '<div class="sig-name">' + firmaNombre + '</div>') +
