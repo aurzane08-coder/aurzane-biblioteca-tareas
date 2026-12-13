@@ -1,6 +1,14 @@
 [
  {
   "fecha": "2026-12-13",
+  "id": "cita-43ff7192bd",
+  "tipo": "cita",
+  "titulo": "La mente no es una facultad ni una masa; es un sistema de operaciones separables que cooperan, y conocerla es dibujar sus separaciones sin olvidar sus puentes.",
+  "url": "https://aurzane.com/biblioteca/recientes/ia-el-universo-interior-vicente-gabancho/",
+  "motivo": "Gemini le dio 6/10: no tiene fuerza suficiente para redes"
+ },
+ {
+  "fecha": "2026-12-13",
   "id": "ia-the-universe-within-vicente-gabancho",
   "tipo": "libro",
   "titulo": "The Universe Within",
@@ -3255,17 +3263,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "HTTP Error 403: Forbidden https://eprints.soton.ac.uk/id/eprint/516850/1/Digital_This_is_life_changing_stuff_an_impact_evaluation_of_Lif"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "oa-W7237368848",
-  "tipo": "libro",
-  "titulo": "La pasión del vacío: malestar y subjetividad en la civilización contemporánea",
-  "url": "https://hdl.handle.net/20.500.14468/34007",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 text/html; charset=u https://e-spacio.uned.es/bitstreams/85983a61-6b0c-40f6-aca8-3913da3cdd14/download"
   ]
  }
 ]
