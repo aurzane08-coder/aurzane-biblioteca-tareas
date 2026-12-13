@@ -1,0 +1,3503 @@
+{
+ "fecha": "2026-12-13 13:29 UTC",
+ "paginas": 181,
+ "resultados": [
+  {
+   "url": "https://aurzane.com",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ]
+   ]
+  },
+  {
+   "url": "https://aurzane.com/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ]
+   ]
+  },
+  {
+   "url": "https://aurzane.com/admin.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [
+    {
+     "el": "a#verInformeBtn",
+     "texto": "📄 Ver informe integrado",
+     "href": "#",
+     "y": 960
+    }
+   ],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "enlace o botón sin destino: {\"el\": \"a#verInformeBtn\", \"texto\": \"📄 Ver informe integrado\", \"href\": \"#\", \"y\": 960}"
+    ]
+   ]
+  },
+  {
+   "url": "https://aurzane.com/articulos/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/cuanto-realmente-rinde-invertir-en-infraestructura/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/cuanto-tiempo-toma-formar-un-habito/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/mensajes-de-texto-alimentacion-intuitiva/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/sistemas-tutores-inteligentes-metaanalisis/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/aviso-legal.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/libro/comunicacion-asistencial-medicos-ii-parte-comunicacion.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-estereotipos-genero-trabajo/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-manual-neurodivergencias-adaptaciones-razonables-guia-educac/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/libro/examen-de-ingenios.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-efectos-psicosociales-victimas-directas-terrorismo-estado/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/colegios/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/condiciones.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/contacto.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/cookies.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/research.html?q=mental+health",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/research.html?q=exercise",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/articles/cuanto-tiempo-toma-formar-un-habito/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/research.html?q=sleep",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/articles/teleterapia-vs-presencial/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/frases/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a.fr-img",
+     "y": 1225
+    },
+    {
+     "el": "a.fr-img",
+     "y": 1473
+    },
+    {
+     "el": "a.fr-img",
+     "y": 1757
+    },
+    {
+     "el": "a.fr-img",
+     "y": 2006
+    },
+    {
+     "el": "a.fr-img",
+     "y": 2290
+    },
+    {
+     "el": "a.fr-img",
+     "y": 2574
+    },
+    {
+     "el": "a.fr-img",
+     "y": 2823
+    },
+    {
+     "el": "a.fr-img",
+     "y": 3107
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 1225}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 1473}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 1757}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 2006}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 2290}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 2574}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 2823}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a.fr-img\", \"y\": 3107}"
+    ]
+   ]
+  },
+  {
+   "url": "https://aurzane.com/index.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    },
+    {
+     "el": "a",
+     "y": 7223
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7223}"
+    ]
+   ]
+  },
+  {
+   "url": "https://aurzane.com/insertar/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/el-fin-del-trabajo-jeremy-rifkin/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/orgullo-y-prejuicio-jane-austen/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/crear-o-morir-andres-oppenheimer/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/sobre-el-duelo-y-el-dolor-elisabeth-kubler-ross/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/libros/el-universo-en-tu-mano-christophe-galfard/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/mapa/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/mi-aurzane.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/novedades/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/politica-editorial.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/privacidad.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?q=nutrition",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?q=climate+change",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?mundo=nexus",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?q=sleep",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?q=adolescents",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/sobre-aurzane.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/temas/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/temas/aprendizaje/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/temas/dominio-experticia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://build.aurzane.com",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 6174
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 6174}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 6174
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 6174}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/alquiler-por-municipio/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-ahorro/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3201
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 6,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 6 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3201}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-finiquito/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3221
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 3,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 3 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3221}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-gastos-compra-vivienda/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 4202
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 3,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 3 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 4202}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-hipoteca/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 4770
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 5,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 5 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 4770}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-hipoteca/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 5,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 5 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-interes-compuesto/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 6,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 6 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-interes-compuesto/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 6,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 6 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-jubilacion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3067
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 8,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 8 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3067}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-reforma/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 4600
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 4,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 4 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 4600}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-reforma/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 4,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 4 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-rentabilidad-alquiler/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3354
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 9,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 9 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3354}"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-sueldo-neto/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 1 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/calculadora-sueldo-neto/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 1 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://build.aurzane.com/index.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5990
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5990}"
+    ]
+   ]
+  },
+  {
+   "url": "https://learn.aurzane.com",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/aula/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 670
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 670}"
+    ]
+   ]
+  },
+  {
+   "url": "https://learn.aurzane.com/aula/?docente=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 670
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 670}"
+    ]
+   ]
+  },
+  {
+   "url": "https://learn.aurzane.com/certificado/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 717
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 717}"
+    ]
+   ]
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/ansiedad-dia-a-dia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/introduccion-psicologia/?c=introduccion-psicologia",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/ansiedad-dia-a-dia/?c=ansiedad-dia-a-dia",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/dormir-mejor/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/?c=autoestima-dia-a-dia",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/curso/tecnicas-neurociencias/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html?c=dormir-mejor",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html?c=neuroanatomia-funcional",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html?c=tecnicas-neurociencias",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html?c=autoestima-dia-a-dia",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos.html?c=ansiedad-dia-a-dia",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://learn.aurzane.com/cursos/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1551
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1551}"
+    ]
+   ]
+  },
+  {
+   "url": "https://learn.aurzane.com/index.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 6850
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 6850}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-agua/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2792
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2792}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-agua/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-calorias/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3377
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 3,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3377}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-calorias/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 3,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-dias-entre-fechas/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": null,
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-dias-entre-fechas/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": null,
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-edad/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": null,
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-edad/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": null,
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-embarazo/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3872
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3872}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-embarazo/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-imc/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2953
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2953}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-imc/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-ovulacion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3691
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 2 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3691}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-peso-ideal/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3776
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 2 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3776}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-porcentajes/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-porcentajes/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Compartir la calculadora",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/calculadora-sueno/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3335
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 1 campos no aparece ningún resultado"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3335}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/index.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/test-de-bienestar/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5289
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5289}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/test-de-habitos/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 4518
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 4518}"
+    ]
+   ]
+  },
+  {
+   "url": "https://live.aurzane.com/test-de-sueno/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5617
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5617}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2881
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2881}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/pausa-de-autocompasion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3376
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3376}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3237
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3237}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3573
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3573}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/respiracion-diafragmatica/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3550
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3550}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3147
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3147}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/en/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/en/resilience-test-brs/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/en/exercises/diaphragmatic-breathing/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/en/self-compassion-test-scs-sf/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/en/exercises/stop-technique/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/en/loneliness-test-ucla-3/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/bienestar-adecuado/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/resiliencia-baja/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/soledad-moderada/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/autocompasion-alta/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/personalidad-apertura/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/pt/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/pt/teste-de-ansiedade-gad-7/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/pt/teste-de-bem-estar-who-5/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/pt/teste-de-depressao-phq-9/",
+   "estado": 202,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [
+    "falló script: https://aurzane.com/aurzane-indice.js?d=2026-12-13 (net::ERR_BLOCKED_BY_ORB)"
+   ],
+   "avisos": [
+    [
+     "bloqueante",
+     "falló script: https://aurzane.com/aurzane-indice.js?d=2026-12-13 (net::ERR_BLOCKED_BY_ORB)"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-ansiedad/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5173
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [
+    "falló script: https://aurzane.com/aurzane-indice.js?d=2026-12-13 (net::ERR_BLOCKED_BY_ORB)"
+   ],
+   "avisos": [
+    [
+     "bloqueante",
+     "falló script: https://aurzane.com/aurzane-indice.js?d=2026-12-13 (net::ERR_BLOCKED_BY_ORB)"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5173}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-autocompasion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 7513
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 7513}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-autoeficacia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5188
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5188}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-autoestima/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5514
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5514}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-burnout/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5421
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5421}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-depresion/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5387
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5387}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-estres/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 4824
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 4824}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-personalidad/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-resiliencia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5132
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5132}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5611
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5611}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-soledad/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3597
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3597}"
+    ]
+   ]
+  },
+  {
+   "url": "https://mind.aurzane.com/test-de-tdah/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 5399
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 5399}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com",
+   "estado": 202,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/",
+   "estado": 202,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/calculadora-nota-pau/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3900
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 16,
+    "boton": null,
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3900}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/calculadora-nota-pau/?embed=1",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 16,
+    "boton": null,
+    "cambia": false,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "calculadora: rellenando 16 campos no aparece ningún resultado"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/universities/universidad-de-cordoba/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/universities/universidad-internacional-de-la-empresa/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/universities/universidad-miguel-hernandez-de-elche/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/universities/universidad-internacional-de-andalucia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/en/universities/universidad-de-la-rioja/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/index.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/nexus.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 6791
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 6791}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/acerca/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 10654
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 10654}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/anunciate/?u=jamaica/university-of-the-west-indies-system",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2179
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2179}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/comparar/?u=tailandia/irl-healthdeep",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1342
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [
+    "consola: Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "fallos": [
+    "404 fetch: https://nexus.aurzane.com/universidades/datos/tailandia-carreras.json?v=84c1e263ed"
+   ],
+   "avisos": [
+    [
+     "bloqueante",
+     "consola: Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    [
+     "bloqueante",
+     "404 fetch: https://nexus.aurzane.com/universidades/datos/tailandia-carreras.json?v=84c1e263ed"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1342}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/anunciate/?u=tailandia/thailand-national-sports-university",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2179
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2179}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/comparar/?u=corea-del-sur/seoul-graduate-school-of-counseling-psychology",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1342
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [
+    "consola: Failed to load resource: the server responded with a status of 404 ()"
+   ],
+   "fallos": [
+    "404 fetch: https://nexus.aurzane.com/universidades/datos/corea-del-sur-carreras.json?v=84c1e263ed"
+   ],
+   "avisos": [
+    [
+     "bloqueante",
+     "consola: Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    [
+     "bloqueante",
+     "404 fetch: https://nexus.aurzane.com/universidades/datos/corea-del-sur-carreras.json?v=84c1e263ed"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1342}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/bielorrusia/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 6698
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 6698}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/afganistan/ciudad/ghazni/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1534
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1534}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/luxemburgo/ciudad/luxembourg/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1678
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1678}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/india/ciudad/mumbai/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 3246
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [
+    "consola: Access to font at 'https://aurzane.com/fuentes/manrope-latin-ext-wght-normal.woff2' from origin 'https://nexus.aurzane.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reque"
+   ],
+   "fallos": [
+    "falló font: https://aurzane.com/fuentes/manrope-latin-ext-wght-normal.woff2 (net::ERR_FAILED)"
+   ],
+   "avisos": [
+    [
+     "bloqueante",
+     "consola: Access to font at 'https://aurzane.com/fuentes/manrope-latin-ext-wght-normal.woff2' from origin 'https://nexus.aurzane.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the reque"
+    ],
+    [
+     "bloqueante",
+     "falló font: https://aurzane.com/fuentes/manrope-latin-ext-wght-normal.woff2 (net::ERR_FAILED)"
+    ],
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 3246}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/uzbekistan/ciudad/nukus/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2069
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2069}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/marruecos/ciudad/sale/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1700
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1700}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/irlanda/ciudad/maynooth/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1356
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1356}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/alemania/apollon-university-of-health-management/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1763
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1763}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/puerto-rico/polytechnic-university-of-puerto-rico/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1763
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1763}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/mexico/instituto-hispano-jaime-sabines/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 2160
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 2160}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/indonesia/universitas-adiwangsa-jambi/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1561
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1561}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/sudafrica/university-of-fort-hare/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1563
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1563}"
+    ]
+   ]
+  },
+  {
+   "url": "https://nexus.aurzane.com/universidades/argelia/tissemsilt-university/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [
+    {
+     "el": "a",
+     "y": 1289
+    }
+   ],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "importante",
+     "botón vacío: {\"el\": \"a\", \"y\": 1289}"
+    ]
+   ]
+  },
+  {
+   "url": "https://ovp.aurzane.com",
+   "estado": 202,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://ovp.aurzane.com/",
+   "estado": 202,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://ovp.aurzane.com/colegio.html",
+   "estado": 202,
+   "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation",
+   "errores": [],
+   "fallos": [],
+   "avisos": [
+    [
+     "bloqueante",
+     "no carga: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    ]
+   ]
+  },
+  {
+   "url": "https://ovp.aurzane.com/informe-ejemplo.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://ovp.aurzane.com/informe-ejemplo.html?tipo=militar",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://ovp.aurzane.com/portal.html",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  }
+ ]
+}
