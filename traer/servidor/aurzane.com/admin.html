@@ -89,6 +89,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -2169,9 +2170,9 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
     const cuerpo = document.getElementById('aiBorrBody'); if(!cuerpo) return 0;
     const { data, error } = await sb.from('app_solicitudes_borrado').select('id,correo,app,creado').is('atendido', null).order('creado');
     if(error){ cuerpo.innerHTML = `<tr><td colspan="5">No se pudieron leer: ${escapeHtml(error.message)}</td></tr>`; return 0; }
-    cuerpo.innerHTML = (data||[]).map(x => { const q = 30 - Math.floor((Date.now() - new Date(x.creado).getTime()) / 864e5); return `<tr><td>${escapeHtml(x.correo||'')}</td><td>${escapeHtml(x.app||'')}</td><td class="mono" style="font-size:.74rem">${escapeHtml(String(x.creado).slice(0,10))}</td><td class="mono" style="color:${q <= 7 ? 'var(--danger,#e06666)' : 'inherit'}">${q} días</td><td><button class="ai-btn" data-borr="${x.id}">Hecho</button></td></tr>`; }).join('');
+    cuerpo.innerHTML = (data||[]).map(x => { const q = 30 - Math.floor((Date.now() - new Date(x.creado).getTime()) / 864e5); return `<tr><td>${escapeHtml(x.correo||'')}</td><td>${escapeHtml(x.app||'')}</td><td class="mono" style="font-size:.74rem">${escapeHtml(String(x.creado).slice(0,10))}</td><td class="mono" style="color:${q <= 7 ? 'var(--danger,#e06666)' : 'inherit'}">${q} días</td><td><button class="ai-btn" data-borr="${x.id}">Borrar cuenta</button></td></tr>`; }).join('');
     document.getElementById('aiBorrVacio').hidden = (data||[]).length > 0;
-    cuerpo.querySelectorAll('[data-borr]').forEach(b => b.onclick = async () => { b.disabled = true; const r = await sb.from('app_solicitudes_borrado').update({ atendido: new Date().toISOString() }).eq('id', +b.dataset.borr); if(r.error){ b.disabled = false; alert(r.error.message); } else renderBorrados(); });
+    cuerpo.querySelectorAll('[data-borr]').forEach(b => b.onclick = async () => { if(!b.dataset.ok){ b.dataset.ok = '1'; b.textContent = 'Confirmar: se borra para siempre'; b.style.background = 'var(--danger,#B3261E)'; b.style.color = '#fff'; setTimeout(() => { if(b.isConnected && !b.disabled){ delete b.dataset.ok; b.textContent = 'Borrar cuenta'; b.style.background = ''; b.style.color = ''; } }, 6000); return; } b.disabled = true; b.textContent = 'Borrando…'; const r = await sb.rpc('admin_borrar_cuenta', { p_id: +b.dataset.borr }); if(r.error){ b.disabled = false; delete b.dataset.ok; b.textContent = 'Borrar cuenta'; b.style.background = ''; b.style.color = ''; const td = b.closest('td'); let m = td.querySelector('.borr-msg'); if(!m){ m = document.createElement('div'); m.className = 'borr-msg'; m.style.cssText = 'color:var(--danger,#B3261E);font-size:.8rem;margin-top:4px'; td.appendChild(m); } m.textContent = r.error.message; } else renderBorrados(); });
     return (data||[]).length;
   }
   window.__aurzaneBorrados = renderBorrados;
@@ -3384,6 +3385,7 @@ body .nav-item.active{box-shadow:inset 3px 0 0 var(--gold)}
   if(location.hash === '#colegios'){ var n = 0, iv = setInterval(function(){ var el = document.querySelector('.nav-item[data-page="colegios"]'); if((el && el.offsetParent && window.__aurzaneSb) || ++n > 60){ clearInterval(iv); if(el) el.click(); } }, 250); }
 })();
 </script>
+
 
 
 
