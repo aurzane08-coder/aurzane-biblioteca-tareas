@@ -1,5 +1,60 @@
 [
  {
+  "fecha": "2026-12-13",
+  "id": "ia-btt-2026-2027-cbt-clinical-techniques-and-treatment-plan-reference",
+  "tipo": "libro",
+  "titulo": "Cognitive Behavioral Therapy (CBT) Clinical Techniques & Treatment-Plan Reference (2026-2027)",
+  "url": "https://archive.org/details/btt-2026-2027-cbt-clinical-techniques-and-treatment-plan-reference",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2026-2027-cbt-clinical-techniques-and-treatment-plan-reference/2026-2027-cbt-"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "ia-btt-2026-2027-dbt-skills-distress-tolerance-and-treatment-plan-reference",
+  "tipo": "libro",
+  "titulo": "Dialectical Behavior Therapy (DBT) Skills, Distress Tolerance & Treatment-Plan Reference (2026-2027)",
+  "url": "https://archive.org/details/btt-2026-2027-dbt-skills-distress-tolerance-and-treatment-plan-reference",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2026-2027-dbt-skills-distress-tolerance-and-treatment-plan-reference/2026-202"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "ia-btt-2026-2027-act-hexaflex-values-and-defusion-clinical-reference",
+  "tipo": "libro",
+  "titulo": "Acceptance & Commitment Therapy (ACT) Hexaflex, Values & Defusion Clinical Reference (2026-2027)",
+  "url": "https://archive.org/details/btt-2026-2027-act-hexaflex-values-and-defusion-clinical-reference",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2026-2027-act-hexaflex-values-and-defusion-clinical-reference/2026-2027-act-h"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "ia-btt-2026-2027-exposure-therapy-anxiety-ocd-and-fear-hierarchy-reference",
+  "tipo": "libro",
+  "titulo": "Exposure Therapy, ERP for OCD, Panic & Fear Hierarchy Clinical Reference (2026-2027)",
+  "url": "https://archive.org/details/btt-2026-2027-exposure-therapy-anxiety-ocd-and-fear-hierarchy-reference",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2026-2027-exposure-therapy-anxiety-ocd-and-fear-hierarchy-reference/2026-2027"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "ia-btt-2026-2027-behavioral-activation-depression-and-mood-tracking-reference",
+  "tipo": "libro",
+  "titulo": "Behavioral Activation, Depression & Mood Tracking Clinical Reference (2026-2027)",
+  "url": "https://archive.org/details/btt-2026-2027-behavioral-activation-depression-and-mood-tracking-reference",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2026-2027-behavioral-activation-depression-and-mood-tracking-reference/2026-2"
+  ]
+ },
+ {
   "fecha": "2026-12-12",
   "id": "pmc-PMC13859789",
   "tipo": "estudio",
@@ -3214,61 +3269,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-deontologia-etica-legislacion-profesional-psicologia/deontologia-etic"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-tiempos-petroleo-salud-psicosocial-ninos-ninas",
-  "tipo": "libro",
-  "titulo": "En tiempos de petróleo: salud psicosocial en niños, niñas y adolescentes de las comunidades en las que operó Texaco",
-  "url": "https://archive.org/details/aurzane-bib-tiempos-petroleo-salud-psicosocial-ninos-ninas",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-normas-mundiales-mejorar-calidad-servicios-salud/normas-mundiales-mej"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-atencion-precoz-crianza-trabajo-familias-febrero",
-  "tipo": "libro",
-  "titulo": "Atención precoz, crianza y trabajo con familias, febrero 2020",
-  "url": "https://archive.org/details/aurzane-bib-atencion-precoz-crianza-trabajo-familias-febrero",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-normas-mundiales-mejorar-calidad-servicios-salud/normas-mundiales-mej"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-terapias-cine-50-peliculas-basicas-torno",
-  "tipo": "libro",
-  "titulo": "Terapias de cine. 50 películas básicas en torno a la medicina",
-  "url": "https://archive.org/details/aurzane-bib-terapias-cine-50-peliculas-basicas-torno",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-dificultades-lenguaje-trastornos-desarrollo-vol-iii/dificultades-leng"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-economia-mercados-conducta",
-  "tipo": "libro",
-  "titulo": "Economía, mercados y conducta",
-  "url": "https://archive.org/details/aurzane-bib-economia-mercados-conducta",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicometria-esp/psicometria-esp.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-ciberacoso-comportamiento-suicida-poblacion-adolescente-revi",
-  "tipo": "libro",
-  "titulo": "Ciberacoso y comportamiento suicida en la población adolescente: una revisión bibliográfica",
-  "url": "https://archive.org/details/aurzane-bib-ciberacoso-comportamiento-suicida-poblacion-adolescente-revi",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-ciberacoso-comportamiento-suicida-poblacion-adolescente-revi/ciberaco"
   ]
  }
 ]
