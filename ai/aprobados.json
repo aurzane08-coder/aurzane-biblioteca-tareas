@@ -1,5 +1,28 @@
 [
  {
+  "id": "ia-psicologia-y-vida-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "Psicología y vida",
+  "autores": "Vicente Gabancho, Juan Diego",
+  "anio": 2026,
+  "editorial": "Internet Archive",
+  "url": "https://archive.org/details/psicologia-y-vida-vicente-gabancho",
+  "ia": "psicologia-y-vida-vicente-gabancho",
+  "pdf": "",
+  "lic": "cc-by",
+  "idioma": "es",
+  "tema": "archive:psicologia",
+  "resumen": "Este libro recorre la psicología en un solo argumento: cada afirmación sobre la mente debe declarar su mecanismo —qué entra, qué proceso interviene, qué sale— y la evidencia que podría refutarlo. Empieza por el método, la evidencia y la replicación, porque ningún hallazgo vale más que el diseño que lo produjo; sigue con el cerebro, el cuerpo y la neuroimagen, la restricción biológica que ordena sin retratar el pensamiento en colores; y llega a la percepción y la conciencia, donde percibir es inferir y estar consciente no es un interruptor. Cruza al aprendizaje y la memoria, refuerzo que hoy administra la notificación y recuerdo que se reconstruye cada vez que se cuenta; a la cognición y la inteligencia, heurísticas que ahorran tiempo y puntuaciones que no son la persona; al desarrollo y la motivación, cambiar con restricción y repartir recompensas en vez de arengar; y a la emoción, el es",
+  "motivo": "Libro de psicología con licencia CC-BY conservado en Internet Archive.",
+  "pdf_origen": "https://archive.org/download/psicologia-y-vida-vicente-gabancho/psicologia_y_vida_es_libro.pdf",
+  "paginas": 117,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/ia-psicologia-y-vida-vicente-gabancho.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/ia-psicologia-y-vida-vicente-gabancho.pdf",
+  "publicado": "2026-12-13",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13854598",
   "tipo": "estudio",
   "titulo": "Complex post-traumatic stress disorder symptoms and quality of life after intimate partner violence",

@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-13",
+  "id": "ia-psychology-and-life-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "Psychology and Life",
+  "url": "https://archive.org/details/psychology-and-life-vicente-gabancho",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/psicologia-y-vida-vicente-gabancho/psicologia_y_vida_es_libro.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "oa-W7250331340",
+  "tipo": "libro",
+  "titulo": "Neurodesarrollo del lenguaje y la comunicación Perspectivas cognitivas, socioemocionales y didácticas para el aprendizaje temprano",
+  "url": "https://doi.org/10.67166/rkskw528",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 1 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://editorialpaginasdeororisosd.com/dala/catalog/download/2/5/12"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
   "id": "ia-btt-2026-2027-cbt-clinical-techniques-and-treatment-plan-reference",
   "tipo": "libro",
   "titulo": "Cognitive Behavioral Therapy (CBT) Clinical Techniques & Treatment-Plan Reference (2026-2027)",
@@ -3247,28 +3269,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-autismo-ecuador-mirada-desde-neurodiversidad/autismo-ecuador-mirada-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-representacion-lo-diferente-autismo-narativa-mediatica",
-  "tipo": "libro",
-  "titulo": "La representación de lo diferente: el autismo en la narativa mediática",
-  "url": "https://archive.org/details/aurzane-bib-representacion-lo-diferente-autismo-narativa-mediatica",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-autismo-ecuador-mirada-desde-neurodiversidad/autismo-ecuador-mirada-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-como-eliges-tu-profesion-motivaciones-factores",
-  "tipo": "libro",
-  "titulo": "¿ ... y como eliges tu profesión? : motivaciones y factores que influyen en la elección de una carrera profesional en estudiantes de Estudios Generales Letras y",
-  "url": "https://archive.org/details/aurzane-bib-como-eliges-tu-profesion-motivaciones-factores",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-deontologia-etica-legislacion-profesional-psicologia/deontologia-etic"
   ]
  }
 ]
