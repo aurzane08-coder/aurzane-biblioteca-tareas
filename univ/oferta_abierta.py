@@ -96,13 +96,15 @@ def guardar(iso, pais, fuente, url, nota, inst):
 
 # ---------------------------------------------------------------- Reino Unido
 def reino_unido():
-    pag = bajar('https://www.hesa.ac.uk/kisdata').decode('utf-8', 'replace')
-    zips = re.findall(r'href="([^"]+\.zip[^"]*)"', pag, re.I)
-    if not zips:
-        print('Sin enlace .zip en la página de HESA. Enlaces de descarga vistos:', re.findall(r'href="([^"]*download[^"]*)"', pag, re.I)[:20]); return
-    url = urllib.parse.urljoin('https://www.hesa.ac.uk/kisdata', zips[0].replace('&amp;', '&'))
-    print('Discover Uni:', url, flush=True)
-    z = zipfile.ZipFile(io.BytesIO(bajar(url)))
+    # 13/12/2026: la página antigua (hesa.ac.uk/kisdata) ya no existe. El botón «Download the Discover Uni dataset» de
+    # hesa.ac.uk/data-and-analysis/discover-uni-dataset baja el conjunto de la semana desde esta función de Azure (CC BY 4.0).
+    datos = None
+    for url in ('https://unistatsdatasetdownloadfunction.azurewebsites.net/api/UnistatsDatasetDownload',
+                'https://www.hesa.ac.uk/files/C25061_unistats_latest.zip'):
+        try: datos = bajar(url); print('Discover Uni:', url, len(datos), 'bytes', flush=True); break
+        except Exception as e: print('  no se pudo', url, e, flush=True)
+    if not datos: raise RuntimeError('Discover Uni no disponible')
+    z = zipfile.ZipFile(io.BytesIO(datos))
     nombres = {os.path.basename(n).upper(): n for n in z.namelist()}
     print('Ficheros:', sorted(nombres)[:40])
     leer = lambda n: filas(z.read(nombres[n]), ',') if n in nombres else []
@@ -144,7 +146,7 @@ def reino_unido():
         if dom.get(u): x['web'] = 'https://' + max(dom[u].items(), key=lambda kv: kv[1])[0]
         if not x['nombre']:
             x['nombre'] = x['web'].split('//')[-1] or u
-    guardar('gb', 'Reino Unido', 'Discover Uni dataset (HESA y Office for Students, Open Government Licence)', 'https://www.hesa.ac.uk/kisdata',
+    guardar('gb', 'Reino Unido', 'Discover Uni dataset (HESA y Office for Students, CC BY 4.0)', 'https://www.hesa.ac.uk/data-and-analysis/discover-uni-dataset',
             'Grados que se ofrecen el próximo curso según el registro oficial del Reino Unido. Másteres y doctorados: web de cada universidad.', list(por.values()))
 
 
