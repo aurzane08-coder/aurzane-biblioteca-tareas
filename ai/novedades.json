@@ -1,8 +1,16 @@
 [
  {
   "fecha": "2026-12-13",
+  "url": "https://aurzane.com/biblioteca/recientes/ia-el-universo-interior-vicente-gabancho/",
+  "titulo": "Libro abierto: El universo interior"
+ },
+ {
+  "fecha": "2026-12-13",
   "url": "https://aurzane.com/biblioteca/recientes/ia-psicologia-y-vida-vicente-gabancho/",
-  "titulo": "Libro abierto: Psicología y vida"
+  "titulo": "Libro abierto: Psicología y vida",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-psicologia-y-vida-vicente-gabancho.jpg",
+  "desc": "Este libro recorre la psicología en un solo argumento: cada afirmación sobre la mente debe declarar su mecanismo —qué entra, qué proceso interviene, qué sale— y la evidencia que podría refutarlo. Empi",
+  "titulo_completo": "Psicología y vida"
  },
  {
   "fecha": "2026-12-12",
@@ -947,13 +955,5 @@
   "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-psicometria.jpg",
   "desc": "Cómo se construye y se valida un test psicológico: teoría clásica de los tests, fiabilidad, validez y baremos. Copia de la Biblioteca AURZANE (aurzane.com/biblioteca).",
   "titulo_completo": "Psicometría"
- },
- {
-  "fecha": "2026-11-24",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-etica-practica-psicologica-dilemas-retos/",
-  "titulo": "Libro abierto: La ética en la práctica psicológica. Dilemas y retos",
-  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-etica-practica-psicologica-dilemas-retos.jpg",
-  "desc": "Este libro explora la ética en la práctica de la psicología, abordando dilemas comunes y complejos a los que nos enfrentamos como profesionales de las distintas ramas de esta disciplina. A través de c",
-  "titulo_completo": "La ética en la práctica psicológica. Dilemas y retos"
  }
 ]

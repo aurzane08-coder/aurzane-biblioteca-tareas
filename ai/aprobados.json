@@ -1,5 +1,28 @@
 [
  {
+  "id": "ia-el-universo-interior-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "El universo interior",
+  "autores": "Vicente Gabancho, Juan Diego",
+  "anio": 2026,
+  "editorial": "Internet Archive",
+  "url": "https://archive.org/details/el-universo-interior-vicente-gabancho",
+  "ia": "el-universo-interior-vicente-gabancho",
+  "pdf": "",
+  "lic": "cc-by",
+  "idioma": "es",
+  "tema": "archive:psicologia",
+  "resumen": "Este libro recorre la mente en un solo argumento: lo interior tiene estructura, esa estructura deja huella en lo que la persona hace, tarda, confunde y recuerda, y cada afirmación sobre un proceso debe pagar su existencia con una diferencia observable. Empieza por explorar el universo interior, porque tratar la mente como territorio medible convierte la anécdota en pregunta, aunque el relato que la persona hace de sí misma sea un dato entre otros y no una ventana transparente; sigue con la caja negra y el procesamiento, las etapas entre entrada y salida que seleccionan, codifican, guardan y deciden, siempre que la etapa nombrada se mida y no se limite a rotular el diagrama; y llega al cerebro dividido y la especialización, el reparto del trabajo que la lesión revela y que ninguna mancha de colores, por sí sola, convierte en retrato de la mente. Cruza al cogitador práctico, decidir con re",
+  "motivo": "Libro de psicología con licencia CC-BY conservado en Internet Archive.",
+  "pdf_origen": "https://archive.org/download/el-universo-interior-vicente-gabancho/el_universo_interior_es_libro.pdf",
+  "paginas": 116,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/ia-el-universo-interior-vicente-gabancho.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/ia-el-universo-interior-vicente-gabancho.pdf",
+  "publicado": "2026-12-13",
+  "nota": 9,
+  "auto": true
+ },
+ {
   "id": "ia-psicologia-y-vida-vicente-gabancho",
   "tipo": "libro",
   "titulo": "Psicología y vida",

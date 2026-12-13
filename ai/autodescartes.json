@@ -1,6 +1,25 @@
 [
  {
   "fecha": "2026-12-13",
+  "id": "ia-the-universe-within-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "The Universe Within",
+  "url": "https://archive.org/details/the-universe-within-vicente-gabancho",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/el-universo-interior-vicente-gabancho/el_universo_interior_es_libro.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "cita-e735360150",
+  "tipo": "cita",
+  "titulo": "Corazón y ánimo no son dos territorios con una frontera; son dos lecturas de un mismo sistema regulado por evaluación, hormonas, inflamación, sueño y conducta.",
+  "url": "https://aurzane.com/biblioteca/recientes/ia-psicologia-y-vida-vicente-gabancho/",
+  "motivo": "Gemini le dio 5/10: no tiene fuerza suficiente para redes"
+ },
+ {
+  "fecha": "2026-12-13",
   "id": "ia-psychology-and-life-vicente-gabancho",
   "tipo": "libro",
   "titulo": "Psychology and Life",
@@ -3247,28 +3266,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 text/html; charset=u https://e-spacio.uned.es/bitstreams/85983a61-6b0c-40f6-aca8-3913da3cdd14/download"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-aprendizaje-invisible-hacia-nueva-ecologia-educacion",
-  "tipo": "libro",
-  "titulo": "Aprendizaje invisible: hacia una nueva ecología de la educación",
-  "url": "https://archive.org/details/aurzane-bib-aprendizaje-invisible-hacia-nueva-ecologia-educacion",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-autismo-ecuador-mirada-desde-neurodiversidad/autismo-ecuador-mirada-d"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-engagement-laboral-docente-su-incidencia-estudiante",
-  "tipo": "libro",
-  "titulo": "El engagement laboral del docente y su incidencia en el estudiante: un estudio de caso",
-  "url": "https://archive.org/details/aurzane-bib-engagement-laboral-docente-su-incidencia-estudiante",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-autismo-ecuador-mirada-desde-neurodiversidad/autismo-ecuador-mirada-d"
   ]
  }
 ]
