@@ -13,7 +13,9 @@ CSS = ("main li>a:not([class]),main :is(nav,td,dd,dt,[class*=card],[class*=tarje
        "main li>a:not([class]):is(:hover,:focus-visible),main :is(nav,td,dd,dt,[class*=card],[class*=tarjeta],[class*=lista],[class*=grid],[class*=caja],[class*=panel],[class*=kpi]) a:not([class]):is(:hover,:focus-visible)"
        "{text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}"
        "button.az-fallo{text-decoration:none!important}button.az-fallo:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px}"
-       "main p>a:not([class]){text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}")
+       "main p>a:not([class]){text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}"
+       # El botón flotante «⋯» (abajo a la izquierda) no tapa la última línea del pie: hueco al final (13/12/2026)
+       ".az-pie{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important}")
 INI, FIN = '/*subrayados:inicio*/', '/*subrayados:fin*/'
 
 
