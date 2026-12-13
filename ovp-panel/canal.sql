@@ -177,7 +177,7 @@ begin
                    where r.publicacion_id = p.id and r.tipo = 'hecho' and c.membrete_id = p_membrete and c.eliminado_at is null),
         'destinatarios', case when p.tipo = 'tarea' then (select count(*) from clientes c where c.membrete_id = p_membrete and c.eliminado_at is null
                            and public.canal_para_curso(p.curso, c.curso)) end,
-        'hicieron', case when p.tipo = 'tarea' then (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso, 'cuando', r.creado) order by r.creado), '[]'::jsonb)
+        'hicieron', case when p.tipo = 'tarea' then (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso, 'cuando', r.creado, 'cliente', c.id) order by r.creado), '[]'::jsonb)
                       from canal_reacciones r join clientes c on c.id = r.cliente_id
                      where r.publicacion_id = p.id and r.tipo = 'hecho' and c.membrete_id = p_membrete and c.eliminado_at is null) end,
         'faltan', case when p.tipo = 'tarea' then (select coalesce(jsonb_agg(jsonb_build_object('nombre', c.nombre, 'curso', c.curso) order by c.nombre), '[]'::jsonb)
