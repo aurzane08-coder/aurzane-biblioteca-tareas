@@ -152,9 +152,27 @@ NATURALEZA = ['calm nature', 'ocean waves', 'forest light', 'sunrise sky', 'clou
               'starry night', 'autumn leaves', 'snow falling', 'rain window', 'candle light']
 
 
+AMBIENTES_FRASE = NATURALEZA + ['city lights night', 'person walking nature', 'reading book', 'coffee morning', 'library', 'writing notebook']
+
+
+def ambiente(p):
+    """Ambiente del fondo (13/12/2026: Adrian veía «siempre el mismo vídeo de fondo»). Los productos tienen el suyo;
+    las frases y curiosidades rotan: nunca repiten ninguno de los 10 últimos ambientes (marketing/ambientes_usados.json)."""
+    if VQ.get(p['id']): return VQ[p['id']]
+    if p['tipo'] not in ('frase', 'curiosidad'): return 'calm nature'
+    usados = mk.leer('ambientes_usados.json', [])
+    h = int(hashlib.md5((p['id'] + datetime.date.today().isoformat()).encode()).hexdigest(), 16)
+    orden = AMBIENTES_FRASE[h % len(AMBIENTES_FRASE):] + AMBIENTES_FRASE[:h % len(AMBIENTES_FRASE)]
+    libres = [a for a in orden if a not in usados[-10:]]
+    q = (libres or sorted(orden, key=lambda a: usados[::-1].index(a) if a in usados else 99, reverse=True))[0]
+    mk.guardar('ambientes_usados.json', (usados + [q])[-30:])
+    return q
+
+
 def fondo(p):
+    q = ambiente(p)
     if os.environ.get('PIXABAY_KEY') and int(hashlib.md5((p['id'] + 'px').encode()).hexdigest(), 16) % 2 == 0:
-        q0 = VQ.get(p['id']) or (NATURALEZA[int(hashlib.md5(p['id'].encode()).hexdigest(), 16) % len(NATURALEZA)] if p['tipo'] in ('frase', 'curiosidad') else 'calm nature')
+        q0 = q
         u = pixabay(q0, p['id'])
         usados = mk.leer('fondos_usados.json', [])
         if u and u not in usados:
@@ -164,7 +182,6 @@ def fondo(p):
     lib = mk.leer('biblioteca_videos.json', {})
     usados = mk.leer('fondos_usados.json', [])
     h = int(hashlib.md5((p['id'] + 'v' + datetime.date.today().isoformat()).encode()).hexdigest(), 16)
-    q = VQ.get(p['id']) or NATURALEZA[h % len(NATURALEZA)]
     todos = [u for k in sorted(lib) for u in lib[k]]
     propios = [u for u in (lib.get(q) or []) if u not in usados]
     resto = [u for u in todos if u not in usados] or todos
