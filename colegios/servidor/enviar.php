@@ -8,7 +8,10 @@
 // plan gratis de Brevo (300/día); solo corre si existe el archivo «activo» (lo pone el admin), salvo la prueba.
 $dir = __DIR__;
 $modo = $argv[1] ?? 'estado';
-$TOPE_DIA = 50;   // decisión de Adrián (07/12/2026): 50 al día, repartidos entre países para tener presencia en varios
+// Tope diario (13/12/2026, Adrián: «los máximos posibles»). El plan gratis de Brevo deja 300 al día para TODO el correo de
+// AURZANE: se dejan 50 para los avisos de la web. Se sube poco a poco para no quemar la reputación del dominio:
+// 100 el 14/12/2026 y 25 más cada día, hasta 250. El freno de seguridad (rebotes, bajas, spam) sigue igual.
+$TOPE_DIA = (int)min(250, max(50, 100 + 25 * floor((time() - strtotime('2026-12-14')) / 86400)));
 $sec_f = "$dir/secreto.txt";
 if (!is_file($sec_f)) { file_put_contents($sec_f, bin2hex(random_bytes(32))); chmod($sec_f, 0600); }
 $sec = trim(file_get_contents($sec_f));
