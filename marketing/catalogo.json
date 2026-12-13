@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12",
+ "generado": "2026-12-13",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,31 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff/",
+   "titulo": "La era del capitalismo de la vigilancia",
+   "autor": "Shoshana Zuboff",
+   "ganchos": [
+    "Libro recomendado: La era del capitalismo de la vigilancia",
+    "La era del capitalismo de la vigilancia, de Shoshana Zuboff",
+    "¿Qué leer este mes? La era del capitalismo de la vigilancia"
+   ],
+   "texto": "Este libro es perfecto si te preocupa el impacto de la tecnología en tu privacidad y en el futuro de nuestra sociedad.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-12"
+  },
+  {
    "id": "lectura-el-heroe-de-las-mil-caras-joseph-campbell",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -21246,6 +21271,106 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-trabajos-de-mierda-david-graeber",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/trabajos-de-mierda-david-graeber/",
+   "titulo": "Trabajos de mierda",
+   "autor": "David Graeber",
+   "ganchos": [
+    "Libro recomendado: Trabajos de mierda",
+    "Trabajos de mierda, de David Graeber",
+    "¿Qué leer este mes? Trabajos de mierda"
+   ],
+   "texto": "Es ideal para ti si alguna vez has sentido que las tareas de tu jornada laboral carecen de sentido real o de utilidad social.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-12"
+  },
+  {
+   "id": "lectura-razones-para-seguir-viviendo-matt-haig",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/razones-para-seguir-viviendo-matt-haig/",
+   "titulo": "Razones para seguir viviendo",
+   "autor": "Matt Haig",
+   "ganchos": [
+    "Libro recomendado: Razones para seguir viviendo",
+    "Razones para seguir viviendo, de Matt Haig",
+    "¿Qué leer este mes? Razones para seguir viviendo"
+   ],
+   "texto": "Es una lectura muy cercana para quienes atraviesan épocas oscuras de ansiedad o depresión, así como para aquellos que desean comprender mejor a un ser querido.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-12"
+  },
+  {
+   "id": "lectura-sal-de-tu-mente-y-entra-en-tu-vida-steven-c-hayes",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/sal-de-tu-mente-y-entra-en-tu-vida-steven-c-hayes/",
+   "titulo": "Sal de tu mente y entra en tu vida",
+   "autor": "Steven C. Hayes",
+   "ganchos": [
+    "Libro recomendado: Sal de tu mente y entra en tu vida",
+    "Sal de tu mente y entra en tu vida, de Steven C. Hayes",
+    "¿Qué leer este mes? Sal de tu mente y entra en tu vida"
+   ],
+   "texto": "Está pensado para cualquier persona que se sienta atrapada en el laberinto de sus propios pensamientos negativos o en una lucha constante contra el malestar emocional.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-12"
+  },
+  {
+   "id": "lectura-ultralearning-scott-h-young",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/ultralearning-scott-h-young/",
+   "titulo": "Ultralearning",
+   "autor": "Scott H. Young",
+   "ganchos": [
+    "Libro recomendado: Ultralearning",
+    "Ultralearning, de Scott H. Young",
+    "¿Qué leer este mes? Ultralearning"
+   ],
+   "texto": "Este libro resultará muy útil para personas curiosas y profesionales que quieran dominar habilidades complejas o nuevos idiomas de forma autónoma.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-12"
   },
   {
    "id": "lectura-la-muerte-un-amanecer-elisabeth-kubler-ross",
@@ -56327,6 +56452,87 @@
    "emoji": "",
    "foto_q": "rain drops window",
    "alta": "2026-12-12"
+  },
+  {
+   "id": "cur-06c6cccccc",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué no puedes concentrarte?",
+   "ganchos": [
+    "¿Por qué no puedes concentrarte?",
+    "¿Por qué no puedes concentrarte? 🧠",
+    "Tardamos más de 20 minutos en recuperar el foco tras cada interrupción digital."
+   ],
+   "texto": "Tardamos más de 20 minutos en recuperar el foco tras cada interrupción digital. Cada vez que miras el móvil, tu cerebro sufre un coste de cambio de tarea. La Universidad de California en Irvine demostró que este esfuerzo fragmenta nuestra atención profunda.\n\nFuente: Gloria Mark, 2008",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "atencion",
+    "cerebro",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tardamos más de 20 minutos en recuperar el foco tras cada interrupción digital.",
+   "alta": "2026-12-13"
+  },
+  {
+   "id": "cur-73f7412892",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13853485/",
+   "titulo": "¿La música reduce la ansiedad en estudiantes?",
+   "ganchos": [
+    "¿La música reduce la ansiedad en estudiantes?",
+    "¿La música reduce la ansiedad en estudiantes? 🧠",
+    "Un metaanálisis reciente en estudiantes universitarios muestra que las intervenciones con "
+   ],
+   "texto": "Un metaanálisis reciente en estudiantes universitarios muestra que las intervenciones con música reducen significativamente la ansiedad. Una revisión de estudios clínicos ha analizado el impacto de usar la música como herramienta principal. Los resultados muestran una reducción notable de los niveles de ansiedad en este colectivo, aunque la respuesta varía según cada caso.\n\nFuente: Frontiers in Psychology",
+   "hashtags": [
+    "psicologia",
+    "musica",
+    "universidad",
+    "divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un metaanálisis reciente en estudiantes universitarios muestra que las intervenciones con música reducen significativamente la ansiedad.",
+   "alta": "2026-12-13"
+  },
+  {
+   "id": "cur-8eebad2d82",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13854598/",
+   "titulo": "¿Violencia en pareja y calidad de vida?",
+   "ganchos": [
+    "¿Violencia en pareja y calidad de vida?",
+    "¿Violencia en pareja y calidad de vida? 🧠",
+    "Un estudio analiza cómo el estrés postraumático complejo afecta a la calidad de vida tras "
+   ],
+   "texto": "Un estudio analiza cómo el estrés postraumático complejo afecta a la calidad de vida tras sufrir violencia en la pareja. La investigación estudió a 105 supervivientes para ver la prevalencia del trastorno por estrés postraumático complejo. Analizó cómo los síntomas y las alteraciones en la autoorganización se relacionan con el bienestar general.\n\nFuente: European journal of psychotraumatology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "divulgacion",
+    "ciencia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un estudio analiza cómo el estrés postraumático complejo afecta a la calidad de vida tras sufrir violencia en la pareja.",
+   "alta": "2026-12-13"
   },
   {
    "id": "cur-c6c07f1a6c",
