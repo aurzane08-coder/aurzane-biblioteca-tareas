@@ -4,25 +4,25 @@ Actualizado: 2026-12-13. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 190 | 95 |
-| bluesky | 123 | 657 |
-| mastodon | 123 | 612 |
-| instagram | 165 | 0 |
-| facebook | 164 | 202 |
+| telegram | 193 | 95 |
+| bluesky | 125 | 664 |
+| mastodon | 125 | 617 |
+| instagram | 168 | 0 |
+| facebook | 167 | 207 |
 | threads | 0 | 0 |
-| pinterest | 82 | 2 |
+| pinterest | 83 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
-| test-tdah | 24 |
-| calc-sueldo | 23 |
+| test-tdah | 26 |
+| calc-sueldo | 24 |
+| test-sueno | 23 |
 | curso-neuro | 23 |
 | test-habitos | 23 |
 | test-ansiedad | 23 |
 | test-personalidad | 22 |
-| test-sueno | 21 |
 | calc-calorias | 21 |
 | calc-hipoteca | 21 |
 | test-autocompasion | 20 |
@@ -33,10 +33,10 @@ Actualizado: 2026-12-13. Clics de personas (sin bots ni vistas previas) que entr
 | calc-pau | 18 |
 | curso-metod | 17 |
 | ovp | 16 |
+| crea-l05-02 | 16 |
 | calc-reforma | 16 |
 | test-satisfaccion | 16 |
 | frase-30698848 | 16 |
-| crea-l05-02 | 15 |
 | frase-81d54602 | 15 |
 | frase-5b980a2a | 14 |
 | frase-89686e7c | 14 |
