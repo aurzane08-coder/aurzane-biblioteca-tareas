@@ -78,7 +78,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 [hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.adm-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.adm-form label{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--ink-2)}.adm-form .ancho{grid-column:1/-1}.adm-form .chk{flex-direction:row;align-items:center}.adm-form input:not([type=checkbox]),.adm-form select{background:var(--navy-3);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;padding:9px 12px;font:inherit}.adm-form input[type=color]{padding:2px;height:42px}.adm-form .chk input{width:20px;height:20px;accent-color:var(--gold)}
 </style>
 <link rel="stylesheet" href="canal.css?v=9f007296">
-</head>
+<style id="colegio-informes">.inf-acc{display:inline-flex;gap:6px;flex-wrap:wrap}#xlsx[hidden],#zipInf[hidden]{display:none}#msgTodos:empty{display:none}</style></head>
 <body>
 <main class="cw" id="contenido">
   <div id="estado" class="vacio"><p>Cargando…</p></div>
@@ -94,7 +94,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       <div class="kpi"><b id="kTot">0</b><span>estudiantes registrados</span></div>
       <div class="kpi"><b id="kCur">0</b><span>con evaluaciones en curso</span></div>
       <div class="kpi"><b id="kFin">0</b><span>terminaron todo</span></div>
-      <div class="kpi"><b id="kCom">0</b><span>comparten su informe</span></div>
+      <div class="kpi"><b id="kCom">0</b><span id="kComTxt">con informe disponible</span></div>
     </section>
 
     <section class="caja" aria-labelledby="tInv">
@@ -107,7 +107,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
             <li>Abre el enlace de su colegio.</li>
             <li>Crea su cuenta AURZANE ID con su correo.</li>
             <li>Elige y hace sus evaluaciones a su ritmo.</li>
-            <li>Ve su informe y decide si lo comparte con el colegio.</li>
+            <li>Ve su informe; el DECE lo revisa y lo firma.</li>
           </ol>
         </div>
         <div id="qr" role="img" aria-label="Código QR del enlace para estudiantes"></div>
@@ -121,17 +121,17 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 <!-- /canal: caja -->
     <section class="caja" aria-labelledby="tEst">
       <h2 id="tEst">Tus estudiantes</h2>
-      <p>El avance se actualiza solo. El informe aparece cuando el estudiante decide compartirlo contigo.</p>
+      <p id="txtInf">El avance se actualiza solo. En cuanto un estudiante termina una evaluación, el DECE puede ver su informe, descargarlo en PDF o Word y firmarlo.</p>
       <div class="dist" id="dist" aria-hidden="true"></div>
       <div class="ley" id="ley"></div>
       <div class="filtros" style="margin-top:16px">
         <input type="search" id="fq" placeholder="Buscar por nombre" aria-label="Buscar estudiante">
         <select id="fc" aria-label="Filtrar por curso"><option value="">Todos los cursos</option></select>
         <select id="fe" aria-label="Filtrar por estado"><option value="">Todos los estados</option><option value="sin">Sin empezar</option><option value="cur">En curso</option><option value="fin">Terminado</option></select>
-        <button class="btn btn-g" type="button" id="csv">Descargar lista (CSV)</button>
+        <button class="btn btn-g" type="button" id="csv">Descargar lista (CSV)</button><button class="btn btn-p" type="button" id="xlsx" hidden>Descargar resultados (Excel)</button><button class="btn btn-g" type="button" id="zipInf" hidden>Descargar todos los informes (PDF y Word)</button><span id="msgTodos" class="nada" aria-live="polite" style="flex-basis:100%"></span>
       </div>
       <div class="scroll"><table><thead><tr><th>Estudiante</th><th>Curso</th><th>Avance</th><th>Estado</th><th>Última actividad</th><th>Informe</th><th><span class="sr">Acciones</span></th></tr></thead><tbody id="tabla"></tbody></table></div>
-      <p class="aviso-priv">Por privacidad, el colegio ve el avance de cada estudiante y solo ve el informe si el propio estudiante lo comparte desde «Mi cuenta» en su portal.</p>
+      <p class="aviso-priv" id="avisoInf">Por privacidad, el informe completo solo lo ven el DECE, que lo revisa y lo firma, y AURZANE. Dirección ve el avance y el informe solo si el estudiante lo comparte desde «Mi cuenta». Cada apertura de un informe queda registrada.</p>
       <p class="aviso-priv">Si aparece alguien que no es de tu colegio, pulsa «Quitar del colegio»: deja de verse aquí, su informe pasa a ser el general de AURZANE y no puede volver a entrar con vuestro enlace.</p>
       <p class="aviso-priv" id="msgInf" role="status" aria-live="polite"></p>
     </section>
@@ -257,7 +257,9 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       if (r.error) { $('tabla').innerHTML = '<tr><td colspan="7" class="nada">No se pudo cargar la lista. Inténtalo de nuevo en un momento.</td></tr>'; return; }
       EST = r.data || [];
       var n = { sin: 0, cur: 0, fin: 0 }, com = 0;
-      EST.forEach(function (e) { e._e = estado(e); n[e._e]++; if (e.comparte) com++; });
+      EST.forEach(function (e) { e._e = estado(e); n[e._e]++; if (ORIENTA() ? e.completadas : e.comparte) com++; });
+      $('kComTxt').textContent = ORIENTA() ? 'con informe disponible' : 'comparten su informe';
+      $('xlsx').hidden = $('zipInf').hidden = !ORIENTA();
       $('kTot').textContent = EST.length; $('kCur').textContent = n.cur; $('kFin').textContent = n.fin; $('kCom').textContent = com;
       var C = { fin: 'var(--ok)', cur: 'var(--gold)', sin: 'var(--navy-4)' }, T = EST.length || 1;
       $('dist').innerHTML = ['fin', 'cur', 'sin'].map(function (k) { return '<i style="width:' + (n[k] / T * 100) + '%;background:' + C[k] + '"></i>'; }).join('');
@@ -322,7 +324,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       if (!L.length) { $('tabla').innerHTML = '<tr><td colspan="7" class="nada">No hay estudiantes con estos filtros.</td></tr>'; return; }
       $('tabla').innerHTML = L.map(function (x) {
         var pct = x.elegidas ? Math.round(x.completadas / x.elegidas * 100) : 0;
-        var inf = x.comparte && x.completadas ? '<button class="btn btn-g btn-s" type="button" data-inf="' + x.cliente_id + '">Ver informe</button>' : '<span class="nada">' + (x.completadas ? 'No compartido' : 'Aún no disponible') + '</span>';
+        var inf = x.completadas && (ORIENTA() || x.comparte) ? '<span class="inf-acc"><button class="btn btn-g btn-s" type="button" data-inf="' + x.cliente_id + '">Ver informe</button><button class="btn btn-g btn-s" type="button" data-inf="' + x.cliente_id + '" data-desc="pdf" aria-label="Descargar el informe en PDF">PDF</button><button class="btn btn-g btn-s" type="button" data-inf="' + x.cliente_id + '" data-desc="word" aria-label="Descargar el informe en Word">Word</button></span>' : '<span class="nada">' + (x.completadas ? 'No compartido' : 'Aún no disponible') + '</span>';
         return '<tr><td data-l="Estudiante"><b>' + E(x.nombre || 'Sin nombre') + '</b></td><td data-l="Curso">' + E(x.curso || '—') + '</td>' +
           '<td data-l="Avance"><span class="barra"><i style="width:' + pct + '%"></i></span>' + x.completadas + ' de ' + (x.elegidas || 0) + '</td>' +
           '<td data-l="Estado"><span class="est ' + (x._e === 'fin' ? 'ok' : x._e === 'cur' ? 'mid' : '') + '">' + NOM[x._e] + '</span></td>' +
@@ -358,7 +360,7 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       b.disabled = true; b.textContent = 'Cargando…';
       var r = await sb.rpc('colegio_informe', { p_cliente: b.getAttribute('data-inf') });
       b.disabled = false; b.textContent = 'Ver informe';
-      if (r.error || !r.data) { $('msgInf').textContent = 'No se pudo abrir el informe. Puede que el estudiante haya dejado de compartirlo.'; return; }
+      if (r.error || !r.data) { $('msgInf').textContent = 'No se pudo abrir el informe. Inténtalo de nuevo en un momento.'; return; }
       var d = r.data, cli = d.cliente;
       cha_responses = {}; (d.chaside || []).forEach(function (x) { cha_responses[x.pregunta_num] = x.respuesta; });
       holland_rows = d.holland || [];
@@ -370,7 +372,88 @@ td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
       $('panel').hidden = true; $('vistaInforme').style.display = 'block';
       generarInformeOVP(cli, el.membrete, inc, el.profesional);
       window.scrollTo(0, 0);
+      if (b.dataset.desc) setTimeout(function () { var k = $(b.dataset.desc === 'pdf' ? 'descargarPdfBtn' : 'descargarWordBtn'); if (k) k.click(); }, 700);
     });
+    /* colegio-informes */
+    function ORIENTA() { return !!col && (col.rol === 'orientador' || col.rol === 'admin'); }
+    var LIB = { xlsx: 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js', zip: 'https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js' };
+    function lib(u, g) { return window[g] ? Promise.resolve() : new Promise(function (ok, ko) { var s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = function () { ko(new Error('No se pudo cargar la herramienta de descarga. Revisa tu conexión.')); }; document.head.appendChild(s); }); }
+    function cargarDatos(d) {
+      cha_responses = {}; (d.chaside || []).forEach(function (x) { cha_responses[x.pregunta_num] = x.respuesta; });
+      holland_rows = d.holland || [];
+      af5_responses = {}; (d.af5 || []).forEach(function (x) { af5_responses[x.pregunta_num] = x.valor; });
+      cht_responses = {}; (d.chte || []).forEach(function (x) { cht_responses[x.pregunta_num] = x.respuesta; });
+      apt_b_rows = d.apt_b || []; apt_a_rows = d.apt_a || [];
+    }
+    function grupo(e) { e = parseInt(e, 10); return !e ? 'adulto' : e <= 12 ? 'primaria' : e <= 14 ? 'eso12' : e <= 16 ? 'eso34' : e <= 18 ? 'bach' : e <= 25 ? 'universitario' : 'adulto'; }
+    function sexo(s) { s = String(s || '').trim().toLowerCase(); return (s === 'f' || s.indexOf('fem') === 0 || s === 'mujer') ? 'F' : (s === 'm' || s.indexOf('mas') === 0 || s === 'hombre' || s.indexOf('var') === 0) ? 'M' : ''; }
+    function resultados(d) {
+      var cli = d.cliente, inc = ovpTestsDelInforme(cli), o = {}; cargarDatos(d);
+      function nom(x) { return x && (x.name || x.key || ''); }
+      try { if (inc.indexOf('chaside') >= 0) { var r = computeChaside(); o['CHASIDE: 1.ª área'] = (CHA_AREA_INFO[r[0].letter] || {}).name || r[0].letter; o['CHASIDE: 2.ª área'] = (CHA_AREA_INFO[r[1].letter] || {}).name || r[1].letter; } } catch (e) {}
+      try { if (inc.indexOf('holland') >= 0) { var h = computeHolland(holland_rows); o['Holland: código'] = h.codigo; h.rows.forEach(function (x) { o['Holland: ' + x.name + ' (0-10)'] = x.score; }); } } catch (e) {}
+      try { if (inc.indexOf('af5') >= 0) { var a = computeAF5(cli.grupo_normativo || grupo(cli.edad), sexo(cli.sexo)); Object.keys(a).forEach(function (k) { o['AF5: ' + a[k].name + ' (centil)'] = a[k].centil == null ? '' : a[k].centil; }); } } catch (e) {}
+      try { if (inc.indexOf('chte') >= 0) { var c = computeCHTE(); Object.keys(c).forEach(function (k) { o['CHTE: ' + c[k].name + ' (%)'] = c[k].pct; }); } } catch (e) {}
+      try { if (inc.indexOf('apt_b') >= 0) { var b = computeAPTB(apt_b_rows); ['O', 'L', 'RE', 'VP'].forEach(function (k) { if (b[k]) o['APT-B: ' + nom(b[k]) + ' (%)'] = b[k].pct; }); } } catch (e) {}
+      try { if (inc.indexOf('apt_a') >= 0) { var p = computeAPTA(apt_a_rows); Object.keys(p).forEach(function (k) { if (p[k] && typeof p[k] === 'object' && 'pct' in p[k]) o['APT-A: ' + nom(p[k]) + ' (%)'] = p[k].pct; }); } } catch (e) {}
+      return o;
+    }
+    function conInforme() { return filtrados().filter(function (x) { return x.completadas; }); }
+    function limpio(s) { return String(s || 'estudiante').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase(); }
+    async function todos(btn, motivo, cada) {
+      var L = conInforme(), msg = $('msgTodos'), txt = btn.textContent;
+      if (!L.length) { msg.textContent = 'Todavía no hay estudiantes con evaluaciones terminadas' + ($('fc').value || $('fe').value || $('fq').value ? ' con estos filtros.' : '.'); return; }
+      $('xlsx').disabled = $('zipInf').disabled = true;
+      try {
+        for (var i = 0; i < L.length; i++) {
+          btn.textContent = 'Preparando ' + (i + 1) + ' de ' + L.length + '…';
+          var r = await sb.rpc('colegio_informe', { p_cliente: L[i].cliente_id, p_motivo: motivo });
+          if (r.error || !r.data) throw new Error('No se pudo leer el informe de ' + (L[i].nombre || 'un estudiante') + '.');
+          await cada(L[i], r.data);
+        }
+        return L.length;
+      } finally { btn.textContent = txt; $('xlsx').disabled = $('zipInf').disabled = false; }
+    }
+    function bajar(blob, nombre) { var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombre; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000); }
+    $('xlsx').onclick = async function () {
+      var msg = $('msgTodos'); msg.textContent = '';
+      try {
+        await lib(LIB.xlsx, 'XLSX');
+        var filas = [], cols = ['Estudiante', 'Curso', 'Edad', 'Evaluaciones terminadas'];
+        var n = await todos(this, 'excel', function (x, d) {
+          var o = resultados(d), f = { 'Estudiante': x.nombre || '', 'Curso': x.curso || '', 'Edad': d.cliente.edad || '', 'Evaluaciones terminadas': x.completadas };
+          Object.keys(o).forEach(function (k) { if (cols.indexOf(k) < 0) cols.push(k); f[k] = o[k]; }); filas.push(f);
+        });
+        if (!n) return;
+        var wb = XLSX.utils.book_new();
+        var av = [['Estudiante', 'Curso', 'Completadas', 'Elegidas', 'Estado', 'Comparte con dirección', 'Última actividad']].concat(filtrados().map(function (x) { return [x.nombre || '', x.curso || '', x.completadas, x.elegidas, NOM[x._e], x.comparte ? 'Sí' : 'No', (x.ultima || x.creado || '').slice(0, 10)]; }));
+        var h1 = XLSX.utils.aoa_to_sheet(av); h1['!cols'] = [{ wch: 30 }, { wch: 12 }, { wch: 12 }, { wch: 10 }, { wch: 13 }, { wch: 22 }, { wch: 16 }];
+        var h2 = XLSX.utils.json_to_sheet(filas, { header: cols }); h2['!cols'] = cols.map(function (c, i) { return { wch: i ? Math.min(Math.max(c.length + 2, 10), 34) : 30 }; });
+        XLSX.utils.book_append_sheet(wb, h2, 'Resultados'); XLSX.utils.book_append_sheet(wb, h1, 'Estudiantes');
+        XLSX.writeFile(wb, 'resultados-' + limpio(col.codigo || col.nombre) + '-' + new Date().toISOString().slice(0, 10) + '.xlsx');
+        msg.textContent = 'Excel descargado: ' + n + (n === 1 ? ' estudiante.' : ' estudiantes.');
+      } catch (e) { msg.textContent = e.message || 'No se pudo preparar el Excel. Inténtalo de nuevo.'; }
+    };
+    $('zipInf').onclick = async function () {
+      var msg = $('msgTodos'); msg.textContent = '';
+      try {
+        await lib(LIB.zip, 'JSZip'); var zip = new JSZip(), usados = {};
+        var n = await todos(this, 'zip', async function (x, d) {
+          cargarDatos(d); var cli = d.cliente, inc = ovpTestsDelInforme(cli), el = await OVPOpciones.resolver(sb, cli);
+          generarInformeOVP(cli, el.membrete, inc, el.profesional);
+          var nb = limpio(x.nombre); usados[nb] = (usados[nb] || 0) + 1; if (usados[nb] > 1) nb += '-' + usados[nb];
+          var carpeta = x.curso ? zip.folder(limpio(x.curso)) : zip;
+          carpeta.file('informe-' + nb + '.pdf', await OVPExport.generarPDF());
+          carpeta.file('informe-' + nb + '.docx', await OVPExport.generarWord());
+        });
+        $('reportContent').innerHTML = '';
+        if (!n) return;
+        this.textContent = 'Comprimiendo…';
+        bajar(await zip.generateAsync({ type: 'blob' }), 'informes-' + limpio(col.codigo || col.nombre) + '-' + new Date().toISOString().slice(0, 10) + '.zip');
+        this.textContent = 'Descargar todos los informes (PDF y Word)';
+        msg.textContent = 'Listo: ' + n + (n === 1 ? ' informe' : ' informes') + ' en PDF y Word, en carpetas por curso.';
+      } catch (e) { $('reportContent').innerHTML = ''; msg.textContent = e.message || 'No se pudieron preparar los informes. Inténtalo de nuevo.'; }
+    };
     $('volver').onclick = function () { $('vistaInforme').style.display = 'none'; $('panel').hidden = false; $('reportContent').innerHTML = ''; };
     if (window.OVPExport) OVPExport.conectarBotones($('descargarPdfBtn'), $('descargarWordBtn'));
     iniciar().catch(function () { vacio('No se pudo abrir el panel', 'Revisa tu conexión e inténtalo de nuevo en un momento.'); });

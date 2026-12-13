@@ -1888,8 +1888,8 @@ img{max-width:100%;display:block;}
     w.hidden = false;
     const nombre = escapeHtml(c.nombre + (c.subtitulo ? ' ' + c.subtitulo : ''));
     w.innerHTML = `<div class="panel-head"><h3>Tu colegio</h3></div><div class="panel-body ov-col">
-      <p>Entraste con el enlace de <b>${nombre}</b>. Tu colegio ve cuántas evaluaciones llevas. Tu informe solo lo ve si tú lo compartes.</p>
-      <label class="ov-sw"><input type="checkbox" id="ovComparte" ${c.comparte ? 'checked' : ''}><span>Compartir mi informe con ${nombre}</span></label>
+      <p>Entraste con el enlace de <b>${nombre}</b>. Tu colegio ve cuántas evaluaciones llevas. Tu informe lo ven el DECE de tu colegio, que lo revisa y lo firma, y AURZANE. Si quieres, también puedes compartirlo con la dirección.</p>
+      <label class="ov-sw"><input type="checkbox" id="ovComparte" ${c.comparte ? 'checked' : ''}><span>Compartir mi informe también con la dirección de ${nombre}</span></label>
       <small id="ovComparteMsg" aria-live="polite"></small></div>`;
     document.getElementById('ovComparte').addEventListener('change', async (e) => {
       const msg = document.getElementById('ovComparteMsg');
