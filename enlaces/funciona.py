@@ -54,6 +54,9 @@ CALC_JS = r"""async () => {
   const campos = [...document.querySelectorAll('input[type=number], input[inputmode=decimal], input[inputmode=numeric], input[type=range]')]
     .filter(i => i.offsetParent && !i.disabled && !i.readOnly);
   if (!campos.length) return null;
+  const setv = (i, v) => { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(i, String(v)); i.dispatchEvent(new Event('input', {bubbles: true})); i.dispatchEvent(new Event('change', {bubbles: true})); };
+  // Calculadora ya rellena con valores de ejemplo: se cambia el primer campo un 20 % y el resultado debe moverse
+  if (campos.every(i => i.value !== '' && !isNaN(+i.value))) { const i = campos[0]; setv(i, Math.round((+i.value || 10) * 1.2 * 100) / 100); }
   for (const i of campos) {
     if (i.value !== '' && !isNaN(+i.value)) continue;
     const min = i.min !== '' ? +i.min : 0, max = i.max !== '' ? +i.max : 0;
@@ -153,7 +156,8 @@ async def main():
         paginas = a.solo
     else:
         inf = json.load(open(os.path.join(AQUI, 'informe.json')))
-        paginas = elegir(inf['paginas_ok'], a.max)
+        # Las páginas privadas (panel del colegio, portal, admin) llevan al inicio de sesión: no se revisan aquí
+    paginas = [u for u in elegir(inf['paginas_ok'], a.max) if not re.search(r'/(colegio|portal|admin|mi-aurzane|restablecer-contrasena)\.html', u)]
     s = open(ANALISIS).read()
     analisis = s[s.index('() => {'):].strip().rstrip(';')
     from playwright.async_api import async_playwright
@@ -164,6 +168,11 @@ async def main():
         for i, u in enumerate(paginas):
             d = await revisar(ctx, u, analisis)
             d['avisos'] = gravedad(d)
+            if any(g == 'bloqueante' for g, _ in d['avisos']):
+                # SiteGround a veces frena a los robots (devuelve una página de verificación): se repite despacio antes de dar el fallo por bueno
+                await asyncio.sleep(20)
+                d2 = await revisar(ctx, u, analisis); d2['avisos'] = gravedad(d2)
+                if not any(g == 'bloqueante' for g, _ in d2['avisos']): d = d2
             res.append(d)
             if d['avisos']:
                 print(f'[{i + 1}/{len(paginas)}] {u}: ' + ' | '.join(t for _, t in d['avisos'][:3]), flush=True)

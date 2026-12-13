@@ -107,7 +107,8 @@
     const r = el.getBoundingClientRect(), txt = (el.innerText || el.value || el.getAttribute('aria-label') || el.getAttribute('title') || '').trim();
     if (el.matches('a,button,[role=button],summary') && (r.height < 24 || r.width < 24) && !el.closest('p,li,small,td,footer,.az-pie'))   // WCAG 2.2: 24 px mínimo
       out.pequenos.push({el: sel(el), texto: txt.slice(0, 40), ancho: Math.round(r.width), alto: Math.round(r.height), y: yDe(el)});
-    if (el.matches('a,button,[role=button]') && !txt && !el.querySelector('img[alt]:not([alt=""]),svg title'))
+    // Un enlace decorativo oculto a lectores y al teclado (aria-hidden + tabindex=-1, p. ej. la foto que repite el enlace del título) no cuenta
+    if (el.matches('a,button,[role=button]') && !txt && !el.querySelector('img[alt]:not([alt=""]),svg title') && !(el.closest('[aria-hidden=true]') && el.getAttribute('tabindex') === '-1'))
       out.vacios.push({el: sel(el), y: yDe(el)});
     if (el.tagName === 'A') {
       const h = (el.getAttribute('href') || '').trim();
