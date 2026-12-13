@@ -19,6 +19,18 @@ MESES = G.MESES
 e = lambda s: html.escape(str(s or ''), quote=True)
 
 
+
+def legible(hx, minimo=4.6):
+    """Acento oscurecido lo justo para que el texto de ese color sobre blanco (y el blanco sobre él) se lea: contraste 4,5:1 (13/12/2026)."""
+    def lum(c):
+        f = lambda v: v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4
+        return .2126 * f(c[0] / 255) + .7152 * f(c[1] / 255) + .0722 * f(c[2] / 255)
+    c = [int(hx.lstrip('#')[k:k + 2], 16) for k in (0, 2, 4)]
+    for _ in range(40):
+        if 1.05 / (lum(c) + .05) >= minimo: break
+        c = [max(0, int(v * .95)) for v in c]
+    return '#%02X%02X%02X' % tuple(c)
+
 def test_de(g):
     if g['slug'].startswith('satisfaccion'): return ('mind', 'test-de-satisfaccion-con-la-vida', 'Test de satisfacción con la vida')
     if g['slug'].startswith('bienestar'): return ('live', 'test-de-bienestar', 'Test de bienestar (WHO-5)')
@@ -141,7 +153,7 @@ def pagina(g, todas):
           'reviewedBy': {'@type': 'Person', 'name': a['nombre'], 'jobTitle': a.get('rol', '')},
           'publisher': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}}
     h = [cabeza(g['titulo'], desc, url, foto, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'),
-         f'<main class="gw"><style>{CSS % {"acento": est["acento"], "tinta": est["tinta"], "claro": est["claro"], "pizarra": est["pizarra"], "portada": velo, "luz": luz}}</style>',
+         f'<main class="gw"><style>{CSS % {"acento": legible(est["acento"]), "tinta": est["tinta"], "claro": est["claro"], "pizarra": est["pizarra"], "portada": velo, "luz": luz}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(foto)}\')"><div class="in"><span class="tipo">{e(g.get("tipo", "Guía práctica"))}'
          + (f' · {e(g["nivel"])}' if not g.get('compacta') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
