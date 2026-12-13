@@ -1,0 +1,24 @@
+name: ¿Funciona? Revisión en navegador real
+on:
+  schedule:
+    - cron: '23 5 * * 2,5'   # martes y viernes, después de la revisión de enlaces (lunes y jueves)
+  workflow_dispatch:
+    inputs:
+      solo: { description: 'Opcional: URL separadas por espacios', default: '' }
+permissions:
+  contents: write
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - run: python3 -u enlaces/funciona.py ${{ github.event.inputs.solo != '' && format('--solo {0}', github.event.inputs.solo) || '' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add enlaces/funciona.json enlaces/funciona.md
+          git commit -m "funciona: informe" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done
