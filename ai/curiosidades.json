@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-06c6cccccc",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué no puedes concentrarte?",
+  "dato": "Tardamos más de 20 minutos en recuperar el foco tras cada interrupción digital.",
+  "resumen": "Tardamos más de 20 minutos en recuperar el foco tras cada interrupción digital. Cada vez que miras el móvil, tu cerebro sufre un coste de cambio de tarea. La Universidad de California en Irvine demostró que este esfuerzo fragmenta nuestra atención profunda.",
+  "fuente": "Gloria Mark, 2008",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "atencion",
+   "cerebro"
+  ],
+  "fuente_id": "tema-347-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-13",
+  "auto": true,
+  "verificacion": "El dato de los 23 minutos de Gloria Mark está ampliamente respaldado por la investigación en psicología de la atención."
+ },
+ {
+  "id": "cur-73f7412892",
+  "tipo": "curiosidad",
+  "titulo": "¿La música reduce la ansiedad en estudiantes?",
+  "dato": "Un metaanálisis reciente en estudiantes universitarios muestra que las intervenciones con música reducen significativamente la ansiedad.",
+  "resumen": "Un metaanálisis reciente en estudiantes universitarios muestra que las intervenciones con música reducen significativamente la ansiedad. Una revisión de estudios clínicos ha analizado el impacto de usar la música como herramienta principal. Los resultados muestran una reducción notable de los niveles de ansiedad en este colectivo, aunque la respuesta varía según cada caso.",
+  "fuente": "Frontiers in Psychology",
+  "hashtags": [
+   "psicologia",
+   "musica",
+   "universidad",
+   "divulgacion"
+  ],
+  "fuente_id": "pmc-PMC13853485",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13853485/",
+  "fecha": "2026-12-13",
+  "auto": true,
+  "verificacion": "El dato está respaldado por metaanálisis en psicología y se presenta con la cautela adecuada sobre la variabilidad individual."
+ },
+ {
+  "id": "cur-8eebad2d82",
+  "tipo": "curiosidad",
+  "titulo": "¿Violencia en pareja y calidad de vida?",
+  "dato": "Un estudio analiza cómo el estrés postraumático complejo afecta a la calidad de vida tras sufrir violencia en la pareja.",
+  "resumen": "Un estudio analiza cómo el estrés postraumático complejo afecta a la calidad de vida tras sufrir violencia en la pareja. La investigación estudió a 105 supervivientes para ver la prevalencia del trastorno por estrés postraumático complejo. Analizó cómo los síntomas y las alteraciones en la autoorganización se relacionan con el bienestar general.",
+  "fuente": "European journal of psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "divulgacion",
+   "ciencia"
+  ],
+  "fuente_id": "pmc-PMC13854598",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13854598/",
+  "fecha": "2026-12-13",
+  "auto": true,
+  "verificacion": "El dato describe con precisión metodológica y sin hipérboles un estudio real sobre TEPT complejo y calidad de vida."
+ },
+ {
   "id": "cur-c6c07f1a6c",
   "tipo": "curiosidad",
   "titulo": "¿Sabías que oler rosas mientras duermes mejora tu memoria?",

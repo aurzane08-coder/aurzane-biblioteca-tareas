@@ -34,38 +34,10 @@
   "fw-e0921230a3",
   "fw-6000f5dd3e",
   "fw-0e2bd9fe56",
-  "cita-000bd88a85"
+  "cita-000bd88a85",
+  "fw-a4c361d41d"
  ],
  "dias": {
-  "2026-11-12": {
-   "fecha": "2026-11-12",
-   "frase": {
-    "texto": "El pesimista sabe rebelarse contra el mal. Sólo el optimista sabe extrañarse del mal.",
-    "autor": "Gilbert Keith Chesterton",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-4fe278707a",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Influye la cultura en nuestra salud mental?",
-    "texto": "Cuidar la salud mental de mujeres musulmanas y árabes en EE.UU. requiere una atención adaptada a su cultura. Un estudio analiza cómo la resiliencia y el bienestar de estas mujeres están profundamente conectados con sus valores culturales y religiosos. Por ello, la atención psicológica debe ser congruente con su identidad para ser eficaz.",
-    "fuente": "Frontiers in global women's health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13720362/"
-   },
-   "ejercicio": {
-    "titulo": "Meditación guiada de 5 minutos",
-    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
-   },
-   "test": {
-    "titulo": "Test de autocompasión gratis (escala de Kristin Neff)",
-    "url": "https://mind.aurzane.com/test-de-autocompasion/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1613588.mp3",
-    "credito": "«VolexTagamine - Violin (StepOne, music2000, ps1)», VolexOne (Jamendo), CC BY"
-   }
-  },
   "2026-11-13": {
    "fecha": "2026-11-13",
    "frase": {
@@ -928,6 +900,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1174820.mp3",
     "credito": "«Street Signs and White Lies», madelyn munsell (Jamendo), CC BY"
+   }
+  },
+  "2026-12-13": {
+   "fecha": "2026-12-13",
+   "frase": {
+    "texto": "Los hombres no son prisioneros del destino, sino prisioneros de su propia mente.",
+    "autor": "Franklin D. Roosevelt",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-a4c361d41d",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Sabías que la columna y las emociones se conectan?",
+    "texto": "La escoliosis idiopática en adolescentes se relaciona mucho con la ansiedad y la depresión. Un estudio en Frontiers in Psychiatry analiza cómo estos problemas van de la mano. Los mecanismos psicofisiológicos explican que la salud física y mental están profundamente conectadas durante la adolescencia.",
+    "fuente": "Frontiers in Psychiatry",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13753846/"
+   },
+   "ejercicio": {
+    "titulo": "Coherencia cardiaca guiada",
+    "url": "https://mind.aurzane.com/ejercicios/coherencia-cardiaca/"
+   },
+   "test": {
+    "titulo": "Test de TDAH en adultos (ASRS v1.1 de la OMS) gratis",
+    "url": "https://mind.aurzane.com/test-de-tdah/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2004116.mp3",
+    "credito": "«Motion Inspired Travel», Sevennotes (Jamendo), CC BY"
    }
   }
  }
