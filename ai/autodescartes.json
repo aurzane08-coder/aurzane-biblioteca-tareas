@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-13",
+  "id": "pmc-PMC13862658",
+  "tipo": "estudio",
+  "titulo": "The Association Between Diet and Depression in Patients with Coronary Artery Disease - A Scoping Review of Contemporary Literature",
+  "url": "https://europepmc.org/article/PMC/PMC13862658",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13862658.1/PMC13862658.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-13",
   "id": "cita-43ff7192bd",
   "tipo": "cita",
   "titulo": "La mente no es una facultad ni una masa; es un sistema de operaciones separables que cooperan, y conocerla es dibujar sus separaciones sin olvidar sus puentes.",
@@ -3252,17 +3263,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 2 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-hablemos-autocuidado-digital/hablemos-autocuidado-digital.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "oa-W7238857479",
-  "tipo": "libro",
-  "titulo": "\"This is life changing stuff\": An impact evaluation of LifeLab",
-  "url": "https://eprints.soton.ac.uk/id/eprint/516850/1/Digital_This_is_life_changing_stuff_an_impact_evaluation_of_LifeLab.pdf",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "HTTP Error 403: Forbidden https://eprints.soton.ac.uk/id/eprint/516850/1/Digital_This_is_life_changing_stuff_an_impact_evaluation_of_Lif"
   ]
  }
 ]
