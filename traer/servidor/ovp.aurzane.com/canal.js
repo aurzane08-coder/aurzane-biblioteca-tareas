@@ -26,6 +26,9 @@
   function foto(tipo, i, w) { var L = FOTOS[tipo] || FOTOS.aviso, f = L[(i || 0) % L.length]; return { url: U + f[0] + '?auto=format&fit=crop&w=' + (w || 900) + '&q=70', autor: f[1] }; }
 
   var I = {
+    clip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5.5 5.5 0 01-7.8-7.8l8.6-8.6a3.7 3.7 0 015.2 5.2L9.8 17.5a1.8 1.8 0 01-2.6-2.6l7.9-7.9"/></svg>',
+    subir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>',
+    pdf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>',
     aviso: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8v18L3 13z"/><path d="M7 12v5a2 2 0 004 0v-3"/></svg>',
     charla: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg>',
     feria: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2 10l10-7 10 7"/></svg>',
@@ -97,6 +100,42 @@
     if (/sin permiso|permission/i.test(m)) return 'No tienes permiso para hacer esto.';
     return m && m.length < 220 ? m : 'Algo salió mal. Inténtalo de nuevo en un momento.';
   }
+  /* ----- archivos adjuntos (13/12/2026): material del DECE y entregas de las tareas, en un bucket privado ----- */
+  var ADJ_ACEPTA = '.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.odt,.jpg,.jpeg,.png,.webp,.heic,.txt', ADJ_MAX = 10 * 1024 * 1024;
+  function tam(b) { return b >= 1048576 ? (Math.round(b / 104857.6) / 10).toString().replace('.', ',') + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB'; }
+  function nombreLimpio(n) { return String(n || 'archivo').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9._-]+/g, '-').replace(/^-+|-+$/g, '').slice(-80) || 'archivo'; }
+  function validarArchivo(f) {
+    if (f.size > ADJ_MAX) return '«' + f.name + '» pesa ' + tam(f.size) + ' y el máximo es 10 MB.';
+    if (!/\.(pdf|docx?|xlsx?|pptx?|odt|jpe?g|png|webp|heic|txt)$/i.test(f.name)) return '«' + f.name + '» no se admite: sube PDF, Word, Excel, PowerPoint, una foto o un texto.';
+    return '';
+  }
+  async function subirAdj(sb, membrete, pub, clase, file, usuario) {
+    var ruta = membrete + '/' + pub + '/' + (clase === 'material' ? 'material' : 'entregas/' + usuario) + '/' + Date.now().toString(36) + '-' + nombreLimpio(file.name);
+    var up = await sb.storage.from('canal').upload(ruta, file, { contentType: file.type || undefined, upsert: false });
+    if (up.error) throw new Error(/mime|type/i.test(up.error.message || '') ? '«' + file.name + '» no se admite.' : /size|large|exceed/i.test(up.error.message || '') ? '«' + file.name + '» supera los 10 MB.' : 'No se pudo subir «' + file.name + '». Revisa tu conexión e inténtalo de nuevo.');
+    var r = await sb.rpc('canal_adjuntar', { p_pub: pub, p_clase: clase, p_ruta: ruta, p_nombre: file.name, p_bytes: file.size });
+    if (r.error) { try { await sb.storage.from('canal').remove([ruta]); } catch (e) {} throw new Error(errTxt(r.error)); }
+    return r.data;
+  }
+  async function bajarAdj(sb, ruta, nombre, toast) {
+    var r = await sb.storage.from('canal').createSignedUrl(ruta, 120, { download: nombre });
+    if (r.error || !r.data) { toast('No se pudo abrir el archivo. Puede que ya no esté.', 'error'); return; }
+    var a = document.createElement('a'); a.href = r.data.signedUrl; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
+  }
+  async function quitarAdj(sb, id) {
+    var r = await sb.rpc('canal_adjunto_quitar', { p_id: id });
+    if (r.error) throw new Error(errTxt(r.error));
+    if (r.data) { try { await sb.storage.from('canal').remove([r.data]); } catch (e) {} }
+  }
+  function repartirAdj(P, L) {
+    (P || []).forEach(function (p) { p._mat = []; p._ent = []; });
+    var por = {}; (P || []).forEach(function (p) { por[p.id] = p; });
+    (L || []).forEach(function (x) { var p = por[x.pub]; if (p) (x.clase === 'material' ? p._mat : p._ent).push(x); });
+  }
+  function chipAdj(x, quitar) {
+    return '<span class="cn-adj"><button type="button" class="cn-adj-b" data-acc="bajar" data-ruta="' + E(x.ruta) + '" data-nom="' + E(x.nombre) + '" title="Descargar ' + E(x.nombre) + '">' + I.clip + '<span class="n">' + E(x.nombre) + '</span><small>' + tam(x.bytes) + '</small></button>' +
+      (quitar ? '<button type="button" class="cn-adj-x" data-acc="quitar-adj" data-adj="' + E(x.id) + '" aria-label="Quitar ' + E(x.nombre) + '">×</button>' : '') + '</span>';
+  }
   function bloquear(b, on, txt) { if (!b) return; if (on) { b.dataset.t = b.innerHTML; b.disabled = true; if (txt) b.textContent = txt; } else { b.disabled = false; if (b.dataset.t) b.innerHTML = b.dataset.t; } }
 
   /* Calendario: Google Calendar o archivo .ics */
@@ -151,6 +190,7 @@
       '<span class="cn-credito">Foto: ' + E(f.autor) + ' / Unsplash</span></div>' +
       '<div class="cn-cuerpo">' + (modo === 'est' && o.dest ? '<p class="cn-prox">' + I[p.tipo] + 'Lo próximo en tu colegio</p>' : '') + '<h3>' + E(p.titulo || 'Título de la publicación') + '</h3>' + (meta ? '<div class="cn-meta">' + meta + '</div>' : '') +
       (p.cuerpo ? '<p class="cn-texto' + (largo && modo !== 'prev' ? ' corto' : '') + '">' + E(p.cuerpo) + '</p>' + (largo && modo !== 'prev' ? '<button type="button" class="cn-mas" data-acc="mas">Leer todo</button>' : '') : '');
+    if (p._mat && p._mat.length) h += '<div class="cn-adjs" role="group" aria-label="Archivos de la publicación">' + p._mat.map(function (x) { return chipAdj(x, modo === 'dece'); }).join('') + '</div>';
     if (modo === 'est') h += accionesEst(p, past, o);
     else if (modo === 'dece') h += accionesDece(p, o);
     else h += '<p class="cn-pie">Así lo verán tus estudiantes en su portal.</p>';
@@ -158,7 +198,14 @@
   }
 
   function accionesEst(p, past, o) {
-    var a = '<div class="cn-acc">';
+    var a = '';
+    if (p.tipo === 'tarea') {
+      var ent = p._ent || [];
+      a += '<div class="cn-entrega"><p class="cn-entrega-t">' + I.subir + 'Tu entrega' + (ent.length ? ' <span class="cn-num">' + ent.length + '</span>' : '') + '</p>' +
+        (ent.length ? '<div class="cn-adjs">' + ent.map(function (x) { return chipAdj(x, true); }).join('') + '</div>' : '<p class="cn-pie" style="margin:0">Sube aquí tu trabajo: PDF, Word, una foto… (hasta 10 MB). Al subirlo, la tarea queda como hecha.</p>') +
+        '<label class="cn-b s cn-subir">' + I.subir + (ent.length ? 'Subir otro archivo' : 'Subir mi entrega') + '<input type="file" data-subir="entrega" accept="' + ADJ_ACEPTA + '" multiple></label><p class="cn-msg" data-msg-adj role="status" aria-live="polite"></p></div>';
+    }
+    a += '<div class="cn-acc">';
     if (p.tipo === 'tarea') a += '<button type="button" class="cn-b s hecho' + (p.mi_hecho ? ' on' : '') + '" data-acc="hecho" aria-pressed="' + !!p.mi_hecho + '">' + I.ir + (p.mi_hecho ? 'Hecha' : 'Marcar como hecha') + '</button>';
     a += '<button type="button" class="cn-b s' + (p.mi_util ? ' on' : '') + '" data-acc="util" aria-pressed="' + !!p.mi_util + '">' + I.util + 'Me sirve' + (p.util ? ' <span class="n">' + p.util + '</span>' : '') + '</button>';
     if ((p.tipo === 'charla' || p.tipo === 'feria') && !past)
@@ -179,10 +226,11 @@
     if (p.retirado) a += '<button type="button" class="cn-b s" data-acc="recuperar">Volver a publicar</button>';
     else {
       a += '<button type="button" class="cn-b s" data-acc="editar">' + I.lapiz + 'Editar</button>';
+      a += '<label class="cn-b s cn-subir">' + I.clip + 'Adjuntar archivo<input type="file" data-subir="material" accept="' + ADJ_ACEPTA + '" multiple></label>';
       a += '<button type="button" class="cn-b s" data-acc="' + (p.fijada ? 'desfijar' : 'fijar') + '">' + I.pin + (p.fijada ? 'Quitar de arriba' : 'Fijar arriba') + '</button>';
       a += '<span data-conf><button type="button" class="cn-b s peligro" data-acc="retirar">Retirar</button></span>';
     }
-    a += '</div><p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado ' + hace(p.editado) : '') + '</p>';
+    a += '</div><p class="cn-msg" data-msg-adj role="status" aria-live="polite"></p><p class="cn-pie">' + E(p.autor || 'Orientación') + ' · ' + hace(p.creado) + (p.editado ? ' · editado ' + hace(p.editado) : '') + '</p>';
         return a;
   }
 
@@ -195,6 +243,12 @@
         '<div><b>' + p.vistas + '</b><span>la vieron</span></div><div><b>' + p.preguntas + '</b><span>' + (p.preguntas === 1 ? 'pregunta' : 'preguntas') + '</span></div></div>' +
         '<div class="cn-barra" aria-hidden="true"><i style="width:' + pctH + '%"></i></div>';
       if (p.hicieron && p.hicieron.length) t += '<details><summary>Quién la hizo (' + p.hicieron.length + ')</summary><ul class="cn-lista">' + p.hicieron.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
+      var ents = p._ent || [];
+      if (ents.length) {
+        var grupos = {}; ents.forEach(function (x) { var k = x.cliente || x.estudiante || x.id; (grupos[k] = grupos[k] || { n: x.estudiante, c: x.curso, a: [] }).a.push(x); });
+        var gk = Object.keys(grupos);
+        t += '<details><summary>Entregas con archivo (' + gk.length + ')</summary><ul class="cn-lista cn-ent">' + gk.map(function (k) { var g = grupos[k]; return '<li><span><b>' + E(g.n || 'Sin nombre') + '</b> <small>' + E(g.c || '') + '</small></span><span class="cn-adjs">' + g.a.map(function (x) { return chipAdj(x, false); }).join('') + '</span></li>'; }).join('') + '</ul></details>';
+      }
       if (p.faltan && p.faltan.length) t += '<details><summary>Les falta (' + p.faltan.length + ')</summary><ul class="cn-lista">' + p.faltan.map(function (x) { return '<li><span>' + E(x.nombre || 'Sin nombre') + '</span><span>' + E(x.curso || '') + '</span></li>'; }).join('') + '</ul></details>';
       return t + accionesDeceBotones(p);
     }
@@ -217,7 +271,7 @@
 
   /* =================== ESTUDIANTE =================== */
   function estudiante(o) {
-    var sb = o.sb, el = o.el, toast = o.toast || function () {}, C = null, DATOS = null, MIAS = [], filtro = 'todo', abierto = false, NUEVOS = {};
+    var sb = o.sb, el = o.el, toast = o.toast || function () {}, C = null, DATOS = null, MIAS = [], filtro = 'todo', abierto = false, NUEVOS = {}, YO = null;
     if (!sb || !el) return;
     el.classList.add('cn');
 
@@ -249,6 +303,8 @@
       var r = await sb.rpc('canal_listar', { p_membrete: C.id }), m = await sb.rpc('canal_mis_preguntas', { p_membrete: C.id });
       if (r.error) { el.innerHTML = '<div class="cn-vacio"><h3>No se pudo abrir el canal</h3><p>' + E(errTxt(r.error)) + '</p><button type="button" class="cn-b p" data-acc="reintentar">Reintentar</button></div>'; return; }
       DATOS = r.data; MIAS = (m && m.data) || [];
+      var ad = await sb.rpc('canal_adjuntos', { p_membrete: C.id }); repartirAdj(DATOS.publicaciones, ad && !ad.error ? ad.data : []);
+      if (!YO) { try { var u = await sb.auth.getUser(); YO = u && u.data && u.data.user && u.data.user.id; } catch (e) {} }
       DATOS.publicaciones.forEach(function (p) { if (NUEVOS[p.id]) p.vista = false; else if (!p.vista && abierto) NUEVOS[p.id] = 1; });
       pintar();
     }
@@ -340,7 +396,7 @@
       if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
       if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
       if (acc === 'util' || acc === 'asistire' || acc === 'hecho') {
-        if (!p) return; var on = !(acc === 'util' ? p.mi_util : p.mi_asistire);
+        if (!p) return; var on = !p['mi_' + acc];
         bloquear(b, true);
         var r = await sb.rpc('canal_reaccionar', { p_id: id, p_tipo: acc, p_on: on });
         if (r.error) { bloquear(b, false); toast(errTxt(r.error), 'error'); return; }
@@ -360,12 +416,35 @@
         mnu.querySelector('a').addEventListener('click', function () { setTimeout(function () { cerrarPops(el); }, 50); });
         return;
       }
+      if (acc === 'bajar') { bajarAdj(sb, b.dataset.ruta, b.dataset.nom, toast); return; }
+      if (acc === 'quitar-adj') {
+        bloquear(b, true);
+        try { await quitarAdj(sb, b.dataset.adj); toast('Archivo quitado de tu entrega.'); await cargar(); }
+        catch (e) { bloquear(b, false); toast(e.message, 'error'); }
+        return;
+      }
       if (acc === 'ics') { descargarIcs(p, C.nombre); cerrarPops(el); toast('Abre el archivo descargado para guardarlo en tu calendario.'); return; }
       if (acc === 'preguntar') { var fm = card.querySelector('[data-form]'); if (!fm.hidden) { fm.hidden = true; fm.innerHTML = ''; b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); formPreg(fm, id, p && p.titulo); return; }
       if (acc === 'preguntar-general') { var fg = el.querySelector('[data-form-general]'); if (!fg.hidden) { fg.hidden = true; fg.innerHTML = ''; b.setAttribute('aria-expanded', 'false'); return; } b.setAttribute('aria-expanded', 'true'); formPreg(fg, null, null); return; }
       if (acc === 'cancelar-preg') { var c2 = b.closest('[data-form],[data-form-general]'); c2.hidden = true; c2.innerHTML = ''; var bt = (card || el).querySelector('[aria-expanded=true]'); if (bt) { bt.setAttribute('aria-expanded', 'false'); bt.focus(); } return; }
     });
     document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') cerrarPops(el); });
+    el.addEventListener('change', async function (ev) {
+      var inp = ev.target.closest('input[data-subir]'); if (!inp || !inp.files || !inp.files.length) return;
+      var card = inp.closest('.cn-card'), id = card && card.dataset.id, msg = card && card.querySelector('[data-msg-adj]'), files = [].slice.call(inp.files);
+      var mal = files.map(validarArchivo).filter(Boolean);
+      if (mal.length) { if (msg) { msg.className = 'cn-msg err'; msg.textContent = mal.join(' '); } inp.value = ''; return; }
+      var lab = inp.closest('label'); if (lab) lab.classList.add('ocupado');
+      try {
+        if (!YO) { var u = await sb.auth.getUser(); YO = u.data.user.id; }
+        for (var i = 0; i < files.length; i++) { if (msg) { msg.className = 'cn-msg'; msg.textContent = 'Subiendo ' + (i + 1) + ' de ' + files.length + '…'; } await subirAdj(sb, C.id, id, 'entrega', files[i], YO); }
+        var p = DATOS.publicaciones.filter(function (x) { return x.id === id; })[0];
+        if (p && !p.mi_hecho && C) { C.tareas = Math.max(0, (C.tareas || 0) - 1); tira(); }
+        toast(files.length === 1 ? 'Entrega subida. La tarea queda como hecha y tu orientador ya la ve.' : files.length + ' archivos subidos. La tarea queda como hecha.');
+        await cargar();
+      } catch (e) { if (msg) { msg.className = 'cn-msg err'; msg.textContent = e.message; } else toast(e.message, 'error'); if (lab) lab.classList.remove('ocupado'); }
+      inp.value = '';
+    });
 
     var listo = iniciar();
     return {
@@ -389,6 +468,7 @@
       if (g !== gen) return;
       if (r.error) { el.innerHTML = '<div class="cn-vacio"><h3>No se pudo cargar el canal</h3><p>' + E(errTxt(r.error)) + '</p><button type="button" class="cn-b p" data-acc="reintentar">Reintentar</button></div>'; return; }
       D = r.data; PQ = (q && q.data) || [];
+      var ad = await sb.rpc('canal_adjuntos', { p_membrete: col.id }); if (g !== gen) return; repartirAdj(D.publicaciones, ad && !ad.error ? ad.data : []);
       pintar();
     }
     /* Una fila por tarea y estudiante: «Hecha» (con la fecha) o «Le falta». Para llevarlo a Excel o al registro del DECE. */
@@ -403,6 +483,47 @@
       a.download = 'tareas-' + (col.codigo || 'colegio') + '.csv'; a.click();
       toast(filas.length > 1 ? 'Descargado: ' + (filas.length - 1) + ' filas.' : 'Aún no hay estudiantes en las tareas.');
     }
+    /* PDF de tareas (13/12/2026): se abre en cualquier móvil u ordenador, a diferencia del CSV */
+    function cargarLib(u, g) { return window[g] ? Promise.resolve() : new Promise(function (ok, ko) { var s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = function () { ko(new Error('No se pudo preparar el PDF. Revisa tu conexión.')); }; document.head.appendChild(s); }); }
+    async function pdfTareas() {
+      await cargarLib('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js', 'jspdf');
+      if (!(window.jspdf && window.jspdf.jsPDF && window.jspdf.jsPDF.API.autoTable)) await cargarLib('https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js', '__nada');
+      var T = (D.publicaciones || []).filter(function (p) { return p.tipo === 'tarea' && !p.retirado; }).sort(function (a, b) { return new Date(a.fecha) - new Date(b.fecha); });
+      if (!T.length) { toast('Todavía no hay tareas publicadas.'); return; }
+      var doc = new window.jspdf.jsPDF({ unit: 'pt', format: 'a4' }), W = doc.internal.pageSize.getWidth(), nom = (col.nombre || '') + (col.subtitulo ? ' ' + col.subtitulo : '');
+      var f = function (d) { if (!d) return ''; var x = new Date(d), z = function (n) { return ('0' + n).slice(-2); }; return z(x.getDate()) + '/' + z(x.getMonth() + 1) + '/' + x.getFullYear(); };
+      doc.setFillColor(22, 57, 46); doc.rect(0, 0, W, 78, 'F'); doc.setTextColor(247, 244, 236); doc.setFont('helvetica', 'bold'); doc.setFontSize(17); doc.text('Tareas del canal', 40, 38);
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.text(doc.splitTextToSize(nom, W - 80)[0] + '  ·  ' + f(new Date()), 40, 58);
+      var y = 104;
+      T.forEach(function (p) {
+        var hic = p.hicieron || [], fal = p.faltan || [], dest = p.destinatarios || (hic.length + fal.length), ent = {}; (p._ent || []).forEach(function (x) { ent[x.cliente] = (ent[x.cliente] || 0) + 1; });
+        if (y > 700) { doc.addPage(); y = 50; }
+        doc.setTextColor(20, 37, 31); doc.setFont('helvetica', 'bold'); doc.setFontSize(13); doc.text(doc.splitTextToSize(p.titulo, W - 80), 40, y); y += 16 * Math.min(2, doc.splitTextToSize(p.titulo, W - 80).length);
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); doc.setTextColor(90, 95, 90);
+        doc.text('Entrega: ' + f(p.fecha) + '   ·   Para: ' + (p.curso || 'todo el colegio') + '   ·   La hicieron ' + hic.length + ' de ' + dest + (vencido(p) ? '   ·   Plazo vencido' : ''), 40, y); y += 8;
+        var filas = hic.map(function (x) { return [x.nombre || 'Sin nombre', x.curso || '', 'Hecha', f(x.cuando), ent[x.cliente_id || x.cliente] ? String(ent[x.cliente_id || x.cliente]) : '']; })
+          .concat(fal.map(function (x) { return [x.nombre || 'Sin nombre', x.curso || '', vencido(p) ? 'Vencida sin hacer' : 'Le falta', '', '']; }));
+        doc.autoTable({ startY: y + 6, head: [['Estudiante', 'Curso', 'Estado', 'Hecha el', 'Archivos']], body: filas.length ? filas : [['Todavía no hay estudiantes en esta tarea', '', '', '', '']], margin: { left: 40, right: 40 },
+          styles: { fontSize: 9, cellPadding: 5, textColor: [37, 39, 36] }, headStyles: { fillColor: [15, 107, 92], textColor: 255 }, alternateRowStyles: { fillColor: [244, 247, 245] },
+          didParseCell: function (d) { if (d.section === 'body' && d.column.index === 2) d.cell.styles.textColor = /Hecha/.test(d.cell.raw) ? [31, 107, 69] : /Vencida/.test(d.cell.raw) ? [163, 57, 43] : [122, 91, 0]; } });
+        y = doc.lastAutoTable.finalY + 28;
+      });
+      var n = doc.getNumberOfPages(); for (var i = 1; i <= n; i++) { doc.setPage(i); doc.setFontSize(8); doc.setTextColor(140); doc.text('AURZANE OVP · Canal del colegio · página ' + i + ' de ' + n, 40, doc.internal.pageSize.getHeight() - 22); }
+      doc.save('tareas-' + (col.codigo || 'colegio') + '-' + new Date().toISOString().slice(0, 10) + '.pdf');
+      toast('PDF descargado: ' + T.length + (T.length === 1 ? ' tarea.' : ' tareas.'));
+    }
+    el.addEventListener('change', async function (ev) {
+      var inp = ev.target.closest('input[data-subir=material]'); if (!inp || !inp.files || !inp.files.length) return;
+      var card = inp.closest('.cn-card'), id = card && card.dataset.id, msg = card && card.querySelector('[data-msg-adj]'), files = [].slice.call(inp.files);
+      var mal = files.map(validarArchivo).filter(Boolean);
+      if (mal.length) { if (msg) { msg.className = 'cn-msg err'; msg.textContent = mal.join(' '); } inp.value = ''; return; }
+      try {
+        for (var i = 0; i < files.length; i++) { if (msg) { msg.className = 'cn-msg'; msg.textContent = 'Subiendo ' + (i + 1) + ' de ' + files.length + '…'; } await subirAdj(sb, col.id, id, 'material', files[i]); }
+        toast(files.length === 1 ? 'Archivo adjuntado. Tus estudiantes ya pueden descargarlo.' : files.length + ' archivos adjuntados.');
+        await cargar();
+      } catch (e) { if (msg) { msg.className = 'cn-msg err'; msg.textContent = e.message; } }
+      inp.value = '';
+    });
     function pendientes() { return PQ.filter(function (x) { return !x.respuesta && !x.oculta; }).length; }
 
     function pintar() {
@@ -426,7 +547,7 @@
       if (!act.length && !edit && P.length) h += '<div class="cn-vacio"><h3>Nada próximo publicado</h3><p>Lo anterior está abajo, en «Ya pasaron» o «Retiradas».</p><button type="button" class="cn-b p" data-acc="nueva">' + I.mas + 'Nueva publicación</button></div>';
       else if (!act.length && !edit) h += '<div class="cn-vacio"><h3>Tu canal está vacío</h3><p>Elige arriba qué quieres anunciar: la próxima charla, una feria o un plazo de inscripción. En un minuto lo verán todos tus estudiantes.</p></div>';
       else if (act.length) h += '<div class="cn-grid">' + act.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div>';
-      if (!edit && P.some(function (p) { return p.tipo === 'tarea' && !p.retirado; })) h += '<div class="cn-descargas"><button type="button" class="cn-b s" data-acc="csvTareas">' + I.ir + 'Descargar tareas (CSV): quién la hizo y a quién le falta</button></div>';
+      if (!edit && P.some(function (p) { return p.tipo === 'tarea' && !p.retirado; })) h += '<div class="cn-descargas"><button type="button" class="cn-b p s" data-acc="pdfTareas">' + I.pdf + 'Descargar tareas en PDF: quién la hizo y a quién le falta</button><button type="button" class="cn-b s" data-acc="csvTareas">Para Excel (CSV)</button></div>';
       if (pas.length) h += '<details class="cn-sec"><summary>Ya pasaron (' + pas.length + ')</summary><div class="cn-grid" style="padding:8px 0">' + pas.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
       if (ret.length) h += '<details class="cn-sec"><summary>Retiradas (' + ret.length + '): no las ven tus estudiantes</summary><div class="cn-grid" style="padding:8px 0">' + ret.map(function (p) { return tarjeta(p, 'dece', { total: D.estudiantes }); }).join('') + '</div></details>';
       h += '</div><div id="cnPanPreg" role="tabpanel" aria-labelledby="cnTabPreg"' + (tab === 'preg' ? '' : ' hidden') + '>' + preguntasHtml() + '</div></div>';
@@ -460,6 +581,7 @@
         '<label>¿Para quién?<select id="cnCur"><option value="">Todo el colegio</option>' + cursos.map(function (c) { return '<option' + (c === edit.curso ? ' selected' : '') + '>' + E(c) + '</option>'; }).join('') +
         (edit.curso && cursos.indexOf(edit.curso) < 0 ? '<option selected>' + E(edit.curso) + '</option>' : '') + '</select></label>' +
         '<div><span style="font-size:.84rem;font-weight:600;color:var(--cn-ink2)">Foto</span><div class="cn-fotos" id="cnFotos" role="group" aria-label="Elegir foto" style="margin-top:6px"></div></div>' +
+        '<label><span>Archivos <small>(opcional: la ficha de la tarea, un PDF, fotos… hasta 10 MB cada uno)</small></span><input type="file" id="cnArch" multiple accept="' + ADJ_ACEPTA + '"></label>' +
         '<label class="chk"><input type="checkbox" id="cnFij"' + (edit.fijada ? ' checked' : '') + '>Fijarla arriba del todo</label>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button type="submit" class="cn-b p">' + (edit.id ? 'Guardar cambios' : 'Publicar') + '</button><button type="button" class="cn-b" data-acc="cancelar-ed">Cancelar</button></div>' +
         '<p class="cn-msg" id="cnEdMsg" role="status" aria-live="polite"></p></div>' +
@@ -477,6 +599,13 @@
       document.getElementById('cnPrev').innerHTML = tarjeta(p, 'prev');
       document.getElementById('cnTitN').textContent = edit.titulo.length + ' / 120';
       document.getElementById('cnCueN').textContent = edit.cuerpo.length + ' / 2000';
+      var PH = { tarea: ['Ej.: Investigar tres carreras que te interesen', 'Ej.: Busca en AURZANE tres carreras, anota en qué universidades se estudian y qué nota piden. Súbelo aquí en PDF o foto.'],
+        charla: ['Ej.: Charla de la Universidad Central sobre Medicina', 'Ej.: Vienen dos estudiantes de último año a contar cómo es la carrera. Trae tus dudas.'],
+        feria: ['Ej.: Feria de universidades en el coliseo', 'Ej.: Más de 20 universidades con stands. Lleva tus preguntas y tu cédula.'],
+        beca: ['Ej.: Becas Senescyt para tercer nivel', 'Ej.: Requisitos, documentos y cómo postular. Si tienes dudas, pregúntame aquí.'],
+        plazo: ['Ej.: Último día para inscribirse en el examen de admisión', 'Ej.: Inscripción en línea. No lo dejes para el último día.'],
+        aviso: ['Ej.: Reunión con padres de familia', 'Ej.: Qué es, a quién va dirigido y qué tienen que hacer.'] }[edit.tipo] || [];
+      if (PH.length) { document.getElementById('cnTit').placeholder = PH[0]; document.getElementById('cnCue').placeholder = PH[1]; }
       document.getElementById('cnFechaL').textContent = edit.tipo === 'tarea' ? 'Fecha de entrega' : edit.tipo === 'plazo' ? 'Fecha límite' : (edit.tipo === 'charla' || edit.tipo === 'feria') ? 'Fecha y hora' : 'Fecha (opcional)';
       var fs = FOTOS[edit.tipo] || FOTOS.aviso;
       document.getElementById('cnFotos').innerHTML = fs.map(function (x, i) { return '<button type="button" data-foto="' + i + '" aria-pressed="' + ((edit.foto % fs.length) === i) + '" aria-label="Foto ' + (i + 1) + ' de ' + E(x[1]) + '"><img src="' + foto(edit.tipo, i, 200).url + '" alt=""></button>'; }).join('');
@@ -501,13 +630,17 @@
         if (edit.tipo === 'tarea' && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha de entrega de la tarea.']);
         else if ((edit.tipo === 'charla' || edit.tipo === 'feria' || edit.tipo === 'plazo') && !edit.fecha) errs.push(['cnFecha', 'Pon la fecha: tus estudiantes la necesitan para no perdérsela.']);
         if (edit.enlace && !/^(https?:\/\/)?[^\s\/$.?#][^\s]*\.[^\s]+$/i.test(edit.enlace)) errs.push(['cnEnl', 'El enlace no parece una dirección web. Cópialo desde la barra del navegador.']);
+        var arch = [].slice.call((document.getElementById('cnArch') || {}).files || []); arch.map(validarArchivo).filter(Boolean).forEach(function (m) { errs.push(['cnArch', m]); });
         if (errs.length) { msg.className = 'cn-msg err'; msg.textContent = errs.map(function (x) { return x[1]; }).join(' '); document.getElementById(errs[0][0]).focus(); return; }
         var b = f.querySelector('[type=submit]'); bloquear(b, true, edit.id ? 'Guardando…' : 'Publicando…');
         var r = await sb.rpc('canal_guardar', { p_membrete: col.id, p_id: edit.id, p_tipo: edit.tipo, p_titulo: edit.titulo.trim(), p_cuerpo: edit.cuerpo.trim(),
           p_fecha: edit.fecha, p_lugar: edit.lugar || null, p_enlace: edit.enlace || null, p_foto: edit.foto || 0, p_curso: edit.curso || null, p_fijada: edit.fijada });
         bloquear(b, false);
         if (r.error) { msg.className = 'cn-msg err'; msg.textContent = errTxt(r.error); return; }
-        toast(edit.id ? 'Cambios guardados.' : 'Publicado. Tus estudiantes ya lo ven en su portal.');
+        var fallosArch = [];
+        for (var ai = 0; ai < arch.length; ai++) { msg.className = 'cn-msg'; msg.textContent = 'Subiendo archivo ' + (ai + 1) + ' de ' + arch.length + '…'; try { await subirAdj(sb, col.id, r.data, 'material', arch[ai]); } catch (e) { fallosArch.push(e.message); } }
+        if (fallosArch.length) toast('Publicado, pero ' + fallosArch.length + (fallosArch.length === 1 ? ' archivo no se subió: ' : ' archivos no se subieron: ') + fallosArch[0] + ' Puedes adjuntarlo desde la tarjeta.', 'error');
+        else toast(edit.id ? 'Cambios guardados.' : 'Publicado. Tus estudiantes ya lo ven en su portal.');
         edit = null; tab = 'pub'; await cargar();
         var c = el.querySelector('.cn-card[data-id="' + r.data + '"]'); if (c) { c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
       });
@@ -575,6 +708,9 @@
       }
       var b = ev.target.closest('[data-acc]'); if (!b || !el.contains(b)) return;
       if (b.dataset.acc === 'csvTareas') { csvTareas(); return; }
+      if (b.dataset.acc === 'pdfTareas') { bloquear(b, true, 'Preparando el PDF…'); try { await pdfTareas(); } catch (e) { toast(e.message || 'No se pudo preparar el PDF.', 'error'); } bloquear(b, false); return; }
+      if (b.dataset.acc === 'bajar') { bajarAdj(sb, b.dataset.ruta, b.dataset.nom, toast); return; }
+      if (b.dataset.acc === 'quitar-adj') { bloquear(b, true); try { await quitarAdj(sb, b.dataset.adj); toast('Archivo quitado.'); await cargar(); } catch (e) { bloquear(b, false); toast(e.message, 'error'); } return; }
       var acc = b.dataset.acc, card = b.closest('.cn-card'), pid = card && card.dataset.id, p = pid && D ? D.publicaciones.filter(function (x) { return x.id === pid; })[0] : null;
       if (acc === 'reintentar') { el.innerHTML = '<div class="cn-vacio"><p>Cargando…</p></div>'; cargar(); return; }
       if (acc === 'mas') { var tx = card.querySelector('.cn-texto'); var ab = tx.classList.toggle('corto'); b.textContent = ab ? 'Leer todo' : 'Leer menos'; return; }
