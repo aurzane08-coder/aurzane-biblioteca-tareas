@@ -1,59 +1,59 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "conectado": true,
  "periodo": [
-  "2026-11-12",
-  "2026-12-09"
+  "2026-11-13",
+  "2026-12-10"
  ],
- "clics": 61,
- "impresiones": 97267,
+ "clics": 59,
+ "impresiones": 94903,
  "consultas": [
   [
    "umich",
    0,
-   3056,
+   3019,
    7.9
   ],
   [
    "ecpi university",
    0,
-   2332,
-   7.2
+   2300,
+   7.1
   ],
   [
    "bushnell university",
    0,
-   1992,
+   1985,
    6.1
   ],
   [
    "desales university",
    0,
-   1929,
+   1923,
    3.2
   ],
   [
    "transylvania university",
    0,
-   1909,
+   1906,
    8.0
   ],
   [
    "caldwell university",
    0,
-   1685,
+   1682,
    6.5
   ],
   [
    "middlebury college",
    0,
-   1446,
+   1443,
    7.6
   ],
   [
    "bethesda university",
    0,
-   1389,
+   1386,
    8.0
   ],
   [
@@ -65,37 +65,37 @@
   [
    "naropa university",
    0,
-   1071,
+   1070,
    7.9
   ],
   [
    "nazareth university",
    0,
-   1049,
+   1045,
    6.6
   ],
   [
    "bentley university",
    0,
-   1034,
-   6.1
+   1025,
+   6.0
   ],
   [
    "towson university",
    0,
-   992,
+   989,
    6.3
   ],
   [
    "berkeley",
    0,
-   961,
-   10.0
+   959,
+   9.9
   ],
   [
    "macalester college",
    0,
-   908,
+   905,
    6.9
   ],
   [
@@ -113,19 +113,19 @@
   [
    "millsaps college",
    0,
-   864,
+   862,
    6.0
   ],
   [
    "tiffin university",
    0,
-   859,
+   854,
    6.8
   ],
   [
    "lander university",
    0,
-   853,
+   852,
    5.0
   ],
   [
@@ -141,16 +141,16 @@
    7.7
   ],
   [
-   "viterbo university",
-   0,
-   755,
-   8.2
-  ],
-  [
    "emmanuel university",
    0,
-   753,
+   751,
    6.4
+  ],
+  [
+   "viterbo university",
+   0,
+   747,
+   8.1
   ],
   [
    "cunef university",
@@ -161,19 +161,19 @@
   [
    "crowder college",
    0,
-   737,
+   732,
    10.0
   ],
   [
    "davidson college",
    0,
-   680,
+   678,
    6.5
   ],
   [
    "greensboro college",
    0,
-   652,
+   651,
    8.6
   ],
   [
@@ -193,26 +193,26 @@
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   297,
+   314,
    9.4
   ],
   [
    "https://nexus.aurzane.com/universidades/mexico/universidad-michoacana-de-san-nicolas-de-hidalgo-umsnh/",
    0,
-   3064,
-   8.0
+   3025,
+   7.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   539,
-   10.3
+   541,
+   10.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   2417,
-   7.8
+   2385,
+   7.7
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
@@ -223,14 +223,14 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    2,
-   85,
+   90,
    9.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    2,
-   49,
-   8.0
+   50,
+   8.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
@@ -247,56 +247,50 @@
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
    0,
-   1992,
+   1985,
    6.1
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/desales-university/",
    0,
-   1929,
+   1923,
    3.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/transylvania-university/",
    0,
-   1912,
+   1909,
    8.0
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/caldwell-university/",
    0,
-   1692,
+   1689,
    6.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/middlebury-college/",
    0,
-   1472,
+   1469,
    7.8
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bethesda-university/",
    0,
-   1389,
+   1386,
    8.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   301,
-   9.2
+   304,
+   9.1
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   259,
-   11.3
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
-   1,
-   236,
-   43.4
+   272,
+   11.6
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-richmond/",
@@ -305,255 +299,291 @@
    8.2
   ],
   [
+   "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
+   1,
+   213,
+   44.4
+  ],
+  [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   208,
+   211,
    8.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-influencia.html",
    1,
-   184,
+   200,
    11.6
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
-   1,
-   161,
-   26.4
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    1,
-   160,
-   7.5
+   152,
+   7.6
   ],
   [
-   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
-   0,
-   1141,
-   16.8
+   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
+   1,
+   151,
+   25.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
    1,
-   119,
+   127,
    10.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   115,
+   117,
    10.7
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-berkeley/",
+   0,
+   1116,
+   15.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    1,
-   101,
+   102,
    10.2
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
-   1,
-   97,
-   33.0
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
-   1,
-   94,
-   10.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-delirio.html",
    1,
-   81,
+   89,
    8.8
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
+   1,
+   87,
+   10.6
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/new-york-university/",
+   1,
+   87,
+   35.2
   ]
  ],
  "paises": [
   [
    "ESP",
-   129,
-   21412,
-   27.4
+   122,
+   20573,
+   27.3
   ],
   [
    "BRA",
-   2,
-   19075,
-   13.4
+   3,
+   18794,
+   13.0
   ],
   [
    "MEX",
-   109,
-   12292,
-   16.9
+   105,
+   11805,
+   16.1
   ],
   [
    "USA",
-   23,
-   9030,
-   18.4
+   20,
+   8798,
+   18.2
   ],
   [
    "ECU",
-   53,
-   6639,
-   13.6
+   49,
+   6221,
+   13.7
   ],
   [
    "PER",
-   56,
-   5398,
-   11.0
+   52,
+   5278,
+   10.8
   ],
   [
    "ARG",
-   33,
-   5119,
-   17.6
+   29,
+   4963,
+   17.2
   ],
   [
    "COL",
-   33,
-   4871,
-   20.5
+   31,
+   4373,
+   17.4
   ],
   [
    "CHL",
-   20,
-   2922,
-   18.1
+   21,
+   2811,
+   17.7
   ],
   [
    "VEN",
-   18,
-   1864,
-   16.3
-  ],
-  [
-   "RUS",
-   2,
-   1782,
-   12.2
+   19,
+   1813,
+   15.5
   ],
   [
    "BGD",
    0,
-   1774,
-   8.1
+   1751,
+   7.7
+  ],
+  [
+   "RUS",
+   2,
+   1747,
+   11.0
   ],
   [
    "BOL",
-   14,
-   1468,
-   11.8
+   15,
+   1427,
+   11.9
   ],
   [
    "ITA",
    2,
-   1252,
-   20.6
-  ],
-  [
-   "DEU",
-   3,
-   1111,
-   19.8
+   1222,
+   19.9
   ],
   [
    "DOM",
    12,
-   1098,
-   9.7
+   1089,
+   9.5
+  ],
+  [
+   "DEU",
+   3,
+   1074,
+   19.3
   ],
   [
    "BEL",
    0,
    807,
-   6.9
+   6.8
   ],
   [
    "UKR",
    1,
-   783,
-   12.1
+   765,
+   11.7
   ],
   [
    "GBR",
    2,
-   767,
-   16.3
+   749,
+   16.0
   ],
   [
    "PRY",
    6,
-   708,
-   12.1
+   687,
+   12.3
   ],
   [
    "PAN",
-   5,
-   586,
+   4,
+   560,
    13.1
   ],
   [
    "URY",
-   10,
-   565,
+   9,
+   550,
    12.6
   ],
   [
    "GTM",
    6,
-   556,
-   15.1
+   528,
+   14.3
   ],
   [
    "CAN",
    3,
-   519,
-   16.9
+   507,
+   16.1
   ],
   [
    "BGR",
    0,
-   490,
-   6.7
+   488,
+   6.6
   ],
   [
    "NLD",
    1,
-   482,
-   21.8
+   473,
+   21.2
   ],
   [
    "CRI",
-   6,
-   471,
-   14.2
+   5,
+   457,
+   14.1
   ],
   [
    "SLV",
    4,
-   440,
-   16.6
+   420,
+   16.2
   ],
   [
    "POL",
    1,
-   367,
-   20.2
+   360,
+   19.7
   ],
   [
-   "HND",
-   5,
-   353,
-   12.7
+   "TUR",
+   2,
+   340,
+   12.0
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-13",
+   "Costa Rica",
+   "Las 5 Universidades Públicas de Costa Rica: Carreras y Admisión"
+  ],
+  [
+   "2026-12-13",
+   "Costa Rica",
+   "Carreras Universitarias en Costa Rica: Cómo Elegir tu Vocación"
+  ],
+  [
+   "2026-12-13",
+   "Colombia",
+   "Universidades de Cali: guía de pregrados y acreditación en Colombia"
+  ],
+  [
+   "2026-12-13",
+   "Colombia",
+   "Cómo controlar la ansiedad ante los exámenes Saber 11 en Colombia"
+  ],
+  [
+   "2026-12-13",
+   "Perú",
+   "¿Cómo elegir carrera? Test vocacional para jóvenes en Perú"
+  ],
+  [
+   "2026-12-13",
+   "Perú",
+   "Métodos de estudio universitarios: Guía para estudiantes en Perú"
+  ],
   [
    "2026-12-12",
    "Panamá",
@@ -583,40 +613,18 @@
    "2026-12-12",
    "Estados Unidos (hispanohablantes)",
    "Cómo funcionan los Community Colleges en Estados Unidos"
-  ],
-  [
-   "2026-12-11",
-   "República Dominicana",
-   "Pruebas Nacionales y universidad: elige tu carrera ideal en RD"
-  ],
-  [
-   "2026-12-11",
-   "República Dominicana",
-   "Cómo superar la adversidad en República Dominicana: guía práctica"
-  ],
-  [
-   "2026-12-11",
-   "Ecuador",
-   "Análisis psicológico y lecciones de Volar sobre el pantano"
-  ],
-  [
-   "2026-12-11",
-   "México",
-   "Los dones de la imperfección: cómo superar el miedo en México"
-  ],
-  [
-   "2026-12-09",
-   "Cuba",
-   "Psicología de la persuasión aplicada al estudio en Cuba"
-  ],
-  [
-   "2026-12-09",
-   "Cuba",
-   "El camino de las lágrimas: guía de duelo en Cuba"
   ]
  ],
- "fichas_ampliadas": 45,
+ "fichas_ampliadas": 48,
  "cambios_titulos": [
+  [
+   "2026-12-13",
+   "https://aurzane.com/biblioteca/libro/ref-delirio.html",
+   "Delirio, de Laura Restrepo: resumen e ideas clave",
+   "Delirio, de Laura Restrepo: sinopsis, de qué trata y resumen",
+   null,
+   0.0112
+  ],
   [
    "2026-12-12",
    "https://nexus.aurzane.com/universidades/estados-unidos/hamilton-college/",
@@ -728,17 +736,49 @@
    "Walsh College: admisión, costes y becas | AURZANE",
    null,
    0.0
-  ],
-  [
-   "2026-12-05",
-   "https://nexus.aurzane.com/universidades/italia/universita-degli-studi-di-catania/",
-   "Università degli Studi di Catania: n.º 426 del mundo",
-   "Universidad de Catania: datos y ranking | AURZANE",
-   null,
-   0.0
   ]
  ],
  "temas_nuevos": [
+  [
+   "2026-12-13",
+   "5 universidades publicas de costa rica",
+   "Las 5 Universidades Públicas de Costa Rica: Carreras y Admisión"
+  ],
+  [
+   "2026-12-13",
+   "carreras universitarias en costa rica",
+   "Carreras Universitarias en Costa Rica: Cómo Elegir tu Vocación"
+  ],
+  [
+   "2026-12-13",
+   "universidades de Cali",
+   "Universidades de Cali: guía de pregrados y acreditación en Colombia"
+  ],
+  [
+   "2026-12-13",
+   "cómo controlar la ansiedad ante los exámenes Saber 11",
+   "Cómo controlar la ansiedad ante los exámenes Saber 11 en Colombia"
+  ],
+  [
+   "2026-12-13",
+   "como elegir carrera universitaria test",
+   "¿Cómo elegir carrera? Test vocacional para jóvenes en Perú"
+  ],
+  [
+   "2026-12-13",
+   "metodos de estudio para la universidad",
+   "Métodos de estudio universitarios: Guía para estudiantes en Perú"
+  ],
+  [
+   "2026-12-13",
+   "presupuesto reforma casa",
+   "Cómo calcular el presupuesto para la reforma de tu casa paso a paso"
+  ],
+  [
+   "2026-12-13",
+   "polonia universidades",
+   "Estudiar en Polonia: Guía de universidades, requisitos y opciones"
+  ],
   [
    "2026-12-12",
    "universidad tecnologica de panama",
@@ -748,46 +788,6 @@
    "2026-12-12",
    "universidades privadas en panama",
    "Cómo elegir entre las universidades privadas en Panamá: guía completa"
-  ],
-  [
-   "2026-12-12",
-   "ansiedad ante examenes ingreso universidad consejos",
-   "Superar la ansiedad en exámenes de ingreso a la universidad en Argentina"
-  ],
-  [
-   "2026-12-12",
-   "como elegir carrera universitaria test vocacional argentina",
-   "Orientación vocacional en Argentina: ¿cómo elegir carrera sin equivocarse?"
-  ],
-  [
-   "2026-12-12",
-   "escuelas tecnicas en estados unidos",
-   "Guía de escuelas técnicas y carreras cortas en Estados Unidos"
-  ],
-  [
-   "2026-12-12",
-   "community colleges en estados unidos",
-   "Cómo funcionan los Community Colleges en Estados Unidos"
-  ],
-  [
-   "2026-12-12",
-   "iberoamericana carreras",
-   "Oferta académica y carreras en la Universidad Iberoamericana"
-  ],
-  [
-   "2026-12-12",
-   "polonia universidad",
-   "Estudiar en Polonia: Guía de universidades y carreras"
-  ],
-  [
-   "2026-12-12",
-   "cambridge universidades",
-   "Cómo entrar en la Universidad de Cambridge: Guía completa"
-  ],
-  [
-   "2026-12-12",
-   "presupuesto de reforma",
-   "Cómo calcular el presupuesto de una reforma sin sorpresas"
   ]
  ]
 }

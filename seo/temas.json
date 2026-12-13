@@ -1,81 +1,5 @@
 [
  {
-  "consulta": "universidades en puebla",
-  "titulo": "Guía de Universidades en Puebla: Oferta Educativa y Elegir Carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-11-17"
- },
- {
-  "consulta": "carl rogers el proceso de convertirse en persona",
-  "titulo": "El Proceso de Convertirse en Persona de Carl Rogers: Resumen y Claves",
-  "mundo": "mind",
-  "test": "autoestima",
-  "oferta": "libros",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-11-17"
- },
- {
-  "consulta": "universidades en manta",
-  "titulo": "Universidades en Manta y guía para elegir carrera en Ecuador",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-17"
- },
- {
-  "consulta": "volar sobre el pantano",
-  "titulo": "Análisis y reflexión de Volar sobre el pantano para jóvenes en Ecuador",
-  "mundo": "learn",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-17"
- },
- {
-  "consulta": "carreras de universidad",
-  "titulo": "Cómo elegir una carrera universitaria: Guía de orientación vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "calculadora de edad",
-  "titulo": "Calculadora de edad cronológica y desarrollo vital en psicología",
-  "mundo": "mind",
-  "test": "",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "institutos en quito",
-  "titulo": "Guía de institutos y universidades en Quito para tu futuro",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "carreras tecnicas",
-  "titulo": "Carreras técnicas en Estados Unidos: opciones con alta demanda laboral",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "USA",
-  "pais_nombre": "Estados Unidos (hispanohablantes)",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
-  "fecha": "2026-11-18"
- },
- {
   "consulta": "estres",
   "titulo": "Cómo manejar el estrés académico y laboral en Estados Unidos",
   "mundo": "mind",
@@ -1866,5 +1790,85 @@
   "pais_nombre": "Panamá",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-12"
+ },
+ {
+  "consulta": "polonia universidades",
+  "titulo": "Estudiar en Polonia: Guía de universidades, requisitos y opciones",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "presupuesto reforma casa",
+  "titulo": "Cómo calcular el presupuesto para la reforma de tu casa paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "metodos de estudio para la universidad",
+  "titulo": "Métodos de estudio universitarios: Guía para estudiantes en Perú",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "test",
+  "pais": "PER",
+  "pais_nombre": "Perú",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "como elegir carrera universitaria test",
+  "titulo": "¿Cómo elegir carrera? Test vocacional para jóvenes en Perú",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PER",
+  "pais_nombre": "Perú",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "cómo controlar la ansiedad ante los exámenes Saber 11",
+  "titulo": "Cómo controlar la ansiedad ante los exámenes Saber 11 en Colombia",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "universidades de Cali",
+  "titulo": "Universidades de Cali: guía de pregrados y acreditación en Colombia",
+  "mundo": "nexus",
+  "test": "",
+  "oferta": "universidades",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "carreras universitarias en costa rica",
+  "titulo": "Carreras Universitarias en Costa Rica: Cómo Elegir tu Vocación",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "test",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "5 universidades publicas de costa rica",
+  "titulo": "Las 5 Universidades Públicas de Costa Rica: Carreras y Admisión",
+  "mundo": "nexus",
+  "test": "",
+  "oferta": "universidades",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-13"
  }
 ]
