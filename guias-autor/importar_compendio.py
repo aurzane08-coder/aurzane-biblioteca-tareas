@@ -68,6 +68,8 @@ def importar(docx, slug, tema):
     capitulos = []
     for c in caps:
         h = a_html('\n'.join(c['md']))
+        # las tablas de casos (etiqueta | texto) traen anchos de Word que parten la etiqueta en sílabas: se deja que el navegador reparta
+        h = re.sub(r'<colgroup>.*?</colgroup>', '', h, flags=re.S); h = re.sub(r'(<table[^>]*?) style="width:[^"]*"', r'\1', h)
         tit = re.sub(r'^(Módulo\s+[IVXLC]+|[IVXLC]+|[A-H]|\d+)\.\s+', '', c['titulo'])   # el número del capítulo ya lo pone la plantilla
         if re.sub(r'<[^>]+>', '', h).strip(): capitulos.append({'titulo': tit[:1].upper() + tit[1:], 'html': h})
     return {'slug': slug, 'titulo': titulo, 'subtitulo': subt, 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'},

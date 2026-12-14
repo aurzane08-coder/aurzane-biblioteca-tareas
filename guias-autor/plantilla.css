@@ -194,3 +194,4 @@ th{text-align:left}
 .flujo .paso:last-child{margin-bottom:0}
 .flujo b{display:block;color:var(--violeta);font-size:8.6pt;margin-bottom:1mm}
 .flujo span{display:block;font-size:9.6pt;line-height:1.45}
+.cap td:first-child{min-width:24mm;hyphens:manual}
