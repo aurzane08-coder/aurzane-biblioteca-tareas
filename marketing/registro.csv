@@ -1724,3 +1724,5 @@
 2026-12-14,3,pinterest,frase-33837cba,feed,
 2026-12-14,3,telegram,frase-ce380c34,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
 2026-12-14,3,mastodon,frase-66374b06,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-14,3,telegram,frase-ce380c34,ok,270
+2026-12-14,3,mastodon,frase-66374b06,ok,https://mastodon.social/@auzane/117785139756277814
