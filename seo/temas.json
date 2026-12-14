@@ -1,110 +1,5 @@
 [
  {
-  "consulta": "estres",
-  "titulo": "Cómo manejar el estrés académico y laboral en Estados Unidos",
-  "mundo": "mind",
-  "test": "estres",
-  "oferta": "libros",
-  "pais": "USA",
-  "pais_nombre": "Estados Unidos (hispanohablantes)",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "orientacion vocacional argentina",
-  "titulo": "Test de orientación vocacional en Argentina: ¿cómo elegir carrera?",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "ansiedad examenes finales facultad",
-  "titulo": "Cómo superar la ansiedad por los exámenes en la facultad en Argentina",
-  "mundo": "learn",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-11-18"
- },
- {
-  "consulta": "cuantas universidades hay en medellin",
-  "titulo": "Universidades en Medellín: guía completa para elegir carrera en Colombia",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-19"
- },
- {
-  "consulta": "universidades en bogota",
-  "titulo": "Estudiar en Bogotá: oferta académica y cómo elegir universidad en Colombia",
-  "mundo": "nexus",
-  "test": "autoeficacia",
-  "oferta": "universidades",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-19"
- },
- {
-  "consulta": "orientacion vocacional peru",
-  "titulo": "Cómo elegir carrera en Perú: guía de orientación vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-19"
- },
- {
-  "consulta": "ansiedad examenes universidad peru",
-  "titulo": "Cómo superar la ansiedad por exámenes en la universidad en Perú",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-19"
- },
- {
-  "consulta": "el cerebro emocional",
-  "titulo": "El cerebro emocional: cómo las emociones influyen en tus decisiones",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "connecticut universidades",
-  "titulo": "Universidades en Connecticut: guía de opciones y oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "escocia universidades",
-  "titulo": "Estudiar en Escocia: guía completa de universidades y carreras",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "estudio de ingeniería en la comunidad de madrid",
-  "titulo": "Estudiar ingeniería en la Comunidad de Madrid: guía de carreras",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-20"
- },
- {
   "consulta": "carreras universitarias en medellin antioquia",
   "titulo": "Carreras universitarias en Medellín y Antioquia: guía de oferta",
   "mundo": "nexus",
@@ -1870,5 +1765,106 @@
   "pais_nombre": "Costa Rica",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-13"
+ },
+ {
+  "consulta": "nihon university",
+  "titulo": "Nihon University: carreras, admisión y guía para estudiar en Japón",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "pratt institute",
+  "titulo": "Pratt Institute: programas de arte y diseño, admisión y costes",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "politecnico di milano",
+  "titulo": "Politécnico de Milán: carreras, requisitos de admisión y becas",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "licenciaturas en milán",
+  "titulo": "Estudiar en Milán: mejores universidades, licenciaturas y requisitos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "northwestern university",
+  "titulo": "Northwestern University: oferta académica, requisitos y vida de campus",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "universidades en concepcion",
+  "titulo": "Universidades en Concepción: Opciones y Vida Estudiantil en el Biobío",
+  "mundo": "nexus",
+  "test": "",
+  "oferta": "universidades",
+  "pais": "CHL",
+  "pais_nombre": "Chile",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "carreras universitarias en chile",
+  "titulo": "Cómo Elegir Carreras Universitarias en Chile: Claves de Orientación",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "test",
+  "pais": "CHL",
+  "pais_nombre": "Chile",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "que carrera estudiar en venezuela",
+  "titulo": "¿Qué carrera estudiar en Venezuela? Guía de orientación vocacional",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "test",
+  "pais": "VEN",
+  "pais_nombre": "Venezuela",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "estudiar en el extranjero desde venezuela",
+  "titulo": "Cómo estudiar en el extranjero desde Venezuela: Guía académica",
+  "mundo": "nexus",
+  "test": "",
+  "oferta": "universidades",
+  "pais": "VEN",
+  "pais_nombre": "Venezuela",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "universidades privadas el salvador",
+  "titulo": "Guía para elegir universidad y carrera en El Salvador",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "SLV",
+  "pais_nombre": "El Salvador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "como prepararse para la prueba avanzo",
+  "titulo": "Estrategias de estudio para la prueba AVANZO en El Salvador",
+  "mundo": "learn",
+  "test": "estres",
+  "oferta": "test",
+  "pais": "SLV",
+  "pais_nombre": "El Salvador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-14"
  }
 ]
