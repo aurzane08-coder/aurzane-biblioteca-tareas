@@ -26,7 +26,20 @@ def libre(lic):
     return 'DOMINIO' in lic or (lic.startswith('CC') and not re.search(r'\bNC\b|-NC', lic))
 
 
-js = urllib.request.urlopen('https://aurzane.com/biblioteca/catalogo.js', timeout=90).read().decode('utf-8')
+def catalogo():
+    """SiteGround a veces corta un rato las peticiones desde GitHub (403 o página vacía): se reintenta antes de fallar."""
+    import time
+    for i in range(8):
+        try:
+            rq = urllib.request.Request('https://aurzane.com/biblioteca/catalogo.js', headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AURZANE-telegram'})
+            js = urllib.request.urlopen(rq, timeout=90).read().decode('utf-8')
+            if '{' in js and '"libros"' in js: return js
+        except Exception as e: print('catálogo no disponible:', e)
+        time.sleep(30 * (i + 1))
+    raise SystemExit('El catálogo de la biblioteca no respondió en 18 minutos')
+
+
+js = catalogo()
 B = json.loads(js[js.index('{'):js.rstrip().rstrip(';').rindex('}') + 1])
 temas = {str(t['n']): t['nombre'] for t in B['temas']}
 libros = [l for l in B['libros'] if l.get('tipo') == 'pdf' and l.get('pdf')]
