@@ -1722,3 +1722,5 @@
 2026-12-14,3,instagram,frase-ff6fe1ad,ok,18121736380822435
 2026-12-14,3,facebook,frase-c0ffa5f4,ok,1443447477779019
 2026-12-14,3,pinterest,frase-33837cba,feed,
+2026-12-14,3,telegram,frase-ce380c34,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-14,3,mastodon,frase-66374b06,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
