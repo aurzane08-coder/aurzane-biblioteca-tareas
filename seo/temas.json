@@ -1,34 +1,5 @@
 [
  {
-  "consulta": "carreras universitarias en medellin antioquia",
-  "titulo": "Carreras universitarias en Medellín y Antioquia: guía de oferta",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "cuantas universidades hay en concepcion",
-  "titulo": "Universidades en Concepción: Guía completa de educación superior en Chile",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "cuantas universidades hay en temuco",
-  "titulo": "Universidades en Temuco: Oferta académica y opciones para estudiar en Chile",
-  "mundo": "nexus",
-  "test": "autoeficacia",
-  "oferta": "universidades",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-20"
- },
- {
   "consulta": "el proceso de convertirse en persona carl rogers",
   "titulo": "El proceso de convertirse en persona: Guía para venezolanos",
   "mundo": "mind",
@@ -1865,6 +1836,27 @@
   "pais": "SLV",
   "pais_nombre": "El Salvador",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "el cerebro emocional",
+  "titulo": "Cómo funciona el cerebro emocional: claves de inteligencia emocional",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "psicóloga prevención suicidio pozuelo",
+  "titulo": "Prevención del suicidio: señales de alerta y dónde buscar ayuda",
+  "mundo": "mind",
+  "test": "depresion",
+  "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "connecticut universidades",
+  "titulo": "Universidades en Connecticut: guía completa de oferta académica",
+  "mundo": "nexus",
+  "test": "vocacional",
   "fecha": "2026-12-14"
  }
 ]
