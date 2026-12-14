@@ -25,9 +25,48 @@ CORTES = [   # (expresión de la línea donde empieza la parte, título de la pa
 CORRECCIONES = {'universiarios': 'universitarios', 'sufri un': 'sufrió un', 'haber reledo': 'haber releído', 'Pr ovoca': 'Provoca',
                 'exámen de admision': 'examen de admisión', 'queel': 'que el', 'sustituyea': 'sustituye a', 'pensarén': 'pensarán'}
 # restos de borradores hechos con un asistente que se colaron en el Word («¡Entendido!», «Aquí tienes la propuesta…»): fuera
-RESTOS = re.compile(r'^\s*(¡?Entendido\b|¡?Perfecto[,!]\s*aquí|Aquí tienes\b|A continuación tienes\b|Claro, aquí\b|¿Quieres que\b|Si quieres,? (puedo|te)\b|Espero que (esto|te)\b)', re.I)
+RESTOS = re.compile(r'^\s*(¡?Entendido\b|¡?Perfecto[,!]\s*aquí|Aquí tienes\b|A continuación tienes\b|Claro, aquí\b|¿Quieres que\b|Si quieres,? (puedo|te)\b|Espero que (esto|te)\b|A continuación se presentan las\s+\**referencias)', re.I)
 FLECHA = re.compile(r'^\s*[│|▼↓⬇]\s*$')
 ETIQ = re.compile(r'^\s*\\?\[([^\]\\]+)\\?\]\s*$')
+
+
+FLECHA_SOLA = re.compile(r'^\s*((\\[|^]|[│▼▲↓⬇]|v)\s*)+$')                 # flechas sueltas de un dibujo (\| \^ v │ ▼)
+MARCO = re.compile(r'^\s*(\+(\\-|-)+\+\s*)+$')                              # +\-\-\-+ escrito a mano (no es una tabla de Word)
+FILA_MARCO = re.compile(r'^\s*\\\|.*\\\|\s*$')                                # \| texto \| dentro de un marco escrito a mano
+
+
+def sin_dibujos(lineas):
+    """Dibujos hechos con caracteres en el Word: flechas sueltas fuera; marcos +---+ con texto dentro pasan a recuadros
+    (varios marcos en fila unidos por ───► son pasos de un esquema); un marco vacío con «[ Espacio para… ]» es un recuadro
+    en blanco para escribir o dibujar. Las tablas de verdad (+---+ sin escapar) no se tocan."""
+    out, i = [], 0
+    while i < len(lineas):
+        l = lineas[i]
+        if FLECHA_SOLA.match(l): i += 1; continue
+        if MARCO.match(l) and '\\-' in l:
+            filas, j = [], i + 1
+            while j < len(lineas) and (not lineas[j].strip() or FILA_MARCO.match(lineas[j])):
+                if lineas[j].strip(): filas.append(lineas[j])
+                j += 1
+            if j < len(lineas) and MARCO.match(lineas[j]): j += 1
+            celdas = [[c.strip() for c in re.split(r'\\\|', f)[1:-1]] for f in filas]
+            celdas = [[c for c in fila if c and not re.fullmatch(r'[─—\-]*[►>]', c)] for fila in celdas]
+            celdas = [f for f in celdas if f]
+            if not celdas: i = j; continue
+            ancho = max(len(f) for f in celdas)
+            if ancho == 1 and len(celdas) == 1 and re.match(r'^\\?\[', celdas[0][0]):
+                out += ['', f'<div class="espacio-dibujo">{html.escape(re.sub(r"^\\?\[\s*|\s*\\?\]$", "", celdas[0][0]))}</div>', '']
+            else:
+                pasos = [' '.join(f[k] for f in celdas if k < len(f)).strip() for k in range(ancho)]
+                def paso(t):
+                    m = re.match(r'^([A-Z0-9]\.\s*[^|]{2,40}?)\s{1,}(?=[A-ZÁÉÍÓÚÑ])', t)
+                    return f'<div class="paso"><b>{html.escape(m.group(1))}</b><span>{html.escape(t[m.end():])}</span></div>' if m else f'<div class="paso"><span>{html.escape(t)}</span></div>'
+                out += ['', '<div class="flujo">' + ''.join(paso(t) for t in pasos) + '</div>', '']
+            i = j; continue
+        if not l.lstrip().startswith(('|', '+')):            # fuera de las tablas de Word (su ancho no se puede tocar)
+            l = re.sub(r'(?<![\w\\])\\?\[\s+([A-ZÁÉÍÓÚÑ][^\]]{2,60}?)\s+\\?\]', r'**\1**', l)   # [ PUNTO DE ELECCIÓN ] → negrita
+        out.append(l); i += 1
+    return out
 
 
 def flujos(lineas):
@@ -92,6 +131,8 @@ def a_html(md):
     h = EMOJI.sub('', h)
     h = re.sub(r'\s*—\s*', ', ', h).replace('–', '-')
     h = re.sub(r'<p>\s*</p>', '', h)
+    h = re.sub(r'\[\s*(Cumplido|Hecho|x|X)?\s*\]', '☐', h)
+    h = re.sub(r'\*\*([^*<>]{1,200}?)\*\*', r'<strong>\1</strong>', h)   # negritas que pandoc no cerró (espacios dentro)   # casillas escritas a mano, también dentro de tablas
     # celda de cabecera unida en Word con las columnas escritas a mano («A | B | C |»): una cabecera por columna
     h = re.sub(r'<th colspan="\d+">(.*?)</th>', lambda m: ''.join(f'<th>{x.strip().rstrip("|").strip()}</th>' for x in m.group(1).split(' | ') if x.strip(' |')) if ' | ' in m.group(1) else m.group(0), h)
     h = re.sub(r'(?<![\w*])\*\*\s*\*\*(?![\w*])|(?<=>)\*\*|\*\*(?=<)', '', h)   # negritas de Word que pandoc deja sueltas en celdas
@@ -243,13 +284,15 @@ def importar(docx, slug, tema):
         md = '\n'.join(ml)
     else:
         print(f'  aviso: {len(hojas_d)} hojas en el Word y {len(hojas_m)} en el texto; se dejan como texto', file=sys.stderr)
+    # fórmulas escritas como LaTeX dentro del texto (\\[ \\text{…} = … \\]): se dejan como una línea en negrita y legible
+    md = re.sub(r'\\\\\\\[(.+?)\\\\\\\]', lambda m: '\n<p class="formula">' + html.escape(re.sub(r'\\\\(text|mathrm)\{([^}]*)\}', r'\2', m.group(1)).replace('\\\\times', '×').replace('\\\\cdot', '·').strip()) + '</p>\n', md)
     md = re.sub(r'\\text\{([^}]*)\}', r'\1', md)
     md = md.replace('\\approx', '≈').replace('\\times', '×').replace('\\leq', '≤').replace('\\geq', '≥')
     md = re.sub(r'_\{([^}]*)\}', r' \1', md)
     md = md.replace('\\rightarrow', '→').replace('\\leftarrow', '←').replace('\\(', '').replace('\\)', '')
     for mal, bien in CORRECCIONES.items(): md = md.replace(mal, bien)
     md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
-    lineas = flujos([l for l in md.split('\n') if not RESTOS.match(l)])
+    lineas = sin_dibujos(flujos([l for l in md.split('\n') if not RESTOS.match(l)]))
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
     titulo = frase(titulo.replace('Como preparar el exámen de admision', 'Cómo preparar el examen de admisión'))
     fin = next((i for i, l in enumerate(lineas) if re.search(FIN, l)), len(lineas))
@@ -275,7 +318,7 @@ def importar(docx, slug, tema):
                for x in re.findall(r'^(?:\d+\.|-)\s+(.+(?:\n(?!\d+\.\s|-\s).+)*)', refs, flags=re.M)]
     cita = re.search(r'«([^»]+)»', resto)
     sin = re.split(r'(?i)(?:sinopsis|resumen breve)[^\n]*\n', resto)
-    sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[-1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
+    sinopsis = [re.sub(r'^#+\s*', '', EMOJI.sub('', re.sub(r'\*\*|\*|\\', '', p))).strip() for p in sin[-1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
     intro = [p for p in sinopsis if not re.match(r'^(En esta obra|A través de)', p)][:3]
     return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
             'mundo': 'learn', 'fecha': os.environ.get('FECHA_CUADERNO', '2026-12-07'), 'fotos_capitulos': True, 'pausas': [{'tras': 4}, {'tras': 9}], 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,

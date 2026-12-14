@@ -195,3 +195,5 @@ th{text-align:left}
 .flujo b{display:block;color:var(--violeta);font-size:8.6pt;margin-bottom:1mm}
 .flujo span{display:block;font-size:9.6pt;line-height:1.45}
 .cap td:first-child{min-width:24mm;hyphens:manual}
+.espacio-dibujo{border:1.2px dashed color-mix(in srgb,var(--violeta) 55%,white);border-radius:3mm;min-height:55mm;margin:4mm 0;padding:3mm 4mm;color:var(--pizarra);font-size:8.5pt;font-style:italic}
+.formula{font-weight:700;text-align:center;background:var(--lavanda);border-radius:2.5mm;padding:2.5mm 4mm;margin:3mm 0;color:var(--tinta)}
