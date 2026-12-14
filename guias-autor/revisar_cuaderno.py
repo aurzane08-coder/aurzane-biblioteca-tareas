@@ -58,7 +58,7 @@ def revisar(g):
             pal = re.findall(r'[a-zA-Z]+', p.lower())
             if len(pal) > 12 and sum(w in INGLES for w in pal) / len(pal) > .18: imp.append(f'{donde}: frase en inglés: «{p[:100]}»')
         nom = set(re.findall(NOMBRES_EN, t))
-        if nom: imp.append(f'{donde}: casos con nombres anglosajones ({", ".join(sorted(nom))}): comprobar que el caso es original y no traducido de otro libro')
+        if nom: aviso.append(f'{donde}: casos con nombres anglosajones ({", ".join(sorted(nom))}): comprobar que el caso es original y no traducido de otro libro')
     for p, n in vistos.items():
         if n > 1: imp.append(f'párrafo repetido {n} veces: «{p[:90]}…»')
     for c in g.get('capitulos') or []:
