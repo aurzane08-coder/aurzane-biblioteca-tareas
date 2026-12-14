@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13",
+ "generado": "2026-12-14",
  "productos": [
   {
    "id": "test-personalidad",
@@ -56576,6 +56576,87 @@
    "emoji": "",
    "foto_q": "rain drops window",
    "alta": "2026-12-12"
+  },
+  {
+   "id": "cur-8e625ff077",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que el estrés no siempre te perjudica?",
+   "ganchos": [
+    "¿Sabías que el estrés no siempre te perjudica?",
+    "¿Sabías que el estrés no siempre te perjudica? 🧠",
+    "Segun la American Psychological Association, cambiar tu mentalidad sobre el estrés reduce "
+   ],
+   "texto": "Segun la American Psychological Association, cambiar tu mentalidad sobre el estrés reduce sus efectos negativos. El estudio de Alia y colaboradores en 2011 demostró que ver la respuesta al estrés como algo útil para afrontar retos mejora el rendimiento y la salud cardiovascular. No es eliminarlo, sino cómo lo interpretas.\n\nFuente: Alia et al., 2011",
+   "hashtags": [
+    "psicologia",
+    "estres",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Segun la American Psychological Association, cambiar tu mentalidad sobre el estrés reduce sus efectos negativos.",
+   "alta": "2026-12-14"
+  },
+  {
+   "id": "cur-1e83d59ec2",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13855519/",
+   "titulo": "¿Funciona la acupuntura contra la depresión post ictus?",
+   "ganchos": [
+    "¿Funciona la acupuntura contra la depresión post ictus?",
+    "¿Funciona la acupuntura contra la depresión post ictus? 🧠",
+    "Una revisión analizó terapias con acupuntura para la depresión tras un ictus y comparó su "
+   ],
+   "texto": "Una revisión analizó terapias con acupuntura para la depresión tras un ictus y comparó su eficacia. El estudio revisó ensayos clínicos aleatorizados para evaluar cómo estas técnicas basadas en acupuntura ayudan en la salud mental tras sufrir un derrame cerebral. Es una investigación relevante dentro de la neurología clínica.\n\nFuente: Frontiers in Neurology",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una revisión analizó terapias con acupuntura para la depresión tras un ictus y comparó su eficacia.",
+   "alta": "2026-12-14"
+  },
+  {
+   "id": "cur-5b3e3b4519",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13861241/",
+   "titulo": "¿Los omega-3 combaten la depresión?",
+   "ganchos": [
+    "¿Los omega-3 combaten la depresión?",
+    "¿Los omega-3 combaten la depresión? 🧠",
+    "Los ácidos grasos omega-3 tienen un papel clave en la biología de la depresión y su regula"
+   ],
+   "texto": "Los ácidos grasos omega-3 tienen un papel clave en la biología de la depresión y su regulación cerebral. Estudios recientes señalan que estas grasas modulan procesos inflamatorios y neurotransmisores implicados en el estado de ánimo. Su correcta presencia en el organismo apoya la salud mental de forma significativa.\n\nFuente: Nutrients",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "nutricion",
+    "bienestar",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Los ácidos grasos omega-3 tienen un papel clave en la biología de la depresión y su regulación cerebral.",
+   "alta": "2026-12-14"
   },
   {
    "id": "cur-06c6cccccc",
