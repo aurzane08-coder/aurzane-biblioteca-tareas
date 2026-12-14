@@ -2539,7 +2539,379 @@
 "http://data.europa.eu/esco/occupation/a92a3e24-93f0-42b3-9ebb-d2d7d8a72cc5",
 "http://data.europa.eu/esco/occupation/1738173e-ef9c-4222-88c8-b6aa9bad3cf7"
 ],
-"zootecnista": []
+"zootecnista": [],
+"geography (bsc)": [
+"http://data.europa.eu/esco/occupation/bac64fa2-dcd6-47bb-8e5c-04e04a86a199"
+],
+"electrical and electronic engineering (beng)": [
+"http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22",
+"http://data.europa.eu/esco/occupation/4d34a9ee-2653-4da0-bef7-f59294577224",
+"http://data.europa.eu/esco/occupation/8c0f59c9-9a47-42e7-8287-aab19df4e6ab",
+"http://data.europa.eu/esco/occupation/35d41f4f-334b-452e-9e31-99f376302493",
+"http://data.europa.eu/esco/occupation/e69697d0-2639-4aad-b73a-05e0b98357b1"
+],
+"biochemistry (bsc)": [
+"http://data.europa.eu/esco/occupation/6df6c5cb-c1a2-42c8-acd0-1ee5563c36c1",
+"http://data.europa.eu/esco/occupation/95324a4a-a5ea-4d89-8ede-4422ccb46a28",
+"http://data.europa.eu/esco/occupation/f3b99acc-b212-45cf-bb4f-7b83cc6f0d71"
+],
+"civil engineering (beng)": [
+"http://data.europa.eu/esco/occupation/d7d986e1-7333-431b-9719-0c5c6939e360",
+"http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
+"http://data.europa.eu/esco/occupation/44508e7b-f56b-4bfb-9cd6-879838aecd94",
+"http://data.europa.eu/esco/occupation/30aef4c6-49ca-4464-bf82-78ed88b3eb9b",
+"http://data.europa.eu/esco/occupation/3dab5c3f-84d0-4d52-901d-dd262eaea509"
+],
+"physiotherapy (bsc)": [
+"http://data.europa.eu/esco/occupation/a317e9c2-62d5-4a24-8ad4-5cb7b9db3f3b",
+"http://data.europa.eu/esco/occupation/f88124d7-ee7e-4d21-9036-0658b496c119"
+],
+"business management (ba)": [
+"http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+"http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97",
+"http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed",
+"http://data.europa.eu/esco/occupation/4f49df98-98b8-4a9e-98ad-9c5557817eba",
+"http://data.europa.eu/esco/occupation/94e0bedd-e56e-42be-a5a4-b74a260f437c",
+"http://data.europa.eu/esco/occupation/0917ab6b-18a8-4cfd-8e7a-843b88cf9457"
+],
+"photography (ba)": [
+"http://data.europa.eu/esco/occupation/66542dd6-05a6-4d9e-97ff-3f4858c31ff9",
+"http://data.europa.eu/esco/occupation/6ba25e0f-7fb8-4879-a1f9-d4f8945966be",
+"http://data.europa.eu/esco/occupation/6fed206a-ac4d-492b-a81a-5a3a0f2b67bc"
+],
+"social work (ba)": [
+"http://data.europa.eu/esco/occupation/4b05bef2-ded4-4b09-ab94-f4c6a555a775",
+"http://data.europa.eu/esco/occupation/ce53a1b2-2fec-4d04-9390-47fb3dd525f0",
+"http://data.europa.eu/esco/occupation/0d423a2e-6fb7-4704-8544-bd6c522b3c62",
+"http://data.europa.eu/esco/occupation/738257d3-7e56-4745-9b2e-014e60d41d48",
+"http://data.europa.eu/esco/occupation/3b2229b4-807c-482a-89ca-2d0a542be196",
+"http://data.europa.eu/esco/occupation/186ef31e-f26f-4320-a307-c5f95d6cb284"
+],
+"sociology (ba)": [
+"http://data.europa.eu/esco/occupation/11df8941-508c-4103-ad40-52cdf9430a59"
+],
+"licenciatura en ingeniería industrial y de sistemas": [
+"http://data.europa.eu/esco/occupation/53d2052f-edc0-4f44-8be1-164526412bfe",
+"http://data.europa.eu/esco/occupation/d7380260-1386-4e36-98b5-8115ca4a3536",
+"http://data.europa.eu/esco/occupation/6818c837-072a-4120-b913-bd360b7b14d0",
+"http://data.europa.eu/esco/occupation/a9b20949-897b-481f-8642-d1f69263baff",
+"http://data.europa.eu/esco/occupation/5791a961-4717-4230-a245-a4082a675f04"
+],
+"licenciatura en ciencias políticas y administración pública": [
+"http://data.europa.eu/esco/occupation/4f89b0d2-b666-4890-af01-25d1d60da1f3",
+"http://data.europa.eu/esco/occupation/caf7b8fb-b2d6-46b7-bffa-bea7f8e4aed8",
+"http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d",
+"http://data.europa.eu/esco/occupation/643a2225-6a01-4899-81b0-e867ca09b9c9",
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff"
+],
+"licenciatura en ingeniería en logística": [
+"http://data.europa.eu/esco/occupation/c4071145-a774-4cf4-aefa-ae18a385cca4",
+"http://data.europa.eu/esco/occupation/39803100-c338-4f01-ad2c-085d488920ca",
+"http://data.europa.eu/esco/occupation/823db06f-25e1-4658-b063-d6ef956b41f5",
+"http://data.europa.eu/esco/occupation/a2ff6cc3-15fa-4f02-a457-8fd5df7aa29e",
+"http://data.europa.eu/esco/occupation/279c0ab1-212b-4e89-a41f-048f5de9dadf",
+"http://data.europa.eu/esco/occupation/f3eb330a-03b5-4537-ac0e-bcee5c67bcff"
+],
+"licenciatura en enseñanza y aprendizaje en telesecundaria": [
+"http://data.europa.eu/esco/occupation/79c2e54e-26e8-4cdc-a7f1-908e000bfb83",
+"http://data.europa.eu/esco/occupation/114c5a6c-1869-4a67-8ec0-660ec303f8cc",
+"http://data.europa.eu/esco/occupation/3d0f86c1-9bdd-4e84-bc62-93a716128c8d",
+"http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e",
+"http://data.europa.eu/esco/occupation/ec5b72d1-0206-4179-9abd-570c66bc44b9",
+"http://data.europa.eu/esco/occupation/d37cc820-15f5-4a81-88db-af48b0ee6a32"
+],
+"foreign languages, literatures, and linguistics, other": [
+"http://data.europa.eu/esco/occupation/1a07bd7d-2e1d-4930-a84a-1a442b8f2a44",
+"http://data.europa.eu/esco/occupation/a9c7a04d-807a-41b5-b441-87c73c73c9c5",
+"http://data.europa.eu/esco/occupation/4874fa37-0cd1-4a68-aed8-a838851f242d",
+"http://data.europa.eu/esco/occupation/c8505fa5-0a33-4143-bd87-f24f569e8813",
+"http://data.europa.eu/esco/occupation/fb0c7da2-6d0e-4a3f-be3e-344f58f0e82d",
+"http://data.europa.eu/esco/occupation/9711dcfc-d9a8-4fba-9c5e-8428d8bcb53e"
+],
+"bilingual, multilingual, and multicultural education": [
+"http://data.europa.eu/esco/occupation/d23f4d59-2bea-4bd8-bcdb-5e23b1c50552",
+"http://data.europa.eu/esco/occupation/5a282a39-5346-454a-b1ef-c1217c50e156",
+"http://data.europa.eu/esco/occupation/d89b23c2-d042-4ca6-a917-109fe5a0b30c",
+"http://data.europa.eu/esco/occupation/f817aab2-ec8a-45ec-88ef-c11e0f19fd85",
+"http://data.europa.eu/esco/occupation/b9b47087-6045-405d-b769-6a0c94e2eb84",
+"http://data.europa.eu/esco/occupation/9b51a2d2-999a-43a6-a814-63dd30a585fa"
+],
+"mechatronics, robotics, and automation engineering": [
+"http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+"http://data.europa.eu/esco/occupation/551a6797-3ca9-41fc-9dca-9a982a8fd8a6",
+"http://data.europa.eu/esco/occupation/bb609566-3ab6-44dd-8f48-cf0b15b96827",
+"http://data.europa.eu/esco/occupation/7833d5cd-873d-4fdd-b2f8-9762d68494a7",
+"http://data.europa.eu/esco/occupation/edf2e989-d7c5-496e-b365-81fc5cb9eb39",
+"http://data.europa.eu/esco/occupation/5791a961-4717-4230-a245-a4082a675f04"
+],
+"bioquímica": [
+"http://data.europa.eu/esco/occupation/6df6c5cb-c1a2-42c8-acd0-1ee5563c36c1",
+"http://data.europa.eu/esco/occupation/f3e23761-0663-4ae0-97a2-0b2dd3fa38a1",
+"http://data.europa.eu/esco/occupation/10291962-c0c7-4e5b-a7ed-0762b4d9b010",
+"http://data.europa.eu/esco/occupation/95324a4a-a5ea-4d89-8ede-4422ccb46a28"
+],
+"farmacia": [
+"http://data.europa.eu/esco/occupation/8db28ebf-8818-4639-aa49-30324901836e",
+"http://data.europa.eu/esco/occupation/1b3e150f-8ec1-47e2-a2ef-d02632efe0d5",
+"http://data.europa.eu/esco/occupation/7b74626d-b487-48a1-9e80-47faf9928210",
+"http://data.europa.eu/esco/occupation/c1a86d6d-7785-43e1-994b-958eba58fff7"
+],
+"comunicación": [
+"http://data.europa.eu/esco/occupation/cd7b838c-51f6-41ec-9067-bb974c0f991b",
+"http://data.europa.eu/esco/occupation/6cd08cbe-7611-4d70-8886-6c59c0385442",
+"http://data.europa.eu/esco/occupation/19db5ad1-ffbf-41a0-8746-d3878f0d5dbd",
+"http://data.europa.eu/esco/occupation/c0489e22-6a1b-4e52-974a-eb71bbb42134",
+"http://data.europa.eu/esco/occupation/8cb59bc4-1f39-477e-beea-effed12d186c",
+"http://data.europa.eu/esco/occupation/903dc1bf-2da8-477d-83b2-687d360cf1da"
+],
+"contabilidad": [
+"http://data.europa.eu/esco/occupation/caafca69-9faa-4850-8930-a3fa07fea4e6",
+"http://data.europa.eu/esco/occupation/04f39bfa-bc03-4480-98bc-b18ce4fe4b4b",
+"http://data.europa.eu/esco/occupation/78db356f-a96a-4456-ab29-2de62e52f830",
+"http://data.europa.eu/esco/occupation/bfe142b9-a049-4d41-89c4-fd2f34ac56b6",
+"http://data.europa.eu/esco/occupation/bafbc672-0ad9-41af-9de8-db0c91a24f9b"
+],
+"licenciatura en ingeniería en alimentos": [
+"http://data.europa.eu/esco/occupation/2f26a52b-cf45-4282-9138-478252161f00",
+"http://data.europa.eu/esco/occupation/a7d6a377-3d3b-41cf-9301-f4a0a7ad3d96",
+"http://data.europa.eu/esco/occupation/33fe4c90-c4fd-4860-bdc5-24fcab16f45a",
+"http://data.europa.eu/esco/occupation/68ffc53b-6067-4fe7-bd85-c96f4a6c1e45",
+"http://data.europa.eu/esco/occupation/7d8b3c73-20f8-467e-91e4-00378673a2cd",
+"http://data.europa.eu/esco/occupation/623958d6-775c-4586-b928-86582d9d1b69"
+],
+"licenciatura en ingeniería química": [
+"http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6",
+"http://data.europa.eu/esco/occupation/81cc1583-3614-4207-8e54-00b8cd4ddf09",
+"http://data.europa.eu/esco/occupation/f5aa06b0-745e-4eb1-b050-3e15d11e5eb5",
+"http://data.europa.eu/esco/occupation/0d93706d-32fd-4de3-aa08-be1003e325da",
+"http://data.europa.eu/esco/occupation/574f3232-1d07-4034-8cac-c57ddbfff192",
+"http://data.europa.eu/esco/occupation/949ed945-f697-415e-b4c5-51d8abf7cfdf"
+],
+"ingeniería industrial y de sistemas": [
+"http://data.europa.eu/esco/occupation/53d2052f-edc0-4f44-8be1-164526412bfe",
+"http://data.europa.eu/esco/occupation/d7380260-1386-4e36-98b5-8115ca4a3536",
+"http://data.europa.eu/esco/occupation/6818c837-072a-4120-b913-bd360b7b14d0",
+"http://data.europa.eu/esco/occupation/a9b20949-897b-481f-8642-d1f69263baff",
+"http://data.europa.eu/esco/occupation/3288a2fe-4934-47c8-ad0b-11b16c9cd461",
+"http://data.europa.eu/esco/occupation/5791a961-4717-4230-a245-a4082a675f04"
+],
+"ingeniería civil industrial": [
+"http://data.europa.eu/esco/occupation/d7d986e1-7333-431b-9719-0c5c6939e360",
+"http://data.europa.eu/esco/occupation/bcc21c63-7eee-4520-8fa7-43eefd389668",
+"http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
+"http://data.europa.eu/esco/occupation/6818c837-072a-4120-b913-bd360b7b14d0",
+"http://data.europa.eu/esco/occupation/30aef4c6-49ca-4464-bf82-78ed88b3eb9b",
+"http://data.europa.eu/esco/occupation/7c205166-d862-45fc-90e5-58a3aa3721dd"
+],
+"educación social": [
+"http://data.europa.eu/esco/occupation/fa4a3b52-990c-44eb-a912-490f5d689400",
+"http://data.europa.eu/esco/occupation/c18fddf5-cfc4-4f9c-94d6-86608faaa1dd",
+"http://data.europa.eu/esco/occupation/8d703e8f-1e57-4246-8a6b-cb87a760d4ab",
+"http://data.europa.eu/esco/occupation/0d423a2e-6fb7-4704-8544-bd6c522b3c62",
+"http://data.europa.eu/esco/occupation/c7ad889f-10fc-4346-b740-bd479ad82b47",
+"http://data.europa.eu/esco/occupation/5a9acd29-666c-4ca1-b10e-e086584a526b"
+],
+"paramedic science (bsc)": [
+"http://data.europa.eu/esco/occupation/0b5dfc02-b825-4445-811d-d39ed442657e",
+"http://data.europa.eu/esco/occupation/64e909ad-1bd0-493c-a8dc-1afbed0c9c2f",
+"http://data.europa.eu/esco/occupation/68450507-b4a0-40e0-895b-385fe705be10"
+],
+"criminology (bsc)": [
+"http://data.europa.eu/esco/occupation/0611f232-b30e-46c7-9c26-2d59b1448e79"
+],
+"licenciatura en enseñanza y aprendizaje del español": [
+"http://data.europa.eu/esco/occupation/114c5a6c-1869-4a67-8ec0-660ec303f8cc",
+"http://data.europa.eu/esco/occupation/3d0f86c1-9bdd-4e84-bc62-93a716128c8d",
+"http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e",
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"http://data.europa.eu/esco/occupation/79c2e54e-26e8-4cdc-a7f1-908e000bfb83",
+"http://data.europa.eu/esco/occupation/ec5b72d1-0206-4179-9abd-570c66bc44b9"
+],
+"licenciatura en ingeniería mecánica": [
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"http://data.europa.eu/esco/occupation/8d410283-865d-4cbb-acae-ac7f69d9cf26",
+"http://data.europa.eu/esco/occupation/994fe880-dc26-4f0f-a3cd-500709b6a665",
+"http://data.europa.eu/esco/occupation/ab360abd-32e2-4e03-967d-a10758efffa7",
+"http://data.europa.eu/esco/occupation/551a6797-3ca9-41fc-9dca-9a982a8fd8a6",
+"http://data.europa.eu/esco/occupation/fcbb66f5-843b-4152-9ce4-e7b19c2a88d9"
+],
+"intelligence, command control and information operations": [
+"http://data.europa.eu/esco/occupation/4ca8ba6c-dc55-40c0-ae6c-d55c94dd2e03",
+"http://data.europa.eu/esco/occupation/35e67944-231e-4bc9-8c69-560f203167ff",
+"http://data.europa.eu/esco/occupation/810e5e67-acd5-499a-b307-cf5bea330859",
+"http://data.europa.eu/esco/occupation/207d7b18-6540-432e-8aa6-785ed434572f"
+],
+"computer systems analysis": [
+"http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f",
+"http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300",
+"http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8",
+"http://data.europa.eu/esco/occupation/98c3d8f8-e3a8-49b7-9e58-236f25a6f6a0",
+"http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d",
+"http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc"
+],
+"intercultural/multicultural and diversity studies": [
+"http://data.europa.eu/esco/occupation/903dc1bf-2da8-477d-83b2-687d360cf1da",
+"http://data.europa.eu/esco/occupation/949ab84f-5d76-4139-a568-45691b7ebc53",
+"http://data.europa.eu/esco/occupation/6cd08cbe-7611-4d70-8886-6c59c0385442",
+"http://data.europa.eu/esco/occupation/ff656b3a-65a8-4b4f-b04e-9db12936519b"
+],
+"licenciatura en administración pública": [
+"http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d",
+"http://data.europa.eu/esco/occupation/643a2225-6a01-4899-81b0-e867ca09b9c9",
+"http://data.europa.eu/esco/occupation/4ed22a87-8478-4731-be11-5942eacb2e16",
+"http://data.europa.eu/esco/occupation/78db356f-a96a-4456-ab29-2de62e52f830",
+"http://data.europa.eu/esco/occupation/070e94a8-a933-4557-9b95-fefe7f4f1763",
+"http://data.europa.eu/esco/occupation/ffade2f4-2528-4dfd-b36a-6e4092be08ed"
+],
+"licence - histoire": [
+"http://data.europa.eu/esco/occupation/691d30cc-6b2c-4025-89b4-3e719fe664c7",
+"http://data.europa.eu/esco/occupation/5f45a1ea-4d1b-43c3-b6a8-53b2276b3eb3"
+],
+"business management (bsc)": [
+"http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+"http://data.europa.eu/esco/occupation/60082a99-d8ef-4e84-9290-78902681b6ed",
+"http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97",
+"http://data.europa.eu/esco/occupation/4f49df98-98b8-4a9e-98ad-9c5557817eba",
+"http://data.europa.eu/esco/occupation/0917ab6b-18a8-4cfd-8e7a-843b88cf9457",
+"http://data.europa.eu/esco/occupation/94e0bedd-e56e-42be-a5a4-b74a260f437c"
+],
+"occupational therapy (bsc)": [
+"http://data.europa.eu/esco/occupation/33da5532-8c4e-4d1b-b52e-c201ee1bc7ab",
+"http://data.europa.eu/esco/occupation/82cbe20d-967c-4161-9ecd-eafc724d171c",
+"http://data.europa.eu/esco/occupation/dc69f2ed-ebe9-43da-bf9d-31aac874d4c2"
+],
+"licenciatura en enseñanza y aprendizaje de las matemáticas en educación secundaria": [
+"http://data.europa.eu/esco/occupation/f0e1cc13-48e0-4995-8699-ee43467bce0d",
+"http://data.europa.eu/esco/occupation/5efb2c08-ba3a-4659-a2e4-1883f54e77b6",
+"http://data.europa.eu/esco/occupation/114c5a6c-1869-4a67-8ec0-660ec303f8cc",
+"http://data.europa.eu/esco/occupation/79c2e54e-26e8-4cdc-a7f1-908e000bfb83",
+"http://data.europa.eu/esco/occupation/53db8c0d-7aed-47aa-a339-eb9d485d25dc"
+],
+"licenciatura en diseño de modas": [],
+"ingeniero mecánico": [
+"http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644",
+"http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3",
+"http://data.europa.eu/esco/occupation/38240cc5-d1d9-4de9-9480-29c51da291eb",
+"http://data.europa.eu/esco/occupation/77abfaec-a250-4765-95fa-6091e8da1bba",
+"http://data.europa.eu/esco/occupation/dbc88790-a8c1-4dc4-9507-8f9dcff9c990"
+],
+"bachelor of arts": [
+"http://data.europa.eu/esco/occupation/ce6230b8-154f-4e0b-ac03-dca3a269a19c",
+"http://data.europa.eu/esco/occupation/5fe1b340-9b02-4c40-bbc9-ffd4d5fb5699",
+"http://data.europa.eu/esco/occupation/2c8a4b72-21f4-4ab1-9dbd-1cae779211b7",
+"http://data.europa.eu/esco/occupation/c2efadc4-6f47-4f34-997b-dd80aba609dd",
+"http://data.europa.eu/esco/occupation/4efdf62f-a1d9-450e-aebc-2d6a6110f05d",
+"http://data.europa.eu/esco/occupation/d3570716-cc0d-4a61-b9a0-9b3081050e9d"
+],
+"geologia": [
+"http://data.europa.eu/esco/occupation/c6196b21-20f9-4608-83fb-6f143afc740d",
+"http://data.europa.eu/esco/occupation/ad14ec64-128c-4a72-9c1a-257a5f3b180c",
+"http://data.europa.eu/esco/occupation/fb3f5f35-e6f7-4168-aef2-e4dfb7f2a3ee"
+],
+"biology (bsc)": [
+"http://data.europa.eu/esco/occupation/eee68e13-8248-43bb-a9fb-959832a6c217",
+"http://data.europa.eu/esco/occupation/a7a74a05-3dd0-46c6-99af-92df8042520c",
+"http://data.europa.eu/esco/occupation/31cc4199-703c-4f8a-9b46-a2070a6d35df",
+"http://data.europa.eu/esco/occupation/68d973df-bf10-4bf7-9a1b-fbd9f604b9db",
+"http://data.europa.eu/esco/occupation/68f4fdd9-182c-4c0d-a73d-f767b8a8355e"
+],
+"english (ba)": [],
+"zoology (bsc)": [],
+"licenciatura en administración turística": [
+"http://data.europa.eu/esco/occupation/3ae4fd99-814a-4d06-a7db-5ee680c22e26",
+"http://data.europa.eu/esco/occupation/f4e3dd1c-f86b-4a69-8887-547255eadc79",
+"http://data.europa.eu/esco/occupation/e246eca2-2cec-45b4-ae76-aa1f37d07bc5",
+"http://data.europa.eu/esco/occupation/6e6839b6-099c-4802-906e-7f2c8203ee69",
+"http://data.europa.eu/esco/occupation/5b9a678a-7c35-4c50-a804-754b82652ee6",
+"http://data.europa.eu/esco/occupation/291da1ab-1f90-426d-bbc5-60d0fa7d608b"
+],
+"licenciatura en ingeniería en agricultura sustentable y protegida": [
+"http://data.europa.eu/esco/occupation/4d5bd738-9202-4fd7-bd8c-7dbe914048de",
+"http://data.europa.eu/esco/occupation/c40ef517-d4ab-4932-b184-9c2ea5b24fe2",
+"http://data.europa.eu/esco/occupation/1f8314c2-01bd-4af4-babc-04d7034591b8",
+"http://data.europa.eu/esco/occupation/f9433fdb-dde1-46cf-9e91-b49d243946a7",
+"http://data.europa.eu/esco/occupation/9581c837-fee7-4068-9618-1116fd93d723"
+],
+"agricultural public services": [
+"http://data.europa.eu/esco/occupation/98f17395-0f8c-4f51-9072-cb8f66fd6044",
+"http://data.europa.eu/esco/occupation/715b902f-b1b6-4366-afc6-ddb8ab715229",
+"http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d",
+"http://data.europa.eu/esco/occupation/c25b3700-6095-42b7-99fc-b87dc326c044",
+"http://data.europa.eu/esco/occupation/1f8314c2-01bd-4af4-babc-04d7034591b8"
+],
+"human biology": [
+"http://data.europa.eu/esco/occupation/eee68e13-8248-43bb-a9fb-959832a6c217",
+"http://data.europa.eu/esco/occupation/441a5b76-2f51-4704-9df7-3b8e715dd3ad",
+"http://data.europa.eu/esco/occupation/11a6d0f6-e692-4774-aa5f-193b67d31022",
+"http://data.europa.eu/esco/occupation/68d973df-bf10-4bf7-9a1b-fbd9f604b9db",
+"http://data.europa.eu/esco/occupation/31cc4199-703c-4f8a-9b46-a2070a6d35df"
+],
+"mathematics and statistics, other": [
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2",
+"http://data.europa.eu/esco/occupation/ac8b3cd1-a127-4e6a-8208-5cfcf7111955",
+"http://data.europa.eu/esco/occupation/d2e63d7e-2605-4af1-bb7d-b1ed9ad08825",
+"http://data.europa.eu/esco/occupation/1c862e14-80f8-4aa8-8f1c-fd2ca95b63ad"
+],
+"construction engineering": [
+"http://data.europa.eu/esco/occupation/2a914d26-42aa-46b5-acf3-097d51ba4617",
+"http://data.europa.eu/esco/occupation/d7d986e1-7333-431b-9719-0c5c6939e360",
+"http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
+"http://data.europa.eu/esco/occupation/3f3748a7-4bb3-40b4-9ae3-1c5040c70f52",
+"http://data.europa.eu/esco/occupation/57ac359a-ae52-4aea-bc9c-93af7efa502e"
+],
+"manufacturing engineering": [
+"http://data.europa.eu/esco/occupation/6818c837-072a-4120-b913-bd360b7b14d0",
+"http://data.europa.eu/esco/occupation/b5eaf231-77ad-4a86-8e54-15cc4398aad2",
+"http://data.europa.eu/esco/occupation/1c36dd08-f6a7-43f2-a889-beebedb71c25",
+"http://data.europa.eu/esco/occupation/bb609566-3ab6-44dd-8f48-cf0b15b96827",
+"http://data.europa.eu/esco/occupation/79fed799-ab3a-43d9-bd91-414c2c3b2f57",
+"http://data.europa.eu/esco/occupation/615920c5-4f63-4eb3-8b60-afaaed3ab1ff"
+],
+"relaciones internacionales": [
+"http://data.europa.eu/esco/occupation/7819669b-30c2-42e6-a1c4-0bcd6f0379ff",
+"http://data.europa.eu/esco/occupation/1fb92021-9576-4c85-8759-f6918e9f0ad4",
+"http://data.europa.eu/esco/occupation/fcaab37b-ada2-4832-a2fd-9d64362e0280",
+"http://data.europa.eu/esco/occupation/903dc1bf-2da8-477d-83b2-687d360cf1da",
+"http://data.europa.eu/esco/occupation/d9004a14-bda2-4c63-ab64-17ca163ac1bd"
+],
+"educación básica": [
+"http://data.europa.eu/esco/occupation/03d79393-7b30-4159-945b-01963eddd302",
+"http://data.europa.eu/esco/occupation/f89b12a1-689f-4a4f-8695-abb620810f1e",
+"http://data.europa.eu/esco/occupation/c9d89e09-d57f-4980-9164-880e60711e97",
+"http://data.europa.eu/esco/occupation/55d60ead-0343-4008-b9e4-fb4b5a179c83",
+"http://data.europa.eu/esco/occupation/9b51a2d2-999a-43a6-a814-63dd30a585fa"
+],
+"acting (ba)": [],
+"environmental science (bsc)": [
+"http://data.europa.eu/esco/occupation/11d72bd6-779a-4643-9962-313833740094",
+"http://data.europa.eu/esco/occupation/a7358961-46d4-4715-ac1e-6148fd042510",
+"http://data.europa.eu/esco/occupation/4b214899-ed00-4156-b269-a23df0fb1093",
+"http://data.europa.eu/esco/occupation/b5d2db88-9e2b-4efa-8f2f-0e62a494791e",
+"http://data.europa.eu/esco/occupation/59883630-45f9-40e7-9732-9e5ff9758d2b",
+"http://data.europa.eu/esco/occupation/92efb42f-6b0a-44d8-94ea-0141555e6c3b"
+],
+"biological sciences (bsc)": [
+"http://data.europa.eu/esco/occupation/31cc4199-703c-4f8a-9b46-a2070a6d35df",
+"http://data.europa.eu/esco/occupation/2e8820ba-5b2d-4572-92a1-942dbd02a6d6",
+"http://data.europa.eu/esco/occupation/6df6c5cb-c1a2-42c8-acd0-1ee5563c36c1",
+"http://data.europa.eu/esco/occupation/3f7b7ce5-94b6-4e0c-98e7-a4ee5a6accf4",
+"http://data.europa.eu/esco/occupation/68d973df-bf10-4bf7-9a1b-fbd9f604b9db"
+],
+"licenciatura en enseñanza y aprendizaje de las matemáticas": [
+"http://data.europa.eu/esco/occupation/f0e1cc13-48e0-4995-8699-ee43467bce0d",
+"http://data.europa.eu/esco/occupation/dab9c6dd-8efb-4fe2-8b10-477ef2bcfd8b",
+"http://data.europa.eu/esco/occupation/a9c30651-ccbc-4a80-900c-7880615cdf6e",
+"http://data.europa.eu/esco/occupation/114c5a6c-1869-4a67-8ec0-660ec303f8cc",
+"http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2"
+],
+"licenciatura en psicología clínica": [
+"http://data.europa.eu/esco/occupation/c3c8c56c-b3ab-4425-a38a-abcace020d22",
+"http://data.europa.eu/esco/occupation/af69484e-b43f-4685-b22d-f3418df45c4d",
+"http://data.europa.eu/esco/occupation/976c7f50-7f9e-4347-bbb9-f0dc842046a3",
+"http://data.europa.eu/esco/occupation/4f5bc9a5-e989-409b-bfb5-973b472163cd"
+],
+"bedrijfskunde": [],
+"physical sciences, other": []
 },
 "candidatos": {
 "direito": [
