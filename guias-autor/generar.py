@@ -250,8 +250,8 @@ def portada_html(url, velo):
 
 
 def fecha_larga(iso):
-    d = datetime.date.fromisoformat(iso)
-    return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
+    # 14/12/2026 (Adrian): en las guías solo se muestra el año de edición, nunca el día exacto
+    return iso[:4]
 
 
 def bloque(b):

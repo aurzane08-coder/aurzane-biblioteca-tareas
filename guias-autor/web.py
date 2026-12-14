@@ -135,7 +135,7 @@ PIE = '''<footer><div class="wrap"><span>© 2026 Adrián Sánchez Samaniego y AU
 
 
 def fecha_larga(iso):
-    d = datetime.date.fromisoformat(iso); return f'{d.day} de {MESES[d.month - 1]} de {d.year}'
+    return iso[:4]   # 14/12/2026 (Adrian): solo el año
 
 
 def pagina(g, todas):
