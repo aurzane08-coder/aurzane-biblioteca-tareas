@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $SSH 'cd www && touch .avif-omitidos.txt && for h in aurzane.com mind.aurzane.com nexus.aurzane.com live.aurzane.com learn.aurzane.com build.aurzane.com ovp.aurzane.com; do
               find $h/public_html \( -path "*/eliminar/*" -o -path "*/marketing/*" -o -path "*/node_modules/*" \) -prune -o -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" \) -size +8k -print |
               while IFS= read -r f; do if [ ! -e "$f.avif" ] || [ "$f" -nt "$f.avif" ]; then printf "%s\n" "$f"; fi; done; done | grep -vxF -f .avif-omitidos.txt' > lista.txt || true

@@ -36,8 +36,8 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          echo "SSH_EU=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST" >> $GITHUB_ENV
-          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          echo "SSH_EU=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST" >> $GITHUB_ENV
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $S "mkdir -p $PRIV && chmod 700 $PRIV"
           cat colegios/servidor/enviar.php | $S "cat > $PRIV/enviar.php && chmod 600 $PRIV/enviar.php"
           cat colegios/servidor/baja.php | $S "cat > www/aurzane.com/public_html/colegios/baja.php"

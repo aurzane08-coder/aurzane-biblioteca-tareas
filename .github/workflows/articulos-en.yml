@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new" >> $GITHUB_ENV
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
           echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
       - name: Traducir y publicar
         run: python3 -u articulos_en/traducir.py

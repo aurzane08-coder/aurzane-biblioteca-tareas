@@ -43,7 +43,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           if $SSH "$SG_USER@$SG_HOST" "[ -f www/aurzane.com/public_html/patrocinio.php ] && php www/aurzane.com/public_html/patrocinio.php" > /tmp/activos.json; then
             python3 - <<'PY'
           import json
@@ -79,7 +79,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           DEST="www/nexus.aurzane.com/public_html"
           rsync -az --checksum -e "$SSH" salida/universidades/ "$SG_USER@$SG_HOST:$DEST/universidades/"
           rsync -az -e "$SSH" salida/sitemap-universidades.xml "$SG_USER@$SG_HOST:$DEST/sitemap-universidades.xml"

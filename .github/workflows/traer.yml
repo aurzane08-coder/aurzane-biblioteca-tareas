@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           grep -v '^\s*$' traer/lista.txt | while read -r f; do
             dom="${f%%/*}"; ruta="${f#*/}"
             case "$dom" in aurzane.com|*.aurzane.com) ;; *) echo "no permitido: $f"; continue;; esac

@@ -33,7 +33,7 @@ jobs:
           if [ -n "$SG_KEY" ]; then
             mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
             if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-            export SSH_EU="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+            export SSH_EU="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           fi
           python3 -u univ/oferta_abierta.py ${{ github.event.inputs.paises }}
       - name: Guardar

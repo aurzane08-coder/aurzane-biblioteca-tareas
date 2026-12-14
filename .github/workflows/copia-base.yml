@@ -71,7 +71,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           $S "$SG_USER@$SG_HOST" 'mkdir -p ~/copias-supabase/eliminar && chmod 700 ~/copias-supabase'
           scp -i ~/.ssh/id -P ${SG_PORT:-18765} "$ARCH" "$SG_USER@$SG_HOST:copias-supabase/"
           $S "$SG_USER@$SG_HOST" 'cd ~/copias-supabase && ls -1t supabase-*.tar.gz | tail -n +9 | xargs -r -I{} mv {} eliminar/ ; ls -la'

@@ -23,7 +23,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $SSH 'mkdir -p ~/www/build.aurzane.com/public_html/alquiler-por-municipio && cat > ~/www/build.aurzane.com/public_html/alquiler-por-municipio/datos.json.tmp && mv ~/www/build.aurzane.com/public_html/alquiler-por-municipio/datos.json.tmp ~/www/build.aurzane.com/public_html/alquiler-por-municipio/datos.json' < salida-ine/datos.json
           echo "subido: $(wc -c < salida-ine/datos.json) bytes"
       - run: |

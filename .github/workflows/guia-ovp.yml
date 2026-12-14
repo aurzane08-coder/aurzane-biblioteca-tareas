@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           $SSH "$SG_USER@$SG_HOST" 'mkdir -p www/ovp.aurzane.com/public_html/guias'
           rsync -az --checksum -e "$SSH" ovp-panel/guia/salida/*.pdf "$SG_USER@$SG_HOST:www/ovp.aurzane.com/public_html/guias/"
           echo "::notice title=Guía OVP::Publicada en https://ovp.aurzane.com/guias/guia-aurzane-ovp-es.pdf y -en.pdf"

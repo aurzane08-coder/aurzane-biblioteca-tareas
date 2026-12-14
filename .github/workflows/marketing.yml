@@ -73,7 +73,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new" >> $GITHUB_ENV
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
       - name: Catálogo, calendario y tarjetas
         if: env.ACCION == 'planificar'
         run: |
@@ -81,10 +81,10 @@ jobs:
           python3 marketing/mk.py catalogo
           python3 marketing/mk.py planificar
           python3 marketing/mk.py indexnow || true
-          sudo apt-get install -y -qq fonts-noto-color-emoji >/dev/null
+          { for i in 1 2 3; do sudo apt-get update -qq >/dev/null 2>&1; sudo apt-get install -y -qq --fix-missing fonts-noto-color-emoji >/dev/null && break; sleep 15; done; }
           mkdir -p /tmp/f && cd /tmp/f && npm init -y >/dev/null && npm i -s playwright@1.48.2 @fontsource/bodoni-moda@5 @fontsource/instrument-sans@5 && npx playwright install chromium
           cd $GITHUB_WORKSPACE && NODE_PATH=/tmp/f/node_modules node marketing/tarjeta.js /tmp/tarjetas.json /tmp/f/node_modules/@fontsource
-          which ffmpeg || sudo apt-get install -y -qq ffmpeg >/dev/null
+          which ffmpeg || { for i in 1 2 3; do sudo apt-get update -qq >/dev/null 2>&1; sudo apt-get install -y -qq --fix-missing ffmpeg >/dev/null && break; sleep 15; done; }
           NODE_PATH=/tmp/f/node_modules FUENTES=/tmp/f/node_modules/@fontsource python3 marketing/video.py || echo "::warning::Vídeos no generados"
       - name: Token de Instagram (se renueva solo y se guarda fuera de la web)
         run: |

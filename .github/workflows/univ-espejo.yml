@@ -24,8 +24,8 @@ jobs:
           pip install -q "pillow>=11.3"
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          echo "S=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST" >> $GITHUB_ENV
-          K=$(ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST 'du -sk ~/www | cut -f1'); echo "La cuenta usa $((K/1024)) MB"
+          echo "S=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST" >> $GITHUB_ENV
+          K=$(ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST 'du -sk ~/www | cut -f1'); echo "La cuenta usa $((K/1024)) MB"
           if [ "$K" -gt 8900000 ]; then echo "::warning title=Universidades::Servidor casi lleno ($((K/1024)) MB); espero a que se libere espacio."; echo LLENO=1 >> $GITHUB_ENV; fi
       - name: Descargar y convertir un lote
         if: env.LLENO != '1'

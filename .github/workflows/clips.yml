@@ -39,7 +39,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"; echo "SSH=$SSH" >> $GITHUB_ENV
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"; echo "SSH=$SSH" >> $GITHUB_ENV
           W=www/aurzane.com; P=$W/privado-youtube
           python3 -c 'import json,os;print(json.dumps({"client_id":os.environ["YT_CLIENT_ID"],"client_secret":os.environ["YT_CLIENT_SECRET"].strip()}))' | $SSH "$SG_USER@$SG_HOST" "mkdir -p $P && chmod 700 $P && cat > $P/app.json && chmod 600 $P/app.json"
           $SSH "$SG_USER@$SG_HOST" "mkdir -p $W/public_html/youtube"

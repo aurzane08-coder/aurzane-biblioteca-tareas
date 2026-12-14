@@ -37,7 +37,7 @@ jobs:
           pip install -q internetarchive==5.4.0
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          echo "S=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 $SG_USER@$SG_HOST" >> $GITHUB_ENV
+          echo "S=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 -o ServerAliveInterval=30 $SG_USER@$SG_HOST" >> $GITHUB_ENV
       - name: Redirección a archive.org en el .htaccess (antes de quitar nada)
         if: env.SIN != '1'
         run: |
@@ -61,10 +61,14 @@ jobs:
                 mkdir -p ../../eliminar/htaccess && cp .htaccess ../../eliminar/htaccess/aurzane.com-antes-ia-v2-$(date +%Y%m%d%H%M)
                 awk "/^# AURZANE archivos en Internet Archive/{f=1} f&&/^<\/IfModule>/{f=0;next} !f" .htaccess | grep -v "^# fin AURZANE archivos en Internet Archive" > .htaccess.sin
                 cat /tmp/aurzane-bloque-ia.txt .htaccess.sin > .htaccess.n && mv .htaccess.n .htaccess && rm -f .htaccess.sin
-              fi; head -12 .htaccess'
-          # se reintenta: SiteGround a veces responde mal un instante a las peticiones desde GitHub
-          for i in 1 2 3 4 5; do c=$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 AURZANE-comprobacion' https://aurzane.com/); echo "Portada tras el cambio: $c"; [ "$c" = 200 ] && break; sleep 15; done
-          [ "$c" = 200 ] || { echo "::error::La portada no responde 200 tras tocar el .htaccess"; exit 1; }
+                echo CAMBIADO; fi; head -12 .htaccess' | tee salida-htaccess.txt
+          # se reintenta: SiteGround a veces responde mal un rato a las peticiones desde GitHub
+          for i in $(seq 1 10); do c=$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 AURZANE-comprobacion' https://aurzane.com/); echo "Portada: $c"; [ "$c" = 200 ] && break; sleep 20; done
+          if [ "$c" != 200 ]; then
+            # solo es un error si esta vez se tocó el .htaccess; si no, es un fallo pasajero de SiteGround y se deja para la siguiente hora
+            if grep -q CAMBIADO salida-htaccess.txt; then echo "::error::La portada no responde 200 tras tocar el .htaccess"; exit 1; fi
+            echo "::warning::La portada no respondió 200 (SiteGround ocupado); se reintenta en la próxima hora"; echo "SIN=1" >> $GITHUB_ENV
+          fi
       - name: Subir y comprobar
         if: env.SIN != '1'
         run: |

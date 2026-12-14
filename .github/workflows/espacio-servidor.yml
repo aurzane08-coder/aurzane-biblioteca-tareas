@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          K=$(ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST 'du -sk ~/ | cut -f1'); M=$((K/1024))
+          K=$(ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST 'du -sk ~/ | cut -f1'); M=$((K/1024))
           echo "La cuenta usa $M MB"
           if [ "$M" -gt 8192 ]; then
             gh issue create -R "$GITHUB_REPOSITORY" --title "SiteGround casi lleno: $M MB" --body "La cuenta de SiteGround usa $M MB (aviso a partir de 8 GB). Revisa el informe del flujo «Espacio del servidor» para ver qué ha crecido." || true
@@ -36,7 +36,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $SSH 'set +e; cd ~/www
             echo "== copias: ficheros"; ls -la --time-style=+%F copias | head -5; find copias -type f -printf "%TY-%Tm-%Td %s %p\n" | sort | awk "{printf \"%s %6.0f MB %s\n\",\$1,\$2/1048576,\$3}" | tail -60; echo "n: $(find copias -type f | wc -l)"
             echo "== copias por mes"; find copias -type f -printf "%TY-%Tm %s\n" | awk "{t[\$1]+=\$2} END{for(k in t) printf \"%s %7.0f MB\n\",k,t[k]/1048576}" | sort
@@ -52,7 +52,7 @@ jobs:
             echo "== restauracion y copias-supabase"; ls -la ~/restauracion-2026-11-19-1409 | head; ls ~/copias-supabase | tail -5; ls ~/copias-supabase | wc -l'
       - name: Detalle de vídeos y archivos pesados (solo lectura)
         run: |
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $SSH 'set +e; cd ~
           echo "== total"; du -sh ~/ 2>/dev/null; echo "archivos: $(find ~/ -type f 2>/dev/null | wc -l)"
           echo "== carpetas mayores (nivel 3)"; du -h --max-depth=3 ~/www 2>/dev/null | sort -rh | head -25

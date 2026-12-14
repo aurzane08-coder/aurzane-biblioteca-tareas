@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           $SSH "$SG_USER@$SG_HOST" "mkdir -p www/aurzane.com/public_html/libros"
           rsync -rlz --checksum -e "$SSH" /tmp/tienda/ "$SG_USER@$SG_HOST:www/aurzane.com/public_html/libros/"
           $SSH "$SG_USER@$SG_HOST" "site-tools-client domain-all update id=aurzane.com flush_cache=1 >/dev/null 2>&1" || true

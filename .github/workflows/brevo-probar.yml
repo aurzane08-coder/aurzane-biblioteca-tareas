@@ -16,7 +16,7 @@ jobs:
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
           # Solo lectura: estadisticas de transaccional. No envia nada. La clave va por stdin.
-          r=$(printf 'api-key: %s\naccept: application/json\n' "$BREVO" | ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new "$SG_USER@$SG_HOST" \
+          r=$(printf 'api-key: %s\naccept: application/json\n' "$BREVO" | ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 "$SG_USER@$SG_HOST" \
             'curl -s -H @- -w "\n%{http_code}" "https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=7"')
           code=$(echo "$r" | tail -1); body=$(echo "$r" | head -n -1 | head -c 300)
           echo "HTTP $code"; echo "$body" | sed -E 's/[A-Za-z0-9_-]{30,}/[oculto]/g'

@@ -41,7 +41,8 @@ def enlaces(web):
     dom = dominio(final)
     mejores = {}
     for href, texto in re.findall(r'<a\s[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', h, re.S | re.I):
-        u = urllib.parse.urljoin(final, html.unescape(href.strip()))
+        try: u = urllib.parse.urljoin(final, html.unescape(href.strip())); dominio(u); urllib.parse.urlparse(u).path
+        except ValueError: continue   # enlaces mal escritos en la web de la universidad (p. ej. «http://[…»)
         if NO.search(u) or not u.startswith('http') or dominio(u) != dom: continue
         txt = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', texto))).strip().lower()[:80]
         for k, rx in CLAVES.items():

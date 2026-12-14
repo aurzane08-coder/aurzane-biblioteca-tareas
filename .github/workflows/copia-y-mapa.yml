@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           F=$(date +%Y%m%d-%H%M)
           if [ "$COPIA" = "si" ]; then
             $S "mkdir -p www/copias/$F && cd www && for d in *aurzane.com; do [ -d \$d/public_html ] && tar --exclude='*.mp4' --exclude='*.zip' -czf copias/$F/\$d.tar.gz -C \$d public_html; done; ls -la copias/$F"

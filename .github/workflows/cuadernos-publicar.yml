@@ -20,6 +20,6 @@ jobs:
       - run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           rsync -az --checksum -e "$SSH" cuadernos-publicos/ "$SG_USER@$SG_HOST:www/nexus.aurzane.com/public_html/cuadernos/"
           for f in cuadernos-publicos/*.pdf; do n=$(basename $f); code=$(curl -s -o /dev/null -w '%{http_code}' https://nexus.aurzane.com/cuadernos/$n); echo "$n $code"; done

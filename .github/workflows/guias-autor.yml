@@ -42,7 +42,7 @@ jobs:
           mkdir -p guias-autor/web/pdf && cp guias-autor/salida/*.pdf guias-autor/web/pdf/ 2>/dev/null || true
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new"
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
           rsync -az --checksum -e "$SSH" guias-autor/web/ "$SG_USER@$SG_HOST:www/mind.aurzane.com/public_html/guias/"
           echo "Subidas: $(find guias-autor/web -name index.html | wc -l) páginas y $(ls guias-autor/web/pdf | wc -l) PDF"
           $SSH "$SG_USER@$SG_HOST" 'python3 - www' < ai/parches/guias_en_tests.py

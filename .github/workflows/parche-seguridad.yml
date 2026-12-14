@@ -21,7 +21,7 @@ jobs:
       - run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=60 $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 -o ConnectTimeout=60 $SG_USER@$SG_HOST"
           $SSH 'python3 - www' < ai/parches/seguridad.py | sed 's/^/::notice title=Seguridad::/'
           $SSH 'bash -s' <<'R' | sed 's/^/::notice title=Comprobación::/'
           for h in aurzane.com mind.aurzane.com nexus.aurzane.com live.aurzane.com learn.aurzane.com build.aurzane.com ovp.aurzane.com; do

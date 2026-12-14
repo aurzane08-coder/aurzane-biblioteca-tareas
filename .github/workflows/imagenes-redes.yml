@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $SSH 'cd www && for h in aurzane.com mind.aurzane.com nexus.aurzane.com live.aurzane.com learn.aurzane.com build.aurzane.com ovp.aurzane.com; do
               find $h/public_html \( -path "*/eliminar/*" -o -path "*/node_modules/*" -o -path "*/biblioteca/portadas/*" \) -prune -o -type f \( -iname "og.jpg" -o -iname "og-*.jpg" -o -iname "og.png" -o -path "*/og/*.jpg" \) -print; done | xargs -r -d "\n" md5sum' > lista.txt
           $SSH 'cat www/.og-fotos.txt 2>/dev/null' > manifiesto.txt || true

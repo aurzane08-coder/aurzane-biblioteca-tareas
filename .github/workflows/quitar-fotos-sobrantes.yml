@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
-          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new $SG_USER@$SG_HOST"
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
           $S 'cd ~/www; du -sh aurzane.com/public_html/img/banco nexus.aurzane.com/public_html/universidades/img 2>/dev/null
             n=$(grep -rlE "img/banco/|universidades/img/" --include=*.html --include=*.js --include=*.css */public_html 2>/dev/null | grep -v "/img/" | head -5)
             if [ -n "$n" ]; then echo "Siguen usándose en:"; echo "$n"; echo "No borro nada."; exit 1; fi
