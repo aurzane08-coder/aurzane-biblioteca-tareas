@@ -16,6 +16,9 @@ CAMBIOS = [
     ('\'<p class="in-vacio">Sin datos de OVP.</p>\'', '\'<p class="in-vacio">Cargando los datos de OVP…</p>\''),
     ('setTimeout(datos, 2500); setInterval(pintar, 15000);',
      'setTimeout(datos, 2500); setInterval(pintar, 15000); (function(){ var k = document.getElementById(\'kpiRow\'), t; if(k) new MutationObserver(function(){ clearTimeout(t); t = setTimeout(function(){ try { pintar(); } catch(e){} }, 500); }).observe(k, { childList: true, subtree: true, characterData: true }); })();'),
+    # el texto de «Cuentas por borrar» seguía explicando el borrado a mano en Supabase y el antiguo botón «Hecho»
+    ('Para borrar: abre <a href="https://supabase.com/dashboard/project/chtfpqwrrarfdjcivlad/auth/users" target="_blank" rel="noopener" style="color:var(--gold-light)">Usuarios de Supabase</a>, busca el correo, elimina el usuario y pulsa «Hecho» aquí. Si la cuenta tiene datos de OVP, revísalos antes.',
+     'Para borrar, pulsa «Borrar cuenta» en su fila y confirma: se borran la cuenta AURZANE ID y los datos de las apps, sin pasar por Supabase. Si la cuenta tiene datos de OVP, revísalos antes.'),
 ]
 for viejo, nuevo in CAMBIOS:
     if nuevo not in s and viejo in s: s = s.replace(viejo, nuevo, 1)
