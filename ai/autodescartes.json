@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-14",
+  "id": "ia-la-chispa-y-el-polvorin",
+  "tipo": "libro",
+  "titulo": "La chispa y el polvorin: guía de campo de los provocadores del mundo",
+  "url": "https://archive.org/details/la-chispa-y-el-polvorin",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2027-boundaries-assertiveness-workbook-packet/boundaries.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "ia-btt-2027-boundaries-assertiveness-workbook-packet",
+  "tipo": "libro",
+  "titulo": "Boundaries & Assertiveness Clinical Workbook, Intervention Guide & Printable Packet (2026-2027)",
+  "url": "https://archive.org/details/btt-2027-boundaries-assertiveness-workbook-packet",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2027-boundaries-assertiveness-workbook-packet/boundaries.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "ia-btt-2027-kids-cbt-dbt-self-control-emotion-packet",
+  "tipo": "libro",
+  "titulo": "Child Behavioral Therapy Reference: CBT, DBT, Emotion Regulation & Self-Control for Kids (2026-2027)",
+  "url": "https://archive.org/details/btt-2027-kids-cbt-dbt-self-control-emotion-packet",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2027-kids-cbt-dbt-self-control-emotion-packet/cbt-for-kids.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
   "id": "ia-narcissism-as-explanatory-principle",
   "tipo": "libro",
   "titulo": "Narcissism As Explanatory Principle: Cat People, Grin People and the Fantastic Spaces of the Modern World",
@@ -3230,39 +3263,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-palabra-freud/palabra-freud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-comprender-abordaje-filosofico-relacion-entre-mente",
-  "tipo": "libro",
-  "titulo": "Comprender : un abordaje filosófico de la relación entre mente y lenguaje",
-  "url": "https://archive.org/details/aurzane-bib-comprender-abordaje-filosofico-relacion-entre-mente",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-palabra-freud/palabra-freud.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-escala-depresion-geriatrica-gds-yesavage",
-  "tipo": "libro",
-  "titulo": "Escala de Depresión Geriátrica GDS de Yesavage",
-  "url": "https://archive.org/details/aurzane-bib-escala-depresion-geriatrica-gds-yesavage",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-depresion-geriatrica-gds-yesavage/escala-depresion-geriatrica-"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-tejer-como-alternativa-expresion-artistica-terapeutica",
-  "tipo": "libro",
-  "titulo": "El tejer como una alternativa de expresión artística y terapéutica, para usuarios del Cpi2 del Hospital Mental de Antioquia",
-  "url": "https://archive.org/details/aurzane-bib-tejer-como-alternativa-expresion-artistica-terapeutica",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-tejer-como-alternativa-expresion-artistica-terapeutica/tejer-como-alt"
   ]
  }
 ]
