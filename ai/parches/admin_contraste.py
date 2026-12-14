@@ -1,0 +1,23 @@
+"""Admin · contraste en modo claro (14/12/2026): el cuadro «Pedir una reparación» de AURZANE AI tenía un fondo gris oscuro
+fijo y el texto de ejemplo no se leía; la etiqueta «estudio» tenía texto claro fijo. Pasan a las variables del tema.
+Repetible. Copia previa en aurzane.com/eliminar/admin-contraste-FECHA/."""
+import os, sys, shutil, datetime
+base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
+f = os.path.join(base, 'aurzane.com', 'public_html', 'admin.html')
+s = open(f, encoding='utf-8').read(); s0 = s
+CAMBIOS = [
+    ('.ai-pedir textarea,.ai-pedir input{width:100%;background:rgba(20,28,25,.55);',
+     '.ai-pedir textarea,.ai-pedir input{width:100%;background:var(--navy-2);'),
+    ('.ai-chip.estudio{background:rgba(134,168,255,.16);color:#C8D4CF}',
+     '.ai-chip.estudio{background:rgba(134,168,255,.16);color:var(--bone)}'),
+]
+for viejo, nuevo in CAMBIOS:
+    if nuevo not in s and viejo in s: s = s.replace(viejo, nuevo, 1)
+EXTRA = '<style id="azContrasteAI">.ai-pedir textarea::placeholder,.ai-pedir input::placeholder{color:color-mix(in srgb,var(--bone) 55%,transparent)}</style>'
+if 'azContrasteAI' not in s: s = s.replace('</head>', EXTRA + '</head>', 1)
+if s != s0:
+    copia = os.path.join(base, 'aurzane.com', 'eliminar', 'admin-contraste-' + hoy, 'admin.html')
+    if not os.path.exists(copia): os.makedirs(os.path.dirname(copia), exist_ok=True); shutil.copy2(f, copia)
+    open(f + '.tmp', 'w', encoding='utf-8').write(s); os.replace(f + '.tmp', f); print('admin.html: contraste de AURZANE AI en modo claro')
+else:
+    print('admin.html sin cambios')
