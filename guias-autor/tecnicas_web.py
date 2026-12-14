@@ -30,7 +30,8 @@ CSS_EXTRA = '''
 .tc-cap>summary .n{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:#fff;font:800 1rem Manrope,sans-serif}
 .tc-cap>summary .m{margin-left:auto;font:700 .8rem Manrope,sans-serif;color:var(--pz);white-space:nowrap}
 .tc-cap[open]>summary{border-bottom:1px solid color-mix(in srgb,var(--ac) 20%,transparent)}
-.tc-cap .dentro{padding:6px 22px 22px}
+.tc-cap .dentro{padding:6px 22px 22px;font:400 .98rem/1.65 Manrope,sans-serif;color:var(--ti)}
+.tc-cap .dentro ul,.tc-cap .dentro ol{padding-left:1.3em;margin:6px 0 10px}.tc-cap .dentro li{margin:4px 0}
 .tc-cap h3{font:500 1.3rem/1.3 Newsreader,serif;margin:26px 0 8px;color:var(--ac)}
 .tc-cap h4{font:800 .9rem Manrope,sans-serif;margin:18px 0 6px;color:var(--ti)}
 .tc-cap table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0}.tc-cap td,.tc-cap th{border:1px solid color-mix(in srgb,var(--ac) 22%,transparent);padding:8px 10px;vertical-align:top;text-align:left}
