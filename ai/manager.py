@@ -144,15 +144,15 @@ LECCIONES_JS = [
     (r'fbq is not defined',
      'El píxel de Meta (Facebook) no cargó porque el visitante usa un bloqueador de anuncios o rechazó las cookies.',
      'No rompe nada: la página funciona igual. No hay que hacer nada.'),
-    (r'ethereum|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2',
-     'No es un fallo de AURZANE: lo provoca una extensión o la app del navegador del visitante (monederos de criptomonedas, temas oscuros, navegadores de Facebook o Instagram).',
+    (r'ethereum|\bs?w?xbrowser\b|swbrowser|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2',
+     'No es un fallo de AURZANE: lo provoca una extensión o la app del navegador del visitante (monederos de criptomonedas, temas oscuros, navegadores de Facebook, Instagram o de móviles Xiaomi y similares, que inyectan «xbrowser»).',
      'No hay nada que arreglar. La IA ya no los cuenta como errores ni avisa por ellos.'),
     (r'Importing a module script is canceled|^Load failed$|AbortError|The operation was aborted|NetworkError when attempting to fetch',
      'El visitante cerró la página o perdió la conexión mientras se descargaba un archivo.',
      'No hay nada que arreglar salvo que se repita mucho en la misma página: entonces revisar que el archivo exista y no pese demasiado.'),
 ]
 # Errores que no son de AURZANE (extensiones, navegadores de apps, páginas cerradas a medias): no cuentan ni generan avisos.
-RUIDO_JS = r'fbq is not defined|ethereum|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2|Importing a module script is canceled|^Load failed$|AbortError|The operation was aborted|^Script error\.?$'
+RUIDO_JS = r'fbq is not defined|ethereum|xbrowser|swbrowser|onSystemThemeChanged|__gCrWeb|webkit\.messageHandlers|chrome-extension://|moz-extension://|safari-extension://|instantSearchSDKJSBridge|zaloJSV2|Importing a module script is canceled|^Load failed$|AbortError|The operation was aborted|^Script error\.?$'
 def leccion_js(m):
     for pat, causa, arreglo in LECCIONES_JS:
         if re.search(pat, m or '', re.I): return {'causa': causa, 'arreglo': arreglo}
