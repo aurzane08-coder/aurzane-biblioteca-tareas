@@ -19548,6 +19548,56 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-tierra-firme-pedro-sanchez",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/tierra-firme-pedro-sanchez/",
+   "titulo": "Tierra firme",
+   "autor": "Pedro Sánchez",
+   "ganchos": [
+    "Libro recomendado: Tierra firme",
+    "Tierra firme, de Pedro Sánchez",
+    "¿Qué leer este mes? Tierra firme"
+   ],
+   "texto": "Es una lectura idónea para quienes siguen de cerca la actualidad política española y quieren conocer de primera mano la perspectiva del presidente del Gobierno.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-14"
+  },
+  {
+   "id": "lectura-invirtiendo-a-largo-plazo-francisco-garcia-parames",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/invirtiendo-a-largo-plazo-francisco-garcia-parames/",
+   "titulo": "Invirtiendo a largo plazo",
+   "autor": "Francisco García Paramés",
+   "ganchos": [
+    "Libro recomendado: Invirtiendo a largo plazo",
+    "Invirtiendo a largo plazo, de Francisco García Paramés",
+    "¿Qué leer este mes? Invirtiendo a largo plazo"
+   ],
+   "texto": "Este libro está pensado para ahorradores e inversores que desean aprender a rentabilizar su capital con prudencia, paciencia y criterio propio.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-14"
+  },
+  {
    "id": "lectura-la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -21271,6 +21321,31 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-una-pena-en-observacion-c-s-lewis",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/una-pena-en-observacion-c-s-lewis/",
+   "titulo": "Una pena en observación",
+   "autor": "C. S. Lewis",
+   "ganchos": [
+    "Libro recomendado: Una pena en observación",
+    "Una pena en observación, de C. S. Lewis",
+    "¿Qué leer este mes? Una pena en observación"
+   ],
+   "texto": "Es una obra muy reconfortante para quienes atraviesan el duelo o desean comprender el impacto emocional que deja la pérdida de un ser querido.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-14"
   },
   {
    "id": "lectura-trabajos-de-mierda-david-graeber",
@@ -29337,6 +29412,66 @@
    "alta": "2026-12-14"
   },
   {
+   "id": "frase-a360d6da",
+   "tipo": "frase",
+   "mundo": "learn",
+   "origen": "frases",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "El habla es la representación de la mente, y la escritura es la representación del habla.",
+   "autor": "Aristóteles (vía Wikiquote)",
+   "ganchos": [
+    "El habla es la representación de la mente, y la escritura es la representación del habla.",
+    "El habla es la representación de la mente, y la escritura es la representación del habla.",
+    "El habla es la representación de la mente, y la escritura es la representación del habla."
+   ],
+   "texto": "El habla es la representación de la mente, y la escritura es la representación del habla.",
+   "hashtags": [
+    "FrasesMotivadoras",
+    "Superación",
+    "SaludMental",
+    "CrecimientoPersonal",
+    "Psicología",
+    "Bienestar",
+    "Motivación",
+    "FrasesDeLaVida"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "forest path light",
+   "alta": "2026-12-14"
+  },
+  {
+   "id": "frase-e108282d",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "El ignorante afirma, el sabio duda y reflexiona.",
+   "autor": "Aristóteles (vía Wikiquote)",
+   "ganchos": [
+    "El ignorante afirma, el sabio duda y reflexiona.",
+    "El ignorante afirma, el sabio duda y reflexiona.",
+    "El ignorante afirma, el sabio duda y reflexiona."
+   ],
+   "texto": "El ignorante afirma, el sabio duda y reflexiona.",
+   "hashtags": [
+    "FrasesMotivadoras",
+    "Superación",
+    "SaludMental",
+    "CrecimientoPersonal",
+    "Psicología",
+    "Bienestar",
+    "Motivación",
+    "FrasesDeLaVida"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "sunrise mountains",
+   "alta": "2026-12-14"
+  },
+  {
    "id": "frase-3ad36ffd",
    "tipo": "frase",
    "mundo": "live",
@@ -29604,66 +29739,6 @@
    "img": null,
    "emoji": "",
    "foto_q": "sunrise mountains",
-   "alta": "2026-12-14"
-  },
-  {
-   "id": "frase-801b0a49",
-   "tipo": "frase",
-   "mundo": "live",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "No basta decir solamente la verdad, más conviene mostrar la causa de la falsedad.",
-   "autor": "Aristóteles (vía Wikiquote)",
-   "ganchos": [
-    "No basta decir solamente la verdad, más conviene mostrar la causa de la falsedad.",
-    "No basta decir solamente la verdad, más conviene mostrar la causa de la falsedad.",
-    "No basta decir solamente la verdad, más conviene mostrar la causa de la falsedad."
-   ],
-   "texto": "No basta decir solamente la verdad, más conviene mostrar la causa de la falsedad.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "starry night sky",
-   "alta": "2026-12-14"
-  },
-  {
-   "id": "frase-fd897758",
-   "tipo": "frase",
-   "mundo": "nexus",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "No conocemos lo verdadero si ignoramos la causa.",
-   "autor": "Aristóteles (vía Wikiquote)",
-   "ganchos": [
-    "No conocemos lo verdadero si ignoramos la causa.",
-    "No conocemos lo verdadero si ignoramos la causa.",
-    "No conocemos lo verdadero si ignoramos la causa."
-   ],
-   "texto": "No conocemos lo verdadero si ignoramos la causa.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "golden hour meadow",
    "alta": "2026-12-14"
   },
   {
@@ -56576,6 +56651,37 @@
    "emoji": "",
    "foto_q": "rain drops window",
    "alta": "2026-12-12"
+  },
+  {
+   "id": "frase-79488d27",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-3dc75fa508",
+   "titulo": "En lo que acción se refiere, el hombre no puede hacer otra cosa que aproximar o separar los cuerpos naturales; lo demás lo realiza la naturaleza.",
+   "autor": "Sir Francis Bacon",
+   "libro": "",
+   "ganchos": [
+    "En lo que acción se refiere, el hombre no puede hacer otra cosa que aproximar o separar los cuerpos naturales; lo demás lo realiza la naturaleza.",
+    "En lo que acción se refiere, el hombre no puede hacer otra cosa que aproximar o separar los cuerpos naturales; lo demás lo realiza la naturaleza.",
+    "En lo que acción se refiere, el hombre no puede hacer otra cosa que aproximar o separar los cuerpos naturales; lo demás lo realiza la naturaleza."
+   ],
+   "texto": "En lo que acción se refiere, el hombre no puede hacer otra cosa que aproximar o separar los cuerpos naturales; lo demás lo realiza la naturaleza.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "autumn leaves",
+   "alta": "2026-12-14"
   },
   {
    "id": "cur-8e625ff077",
