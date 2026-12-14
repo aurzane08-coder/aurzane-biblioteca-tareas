@@ -1,5 +1,63 @@
 [
  {
+  "id": "tierra-firme-pedro-sanchez",
+  "titulo": "Tierra firme",
+  "autor": "Pedro Sánchez",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-14",
+  "isbn": "9788411002233",
+  "portada": "https://covers.openlibrary.org/b/id/15708116-M.jpg?default=false",
+  "anio": "2023",
+  "editorial": "Ediciones Península",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Alta curiosidad por la figura y gestión del presidente del Gobierno de España.",
+  "tendencia_fecha": "2026-12-14",
+  "porque": "Es una lectura idónea para quienes siguen de cerca la actualidad política española y quieren conocer de primera mano la perspectiva del presidente del Gobierno. Ofrece una crónica personal sobre la gestión de una legislatura compleja, compartiendo vivencias y decisiones clave tomadas entre bastidores."
+ },
+ {
+  "id": "invirtiendo-a-largo-plazo-francisco-garcia-parames",
+  "titulo": "Invirtiendo a largo plazo",
+  "autor": "Francisco García Paramés",
+  "temas": [
+   "finanzas",
+   "productividad"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-14",
+  "isbn": "9788423427352",
+  "portada": "https://covers.openlibrary.org/b/id/8068469-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "Deusto",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Búsquedas sobre finanzas y mercados económicos vinculadas a la actualidad de Expansión.",
+  "tendencia_fecha": "2026-12-14",
+  "porque": "Este libro está pensado para ahorradores e inversores que desean aprender a rentabilizar su capital con prudencia, paciencia y criterio propio. Aporta las pautas fundamentales del método de inversión en valor a través de la experiencia real de uno de los gestores financieros más conocidos de España."
+ },
+ {
+  "id": "tres-enigmas-para-la-organizacion-eduardo-mendoza",
+  "titulo": "Tres enigmas para la Organización",
+  "autor": "Eduardo Mendoza",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-14",
+  "isbn": "9788432242823",
+  "portada": "",
+  "anio": "2024",
+  "editorial": "Editorial Planeta",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Comedia brillante perfecta para regalar en diciembre para amantes del humor al estilo de vodevil.",
+  "tendencia_fecha": "2026-12-14",
+  "porque": "Resulta perfecto para los amantes de la narrativa ingeniosa que buscan pasar un rato ameno entre enredos detectivescos y risas. Brinda una trama coral ambientada en Barcelona llena de ironía y ternura, donde una singular agencia secreta se enfrenta a misterios de lo más extravagantes."
+ },
+ {
   "id": "la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff",
   "titulo": "La era del capitalismo de la vigilancia",
   "autor": "Shoshana Zuboff",
@@ -1445,6 +1503,25 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "una-pena-en-observacion-c-s-lewis",
+  "titulo": "Una pena en observación",
+  "autor": "C. S. Lewis",
+  "temas": [
+   "duelo",
+   "emociones",
+   "ensayo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-14",
+  "isbn": "9788433906533",
+  "portada": "https://covers.openlibrary.org/b/id/46418-M.jpg?default=false",
+  "anio": "1994",
+  "editorial": "Anagrama",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es una obra muy reconfortante para quienes atraviesan el duelo o desean comprender el impacto emocional que deja la pérdida de un ser querido. Aporta un testimonio íntimo, transparente y profundamente humano sobre el dolor, la duda y el difícil camino hacia la serenidad."
  },
  {
   "id": "trabajos-de-mierda-david-graeber",
