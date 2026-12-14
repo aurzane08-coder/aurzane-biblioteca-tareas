@@ -1,5 +1,6 @@
 """Admin · contraste en modo claro (14/12/2026): el cuadro «Pedir una reparación» de AURZANE AI tenía un fondo gris oscuro
 fijo y el texto de ejemplo no se leía; la etiqueta «estudio» tenía texto claro fijo. Pasan a las variables del tema.
+Además, el resumen de OVP de Inicio ya no dice «Sin datos de OVP» mientras carga.
 Repetible. Copia previa en aurzane.com/eliminar/admin-contraste-FECHA/."""
 import os, sys, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
@@ -10,6 +11,11 @@ CAMBIOS = [
      '.ai-pedir textarea,.ai-pedir input{width:100%;background:var(--navy-2);'),
     ('.ai-chip.estudio{background:rgba(134,168,255,.16);color:#C8D4CF}',
      '.ai-chip.estudio{background:rgba(134,168,255,.16);color:var(--bone)}'),
+    # «OVP: del registro al resultado» decía «Sin datos de OVP» al abrir el panel: lee las tarjetas de OVP, que llegan después.
+    # Ahora dice que está cargando y se vuelve a pintar en cuanto llegan esas tarjetas.
+    ('\'<p class="in-vacio">Sin datos de OVP.</p>\'', '\'<p class="in-vacio">Cargando los datos de OVP…</p>\''),
+    ('setTimeout(datos, 2500); setInterval(pintar, 15000);',
+     'setTimeout(datos, 2500); setInterval(pintar, 15000); (function(){ var k = document.getElementById(\'kpiRow\'), t; if(k) new MutationObserver(function(){ clearTimeout(t); t = setTimeout(function(){ try { pintar(); } catch(e){} }, 500); }).observe(k, { childList: true, subtree: true, characterData: true }); })();'),
 ]
 for viejo, nuevo in CAMBIOS:
     if nuevo not in s and viejo in s: s = s.replace(viejo, nuevo, 1)
