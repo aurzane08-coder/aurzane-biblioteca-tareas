@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-14",
+  "id": "ia-narcissism-as-explanatory-principle",
+  "tipo": "libro",
+  "titulo": "Narcissism As Explanatory Principle: Cat People, Grin People and the Fantastic Spaces of the Modern World",
+  "url": "https://archive.org/details/narcissism-as-explanatory-principle",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://archive.org/download/narcissism-as-explanatory-principle/Narcissism%20as%20Explanatory%20Principle.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
   "id": "oa-W7250262132",
   "tipo": "libro",
   "titulo": "Slavoj Žižek 2",
@@ -3252,17 +3263,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-tejer-como-alternativa-expresion-artistica-terapeutica/tejer-como-alt"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-videojuegos-problema-distraccion-o-oportunidad-aprender",
-  "tipo": "libro",
-  "titulo": "Los videojuegos: ¿un problema de distracción o una oportunidad para aprender?",
-  "url": "https://archive.org/details/aurzane-bib-videojuegos-problema-distraccion-o-oportunidad-aprender",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-videojuegos-problema-distraccion-o-oportunidad-aprender/videojuegos-p"
   ]
  }
 ]
