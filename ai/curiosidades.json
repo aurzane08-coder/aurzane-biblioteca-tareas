@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-8e625ff077",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que el estrés no siempre te perjudica?",
+  "dato": "Segun la American Psychological Association, cambiar tu mentalidad sobre el estrés reduce sus efectos negativos.",
+  "resumen": "Segun la American Psychological Association, cambiar tu mentalidad sobre el estrés reduce sus efectos negativos. El estudio de Alia y colaboradores en 2011 demostró que ver la respuesta al estrés como algo útil para afrontar retos mejora el rendimiento y la salud cardiovascular. No es eliminarlo, sino cómo lo interpretas.",
+  "fuente": "Alia et al., 2011",
+  "hashtags": [
+   "psicologia",
+   "estres",
+   "saludmental",
+   "aurzane"
+  ],
+  "fuente_id": "tema-348-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-14",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por la investigación científica citada y no exagera los hallazgos."
+ },
+ {
+  "id": "cur-1e83d59ec2",
+  "tipo": "curiosidad",
+  "titulo": "¿Funciona la acupuntura contra la depresión post ictus?",
+  "dato": "Una revisión analizó terapias con acupuntura para la depresión tras un ictus y comparó su eficacia.",
+  "resumen": "Una revisión analizó terapias con acupuntura para la depresión tras un ictus y comparó su eficacia. El estudio revisó ensayos clínicos aleatorizados para evaluar cómo estas técnicas basadas en acupuntura ayudan en la salud mental tras sufrir un derrame cerebral. Es una investigación relevante dentro de la neurología clínica.",
+  "fuente": "Frontiers in Neurology",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "saludmental",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13855519",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13855519/",
+  "fecha": "2026-12-14",
+  "auto": true,
+  "verificacion": "El dato describe con precisión y sin exageraciones una revisión sistemática real publicada en Frontiers in Neurology."
+ },
+ {
+  "id": "cur-5b3e3b4519",
+  "tipo": "curiosidad",
+  "titulo": "¿Los omega-3 combaten la depresión?",
+  "dato": "Los ácidos grasos omega-3 tienen un papel clave en la biología de la depresión y su regulación cerebral.",
+  "resumen": "Los ácidos grasos omega-3 tienen un papel clave en la biología de la depresión y su regulación cerebral. Estudios recientes señalan que estas grasas modulan procesos inflamatorios y neurotransmisores implicados en el estado de ánimo. Su correcta presencia en el organismo apoya la salud mental de forma significativa.",
+  "fuente": "Nutrients",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "nutricion",
+   "bienestar"
+  ],
+  "fuente_id": "pmc-PMC13861241",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13861241/",
+  "fecha": "2026-12-14",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por la literatura científica actual sobre neuroinflamación y psiquiatría nutricional."
+ },
+ {
   "id": "cur-06c6cccccc",
   "tipo": "curiosidad",
   "titulo": "¿Por qué no puedes concentrarte?",

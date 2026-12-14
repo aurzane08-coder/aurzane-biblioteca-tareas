@@ -35,35 +35,10 @@
   "fw-6000f5dd3e",
   "fw-0e2bd9fe56",
   "cita-000bd88a85",
-  "fw-a4c361d41d"
+  "fw-a4c361d41d",
+  "fw-0df25487f3"
  ],
  "dias": {
-  "2026-11-13": {
-   "fecha": "2026-11-13",
-   "frase": {
-    "texto": "Aquella alma tierna y apasionada se ha entregado toda entera; su amor es su existencia, quitarle el uno es quitarle la otra.",
-    "autor": "Gertrudis Gómez de Avellaneda",
-    "obra": "Sab",
-    "url": "https://aurzane.com/biblioteca/libro/sab.html",
-    "fuente": ""
-   },
-   "curiosidad": {
-    "titulo": "Cuidar a mayores a largo plazo: ¿qué es la resiliencia familiar?",
-    "texto": "Un análisis identifica cuatro claves de la resiliencia familiar ante cuidados prolongados en mayores. El estudio muestra que esta capacidad incluye ver la adversidad de forma positiva, reorganizarse para resolver problemas, mantener una buena interacción intergeneracional y buscar recursos externos. Todo ello ayuda a las familias a afrontar mejor el cuidado de personas mayores.",
-    "fuente": "Frontiers in Public Health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13735106/"
-   },
-   "ejercicio": {
-    "titulo": "Técnica STOP de mindfulness guiada (1 minuto)",
-    "url": "https://mind.aurzane.com/ejercicios/tecnica-stop/"
-   },
-   "test": {
-    "titulo": "Test de hábitos saludables gratis (SLIQ)",
-    "url": "https://live.aurzane.com/test-de-habitos/"
-   },
-   "mas_frases": true,
-   "musica": null
-  },
   "2026-11-14": {
    "fecha": "2026-11-14",
    "frase": {
@@ -929,6 +904,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2004116.mp3",
     "credito": "«Motion Inspired Travel», Sevennotes (Jamendo), CC BY"
+   }
+  },
+  "2026-12-14": {
+   "fecha": "2026-12-14",
+   "frase": {
+    "texto": "La tolerancia es la virtud del débil.",
+    "autor": "Marqués de Sade",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-0df25487f3",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Los entrenadores de élite sufren daño moral?",
+    "texto": "El burnout en entrenadores de alto rendimiento se vincula al daño moral por dilemas éticos y quiebres de confianza en su trabajo. En el deporte de alto rendimiento, asumir responsabilidades extremas desgasta a los entrenadores. Sentir que se traspasan límites éticos genera un daño moral que contribuye al agotamiento profesional. El estudio analiza la importancia de la confianza en este trabajo.",
+    "fuente": "Frontiers in Sports and Active Living",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13825992/"
+   },
+   "ejercicio": {
+    "titulo": "Meditación guiada de 5 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
+   },
+   "test": {
+    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
+    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/2038459.mp3",
+    "credito": "«The Place That I Call Home», Muted Symphony (Jamendo), CC BY"
    }
   }
  }
