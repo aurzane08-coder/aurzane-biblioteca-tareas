@@ -219,6 +219,11 @@ def indice(todas):
         if not xs: continue
         h.append(f'<h3>{e(nombre)}</h3><div class="gw-tarjetas">' + ''.join(
             f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div>')
+    # 14/12/2026: enlace a los compendios para profesionales, con una foto que no usa ninguna guía de esta página
+    usadas = {re.sub(r'\?.*', '', (x.get('portada') or {}).get('foto') or '') for x in todas} | {re.sub(r'\?.*', '', portada)}
+    f_tc, _ = G._fotos(['calma', 'meditacion', 'esperanza'], 'enlace-tecnicas-clinicas', usadas, solo_paisaje=True)
+    h.append('<h3>Para profesionales</h3><div class="gw-tarjetas">'
+             f'<a class="gw-tarjeta" href="/tecnicas-clinicas/" style="background-image:url(\'{e(f_tc)}\')"><div><small>Compendios de técnicas</small><b>Técnicas clínicas para psicólogos</b></div></a></div>')
     h.append('</div></main>' + PIE)
     return '\n'.join(h)
 

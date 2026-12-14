@@ -1,0 +1,33 @@
+name: Técnicas clínicas (web para profesionales)
+# 14/12/2026: compendios de técnicas de Adrián en mind.aurzane.com/tecnicas-clinicas/ (solo web, gratis, sin descarga).
+# Texto escrito de nuevo para la web (tecnicas_datos.py) con la fuente original de cada técnica; pasa el revisor antes de subir.
+on:
+  push:
+    branches: [main]
+    paths: ['guias-autor/tecnicas_datos.py', 'guias-autor/tecnicas_web.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: tecnicas-clinicas
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow pyphen && python3 -u guias-autor/tecnicas_web.py
+      - name: Subir a mind.aurzane.com/tecnicas-clinicas/
+        if: env.SG_KEY != ''
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
+          rsync -az --checksum -e "$SSH" guias-autor/web-tecnicas/ "$SG_USER@$SG_HOST:www/mind.aurzane.com/public_html/tecnicas-clinicas/"
+          echo "Subidas: $(find guias-autor/web-tecnicas -name index.html | wc -l) páginas"
+          for i in $(seq 1 6); do c=$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 AURZANE-comprobacion' https://mind.aurzane.com/tecnicas-clinicas/); echo "Portada: $c"; [ "$c" = 200 ] && break; sleep 20; done

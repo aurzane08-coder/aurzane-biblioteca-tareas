@@ -5,7 +5,7 @@ cada técnica un apartado y sus partes (usos, procedimiento, caso) subapartados.
 Uso: python3 guias-autor/importar_compendio.py <archivo.docx> <slug> <tema> [carpeta_salida]"""
 import json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from importar_cuaderno import frase, a_html, flujos, sin_dibujos, RESTOS, CORRECCIONES, PROPIOS
+from importar_cuaderno import frase, a_html, flujos, sin_dibujos, fuera_de_tablas, RESTOS, CORRECCIONES, PROPIOS
 # autores y nombres propios de técnicas que no se pasan a minúscula en los títulos
 PROPIOS |= set('Chevreul Öst Jacobson Wolpe Meichenbaum Resick Schnicke Shapiro Dugas Ladouceur Deffenbacher Craske Barlow Freeston Marlatt Gordon '
                'Bootzin Spielman Becoña Garner Bemis Fairburn Rosen Saldaña Masters Johnson Kaplan Lewinsohn Orne Erickson Braid Hull Vallejo Godoy '
@@ -33,8 +33,7 @@ def limpia_tit(l):
 
 def importar(docx, slug, tema):
     md = subprocess.run(['pandoc', docx, '-t', 'markdown-simple_tables-multiline_tables', '--wrap=none'], capture_output=True, text=True, check=True).stdout
-    for mal, bien in CORRECCIONES.items(): md = md.replace(mal, bien)
-    md = md.replace('\\"', '"').replace('\\...', '...')
+    md = fuera_de_tablas(md)
     lineas = sin_dibujos(flujos([l for l in md.split('\n') if not RESTOS.match(l)]))
     no_vacias = [l for l in lineas if l.strip()]
     titulo = limpia_tit(no_vacias[0])
