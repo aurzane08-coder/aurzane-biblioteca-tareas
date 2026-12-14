@@ -48,7 +48,7 @@ def titulo_capitulo(linea):
     t = re.sub(r'\s*(---|—|–)\s*', ': ', t)
     partes = t.split(': ', 1)
     t = frase(partes[0]) + (': ' + frase(partes[1])[0].lower() + frase(partes[1])[1:] if len(partes) > 1 else '')
-    return t
+    return t.replace('*', '')
 
 
 def a_html(md):
@@ -61,6 +61,9 @@ def a_html(md):
     h = EMOJI.sub('', h)
     h = re.sub(r'\s*—\s*', ', ', h).replace('–', '-')
     h = re.sub(r'<p>\s*</p>', '', h)
+    # celda de cabecera unida en Word con las columnas escritas a mano («A | B | C |»): una cabecera por columna
+    h = re.sub(r'<th colspan="\d+">(.*?)</th>', lambda m: ''.join(f'<th>{x.strip().rstrip("|").strip()}</th>' for x in m.group(1).split(' | ') if x.strip(' |')) if ' | ' in m.group(1) else m.group(0), h)
+    h = re.sub(r'(?<![\w*])\*\*\s*\*\*(?![\w*])|(?<=>)\*\*|\*\*(?=<)', '', h)   # negritas de Word que pandoc deja sueltas en celdas
     # un párrafo que es solo una negrita numerada («**1. ¿Qué es...?**») es un subtítulo
     h = re.sub(r'<p><strong>\s*(\d+\.\s*)?([^<]{3,140}?)\s*</strong></p>', lambda m: f'<h3>{frase(html.unescape(m.group(2)))}</h3>', h)
     return hojas_en_html(h).strip()
@@ -199,7 +202,7 @@ def hoja_html(ls):
 
 
 def importar(docx, slug, tema):
-    md = subprocess.run(['pandoc', docx, '-t', 'markdown', '--wrap=none'], capture_output=True, text=True, check=True).stdout
+    md = subprocess.run(['pandoc', docx, '-t', 'markdown-simple_tables-multiline_tables', '--wrap=none'], capture_output=True, text=True, check=True).stdout
     # hojas de trabajo: se rehacen desde el Word (con sus columnas) y se meten como HTML en el mismo sitio
     pd = parrafos_docx(docx); hojas_d = bloques_hoja(pd)
     ml = md.split('\n'); hojas_m = bloques_hoja(ml)
@@ -244,7 +247,7 @@ def importar(docx, slug, tema):
     sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[-1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
     intro = [p for p in sinopsis if not re.match(r'^(En esta obra|A través de)', p)][:3]
     return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
-            'mundo': 'learn', 'fecha': '2026-12-07', 'fotos_capitulos': True, 'pausas': [{'tras': 4}, {'tras': 9}], 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
+            'mundo': 'learn', 'fecha': os.environ.get('FECHA_CUADERNO', '2026-12-07'), 'fotos_capitulos': True, 'pausas': [{'tras': 4}, {'tras': 9}], 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
             'fuentes': fuentes, 'contra': (cita.group(1).strip() if cita else ''), 'sinopsis': sinopsis}
 
 

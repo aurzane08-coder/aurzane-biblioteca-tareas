@@ -187,3 +187,4 @@ blockquote.caso p{font-style:italic}
 .cap-foto{position:relative;height:58mm;border-radius:3mm;background-size:cover;background-position:center;margin:0 0 2mm}
 .cap-foto span{position:absolute;right:3mm;bottom:2mm;font:6pt 'Manrope',sans-serif;color:rgba(255,255,255,.85)}
 .cap-foto+.num{margin-top:3mm;font-size:54pt}
+th{text-align:left}
