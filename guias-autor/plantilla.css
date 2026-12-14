@@ -188,3 +188,9 @@ blockquote.caso p{font-style:italic}
 .cap-foto span{position:absolute;right:3mm;bottom:2mm;font:6pt 'Manrope',sans-serif;color:rgba(255,255,255,.85)}
 .cap-foto+.num{margin-top:3mm;font-size:54pt}
 th{text-align:left}
+.flujo{margin:5mm 0 6mm;display:flex;flex-direction:column;align-items:stretch;gap:0;break-inside:avoid}
+.flujo .paso{border:1px solid color-mix(in srgb,var(--violeta) 35%,white);background:var(--lavanda);border-radius:3mm;padding:2.6mm 4mm;position:relative;margin-bottom:6mm}
+.flujo .paso:not(:last-child):after{content:'';position:absolute;left:50%;bottom:-5.2mm;width:0;height:0;border-left:2.4mm solid transparent;border-right:2.4mm solid transparent;border-top:3.4mm solid var(--violeta);transform:translateX(-50%)}
+.flujo .paso:last-child{margin-bottom:0}
+.flujo b{display:block;color:var(--violeta);font-size:8.6pt;margin-bottom:1mm}
+.flujo span{display:block;font-size:9.6pt;line-height:1.45}

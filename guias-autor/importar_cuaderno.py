@@ -23,7 +23,38 @@ CORTES = [   # (expresión de la línea donde empieza la parte, título de la pa
 ]
 # erratas encontradas con el corrector (hunspell) y revisadas una a una: solo faltas claras, nunca cambios de estilo
 CORRECCIONES = {'universiarios': 'universitarios', 'sufri un': 'sufrió un', 'haber reledo': 'haber releído', 'Pr ovoca': 'Provoca',
-                'exámen de admision': 'examen de admisión', 'queel': 'que el', 'sustituyea': 'sustituye a'}
+                'exámen de admision': 'examen de admisión', 'queel': 'que el', 'sustituyea': 'sustituye a', 'pensarén': 'pensarán'}
+# restos de borradores hechos con un asistente que se colaron en el Word («¡Entendido!», «Aquí tienes la propuesta…»): fuera
+RESTOS = re.compile(r'^\s*(¡?Entendido\b|¡?Perfecto[,!]\s*aquí|Aquí tienes\b|A continuación tienes\b|Claro, aquí\b|¿Quieres que\b|Si quieres,? (puedo|te)\b|Espero que (esto|te)\b)', re.I)
+FLECHA = re.compile(r'^\s*[│|▼↓⬇]\s*$')
+ETIQ = re.compile(r'^\s*\\?\[([^\]\\]+)\\?\]\s*$')
+
+
+def flujos(lineas):
+    """Esquemas escritos a mano con [ETIQUETA], texto y flechas │ ▼ → recuadros encadenados (bloque HTML «flujo»)."""
+    out, i = [], 0
+    while i < len(lineas):
+        m = ETIQ.match(lineas[i])
+        if not m: out.append(lineas[i]); i += 1; continue
+        pasos, j = [], i
+        while j < len(lineas) and ETIQ.match(lineas[j]):
+            et = ETIQ.match(lineas[j]).group(1).strip(); j += 1; txt = []
+            while j < len(lineas) and not ETIQ.match(lineas[j]) and not FLECHA.match(lineas[j]):
+                if lineas[j].strip() and not (txt and not lineas[j - 1].strip() and len(pasos) and False): txt.append(lineas[j].strip())
+                if not lineas[j].strip() and txt: break
+                j += 1
+            pasos.append((et, ' '.join(txt)))
+            k = j
+            while k < len(lineas) and (not lineas[k].strip() or FLECHA.match(lineas[k])): k += 1
+            if any(FLECHA.match(x) for x in lineas[j:k]) and k < len(lineas) and ETIQ.match(lineas[k]): j = k
+            else: break
+        if len(pasos) < 3: out.append(lineas[i]); i += 1; continue
+        cuerpo = ''.join(f'<div class="paso"><b>{html.escape(frase(et.lower()))}</b><span>' + subprocess.run(['pandoc', '-f', 'markdown', '-t', 'html'], input=tx, capture_output=True, text=True).stdout.strip().removeprefix('<p>').removesuffix('</p>') + '</span></div>' for et, tx in pasos)
+        out += ['', f'<div class="flujo">{cuerpo}</div>', '']
+        i = j
+    return out
+
+
 FIN = r'Referencias [Bb]ibliogr|ANEXX?OS|^\*\*[Ff]uentes y referencias'
 EMOJI = re.compile('[\U0001F300-\U0001FAFF☀-➿️‍]')
 
@@ -218,7 +249,7 @@ def importar(docx, slug, tema):
     md = md.replace('\\rightarrow', '→').replace('\\leftarrow', '←').replace('\\(', '').replace('\\)', '')
     for mal, bien in CORRECCIONES.items(): md = md.replace(mal, bien)
     md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
-    lineas = md.split('\n')
+    lineas = flujos([l for l in md.split('\n') if not RESTOS.match(l)])
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
     titulo = frase(titulo.replace('Como preparar el exámen de admision', 'Cómo preparar el examen de admisión'))
     fin = next((i for i, l in enumerate(lineas) if re.search(FIN, l)), len(lineas))
