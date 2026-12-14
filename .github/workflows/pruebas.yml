@@ -17,7 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm i -s playwright@1.48.2 >/dev/null && npx playwright install --with-deps chromium >/dev/null
       - id: p
-        run: node pruebas/recorridos.js
+        # SiteGround a veces responde 202 (desafío anti-bots) o tarda: si algo falla se repite a los 2 minutos y solo cuenta si falla dos veces
+        run: node pruebas/recorridos.js || { sleep 120; node pruebas/recorridos.js; }
       - name: Guardar resultado para el panel
         if: always()
         run: |
