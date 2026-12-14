@@ -1,5 +1,38 @@
 [
  {
+  "fecha": "2026-12-14",
+  "id": "oa-W7250262132",
+  "tipo": "libro",
+  "titulo": "Slavoj Žižek 2",
+  "url": "https://philarchive.org/rec/NIASIV-2",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/25051268/files/Slavoj%20%C5%BDi%C5%BEek%202.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "oa-W7250358855",
+  "tipo": "libro",
+  "titulo": "Finite Continuance, From Erosion to Reconfiguration",
+  "url": "https://philarchive.org/rec/NIAFCF",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/25083840/files/Finite%20Continuance,%20From%20Erosion%20to%20Reconfiguration.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "oa-W7250333046",
+  "tipo": "libro",
+  "titulo": "The Praxis of Finite Continuance, Erosion, Jouissance, Reconfigurative Capacity, and the Ethics of Future Possibility",
+  "url": "https://philarchive.org/rec/NIATPO-10",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 41 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/25093138/files/The%20Praxis%20of%20Finite%20Continuance.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-13",
   "id": "pmc-PMC13862658",
   "tipo": "estudio",
@@ -3230,39 +3263,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-videojuegos-problema-distraccion-o-oportunidad-aprender/videojuegos-p"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-atencion-personas-malestar-emocional",
-  "tipo": "libro",
-  "titulo": "ATENCION A LAS PERSONAS CON MALESTAR EMOCIONAL",
-  "url": "https://archive.org/details/aurzane-bib-atencion-personas-malestar-emocional",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-atencion-personas-malestar-emocional/atencion-personas-malestar-emoci"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-diagnostico-orientaciones-intervencion-educativa-dificultade",
-  "tipo": "libro",
-  "titulo": "Diágnóstico y orientaciones para la intervención educativa en las dificultades del cálculo: marco teórico. Unidad 5 [Recurso Educativo]",
-  "url": "https://archive.org/details/aurzane-bib-diagnostico-orientaciones-intervencion-educativa-dificultade",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 24 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-diagnostico-orientaciones-intervencion-educativa-dificultade/diagnost"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-hablemos-autocuidado-digital",
-  "tipo": "libro",
-  "titulo": "Hablemos de Autocuidado Digital",
-  "url": "https://archive.org/details/aurzane-bib-hablemos-autocuidado-digital",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 2 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-hablemos-autocuidado-digital/hablemos-autocuidado-digital.pdf"
   ]
  }
 ]
