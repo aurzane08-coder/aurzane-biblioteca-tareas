@@ -11,19 +11,20 @@ PROPIOS = {'SOS', 'IEC', 'APA', 'A-B-C', 'Ellis', 'Beck', 'Feynman', 'Mayer', 'R
            'Time', 'Blocking', 'Active', 'Recall', 'Testing', 'Effect', 'Spaced', 'Repetition', 'Spacing', 'Interleaved', 'Practice',
            'Domain', 'Knowledge', 'Flashcards', 'Pomodoro', 'Dunlosky', 'Cornell'}
 CORTES = [   # (expresión de la línea donde empieza la parte, título de la parte; None = se toma de la línea)
+    (r'^(\*\*|#+\s*)(Introducción\b|Comprender la [Mm]ente)', 'Introducción'),   # 14/12/2026: cuadernos de ansiedad y rumiación
     (r'¿Para quién es esta guía', 'Cómo usar este cuaderno'),
-    (r'^#+\s.*Autoevaluación [Ii]nicial', 'Autoevaluación inicial: dónde estás hoy'),
-    (r'^#+\s*Tus [Oo]bjetivos', 'Tus objetivos'),
-    (r'¿Qué es exactamente', 'Entender lo que te pasa'),
-    (r'^#+\s*Capítulo\s+\d+\s*[:.]', None),
+    (r'^(#+\s|\*\*).*Autoevaluación [Ii]nicial', 'Autoevaluación inicial: dónde estás hoy'),
+    (r'^(#+\s*|\*\*)(Hoja de [Tt]rabajo: )?Tus [Oo]bjetivos', 'Tus objetivos'),
+    (r'¿Qué es exactamente|^\*\*Entender lo que te pasa|^\*\*1\. ¿Qué es la pensatividad', 'Entender lo que te pasa'),
+    (r'^#+\s*(?i:capítulo)\s+\d+\s*[:.]', None),
     (r'Cuándo pedir ayuda|Señales (clave |de alerta )?para consultar', 'Cuándo pedir ayuda'),
-    (r'^#+\s.*Autoevaluación [Ff]inal', 'Autoevaluación final: mide tu progreso'),
-    (r'^#+\s*(🏁\s*)?Conclusión\s*$', 'Conclusión y plan para mantenerlo'),
+    (r'^(#+\s|\*\*).*Autoevaluación [Ff]inal', 'Autoevaluación final: mide tu progreso'),
+    (r'^#+\s*(🏁\s*)?Conclusión\s*$|^(#\s*|\*\*)Conclusión:', 'Conclusión y plan para mantenerlo'),
 ]
 # erratas encontradas con el corrector (hunspell) y revisadas una a una: solo faltas claras, nunca cambios de estilo
 CORRECCIONES = {'universiarios': 'universitarios', 'sufri un': 'sufrió un', 'haber reledo': 'haber releído', 'Pr ovoca': 'Provoca',
                 'exámen de admision': 'examen de admisión', 'queel': 'que el', 'sustituyea': 'sustituye a'}
-FIN = r'Referencias [Bb]ibliogr|ANEXX?OS'
+FIN = r'Referencias [Bb]ibliogr|ANEXX?OS|^\*\*[Ff]uentes y referencias'
 EMOJI = re.compile('[\U0001F300-\U0001FAFF☀-➿️‍]')
 
 
@@ -43,7 +44,7 @@ def frase(tit):
 
 
 def titulo_capitulo(linea):
-    t = re.sub(r'^#+\s*Capítulo\s+\d+\s*[:.]\s*', '', linea).replace('\\', '')
+    t = re.sub(r'^#+\s*(?i:capítulo)\s+\d+\s*[:.]\s*', '', linea).replace('\\', '')
     t = re.sub(r'\s*(---|—|–)\s*', ': ', t)
     partes = t.split(': ', 1)
     t = frase(partes[0]) + (': ' + frase(partes[1])[0].lower() + frase(partes[1])[1:] if len(partes) > 1 else '')
@@ -231,14 +232,16 @@ def importar(docx, slug, tema):
         if re.match(r'^#\s*(Capítulos [Mm]onográficos|Tu [Hh]oja de [Rr]uta|Hoja de [Cc]ompromiso|' + re.escape(titulo[:20]) + ')', l): continue
         actual['md'].append(l)
     capitulos = [{'titulo': p['titulo'], 'html': a_html('\n'.join(p['md']))} for p in partes if '\n'.join(p['md']).strip()]
+    # una «Introducción» que es solo el subtítulo del Word (cuadernos de 07/12) no es un capítulo
+    capitulos = [c for c in capitulos if c['titulo'] != 'Introducción' or len(re.sub(r'<[^>]+>', '', c['html'])) > 300]
     # referencias, frase y sinopsis de contraportada (después de «Referencias»)
     resto = '\n'.join(lineas[fin:])
     refs = re.split(r'\*\*«', resto)[0]
     fuentes = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', subprocess.run(['pandoc', '-f', 'markdown', '-t', 'html'], input=x, capture_output=True, text=True).stdout))).strip()
-               for x in re.findall(r'^\d+\.\s+(.+(?:\n(?!\d+\.\s).+)*)', refs, flags=re.M)]
+               for x in re.findall(r'^(?:\d+\.|-)\s+(.+(?:\n(?!\d+\.\s|-\s).+)*)', refs, flags=re.M)]
     cita = re.search(r'«([^»]+)»', resto)
-    sin = re.split(r'(?i)sinopsis[^\n]*\n', resto)
-    sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
+    sin = re.split(r'(?i)(?:sinopsis|resumen breve)[^\n]*\n', resto)
+    sinopsis = [re.sub(r'\*\*|\*|\\', '', p).strip() for p in sin[-1].split('\n\n') if p.strip() and not p.strip().startswith('-')] if len(sin) > 1 else []
     intro = [p for p in sinopsis if not re.match(r'^(En esta obra|A través de)', p)][:3]
     return {'slug': slug, 'titulo': titulo, 'subtitulo': '', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'tipo': 'Cuaderno práctico', 'coleccion': 'Cuadernos AURZANE', 'tema': tema,
             'mundo': 'learn', 'fecha': '2026-12-07', 'fotos_capitulos': True, 'pausas': [{'tras': 4}, {'tras': 9}], 'introduccion': intro, 'capitulos': capitulos, 'ayuda': False,
