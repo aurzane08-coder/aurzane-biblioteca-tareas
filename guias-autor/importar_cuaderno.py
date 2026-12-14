@@ -69,6 +69,18 @@ def sin_dibujos(lineas):
     return out
 
 
+def fuera_de_tablas(md):
+    """Correcciones de texto solo fuera de las tablas de Word: en una tabla en cuadrícula (+---+ y | … |) cambiar la longitud
+    de una línea descuadra las columnas y pandoc deja la tabla como texto suelto."""
+    out = []
+    for l in md.split('\n'):
+        if not l.lstrip().startswith(('|', '+')):
+            for mal, bien in CORRECCIONES.items(): l = l.replace(mal, bien)
+            l = l.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
+        out.append(l)
+    return '\n'.join(out)
+
+
 def flujos(lineas):
     """Esquemas escritos a mano con [ETIQUETA], texto y flechas │ ▼ → recuadros encadenados (bloque HTML «flujo»)."""
     out, i = [], 0
@@ -290,8 +302,7 @@ def importar(docx, slug, tema):
     md = md.replace('\\approx', '≈').replace('\\times', '×').replace('\\leq', '≤').replace('\\geq', '≥')
     md = re.sub(r'_\{([^}]*)\}', r' \1', md)
     md = md.replace('\\rightarrow', '→').replace('\\leftarrow', '←').replace('\\(', '').replace('\\)', '')
-    for mal, bien in CORRECCIONES.items(): md = md.replace(mal, bien)
-    md = md.replace('ANEXXOS', 'ANEXOS').replace('\\"', '"').replace('\\...', '...')
+    md = fuera_de_tablas(md)
     lineas = sin_dibujos(flujos([l for l in md.split('\n') if not RESTOS.match(l)]))
     titulo = next((l.strip() for l in lineas[1:8] if l.strip() and l.strip() != 'AURZANE'), slug)
     titulo = frase(titulo.replace('Como preparar el exámen de admision', 'Cómo preparar el examen de admisión'))
