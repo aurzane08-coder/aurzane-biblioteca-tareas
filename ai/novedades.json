@@ -1,8 +1,16 @@
 [
  {
   "fecha": "2026-12-15",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13865985/",
+  "titulo": "Estudio reciente: Mindfulness through movement: a narrative review of exercise-induced mindfulness and adolescent mental health"
+ },
+ {
+  "fecha": "2026-12-15",
   "url": "https://aurzane.com/biblioteca/recientes/oa-W7252085615/",
-  "titulo": "Libro abierto: EqualEdu Manual: Inclusion of Content on Affective-Sexual and Gender Diversity in Health Sciences University E"
+  "titulo": "Libro abierto: EqualEdu Manual: Inclusion of Content on Affective-Sexual and Gender Diversity in Health Sciences University E",
+  "img": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7252085615.jpg",
+  "desc": "This manual presents a European framework for integrating sexual and gender diversity into university education in the health sciences. Drawing on experiences and contexts from several countries, it e",
+  "titulo_completo": "EqualEdu Manual: Inclusion of Content on Affective-Sexual and Gender Diversity in Health S"
  },
  {
   "fecha": "2026-12-13",
@@ -947,13 +955,5 @@
   "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-deontologia-etica-legislacion-profesional-psicologia.jpg",
   "desc": "Este libro es una producción a partir de la cual se intersectan múltiples discursos que −desde un enfoque metódico− reflejan las complejas e interesantes problemáticas y dilemas que atraviesa la práct",
   "titulo_completo": "Deontología, ética y legislación profesional en la psicología"
- },
- {
-  "fecha": "2026-11-24",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-normas-mundiales-mejorar-calidad-servicios-salud/",
-  "titulo": "Libro abierto: Normas mundiales para mejorar la calidad de los servicios de salud adolescente",
-  "img": "https://aurzane.com/biblioteca/recientes/portadas/ia-aurzane-bib-normas-mundiales-mejorar-calidad-servicios-salud.jpg",
-  "desc": "Para garantizar que los sistemas de salud respondan verdaderamente a las necesidades de la población joven, es imprescindible establecer criterios claros y actualizados de calidad asistencial. Las Nor",
-  "titulo_completo": "Normas mundiales para mejorar la calidad de los servicios de salud adolescente"
  }
 ]

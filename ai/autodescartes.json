@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-15",
+  "id": "pmc-PMC13865816",
+  "tipo": "estudio",
+  "titulo": "Pre-emptive microbial protection in tea towards building resilience for sustainable pest and disease management",
+  "url": "https://europepmc.org/article/PMC/PMC13865816",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13865985.1/PMC13865985.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "id": "pmc-PMC13865588",
+  "tipo": "estudio",
+  "titulo": "The transfer of Synergetics to psychotherapy: phase transitions and network dynamics",
+  "url": "https://europepmc.org/article/PMC/PMC13865588",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13865816.1/PMC13865816.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "id": "pmc-PMC13864468",
+  "tipo": "estudio",
+  "titulo": "The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials",
+  "url": "https://europepmc.org/article/PMC/PMC13864468",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13864468.1/Supplementary_file_1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-15",
   "id": "oa-W7251472856",
   "tipo": "libro",
   "titulo": "Core Theory and Design: The Architecture of the Ephemeral Group Process. Volume Two: Practice and Protection",
@@ -3233,36 +3266,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/el-sonido-de-lo-que-nadie-oyo_202611/EL%20SONIDO%20DE%20LO%20QUE%20NADIE%20OY%C3%"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-Gonzalo-y-la-voz-del-corazo-n_202611",
-  "tipo": "libro",
-  "titulo": "GONZALO Y LA VOZ DEL CORAZÓ N",
-  "url": "https://archive.org/details/Gonzalo-y-la-voz-del-corazo-n_202611",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-sonido-de-lo-que-nadie-oyo_202611/EL%20SONIDO%20DE%20LO%20QUE%20NADIE%20OY%C3%"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "cita-a7bdb1183b",
-  "tipo": "cita",
-  "titulo": "Todo ideal es, instintivamente, extremoso; debe serlo á sabiendas, si es menester, pues pronto se rebaja al refractarse en la mediocridad de los más.",
-  "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-hombre-mediocre-ensayo-psicologia-moral/",
-  "motivo": "Gemini le dio 7/10: no tiene fuerza suficiente para redes"
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-relatos-en-sombra",
-  "tipo": "libro",
-  "titulo": "Relatos En Sombra",
-  "url": "https://archive.org/details/relatos-en-sombra",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 33 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/relatos-en-sombra/Relatos%20en%20sombra.pdf"
   ]
  }
 ]
