@@ -1746,3 +1746,5 @@
 2026-12-15,1,mastodon,test-habitos,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
 2026-12-15,1,instagram,test-sueno,ok,18117042482626739
 2026-12-15,1,facebook,test-satisfaccion,ok,1672304753726918
+2026-12-15,1,telegram,calc-hipoteca,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-15,1,mastodon,test-habitos,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
