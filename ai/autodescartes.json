@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-15",
+  "id": "pmc-PMC13869297",
+  "tipo": "estudio",
+  "titulo": "Deaths of despair as markers of population mental health: short- and long-term changes following the onset of the COVID-19 pandemic in Brazil Mortes por desespe",
+  "url": "https://europepmc.org/article/PMC/PMC13869297",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13869297.1/PMC13869297.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-15",
   "id": "pmc-PMC13865816",
   "tipo": "estudio",
   "titulo": "Pre-emptive microbial protection in tea towards building resilience for sustainable pest and disease management",
@@ -3255,17 +3266,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-estamos-prestando-demasiada-atencion-o-demasiado/estamos-prestando-de"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-el-sonido-de-lo-que-nadie-oyo_202611",
-  "tipo": "libro",
-  "titulo": "EL SONIDO DE LO QUE NADIE OYÓ",
-  "url": "https://archive.org/details/el-sonido-de-lo-que-nadie-oyo_202611",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-sonido-de-lo-que-nadie-oyo_202611/EL%20SONIDO%20DE%20LO%20QUE%20NADIE%20OY%C3%"
   ]
  }
 ]
