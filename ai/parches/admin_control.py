@@ -102,6 +102,7 @@ details.az-des>div{padding:0 16px 14px}
   .az-abajo button i{width:8px;height:8px;border-radius:50%}
   .az-abajo button.on{color:#EACF92}
   body .main{padding-bottom:90px!important}
+  #shell:not(.show) ~ .az-abajo{display:none!important}
   .az-hero{min-height:140px;border-radius:16px}.az-hero .page-head{padding:20px 18px}
   .az-tabla .az-oc{display:none}
 }
