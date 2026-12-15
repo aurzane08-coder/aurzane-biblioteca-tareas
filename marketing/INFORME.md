@@ -5,7 +5,7 @@ Actualizado: 2026-12-15. Clics de personas (sin bots ni vistas previas) que entr
 | Red | Publicaciones | Clics |
 |---|---|---|
 | telegram | 202 | 95 |
-| bluesky | 132 | 704 |
+| bluesky | 132 | 706 |
 | mastodon | 132 | 655 |
 | instagram | 177 | 0 |
 | facebook | 176 | 224 |
@@ -17,8 +17,8 @@ Actualizado: 2026-12-15. Clics de personas (sin bots ni vistas previas) que entr
 | Producto | Clics |
 |---|---|
 | test-tdah | 26 |
+| test-sueno | 25 |
 | calc-sueldo | 24 |
-| test-sueno | 24 |
 | test-habitos | 24 |
 | test-ansiedad | 24 |
 | calc-calorias | 24 |
