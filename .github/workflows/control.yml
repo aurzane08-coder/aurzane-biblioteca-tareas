@@ -1,0 +1,34 @@
+name: Centro de control del admin
+# 15/12/2026: estado de las automatizaciones, apps y acciones pedidas desde aurzane.com/admin.html (control.php).
+# Repositorio público: no gasta minutos de GitHub, por eso corre cada 20 minutos.
+on:
+  schedule: [{ cron: '*/20 * * * *' }]
+  workflow_dispatch:
+  push:
+    paths: ['panel/control.py', 'panel/web/control.php', '.github/workflows/control.yml']
+permissions: { actions: write, contents: read }
+concurrency: { group: control, cancel-in-progress: false }
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conexión con el servidor
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - name: control.php al día
+        run: $SSH "$SG_DEST" "mkdir -p www/aurzane.com/public_html/panel && cat > www/aurzane.com/public_html/panel/control.php" < panel/web/control.php
+      - name: Estado y acciones
+        run: python3 -u panel/control.py
