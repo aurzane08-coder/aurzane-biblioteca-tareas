@@ -1741,3 +1741,8 @@
 2026-12-14,4,facebook,cur-de4f194c92,error,vídeo sin generar y sin sustituto
 2026-12-14,4,youtube,frase-1c7ddb54,error,vídeo sin generar y sin sustituto
 2026-12-14,4,telegram,cur-024367d24c,error,vídeo sin generar y sin sustituto
+2026-12-15,1,telegram,calc-hipoteca,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-15,1,bluesky,ovp,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n4p4cajvv32d
+2026-12-15,1,mastodon,test-habitos,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-15,1,instagram,test-sueno,ok,18117042482626739
+2026-12-15,1,facebook,test-satisfaccion,ok,1672304753726918
