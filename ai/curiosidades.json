@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-37bc964e5d",
+  "tipo": "curiosidad",
+  "titulo": "¿Olvidas lo que estudias?",
+  "dato": "Olvidamos la mitad de lo que aprendemos en pocas horas, según el Ebbinghaus de 1885.",
+  "resumen": "Olvidamos la mitad de lo que aprendemos en pocas horas, según el Ebbinghaus de 1885. Hermann Ebbinghaus demostró la curva del olvido. Si no repasamos la información de forma espaciada, el cerebro la descarta rápidamente porque asume que no es útil para la supervivencia diaria.",
+  "fuente": "Hermann Ebbinghaus, 1885",
+  "hashtags": [
+   "psicologia",
+   "aprendizaje",
+   "memoria",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-349-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-15",
+  "auto": true,
+  "verificacion": "El dato es científicamente preciso y refleja fielmente la clásica curva del olvido de Ebbinghaus."
+ },
+ {
+  "id": "cur-d3e76ab225",
+  "tipo": "curiosidad",
+  "titulo": "¿Puede una máquina detectar la depresión con ondas cerebrales?",
+  "dato": "Una revisión científica analiza cómo la inteligencia artificial detecta la depresión usando solo la actividad eléctrica del cerebro.",
+  "resumen": "Una revisión científica analiza cómo la inteligencia artificial detecta la depresión usando solo la actividad eléctrica del cerebro. El estudio explora el uso de algoritmos avanzados de inteligencia artificial para analizar registros de electroencefalogramas. El objetivo es identificar patrones específicos relacionados con este trastorno de forma objetiva.",
+  "fuente": "Diagnostics, 2023",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "saludmental",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13857705",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13857705/",
+  "fecha": "2026-12-15",
+  "auto": true,
+  "verificacion": "La afirmación describe con precisión un enfoque de investigación actual publicado en una revista científica revisada por pares."
+ },
+ {
+  "id": "cur-90a34d7f0c",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué una lesión física impacta tanto en el estado de ánimo?",
+  "dato": "Ictus, amputaciones o lesiones medulares elevan el riesgo de depresión al alterar la neurobiología y la autonomía personal.",
+  "resumen": "Ictus, amputaciones o lesiones medulares elevan el riesgo de depresión al alterar la neurobiología y la autonomía personal. Esta revisión muestra que la depresión en discapacidades motoras va más allá del daño físico. Intervienen factores biológicos del sistema nervioso junto al duelo por la pérdida de movilidad y la adaptación al entorno.",
+  "fuente": "Journal of Clinical Medicine",
+  "hashtags": [
+   "psicologia",
+   "saludmental",
+   "neurociencia",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13858872",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13858872/",
+  "fecha": "2026-12-15",
+  "auto": true,
+  "verificacion": "La afirmación está científicamente respaldada al vincular la neurobiología y el impacto psicosocial de las lesiones graves con la depresión."
+ },
+ {
   "id": "cur-8e625ff077",
   "tipo": "curiosidad",
   "titulo": "¿Sabías que el estrés no siempre te perjudica?",
