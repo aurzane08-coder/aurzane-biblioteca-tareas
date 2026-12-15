@@ -55,7 +55,7 @@ body{background-image:radial-gradient(1100px 520px at 100% -8%,rgba(201,162,75,.
 /* piezas comunes de las secciones nuevas */
 .az-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:22px}
 .az-kpi{padding:18px 18px 16px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--az-c,var(--az-oro)) 10%,var(--navy-2));box-shadow:inset 0 3px 0 var(--az-c,var(--az-oro))}
-.az-kpi b{display:block;font-family:'Bodoni Moda',serif;font-size:2rem;line-height:1.1;color:var(--bone)}
+.az-kpi b{display:block;font-family:'Bodoni Moda',serif;font-size:2rem;line-height:1.1;color:inherit}
 .az-kpi span{font-size:.8rem;color:var(--silver)}
 .az-caja{border:1px solid var(--line);border-radius:16px;background:var(--navy-2);padding:20px 22px;margin-bottom:20px}
 .az-caja h3{font-size:1.25rem;margin-bottom:6px}.az-caja>p{font-size:.86rem;color:var(--silver);margin-bottom:14px}
@@ -65,8 +65,11 @@ body{background-image:radial-gradient(1100px 520px at 100% -8%,rgba(201,162,75,.
 .az-pill{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:99px}
 .az-pill.ok{background:rgba(95,160,95,.16);color:#7cc47c}.az-pill.mal{background:rgba(201,90,80,.16);color:#e07a70}.az-pill.curso{background:rgba(201,162,75,.18);color:var(--az-oro2)}.az-pill.gris{background:rgba(160,160,160,.14);color:var(--silver)}
 html:not([data-tema="oscuro"]) .az-pill.ok{color:#2f7a2f}html:not([data-tema="oscuro"]) .az-pill.mal{color:#a23a30}html:not([data-tema="oscuro"]) .az-pill.curso{color:#7A5B00}
-.az-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--bone);font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;text-decoration:none!important}
-.az-btn:hover{border-color:var(--az-oro);color:var(--az-oro2)}.az-btn:focus-visible{outline:2px solid var(--az-oro);outline-offset:2px}
+.az-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:inherit;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;text-decoration:none!important}
+.az-btn:not(.lleno){color:inherit!important;border:1px solid color-mix(in srgb,currentColor 32%,transparent)!important;background:transparent!important}
+.az-btn.lleno{color:#0F1530!important}.az-chip:not(.on){color:inherit!important;border-color:color-mix(in srgb,currentColor 25%,transparent)!important}
+.az-btn:hover{border-color:var(--az-oro)!important;background:color-mix(in srgb,var(--az-oro) 14%,transparent)!important}
+select.az-btn{background:transparent!important}select.az-btn option{color:#0F1530}.az-btn:focus-visible{outline:2px solid var(--az-oro);outline-offset:2px}
 .az-btn.lleno{background:linear-gradient(135deg,var(--az-oro2),var(--az-oro));color:#0F1530;border-color:transparent}
 .az-btn[disabled]{opacity:.45;cursor:not-allowed}
 .az-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
@@ -84,7 +87,7 @@ html:not([data-tema="oscuro"]) .az-pill.ok{color:#2f7a2f}html:not([data-tema="os
 .az-aviso{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--navy-2);margin-bottom:10px;box-shadow:inset 4px 0 0 var(--az-c,var(--az-oro))}
 .az-aviso .t{flex:1;min-width:0}.az-aviso .t b{display:block;font-size:.92rem}.az-aviso .t small{color:var(--silver);font-size:.8rem}
 .az-rapidas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 22px}
-.az-rapida{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--az-c) 10%,var(--navy-2));color:var(--bone);font:inherit;text-align:left;cursor:pointer}
+.az-rapida{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--az-c) 10%,var(--navy-2));color:inherit;font:inherit;text-align:left;cursor:pointer}
 .az-rapida:hover{border-color:var(--az-c)}.az-rapida i{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--az-c);color:#fff;font-style:normal;font-size:1.05rem;flex:none}
 .az-rapida b{display:block;font-size:.88rem}.az-rapida small{color:var(--silver);font-size:.76rem}
 details.az-des{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--navy-2)}
@@ -103,6 +106,7 @@ details.az-des>div{padding:0 16px 14px}
   .az-abajo button.on{color:#EACF92}
   body .main{padding-bottom:90px!important}
   #shell:not(.show) ~ .az-abajo{display:none!important}
+  body .az-dock{bottom:calc(74px + env(safe-area-inset-bottom))!important}   /* el botón flotante, por encima de la barra */
   .az-hero{min-height:140px;border-radius:16px}.az-hero .page-head{padding:20px 18px}
   .az-tabla .az-oc{display:none}
 }
@@ -282,9 +286,9 @@ JS = r'''<script id="azControlJs">
     var nombres = Array.prototype.map.call(document.querySelectorAll('#inTareas .in-t:not(.ok) span'), function(s){ return (s.childNodes[0] || {}).textContent || ''; }).filter(Boolean);
     var av = $('azAvisos'); if(av && av.dataset.nombres) nombres = nombres.concat(av.dataset.nombres.split(' · '));
     var txt = nombres.length ? (nombres.length === 1 ? 'Necesita tu atención: ' : nombres.length + ' cosas necesitan tu atención: ') + nombres.slice(0, 3).join(', ') + (nombres.length > 3 ? '…' : '') : 'Todo en orden';
-    if(v.textContent !== txt){ v.dataset.az = 1; v.textContent = txt; }
+    if(v.textContent !== txt) v.textContent = txt;   // si ya dice lo mismo no se toca: así no se repite sin fin
   }
-  (function(){ var v = $('inVeredicto'); if(v) new MutationObserver(function(){ if(v.dataset.az === '1'){ v.dataset.az = ''; return; } veredicto(); }).observe(v, { childList:true, characterData:true, subtree:true }); })();
+  (function(){ var v = $('inVeredicto'); if(v) new MutationObserver(veredicto).observe(v, { childList:true, characterData:true, subtree:true }); })();
   PINTAR.resumen = pintarInicio;
 
   // ---------------------------------------------------------------- Automatizaciones
