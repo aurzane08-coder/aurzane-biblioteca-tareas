@@ -29,14 +29,18 @@ def libre(lic):
 def catalogo():
     """SiteGround a veces corta un rato las peticiones desde GitHub (403 o página vacía): se reintenta antes de fallar."""
     import time
-    for i in range(8):
+    for i in range(3):
         try:
             rq = urllib.request.Request('https://aurzane.com/biblioteca/catalogo.js', headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AURZANE-telegram'})
             js = urllib.request.urlopen(rq, timeout=90).read().decode('utf-8')
             if '{' in js and '"libros"' in js: return js
         except Exception as e: print('catálogo no disponible:', e)
         time.sleep(30 * (i + 1))
-    raise SystemExit('El catálogo de la biblioteca no respondió en 18 minutos')
+    # SiteGround a veces bloquea a GitHub durante horas: se usa la copia del catálogo que está en el repositorio
+    copia = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'web', 'biblioteca', 'catalogo.js')
+    if os.path.exists(copia):
+        print('::notice::Se usa la copia del catálogo del repositorio'); return open(copia, encoding='utf-8').read()
+    raise SystemExit('El catálogo de la biblioteca no respondió y no hay copia')
 
 
 js = catalogo()
