@@ -77,7 +77,12 @@ def main():
         if not largo or largo.get('status', {}).get('privacyStatus') != 'public':
             print(f'{slug}: esperando a que el vídeo largo esté publicado en el canal'); continue
         vid = largo['contentDetails']['videoId']; L['largo'] = vid
-        publicado = datetime.datetime.fromisoformat(largo['contentDetails'].get('videoPublishedAt', largo['snippet']['publishedAt']).replace('Z', '+00:00'))
+        # un estreno programado ya es «público» antes de emitirse: los Shorts se cuentan desde el estreno, no desde la subida
+        info = (pedir(YT + f'videos?part=snippet,liveStreamingDetails&id={vid}', tk=tk).get('items') or [{}])[0]
+        if info.get('snippet', {}).get('liveBroadcastContent') in ('upcoming', 'live'):
+            print(f'{slug}: estreno programado para {info.get("liveStreamingDetails", {}).get("scheduledStartTime")}; los Shorts se programan cuando se haya estrenado'); continue
+        lsd = info.get('liveStreamingDetails') or {}
+        publicado = datetime.datetime.fromisoformat((lsd.get('actualStartTime') or largo['contentDetails'].get('videoPublishedAt') or largo['snippet']['publishedAt']).replace('Z', '+00:00'))
         print(f'{slug}: vídeo largo https://youtu.be/{vid} publicado {publicado:%Y-%m-%d}')
 
         # 2. lista del tema
