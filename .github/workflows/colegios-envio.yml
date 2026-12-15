@@ -63,7 +63,8 @@ jobs:
               if [ "${{ github.event_name }}" = schedule ]; then
                 # Cada pasada recupera las tandas que GitHub se saltó: a esta hora debería ir 1/10 del tope por cada hora desde las 13 UTC.
                 # Si la pasada llega tarde (antes de las 13 UTC del día siguiente), completa el día. enviar.php nunca pasa del tope.
-                H=$(date -u +%H); DEBE=$(( (10#$H - 12) * 25 )); { [ $DEBE -gt 250 ] || [ 10#$H -lt 13 ]; } && DEBE=250
+                # 15/12/2026: «[ 10#$H … ]» no es válido en test y paraba todas las tandas; la hora se pasa a número antes
+                H=$(( 10#$(date -u +%H) )); DEBE=$(( (H - 12) * 25 )); { [ $DEBE -gt 250 ] || [ $H -lt 13 ]; } && DEBE=250
                 HOY=$($SSH_EU "cd $PRIV && php enviar.php estado" | python3 -c "import json,sys; print(json.load(sys.stdin).get('enviados_hoy',0))" 2>/dev/null || echo 0)
                 N=$(( DEBE - HOY )); [ $N -le 0 ] && { echo "Al día: van $HOY de $DEBE a esta hora."; exit 0; }
                 echo "Tanda: $N (van $HOY, a esta hora deberían ir $DEBE)"
