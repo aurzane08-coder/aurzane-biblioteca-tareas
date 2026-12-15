@@ -1750,3 +1750,7 @@
 2026-12-15,1,mastodon,test-habitos,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
 2026-12-15,1,telegram,calc-hipoteca,ok,272
 2026-12-15,1,mastodon,test-habitos,ok,https://mastodon.social/@auzane/117789790392269309
+2026-12-15,5,instagram,cur-de4f194c92,ok,17904785673610340
+2026-12-15,5,facebook,cur-655f677335,ok,4871643296400126
+2026-12-15,5,youtube,frase-1a4c614c,ok,https://youtu.be/TdToRIG4Anw
+2026-12-15,5,telegram,cur-c1b859b4a3,ok,273
