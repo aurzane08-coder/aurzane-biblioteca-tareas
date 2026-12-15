@@ -1,5 +1,33 @@
 [
  {
+  "id": "oa-W7252085615",
+  "tipo": "libro",
+  "titulo": "EqualEdu Manual: Inclusion of Content on Affective-Sexual and Gender Diversity in Health Sciences University Environments.",
+  "url": "https://doi.org/10.24310/mumaedmumaed.380",
+  "autores": "Shakira Kaknani‐Uttumchandani, Ana Calvente Puertas, María Ruiz‐Muñoz",
+  "anio": 2026,
+  "editorial": "UMA Editorial eBooks",
+  "doi": "10.24310/mumaedmumaed.380",
+  "pdf": "https://monografias.uma.es/index.php/mumaed/catalog/download/380/472/4076",
+  "pdfs": [
+   "https://monografias.uma.es/index.php/mumaed/catalog/download/380/472/4076"
+  ],
+  "landings": [
+   "https://doi.org/10.24310/mumaedmumaed.380"
+  ],
+  "lic": "cc-by-nc-sa",
+  "idioma": "en",
+  "tema": "LGBTQ Health, Identity, and Policy",
+  "resumen": "This manual presents a European framework for integrating sexual and gender diversity into university education in the health sciences. Drawing on experiences and contexts from several countries, it examines rights, legislation, education policies, and institutional practice. It identifies barriers affecting students, professionals, and patients, and outlines training needs for respectful, sensitive responses. Its chapters propose transversal competencies, teaching strategies, curricular resources, and good practices for different health disciplines. The book also addresses inclusive care, communication, assessment, and the development of academic environments. A glossary and annexes bring together key concepts, legal frameworks, and materials that support adaptation to diverse local contexts. The work invites universities and healthcare teams to make equality and diversity everyday prin",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-SA, de UMA Editorial eBooks.",
+  "pdf_origen": "https://monografias.uma.es/index.php/mumaed/catalog/download/380/472/4076",
+  "paginas": 169,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7252085615.jpg",
+  "publicado": "2026-12-15",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "ia-el-universo-interior-vicente-gabancho",
   "tipo": "libro",
   "titulo": "El universo interior",

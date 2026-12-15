@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-15",
+  "id": "oa-W7251472856",
+  "tipo": "libro",
+  "titulo": "Core Theory and Design: The Architecture of the Ephemeral Group Process. Volume Two: Practice and Protection",
+  "url": "https://doi.org/10.67291/qrze3219",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://monografias.uma.es/index.php/mumaed/catalog/download/380/472/4076"
+  ]
+ },
+ {
   "fecha": "2026-12-14",
   "id": "ia-la-chispa-y-el-polvorin",
   "tipo": "libro",
@@ -3252,17 +3263,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 33 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/relatos-en-sombra/Relatos%20en%20sombra.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-24",
-  "id": "ia-aurzane-bib-intervencion-educativa-inclusion-social-equipos-atencion",
-  "tipo": "libro",
-  "titulo": "Intervención Educativa para la Inclusión Social: Los Equipos de Atención a la Infancia y a la Adolescencia (EAIA)",
-  "url": "https://archive.org/details/aurzane-bib-intervencion-educativa-inclusion-social-equipos-atencion",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-palabra-freud/palabra-freud.pdf"
   ]
  }
 ]
