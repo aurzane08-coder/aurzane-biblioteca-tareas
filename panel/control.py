@@ -137,6 +137,11 @@ def videos():
                       'shorts': sum(1 for p in ls if p.startswith(s + '/short-')), 'avisos_diseno': rv.get('con_fallos'),
                       'pantallas': rv.get('pantallas'), 'github': f'https://github.com/{REPO}/tree/videos/{s}',
                       'miniatura': f'https://aurzane.com/panel/videos/{s}.jpg'})
+            # Shorts y textos de YouTube al servidor (una vez), para que los publique youtube_curso.py del repositorio público
+            if SSH and not remoto(f'ls {CTL}/yt/{s}/listo 2>/dev/null').strip():
+                for p in ['youtube.json'] + sorted(x.split('/')[1] for x in ls if x.startswith(s + '/short-') and x.endswith('.mp4')):
+                    subprocess.run(SSH + [DEST, f'mkdir -p {CTL}/yt/{s} && chmod 700 {CTL}/yt && cat > {CTL}/yt/{s}/{p}'], input=leer(p), timeout=600)
+                remoto(f'touch {CTL}/yt/{s}/listo')
             mini = leer('miniatura.jpg')
             if mini and SSH:
                 subprocess.run(SSH + [DEST, f'mkdir -p www/aurzane.com/public_html/panel/videos && cat > www/aurzane.com/public_html/panel/videos/{s}.jpg'], input=mini, timeout=120)

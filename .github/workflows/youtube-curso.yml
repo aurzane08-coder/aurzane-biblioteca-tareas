@@ -1,0 +1,29 @@
+name: YouTube del curso (Shorts programados, listas y sección)
+# 15/12/2026: cuando el vídeo largo de una lección está publicado, sube sus Shorts programados (2, 6 y 10 días después),
+# crea la lista del tema y la sección «Curso de neuroanatomía funcional» del canal. Ver marketing/youtube_curso.py.
+on:
+  schedule: [{ cron: '41 */4 * * *' }]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: youtube-curso, cancel-in-progress: false }
+jobs:
+  youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      YT_CLIENT_ID: "5296096526-v4h7ddqrv6stn3b251rbccguj63hpda3.apps.googleusercontent.com"
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u marketing/youtube_curso.py
