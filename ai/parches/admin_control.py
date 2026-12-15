@@ -401,6 +401,26 @@ JS = r'''<script id="azControlJs">
     if((b = ev.target.closest('[data-az-recargar]'))){ PINTAR[b.dataset.azRecargar](true); return; }
   });
 
+  // buscador Ctrl K: además de ir a una sección, hacer cosas escribiendo («pausar», «tanda», «vídeo»…)
+  (function(){
+    var ACC = [['Lanzar una tanda de 40 correos a colegios', 'tanda correos colegios enviar campaña', 'tanda'], ['Pausar el envío a colegios', 'pausar parar envio colegios campaña', 'pausar'],
+               ['Reanudar el envío a colegios', 'reanudar activar envio colegios campaña', 'activar'], ['Reintentar todas las tareas que fallaron', 'reintentar fallos automatizaciones github errores', 'reintentar'],
+               ['Generar el vídeo de la siguiente lección', 'video leccion curso youtube generar', 'video']];
+    var norm = function(x){ return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    var hecho = false;
+    var poner = function(){ var L = $('azBuscaL'), I = $('azBuscaIn'); if(!L || !I || hecho) return; var q = norm(I.value.trim()); if(!q) return;
+      var m = ACC.filter(function(a){ return norm(a[0] + ' ' + a[1]).indexOf(q) >= 0; }); if(!m.length) return;
+      hecho = true; L.insertAdjacentHTML('beforeend', m.map(function(a){ return '<li data-az-acc="' + a[2] + '">⚡ ' + esc(a[0]) + '</li>'; }).join('')); hecho = false; };
+    var mirar = function(){ var L = $('azBuscaL'); if(!L) return setTimeout(mirar, 800); new MutationObserver(function(){ if(!L.querySelector('[data-az-acc]')) poner(); }).observe(L, { childList:true }); };
+    mirar();
+    document.addEventListener('click', function(ev){ var li = ev.target.closest('[data-az-acc]'); if(!li) return; var k = li.dataset.azAcc; var cj = $('azBusca'); if(cj) cj.classList.remove('ver');
+      if(k === 'tanda') pedir({ accion:'pedir', tipo:'colegios_tanda', n:40 }, null, 'Pedida una tanda de 40 correos: sale en unos 20 minutos.');
+      else if(k === 'pausar' || k === 'activar'){ var bt = document.createElement('button'); bt.dataset.azCol = k; document.body.appendChild(bt); bt.click(); bt.remove(); }
+      else if(k === 'reintentar') estado(true).then(function(E){ var n = 0; (E && E.automatizaciones || []).forEach(function(r){ (r.tareas || []).forEach(function(t){ if(t.conclusion === 'failure'){ n++; pedir({ accion:'pedir', tipo:'reintentar', repo:r.repo, run:t.run }); } }); }); if(!n) toast('No hay tareas fallidas: todo funciona.'); });
+      else if(k === 'video') estado(true).then(function(E){ var l = ((E && E.videos || {}).lecciones || []).filter(function(x){ return !x.tiene_video; })[0]; if(l) pedir({ accion:'pedir', tipo:'generar_leccion', leccion:l.slug }, null, 'Pedido el vídeo de «' + l.titulo + '».'); else toast('Todas las lecciones tienen vídeo.'); });
+    });
+  })();
+
   // número de avisos junto a cada sección nueva y arranque
   function cuentas(){ estado().then(function(E){ if(!E) return;
     var mal = 0; (E.automatizaciones || []).forEach(function(r){ (r.tareas || []).forEach(function(t){ if(t.conclusion === 'failure') mal++; }); });
