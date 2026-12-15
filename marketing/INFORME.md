@@ -1,12 +1,12 @@
 # Informe de marketing
 
-Actualizado: 2026-12-14. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-15. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
 | telegram | 198 | 95 |
 | bluesky | 129 | 693 |
-| mastodon | 129 | 643 |
+| mastodon | 129 | 644 |
 | instagram | 173 | 0 |
 | facebook | 172 | 218 |
 | threads | 0 | 0 |
