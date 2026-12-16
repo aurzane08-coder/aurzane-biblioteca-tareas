@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-16",
+  "id": "pmc-PMC13869657",
+  "tipo": "estudio",
+  "titulo": "Mindfulness in Second and Foreign Language Learning: A Scoping Review of Research Characteristics and Emerging Themes",
+  "url": "https://europepmc.org/article/PMC/PMC13869657",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13870780.1/PMC13870780.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-16",
   "id": "ia-sh4_20261216",
   "tipo": "libro",
   "titulo": "Transformar la enseñanza: Pedagogía y bienestar socioemocional",
@@ -3256,17 +3267,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-derecho-reflexiones-torno-nuevo/salud-mental-derecho-ref"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-sintesis-integradora-personalidad-sus-trastornos-sintesis",
-  "tipo": "libro",
-  "titulo": "Síntesis Integradora de la Personalidad y sus Trastornos: Síntesis integradora de las dimensiones básicas [2023]",
-  "url": "https://archive.org/details/aurzane-bib-sintesis-integradora-personalidad-sus-trastornos-sintesis",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-sintesis-integradora-personalidad-sus-trastornos-sintesis/sintesis-in"
   ]
  }
 ]
