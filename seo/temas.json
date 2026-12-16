@@ -1,118 +1,5 @@
 [
  {
-  "consulta": "el proceso de convertirse en persona carl rogers",
-  "titulo": "El proceso de convertirse en persona: Guía para venezolanos",
-  "mundo": "mind",
-  "test": "autoestima",
-  "oferta": "libros",
-  "pais": "VEN",
-  "pais_nombre": "Venezuela",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "el camino de las lagrimas",
-  "titulo": "El camino de las lágrimas: Cómo superar el duelo en Venezuela",
-  "mundo": "live",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "VEN",
-  "pais_nombre": "Venezuela",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-20"
- },
- {
-  "consulta": "carreras universitarias en querétaro",
-  "titulo": "Carreras universitarias en Querétaro: Guía de oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "doble grado en derecho y ciencias políticas nota de corte",
-  "titulo": "Doble grado en Derecho y Ciencias Políticas: Notas de corte y guía",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "los dones de la imperfeccion",
-  "titulo": "Cómo superar el perfeccionismo y ganar autocompasión en España",
-  "mundo": "mind",
-  "test": "autocompasion",
-  "oferta": "libros",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "universidad amsterdam",
-  "titulo": "Estudiar en Holanda: Guía de universidades y grados para españoles",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "cuantas universidades hay en santa cruz",
-  "titulo": "Universidades en Santa Cruz: Guía completa para elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "BOL",
-  "pais_nombre": "Bolivia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "universidades publicas de bolivia",
-  "titulo": "Acceso a universidades públicas en Bolivia: Cómo prepararse",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "BOL",
-  "pais_nombre": "Bolivia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "carreras de universidad",
-  "titulo": "Cómo elegir carrera universitaria en Nicaragua: Guía y test vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "NIC",
-  "pais_nombre": "Nicaragua",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "cerebro emocional libro",
-  "titulo": "Inteligencia emocional y gestión del estrés en estudiantes de Nicaragua",
-  "mundo": "mind",
-  "test": "estres",
-  "oferta": "libros",
-  "pais": "NIC",
-  "pais_nombre": "Nicaragua",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-21"
- },
- {
-  "consulta": "universidades en guatemala",
-  "titulo": "Guía completa de universidades en Guatemala y cómo elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-22"
- },
- {
   "consulta": "cuantas universidades publicas hay en guatemala",
   "titulo": "Universidades públicas y privadas en Guatemala: diferencias clave",
   "mundo": "nexus",
@@ -1858,5 +1745,106 @@
   "mundo": "nexus",
   "test": "vocacional",
   "fecha": "2026-12-14"
+ },
+ {
+  "consulta": "relajación progresiva muscular",
+  "titulo": "Guía de relajación muscular progresiva para el estrés",
+  "mundo": "mind",
+  "test": "estres",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "relajacion de jacobson",
+  "titulo": "Método Jacobson: relajación muscular paso a paso",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "respiracion alterna",
+  "titulo": "Respiración alterna: cómo practicarla y sus beneficios",
+  "mundo": "live",
+  "test": "bienestar",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "cuanto cuesta reformar un piso",
+  "titulo": "¿Cuánto cuesta reformar un piso? Guía de presupuesto",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "presupuesto reforma piso",
+  "titulo": "Cómo calcular el presupuesto de reforma para tu piso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "el arbol de la ciencia pdf completo",
+  "titulo": "El árbol de la ciencia: guía de lectura y análisis para España",
+  "mundo": "learn",
+  "test": "",
+  "oferta": "libros",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "relajacion progresiva",
+  "titulo": "Técnica de relajación progresiva de Jacobson paso a paso en España",
+  "mundo": "mind",
+  "test": "estres",
+  "oferta": "test",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "orientacion vocacional bolivia",
+  "titulo": "Test de orientación vocacional en Bolivia: ¿Qué carrera estudiar?",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "como superar el estres universitario",
+  "titulo": "Cómo superar el estrés y la ansiedad en la universidad en Bolivia",
+  "mundo": "learn",
+  "test": "estres",
+  "oferta": "libros",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "carreras de universidad",
+  "titulo": "Guía de carreras universitarias en Nicaragua: ¿cómo elegir tu futuro?",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "dass 21",
+  "titulo": "Test DASS-21 para medir ansiedad y estrés en estudiantes de Nicaragua",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
  }
 ]
