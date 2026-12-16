@@ -1,6 +1,18 @@
 [
  {
   "fecha": "2026-12-16",
+  "id": "ia-sh4_20261216",
+  "tipo": "libro",
+  "titulo": "Transformar la enseñanza: Pedagogía y bienestar socioemocional",
+  "url": "https://archive.org/details/sh4_20261216",
+  "motivo": "Al publicarla no tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 application/pdf https://archive.org/download/sh4_20261216/EE04_Transformar_la_ensenanza.pdf",
+   "The read operation timed out https://archive.org/download/sh4_20261216/EE04_Transformar_la_ensenanza.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-16",
   "id": "ia-csms-pam-2020",
   "tipo": "libro",
   "titulo": "CSMS PAM 2020",
@@ -3255,17 +3267,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-sintesis-integradora-personalidad-sus-trastornos-sintesis/sintesis-in"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar",
-  "tipo": "libro",
-  "titulo": "¿Cuándo es necesario ayudar a los niños a socializar?",
-  "url": "https://archive.org/details/aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar/cuando-es-necesario-ayuda"
   ]
  }
 ]
