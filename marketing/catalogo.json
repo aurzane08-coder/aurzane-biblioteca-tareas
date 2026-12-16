@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15",
+ "generado": "2026-12-16",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19548,6 +19548,81 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-sopa-de-pollo-para-el-alma-jack-canfield",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/sopa-de-pollo-para-el-alma-jack-canfield/",
+   "titulo": "Sopa de pollo para el alma",
+   "autor": "Jack Canfield",
+   "ganchos": [
+    "Libro recomendado: Sopa de pollo para el alma",
+    "Sopa de pollo para el alma, de Jack Canfield",
+    "¿Qué leer este mes? Sopa de pollo para el alma"
+   ],
+   "texto": "Este libro es ideal para quienes buscan un abrazo reconfortante en momentos difíciles o necesitan renovar su fe en la bondad humana.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-el-arte-de-la-guerra-sun-tzu",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-arte-de-la-guerra-sun-tzu/",
+   "titulo": "El arte de la guerra",
+   "autor": "Sun Tzu",
+   "ganchos": [
+    "Libro recomendado: El arte de la guerra",
+    "El arte de la guerra, de Sun Tzu",
+    "¿Qué leer este mes? El arte de la guerra"
+   ],
+   "texto": "Es una lectura imprescindible para personas que lideran equipos, gestionan proyectos o desean tomar decisiones más estratégicas en su vida.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-elantris-brandon-sanderson",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/elantris-brandon-sanderson/",
+   "titulo": "Elantris",
+   "autor": "Brandon Sanderson",
+   "ganchos": [
+    "Libro recomendado: Elantris",
+    "Elantris, de Brandon Sanderson",
+    "¿Qué leer este mes? Elantris"
+   ],
+   "texto": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-26"
+  },
+  {
    "id": "lectura-tierra-firme-pedro-sanchez",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -20286,31 +20361,6 @@
     "¿Qué leer este mes? La librería del señor Livingstone"
    ],
    "texto": "Este libro es para quienes disfrutan de las novelas acogedoras sobre nuevos comienzos y librerías con encanto. Aporta una lectura entrañable y optimista centrada en el valor de las pequeñas cosas.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-26"
-  },
-  {
-   "id": "lectura-elantris-brandon-sanderson",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/elantris-brandon-sanderson/",
-   "titulo": "Elantris",
-   "autor": "Brandon Sanderson",
-   "ganchos": [
-    "Libro recomendado: Elantris",
-    "Elantris, de Brandon Sanderson",
-    "¿Qué leer este mes? Elantris"
-   ],
-   "texto": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita.",
    "hashtags": [
     "LibrosRecomendados",
     "QueLeer",
@@ -21321,6 +21371,56 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-fuera-de-serie-outliers-malcolm-gladwell",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/fuera-de-serie-outliers-malcolm-gladwell/",
+   "titulo": "Fuera de serie (Outliers)",
+   "autor": "Malcolm Gladwell",
+   "ganchos": [
+    "Libro recomendado: Fuera de serie (Outliers)",
+    "Fuera de serie (Outliers), de Malcolm Gladwell",
+    "¿Qué leer este mes? Fuera de serie (Outliers)"
+   ],
+   "texto": "Está pensado para mentes curiosas que quieren entender qué hay realmente detrás del éxito extraordinario de ciertas personas.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-las-ventajas-de-ser-un-marginado-stephen-chbosky",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/las-ventajas-de-ser-un-marginado-stephen-chbosky/",
+   "titulo": "Las ventajas de ser un marginado",
+   "autor": "Stephen Chbosky",
+   "ganchos": [
+    "Libro recomendado: Las ventajas de ser un marginado",
+    "Las ventajas de ser un marginado, de Stephen Chbosky",
+    "¿Qué leer este mes? Las ventajas de ser un marginado"
+   ],
+   "texto": "Es perfecto para jóvenes y adultos que aprecian las historias íntimas sobre el crecimiento personal, la amistad y la búsqueda de identidad.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
   },
   {
    "id": "lectura-una-pena-en-observacion-c-s-lewis",
@@ -56684,6 +56784,64 @@
    "alta": "2026-12-14"
   },
   {
+   "id": "frase-76c0656e",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-5c07237ffc",
+   "titulo": "El político debe hablar y obrar muchas veces sin haber pensado ni leído.",
+   "autor": "Thomas Macaulay",
+   "libro": "",
+   "ganchos": [
+    "El político debe hablar y obrar muchas veces sin haber pensado ni leído.",
+    "El político debe hablar y obrar muchas veces sin haber pensado ni leído.",
+    "El político debe hablar y obrar muchas veces sin haber pensado ni leído."
+   ],
+   "texto": "El político debe hablar y obrar muchas veces sin haber pensado ni leído.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "wildflowers field",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "cur-18af8c7768",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13850743/",
+   "titulo": "¿Funcionan las apps de salud mental?",
+   "ganchos": [
+    "¿Funcionan las apps de salud mental?",
+    "¿Funcionan las apps de salud mental? 🧠",
+    "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiv"
+   ],
+   "texto": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva. Una gran revisión científica ha analizado numerosos ensayos clínicos. Los resultados muestran que estas herramientas digitales ofrecen beneficios reales para la salud mental, facilitando el acceso a la atención.\n\nFuente: Journal of Medical Internet Research",
+   "hashtags": [
+    "psicologia",
+    "divulgacion",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva.",
+   "alta": "2026-12-16"
+  },
+  {
    "id": "cur-ba6727a8dc",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -59517,48 +59675,6 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
-  },
-  {
-   "id": "auto-aurzane-com-novedades",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/novedades/",
-   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-   "ganchos": [
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
-   ],
-   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-15"
-  },
-  {
-   "id": "auto-aurzane-com-mapa",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/mapa/",
-   "titulo": "Mapa de AURZANE: todas las páginas",
-   "ganchos": [
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas"
-   ],
-   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-15"
   }
  ]
 }
