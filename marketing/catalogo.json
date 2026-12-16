@@ -19598,6 +19598,31 @@
    "alta": "2026-12-16"
   },
   {
+   "id": "lectura-los-caballeros-del-zodiaco-masumada-kurumada",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/los-caballeros-del-zodiaco-masumada-kurumada/",
+   "titulo": "Los caballeros del zodiaco",
+   "autor": "Masumada Kurumada",
+   "ganchos": [
+    "Libro recomendado: Los caballeros del zodiaco",
+    "Los caballeros del zodiaco, de Masumada Kurumada",
+    "¿Qué leer este mes? Los caballeros del zodiaco"
+   ],
+   "texto": "Este manga es para los amantes de las historias clásicas de acción y fantasía épica donde la lealtad y el esfuerzo son fundamentales.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
    "id": "lectura-elantris-brandon-sanderson",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -21411,6 +21436,31 @@
     "¿Qué leer este mes? Las ventajas de ser un marginado"
    ],
    "texto": "Es perfecto para jóvenes y adultos que aprecian las historias íntimas sobre el crecimiento personal, la amistad y la búsqueda de identidad.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-aprender-a-aprender-hector-ruiz-martin",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/aprender-a-aprender-hector-ruiz-martin/",
+   "titulo": "Aprender a aprender",
+   "autor": "Héctor Ruiz Martín",
+   "ganchos": [
+    "Libro recomendado: Aprender a aprender",
+    "Aprender a aprender, de Héctor Ruiz Martín",
+    "¿Qué leer este mes? Aprender a aprender"
+   ],
+   "texto": "Este libro es para estudiantes, docentes y cualquier persona interesada en comprender el funcionamiento de la memoria y los procesos de estudio.",
    "hashtags": [
     "LibrosRecomendados",
     "QueLeer",
@@ -56815,7 +56865,7 @@
    "alta": "2026-12-16"
   },
   {
-   "id": "cur-18af8c7768",
+   "id": "cur-5f22a0ad68",
    "tipo": "curiosidad",
    "mundo": "mind",
    "origen": "curiosidades",
@@ -56824,13 +56874,40 @@
    "ganchos": [
     "¿Funcionan las apps de salud mental?",
     "¿Funcionan las apps de salud mental? 🧠",
-    "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiv"
+    "Un gran estudio demuestra que las intervenciones digitales reducen los síntomas de depresi"
    ],
-   "texto": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva. Una gran revisión científica ha analizado numerosos ensayos clínicos. Los resultados muestran que estas herramientas digitales ofrecen beneficios reales para la salud mental, facilitando el acceso a la atención.\n\nFuente: Journal of Medical Internet Research",
+   "texto": "Un gran estudio demuestra que las intervenciones digitales reducen los síntomas de depresión y ansiedad. Una reciente revisión científica analizó numerosos ensayos clínicos con tecnología digital. Los resultados muestran un beneficio claro y generalizable para mejorar el bienestar emocional.\n\nFuente: Journal of Medical Internet Research",
+   "hashtags": [
+    "AURZANE",
+    "Psicologia",
+    "SaludMental",
+    "Divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un gran estudio demuestra que las intervenciones digitales reducen los síntomas de depresión y ansiedad.",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "cur-c28820543b",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13865985/",
+   "titulo": "¿Sabías que moverte despeja tu mente?",
+   "ganchos": [
+    "¿Sabías que moverte despeja tu mente?",
+    "¿Sabías que moverte despeja tu mente? 🧠",
+    "El ejercicio físico puede generar un estado similar al mindfulness en adolescentes."
+   ],
+   "texto": "El ejercicio físico puede generar un estado similar al mindfulness en adolescentes. Una revisión científica señala que moverse con intención ayuda a reducir el estrés juvenil. No hace falta meditar en silencio, a veces basta con hacer ejercicio para calmar los pensamientos.\n\nFuente: Frontiers in Psychiatry",
    "hashtags": [
     "psicologia",
-    "divulgacion",
-    "saludmental",
+    "mindfulness",
+    "ejercicio",
     "aurzane",
     "Psicología",
     "Curiosidades"
@@ -56838,7 +56915,34 @@
    "aviso": "",
    "img": null,
    "emoji": "🧠",
-   "dato": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva.",
+   "dato": "El ejercicio físico puede generar un estado similar al mindfulness en adolescentes.",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "cur-4a0553ff78",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Crees que todo el mundo te mira cuando cometes un error?",
+   "ganchos": [
+    "¿Crees que todo el mundo te mira cuando cometes un error?",
+    "¿Crees que todo el mundo te mira cuando cometes un error? 🧠",
+    "Pensamos que la gente se fija en nosotros el doble de lo que realmente lo hace. Es el llam"
+   ],
+   "texto": "Pensamos que la gente se fija en nosotros el doble de lo que realmente lo hace. Es el llamado efecto foco. En el año 2000, los participantes de un estudio llevaron una camiseta llamativa. Estimaron que el 50 % de la gente la notaría, pero solo fue el 23 %. Como somos el centro de nuestra experiencia, asumimos por error que los demás nos prestan la misma atención.\n\nFuente: Gilovich, Medvec y Savitsky (2000)",
+   "hashtags": [
+    "psicologia",
+    "efectofoco",
+    "curiosidades",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Pensamos que la gente se fija en nosotros el doble de lo que realmente lo hace. Es el llamado efecto foco.",
    "alta": "2026-12-16"
   },
   {
@@ -59675,6 +59779,48 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
+  },
+  {
+   "id": "auto-aurzane-com-novedades",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/novedades/",
+   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+   "ganchos": [
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
+   ],
+   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "auto-aurzane-com-mapa",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/mapa/",
+   "titulo": "Mapa de AURZANE: todas las páginas",
+   "ganchos": [
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas"
+   ],
+   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-16"
   }
  ]
 }
