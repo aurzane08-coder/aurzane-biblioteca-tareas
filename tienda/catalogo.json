@@ -1,5 +1,64 @@
 [
  {
+  "id": "sopa-de-pollo-para-el-alma-jack-canfield",
+  "titulo": "Sopa de pollo para el alma",
+  "autor": "Jack Canfield",
+  "temas": [
+   "bienestar",
+   "emociones"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9780757301667",
+  "portada": "https://covers.openlibrary.org/b/id/13075870-M.jpg?default=false",
+  "anio": "",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Historias reconfortantes muy buscadas para la reflexión de fin de año.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Este libro es ideal para quienes buscan un abrazo reconfortante en momentos difíciles o necesitan renovar su fe en la bondad humana. A través de sus relatos breves e inspiradores, te ofrece serenidad, esperanza y una valiosa dosis de calidez para el día a día."
+ },
+ {
+  "id": "el-arte-de-la-guerra-sun-tzu",
+  "titulo": "El arte de la guerra",
+  "autor": "Sun Tzu",
+  "temas": [
+   "ensayo",
+   "productividad"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788498797022",
+  "portada": "https://covers.openlibrary.org/b/id/13723515-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "Editorial Trotta, S.A.",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Clásico atemporal de estrategia para planificar los retos del nuevo año.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Es una lectura imprescindible para personas que lideran equipos, gestionan proyectos o desean tomar decisiones más estratégicas en su vida. Te aporta una visión clara sobre cómo resolver conflictos de forma inteligente, valorando la preparación y la astucia por encima de la fuerza bruta."
+ },
+ {
+  "id": "elantris-brandon-sanderson",
+  "titulo": "Elantris",
+  "autor": "Brandon Sanderson",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-26",
+  "isbn": "9788490705834",
+  "portada": "https://covers.openlibrary.org/b/id/14658083-M.jpg?default=false",
+  "anio": "2005",
+  "editorial": "Orion Publishing Group, Limited",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Fantasía épica ideal para regalar en las largas tardes de diciembre.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita."
+ },
+ {
   "id": "tierra-firme-pedro-sanchez",
   "titulo": "Tierra firme",
   "autor": "Pedro Sánchez",
@@ -669,25 +728,6 @@
   "tendencia": "Una novela acogedora ideal para los primeros días de frío y lluvia.",
   "tendencia_fecha": "2026-11-26",
   "porque": "Este libro es para quienes disfrutan de las novelas acogedoras sobre nuevos comienzos y librerías con encanto. Aporta una lectura entrañable y optimista centrada en el valor de las pequeñas cosas."
- },
- {
-  "id": "elantris-brandon-sanderson",
-  "titulo": "Elantris",
-  "autor": "Brandon Sanderson",
-  "temas": [
-   "novela"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-11-26",
-  "isbn": "9788490705834",
-  "portada": "https://covers.openlibrary.org/b/id/14658083-M.jpg?default=false",
-  "anio": "2005",
-  "editorial": "Orion Publishing Group, Limited",
-  "idioma": "spa",
-  "resumen": "",
-  "tendencia": "Fantasía épica muy demandada para maratones de lectura en casa.",
-  "tendencia_fecha": "2026-11-26",
-  "porque": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita."
  },
  {
   "id": "dime-quien-soy-julia-navarro",
@@ -1503,6 +1543,42 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "fuera-de-serie-outliers-malcolm-gladwell",
+  "titulo": "Fuera de serie (Outliers)",
+  "autor": "Malcolm Gladwell",
+  "temas": [
+   "burnout",
+   "productividad"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-16",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/10021591-M.jpg?default=false",
+  "anio": "2008",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Está pensado para mentes curiosas que quieren entender qué hay realmente detrás del éxito extraordinario de ciertas personas. Te ofrece una perspectiva reveladora sobre la importancia del entorno, la cultura y la oportunidad a la hora de alcanzar metas sobresalientes."
+ },
+ {
+  "id": "las-ventajas-de-ser-un-marginado-stephen-chbosky",
+  "titulo": "Las ventajas de ser un marginado",
+  "autor": "Stephen Chbosky",
+  "temas": [
+   "burnout",
+   "emociones"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-16",
+  "isbn": "9788466371643",
+  "portada": "https://covers.openlibrary.org/b/id/13556024-M.jpg?default=false",
+  "anio": "2023",
+  "editorial": "Debolsillo",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es perfecto para jóvenes y adultos que aprecian las historias íntimas sobre el crecimiento personal, la amistad y la búsqueda de identidad. Te regala una emotiva empatía hacia la vulnerabilidad humana, recordándote lo valioso que es encontrar tu propio lugar en el mundo."
  },
  {
   "id": "una-pena-en-observacion-c-s-lewis",
