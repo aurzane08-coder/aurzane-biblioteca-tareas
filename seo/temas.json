@@ -1,106 +1,5 @@
 [
  {
-  "consulta": "cuantas universidades publicas hay en guatemala",
-  "titulo": "Universidades públicas y privadas en Guatemala: diferencias clave",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-22"
- },
- {
-  "consulta": "universidades en uruguay",
-  "titulo": "Guía completa de universidades en Uruguay: públicas y privadas",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-23"
- },
- {
-  "consulta": "cuantas universidades hay en uruguay",
-  "titulo": "Sistema universitario en Uruguay: carreras y opciones de estudio",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "test",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-23"
- },
- {
-  "consulta": "universidad",
-  "titulo": "Cómo elegir carrera universitaria en Paraguay: Guía definitiva",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-23"
- },
- {
-  "consulta": "ansiedad",
-  "titulo": "Manejo del estrés y la ansiedad ante exámenes en Paraguay",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-23"
- },
- {
-  "consulta": "estudiar en stanford",
-  "titulo": "Cómo estudiar en Stanford: requisitos, admisiones y becas",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "universidades en roma",
-  "titulo": "Guía para estudiar en universidades de Roma: oferta y admisiones",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "doble grado en derecho y criminología nota de corte",
-  "titulo": "Doble grado en Derecho y Criminología: notas de corte y salidas",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "estudiar en maastricht",
-  "titulo": "Estudiar en Maastricht: universidades, requisitos y vida académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "carreras universitarias",
-  "titulo": "Guía para elegir tu carrera universitaria según tu vocación",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "estudiar en estados unidos desde republica dominicana",
-  "titulo": "Cómo estudiar en universidades de EEUU desde República Dominicana",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "DOM",
-  "pais_nombre": "República Dominicana",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
   "consulta": "como saber que carrera estudiar republica dominicana",
   "titulo": "Cómo saber qué carrera estudiar en República Dominicana",
   "mundo": "nexus",
@@ -1844,6 +1743,107 @@
   "oferta": "test",
   "pais": "NIC",
   "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "tec lista de carreras",
+  "titulo": "Carreras en el Tec de Monterrey: guía completa de oferta académica",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "salisbury university",
+  "titulo": "Salisbury University: oferta académica, admisiones y vida en el campus",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "universidad amsterdam",
+  "titulo": "Estudiar en la Universidad de Ámsterdam: carreras, requisitos y becas",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "un grito desesperado",
+  "titulo": "Un grito desesperado: análisis psicológico y reflexión sobre el libro",
+  "mundo": "mind",
+  "test": "bienestar",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "princeton university",
+  "titulo": "Cómo estudiar en Princeton University: admisiones, carreras y becas",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "carreras de universidades",
+  "titulo": "Cómo elegir carrera universitaria en Puerto Rico: Guía y pasos",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PRI",
+  "pais_nombre": "Puerto Rico",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "cuánta hipoteca puedo pagar",
+  "titulo": "Cómo calcular cuánta hipoteca puedes pagar en Puerto Rico sin estrés",
+  "mundo": "build",
+  "test": "estres",
+  "oferta": "libros",
+  "pais": "PRI",
+  "pais_nombre": "Puerto Rico",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "licenciaturas guatemala",
+  "titulo": "Cómo elegir carrera universitaria en Guatemala: Guía y test vocacional",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "ansiedad",
+  "titulo": "Cómo superar la ansiedad por exámenes y estudios en Guatemala",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "como elegir carrera universitaria en honduras",
+  "titulo": "Cómo elegir carrera universitaria en Honduras: Guía paso a paso",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "como crear habitos de estudio para la universidad",
+  "titulo": "Cómo crear hábitos de estudio efectivos para la universidad en Honduras",
+  "mundo": "learn",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-16"
  }
