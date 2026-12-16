@@ -37,38 +37,10 @@
   "cita-000bd88a85",
   "fw-a4c361d41d",
   "fw-0df25487f3",
-  "cita-23d99c1d9c"
+  "cita-23d99c1d9c",
+  "fw-c71227aeb5"
  ],
  "dias": {
-  "2026-11-15": {
-   "fecha": "2026-11-15",
-   "frase": {
-    "texto": "Cuando el dolor es insoportable, nos destruye; cuando no nos destruye, es que es soportable.",
-    "autor": "Marco Aurelio",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-41072391b8",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Funciona combinar terapia magnética y fármacos para la depresión?",
-    "texto": "Un estudio analiza sumar estimulación magnética transrepetitiva a la sertralina para la depresión adolescente en China. La investigación revisa ensayos clínicos para comprobar si combinar este tratamiento magnético con el fármaco mejora la eficacia y la seguridad frente a usar solo el medicamento. Así se evalúa el impacto en los síntomas depresivos y cognitivos de los jóvenes.",
-    "fuente": "Frontiers in Psychiatry",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13736734/"
-   },
-   "ejercicio": {
-    "titulo": "Meditación guiada de 5 minutos",
-    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
-   },
-   "test": {
-    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
-    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1613588.mp3",
-    "credito": "«VolexTagamine - Violin (StepOne, music2000, ps1)», VolexOne (Jamendo), CC BY"
-   }
-  },
   "2026-11-16": {
    "fecha": "2026-11-16",
    "frase": {
@@ -935,6 +907,32 @@
     "url": "https://aurzane.com/marketing/musica/1490790.mp3",
     "credito": "«.tape», olimposunrise (Jamendo), CC BY"
    }
+  },
+  "2026-12-16": {
+   "fecha": "2026-12-16",
+   "frase": {
+    "texto": "Soledad: Un instante de plenitud.",
+    "autor": "Michel de Montaigne",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-c71227aeb5",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Por qué se investiga la terapia asistida con psicodélicos?",
+    "texto": "Las revisiones científicas analizan los psicodélicos no como fármaco aislado, sino integrados dentro de un proceso de acompañamiento psicológico. Entre 2020 y 2025, la investigación se ha centrado en revisar su evidencia clínica, seguridad y mecanismos de acción. Además, los expertos destacan la importancia de regular los aspectos éticos de estas intervenciones.",
+    "fuente": "Frontiers in Psychology",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13748407/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración diafragmática o abdominal guiada",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-diafragmatica/"
+   },
+   "test": {
+    "titulo": "Test de autocompasión gratis (escala de Kristin Neff)",
+    "url": "https://mind.aurzane.com/test-de-autocompasion/"
+   },
+   "mas_frases": true,
+   "musica": null
   }
  }
 }

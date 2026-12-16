@@ -4198,5 +4198,17 @@
   "publicados": 365,
   "pruebas_ok": 57,
   "pruebas_total": 57
+ },
+ {
+  "fecha": "2026-12-16T00:50",
+  "estado": "mal",
+  "avisos": 3,
+  "arreglos": 6,
+  "errores_24h": 4,
+  "redes_ok_24h": 26,
+  "cola": 1,
+  "publicados": 365,
+  "pruebas_ok": 5,
+  "pruebas_total": 57
  }
 ]
