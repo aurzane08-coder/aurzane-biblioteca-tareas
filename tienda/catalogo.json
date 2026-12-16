@@ -40,6 +40,25 @@
   "porque": "Es una lectura imprescindible para personas que lideran equipos, gestionan proyectos o desean tomar decisiones más estratégicas en su vida. Te aporta una visión clara sobre cómo resolver conflictos de forma inteligente, valorando la preparación y la astucia por encima de la fuerza bruta."
  },
  {
+  "id": "los-caballeros-del-zodiaco-masumada-kurumada",
+  "titulo": "Los caballeros del zodiaco",
+  "autor": "Masumada Kurumada",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788484491354",
+  "portada": "https://covers.openlibrary.org/b/id/5274439-M.jpg?default=false",
+  "anio": "2001",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Conecta con las búsquedas sobre deporte y enfrentamientos épicos de la temporada.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Este manga es para los amantes de las historias clásicas de acción y fantasía épica donde la lealtad y el esfuerzo son fundamentales. Aporta una sobredosis de nostalgia y emoción a través de combates inolvidables y la evolución de sus entrañables protagonistas."
+ },
+ {
   "id": "elantris-brandon-sanderson",
   "titulo": "Elantris",
   "autor": "Brandon Sanderson",
@@ -1579,6 +1598,24 @@
   "idioma": "",
   "resumen": "",
   "porque": "Es perfecto para jóvenes y adultos que aprecian las historias íntimas sobre el crecimiento personal, la amistad y la búsqueda de identidad. Te regala una emotiva empatía hacia la vulnerabilidad humana, recordándote lo valioso que es encontrar tu propio lugar en el mundo."
+ },
+ {
+  "id": "aprender-a-aprender-hector-ruiz-martin",
+  "titulo": "Aprender a aprender",
+  "autor": "Héctor Ruiz Martín",
+  "temas": [
+   "productividad",
+   "habitos"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-16",
+  "isbn": "9788412213409",
+  "portada": "https://covers.openlibrary.org/b/id/13572719-M.jpg?default=false",
+  "anio": "2020",
+  "editorial": "Science Bits",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Este libro es para estudiantes, docentes y cualquier persona interesada en comprender el funcionamiento de la memoria y los procesos de estudio. Aporta estrategias basadas en la ciencia cognitiva para optimizar el aprendizaje de manera práctica y rigurosa."
  },
  {
   "id": "una-pena-en-observacion-c-s-lewis",
