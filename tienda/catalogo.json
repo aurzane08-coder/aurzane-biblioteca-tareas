@@ -59,6 +59,82 @@
   "porque": "Este manga es para los amantes de las historias clásicas de acción y fantasía épica donde la lealtad y el esfuerzo son fundamentales. Aporta una sobredosis de nostalgia y emoción a través de combates inolvidables y la evolución de sus entrañables protagonistas."
  },
  {
+  "id": "cerrado-por-futbol-eduardo-galeano",
+  "titulo": "Cerrado por fútbol",
+  "autor": "Eduardo Galeano",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788432319020",
+  "portada": "https://covers.openlibrary.org/b/id/10320322-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "Siglo XXI de España Editores, S.A.",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Ideal para apasionados del deporte tras la reciente celebración de la Copa Intercontinental de la FIFA.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Este libro es ideal para los amantes del fútbol que disfrutan con la literatura apasionada y poética. Ofrece una mirada nostálgica y crítica sobre la esencia de este deporte y su impacto en la cultura popular."
+ },
+ {
+  "id": "les-voy-a-contar-jose-bono",
+  "titulo": "Les voy a contar",
+  "autor": "José Bono",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788408009580",
+  "portada": "",
+  "anio": "2012",
+  "editorial": "Planeta",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Memorias políticas de una de las figuras más destacadas de la historia reciente de España.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Esta obra está dirigida a quienes se interesan por la política española reciente desde una perspectiva personal y cercana. Aporta testimonios y reflexiones sobre la trayectoria pública y privada de uno de sus protagonistas más conocidos."
+ },
+ {
+  "id": "navidades-tragicas-agatha-christie",
+  "titulo": "Navidades trágicas",
+  "autor": "Agatha Christie",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788408195245",
+  "portada": "https://covers.openlibrary.org/b/id/12855074-M.jpg?default=false",
+  "anio": "1939",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico de intriga perfecto para regalar y disfrutar durante estas fechas de diciembre.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Es una lectura perfecta para los seguidores del misterio clásico que buscan un enigma complejo ambientado en una reunión familiar. Proporciona una trama ingeniosa donde la tensión y el suspense se mantienen hasta la resolución final."
+ },
+ {
+  "id": "el-guion-robert-mckee",
+  "titulo": "El guion",
+  "autor": "Robert McKee",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-16",
+  "isbn": "9788484284468",
+  "portada": "https://covers.openlibrary.org/b/id/13675576-M.jpg?default=false",
+  "anio": "2009",
+  "editorial": "Alba Editorial",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "El texto de referencia para los amantes del cine en plena temporada de premios y antesala de los Oscars.",
+  "tendencia_fecha": "2026-12-16",
+  "porque": "Este manual es una herramienta fundamental para cualquier escritor o cineasta que desee profundizar en la estructura narrativa. Explica con rigor los principios esenciales para construir historias sólidas y personajes memorables en el cine."
+ },
+ {
   "id": "elantris-brandon-sanderson",
   "titulo": "Elantris",
   "autor": "Brandon Sanderson",
@@ -76,6 +152,26 @@
   "tendencia": "Fantasía épica ideal para regalar en las largas tardes de diciembre.",
   "tendencia_fecha": "2026-12-16",
   "porque": "Este libro es para los amantes de la fantasía épica que buscan un sistema de magia original y una trama política compleja. Aporta una historia de misterio y superación ambientada en una ciudad maldita."
+ },
+ {
+  "id": "independizate-de-papa-estado-carlos-galan",
+  "titulo": "Independízate de papá estado",
+  "autor": "Carlos Galán",
+  "temas": [
+   "finanzas",
+   "vivienda"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-11-09",
+  "isbn": "9798484730667",
+  "portada": "https://covers.openlibrary.org/b/id/10453026-M.jpg?default=false",
+  "anio": "2015",
+  "editorial": "Independently Published",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Este libro es para quienes buscan tomar las riendas de su futuro financiero sin depender de las ayudas públicas. Aporta una guía práctica para entender la inversión y construir una verdadera libertad económica desde cero.",
+  "tendencia": "Guía práctica de ahorro e inversión para comenzar a planificar el nuevo año con solidez.",
+  "tendencia_fecha": "2026-12-16"
  },
  {
   "id": "tierra-firme-pedro-sanchez",
@@ -1618,6 +1714,24 @@
   "porque": "Este libro es para estudiantes, docentes y cualquier persona interesada en comprender el funcionamiento de la memoria y los procesos de estudio. Aporta estrategias basadas en la ciencia cognitiva para optimizar el aprendizaje de manera práctica y rigurosa."
  },
  {
+  "id": "dormir-sin-lagrimas-rosa-jove",
+  "titulo": "Dormir sin lágrimas",
+  "autor": "Rosa Jové",
+  "temas": [
+   "sueno",
+   "crianza"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-16",
+  "isbn": "9788497344784",
+  "portada": "https://covers.openlibrary.org/b/id/11355353-M.jpg?default=false",
+  "anio": "2006",
+  "editorial": "La Esfera de los Libros",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Este libro resulta muy útil para padres que buscan comprender el sueño infantil desde el respeto y la empatía. Ofrece pautas basadas en el desarrollo natural del niño para afrontar las noches con mayor tranquilidad y confianza."
+ },
+ {
   "id": "una-pena-en-observacion-c-s-lewis",
   "titulo": "Una pena en observación",
   "autor": "C. S. Lewis",
@@ -1878,7 +1992,7 @@
   "origen": "crecer",
   "fecha": "2026-11-25",
   "isbn": "9788415880547",
-  "portada": "https://covers.openlibrary.org/b/id/13939033-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788415880547-M.jpg?default=false",
   "anio": "2013",
   "editorial": "Plataforma Editorial",
   "idioma": "spa",
@@ -2876,24 +2990,6 @@
   "idioma": "spa",
   "resumen": "",
   "porque": "Es para cualquier persona agotada por el ritmo de vida actual que necesita recuperar su bienestar físico y mental. Aporta un método estructurado para entender el descanso real y transformar los hábitos de sueño y desconexión."
- },
- {
-  "id": "independizate-de-papa-estado-carlos-galan",
-  "titulo": "Independízate de papá estado",
-  "autor": "Carlos Galán",
-  "temas": [
-   "finanzas",
-   "vivienda"
-  ],
-  "origen": "crecer",
-  "fecha": "2026-11-09",
-  "isbn": "9798484730667",
-  "portada": "https://covers.openlibrary.org/b/id/10453026-M.jpg?default=false",
-  "anio": "2015",
-  "editorial": "Independently Published",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Este libro es para quienes buscan tomar las riendas de su futuro financiero sin depender de las ayudas públicas. Aporta una guía práctica para entender la inversión y construir una verdadera libertad económica desde cero."
  },
  {
   "id": "educar-con-inteligencia-emocional-maurice-j-elias",
