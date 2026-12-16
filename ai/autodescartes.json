@@ -1,14 +1,6 @@
 [
  {
   "fecha": "2026-12-16",
-  "id": "cur-afd32c8948",
-  "tipo": "curiosidad",
-  "titulo": "¿Hacer ejercicio genera mindfulness?",
-  "url": "https://mind.aurzane.com/",
-  "motivo": "La verificación encontró un error: Equipara erróneamente la actividad física con la meditación formal y generaliza en exceso un estudio focalizado en adolescentes."
- },
- {
-  "fecha": "2026-12-16",
   "id": "ia-csms-pam-2020",
   "tipo": "libro",
   "titulo": "CSMS PAM 2020",
@@ -3263,6 +3255,17 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-sintesis-integradora-personalidad-sus-trastornos-sintesis/sintesis-in"
+  ]
+ },
+ {
+  "fecha": "2026-11-25",
+  "id": "ia-aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar",
+  "tipo": "libro",
+  "titulo": "¿Cuándo es necesario ayudar a los niños a socializar?",
+  "url": "https://archive.org/details/aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/aurzane-bib-cuando-es-necesario-ayudar-ninos-socializar/cuando-es-necesario-ayuda"
   ]
  }
 ]

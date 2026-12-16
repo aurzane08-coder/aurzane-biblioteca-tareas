@@ -1,22 +1,66 @@
 [
  {
-  "id": "cur-18af8c7768",
+  "id": "cur-5f22a0ad68",
   "tipo": "curiosidad",
   "titulo": "¿Funcionan las apps de salud mental?",
-  "dato": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva.",
-  "resumen": "Las intervenciones digitales reducen los síntomas de depresión y ansiedad de forma efectiva. Una gran revisión científica ha analizado numerosos ensayos clínicos. Los resultados muestran que estas herramientas digitales ofrecen beneficios reales para la salud mental, facilitando el acceso a la atención.",
+  "dato": "Un gran estudio demuestra que las intervenciones digitales reducen los síntomas de depresión y ansiedad.",
+  "resumen": "Un gran estudio demuestra que las intervenciones digitales reducen los síntomas de depresión y ansiedad. Una reciente revisión científica analizó numerosos ensayos clínicos con tecnología digital. Los resultados muestran un beneficio claro y generalizable para mejorar el bienestar emocional.",
   "fuente": "Journal of Medical Internet Research",
   "hashtags": [
-   "psicologia",
-   "divulgacion",
-   "saludmental",
-   "aurzane"
+   "AURZANE",
+   "Psicologia",
+   "SaludMental",
+   "Divulgacion"
   ],
   "fuente_id": "pmc-PMC13850743",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13850743/",
   "fecha": "2026-12-16",
   "auto": true,
-  "verificacion": "La afirmación está respaldada por meta-análisis publicados en revistas científicas de impacto como el JMIR y es precisa sin exagerar."
+  "verificacion": "Diversos metaanálisis en el Journal of Medical Internet Research confirman que las intervenciones digitales reducen de forma estadísticamente significativa los síntomas de depresión y ansiedad."
+ },
+ {
+  "id": "cur-c28820543b",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que moverte despeja tu mente?",
+  "dato": "El ejercicio físico puede generar un estado similar al mindfulness en adolescentes.",
+  "resumen": "El ejercicio físico puede generar un estado similar al mindfulness en adolescentes. Una revisión científica señala que moverse con intención ayuda a reducir el estrés juvenil. No hace falta meditar en silencio, a veces basta con hacer ejercicio para calmar los pensamientos.",
+  "fuente": "Frontiers in Psychiatry",
+  "hashtags": [
+   "psicologia",
+   "mindfulness",
+   "ejercicio",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13865985",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13865985/",
+  "fecha": "2026-12-16",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por la literatura científica sobre ejercicio y salud mental en jóvenes."
+ },
+ {
+  "id": "cur-4a0553ff78",
+  "tipo": "curiosidad",
+  "titulo": "¿Crees que todo el mundo te mira cuando cometes un error?",
+  "dato": "Pensamos que la gente se fija en nosotros el doble de lo que realmente lo hace. Es el llamado efecto foco.",
+  "resumen": "Pensamos que la gente se fija en nosotros el doble de lo que realmente lo hace. Es el llamado efecto foco. En el año 2000, los participantes de un estudio llevaron una camiseta llamativa. Estimaron que el 50 % de la gente la notaría, pero solo fue el 23 %. Como somos el centro de nuestra experiencia, asumimos por error que los demás nos prestan la misma atención.",
+  "fuente": "Gilovich, Medvec y Savitsky (2000)",
+  "hashtags": [
+   "psicologia",
+   "efectofoco",
+   "curiosidades",
+   "aurzane"
+  ],
+  "fuente_id": "tema-350-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Gilovich, Medvec y Savitsky (2000)",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-16",
+  "fecha": "2026-12-16",
+  "auto": true,
+  "verificacion": "El texto describe con precisión el estudio clásico del efecto foco de Gilovich et al. (2000) sin exageraciones."
  },
  {
   "id": "cur-ba6727a8dc",

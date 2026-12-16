@@ -918,10 +918,10 @@
     "fuente": "Proverbia.net"
    },
    "curiosidad": {
-    "titulo": "¿Por qué se investiga la terapia asistida con psicodélicos?",
-    "texto": "Las revisiones científicas analizan los psicodélicos no como fármaco aislado, sino integrados dentro de un proceso de acompañamiento psicológico. Entre 2020 y 2025, la investigación se ha centrado en revisar su evidencia clínica, seguridad y mecanismos de acción. Además, los expertos destacan la importancia de regular los aspectos éticos de estas intervenciones.",
+    "titulo": "¿Es posible vigilar tu estrés laboral sin que te des cuenta?",
+    "texto": "La ciencia analiza tecnologías pasivas en oficinas para medir el estrés, la ansiedad y el desgaste profesional. Una revisión científica ha estudiado el uso de sistemas multimodales y discretos en el entorno laboral. Estas herramientas buscan monitorizar el bienestar mental de los empleados de forma continua y sin interrumpir sus tareas diarias.",
     "fuente": "Frontiers in Psychology",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13748407/"
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13824209/"
    },
    "ejercicio": {
     "titulo": "Respiración diafragmática o abdominal guiada",
@@ -932,7 +932,10 @@
     "url": "https://mind.aurzane.com/test-de-autocompasion/"
    },
    "mas_frases": true,
-   "musica": null
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1358662.mp3",
+    "credito": "«From Here», Danielle Helena (Jamendo), CC BY-SA"
+   }
   }
  }
 }
