@@ -1,22 +1,7 @@
 {
- "fecha": "2026-12-16T02:35:02.536Z",
- "fallos": [
-  "Mapa https://aurzane.com/sitemap-paginas.xml · 202 false",
-  "Mapa https://nexus.aurzane.com/sitemap-universidades.xml · 202 false",
-  "Mapa https://aurzane.com/robots.txt · 202 false",
-  "AVIF servido · text/html"
- ],
- "avisos": [
-  "Desafío anti-robots de SiteGround en https://aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://mind.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://nexus.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://live.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://learn.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://build.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://ovp.aurzane.com/",
-  "Desafío anti-robots de SiteGround en https://aurzane.com/biblioteca/",
-  "Desafío anti-robots de SiteGround en https://mind.aurzane.com/test-de-ansiedad/"
- ],
+ "fecha": "2026-12-16T04:01:08.324Z",
+ "fallos": [],
+ "avisos": [],
  "bien": [
   "404 propia · 404",
   "Mapa https://mind.aurzane.com/sitemap-paginas.xml · 200 true"
