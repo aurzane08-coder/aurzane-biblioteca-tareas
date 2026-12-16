@@ -170,7 +170,7 @@ SCRIPT = r'''<script>
     var nMal = probs.filter(function(p){ return p.nivel === 'mal'; }).length, nMed = probs.length - nMal, salud = I.fecha ? Math.max(0, 100 - nMal * 22 - nMed * 7) : null;
     var pend = $('pendingList') ? $('pendingList').children.length : 0;
     var t = [[badge('repBadge'), 'Reportes nuevos de visitantes', 'Problemas que te avisan desde la web', 'reportes'], [badge('aiBadge') || I.cola || 0, 'Propuestas de la IA por revisar', 'Libros, estudios y frases para aprobar', 'ai'],
-             [badge('ptBadge'), 'Patrocinios por aprobar', 'Universidades que piden su mes gratis', 'patrocinios'], [prob, 'Avisos de la web', 'Lo que la IA no pudo arreglar sola', 'ai'], [er.total_24h || 0, 'Errores de visitantes en 24 h', (er.corregidos || []).length ? er.corregidos.length + ' ya corregidos' : 'JavaScript en las páginas', 'ai']];
+             [badge('ptBadge'), 'Patrocinios por aprobar', 'Universidades que piden su mes gratis', 'patrocinios'], [prob, 'Avisos de la web', 'Lo que la IA no pudo arreglar sola', 'ai'], [(er.top || []).reduce(function(n, x){ return n + ((x.veces || 0) >= 2 ? x.veces : 0); }, 0), 'Errores de visitantes en 24 h', [(er.corregidos || []).length ? er.corregidos.length + ' ya corregidos' : '', (er.top || []).filter(function(x){ return (x.veces || 0) < 2; }).length ? (er.top || []).filter(function(x){ return (x.veces || 0) < 2; }).length + ' sueltos de una sola visita' : ''].filter(Boolean).join(' · ') || 'JavaScript en las páginas', 'ai']];
     if(pend) t.splice(3, 0, [pend, 'Pagos de OVP por confirmar', '', 'resumen']);
     var hay = t.filter(function(x){ return x[0]; }).length;
     $('inTareas').innerHTML = t.map(function(x){ return tarea(x[0], x[1], x[2], x[3]); }).join('');
