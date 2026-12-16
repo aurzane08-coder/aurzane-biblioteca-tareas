@@ -60,8 +60,11 @@ def automatizaciones():
         fallos7 = [r for r in fin if r['conclusion'] == 'failure' and fecha(r['created_at']) > AHORA - datetime.timedelta(days=7)]
         bien = next((r for r in fin if r['conclusion'] == 'success'), None)
         ultf = fin[0] if fin else None
+        concl = (ultf or {}).get('conclusion')
+        # Un fallo viejo de una tarea que ya no se usa no es un problema de hoy: se marca «antigua»
+        if concl == 'failure' and fecha(ultf['created_at']) < AHORA - datetime.timedelta(days=14): concl = 'antigua'
         tareas.append({'nombre': w['name'], 'archivo': w['path'].split('/')[-1], 'url': w['html_url'],
-                       'estado': ult['status'], 'conclusion': (ultf or {}).get('conclusion'), 'fecha': ult['created_at'],
+                       'estado': ult['status'], 'conclusion': concl, 'fecha': ult['created_at'],
                        'run': (ultf or ult)['id'], 'run_url': (ultf or ult)['html_url'], 'fallos_7d': len(fallos7),
                        'ultimo_bien': bien['created_at'] if bien else None})
     # mal: la última ejecución terminada falló

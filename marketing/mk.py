@@ -587,6 +587,11 @@ def publicar_video(franja='4'):
             random.Random(hoy + r + franja).shuffle(cands)
             sust = next((c for c in cands[:25] if _v.existe_en_web(c)), None)
             if not sust:
+                # 16/12/2026: si no queda ninguno del mismo tipo, se usa cualquier vídeo ya generado y sin publicar en esta red
+                otros = [c for c in cat if c != i and c not in ya and cat[c].get('tipo') != cat[i].get('tipo')]
+                random.Random(hoy + r + franja + 'x').shuffle(otros)
+                sust = next((c for c in otros[:40] if os.path.exists(os.path.join(D, 'salida', 'video', _v.V + c + '.mp4')) or _v.existe_en_web(c)), None)
+            if not sust:
                 reg.write(f'{hoy},{franja},{r},{i},error,vídeo sin generar y sin sustituto\n'); print('Sin vídeo para', r, i); continue
             print('Vídeo sin generar', i, '→ se usa', sust); i = sust; plan[r] = sust
             if any(f == hoy and x == i for f, x in hist.get(h, [])): continue

@@ -2,7 +2,12 @@ name: Centro de control del admin
 # 15/12/2026: estado de las automatizaciones, apps y acciones pedidas desde aurzane.com/admin.html (control.php).
 # Repositorio público: no gasta minutos de GitHub, por eso corre cada 20 minutos.
 on:
-  schedule: [{ cron: '*/20 * * * *' }]
+  # 16/12/2026: GitHub retrasa o se salta mucho los cron (este no llegó a correr nunca solo). Por eso también arranca
+  # cada vez que termina una tarea que sí corre a menudo; el «concurrency» evita que se amontonen.
+  schedule: [{ cron: '7,27,47 * * * *' }]
+  workflow_run:
+    workflows: ['AURZANE AI Manager', 'Colegios - catálogo y envío por Brevo']
+    types: [completed]
   workflow_dispatch:
   push:
     paths: ['panel/control.py', 'panel/web/control.php', '.github/workflows/control.yml']

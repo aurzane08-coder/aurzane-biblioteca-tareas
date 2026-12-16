@@ -3,6 +3,10 @@ name: YouTube del curso (Shorts programados, listas y sección)
 # crea la lista del tema y la sección «Curso de neuroanatomía funcional» del canal. Ver marketing/youtube_curso.py.
 on:
   schedule: [{ cron: '41 */4 * * *' }]
+  # 16/12/2026: el cron no llegó a correr; también arranca tras «AURZANE AI Manager», que sí corre cada pocas horas
+  workflow_run:
+    workflows: ['AURZANE AI Manager']
+    types: [completed]
   workflow_dispatch:
 permissions: { contents: read }
 concurrency: { group: youtube-curso, cancel-in-progress: false }

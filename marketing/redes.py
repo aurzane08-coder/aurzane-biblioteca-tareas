@@ -44,8 +44,11 @@ def multipart(campos, archivo=None):
         out += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
     if archivo:
         nombre, ruta = archivo
-        out += f'--{b}\r\nContent-Disposition: form-data; name="{nombre}"; filename="img.jpg"\r\nContent-Type: image/jpeg\r\n\r\n'.encode()
-        out += open(ruta, 'rb').read() + b'\r\n'
+        datos = open(ruta, 'rb').read()
+        # 16/12/2026: se declara el tipo real del archivo (Mastodon rechazaba PNG o WebP enviados como «image/jpeg»)
+        tipo, ext = ('image/png', 'png') if datos[:8] == b'\x89PNG\r\n\x1a\n' else ('image/webp', 'webp') if datos[8:12] == b'WEBP' else ('image/jpeg', 'jpg')
+        out += f'--{b}\r\nContent-Disposition: form-data; name="{nombre}"; filename="img.{ext}"\r\nContent-Type: {tipo}\r\n\r\n'.encode()
+        out += datos + b'\r\n'
     out += f'--{b}--\r\n'.encode()
     return out, {'Content-Type': f'multipart/form-data; boundary={b}'}
 
