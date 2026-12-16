@@ -19623,6 +19623,81 @@
    "alta": "2026-12-16"
   },
   {
+   "id": "lectura-cerrado-por-futbol-eduardo-galeano",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cerrado-por-futbol-eduardo-galeano/",
+   "titulo": "Cerrado por fútbol",
+   "autor": "Eduardo Galeano",
+   "ganchos": [
+    "Libro recomendado: Cerrado por fútbol",
+    "Cerrado por fútbol, de Eduardo Galeano",
+    "¿Qué leer este mes? Cerrado por fútbol"
+   ],
+   "texto": "Este libro es ideal para los amantes del fútbol que disfrutan con la literatura apasionada y poética. Ofrece una mirada nostálgica y crítica sobre la esencia de este deporte y su impacto en la cultura popular.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-navidades-tragicas-agatha-christie",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/navidades-tragicas-agatha-christie/",
+   "titulo": "Navidades trágicas",
+   "autor": "Agatha Christie",
+   "ganchos": [
+    "Libro recomendado: Navidades trágicas",
+    "Navidades trágicas, de Agatha Christie",
+    "¿Qué leer este mes? Navidades trágicas"
+   ],
+   "texto": "Es una lectura perfecta para los seguidores del misterio clásico que buscan un enigma complejo ambientado en una reunión familiar.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
+   "id": "lectura-el-guion-robert-mckee",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-guion-robert-mckee/",
+   "titulo": "El guion",
+   "autor": "Robert McKee",
+   "ganchos": [
+    "Libro recomendado: El guion",
+    "El guion, de Robert McKee",
+    "¿Qué leer este mes? El guion"
+   ],
+   "texto": "Este manual es una herramienta fundamental para cualquier escritor o cineasta que desee profundizar en la estructura narrativa.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
    "id": "lectura-elantris-brandon-sanderson",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -19646,6 +19721,31 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-26"
+  },
+  {
+   "id": "lectura-independizate-de-papa-estado-carlos-galan",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/independizate-de-papa-estado-carlos-galan/",
+   "titulo": "Independízate de papá estado",
+   "autor": "Carlos Galán",
+   "ganchos": [
+    "Libro recomendado: Independízate de papá estado",
+    "Independízate de papá estado, de Carlos Galán",
+    "¿Qué leer este mes? Independízate de papá estado"
+   ],
+   "texto": "Este libro es para quienes buscan tomar las riendas de su futuro financiero sin depender de las ayudas públicas. Aporta una guía práctica para entender la inversión y construir una verdadera libertad económica desde cero.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
   },
   {
    "id": "lectura-tierra-firme-pedro-sanchez",
@@ -21473,6 +21573,31 @@
    "alta": "2026-12-16"
   },
   {
+   "id": "lectura-dormir-sin-lagrimas-rosa-jove",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/dormir-sin-lagrimas-rosa-jove/",
+   "titulo": "Dormir sin lágrimas",
+   "autor": "Rosa Jové",
+   "ganchos": [
+    "Libro recomendado: Dormir sin lágrimas",
+    "Dormir sin lágrimas, de Rosa Jové",
+    "¿Qué leer este mes? Dormir sin lágrimas"
+   ],
+   "texto": "Este libro resulta muy útil para padres que buscan comprender el sueño infantil desde el respeto y la empatía. Ofrece pautas basadas en el desarrollo natural del niño para afrontar las noches con mayor tranquilidad y confianza.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-16"
+  },
+  {
    "id": "lectura-una-pena-en-observacion-c-s-lewis",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23136,31 +23261,6 @@
     "¿Qué leer este mes? Aprende a descansar"
    ],
    "texto": "Es para cualquier persona agotada por el ritmo de vida actual que necesita recuperar su bienestar físico y mental. Aporta un método estructurado para entender el descanso real y transformar los hábitos de sueño y desconexión.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-independizate-de-papa-estado-carlos-galan",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/independizate-de-papa-estado-carlos-galan/",
-   "titulo": "Independízate de papá estado",
-   "autor": "Carlos Galán",
-   "ganchos": [
-    "Libro recomendado: Independízate de papá estado",
-    "Independízate de papá estado, de Carlos Galán",
-    "¿Qué leer este mes? Independízate de papá estado"
-   ],
-   "texto": "Este libro es para quienes buscan tomar las riendas de su futuro financiero sin depender de las ayudas públicas. Aporta una guía práctica para entender la inversión y construir una verdadera libertad económica desde cero.",
    "hashtags": [
     "LibrosRecomendados",
     "QueLeer",
