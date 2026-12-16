@@ -99,6 +99,8 @@
 
 
 
+
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -3558,6 +3560,8 @@ details.az-des>div{padding:0 16px 14px}
 
 
 
+
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4594,6 +4598,8 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
     (E.automatizaciones || []).forEach(function(r){ (r.tareas || []).forEach(function(t){
       if(t.conclusion === 'failure') L.push({c:'var(--az-sis)', t:'Falló «' + t.nombre + '»', d:(r.repo === 'aurzane' ? 'Repositorio privado' : 'Repositorio público') + ' · ' + hace(t.fecha) + (t.ultimo_bien ? ' · salió bien por última vez ' + hace(t.ultimo_bien) : ''),
         b:'<button class="az-btn" data-az-reintentar="' + esc(r.repo) + '|' + t.run + '">Reintentar</button><a class="az-btn" href="' + esc(t.run_url) + '" target="_blank" rel="noopener">Ver error</a>'}); }); });
+    var gen = (E.automatizaciones || []).map(function(r){ return Date.parse((r.generado || '').replace('Z', ':00Z')) || 0; }).sort().pop() || 0;
+    if(gen && Date.now() - gen > 2 * 36e5) L.push({c:'var(--az-sis)', t:'El centro de control lleva ' + hace(new Date(gen).toISOString()).replace('hace ', '') + ' sin actualizarse', d:'GitHub no ha lanzado la revisión a su hora. Se pone al día sola con la próxima tarea automática; las acciones que pidas esperan en la cola.', b:'<button class="az-btn" data-az-ir="automatizaciones">Ver automatizaciones</button>'});
     var C = E.colegios || {}, hora = new Date().getUTCHours(), dia = new Date().getUTCDay();
     if(C.catalogo){
       if(!C.activo) L.push({c:'var(--az-ovp)', t:'El envío a colegios está en pausa', d:'No sale ningún correo hasta que lo reanudes.', b:'<button class="az-btn lleno" data-az-col="activar">Reanudar</button>'});
@@ -4643,7 +4649,7 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
       var mal = todas.filter(function(t){ return t.conclusion === 'failure'; }), f7 = todas.reduce(function(s, t){ return s + (t.fallos_7d || 0); }, 0), curso = todas.filter(function(t){ return t.estado !== 'completed'; });
       var lista = filtroAuto === 'mal' ? mal : filtroAuto === 'curso' ? curso : todas;
       var fila = function(t){
-        var p = t.estado !== 'completed' ? '<span class="az-pill curso">En marcha</span>' : t.conclusion === 'success' ? '<span class="az-pill ok">Bien</span>' : t.conclusion === 'failure' ? '<span class="az-pill mal">Falló</span>' : '<span class="az-pill gris">' + esc(t.conclusion || '–') + '</span>';
+        var p = t.estado !== 'completed' ? '<span class="az-pill curso">En marcha</span>' : t.conclusion === 'success' ? '<span class="az-pill ok">Bien</span>' : t.conclusion === 'failure' ? '<span class="az-pill mal">Falló</span>' : '<span class="az-pill gris">' + esc(({antigua:'En desuso', cancelled:'Cancelada', skipped:'Omitida', neutral:'Sin cambios', action_required:'Espera permiso', timed_out:'Tardó demasiado', startup_failure:'No arrancó'})[t.conclusion] || t.conclusion || '–') + '</span>';
         return '<tr><td>' + p + '</td><td><b>' + esc(t.nombre) + '</b><div class="az-mini">' + (t.repo === 'aurzane' ? 'Privado (aurzane)' : 'Público (biblioteca)') + '</div></td><td class="az-oc">' + hace(t.fecha) + '</td><td class="az-oc">' + (t.fallos_7d || 0) + '</td><td class="az-oc">' + (t.ultimo_bien ? hace(t.ultimo_bien) : 'nunca') + '</td><td style="white-space:nowrap">'
           + (t.conclusion === 'failure' ? '<button class="az-btn" data-az-reintentar="' + esc(t.repo) + '|' + t.run + '">Reintentar</button> ' : '<button class="az-btn" data-az-lanzar="' + esc(t.repo) + '|' + esc(t.archivo) + '">Lanzar</button> ')
           + '<a class="az-btn" href="' + esc(t.run_url) + '" target="_blank" rel="noopener">Ver</a></td></tr>';
