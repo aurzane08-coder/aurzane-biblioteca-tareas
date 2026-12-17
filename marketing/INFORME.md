@@ -4,11 +4,11 @@ Actualizado: 2026-12-17. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 206 | 95 |
-| bluesky | 135 | 723 |
-| mastodon | 135 | 679 |
-| instagram | 181 | 0 |
-| facebook | 180 | 235 |
+| telegram | 208 | 95 |
+| bluesky | 136 | 728 |
+| mastodon | 136 | 685 |
+| instagram | 183 | 0 |
+| facebook | 182 | 239 |
 | threads | 0 | 0 |
 | pinterest | 90 | 2 |
 
@@ -16,14 +16,14 @@ Actualizado: 2026-12-17. Clics de personas (sin bots ni vistas previas) que entr
 
 | Producto | Clics |
 |---|---|
+| test-habitos | 27 |
 | test-tdah | 26 |
-| test-habitos | 26 |
+| calc-calorias | 26 |
 | test-sueno | 25 |
 | calc-sueldo | 24 |
+| test-personalidad | 24 |
 | test-ansiedad | 24 |
-| calc-calorias | 24 |
 | curso-neuro | 23 |
-| test-personalidad | 23 |
 | calc-hipoteca | 21 |
 | test-autocompasion | 20 |
 | ovp | 20 |
@@ -31,11 +31,11 @@ Actualizado: 2026-12-17. Clics de personas (sin bots ni vistas previas) que entr
 | calc-pau | 19 |
 | frase-8e70072e | 19 |
 | test-autoestima | 18 |
+| calc-reforma | 18 |
 | frase-fe3fa4a3 | 18 |
 | curso-metod | 17 |
 | crea-l05-02 | 17 |
 | test-satisfaccion | 17 |
-| calc-reforma | 16 |
 | frase-30698848 | 16 |
 | promo-mind | 16 |
 | frase-81d54602 | 15 |
