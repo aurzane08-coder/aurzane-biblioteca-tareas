@@ -4,28 +4,28 @@ Actualizado: 2026-12-17. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 208 | 95 |
-| bluesky | 136 | 728 |
-| mastodon | 136 | 685 |
-| instagram | 183 | 0 |
-| facebook | 182 | 239 |
+| telegram | 209 | 95 |
+| bluesky | 137 | 733 |
+| mastodon | 137 | 691 |
+| instagram | 184 | 0 |
+| facebook | 183 | 242 |
 | threads | 0 | 0 |
-| pinterest | 90 | 2 |
+| pinterest | 91 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
 | test-habitos | 27 |
+| calc-calorias | 27 |
 | test-tdah | 26 |
-| calc-calorias | 26 |
 | test-sueno | 25 |
 | calc-sueldo | 24 |
 | test-personalidad | 24 |
 | test-ansiedad | 24 |
 | curso-neuro | 23 |
+| test-autocompasion | 21 |
 | calc-hipoteca | 21 |
-| test-autocompasion | 20 |
 | ovp | 20 |
 | calc-embarazo | 20 |
 | calc-pau | 19 |
