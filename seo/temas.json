@@ -1,74 +1,5 @@
 [
  {
-  "consulta": "como saber que carrera estudiar republica dominicana",
-  "titulo": "Cómo saber qué carrera estudiar en República Dominicana",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "test",
-  "pais": "DOM",
-  "pais_nombre": "República Dominicana",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "cuantas universidades hay en panama",
-  "titulo": "Universidades en Panamá: oferta académica y examen de ingreso",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "estudiar en estados unidos desde panama",
-  "titulo": "Cómo estudiar en universidades de EE. UU. desde Panamá",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "universidades en costa rica",
-  "titulo": "Guía de universidades en Costa Rica: Cómo elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "los dones de la imperfeccion",
-  "titulo": "Los dones de la imperfección: Claves de autoaceptación",
-  "mundo": "mind",
-  "test": "autoestima",
-  "oferta": "libros",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-24"
- },
- {
-  "consulta": "brown university",
-  "titulo": "Guía para estudiar en Brown University: carreras y admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-25"
- },
- {
-  "consulta": "eth zurich",
-  "titulo": "Estudiar en la ETH Zúrich: oferta académica y admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-25"
- },
- {
   "consulta": "catalogo carreras universidad autonoma",
   "titulo": "Catálogo de carreras de la Universidad Autónoma: guía completa",
   "mundo": "nexus",
@@ -1846,5 +1777,78 @@
   "pais_nombre": "Honduras",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-16"
+ },
+ {
+  "consulta": "las tareas del duelo",
+  "titulo": "Las 4 tareas del duelo: cómo procesar la pérdida emocional paso a paso",
+  "mundo": "mind",
+  "test": "depresion",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "influencia la psicología de la persuasión",
+  "titulo": "Psicología de la persuasión en Paraguay: cómo influye en la vida diaria",
+  "mundo": "mind",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "universidad",
+  "titulo": "Cómo elegir universidad en Paraguay: guía para el éxito académico",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "el camino de las lagrimas",
+  "titulo": "Cómo superar el duelo y la pérdida: Guía práctica para Cuba",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "el cuerpo lleva la cuenta",
+  "titulo": "Sanar el trauma emocional según la neurociencia y la psicología",
+  "mundo": "live",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "universidades",
+  "titulo": "Elegir universidad en Uruguay: guía para decidir tu carrera",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
+  "titulo": "Manejo de emociones en la adolescencia: guía práctica para Uruguay",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-17"
  }
 ]
