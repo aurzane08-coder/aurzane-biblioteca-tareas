@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-b3ff1e4d97",
+  "tipo": "curiosidad",
+  "titulo": "¿Tu cerebro se limpia mientras duermes?",
+  "dato": "Al dormir, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día.",
+  "resumen": "Al dormir, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día. Durante el sueño profundo, las células gliales se contraen y permiten que el líquido cefalorraquídeo limpie los desechos metabólicos, incluyendo las proteínas asociadas al Alzheimer. Esto lo demostró Maiken Nedergaard y su equipo en 2013.",
+  "fuente": "Nedergaard et al., Science, 2013",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "sueño",
+   "aurzane"
+  ],
+  "fuente_id": "tema-351-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-17",
+  "auto": true,
+  "verificacion": "El contenido es científicamente preciso y refleja fielmente los hallazgos del estudio de Nedergaard et al. (2013) en Science sobre el sistema glinfático."
+ },
+ {
+  "id": "cur-f7b65e71ab",
+  "tipo": "curiosidad",
+  "titulo": "¿Los nervios arruinan tocar un instrumento?",
+  "dato": "Un estudio revela que los nervios y la ejecución musical apenas están relacionados.",
+  "resumen": "Un estudio revela que los nervios y la ejecución musical apenas están relacionados. Una revisión científica analizó cómo afecta la ansiedad al tocar en directo. Se vio que lo que sentimos por dentro no siempre coincide con cómo nos ven los demás ni con el resultado final.",
+  "fuente": "Frontiers in Psychology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "musica",
+   "curiosidades"
+  ],
+  "fuente_id": "pmc-PMC13869743",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13869743/",
+  "fecha": "2026-12-17",
+  "auto": true,
+  "verificacion": "La afirmación refleja con precisión los hallazgos científicos sobre la disociación entre la ansiedad subjetiva y el rendimiento musical en directo."
+ },
+ {
+  "id": "cur-ab6a0ab0d2",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué algunas personas crecen tras un trauma?",
+  "dato": "La sensibilidad ambiental hace que sufras más el trauma, pero también que logres un mayor crecimiento personal tras superarlo.",
+  "resumen": "La sensibilidad ambiental hace que sufras más el trauma, pero también que logres un mayor crecimiento personal tras superarlo. Un estudio científico revela que la sensibilidad ambiental cumple un doble papel. Quienes la poseen son más vulnerables al estrés postraumático, pero al mismo tiempo tienen una mayor predisposición para experimentar un desarrollo positivo y crecimiento tras el trauma.",
+  "fuente": "European Journal of Psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "trauma",
+   "crecimiento"
+  ],
+  "fuente_id": "pmc-PMC13872714",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13872714/",
+  "fecha": "2026-12-17",
+  "auto": true,
+  "verificacion": "El dato refleja con precisión la teoría de la sensibilidad ambiental y el crecimiento postraumático avalada por la investigación psicológica."
+ },
+ {
   "id": "cur-5f22a0ad68",
   "tipo": "curiosidad",
   "titulo": "¿Funcionan las apps de salud mental?",

@@ -38,38 +38,10 @@
   "fw-a4c361d41d",
   "fw-0df25487f3",
   "cita-23d99c1d9c",
-  "fw-c71227aeb5"
+  "fw-c71227aeb5",
+  "fw-84f044a66d"
  ],
  "dias": {
-  "2026-11-16": {
-   "fecha": "2026-11-16",
-   "frase": {
-    "texto": "El hombre ha nacido libre y por doquiera se encuentra sujeto con cadenas.",
-    "autor": "Jean Jacques Rousseau",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-2e0c75c597",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Por qué pierdes la concentración tan rápido?",
-    "texto": "Tardamos más de 20 minutos en recuperar la concentración profunda tras cada interrupción. Cada vez que miras el móvil o cambias de pestaña, tu cerebro sufre un coste de cambio. Gloria Mark demostró que este esfuerzo acumulado reduce drásticamente nuestra productividad diaria.",
-    "fuente": "Gloria Mark, 2008",
-    "url": "https://mind.aurzane.com/"
-   },
-   "ejercicio": {
-    "titulo": "Suspiro cíclico (physiological sigh) guiado",
-    "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/"
-   },
-   "test": {
-    "titulo": "Test de depresión PHQ-9 gratis y online",
-    "url": "https://mind.aurzane.com/test-de-depresion/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1234661.mp3",
-    "credito": "«Waves», studyBreak (Jamendo), CC BY-SA"
-   }
-  },
   "2026-11-17": {
    "fecha": "2026-11-17",
    "frase": {
@@ -936,6 +908,32 @@
     "url": "https://aurzane.com/marketing/musica/1358662.mp3",
     "credito": "«From Here», Danielle Helena (Jamendo), CC BY-SA"
    }
+  },
+  "2026-12-17": {
+   "fecha": "2026-12-17",
+   "frase": {
+    "texto": "El hombre grande es aquel que en medio de las muchedumbres mantiene, con perfecta dulzura, la independencia de la soledad.",
+    "autor": "Emerson",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-84f044a66d",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Por qué pierdes la concentración tan rápido?",
+    "texto": "Tardamos más de 20 minutos en recuperar la concentración profunda tras cada interrupción. Cada vez que miras el móvil o cambias de pestaña, tu cerebro sufre un coste de cambio. Gloria Mark demostró que este esfuerzo acumulado reduce drásticamente nuestra productividad diaria.",
+    "fuente": "Gloria Mark, 2008",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Suspiro cíclico (physiological sigh) guiado",
+    "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/"
+   },
+   "test": {
+    "titulo": "Test de autoeficacia gratis (escala de Schwarzer)",
+    "url": "https://mind.aurzane.com/test-de-autoeficacia/"
+   },
+   "mas_frases": true,
+   "musica": null
   }
  }
 }
