@@ -1,5 +1,24 @@
 [
  {
+  "id": "cuento-de-navidad-charles-dickens",
+  "titulo": "Cuento de Navidad",
+  "autor": "Charles Dickens",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-02",
+  "isbn": "9798581230367",
+  "portada": "",
+  "anio": "2020",
+  "editorial": "Independently Published",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "El clásico navideño por excelencia para regalar en diciembre.",
+  "tendencia_fecha": "2026-12-17",
+  "porque": "Es para cualquier persona que disfrute de los relatos clásicos de transformación personal durante las fiestas navideñas. Aporta un entrañable mensaje sobre la generosidad, la compasión y la capacidad humana de enmendar los errores del pasado."
+ },
+ {
   "id": "sopa-de-pollo-para-el-alma-jack-canfield",
   "titulo": "Sopa de pollo para el alma",
   "autor": "Jack Canfield",
@@ -536,25 +555,6 @@
   "porque": "Es ideal para los amantes de la lectura y la historia que disfrutan descubriendo el largo viaje de los libros a través del tiempo. Aporta un relato apasionante y cercano sobre cómo el ser humano ha protegido y transmitido la palabra escrita.",
   "tendencia": "El ensayo perfecto para regalar a los amantes de la lectura en esta campaña navideña.",
   "tendencia_fecha": "2026-12-07"
- },
- {
-  "id": "cuento-de-navidad-charles-dickens",
-  "titulo": "Cuento de Navidad",
-  "autor": "Charles Dickens",
-  "temas": [
-   "novela"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-12-02",
-  "isbn": "9798581230367",
-  "portada": "",
-  "anio": "2020",
-  "editorial": "Independently Published",
-  "idioma": "spa",
-  "resumen": "",
-  "tendencia": "El clásico navideño ideal para las lecturas de diciembre y época de regalos.",
-  "tendencia_fecha": "2026-12-06",
-  "porque": "Es para cualquier persona que disfrute de los relatos clásicos de transformación personal durante las fiestas navideñas. Aporta un entrañable mensaje sobre la generosidad, la compasión y la capacidad humana de enmendar los errores del pasado."
  },
  {
   "id": "cien-anos-de-soledad-gabriel-garcia-marquez",
@@ -1658,6 +1658,23 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "encuentra-tu-elemento-ken-robinson",
+  "titulo": "Encuentra tu elemento",
+  "autor": "Ken Robinson",
+  "temas": [
+   "vocacional"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-17",
+  "isbn": "9788415431602",
+  "portada": "https://covers.openlibrary.org/b/id/14038626-M.jpg?default=false",
+  "anio": "2013",
+  "editorial": "Conecta",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Este libro es perfecto para ti si sientes que aún no has descubierto tu verdadera vocación o necesitas dar un nuevo rumbo a tu vida profesional y personal. Ken Robinson te ofrece una guía práctica repleta de preguntas y ejercicios útiles que te ayudarán a conectar tus pasiones con tus talentos naturales."
  },
  {
   "id": "fuera-de-serie-outliers-malcolm-gladwell",
