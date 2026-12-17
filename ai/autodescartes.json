@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-17",
+  "id": "pmc-PMC13872461",
+  "tipo": "estudio",
+  "titulo": "Modulating the gut-immune-adipose axis with L-citrulline and L-arginine and exercise in younger and older adults with overweight and obesity: evidence, immunome",
+  "url": "https://europepmc.org/article/PMC/PMC13872461",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13872461.1/PMC13872461.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "ia-the-literary-and-psychological-impacts-of-short-stories-on-readers",
+  "tipo": "libro",
+  "titulo": "The Literary And Psychological Impacts Of Short Stories On ‎ Readers",
+  "url": "https://archive.org/details/the-literary-and-psychological-impacts-of-short-stories-on-readers",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 7 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-literary-and-psychological-impacts-of-short-stories-on-readers/The%20Literary"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
   "id": "pmc-PMC13873642",
   "tipo": "estudio",
   "titulo": "Association between insomnia and cognitive impairment in cerebral small vessel disease: a systematic review and meta-analysis",
@@ -3245,28 +3267,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/relatos-en-sombra_202611/Relatos%20en%20sombra.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-sombras-en-el-papel-y-luz-en-el-celuloide",
-  "tipo": "libro",
-  "titulo": "Sombras en el papel y luz en el celuloide",
-  "url": "https://archive.org/details/sombras-en-el-papel-y-luz-en-el-celuloide",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/sombras-en-el-papel-y-luz-en-el-celuloide/Sombras%20en%20el%20papel%20y%20luz%20e"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-el-vinculo-elegido-y-el-sentido-del-amor_202611",
-  "tipo": "libro",
-  "titulo": "El vinculo elegido y el sentido del amor",
-  "url": "https://archive.org/details/el-vinculo-elegido-y-el-sentido-del-amor_202611",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/el-vinculo-elegido-y-el-sentido-del-amor_202611/El%20vinculo%20elegido%20y%20el%2"
   ]
  }
 ]
