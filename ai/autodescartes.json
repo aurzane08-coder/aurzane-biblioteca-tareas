@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-17",
+  "id": "pmc-PMC13873642",
+  "tipo": "estudio",
+  "titulo": "Association between insomnia and cognitive impairment in cerebral small vessel disease: a systematic review and meta-analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13873642",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13874307.1/PMC13874307.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
   "id": "oa-W7220267295",
   "tipo": "libro",
   "titulo": "Comprensión de textos académicos en la formación superior: Hábitos de estudio y claves para el desarrollo de los niveles literal, inferencial y crítico - valora",
@@ -3256,17 +3267,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/el-vinculo-elegido-y-el-sentido-del-amor_202611/El%20vinculo%20elegido%20y%20el%2"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "pmc-PMC13792100",
-  "tipo": "estudio",
-  "titulo": "Solving an enigma: the BMP-9/10 axis as a key regulator of pulmonary vascular resilience",
-  "url": "https://europepmc.org/article/PMC/PMC13792100",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-identificacion-e-intervencion-altas-capacidades-aula/identificacion-e"
   ]
  }
 ]
