@@ -125,7 +125,7 @@
  ],
  "ed:": [
   56,
-  51
+  56
  ],
  "ed:undefined": [
   0,
@@ -133,7 +133,7 @@
  ],
  "ed:Liverpool John Moores University": [
   0,
-  2
+  3
  ],
  "Psychology Research and Bibliometrics": [
   2,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  263,
+  264,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -1056,7 +1056,7 @@
   0
  ],
  "Personality Traits and Psychology": [
-  1,
+  2,
   0
  ],
  "ed:Frontiers in microbiology": [
@@ -1316,7 +1316,7 @@
   4
  ],
  "ed:Multidisciplinary Digital Publishing Institute": [
-  1,
+  2,
   1
  ],
  "ed:Frontiers in physiology": [
@@ -1376,6 +1376,10 @@
   1
  ],
  "ed:PsyCh journal": [
+  0,
+  1
+ ],
+ "ed:TecnoHumanismo": [
   0,
   1
  ]

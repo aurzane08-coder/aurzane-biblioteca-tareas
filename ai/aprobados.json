@@ -1,5 +1,33 @@
 [
  {
+  "id": "oa-W7252548699",
+  "tipo": "libro",
+  "titulo": "Individual Differences in Narcissism: From Personality to Psychopathology",
+  "url": "https://doi.org/10.3390/books978-3-7258-9590-8",
+  "autores": "",
+  "anio": 2026,
+  "editorial": "Multidisciplinary Digital Publishing Institute",
+  "doi": "10.3390/books978-3-7258-9590-8",
+  "pdf": "https://mdpi-res.com/bookfiles/book/13810/Individual_Differences_in_Narcissism.pdf?v=1797387356",
+  "pdfs": [
+   "https://mdpi-res.com/bookfiles/book/13810/Individual_Differences_in_Narcissism.pdf?v=1797387356"
+  ],
+  "landings": [
+   "https://doi.org/10.3390/books978-3-7258-9590-8"
+  ],
+  "lic": "cc-by-nc-nd",
+  "idioma": "en",
+  "tema": "Personality Traits and Psychology",
+  "resumen": "This Reprint brings together nine empirical contributions investigating individual differences in narcissism across personality, social functioning, and psychopathology. It examines why grandiose, vulnerable, admiring, rivalrous, extraverted, and neurotic expressions of narcissism can show contrasting associations with psychological and interpersonal outcomes. The studies address the measurement of narcissism and its overlap with self-esteem, self-affirmation and the processing of negative status-related information, perfectionism and fear of failure, and status motivation within the Dark Triad. Other contributions explore depression, alexithymia, anhedonia, anti-immigrant attitudes, romantic relationships, and team performance. Drawing on surveys, experimental tasks, daily diaries, network analysis, and observation of naturalistic teamwork, the collection highlights the value of disting",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-ND, de MDPI eBooks.",
+  "pdf_origen": "https://mdpi-res.com/bookfiles/book/13810/Individual_Differences_in_Narcissism.pdf?v=1797387356",
+  "paginas": 192,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7252548699.jpg",
+  "publicado": "2026-12-17",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13872714",
   "tipo": "estudio",
   "titulo": "Environmental sensitivity's dual role in posttraumatic growth and stress experiences",

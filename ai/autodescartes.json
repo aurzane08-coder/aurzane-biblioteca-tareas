@@ -1,5 +1,82 @@
 [
  {
+  "fecha": "2026-12-17",
+  "id": "oa-W7220267295",
+  "tipo": "libro",
+  "titulo": "Comprensión de textos académicos en la formación superior: Hábitos de estudio y claves para el desarrollo de los niveles literal, inferencial y crítico - valora",
+  "url": "https://tecnohumanismo.online/index.php/tecnohumanismo/article/view/647",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://researchonline.ljmu.ac.uk/id/eprint/29981/7/Improving%20Engagement%20with%20Social%20Prescribing%20for"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7252476660",
+  "tipo": "libro",
+  "titulo": "Improving Engagement with Social Prescribing for People Living with Chronic Pain",
+  "url": "https://doi.org/10.24377/ljmu.t.00029981",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://researchonline.ljmu.ac.uk/id/eprint/29981/7/Improving%20Engagement%20with%20Social%20Prescribing%20for"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7240942088",
+  "tipo": "libro",
+  "titulo": "The EGP Instructor’s Guide",
+  "url": "https://doi.org/10.67291/sebp3649",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=U https://doi.org/10.67291/sebp3649"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7240931428",
+  "tipo": "libro",
+  "titulo": "Holding a Group That Asks: Attunement, Care, and the Inquiry Coach’s Craft",
+  "url": "https://doi.org/10.67291/eafk2872",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=U https://doi.org/10.67291/eafk2872"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7240930261",
+  "tipo": "libro",
+  "titulo": "The Inquiry Coach’s Companion: Schemas, Briefs, and Field References",
+  "url": "https://doi.org/10.67291/kmbi7171",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=U https://doi.org/10.67291/kmbi7171"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7240941793",
+  "tipo": "libro",
+  "titulo": "Becoming an Inquiry Coach: A Course in Facilitating Ephemeral Group Process",
+  "url": "https://doi.org/10.67291/fjjw3365",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=U https://doi.org/10.67291/fjjw3365"
+  ]
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "oa-W7252445792",
+  "tipo": "libro",
+  "titulo": "Diseño de materiales de lectura aumentada de bajo costo para el fortalecimiento de la lectura infantil",
+  "url": "https://doi.org/10.57166/libro.n2.2026",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "HTTP Error 403: Forbidden https://fondoeditorial.unamba.edu.pe/catalogolibros/catalog/download/10/15/314"
+  ]
+ },
+ {
   "fecha": "2026-12-16",
   "id": "pmc-PMC13869657",
   "tipo": "estudio",
@@ -3190,83 +3267,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-identificacion-e-intervencion-altas-capacidades-aula/identificacion-e"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "pmc-PMC13791205",
-  "tipo": "estudio",
-  "titulo": "Genomic resilience of aquatic microbes in Sangam: insights from the Mahakumbh event",
-  "url": "https://europepmc.org/article/PMC/PMC13791205",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-identificacion-e-intervencion-altas-capacidades-aula/identificacion-e"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "oa-W7238815598",
-  "tipo": "libro",
-  "titulo": "Estrategias didácticas del juego de palabras en estudiantes del nivel elemental de una institución educativa",
-  "url": "https://doi.org/10.59764/ceo.182",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-padres-ninos-psicoterapia-inclusion-parental-psicoterapia/padres-nino"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-videojuegos-comerciales-realidad-virtual-inmersiva-neurorreh",
-  "tipo": "libro",
-  "titulo": "Videojuegos comerciales de realidad virtual inmersiva en neurorrehabilitación",
-  "url": "https://archive.org/details/aurzane-bib-videojuegos-comerciales-realidad-virtual-inmersiva-neurorreh",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-padres-ninos-psicoterapia-inclusion-parental-psicoterapia/padres-nino"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-miradas-hacia-educacion-inclusiva-ii-jornada",
-  "tipo": "libro",
-  "titulo": "Miradas hacia la educación inclusiva: II Jornada de Educación y Psicopedagogía",
-  "url": "https://archive.org/details/aurzane-bib-miradas-hacia-educacion-inclusiva-ii-jornada",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-padres-ninos-psicoterapia-inclusion-parental-psicoterapia/padres-nino"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-confinamiento-salud-mental-mayores-que-hemos",
-  "tipo": "libro",
-  "titulo": "Confinamiento y salud mental de los mayores: ¿qué hemos aprendido de la pandemia de covid‑19?",
-  "url": "https://archive.org/details/aurzane-bib-confinamiento-salud-mental-mayores-que-hemos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-confinamiento-salud-mental-mayores-que-hemos/confinamiento-salud-ment"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-e-mociones-sin-emocion-no-hay",
-  "tipo": "libro",
-  "titulo": "E-mociones. Sin emoción no hay educación",
-  "url": "https://archive.org/details/aurzane-bib-e-mociones-sin-emocion-no-hay",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-e-mociones-sin-emocion-no-hay/e-mociones-sin-emocion-no-hay.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-aurzane-bib-debates-sobre-psicopatologia-estructuras-clinicas-conexiones",
-  "tipo": "libro",
-  "titulo": "Debates sobre psicopatología, estructuras clínicas y conexiones. Vol. 4",
-  "url": "https://archive.org/details/aurzane-bib-debates-sobre-psicopatologia-estructuras-clinicas-conexiones",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-derecho-reflexiones-torno-nuevo/salud-mental-derecho-ref"
   ]
  }
 ]
