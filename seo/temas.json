@@ -1,26 +1,5 @@
 [
  {
-  "consulta": "catalogo carreras universidad autonoma",
-  "titulo": "Catálogo de carreras de la Universidad Autónoma: guía completa",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-25"
- },
- {
-  "consulta": "cuantas universidades hay en colombia",
-  "titulo": "¿Cuántas universidades hay en Colombia? Panorama educativo",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-25"
- },
- {
-  "consulta": "fashion institute of technology",
-  "titulo": "Estudiar en el Fashion Institute of Technology (FIT): carreras",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-25"
- },
- {
   "consulta": "universidades en puebla",
   "titulo": "Universidades en Puebla: guía completa de opciones y oferta académica",
   "mundo": "nexus",
@@ -1850,5 +1829,26 @@
   "pais_nombre": "Uruguay",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-17"
+ },
+ {
+  "consulta": "presupuesto reforma integral",
+  "titulo": "Cómo calcular el presupuesto para una reforma integral paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-18"
+ },
+ {
+  "consulta": "universidades de dinamarca",
+  "titulo": "Estudiar en Dinamarca: guía de universidades y oferta académica",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-18"
+ },
+ {
+  "consulta": "test hábitos de vida",
+  "titulo": "Test de hábitos de vida saludables: evalúa tu bienestar diario",
+  "mundo": "live",
+  "test": "habitos",
+  "fecha": "2026-12-18"
  }
 ]
