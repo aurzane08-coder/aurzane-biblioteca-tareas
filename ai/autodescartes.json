@@ -1,5 +1,36 @@
 [
  {
+  "fecha": "2026-12-18",
+  "id": "oa-W7252482001",
+  "tipo": "libro",
+  "titulo": "Jouissance, Marriage and Divorce",
+  "url": "https://philarchive.org/rec/NIAJMA",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/25247970/files/Jouissance,%20Marriage%20And%20Divorce.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "oa-W7252454064",
+  "tipo": "libro",
+  "titulo": "Slavoj Žižek 4",
+  "url": "https://philarchive.org/rec/NIASIQ",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/octet-st https://zenodo.org/records/25251511/files/Slavoj%20%C5%BDi%C5%BEek%204,%20Unparalleled%20and%20Extraordinary%2"
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "oa-W7221836244",
+  "tipo": "libro",
+  "titulo": "Troubled Minds: Shaping Modern Mental Care in Central and Eastern Europe, 1780–1930",
+  "url": "https://directory.doabooks.org/handle/20.500.12854/187316",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
   "fecha": "2026-12-17",
   "id": "pmc-PMC13872461",
   "tipo": "estudio",
@@ -3233,40 +3264,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 3 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/instrumental-bonding-hypothesis/Instrumental_Bonding_Hypothesis.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-cuidarme-cuidarnos-cuidar-tierra-propuesta-didactica",
-  "tipo": "libro",
-  "titulo": "Cuidarme, cuidarnos, cuidar la Tierra. Propuesta didáctica para 5º y 6º de Educación primaria y 1º y 2º de ESO",
-  "url": "https://archive.org/details/aurzane-bib-cuidarme-cuidarnos-cuidar-tierra-propuesta-didactica",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-cuidarme-cuidarnos-cuidar-tierra-propuesta-didactica/cuidarme-cuidarn"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-basil_202611",
-  "tipo": "libro",
-  "titulo": "Basil",
-  "url": "https://archive.org/details/basil_202611",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13793827.1/PMC13793827.1.pdf",
-   "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/oa-W7238803431.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-25",
-  "id": "ia-relatos-en-sombra_202611",
-  "tipo": "libro",
-  "titulo": "Relatos En Sombra",
-  "url": "https://archive.org/details/relatos-en-sombra_202611",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/relatos-en-sombra_202611/Relatos%20en%20sombra.pdf"
   ]
  }
 ]

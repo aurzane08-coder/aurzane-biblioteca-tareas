@@ -4414,5 +4414,17 @@
   "publicados": 374,
   "pruebas_ok": 57,
   "pruebas_total": 57
+ },
+ {
+  "fecha": "2026-12-18T09:07",
+  "estado": "ok",
+  "avisos": 0,
+  "arreglos": 1,
+  "errores_24h": 0,
+  "redes_ok_24h": 30,
+  "cola": 0,
+  "publicados": 374,
+  "pruebas_ok": 57,
+  "pruebas_total": 57
  }
 ]
