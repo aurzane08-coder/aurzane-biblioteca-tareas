@@ -39,35 +39,10 @@
   "fw-0df25487f3",
   "cita-23d99c1d9c",
   "fw-c71227aeb5",
-  "fw-84f044a66d"
+  "fw-84f044a66d",
+  "fw-1995375e1e"
  ],
  "dias": {
-  "2026-11-17": {
-   "fecha": "2026-11-17",
-   "frase": {
-    "texto": "Debemos mentalizarnos de que hacer las cosas bien siempre lleva algo de tiempo y esfuerzo.",
-    "autor": "Adrian Aguayo Llanos",
-    "obra": "Prevención integral del ciberacoso y otros riesgos y violencias online",
-    "url": "https://aurzane.com/biblioteca/libro/prevencion-integral-ciberacoso-otros-riesgos-violencias.html",
-    "fuente": ""
-   },
-   "curiosidad": {
-    "titulo": "¿Tu cerebro aprende mejor cuando descansas?",
-    "texto": "Dormir tras estudiar consolida la memoria de trabajo y pasa la información a almacenamiento a largo plazo. Durante el sueño, el cerebro reactiva los patrones neuronales de lo aprendido. Este proceso, estudiado en la investigación sobre consolidación de memoria, es clave para retener información compleja.",
-    "fuente": "Diekelborn y Born, 2010",
-    "url": "https://mind.aurzane.com/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración alterna (nadi shodhana) guiada",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-alterna/"
-   },
-   "test": {
-    "titulo": "Test de ansiedad GAD-7 gratis y online",
-    "url": "https://mind.aurzane.com/test-de-ansiedad/"
-   },
-   "mas_frases": true,
-   "musica": null
-  },
   "2026-11-18": {
    "fecha": "2026-11-18",
    "frase": {
@@ -936,6 +911,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/493581.mp3",
     "credito": "«When clouds roll in», K4MMERER (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-18": {
+   "fecha": "2026-12-18",
+   "frase": {
+    "texto": "Más vale feo y bueno que guapo y perverso.",
+    "autor": "Refrán",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-1995375e1e",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿El mindfulness protege de las redes?",
+    "texto": "Una revisión de 43 estudios muestra que la atención plena se relaciona con una mejor salud mental al usar redes sociales. La investigación analizó cómo la atención plena influye en el uso de plataformas digitales. Los datos sugieren que actúa como un factor protector ante los efectos negativos en la salud mental.",
+    "fuente": "PloS one",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13803947/"
+   },
+   "ejercicio": {
+    "titulo": "Técnica 5-4-3-2-1 guiada para la ansiedad (grounding)",
+    "url": "https://mind.aurzane.com/ejercicios/tecnica-5-4-3-2-1/"
+   },
+   "test": {
+    "titulo": "Test de estrés gratis y online (escala DASS-21)",
+    "url": "https://mind.aurzane.com/test-de-estres/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1559097.mp3",
+    "credito": "«The Joy Of My Life», A.K.1974 (Jamendo), CC BY-SA"
    }
   }
  }
