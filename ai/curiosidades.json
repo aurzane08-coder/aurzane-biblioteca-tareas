@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-3f4e1bd985",
+  "tipo": "curiosidad",
+  "titulo": "¿Es posible no ver un gorila delante de tus ojos?",
+  "dato": "Cuando la atención se enfoca intensamente, el cerebro ignora estímulos obvios. Es el fenómeno de la ceguera por inatención.",
+  "resumen": "Cuando la atención se enfoca intensamente, el cerebro ignora estímulos obvios. Es el fenómeno de la ceguera por inatención. En un experimento clásico, la mitad de los participantes no vio a un gorila cruzar la escena porque estaban contando pases de balón. La atención selectiva prioriza la tarea principal para no saturar la capacidad del cerebro.",
+  "fuente": "Simons y Chabris, 1999",
+  "hashtags": [
+   "psicologia",
+   "atencion",
+   "curiosidades",
+   "aurzane"
+  ],
+  "fuente_id": "tema-352-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Simons y Chabris, 1999",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-18",
+  "fecha": "2026-12-18",
+  "auto": true,
+  "verificacion": "El texto describe con precisión científica y sin exageraciones el clásico experimento de la ceguera por inatención."
+ },
+ {
   "id": "cur-16151400db",
   "tipo": "curiosidad",
   "titulo": "¿Los desastres hunden más a quien ya tuvo depresión?",
