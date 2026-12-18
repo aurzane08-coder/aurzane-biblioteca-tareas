@@ -1,5 +1,28 @@
 [
  {
+  "id": "ia-trabajo-eficiencia-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "Trabajo y eficiencia / Work and Efficiency",
+  "autores": "Vicente Gabancho, Juan Diego",
+  "anio": 2026,
+  "editorial": "Internet Archive",
+  "url": "https://archive.org/details/trabajo-eficiencia-vicente-gabancho",
+  "ia": "trabajo-eficiencia-vicente-gabancho",
+  "pdf": "",
+  "lic": "cc-by",
+  "idioma": "es",
+  "tema": "archive:psicologia",
+  "resumen": "Dos personas en el mismo puesto, con las mismas herramientas y el mismo salario, pueden rendir el doble una que otra, y ninguna de las dos es perezosa: lo que difiere es el ajuste entre las cualidades que el oficio pide —atención sostenida, rapidez de reacción, memoria de órdenes, resistencia a la monotonía— y las que cada persona trae. Este libro sostiene que ese ajuste se puede medir antes de contratar, que la fatiga sigue una curva contable en producción, errores y accidentes por hora, y que pausas, luz, ruido y secuencia de movimientos mueven el rendimiento tanto como la voluntad. La eficiencia deja de ser un sermón sobre el esfuerzo y se vuelve una relación medible entre persona, tarea y condiciones. El recorrido va de la persona que encaja y la vocación que orienta antes de elegir oficio, pasa por la prueba que mide en laboratorio lo que el puesto pedirá después y la atención que s",
+  "motivo": "Libro de psicología con licencia CC-BY conservado en Internet Archive.",
+  "pdf_origen": "https://archive.org/download/trabajo-eficiencia-vicente-gabancho/work_efficiency_en_book.pdf",
+  "paginas": 111,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/ia-trabajo-eficiencia-vicente-gabancho.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/ia-trabajo-eficiencia-vicente-gabancho.pdf",
+  "publicado": "2026-12-17",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13874307",
   "tipo": "estudio",
   "titulo": "Effects of exercise on anxiety in older adults: a systematic review of meta-analyses and the underlying mechanisms",
