@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-16 01:34 UTC",
- "paginas": 176,
+ "fecha": "2026-12-18 11:41 UTC",
+ "paginas": 180,
  "resultados": [
   {
    "url": "https://aurzane.com",
@@ -42,7 +42,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/alfabetizacion-bienestar-autoestima-resiliencia/",
+   "url": "https://aurzane.com/articulos/cuanto-tiempo-toma-formar-un-habito/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -55,7 +55,33 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/equilibrio-vida-trabajo-enfermeria-burnout/",
+   "url": "https://aurzane.com/articulos/entrenamiento-cognitivo-digital/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/motivacion-autonoma-persistencia-aprendizaje-metaanalisis/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/naturaleza-asombro-bienestar-subjetivo/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -94,7 +120,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/",
+   "url": "https://aurzane.com/biblioteca/tema/psicoterapia-e-intervencion-psicologica.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -107,7 +133,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/tema/psicobiologia-y-bases-biologicas-de-la-conducta.html",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13487852/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -120,7 +146,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/libro/ref-origenes-culturales-cognicion-humana.html",
+   "url": "https://aurzane.com/biblioteca/libro/ref-no-amargarse-vida.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -133,7 +159,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/libro/ref-trampa-felicidad.html",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13806304/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -146,7 +172,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/recientes/oa-W7242797786/",
+   "url": "https://aurzane.com/biblioteca/libro/ref-hiroshima.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -224,7 +250,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/articles/sistemas-tutores-inteligentes-metaanalisis/",
+   "url": "https://aurzane.com/en/research.html?q=climate+change",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -237,20 +263,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/research.html?q=education",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/en/research.html?q=adolescents",
+   "url": "https://aurzane.com/en/research.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -276,7 +289,20 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/research.html?q=mental+health",
+   "url": "https://aurzane.com/en/research.html?q=exercise",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/research.html?q=nutrition",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -341,7 +367,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/el-sueno-de-los-heroes-adolfo-bioy-casares/",
+   "url": "https://aurzane.com/libros/el-poder-de-los-habitos-charles-duhigg/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -354,7 +380,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/sobre-el-duelo-y-el-dolor-elisabeth-kubler-ross/",
+   "url": "https://aurzane.com/libros/razones-para-seguir-viviendo-matt-haig/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -367,7 +393,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/dormir-nick-littlehales/",
+   "url": "https://aurzane.com/libros/disciplina-sin-lagrimas-daniel-j-siegel/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -380,7 +406,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/el-error-de-descartes-antonio-damasio/",
+   "url": "https://aurzane.com/libros/el-elemento-lou-aronica-y-ken-robinson/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -393,7 +419,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/la-conquista-de-la-felicidad-bertrand-russell/",
+   "url": "https://aurzane.com/libros/la-casa-de-bernarda-alba-federico-garcia-lorca/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -562,6 +588,19 @@
    "avisos": []
   },
   {
+   "url": "https://aurzane.com/temas/accesibilidad/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
    "url": "https://aurzane.com/temas/bienestar/",
    "estado": 200,
    "anclas": [],
@@ -575,7 +614,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/temas/salud_fisica/",
+   "url": "https://aurzane.com/temas/dominio-experticia/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -588,7 +627,20 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/temas/tecnologia-educativa/",
+   "url": "https://aurzane.com/temas/economia-inmobiliaria/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/temas/educacion/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2195,7 +2247,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/esuatini/",
+   "url": "https://nexus.aurzane.com/universidades/finlandia/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2208,7 +2260,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/macedonia-del-norte/",
+   "url": "https://nexus.aurzane.com/universidades/malaui/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2221,7 +2273,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/anunciate/?u=indonesia/universitas-dhyana-pura",
+   "url": "https://nexus.aurzane.com/universidades/anunciate/?u=iran/malayer-university",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2234,7 +2286,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/comparar/?u=iran/organization-for-educational-research-and-planning",
+   "url": "https://nexus.aurzane.com/universidades/comparar/?u=japon/national-graduate-institute-for-policy-studies-grips",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2246,7 +2298,7 @@
     "consola: Failed to load resource: the server responded with a status of 404 ()"
    ],
    "fallos": [
-    "404 fetch: https://nexus.aurzane.com/universidades/datos/iran-carreras.json?v=84c1e263ed"
+    "404 fetch: https://nexus.aurzane.com/universidades/datos/japon-carreras.json?v=84c1e263ed"
    ],
    "avisos": [
     [
@@ -2255,12 +2307,12 @@
     ],
     [
      "bloqueante",
-     "404 fetch: https://nexus.aurzane.com/universidades/datos/iran-carreras.json?v=84c1e263ed"
+     "404 fetch: https://nexus.aurzane.com/universidades/datos/japon-carreras.json?v=84c1e263ed"
     ]
    ]
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/samoa/",
+   "url": "https://nexus.aurzane.com/universidades/santa-lucia/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2286,7 +2338,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/taiwan/ciudad/tainan/",
+   "url": "https://nexus.aurzane.com/universidades/taiwan/ciudad/changhua/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2299,7 +2351,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/paises-bajos/ciudad/rotterdam/",
+   "url": "https://nexus.aurzane.com/universidades/paises-bajos/ciudad/breda/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2312,7 +2364,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/vietnam/ciudad/haiphong/",
+   "url": "https://nexus.aurzane.com/universidades/uzbekistan/ciudad/urgench/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2325,7 +2377,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/serbia/ciudad/belgrade/",
+   "url": "https://nexus.aurzane.com/universidades/rusia/ciudad/yekaterinburg/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2338,7 +2390,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/belgica/ciudad/leuven/",
+   "url": "https://nexus.aurzane.com/universidades/belgica/ciudad/hasselt/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2351,7 +2403,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/alemania/anatomische-anstalt/",
+   "url": "https://nexus.aurzane.com/universidades/afganistan/kandahar-university/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2364,7 +2416,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/venezuela/universidad-nacional-experimental-rafael-maria-baralt/",
+   "url": "https://nexus.aurzane.com/universidades/ucrania/odesa-state-agrarian-university/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2377,7 +2429,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/suiza/constructor-institute/",
+   "url": "https://nexus.aurzane.com/universidades/tailandia/boromarajonani-college-of-nursing-phayao/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2390,7 +2442,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/oman/majan-college/",
+   "url": "https://nexus.aurzane.com/universidades/polonia/humanitas-university-in-sosnowiec/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2403,7 +2455,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/taiwan/toko-university/",
+   "url": "https://nexus.aurzane.com/universidades/tanzania/mzumbe-university/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2416,7 +2468,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/ucrania/kolomyia-pedagogical-professional-college-of-the-ivano-frankivsk-regional-council/",
+   "url": "https://nexus.aurzane.com/universidades/turquia/eskisehir-technical-university/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
