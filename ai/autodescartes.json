@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-18",
+  "id": "pmc-PMC13877783",
+  "tipo": "estudio",
+  "titulo": "Nanomaterials for improving crop resilience to drought and high-temperature stress: physiological effects and challenges",
+  "url": "https://europepmc.org/article/PMC/PMC13877783",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13877673.1/PMC13877673.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "pmc-PMC13877901",
+  "tipo": "estudio",
+  "titulo": "Understanding masonry arch bridges as a pathway to infrastructure decarbonisation and resilience",
+  "url": "https://europepmc.org/article/PMC/PMC13877901",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13877673.1/PMC13877673.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
   "id": "oa-W7252482001",
   "tipo": "libro",
   "titulo": "Jouissance, Marriage and Divorce",
@@ -3240,28 +3262,6 @@
   "titulo": "Cooperación como condición social de aprendizaje",
   "url": "https://archive.org/details/aurzane-bib-cooperacion-como-condicion-social-aprendizaje",
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/instrumental-bonding-hypothesis/Instrumental_Bonding_Hypothesis.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-familias-educacion-social-encuentro-necesario",
-  "tipo": "libro",
-  "titulo": "Familias y educación social: un encuentro necesario",
-  "url": "https://archive.org/details/aurzane-bib-familias-educacion-social-encuentro-necesario",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/instrumental-bonding-hypothesis/Instrumental_Bonding_Hypothesis.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-instrumental-bonding-hypothesis",
-  "tipo": "libro",
-  "titulo": "Instrumental Bonding Hypothesis",
-  "url": "https://archive.org/details/instrumental-bonding-hypothesis",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 3 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/instrumental-bonding-hypothesis/Instrumental_Bonding_Hypothesis.pdf"
   ]
