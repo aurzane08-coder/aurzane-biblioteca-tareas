@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-18",
+  "id": "ia-after-physical-restraint-sergio-pommier-gallo-ph-d",
+  "tipo": "libro",
+  "titulo": "After Physical Restraint: Post-Intervention Medical Custody, Temporal Causation, and Individual Criminal Attribution in Custodial Deaths",
+  "url": "https://archive.org/details/after-physical-restraint-sergio-pommier-gallo-ph-d",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 38 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/after-physical-restraint-sergio-pommier-gallo-ph-d/AFTER%20PHYSICAL%20RESTRAINT_S"
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
   "id": "pmc-PMC13877783",
   "tipo": "estudio",
   "titulo": "Nanomaterials for improving crop resilience to drought and high-temperature stress: physiological effects and challenges",
@@ -3253,17 +3264,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-adolescentes-espanoles-estilos-vida-salud-ajuste/adolescentes-espanol"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-cooperacion-como-condicion-social-aprendizaje",
-  "tipo": "libro",
-  "titulo": "Cooperación como condición social de aprendizaje",
-  "url": "https://archive.org/details/aurzane-bib-cooperacion-como-condicion-social-aprendizaje",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/instrumental-bonding-hypothesis/Instrumental_Bonding_Hypothesis.pdf"
   ]
  }
 ]
