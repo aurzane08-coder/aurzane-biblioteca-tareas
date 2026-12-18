@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-18",
  "productos": [
   {
    "id": "test-personalidad",
@@ -56990,6 +56990,60 @@
    "alta": "2026-12-16"
   },
   {
+   "id": "cur-16151400db",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13872704/",
+   "titulo": "¿Los desastres hunden más a quien ya tuvo depresión?",
+   "ganchos": [
+    "¿Los desastres hunden más a quien ya tuvo depresión?",
+    "¿Los desastres hunden más a quien ya tuvo depresión? 🧠",
+    "Vivir un desastre natural o la pandemia empeora la gravedad de los síntomas en personas co"
+   ],
+   "texto": "Vivir un desastre natural o la pandemia empeora la gravedad de los síntomas en personas con historial previo de depresión. Un estudio con más de cuatro mil personas analizó el impacto de catástrofes y de la COVID-19. Los resultados muestran que estas experiencias traumáticas aumentan la severidad de los síntomas depresivos.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "psicologia",
+    "divulgacion",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Vivir un desastre natural o la pandemia empeora la gravedad de los síntomas en personas con historial previo de depresión.",
+   "alta": "2026-12-18"
+  },
+  {
+   "id": "cur-df85f9b02d",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13874307/",
+   "titulo": "¿El deporte reduce la ansiedad en mayores?",
+   "ganchos": [
+    "¿El deporte reduce la ansiedad en mayores?",
+    "¿El deporte reduce la ansiedad en mayores? 🧠",
+    "Hacer ejercicio reduce de forma moderada la ansiedad en personas mayores,según una revisió"
+   ],
+   "texto": "Hacer ejercicio reduce de forma moderada la ansiedad en personas mayores,según una revisión. Una revisión de metaanálisis confirma que la actividad física mejora los síntomas de ansiedad en la vejez. Sus mecanismos incluyen la regulación de neurotransmisores y la reducción de la inflamación.\n\nFuente: Frontiers in Psychiatry",
+   "hashtags": [
+    "psicologia",
+    "ejercicio",
+    "saludmental",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Hacer ejercicio reduce de forma moderada la ansiedad en personas mayores,según una revisión.",
+   "alta": "2026-12-18"
+  },
+  {
    "id": "cur-684e7d899b",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -59985,48 +60039,6 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
-  },
-  {
-   "id": "auto-aurzane-com-novedades",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/novedades/",
-   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-   "ganchos": [
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
-   ],
-   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-16"
-  },
-  {
-   "id": "auto-aurzane-com-mapa",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/mapa/",
-   "titulo": "Mapa de AURZANE: todas las páginas",
-   "ganchos": [
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas"
-   ],
-   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-16"
   }
  ]
 }
