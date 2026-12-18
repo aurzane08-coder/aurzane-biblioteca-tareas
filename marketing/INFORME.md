@@ -4,11 +4,11 @@ Actualizado: 2026-12-18. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 211 | 95 |
-| bluesky | 138 | 740 |
-| mastodon | 138 | 701 |
-| instagram | 186 | 0 |
-| facebook | 185 | 246 |
+| telegram | 213 | 95 |
+| bluesky | 139 | 746 |
+| mastodon | 139 | 709 |
+| instagram | 188 | 0 |
+| facebook | 187 | 249 |
 | threads | 0 | 0 |
 | pinterest | 92 | 2 |
 
@@ -24,8 +24,9 @@ Actualizado: 2026-12-18. Clics de personas (sin bots ni vistas previas) que entr
 | test-personalidad | 24 |
 | test-ansiedad | 24 |
 | curso-neuro | 23 |
-| test-autocompasion | 21 |
-| calc-hipoteca | 21 |
+| test-autocompasion | 23 |
+| calc-hipoteca | 22 |
+| test-satisfaccion | 21 |
 | ovp | 20 |
 | calc-embarazo | 20 |
 | calc-pau | 19 |
@@ -35,7 +36,6 @@ Actualizado: 2026-12-18. Clics de personas (sin bots ni vistas previas) que entr
 | frase-fe3fa4a3 | 18 |
 | curso-metod | 17 |
 | crea-l05-02 | 17 |
-| test-satisfaccion | 17 |
 | frase-30698848 | 16 |
 | promo-mind | 16 |
 | frase-81d54602 | 15 |
