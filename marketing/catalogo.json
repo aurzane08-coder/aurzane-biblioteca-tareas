@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18",
+ "generado": "2026-12-19",
  "productos": [
   {
    "id": "test-personalidad",
@@ -57015,6 +57015,60 @@
    "alta": "2026-12-16"
   },
   {
+   "id": "cur-085de0b577",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13872693/",
+   "titulo": "El coste invisible de una guerra",
+   "ganchos": [
+    "El coste invisible de una guerra",
+    "El coste invisible de una guerra 🧠",
+    "Entre 10 y 15 millones de ucranianos necesitarán ayuda psicológica profesional debido a la"
+   ],
+   "texto": "Entre 10 y 15 millones de ucranianos necesitarán ayuda psicológica profesional debido a la invasión rusa. Un estudio en 20 regiones del país analizó el impacto de las hostilidades. La investigación revela una crisis de salud mental masiva que afecta a gran parte de la población.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "ucrania",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Entre 10 y 15 millones de ucranianos necesitarán ayuda psicológica profesional debido a la invasión rusa.",
+   "alta": "2026-12-19"
+  },
+  {
+   "id": "cur-dd553456a7",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13877673/",
+   "titulo": "¿Sabías esto de la perimenopausia?",
+   "ganchos": [
+    "¿Sabías esto de la perimenopausia?",
+    "¿Sabías esto de la perimenopausia? 🧠",
+    "Entre el 35 y el 36 por ciento de las mujeres experimentan depresión durante la transición"
+   ],
+   "texto": "Entre el 35 y el 36 por ciento de las mujeres experimentan depresión durante la transición a la perimenopausia. Esta etapa hormonal actúa como una ventana de vulnerabilidad psicológica. Los síntomas suelen incluir inestabilidad en el estado de ánimo, irritabilidad, ansiedad y quejas cognitivas.\n\nFuente: Archives of women's mental health",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "saludmental",
+    "perimenopausia",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Entre el 35 y el 36 por ciento de las mujeres experimentan depresión durante la transición a la perimenopausia.",
+   "alta": "2026-12-19"
+  },
+  {
    "id": "cur-3f4e1bd985",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -60091,6 +60145,48 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
+  },
+  {
+   "id": "auto-aurzane-com-novedades",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/novedades/",
+   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+   "ganchos": [
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
+   ],
+   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-19"
+  },
+  {
+   "id": "auto-aurzane-com-mapa",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/mapa/",
+   "titulo": "Mapa de AURZANE: todas las páginas",
+   "ganchos": [
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas"
+   ],
+   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-19"
   }
  ]
 }

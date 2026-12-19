@@ -1,16 +1,16 @@
 # Informe de marketing
 
-Actualizado: 2026-12-18. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-19. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 214 | 95 |
-| bluesky | 140 | 754 |
-| mastodon | 140 | 715 |
-| instagram | 189 | 0 |
-| facebook | 188 | 253 |
+| telegram | 216 | 95 |
+| bluesky | 141 | 763 |
+| mastodon | 141 | 725 |
+| instagram | 191 | 0 |
+| facebook | 190 | 259 |
 | threads | 0 | 0 |
-| pinterest | 93 | 2 |
+| pinterest | 94 | 2 |
 
 ## Productos con más clics
 
@@ -21,10 +21,10 @@ Actualizado: 2026-12-18. Clics de personas (sin bots ni vistas previas) que entr
 | test-tdah | 26 |
 | test-sueno | 25 |
 | calc-sueldo | 24 |
+| test-autocompasion | 24 |
 | test-personalidad | 24 |
 | test-ansiedad | 24 |
 | curso-neuro | 23 |
-| test-autocompasion | 23 |
 | calc-hipoteca | 22 |
 | test-satisfaccion | 21 |
 | ovp | 20 |
