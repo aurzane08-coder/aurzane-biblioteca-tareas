@@ -1,6 +1,14 @@
 [
  {
   "fecha": "2026-12-19",
+  "id": "cur-e2c03385f6",
+  "tipo": "curiosidad",
+  "titulo": "¿El estrés agudo te hace más empático?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: El estudio de Singer et al. (2006) trata sobre el contagio emocional y la empatía ante el dolor ajeno, pero exagera y distorsiona el concepto al afirmar que el estrés 'borra la barrera' entre el yo y "
+ },
+ {
+  "fecha": "2026-12-19",
   "id": "pmc-PMC13874598",
   "tipo": "estudio",
   "titulo": "Effectiveness of Digital Psychological Interventions for the Prevention of Anxiety in Nonanxious Perinatal Women: A Systematic Review and Meta-Analysis With Sta",
@@ -3253,17 +3261,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-ctcps-mac-bateria-estudio-condiciones-trabajo/ctcps-mac-bateria-estud"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-the-blueprints-of-the-house-en",
-  "tipo": "libro",
-  "titulo": "The Blueprints of the House: The Map to Reclaim the Keys to Your Mind",
-  "url": "https://archive.org/details/the-blueprints-of-the-house-en",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-estadistica-inferencial-psicologia-problemas-resueltos-ejerc/estadist"
   ]
  }
 ]
