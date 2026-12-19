@@ -1,5 +1,65 @@
 [
  {
+  "id": "la-buena-suerte-alex-rovira-y-fernando-trias-de-bes",
+  "titulo": "La buena suerte",
+  "autor": "Álex Rovira y Fernando Trías de Bes",
+  "temas": [
+   "autoeficacia",
+   "satisfaccion"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-19",
+  "isbn": "9786075695808",
+  "portada": "",
+  "anio": "2024",
+  "editorial": "Editorial Planeta, S. A.",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Inspirador en fechas del sorteo de Navidad para reflexionar sobre el azar y el destino.",
+  "tendencia_fecha": "2026-12-19",
+  "porque": "Este libro es perfecto para quienes sienten que las oportunidades nunca llegan y necesitan un impulso de optimismo e iniciativa en su vida. A través de una fábula sencilla y cercana, te enseña a crear activamente las circunstancias necesarias para que el éxito dependa de tu propio esfuerzo."
+ },
+ {
+  "id": "superficiales-que-esta-haciendo-internet-con-nuestras-mentes-nicholas-",
+  "titulo": "Superficiales: ¿Qué está haciendo internet con nuestras mentes?",
+  "autor": "Nicholas Carr",
+  "temas": [
+   "ciencia",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-19",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/13657666-M.jpg?default=false",
+  "anio": "2011",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Conecta con el auge de consultas sobre emisiones televisivas y consumo de medios digitales.",
+  "tendencia_fecha": "2026-12-19",
+  "porque": "Está pensado para cualquier persona que note que le cuesta mantener la concentración o leer con calma desde que convive a diario con las pantallas. Te ofrece una mirada lúcida sobre la tecnología actual, ayudándote a entender por qué tu atención se dispersa y cómo puedes cuidar tu capacidad de reflexión profunda."
+ },
+ {
+  "id": "el-arte-de-amar-erich-fromm",
+  "titulo": "El arte de amar",
+  "autor": "Erich Fromm",
+  "temas": [
+   "relaciones",
+   "emociones"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-19",
+  "isbn": "",
+  "portada": "",
+  "anio": "1964",
+  "editorial": "Paidós",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un regalo tradicional de temporada para profundizar en los vínculos afectivos.",
+  "tendencia_fecha": "2026-12-19",
+  "porque": "Es una obra imprescindible si deseas construir vínculos afectivos más sanos, maduros y conscientes, dejando atrás ideas románticas poco realistas. Su lectura te guía para comprender el amor no como una simple emoción pasiva, sino como un arte cotidiano que exige cuidado, respeto y aprendizaje continuo."
+ },
+ {
   "id": "cuento-de-navidad-charles-dickens",
   "titulo": "Cuento de Navidad",
   "autor": "Charles Dickens",
@@ -1658,6 +1718,24 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "minimalismo-digital-cal-newport",
+  "titulo": "Minimalismo digital",
+  "autor": "Cal Newport",
+  "temas": [
+   "habitos",
+   "productividad"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-19",
+  "isbn": "9788449337055",
+  "portada": "https://covers.openlibrary.org/b/id/8507540-M.jpg?default=false",
+  "anio": "2019",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Resulta ideal para quienes se sienten sobrepasados por el uso del móvil, las redes sociales y el bombardeo incesante de notificaciones. Te aporta pautas muy claras para poner orden en tu vida digital y recuperar tiempo valioso para las actividades y relaciones que de verdad te importan."
  },
  {
   "id": "la-semana-laboral-de-4-horas-tim-ferriss",
