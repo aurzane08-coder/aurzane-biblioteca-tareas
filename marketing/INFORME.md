@@ -4,13 +4,13 @@ Actualizado: 2026-12-19. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 218 | 95 |
-| bluesky | 142 | 768 |
-| mastodon | 142 | 730 |
-| instagram | 193 | 0 |
-| facebook | 192 | 262 |
+| telegram | 219 | 95 |
+| bluesky | 143 | 771 |
+| mastodon | 143 | 734 |
+| instagram | 194 | 0 |
+| facebook | 193 | 265 |
 | threads | 0 | 0 |
-| pinterest | 94 | 2 |
+| pinterest | 95 | 2 |
 
 ## Productos con más clics
 
