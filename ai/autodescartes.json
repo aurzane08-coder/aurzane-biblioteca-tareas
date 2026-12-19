@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-19",
+  "id": "ia-pianowell-04-why-pianowell-had-to-be-invented",
+  "tipo": "libro",
+  "titulo": "04 — Why PianoWell Had To Be Invented (PDF in 7 Languages)",
+  "url": "https://archive.org/details/pianowell-04-why-pianowell-had-to-be-invented",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/pianowell-04-why-pianowell-had-to-be-invented/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B"
+  ]
+ },
+ {
+  "fecha": "2026-12-19",
   "id": "pmc-PMC13885128",
   "tipo": "estudio",
   "titulo": "Risk and resilience factors associated with the progression of influenza to severe disease outcomes: an umbrella review",
@@ -3250,17 +3261,6 @@
   "titulo": "Difícil ser hombre : Nuevas masculinidades latinoamericanas",
   "url": "https://archive.org/details/aurzane-bib-dificil-ser-hombre-nuevas-masculinidades-latinoamericanas",
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-especifico-lenguaje-diagnostico-e-intervencion/trastorno-es"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-emociones-politicas-ninos-ninas",
-  "tipo": "libro",
-  "titulo": "Emociones políticas en niños y niñas",
-  "url": "https://archive.org/details/aurzane-bib-emociones-politicas-ninos-ninas",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-especifico-lenguaje-diagnostico-e-intervencion/trastorno-es"
   ]
