@@ -4,19 +4,19 @@ Actualizado: 2026-12-19. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 219 | 95 |
-| bluesky | 143 | 771 |
-| mastodon | 143 | 734 |
-| instagram | 194 | 0 |
-| facebook | 193 | 265 |
+| telegram | 220 | 95 |
+| bluesky | 144 | 779 |
+| mastodon | 144 | 738 |
+| instagram | 195 | 0 |
+| facebook | 194 | 266 |
 | threads | 0 | 0 |
-| pinterest | 95 | 2 |
+| pinterest | 96 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
-| test-tdah | 28 |
+| test-tdah | 29 |
 | test-habitos | 27 |
 | calc-calorias | 27 |
 | test-sueno | 25 |
