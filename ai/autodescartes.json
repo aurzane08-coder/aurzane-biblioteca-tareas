@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-19",
+  "id": "pmc-PMC13885128",
+  "tipo": "estudio",
+  "titulo": "Risk and resilience factors associated with the progression of influenza to severe disease outcomes: an umbrella review",
+  "url": "https://europepmc.org/article/PMC/PMC13885128",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13885128.1/mmc1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "id": "oa-W7252966897",
+  "tipo": "libro",
+  "titulo": "Slavoj Žižek. Reflexión y crítica en torno a su obra",
+  "url": "https://www.dspace.uce.edu.ec/handle/25000/42930",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13885128.1/mmc1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-19",
   "id": "cur-e2c03385f6",
   "tipo": "curiosidad",
   "titulo": "¿El estrés agudo te hace más empático?",
@@ -3241,26 +3263,6 @@
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-especifico-lenguaje-diagnostico-e-intervencion/trastorno-es"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-intervencion-educativa-inclusion-social-infancia-riesgo",
-  "tipo": "libro",
-  "titulo": "Intervención Educativa para la Inclusión Social: Infancia en riesgo y maltrato infantil",
-  "url": "https://archive.org/details/aurzane-bib-intervencion-educativa-inclusion-social-infancia-riesgo",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": []
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-ctcps-mac-bateria-estudio-condiciones-trabajo",
-  "tipo": "libro",
-  "titulo": "CTCPS-MAC: Batería para el estudio de las condiciones de trabajo de carácter psicosocial",
-  "url": "https://archive.org/details/aurzane-bib-ctcps-mac-bateria-estudio-condiciones-trabajo",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-ctcps-mac-bateria-estudio-condiciones-trabajo/ctcps-mac-bateria-estud"
   ]
  }
 ]
