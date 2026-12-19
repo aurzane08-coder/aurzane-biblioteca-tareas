@@ -1,200 +1,206 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "conectado": true,
  "periodo": [
-  "2026-11-18",
-  "2026-12-15"
+  "2026-11-19",
+  "2026-12-16"
  ],
- "clics": 61,
- "impresiones": 64596,
+ "clics": 59,
+ "impresiones": 59906,
  "consultas": [
   [
    "desales university",
    0,
-   1688,
+   1632,
    3.2
   ],
   [
    "transylvania university",
    0,
-   1672,
+   1614,
    7.5
   ],
   [
    "bushnell university",
    0,
-   1606,
-   5.3
+   1541,
+   5.2
   ],
   [
    "ecpi university",
    0,
-   1459,
-   4.5
+   1378,
+   4.4
   ],
   [
    "caldwell university",
    0,
-   1406,
+   1371,
    5.5
   ],
   [
    "middlebury college",
    0,
-   1251,
-   7.3
+   1198,
+   7.2
   ],
   [
    "bethesda university",
    0,
-   1000,
-   5.8
+   941,
+   5.4
   ],
   [
    "berkeley",
    0,
-   906,
+   866,
    9.8
-  ],
-  [
-   "nazareth university",
-   0,
-   887,
-   6.6
-  ],
-  [
-   "bentley university",
-   0,
-   886,
-   5.5
   ],
   [
    "naropa university",
    0,
-   886,
+   865,
+   6.5
+  ],
+  [
+   "bentley university",
+   0,
+   857,
+   5.5
+  ],
+  [
+   "nazareth university",
+   0,
+   850,
    6.7
   ],
   [
    "towson university",
    0,
-   822,
-   6.1
+   781,
+   6.0
   ],
   [
    "rockhurst university",
    0,
-   780,
+   769,
    8.3
   ],
   [
    "millsaps college",
    0,
-   759,
+   732,
    5.8
   ],
   [
    "fisk university",
    0,
-   753,
+   715,
    8.1
+  ],
+  [
+   "tiffin university",
+   0,
+   710,
+   7.1
   ],
   [
    "macalester college",
    0,
-   749,
+   709,
    6.9
   ],
   [
    "shaw university",
    0,
-   740,
+   701,
    5.4
-  ],
-  [
-   "tiffin university",
-   0,
-   735,
-   7.0
   ],
   [
    "lander university",
    0,
-   724,
-   4.9
+   690,
+   5.0
   ],
   [
    "emmanuel university",
    0,
-   693,
-   6.3
+   666,
+   6.4
   ],
   [
    "cunef university",
    0,
-   664,
+   634,
    6.4
-  ],
-  [
-   "hood college",
-   0,
-   639,
-   7.0
   ],
   [
    "tusculum university",
    0,
-   625,
+   624,
    8.0
+  ],
+  [
+   "hood college",
+   0,
+   615,
+   7.0
   ],
   [
    "davidson college",
    0,
-   578,
-   6.0
+   555,
+   5.9
   ],
   [
    "viterbo university",
    0,
-   536,
-   6.4
+   515,
+   6.3
   ],
   [
    "greensboro college",
    0,
-   526,
-   7.5
+   508,
+   7.2
   ],
   [
    "wilmington university",
    0,
-   506,
+   490,
    7.1
   ],
   [
    "thomas university",
    0,
-   490,
+   476,
    7.6
-  ],
-  [
-   "university of richmond",
-   0,
-   490,
-   7.9
   ],
   [
    "wabash college",
    0,
-   477,
+   470,
    6.9
+  ],
+  [
+   "volar sobre el pantano",
+   2,
+   454,
+   10.0
   ]
  ],
  "paginas": [
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    4,
-   347,
+   348,
    9.2
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
+   3,
+   254,
+   10.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-club-5-manana.html",
@@ -205,19 +211,13 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
    2,
-   598,
+   610,
    9.8
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-influencia.html",
-   2,
-   251,
-   10.9
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   127,
+   125,
    9.4
   ],
   [
@@ -225,12 +225,6 @@
    2,
    82,
    9.3
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
-   2,
-   48,
-   8.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/adolescencia.html",
@@ -245,88 +239,82 @@
    11.2
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-abrazame-fuerte.html",
-   2,
-   10,
-   18.5
-  ],
-  [
    "https://nexus.aurzane.com/universidades/estados-unidos/desales-university/",
    0,
-   1688,
+   1632,
    3.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/transylvania-university/",
    0,
-   1674,
+   1616,
    7.5
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/bushnell-university/",
    0,
-   1606,
-   5.3
+   1541,
+   5.2
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/ecpi-university/",
    0,
-   1505,
-   5.5
+   1421,
+   5.4
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/caldwell-university/",
    0,
-   1409,
-   5.6
+   1373,
+   5.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
    324,
-   9.0
+   8.9
   ],
   [
    "https://aurzane.com/biblioteca/pdf/azul-dario.pdf",
    1,
-   276,
+   275,
    11.5
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/middlebury-college/",
-   0,
-   1272,
-   7.4
   ],
   [
    "https://build.aurzane.com/calculadora-reforma/",
    0,
-   1226,
-   60.5
+   1269,
+   59.5
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/estados-unidos/middlebury-college/",
+   0,
+   1215,
+   7.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    1,
-   209,
-   9.2
+   204,
+   9.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
    1,
-   128,
+   127,
    10.6
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-recuerda-que-vas-a-morir",
    1,
-   125,
-   7.7
+   121,
+   7.8
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/princeton-university/",
    1,
-   124,
-   43.6
+   109,
+   44.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/manejo-emociones-adolescencia.html",
@@ -337,190 +325,202 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-nino-explosivo.html",
    1,
-   88,
+   94,
    10.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/romancero-gitano.html",
    1,
-   88,
-   10.4
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
-   1,
-   73,
-   20.3
+   85,
+   10.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
    1,
-   71,
+   68,
    8.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/la-tia-tula.html",
    1,
-   65,
+   66,
    11.0
+  ],
+  [
+   "https://nexus.aurzane.com/universidades/italia/ciudad/roma/",
+   1,
+   58,
+   18.7
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
+   1,
+   49,
+   8.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mindset.html",
    1,
    43,
    10.4
+  ],
+  [
+   "https://aurzane.com/biblioteca/leer.html?libro=ref-mente-inquieta",
+   1,
+   41,
+   10.8
   ]
  ],
  "paises": [
   [
    "ESP",
-   119,
-   15304,
-   23.3
+   120,
+   14404,
+   22.8
   ],
   [
    "BRA",
    4,
-   13907,
-   12.3
+   12817,
+   12.1
   ],
   [
    "MEX",
-   93,
-   6564,
-   16.6
+   87,
+   6119,
+   15.9
   ],
   [
    "USA",
-   15,
-   4724,
-   17.1
-  ],
-  [
-   "PER",
-   56,
-   4064,
-   9.6
-  ],
-  [
-   "ECU",
-   40,
-   3801,
-   11.1
-  ],
-  [
-   "ARG",
-   28,
-   2756,
+   16,
+   4102,
    16.5
   ],
   [
+   "PER",
+   54,
+   3912,
+   9.3
+  ],
+  [
+   "ECU",
+   42,
+   3475,
+   11.0
+  ],
+  [
+   "ARG",
+   25,
+   2473,
+   16.3
+  ],
+  [
    "COL",
-   28,
-   2658,
+   27,
+   2305,
    16.9
   ],
   [
    "CHL",
-   17,
-   1998,
+   16,
+   1878,
    16.8
   ],
   [
    "BGD",
    0,
-   1475,
+   1417,
    6.7
   ],
   [
    "RUS",
    1,
-   1445,
-   9.2
+   1408,
+   9.1
   ],
   [
    "VEN",
-   16,
-   1140,
-   13.1
+   15,
+   1034,
+   13.0
   ],
   [
    "BOL",
    15,
-   1091,
-   10.5
+   1029,
+   10.1
   ],
   [
    "DOM",
-   10,
-   958,
+   9,
+   938,
    9.3
   ],
   [
    "ITA",
    3,
-   672,
-   17.3
+   569,
+   17.0
   ],
   [
    "DEU",
-   3,
-   625,
-   19.4
+   2,
+   522,
+   19.7
+  ],
+  [
+   "PRY",
+   2,
+   511,
+   10.9
   ],
   [
    "FRA",
    1,
-   576,
-   21.6
-  ],
-  [
-   "PRY",
-   3,
-   529,
-   11.1
-  ],
-  [
-   "GBR",
-   2,
-   518,
-   14.7
+   495,
+   20.9
   ],
   [
    "PAN",
    3,
-   472,
-   12.3
+   465,
+   11.8
+  ],
+  [
+   "GBR",
+   2,
+   461,
+   14.5
   ],
   [
    "BGR",
    0,
-   460,
+   446,
    6.7
   ],
   [
    "URY",
-   6,
-   423,
-   11.4
+   5,
+   409,
+   11.3
   ],
   [
    "GTM",
    8,
-   390,
-   13.1
+   363,
+   11.3
   ],
   [
    "CRI",
-   5,
-   373,
-   11.4
+   6,
+   363,
+   11.5
   ],
   [
    "SLV",
    2,
-   334,
-   12.9
+   317,
+   12.7
   ],
   [
    "SVK",
@@ -531,29 +531,59 @@
   [
    "AGO",
    0,
-   300,
-   8.9
-  ],
-  [
-   "CAN",
-   3,
-   294,
-   17.0
+   295,
+   9.0
   ],
   [
    "ARM",
    0,
-   268,
+   261,
    6.5
   ],
   [
    "HND",
-   2,
-   261,
-   9.4
+   3,
+   255,
+   9.2
+  ],
+  [
+   "POL",
+   1,
+   249,
+   14.1
   ]
  ],
  "paises_trabajados": [
+  [
+   "2026-12-19",
+   "República Dominicana",
+   "Estrés académico en la universidad: claves para superarlo con éxito"
+  ],
+  [
+   "2026-12-19",
+   "República Dominicana",
+   "Pruebas de orientación vocacional en República Dominicana: ¿Cómo elegir?"
+  ],
+  [
+   "2026-12-19",
+   "Ecuador",
+   "Cómo superar el perfeccionismo y ganar bienestar en Ecuador"
+  ],
+  [
+   "2026-12-19",
+   "Ecuador",
+   "Universidades en Manta: carreras, costos y oferta académica"
+  ],
+  [
+   "2026-12-19",
+   "México",
+   "Guía definitiva de universidades en Puebla y orientación vocacional"
+  ],
+  [
+   "2026-12-19",
+   "México",
+   "Resumen y análisis de Volar sobre el pantano: reflexiones para México"
+  ],
   [
    "2026-12-17",
    "Uruguay",
@@ -583,40 +613,26 @@
    "2026-12-17",
    "Paraguay",
    "Psicología de la persuasión en Paraguay: cómo influye en la vida diaria"
-  ],
-  [
-   "2026-12-16",
-   "Honduras",
-   "Cómo crear hábitos de estudio efectivos para la universidad en Honduras"
-  ],
-  [
-   "2026-12-16",
-   "Honduras",
-   "Cómo elegir carrera universitaria en Honduras: Guía paso a paso"
-  ],
-  [
-   "2026-12-16",
-   "Guatemala",
-   "Cómo superar la ansiedad por exámenes y estudios en Guatemala"
-  ],
-  [
-   "2026-12-16",
-   "Guatemala",
-   "Cómo elegir carrera universitaria en Guatemala: Guía y test vocacional"
-  ],
-  [
-   "2026-12-16",
-   "Puerto Rico",
-   "Cómo calcular cuánta hipoteca puedes pagar en Puerto Rico sin estrés"
-  ],
-  [
-   "2026-12-16",
-   "Puerto Rico",
-   "Cómo elegir carrera universitaria en Puerto Rico: Guía y pasos"
   ]
  ],
- "fichas_ampliadas": 67,
+ "fichas_ampliadas": 70,
  "cambios_titulos": [
+  [
+   "2026-12-19",
+   "https://nexus.aurzane.com/universidades/estados-unidos/miller-motte-college-chattanooga/",
+   "Miller-Motte College-Chattanooga: admisión, costes y becas",
+   "Miller-Motte College Chattanooga: carreras y costes",
+   null,
+   0.0
+  ],
+  [
+   "2026-12-19",
+   "https://aurzane.com/biblioteca/libro/ref-nino-explosivo.html",
+   "El niño explosivo, de Ross W. Greene: resumen e ideas clave",
+   "El niño explosivo de Ross W. Greene: resumen y claves",
+   null,
+   0.0106
+  ],
   [
    "2026-12-17",
    "https://nexus.aurzane.com/universidades/estados-unidos/university-of-california-san-francisco/",
@@ -720,25 +736,44 @@
    "Romancero gitano de Federico García Lorca",
    null,
    0.0102
-  ],
-  [
-   "2026-12-10",
-   "https://aurzane.com/biblioteca/libro/ref-creemos-mierdas.html",
-   "Por qué creemos en mierdas, de Ramón Nogueras",
-   "Por qué creemos en mierdas, de Ramón Nogueras | Aurzane",
-   null,
-   0.0
-  ],
-  [
-   "2026-12-07",
-   "https://aurzane.com/biblioteca/libro/ref-cerebro-mito-yo.html",
-   "El cerebro y el mito del yo, de Rodolfo Llinás",
-   "El cerebro y el mito del yo: resumen del libro | AURZANE",
-   null,
-   0.0104
   ]
  ],
  "temas_nuevos": [
+  [
+   "2026-12-19",
+   "como superar el estres universitario",
+   "Estrés académico en la universidad: claves para superarlo con éxito"
+  ],
+  [
+   "2026-12-19",
+   "orientacion vocacional republica dominicana",
+   "Pruebas de orientación vocacional en República Dominicana: ¿Cómo elegir?"
+  ],
+  [
+   "2026-12-19",
+   "los dones de la imperfeccion",
+   "Cómo superar el perfeccionismo y ganar bienestar en Ecuador"
+  ],
+  [
+   "2026-12-19",
+   "universidades de manta",
+   "Universidades en Manta: carreras, costos y oferta académica"
+  ],
+  [
+   "2026-12-19",
+   "universidades en puebla",
+   "Guía definitiva de universidades en Puebla y orientación vocacional"
+  ],
+  [
+   "2026-12-19",
+   "volar sobre el pantano resumen",
+   "Resumen y análisis de Volar sobre el pantano: reflexiones para México"
+  ],
+  [
+   "2026-12-19",
+   "test estilo de vida",
+   "Test de estilo de vida: evalúa tus hábitos diarios para mejorar tu bienestar"
+  ],
   [
    "2026-12-18",
    "test hábitos de vida",
@@ -753,41 +788,6 @@
    "2026-12-18",
    "presupuesto reforma integral",
    "Cómo calcular el presupuesto para una reforma integral paso a paso"
-  ],
-  [
-   "2026-12-17",
-   "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
-   "Manejo de emociones en la adolescencia: guía práctica para Uruguay"
-  ],
-  [
-   "2026-12-17",
-   "universidades",
-   "Elegir universidad en Uruguay: guía para decidir tu carrera"
-  ],
-  [
-   "2026-12-17",
-   "el cuerpo lleva la cuenta",
-   "Sanar el trauma emocional según la neurociencia y la psicología"
-  ],
-  [
-   "2026-12-17",
-   "el camino de las lagrimas",
-   "Cómo superar el duelo y la pérdida: Guía práctica para Cuba"
-  ],
-  [
-   "2026-12-17",
-   "universidad",
-   "Cómo elegir universidad en Paraguay: guía para el éxito académico"
-  ],
-  [
-   "2026-12-17",
-   "influencia la psicología de la persuasión",
-   "Psicología de la persuasión en Paraguay: cómo influye en la vida diaria"
-  ],
-  [
-   "2026-12-17",
-   "las tareas del duelo",
-   "Las 4 tareas del duelo: cómo procesar la pérdida emocional paso a paso"
   ]
  ]
 }
