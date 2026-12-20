@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19",
+ "generado": "2026-12-20",
  "productos": [
   {
    "id": "test-personalidad",
@@ -57063,6 +57063,87 @@
    "emoji": "",
    "foto_q": "wildflowers field",
    "alta": "2026-12-16"
+  },
+  {
+   "id": "cur-1fa24f438e",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué estudiar sin parar empeora tu nota?",
+   "ganchos": [
+    "¿Por qué estudiar sin parar empeora tu nota?",
+    "¿Por qué estudiar sin parar empeora tu nota? 🧠",
+    "Dejar tiempo entre sesiones de estudio mejora la retención a largo plazo frente al repaso "
+   ],
+   "texto": "Dejar tiempo entre sesiones de estudio mejora la retención a largo plazo frente al repaso masivo. Este fenómeno se conoce como efecto espaciado. Olvidar un poco la información y volver a esforzarse en recordarla consolida las conexiones neuronales de forma mucho más eficaz.\n\nFuente: Ebbinghaus, 1885",
+   "hashtags": [
+    "psicologia",
+    "estudiar",
+    "aprendizaje",
+    "curiosidades",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Dejar tiempo entre sesiones de estudio mejora la retención a largo plazo frente al repaso masivo.",
+   "alta": "2026-12-20"
+  },
+  {
+   "id": "cur-240f303017",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13834851/",
+   "titulo": "¿Por qué la ketamina combate la depresión?",
+   "ganchos": [
+    "¿Por qué la ketamina combate la depresión?",
+    "¿Por qué la ketamina combate la depresión? 🧠",
+    "Funciona combinando cinco procesos biológicos y psicológicos distintos a la vez."
+   ],
+   "texto": "Funciona combinando cinco procesos biológicos y psicológicos distintos a la vez. Un estudio reciente muestra que sus rápidos efectos no dependen de un solo mecanismo. Actúa modulando receptores, reduciendo la inflamación, favoreciendo la neuroplasticidad y generando estados cerebrales y experiencias subjetivas particulares.\n\nFuente: Frontiers in Psychiatry",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "aurzane",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Funciona combinando cinco procesos biológicos y psicológicos distintos a la vez.",
+   "alta": "2026-12-20"
+  },
+  {
+   "id": "cur-efcfa7726b",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13870780/",
+   "titulo": "¿Funcionan las apps de mindfulness?",
+   "ganchos": [
+    "¿Funcionan las apps de mindfulness?",
+    "¿Funcionan las apps de mindfulness? 🧠",
+    "Las intervenciones digitales basadas en mindfulness reducen síntomas psiquiátricos clínico"
+   ],
+   "texto": "Las intervenciones digitales basadas en mindfulness reducen síntomas psiquiátricos clínicos. Una revisión sistemática analizó aplicaciones y plataformas online en pacientes con diagnóstico formal. Los resultados muestran efectos positivos en áreas como la ansiedad, la depresión y los trastornos del sueño.\n\nFuente: Journal of Medical Internet Research",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "mindfulness",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Las intervenciones digitales basadas en mindfulness reducen síntomas psiquiátricos clínicos.",
+   "alta": "2026-12-20"
   },
   {
    "id": "cur-085de0b577",

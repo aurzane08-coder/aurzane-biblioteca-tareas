@@ -1,14 +1,14 @@
 # Informe de marketing
 
-Actualizado: 2026-12-19. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-20. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 221 | 95 |
-| bluesky | 144 | 781 |
-| mastodon | 144 | 744 |
-| instagram | 196 | 0 |
-| facebook | 195 | 269 |
+| telegram | 223 | 95 |
+| bluesky | 145 | 786 |
+| mastodon | 145 | 767 |
+| instagram | 198 | 0 |
+| facebook | 197 | 271 |
 | threads | 0 | 0 |
 | pinterest | 96 | 2 |
 
@@ -17,19 +17,19 @@ Actualizado: 2026-12-19. Clics de personas (sin bots ni vistas previas) que entr
 | Producto | Clics |
 |---|---|
 | test-tdah | 29 |
-| test-habitos | 27 |
+| test-habitos | 29 |
+| calc-hipoteca | 28 |
 | calc-calorias | 27 |
 | test-sueno | 25 |
+| curso-neuro | 25 |
+| test-personalidad | 25 |
 | calc-sueldo | 24 |
-| curso-neuro | 24 |
 | test-autocompasion | 24 |
-| test-personalidad | 24 |
 | test-ansiedad | 24 |
-| calc-hipoteca | 22 |
-| test-satisfaccion | 21 |
+| test-satisfaccion | 23 |
+| calc-reforma | 21 |
+| calc-embarazo | 21 |
 | ovp | 20 |
-| calc-reforma | 20 |
-| calc-embarazo | 20 |
 | calc-pau | 19 |
 | frase-8e70072e | 19 |
 | test-autoestima | 18 |
