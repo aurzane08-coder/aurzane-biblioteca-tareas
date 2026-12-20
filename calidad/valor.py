@@ -18,12 +18,17 @@ la página sigue en la web para quien llega desde el menú o un enlace).
 
 Entradas: carpeta con las páginas (www/<sitio>/public_html/...), variables SSH y SG_DEST para leer el acceso a Search
 Console del servidor. Salidas: calidad/informe.json, calidad/informe.md y, en el servidor, privado-ai/control/calidad.json.
-Uso: python3 calidad/valor.py <carpeta_www>"""
+Uso: en el servidor  python3 - --medir www < calidad/valor.py > medidas.json
+     en GitHub        python3 calidad/valor.py --informe medidas.json"""
 import os, re, sys, json, html, hashlib, collections, datetime, subprocess, urllib.request, urllib.parse
 
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Dos fases: «--medir www» corre EN EL SERVIDOR (python3 - --medir www < valor.py) y devuelve las medidas por página en JSON,
+# sin mover 500 MB de HTML; «--informe medidas.json» corre en GitHub: añade Search Console, decide y escribe el informe.
+MODO = sys.argv[1] if len(sys.argv) > 1 else '--medir'
+ARG = sys.argv[2] if len(sys.argv) > 2 else 'www'
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) if '__file__' in globals() else '.'
 D = os.path.join(R, 'calidad')
-WWW = sys.argv[1] if len(sys.argv) > 1 else 'www'
+WWW = os.path.expanduser('~/' + ARG) if MODO == '--medir' and not ARG.startswith('/') else ARG
 SSH = os.environ.get('SSH', ''); DEST = os.environ.get('SG_DEST', '')
 HOY = datetime.date.today()
 FUERA = re.compile(r'/(eliminar|privado[^/]*|admin[^/]*\.html|panel|marketing|ir|core|node_modules|tiktok|youtube|\.well-known)(/|$)')
@@ -83,8 +88,17 @@ def texto_de(fuente):
     return html.unescape(re.sub(r'<[^>]+>', ' ', s))
 
 
+def norm_frase(f, p):
+    f = f.lower()
+    for nom in {p['h1'].lower(), p['titulo'].split('|')[0].split(':')[0].strip().lower()}:
+        if len(nom) > 3: f = f.replace(nom, '#')
+    f = re.sub(r'\d[\d.,]*', '0', f)
+    return re.sub(r'\s+', ' ', f).strip()
+
+
+
 paginas = []
-for host in sorted(os.listdir(WWW)):
+for host in (sorted(os.listdir(WWW)) if MODO == '--medir' else []):
     raiz = os.path.join(WWW, host, 'public_html')
     if not os.path.isdir(raiz): continue
     for dp, dn, fn in os.walk(raiz):
@@ -106,75 +120,69 @@ for host in sorted(os.listdir(WWW)):
             enl = set(re.findall(r'href=["\'](?:https?://([a-z.]*aurzane\.com))?(/[^"\'#?]*)', s))
             t, prot = tipo_de(url)
             js = len(txt.split()) < 60 and bool(re.search(r'\.from\(|fetch\(|location\.search', s))   # se rellena con JavaScript
-            paginas.append({'js': js, 'url': url, 'tipo': t, 'prot': prot, 'fuera': fuera, 'titulo': tit[:120], 'h1': h1[:120], 'txt': txt,
-                            'enl': [(h or host) + p for h, p in enl], 'kb': len(s) // 1024})
-print('páginas leídas:', len(paginas))
+            pg = {'js': js, 'url': url, 'tipo': t, 'prot': prot, 'fuera': fuera, 'titulo': tit[:120], 'h1': h1[:120],
+                  'enl': [(h or host) + p for h, p in enl], 'kb': len(s) // 1024, 'palabras': len(txt.split())}
+            # las frases se guardan ya normalizadas y como huella corta (el servidor tiene poca memoria para 30.000 textos)
+            pg['frases'] = [(hashlib.blake2b(norm_frase(x.strip(), pg).encode(), digest_size=8).digest(), len(x.split()), x.strip())
+                            for x in RX_FRASES.split(txt) if len(x.split()) >= 4]
+            paginas.append(pg)
+if MODO == '--informe':
+    paginas = json.load(open(ARG, encoding='utf-8'))
+print('páginas leídas:', len(paginas), file=sys.stderr)
 POR_URL = {p['url']: p for p in paginas}
 
 # ---------------------------------------------------------------- 2. plantilla (frases repetidas en el mismo tipo)
-def norm_frase(f, p):
-    f = f.lower()
-    for nom in {p['h1'].lower(), p['titulo'].split('|')[0].split(':')[0].strip().lower()}:
-        if len(nom) > 3: f = f.replace(nom, '#')
-    f = re.sub(r'\d[\d.,]*', '0', f)
-    return re.sub(r'\s+', ' ', f).strip()
-
-
-for p in paginas:
-    fr = [x.strip() for x in RX_FRASES.split(p['txt']) if len(x.split()) >= 4]
-    p['frases'] = [(norm_frase(x, p), len(x.split())) for x in fr]
-    p['palabras'] = len(p['txt'].split())
 grupos = collections.defaultdict(list)
 for p in paginas: grupos[p['tipo']].append(p)
-for t, ps in grupos.items():
+for t, ps in (grupos.items() if MODO == '--medir' else []):
     cuenta = collections.Counter()
-    for p in ps: cuenta.update({h for h, _ in p['frases']})
+    for p in ps: cuenta.update({h for h, _, _ in p['frases']})
     umbral = max(3, int(len(ps) * 0.25))
     comunes = {h for h, n in cuenta.items() if n >= umbral} if len(ps) >= 8 else set()
     for p in ps:
-        unicas = [(h, n) for h, n in p['frases'] if h not in comunes]
-        p['propias'] = sum(n for _, n in unicas)
-        p['plantilla'] = round(1 - p['propias'] / max(1, sum(n for _, n in p['frases'])), 2)
-        p['unico'] = ' '.join(h for h, _ in unicas)
+        unicas = [(n, x) for h, n, x in p['frases'] if h not in comunes]
+        p['propias'] = sum(n for n, _ in unicas)
+        p['plantilla'] = round(1 - p['propias'] / max(1, sum(n for _, n, _ in p['frases'])), 2)
+        p['unico'] = ' '.join(x.lower() for _, x in unicas); p['frases'] = None
 
-# ---------------------------------------------------------------- 3. casi duplicadas (simhash del texto único)
-def simhash(t):
-    w = t.split(); v = [0] * 64
-    for i in range(max(1, len(w) - 4)):
-        h = int.from_bytes(hashlib.md5(' '.join(w[i:i + 5]).encode()).digest()[:8], 'big')
-        for b in range(64): v[b] += 1 if h >> b & 1 else -1
-    return sum(1 << b for b in range(64) if v[b] > 0)
-
-
+# ---------------------------------------------------------------- 3. casi duplicadas (minhash del texto único: rápido)
+SEM = [0x9E3779B1, 0x85EBCA77, 0xC2B2AE3D, 0x27D4EB2F, 0x165667B1, 0xD3A2646C]
+for p in (paginas if MODO == '--medir' else []):
+    w = p['unico'].split()
+    if p['fuera'] or len(w) < 40: p['mh'] = None; continue
+    hs = {int.from_bytes(hashlib.blake2b(' '.join(w[i:i + 5]).encode(), digest_size=8).digest(), 'big') for i in range(len(w) - 4)}
+    p['mh'] = [min(h ^ k for h in hs) for k in SEM]
 cubos = collections.defaultdict(list)
 for i, p in enumerate(paginas):
-    if p['fuera'] or len(p['unico'].split()) < 40: p['sh'] = None; continue
-    p['sh'] = simhash(p['unico'])
-    for banda in range(4): cubos[(banda, p['sh'] >> (banda * 16) & 0xFFFF)].append(i)
+    if p.get('mh'):
+        for b in range(3): cubos[(b, p['mh'][2 * b], p['mh'][2 * b + 1])].append(i)
 padre = list(range(len(paginas)))
 def raiz(i):
     while padre[i] != i: padre[i] = padre[padre[i]]; i = padre[i]
     return i
 for idx in cubos.values():
-    if len(idx) > 400: continue   # cubo demasiado común: no informa
-    for a in range(len(idx)):
-        for b in range(a + 1, len(idx)):
-            i, j = idx[a], idx[b]
-            if bin(paginas[i]['sh'] ^ paginas[j]['sh']).count('1') <= 3: padre[raiz(i)] = raiz(j)
+    if len(idx) < 2 or len(idx) > 500: continue
+    for j in idx[1:]:
+        if sum(a == b for a, b in zip(paginas[idx[0]]['mh'], paginas[j]['mh'])) >= 4: padre[raiz(j)] = raiz(idx[0])
 clus = collections.defaultdict(list)
 for i, p in enumerate(paginas):
-    if p.get('sh') is not None: clus[raiz(i)].append(i)
+    if p.get('mh'): clus[raiz(i)].append(i)
 for c in clus.values():
     if len(c) > 1:
         for i in c: paginas[i]['dup'] = len(c)
 
 # ---------------------------------------------------------------- 4. enlaces internos
 entran = collections.Counter()
-for p in paginas:
+for p in (paginas if MODO == '--medir' else []):
     for u in set(p['enl']):
         u2 = u.rstrip('/') + '/' if not u.endswith('.html') else u
         u2 = re.sub(r'index\.html$', '', u2)
         if u2 in POR_URL and u2 != p['url']: entran[u2] += 1
+
+if MODO == '--medir':
+    CAMPOS = ('url', 'tipo', 'prot', 'fuera', 'js', 'titulo', 'palabras', 'propias', 'plantilla', 'kb')
+    json.dump([dict({k: p[k] for k in CAMPOS}, dup=p.get('dup', 0), entran=entran.get(p['url'], 0)) for p in paginas], sys.stdout, ensure_ascii=False)
+    raise SystemExit(0)
 
 # ---------------------------------------------------------------- 5. datos de Google (Search Console, 90 días)
 gsc = {}
@@ -206,7 +214,7 @@ except Exception as e: print('Search Console:', str(e)[:150])
 VERED = {'valiosa': 'Valiosa', 'mejorable': 'Mejorable', 'plantilla': 'Hecha en serie (plantilla)', 'vacia': 'Casi vacía', 'duplicada': 'Casi duplicada', 'fuera': 'Ya fuera de Google'}
 for p in paginas:
     c, i = gsc.get(p['url'], [0, 0])
-    p['clics'], p['impresiones'], p['entran'] = c, i, entran.get(p['url'], 0)
+    p['clics'], p['impresiones'] = c, i; p.setdefault('entran', 0)
     if p['fuera']: v = 'fuera'
     elif c >= 5 or p['propias'] >= 400: v = 'valiosa'
     elif p['palabras'] < 120: v = 'vacia'   # incluye las que se rellenan con JavaScript (p['js']): Google suele verlas vacías o duplicadas

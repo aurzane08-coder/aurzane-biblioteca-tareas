@@ -9,7 +9,7 @@ concurrency: { group: calidad, cancel-in-progress: false }
 jobs:
   revisar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     env:
       SG_KEY: ${{ secrets.SG_KEY }}
       SG_HOST: ${{ secrets.SG_HOST }}
@@ -24,13 +24,12 @@ jobs:
           if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
           echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
           echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
-      - name: Traer las páginas (solo HTML, sin la carpeta eliminar ni zonas privadas)
+      - name: Medir en el servidor (no se mueven los 500 MB de páginas)
         run: |
-          mkdir -p /tmp/www
-          $SSH $SG_DEST 'cd www && find */public_html -name "*.html" -not -path "*/eliminar/*" -not -path "*/privado*" -print0 | tar czf - --null -T -' | tar xzf - -C /tmp/www
-          find /tmp/www -name "*.html" | wc -l
-      - name: Revisar
-        run: python3 -u calidad/valor.py /tmp/www
+          $SSH $SG_DEST 'nice -n 10 python3 - --medir www' < calidad/valor.py > /tmp/medidas.json
+          python3 -c "import json; print(len(json.load(open('/tmp/medidas.json'))), 'páginas medidas')"
+      - name: Datos de Google, veredictos e informe
+        run: python3 -u calidad/valor.py --informe /tmp/medidas.json
       - name: Guardar el informe
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com
