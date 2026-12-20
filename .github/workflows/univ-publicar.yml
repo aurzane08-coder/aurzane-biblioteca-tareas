@@ -20,7 +20,7 @@ concurrency: univ-publicar
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170   # 20/12/2026: con las fichas de EE. UU. en inglés la subida pasó de 90 min (rsync --checksum de 30.000 páginas)
     env:
       SG_KEY: ${{ secrets.SG_KEY }}
       SG_HOST: ${{ secrets.SG_HOST }}
