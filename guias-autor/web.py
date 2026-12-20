@@ -109,6 +109,18 @@ CSS = '''
 .gw-idx h3{font:800 1.05rem Manrope,sans-serif;margin:34px 0 12px}
 @media (max-width:640px){.gw-indice ol{columns:1}.gw-pausa .txt{grid-template-columns:1fr}.gw-cuerpo{font-size:1.06rem}}
 [data-tema="oscuro"] .gw{--ti:#E8EAF0;--cl:#1C2230;--pz:#B6BDCC}
+/* 20/12/2026: en oscuro el texto se aclaraba pero el fondo de la página seguía blanco (texto blanco sobre blanco) */
+body{margin:0;background:#FBFAF7}
+[data-tema="oscuro"] body,[data-tema="oscuro"] .gw{background:#11161F;color:#E8EAF0}
+.gw-franja small a{color:inherit;text-decoration:none;font-weight:700}
+.gw-franja small a:hover{text-decoration:underline}
+.gw-cuerpo a:not([class]){color:var(--ac)}
+/* cada capítulo abre con una banda de color (antes eran bloques de texto planos) */
+.gw-cap h2{background:var(--cl);border-left:5px solid var(--ac);border-radius:0 12px 12px 0;padding:12px 18px}
+.gw-cap li::marker{color:var(--ac);font-weight:700}
+.gw-cuerpo .gw-indice a{color:var(--ti)}
+[data-tema="oscuro"] .gw-cuerpo strong,[data-tema="oscuro"] .gw-cap .num,[data-tema="oscuro"] .gw-btn:not(.lleno){color:color-mix(in srgb,var(--ac) 45%%,#fff)}
+[data-tema="oscuro"] .gw-cuerpo a:not([class]){color:#9FC3FF}
 [data-tema="oscuro"] .gw-ayuda{background:#0E131C}
 '''
 
@@ -158,7 +170,7 @@ def pagina(g, todas):
          + (f' · {e(g["nivel"])}' if not g.get('compacta') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Revisado por {e(a["nombre"])}, {e(a.get("rol", "").lower())}</b>'
-         f'<small>Última revisión: {fecha_larga(fecha)} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
+         f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
          '<article class="gw-cuerpo">',
          f'<div class="gw-acciones"><a class="gw-btn lleno" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a>'
          f'<a class="gw-btn" href="{url_test}">{"Ver los ejercicios" if g.get("compacta") else "Hacer el test"}</a></div>',
