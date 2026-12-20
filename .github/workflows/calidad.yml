@@ -1,0 +1,39 @@
+name: Contenido de poco valor (revisión semanal)
+# 20/12/2026: revisa todas las páginas de los 7 sitios y señala las que Google podría ver como «contenido de poco valor»
+# (motivo habitual de rechazo de AdSense). Solo mide y recomienda: no cambia nada en la web. Informe en calidad/informe.md.
+on:
+  schedule: [{ cron: '23 5 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: calidad, cancel-in-progress: false }
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - name: Traer las páginas (solo HTML, sin la carpeta eliminar ni zonas privadas)
+        run: |
+          mkdir -p /tmp/www
+          $SSH $SG_DEST 'cd www && find */public_html -name "*.html" -not -path "*/eliminar/*" -not -path "*/privado*" -print0 | tar czf - --null -T -' | tar xzf - -C /tmp/www
+          find /tmp/www -name "*.html" | wc -l
+      - name: Revisar
+        run: python3 -u calidad/valor.py /tmp/www
+      - name: Guardar el informe
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add calidad/informe.json calidad/informe.md
+          git commit -qm "calidad: informe semanal de contenido de poco valor" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
