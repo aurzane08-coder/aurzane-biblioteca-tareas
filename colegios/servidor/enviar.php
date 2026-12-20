@@ -20,13 +20,26 @@ $guardar = function ($f, $v) use ($dir) { file_put_contents("$dir/$f.tmp", json_
 
 $cat = $leer('catalogo.json'); $env = $leer('enviados.json'); $bajas = $leer('bajas.json');
 $hoy = gmdate('Y-m-d');
-$hoy_n = count(array_filter($env, fn($x) => substr($x['fecha'] ?? '', 0, 10) === $hoy));
+$hoy_n = count(array_filter($env, fn($x) => empty($x['error']) && substr($x['fecha'] ?? '', 0, 10) === $hoy));
 
 if ($modo === 'estado') {
   $pend = array_filter($cat, fn($c) => !isset($env[$c['correo']]) && !isset($bajas[$c['correo']]));
   $pp = []; foreach ($pend as $c) $pp[$c['pais']] = ($pp[$c['pais']] ?? 0) + 1; arsort($pp);
-  echo json_encode(['catalogo' => count($cat), 'enviados' => count($env), 'enviados_hoy' => $hoy_n, 'bajas' => count($bajas),
+  echo json_encode(['catalogo' => count($cat), 'enviados' => count(array_filter($env, fn($x) => empty($x['error']))), 'descartados' => count(array_filter($env, fn($x) => !empty($x['error']))), 'enviados_hoy' => $hoy_n, 'bajas' => count($bajas),
     'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
+  exit;
+}
+
+if ($modo === 'limpiar') {   // 20/12/2026: marca de una vez las direcciones cuyo dominio no tiene servidor de correo (no envía nada)
+  $mx = []; $n = 0; $dom_n = 0;
+  foreach ($cat as $c) {
+    $m = strtolower($c['correo']); if (isset($env[$m]) || isset($bajas[$m])) continue;
+    $dom = substr(strrchr($m, '@') ?: '', 1);
+    if (!isset($mx[$dom])) { $mx[$dom] = $dom !== '' && (checkdnsrr($dom, 'MX')); $dom_n++; }
+    if (!$mx[$dom]) { $env[$m] = ['fecha' => gmdate('Y-m-d H:i'), 'pais' => $c['pais'], 'error' => 'sin_correo']; $n++; }
+  }
+  $guardar('enviados.json', $env);
+  echo "Revisados $dom_n dominios: $n direcciones sin servidor de correo apartadas (" . count(array_filter($mx, fn($v) => !$v)) . " dominios muertos).\n";
   exit;
 }
 
@@ -147,9 +160,20 @@ if ($modo === 'lote') {
     $orden[] = array_shift($colas[$p]); $hoyPais[$p] = ($hoyPais[$p] ?? 0) + 1;
     if (!$colas[$p]) unset($colas[$p]);
   }
+  // 20/12/2026: el freno paró el envío el 16/12 por rebotes (6 de 60, el 10 %): muchas direcciones del catálogo oficial son
+  // de dominios que ya no reciben correo. Antes de enviar se comprueba que el dominio tenga servidor de correo (MX); si no,
+  // se marca como «sin_correo» (no cuenta como envío ni se vuelve a intentar) y se pasa al siguiente.
+  $mx = []; $descartados = 0;
+  $colaExtra = [];
+  foreach ($colas as $q) foreach ($q as $c) $colaExtra[] = $c;
+  $orden = array_merge($orden, array_slice($colaExtra, 0, 3 * $n));
   foreach ($orden as $c) {
     if ($ok >= $n) break;
     $m = strtolower($c['correo']);
+    if (isset($env[$m])) continue;
+    $dom = substr(strrchr($m, '@') ?: '', 1);
+    if (!isset($mx[$dom])) $mx[$dom] = $dom !== '' && checkdnsrr($dom, 'MX');
+    if (!$mx[$dom]) { $env[$m] = ['fecha' => gmdate('Y-m-d H:i'), 'pais' => $c['pais'], 'error' => 'sin_correo']; $descartados++; continue; }
     [$code, $r] = brevo(correo($c, $sec), $key);
     if ($code >= 200 && $code < 300) {
       $env[$m] = ['fecha' => gmdate('Y-m-d H:i'), 'pais' => $c['pais'], 'id' => $r['messageId'] ?? ''];
@@ -162,5 +186,6 @@ if ($modo === 'lote') {
     }
     usleep(1500000);
   }
-  echo "Lote: $ok enviados, $fallos fallos; hoy van " . ($hoy_n + $ok) . " de $TOPE_DIA.\n";
+  if ($descartados) $guardar('enviados.json', $env);
+  echo "Lote: $ok enviados, $fallos fallos, $descartados descartados (dominio sin correo); hoy van " . ($hoy_n + $ok) . " de $TOPE_DIA.\n";
 }
