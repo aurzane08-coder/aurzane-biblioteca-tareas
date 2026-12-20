@@ -282,7 +282,14 @@ guardar('temas.json', temas[-200:])
 fi_ruta = os.path.join(R, 'univ', 'data', 'fichas_ia.json')
 fichas = json.load(open(fi_ruta, encoding='utf-8')) if os.path.exists(fi_ruta) else {}
 cand_u = sorted([(a[1], p) for p, a in por_p.items() if re.match(r'https://nexus\.aurzane\.com/universidades/[a-z0-9-]+/[a-z0-9-]+/$', p)
-                 and '/ciudad/' not in p and p not in fichas and a[1] >= 5], reverse=True)[:6]
+                 and '/ciudad/' not in p and p not in fichas and a[1] >= 5], reverse=True)
+# 20/12/2026 (Adrián: «mejor solucionar poniendo información de valor que sacar de Google»): primero las fichas que el
+# detector de contenido (calidad/informe.json) marca como en serie, duplicadas o mejorables, y de 6 a 40 al día.
+try:
+    _cal = json.load(open(os.path.join(R, 'calidad', 'informe.json'), encoding='utf-8')).get('listas', {})
+    _flojas = set(_cal.get('plantilla', [])) | set(_cal.get('duplicada', [])) | set(_cal.get('vacia', []))
+except Exception: _flojas = set()
+cand_u = sorted(cand_u, key=lambda z: (z[1] not in _flojas, -z[0]))[:int(os.environ.get('FICHAS_DIA', '40'))]
 for imp_, p in cand_u:
     u_ = urllib.parse.urlparse(p)
     fuente = remoto(f'cat www/nexus.aurzane.com/public_html{u_.path}index.html 2>/dev/null')
