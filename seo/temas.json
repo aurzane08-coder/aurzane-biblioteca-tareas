@@ -1,48 +1,5 @@
 [
  {
-  "consulta": "carreras universitarias en samborondón",
-  "titulo": "Carreras universitarias en Samborondón: Guía de oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "calculadora de embarazo",
-  "titulo": "Calculadora de embarazo: Semanas y fecha probable de parto",
-  "mundo": "live",
-  "test": "",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "calcular edad",
-  "titulo": "Cómo calcular la edad exacta en años, meses y días",
-  "mundo": "learn",
-  "test": "",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "el cerebro y el mito del yo",
-  "titulo": "Cómo funciona el cerebro en el aprendizaje y la memoria",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "orientacion vocacional peru",
-  "titulo": "¿Qué carrera estudiar en Perú? Test de orientación vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-27"
- },
- {
   "consulta": "ansiedad examenes universidad",
   "titulo": "Cómo superar la ansiedad por los exámenes de admisión en Perú",
   "mundo": "mind",
@@ -1845,6 +1802,41 @@
   "pais": "PAN",
   "pais_nombre": "Panamá",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "eth zurich",
+  "titulo": "ETH Zürich: guía de carreras, admisión y vida estudiantil",
+  "mundo": "nexus",
+  "test": "",
+  "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "universidades puebla",
+  "titulo": "Las mejores universidades en Puebla: oferta académica y costos",
+  "mundo": "nexus",
+  "test": "",
+  "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "universidades de cali",
+  "titulo": "Universidades en Cali: guía completa de carreras y admisiones",
+  "mundo": "nexus",
+  "test": "",
+  "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "universidades amsterdam",
+  "titulo": "Estudiar en Ámsterdam: universidades, carreras y requisitos",
+  "mundo": "nexus",
+  "test": "",
+  "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "tecnológico de monterrey",
+  "titulo": "Tecnológico de Monterrey: oferta educativa, campus y becas",
+  "mundo": "nexus",
+  "test": "",
   "fecha": "2026-12-20"
  }
 ]
