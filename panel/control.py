@@ -139,15 +139,20 @@ def videos():
             d.update({'titulo_yt': y.get('titulo'), 'duracion': y.get('duracion'), 'capitulos': len(y.get('capitulos') or []),
                       'shorts': sum(1 for p in ls if p.startswith(s + '/short-')), 'avisos_diseno': rv.get('con_fallos'),
                       'pantallas': rv.get('pantallas'), 'github': f'https://github.com/{REPO}/tree/videos/{s}',
-                      'miniatura': f'https://aurzane.com/panel/videos/{s}.jpg'})
-            # Shorts y textos de YouTube al servidor (una vez), para que los publique youtube_curso.py del repositorio público
-            if SSH and not remoto(f'ls {CTL}/yt/{s}/listo 2>/dev/null').strip():
-                for p in ['youtube.json'] + sorted(x.split('/')[1] for x in ls if x.startswith(s + '/short-') and x.endswith('.mp4')):
-                    subprocess.run(SSH + [DEST, f'mkdir -p {CTL}/yt/{s} && chmod 700 {CTL}/yt && cat > {CTL}/yt/{s}/{p}'], input=leer(p), timeout=600)
-                remoto(f'touch {CTL}/yt/{s}/listo')
-            mini = leer('miniatura.jpg')
-            if mini and SSH:
-                subprocess.run(SSH + [DEST, f'mkdir -p www/aurzane.com/public_html/panel/videos && cat > www/aurzane.com/public_html/panel/videos/{s}.jpg'], input=mini, timeout=120)
+                      'miniatura': f'https://aurzane.com/panel/videos/{s}.jpg',
+                      'miniatura_b': f'https://aurzane.com/panel/videos/{s}-b.jpg' if f'{s}/miniatura-b.jpg' in ls else None,
+                      'subtitulos': f'{s}/subtitulos.srt' in ls})
+            # Shorts, textos de YouTube y subtítulos al servidor, para que los publique youtube_curso.py del repositorio público
+            # y el admin muestre el kit. 20/12/2026: «listo» guarda la versión del vídeo: si se regenera, se vuelve a subir todo.
+            ver = subprocess.run(['git', 'rev-parse', f'FETCH_HEAD:{s}/{s}.mp4'], capture_output=True, text=True).stdout.strip() or 'x'
+            if SSH and remoto(f'cat {CTL}/yt/{s}/listo 2>/dev/null').strip() != ver:
+                for p in ['youtube.json', 'subtitulos.srt'] + sorted(x.split('/')[1] for x in ls if x.startswith(s + '/short-') and x.endswith('.mp4')):
+                    datos = leer(p)
+                    if datos: subprocess.run(SSH + [DEST, f'mkdir -p {CTL}/yt/{s} && chmod 700 {CTL}/yt && cat > {CTL}/yt/{s}/{p}'], input=datos, timeout=600)
+                remoto(f'echo {ver} > {CTL}/yt/{s}/listo')
+                for m, dest in (('miniatura.jpg', f'{s}.jpg'), ('miniatura-b.jpg', f'{s}-b.jpg')):
+                    mini = leer(m)
+                    if mini: subprocess.run(SSH + [DEST, f'mkdir -p www/aurzane.com/public_html/panel/videos && cat > www/aurzane.com/public_html/panel/videos/{dest}'], input=mini, timeout=120)
         lista.append(d)
     _, r = gh('/actions/workflows/video-leccion.yml/runs?per_page=5')
     en_curso = [x for x in r.get('workflow_runs', []) if x['status'] != 'completed']

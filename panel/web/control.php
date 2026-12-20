@@ -22,6 +22,17 @@ $acc = $in['accion'] ?? 'estado';
 if ($acc === 'colegios_pausar') { @unlink("$col/activo"); echo '{"ok":true,"activo":false}'; exit; }
 if ($acc === 'colegios_activar') { @touch("$col/activo"); if (is_file("$col/pausa.json")) { @mkdir(dirname(__DIR__, 2) . '/eliminar'); @rename("$col/pausa.json", dirname(__DIR__, 2) . '/eliminar/colegios-pausa-' . gmdate('YmdHi') . '.json'); } echo '{"ok":true,"activo":true}'; exit; }
 
+if ($acc === 'kit') {
+  // 20/12/2026: kit de YouTube de un vídeo (título, descripción, comentario fijado, etiquetas y subtítulos) para copiarlo en Studio
+  $sl = preg_replace('/[^a-z0-9-]/', '', strtolower((string)($in['slug'] ?? '')));
+  $d = "$ctl/yt/$sl";
+  if (!$sl || !is_file("$d/youtube.json")) { http_response_code(404); echo '{"error":"Ese vídeo aún no tiene kit en el servidor"}'; exit; }
+  echo json_encode(['youtube' => json_decode(file_get_contents("$d/youtube.json"), true),
+    'srt' => is_file("$d/subtitulos.srt") ? file_get_contents("$d/subtitulos.srt") : null,
+    'shorts' => count(glob("$d/short-*.mp4") ?: [])], JSON_UNESCAPED_UNICODE);
+  exit;
+}
+
 if ($acc === 'pedir') {
   // solo acciones conocidas, con datos limpios
   $tipo = (string)($in['tipo'] ?? '');
