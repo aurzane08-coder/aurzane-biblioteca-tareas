@@ -80,10 +80,18 @@ RX_QUITAR = re.compile(r'<(script|style|noscript|svg|nav|header|footer|aside|for
 RX_FRASES = re.compile(r'(?<=[.!?¿¡])\s+|\n+')
 
 
+ULTIMOS_DATOS = 0
+
+
 def texto_de(fuente):
     m = re.search(r'<main\b[^>]*>(.*)</main>', fuente, re.S | re.I)
     s = m.group(1) if m else (re.search(r'<body\b[^>]*>(.*)</body>', fuente, re.S | re.I) or [None, fuente])[1]
     s = RX_QUITAR.sub(' ', s)
+    # 20/12/2026: datos propios = elementos de lista sin enlace (por ejemplo, cada carrera de una ficha) y filas de tabla.
+    # Una ficha con 200 carreras oficiales aporta, aunque sus frases sean de plantilla.
+    global ULTIMOS_DATOS
+    ULTIMOS_DATOS = sum(1 for li in re.findall(r'<li\b[^>]*>(.*?)</li>', s, re.S | re.I) if '<a ' not in li and len(re.sub(r'<[^>]+>', ' ', li).split()) >= 2) \
+        + len(re.findall(r'<tr\b', s, re.I))
     s = re.sub(r'<(br|p|li|h[1-6]|div|section|tr|dd|dt|summary|details|blockquote)\b[^>]*>', '\n', s, flags=re.I)
     return html.unescape(re.sub(r'<[^>]+>', ' ', s))
 
@@ -121,7 +129,7 @@ for host in (sorted(os.listdir(WWW)) if MODO == '--medir' else []):
             t, prot = tipo_de(url)
             js = len(txt.split()) < 60 and bool(re.search(r'\.from\(|fetch\(|location\.search', s))   # se rellena con JavaScript
             pg = {'js': js, 'url': url, 'tipo': t, 'prot': prot, 'fuera': fuera, 'titulo': tit[:120], 'h1': h1[:120],
-                  'enl': [(h or host) + p for h, p in enl], 'kb': len(s) // 1024, 'palabras': len(txt.split())}
+                  'enl': [(h or host) + p for h, p in enl], 'kb': len(s) // 1024, 'palabras': len(txt.split()), 'datos': ULTIMOS_DATOS}
             # las frases se guardan ya normalizadas y como huella corta (el servidor tiene poca memoria para 30.000 textos)
             pg['frases'] = [(hashlib.blake2b(norm_frase(x.strip(), pg).encode(), digest_size=8).digest(), len(x.split()), x.strip())
                             for x in RX_FRASES.split(txt) if len(x.split()) >= 4]
@@ -190,7 +198,7 @@ for p in (paginas if MODO == '--medir' else []):
         if u2 in POR_URL and u2 != p['url']: entran[u2] += 1
 
 if MODO == '--medir':
-    CAMPOS = ('url', 'tipo', 'prot', 'fuera', 'js', 'titulo', 'palabras', 'propias', 'plantilla', 'kb')
+    CAMPOS = ('url', 'tipo', 'prot', 'fuera', 'js', 'titulo', 'palabras', 'propias', 'plantilla', 'kb', 'datos')
     json.dump([dict({k: p[k] for k in CAMPOS}, dup=p.get('dup', 0), entran=entran.get(p['url'], 0)) for p in paginas], sys.stdout, ensure_ascii=False)
     raise SystemExit(0)
 
@@ -226,9 +234,10 @@ for p in paginas:
     c, i = gsc.get(p['url'], [0, 0])
     p['clics'], p['impresiones'] = c, i; p.setdefault('entran', 0)
     if p['fuera']: v = 'fuera'
-    elif c >= 5 or p['propias'] >= 400: v = 'valiosa'
+    elif c >= 5 or p['propias'] >= 400 or p.get('datos', 0) >= 20: v = 'valiosa'   # 20+ datos propios (carreras, filas): catálogo útil
     elif p['palabras'] < 120: v = 'vacia'   # incluye las que se rellenan con JavaScript (p['js']): Google suele verlas vacías o duplicadas
     elif p.get('dup', 0) > 1: v = 'duplicada'
+    elif p.get('datos', 0) >= 8: v = 'mejorable'
     elif p['propias'] < 120 and p['plantilla'] >= 0.6: v = 'plantilla'
     elif p['propias'] < 250: v = 'mejorable'
     else: v = 'valiosa'
@@ -250,7 +259,7 @@ def recomendacion(t, prot, cuenta, n):
 res = {'fecha': HOY.isoformat(), 'paginas': len(paginas), 'con_datos_google': bool(gsc), 'tipos': [], 'metodo': __doc__.split('Método')[1].split('Entradas:')[0].strip()}
 for t, ps in sorted(grupos.items(), key=lambda z: -len(z[1])):
     cuenta = collections.Counter(p['veredicto'] for p in ps); prot = ps[0]['prot']
-    ejemplo = lambda v, k=6: [{'url': 'https://' + p['url'], 'palabras_propias': p['propias'], 'con_javascript': p['js'], 'plantilla': p['plantilla'], 'clics': p['clics'], 'impresiones': p['impresiones'], 'enlaces_que_recibe': p['entran']}
+    ejemplo = lambda v, k=6: [{'url': 'https://' + p['url'], 'palabras_propias': p['propias'], 'datos_propios': p.get('datos', 0), 'con_javascript': p['js'], 'plantilla': p['plantilla'], 'clics': p['clics'], 'impresiones': p['impresiones'], 'enlaces_que_recibe': p['entran']}
                               for p in sorted((p for p in ps if p['veredicto'] == v), key=lambda p: (-p['impresiones'], p['propias']))[:k]]
     res['tipos'].append({'tipo': t, 'protegido': prot, 'paginas': len(ps), 'veredictos': {VERED[k]: cuenta.get(k, 0) for k in VERED},
                          'clics_90d': sum(p['clics'] for p in ps), 'impresiones_90d': sum(p['impresiones'] for p in ps),
