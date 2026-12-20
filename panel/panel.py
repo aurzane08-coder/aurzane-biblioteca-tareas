@@ -37,15 +37,27 @@ BOTS = r'bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|curl|python|
 AWK1 = r'''{ split($4, t, /[\[\/:]/); if (t[4] == "") next;
   n = split($0, q, "\""); if (n < 6) next;
   split(q[2], rq, " "); if (rq[1] != "GET") next;
-  split(q[3], st, " "); if (st[1] != "200") next;
+  split(q[3], st, " ");
   ua = tolower(q[6]); if (ua ~ /BOTS/ || ua == "" || ua == "-") next;
   u = rq[2]; sub(/\?.*/, "", u);
+  m = (index("JanFebMarAprMayJunJulAugSepOctNovDec", t[3]) + 2) / 3;
+  # 20/12/2026: un navegador de verdad pide también estilos o JavaScript (o el almacén de guardados, que solo carga el
+  # JavaScript); los robots que se hacen pasar por navegador suelen pedir solo el HTML. Se marca a quien los pidió, en
+  # cualquiera de los sitios ese día, y solo esos cuentan como personas.
+  if ((st[1] == "200" || st[1] == "304") && (u ~ /\.(css|js)$/ || u == "/guardados-almacen.html")) { printf "%s-%02d-%02d\t%s\t#A\t%s%s\n", t[4], m, t[2], DOM, $1, ua; next }
+  if (st[1] != "200") next;
   if (u ~ /\.(js|css|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|xml|txt|json|pdf|mp4|mp3|map|php|webmanifest|avif|gz|zip)$/) next;
   if (u ~ /^\/(wp-|\.well-known|cgi-bin|marketing\/|ir\/)/) next;
-  m = (index("JanFebMarAprMayJunJulAugSepOctNovDec", t[3]) + 2) / 3;
+  # 20/12/2026: páginas internas que no ve nadie (el almacén de guardados va en un marco invisible en cada página de los
+  # otros sitios y sumaba una visita por cada página vista) y el propio panel
+  if (u ~ /^\/(guardados-almacen\.html|admin\.html|panel\/)/) next;
   printf "%s-%02d-%02d\t%s\t%s\t%s%s\n", t[4], m, t[2], DOM, u, $1, ua }'''.replace('BOTS', BOTS)
-AWK2 = r'''BEGIN { FS = "\t" } { k = $1 FS $2 FS $3; v[k]++; u = $1 FS $2 FS $4; if (!(u in s)) { s[u] = 1; uv[$1 FS $2]++ } }
-  END { for (k in v) print "P" FS k FS v[k]; for (k in uv) print "U" FS k FS uv[k] }'''
+AWK2 = r'''BEGIN { FS = "\t" }
+  $3 == "#A" { h[$1 FS $4] = 1; next }
+  { n++; L1[n] = $1; L2[n] = $2; L3[n] = $3; L4[n] = $4 }
+  END { for (i = 1; i <= n; i++) { if (!((L1[i] FS L4[i]) in h)) continue; u = L1[i] FS L2[i] FS L4[i];
+          v[L1[i] FS L2[i] FS L3[i]]++; if (!(u in s)) { s[u] = 1; uv[L1[i] FS L2[i]]++ } }
+        for (k in v) print "P" FS k FS v[k]; for (k in uv) print "U" FS k FS uv[k] }'''
 
 def visitas():
     # localizar los registros: SiteGround los deja en www/<dominio>/logs/ (si el registro de accesos está activado)
@@ -60,10 +72,12 @@ def visitas():
     for d, f in archivos: por_dom[d].append(f)
     dia_vis = collections.Counter(); dia_pag = collections.Counter(); paginas = collections.Counter(); paginas7 = collections.Counter(); dom_vis = collections.Counter()
     hace7 = (HOY - datetime.timedelta(days=7)).isoformat()
-    for d, fs in por_dom.items():
-        guion = ("cat > /tmp/az1.awk <<'FIN1'\n" + AWK1.replace('DOM', '"' + d + '"') + "\nFIN1\ncat > /tmp/az2.awk <<'FIN2'\n" + AWK2 + "\nFIN2\n"
-                 "for f in " + ' '.join(fs) + "; do case $f in *.gz) zcat $f;; *) cat $f;; esac; done | awk -f /tmp/az1.awk | awk -f /tmp/az2.awk\nrm -f /tmp/az1.awk /tmp/az2.awk\n")
-        for l in remoto('bash -s', 600, guion).splitlines():
+    # todos los sitios en una sola pasada, para que el estilo pedido en aurzane.com cuente para una página de NEXUS
+    guion = ("cat > /tmp/az1.awk <<'FIN1'\n" + AWK1 + "\nFIN1\ncat > /tmp/az2.awk <<'FIN2'\n" + AWK2 + "\nFIN2\n{\n"
+             + ''.join("for f in " + ' '.join(fs) + "; do case $f in *.gz) zcat $f;; *) cat $f;; esac; done | awk -v DOM='" + d + "' -f /tmp/az1.awk\n" for d, fs in por_dom.items())
+             + "} | awk -f /tmp/az2.awk\nrm -f /tmp/az1.awk /tmp/az2.awk\n")
+    if True:
+        for l in remoto('bash -s', 900, guion).splitlines():
             c = l.split('\t')
             if c[0] == 'P' and len(c) == 5:
                 dia, dom, u, n = c[1], c[2], c[3], int(c[4])
