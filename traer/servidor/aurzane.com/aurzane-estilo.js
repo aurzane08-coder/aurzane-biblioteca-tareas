@@ -225,9 +225,10 @@
     var rel = REL[slug], pie = d.querySelector('footer');
     if (!rel || !pie || d.querySelector('.az-explorar')) return;
     var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    if (rel.split(' ').filter(function (k) { return !d.querySelector('main a[href*="test-de-' + k + '/"], .bloque a[href*="test-de-' + k + '/"]'); }).length < 2) return;
     var sec = d.createElement('section'); sec.className = 'az-explorar'; sec.setAttribute('aria-labelledby', 'azExT');
     sec.innerHTML = '<div class="in"><h2 id="azExT">Sigue explorando</h2><p>Otros tests que suelen ir de la mano con este. Gratis, anónimos y con el resultado explicado.</p><div class="g">' +
-      rel.split(' ').map(function (k) {
+      /*explorar-sin-repetir*/rel.split(' ').filter(function (k) { return !d.querySelector('main a[href*="test-de-' + k + '/"], .bloque a[href*="test-de-' + k + '/"]'); }).map(function (k) {
         var t = TESTS[k], url = 'https://' + t[0] + '.aurzane.com/test-de-' + k + '/';
         var img = foto(TEMA['test-de-' + k] || 'grafica', 480).replace(/"/g, '&quot;');
         return '<a class="c az-c-' + t[0] + '" href="' + url + '"><span class="i" style="background-image:' + img + '" aria-hidden="true"></span><span class="t"><small>' + t[0].toUpperCase() + '</small><b>' + esc(t[1]) + '</b>' +
