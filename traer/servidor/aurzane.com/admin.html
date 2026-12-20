@@ -109,6 +109,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -548,6 +549,7 @@ select.az-btn{background:transparent!important}select.az-btn option{color:#12251
 .az-vacio{padding:26px;border-radius:14px;text-align:center;color:var(--silver);background:color-mix(in srgb,var(--az-c,var(--az-oro)) 8%,transparent);border:1px dashed var(--line-strong)}
 .az-rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
 .az-tarj{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--navy-2);display:flex;flex-direction:column}
+.az-kit-b{margin-top:12px}.az-kit-t{display:flex;align-items:center;gap:10px;margin-bottom:6px}.az-kit-t b{flex:1}.az-kit-b textarea{width:100%;box-sizing:border-box;font:inherit;font-size:.9rem;line-height:1.5;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--navy-3);color:var(--ink);resize:vertical}.az-kit-pasos{margin:12px 0 0 18px;line-height:1.6;font-size:.92rem}
 .az-tarj img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#12251F;display:block}
 .az-tarj .c{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.az-tarj .c b{font-size:.95rem}.az-tarj .c small{color:var(--silver-dim);font-size:.78rem}
 .az-barras{display:flex;align-items:flex-end;gap:4px;height:120px;padding-top:8px}
@@ -3578,6 +3580,7 @@ details.az-des>div{padding:0 16px 14px}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4707,6 +4710,30 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
   };
 
   // ---------------------------------------------------------------- Vídeos y cursos
+  // 20/12/2026 (Adrián): en diciembre solo 2 vídeos más, por los minutos de GitHub; desde el 1 de enero se vuelve a poder pedir
+  var CERRADO = Date.now() < Date.parse('2027-01-01T00:00:00Z');
+  // Kit para YouTube: todo lo que hay que pegar en Studio, con botón de copiar, miniaturas y subtítulos para descargar
+  async function kitYT(slug, boton){
+    var box = $('azKit'); if(!box) return; boton.disabled = true;
+    var l = ((EST || {}).videos || {}).lecciones || []; l = l.filter(function(x){ return x.slug === slug; })[0] || {};
+    try {
+      var tk = await token();
+      var r = await (await fetch('/panel/control.php', { method:'POST', cache:'no-store', headers:{ Authorization:'Bearer ' + tk, 'Content-Type':'application/json' }, body: JSON.stringify({ accion:'kit', slug:slug }) })).json();
+      boton.disabled = false;
+      if(!r.youtube){ box.innerHTML = '<div class="az-vacio">' + esc(r.error || 'El kit llega con la próxima revisión.') + '</div>'; return; }
+      var y = r.youtube; window.__azKit = { srt: r.srt, slug: slug };
+      var bloque = function(t, txt, filas){ return '<div class="az-kit-b"><div class="az-kit-t"><b>' + t + '</b><button class="az-btn" data-az-copiar>Copiar</button></div><textarea readonly rows="' + (filas || 3) + '">' + esc(txt || '') + '</textarea></div>'; };
+      var minis = [l.miniatura, l.miniatura_b].filter(Boolean);
+      box.innerHTML = '<div class="az-caja" style="--az-c:var(--az-cont);margin-top:18px"><div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><h3 style="flex:1;margin:0">Kit para YouTube: ' + esc(l.titulo || slug) + '</h3><a class="az-btn" href="https://studio.youtube.com/" target="_blank" rel="noopener">Abrir YouTube Studio</a></div>'
+        + '<ol class="az-kit-pasos"><li>Sube el vídeo (está en GitHub) y pega el título tal cual: así sus Shorts se programan solos.</li><li>Pega la descripción y las etiquetas, elige la miniatura y la lista de reproducción.</li><li>No es contenido para niños. Programa la fecha.</li><li>Cuando salga, pega el comentario y fíjalo. Sube los subtítulos en Subtítulos → Añadir idioma → Español → Subir archivo → Con tiempos.</li></ol>'
+        + '<div class="az-rej" style="margin:14px 0">' + minis.map(function(m, i){ return '<div class="az-tarj"><img src="' + esc(m) + '" alt="Miniatura ' + (i ? 'B' : 'A') + '"><div class="c"><b>Miniatura ' + (i ? 'B (foto)' : 'A (3D)') + '</b><a class="az-btn" href="' + esc(m) + '" download="' + esc(slug) + (i ? '-miniatura-b' : '-miniatura') + '.jpg">Descargar</a></div></div>'; }).join('') + '</div>'
+        + bloque('Título', y.titulo, 2) + bloque('Descripción', y.descripcion, 12) + bloque('Comentario fijado', y.comentario_fijado, 6)
+        + bloque('Etiquetas', (y.etiquetas || []).join(', '), 3) + bloque('Lista de reproducción', y.lista_reproduccion, 1)
+        + '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">' + (r.srt ? '<button class="az-btn lleno" data-az-srt>Descargar subtítulos (.srt)</button>' : '<span class="az-mini">Este vídeo no tiene subtítulos.</span>') + '<span class="az-mini">' + (r.shorts || 0) + ' Shorts: se programan solos 2, 6 y 10 días después de que salga el vídeo.</span></div></div>';
+      box.scrollIntoView({ behavior:'smooth', block:'start' });
+    } catch(e){ boton.disabled = false; toast('No se pudo cargar el kit.', 'error'); }
+  }
+
   PINTAR.videos = function(forzar){
     var box = $('az-videos');
     estado(forzar).then(function(E){
@@ -4715,12 +4742,13 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
       var temas = {}; sin.forEach(function(l){ (temas[l.tema] = temas[l.tema] || []).push(l); });
       var pedidas = {}; (E.acciones || []).forEach(function(a){ if(a.tipo === 'generar_leccion' && !(a.resultado && !a.resultado.ok)) pedidas[a.leccion] = 1; });
       box.innerHTML = '<div class="az-kpis" style="--az-c:var(--az-cont)"><div class="az-kpi"><b>' + L.length + '</b><span>Lecciones del curso</span></div><div class="az-kpi"><b>' + con.length + '</b><span>Con vídeo</span></div><div class="az-kpi"><b>' + V.en_curso + '</b><span>Generándose ahora</span></div><div class="az-kpi"><b>' + sin.length + '</b><span>Sin vídeo todavía</span></div></div>'
-        + (V.en_curso ? '<div class="az-aviso" style="--az-c:var(--az-cont)"><div class="t"><b>Hay un vídeo generándose</b><small>Tarda unos 45 minutos.</small></div><a class="az-btn" href="' + esc(V.en_curso_url) + '" target="_blank" rel="noopener">Ver progreso</a></div>' : '')
+        + (V.en_curso ? '<div class="az-aviso" style="--az-c:var(--az-cont)"><div class="t"><b>Hay un vídeo generándose</b><small>Tarda unas 2 o 3 horas.</small></div><a class="az-btn" href="' + esc(V.en_curso_url) + '" target="_blank" rel="noopener">Ver progreso</a></div>' : '')
         + '<div class="az-caja"><h3>Vídeos listos</h3><p>Cada vídeo pasa el revisor de diseño (solapes, texto cortado, desbordes) antes de darse por bueno.</p>' + (con.length ? '<div class="az-rej">' + con.map(function(l){
-            return '<div class="az-tarj"><img src="' + esc(l.miniatura) + '" alt="Miniatura del vídeo ' + esc(l.titulo) + '" loading="lazy"><div class="c"><small>' + esc(l.tema) + '</small><b>' + esc(l.titulo_yt || l.titulo) + '</b><small>' + Math.round((l.duracion || 0) / 60) + ' min · ' + (l.capitulos || 0) + ' capítulos · ' + (l.shorts || 0) + ' Shorts · ' + (l.avisos_diseno === 0 ? 'revisión sin avisos' : (l.avisos_diseno || '?') + ' avisos de diseño') + '</small><div style="margin-top:auto;padding-top:8px"><a class="az-btn" href="' + esc(l.github) + '" target="_blank" rel="noopener">Abrir en GitHub</a></div></div></div>'; }).join('') + '</div>' : '<div class="az-vacio">Aún no hay vídeos.</div>') + '</div>'
-        + '<h3 style="font-size:1.2rem;margin:6px 0 12px">Lecciones sin vídeo</h3><p class="az-mini" style="margin-bottom:12px">Cada vídeo gasta unos 150 minutos de GitHub del repositorio privado. Se genera en la próxima revisión (hasta 3 horas).</p>'
+            return '<div class="az-tarj"><img src="' + esc(l.miniatura) + '" alt="Miniatura del vídeo ' + esc(l.titulo) + '" loading="lazy"><div class="c"><small>' + esc(l.tema) + '</small><b>' + esc(l.titulo_yt || l.titulo) + '</b><small>' + Math.round((l.duracion || 0) / 60) + ' min · ' + (l.capitulos || 0) + ' capítulos · ' + (l.shorts || 0) + ' Shorts · ' + (l.avisos_diseno === 0 ? 'revisión sin avisos' : (l.avisos_diseno || '?') + ' avisos de diseño') + '</small><div style="margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:8px"><button class="az-btn lleno" data-az-kit="' + esc(l.slug) + '">Kit para YouTube</button><a class="az-btn" href="' + esc(l.github) + '" target="_blank" rel="noopener">Abrir en GitHub</a></div></div></div>'; }).join('') + '</div>' : '<div class="az-vacio">Aún no hay vídeos.</div>') + '<div id="azKit"></div></div>'
+        + '<h3 style="font-size:1.2rem;margin:6px 0 12px">Lecciones sin vídeo</h3><p class="az-mini" style="margin-bottom:12px">Cada vídeo gasta unos 200 minutos de GitHub del repositorio privado (unos 2.000 al mes): caben de 8 a 10 vídeos al mes. Se genera en la próxima revisión.</p>'
+        + (CERRADO ? '<div class="az-aviso" style="--az-c:var(--az-cont)"><div class="t"><b>Vídeos en pausa hasta el 1 de enero</b><small>Este mes ya se gastaron casi todos los minutos de GitHub del repositorio privado. Los botones vuelven solos el 1 de enero.</small></div></div>' : '')
         + Object.keys(temas).map(function(t, i){ return '<details class="az-des"' + (i === 0 ? ' open' : '') + '><summary>' + esc(t) + ' <span class="az-mini">' + temas[t].length + ' lecciones</span></summary><div>' + temas[t].map(function(l){
-            return '<div class="az-fila"><span class="x">' + esc(l.titulo) + '</span>' + (pedidas[l.slug] ? '<span class="az-pill curso">Pedido</span>' : '<button class="az-btn" data-az-video="' + esc(l.slug) + '">Generar vídeo</button>') + '</div>'; }).join('') + '</div></details>'; }).join('');
+            return '<div class="az-fila"><span class="x">' + esc(l.titulo) + '</span>' + (pedidas[l.slug] ? '<span class="az-pill curso">Pedido</span>' : CERRADO ? '<span class="az-pill gris">Desde el 1 de enero</span>' : '<button class="az-btn" data-az-video="' + esc(l.slug) + '">Generar vídeo</button>') + '</div>'; }).join('') + '</div></details>'; }).join('');
     });
   };
 
@@ -4759,6 +4787,9 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
     if((b = ev.target.closest('[data-az-reintentar]'))){ var x = b.dataset.azReintentar.split('|'); pedir({ accion:'pedir', tipo:'reintentar', repo:x[0], run:+x[1] }, b, 'Pedido: GitHub la reintenta en su próxima pasada.'); return; }
     if((b = ev.target.closest('[data-az-lanzar]'))){ var y = b.dataset.azLanzar.split('|'); pedir({ accion:'pedir', tipo:'lanzar', repo:y[0], workflow:y[1] }, b, 'Pedido: GitHub la lanza en su próxima pasada.'); return; }
     if((b = ev.target.closest('[data-az-tanda]'))){ var n2 = b.dataset.azTanda === 'sel' ? +(($('azTandaN') || {}).value || 40) : +b.dataset.azTanda; pedir({ accion:'pedir', tipo:'colegios_tanda', n:n2 }, b, 'Pedida una tanda de ' + n2 + ' correos: sale en unos 20 minutos.'); return; }
+    if((b = ev.target.closest('[data-az-kit]'))){ kitYT(b.dataset.azKit, b); return; }
+    if((b = ev.target.closest('[data-az-copiar]'))){ var ta = b.closest('.az-kit-b').querySelector('textarea'); (navigator.clipboard ? navigator.clipboard.writeText(ta.value) : Promise.reject()).then(function(){ toast('Copiado.'); }, function(){ ta.select(); document.execCommand('copy'); toast('Copiado.'); }); return; }
+    if((b = ev.target.closest('[data-az-srt]'))){ var K = window.__azKit || {}; var u = URL.createObjectURL(new Blob([K.srt || ''], { type:'application/x-subrip' })); var a = document.createElement('a'); a.href = u; a.download = (K.slug || 'video') + '.srt'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(u); }, 2000); return; }
     if((b = ev.target.closest('[data-az-video]'))){ pedir({ accion:'pedir', tipo:'generar_leccion', leccion:b.dataset.azVideo }, b, 'Pedido el vídeo: empieza en la próxima revisión (hasta 3 horas).'); return; }
     if((b = ev.target.closest('[data-az-col]'))){ var ac = b.dataset.azCol; b.disabled = true;
       token().then(function(tk){ return fetch('/panel/control.php', { method:'POST', cache:'no-store', headers:{ Authorization:'Bearer ' + tk, 'Content-Type':'application/json' }, body: JSON.stringify({ accion:'colegios_' + ac }) }); })
