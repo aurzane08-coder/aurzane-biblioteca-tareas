@@ -497,6 +497,129 @@ def generar(G):
         esc('cities/index.html', idx); URLS.append(f'{SITIO}{EN_BASE}cities/')
     print(f'EN: {len(hechas)} páginas de ciudad')
 
+    # ------------------------------------------------------------------ Estados Unidos en inglés (20/12/2026)
+    # Las fichas de EE. UU. salían en Google en los puestos 3 a 7 para búsquedas como «desales university» (más de mil veces al
+    # mes cada una) y no recibían ni un clic: quien busca así lo hace en inglés y veía una página en español. Cada universidad
+    # con datos del College Scorecard tiene ahora su ficha en inglés, enlazada con hreflang con la española.
+    SC = G.get('SC') or {}
+    us_us = [u for u in G['por_pais'].get('Estados Unidos', []) if SC.get(u['id'])]
+    EST_EN = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado', 'CT': 'Connecticut', 'DE': 'Delaware',
+              'DC': 'District of Columbia', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana', 'IA': 'Iowa',
+              'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'ME': 'Maine', 'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota',
+              'MS': 'Mississippi', 'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire', 'NJ': 'New Jersey', 'NM': 'New Mexico',
+              'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota', 'OH': 'Ohio', 'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island',
+              'SC': 'South Carolina', 'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia', 'WA': 'Washington',
+              'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming', 'PR': 'Puerto Rico', 'GU': 'Guam', 'VI': 'U.S. Virgin Islands', 'AS': 'American Samoa', 'MP': 'Northern Mariana Islands'}
+    US_BASE = EN_BASE + 'universities/united-states/'
+    pct = lambda x: f'{round(x * 100)}%'
+    usd = lambda x: f'${fmt(int(round(x)))}'
+    def estado_en(u): return EST_EN.get((G['estado_us'](u) or '').upper(), '')
+    def url_es_us(u): return f'{SITIO}{BASE}estados-unidos/{u["slug"]}/'
+    def url_en_us(u): return f'{SITIO}{US_BASE}{u["slug"]}/'
+    def topbar_us(es_url=None):
+        return f'''<header class="topbar"><div class="wrap">
+<a class="brand" href="{US_BASE}">AUR<span class="z">Z</span>ANE<small>/ US universities</small></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="topnav">☰ Menu</button>
+<nav class="topnav" id="topnav" aria-label="US universities">
+<a href="{US_BASE}">US universities</a><a href="{EN_BASE}">Study in Spain</a>
+<a class="cuenta" href="{E(es_url or SITIO + BASE + 'estados-unidos/')}" hreflang="es" lang="es">Español</a>
+</nav></div></header>
+'''
+    F_SC = ('https://collegescorecard.ed.gov/', 'College Scorecard, U.S. Department of Education')
+    hechas_us = []
+    for u in us_us:
+        d = SC[u['id']]; canon = url_en_us(u); est = estado_en(u)
+        lugar = ', '.join(x for x in [u['ciudad'], est] if x) or 'United States'
+        tipo = {1: 'public', 2: 'private nonprofit', 3: 'private for-profit'}.get(d.get('control'), '')
+        neto = d.get('precio_neto_pub') if d.get('control') == 1 else d.get('precio_neto_priv')
+        filas = []
+        if d.get('admision') is not None: filas.append(('Acceptance rate', pct(d['admision']), f'Out of every 100 applicants, {round(d["admision"] * 100)} are admitted.'))
+        sat = [d.get(k) for k in ('sat_lec_25', 'sat_mat_25', 'sat_lec_75', 'sat_mat_75')]
+        if all(v is not None for v in sat): filas.append(('SAT range', f'{fmt(int(sat[0] + sat[1]))} to {fmt(int(sat[2] + sat[3]))}', 'The middle 50% of admitted students scored in this range (reading and math, out of 1,600).'))
+        if d.get('act_25') is not None and d.get('act_75') is not None: filas.append(('ACT range', f'{int(d["act_25"])} to {int(d["act_75"])}', 'The middle 50% of admitted students (out of 36).'))
+        if d.get('matricula_fuera') is not None:
+            filas.append(('Tuition per year', usd(d['matricula_fuera']), 'Published tuition and fees for out-of-state students, which international students usually pay.' +
+                          (f' In-state: {usd(d["matricula_estado"])}.' if d.get('matricula_estado') and d.get('matricula_estado') != d.get('matricula_fuera') else '')))
+        if neto is not None: filas.append(('Average net price', usd(neto) + ' a year', 'What a first-year student with federal aid pays on average, including housing and food, after grants.'))
+        if d.get('beca_pell') is not None: filas.append(('Pell Grant students', pct(d['beca_pell']), 'Undergraduates who receive a federal Pell Grant.'))
+        if d.get('permanencia') is not None: filas.append(('Retention rate', pct(d['permanencia']), 'Full-time first-year students who come back for a second year.'))
+        if d.get('graduacion_6') is not None: filas.append(('Graduation rate', pct(d['graduacion_6']), 'Students who finish a four-year degree within six years.'))
+        if d.get('salario_10') is not None: filas.append(('Earnings after 10 years', usd(d['salario_10']) + ' a year', 'Median earnings of students ten years after they started here.'))
+        if d.get('deuda_mediana') is not None: filas.append(('Median debt', usd(d['deuda_mediana']), 'Median federal loan debt of students who complete their studies.'))
+        if d.get('estudiantes_grado'): filas.append(('Undergraduates', fmt(int(d['estudiantes_grado'])), ''))
+        dl = ''.join(f'<div><dt>{E(a)}</dt><dd><b>{E(b)}</b>{f"<small>{E(c)}</small>" if c else ""}</dd></div>' for a, b, c in filas)
+        bloque_sc = (f'<section class="card" id="admissions"><h2>Admissions, costs and outcomes</h2>' + (f'<p class="sub">A {E(tipo)} institution.</p>' if tipo else '') +
+                     f'<dl class="datos sc-datos">{dl}</dl><p class="fuente" style="margin:10px 0 0">Source: <a href="https://collegescorecard.ed.gov/school/?{int(d["unitid"])}" target="_blank" rel="noopener">College Scorecard</a>, U.S. Department of Education (official data, updated monthly).</p></section>')
+        # programas (los nombres ya están en inglés en la fuente oficial), agrupados y plegados para no hacer la página eterna
+        grupos = collections.OrderedDict()
+        for c in sorted(u['carreras'], key=lambda c: c['n'].lower()):
+            g0 = c.get('grupo') or ''
+            g_en = ("Bachelor's degrees" if 'Bachelor' in g0 or g0.startswith('Grado') else "Master's degrees" if 'Master' in g0 or 'Máster' in g0 else
+                    'Professional doctorates' if 'profesional' in g0 else 'Doctoral degrees' if 'PhD' in g0 or 'Doctorado' in g0 else
+                    "Associate degrees" if 'Associate' in g0 or 'Asociado' in g0 else 'Certificates' if 'ertific' in g0 else (g0 or 'Programs'))
+            grupos.setdefault(g_en, []).append(c)
+        n = len(u['carreras'])
+        bloque_c = ''
+        if n:
+            bloque_c = (f'<section class="card" id="programs"><h2>{fmt(n)} program{"s" if n != 1 else ""}</h2>' + ''.join(
+                f'<details class="grupo-des"{" open" if i == 0 else ""}><summary>{E(g)} <small>{len(cs)}</small></summary><ul class="carreras">' +
+                ''.join(f'<li><span>{E(c["n"])}</span>{"<small>" + E(c["campo"]) + "</small>" if c.get("campo") else ""}</li>' for c in cs) + '</ul></details>'
+                for i, (g, cs) in enumerate(grupos.items())) + '</section>')
+        intl = (f'<section class="card" id="international"><h2>Applying from outside the United States</h2>'
+                f'<p>International students apply to {E(u["nombre"])} through its undergraduate admissions office, usually with the Common App or the university\'s own application. '
+                'Most universities ask for your secondary school transcripts, an English test (TOEFL, IELTS or Duolingo) if English is not your first language, and proof that you can pay for your studies, which you need for the F-1 student visa.</p>'
+                '<p>Federal aid such as the Pell Grant and federal loans is only for U.S. citizens and permanent residents. Ask the university about <b>international student scholarships</b> and its full <b>cost of attendance</b>.</p></section>')
+        intro = f'{u["nombre"]} is a {tipo + " " if tipo else ""}institution in {lugar}.'
+        if d.get('admision') is not None: intro += f' It admits {round(d["admision"] * 100)}% of applicants'
+        intro += (f' and its published out-of-state tuition is {usd(d["matricula_fuera"])} a year.' if d.get('matricula_fuera') is not None else '.') if d.get('admision') is not None else (f' Its published out-of-state tuition is {usd(d["matricula_fuera"])} a year.' if d.get('matricula_fuera') is not None else '')
+        dato = [('Country', 'United States')]
+        if u['ciudad']: dato.append(('City', E(u['ciudad'])))
+        if est: dato.append(('State', E(est)))
+        if tipo: dato.append(('Type', tipo.capitalize()))
+        if u['web']:
+            dom = re.sub(r'^https?://(www\.)?', '', u['web']).rstrip('/')
+            dato.append(('Website', f'<a href="{E(u["web"])}" target="_blank" rel="noopener nofollow">{E(dom)}</a>'))
+        datos_h = '<dl class="datos">' + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in dato) + '</dl>'
+        cta = (f'<section class="cta"><b>¿Prefieres español?</b><p>Esta ficha también está en español.</p>'
+               f'<a class="btn btn-luz" href="{url_es_us(u)}" hreflang="es" lang="es">Ver en español</a></section>')
+        meta = [f'<li>📍 {E(lugar)}</li>'] + ([f'<li>🏛️ {E(tipo.capitalize())}</li>'] if tipo else []) + ([f'<li>✅ {pct(d["admision"])} acceptance rate</li>'] if d.get('admision') is not None else [])
+        tit = next((t for t in (f'{u["nombre"]}: acceptance rate, tuition and costs', f'{u["nombre"]}: admissions and tuition', f'{u["nombre"]}: admissions and costs') if len(t) <= 65), u['nombre'])
+        partes = [x for x in (f'{pct(d["admision"])} acceptance rate' if d.get('admision') is not None else '', f'{usd(d["matricula_fuera"])} tuition' if d.get('matricula_fuera') is not None else '',
+                              f'{usd(neto)} average net price' if neto is not None else '', f'{pct(d["graduacion_6"])} graduation rate' if d.get('graduacion_6') is not None else '') if x]
+        desc = f'{u["nombre"]} ({lugar}): ' + ', '.join(partes) + '.'
+        for extra in (' Official data and how to apply from abroad.', ' Official data.'):
+            if len(desc + extra) <= 160: desc += extra; break
+        jl = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': u['nombre'], 'url': u['web'] or canon,
+              'address': {k: v for k, v in {'@type': 'PostalAddress', 'addressLocality': u['ciudad'] or None, 'addressRegion': est or None, 'addressCountry': 'US'}.items() if v}}
+        fa = u.get('foto_archivo') or u.get('foto_ciudad')
+        hf = f' style="--foto:url(\'{commons(fa, 960)}\')"' if fa else ''
+        cred = (f'<a class="credito-foto" href="https://commons.wikimedia.org/wiki/File:{E(fa.replace(" ", "_"))}" target="_blank" rel="noopener">📷 Photo: Wikimedia Commons</a>') if fa else ''
+        h = (cabeza(tit, desc, canon, url_es_us(u), og=commons(fa, 1280) if fa else None, jsonld=jl, precarga=commons(fa, 960) if fa else None).replace('og:locale" content="en_GB"', 'og:locale" content="en_US"')
+             + topbar_us(url_es_us(u)) + f'''
+<main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("US universities", US_BASE), *([(est, US_BASE + "#" + slug(est))] if est else []), (u["nombre"], ""))}
+<div class="fila" style="margin-top:16px"><span class="mono" aria-hidden="true">{E(iniciales(u["nombre"])[:5])}</span><div><h1 style="margin:0">{E(u["nombre"])}</h1></div></div>
+<ul class="meta">{''.join(meta)}</ul><p class="lead" style="margin-top:14px">{E(intro)}</p>
+<div class="acc">{f'<a class="btn btn-luz" href="{E(u["web"])}" target="_blank" rel="noopener nofollow">Official website ↗</a>' if u["web"] else ''}<a class="btn btn-claro" href="#admissions">Admissions and costs</a>{'<a class="btn btn-claro" href="#programs">Programs</a>' if n else ''}<a class="btn btn-claro" href="{url_es_us(u)}" hreflang="es" lang="es">Español</a></div>
+{cred}</div></section>
+<div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_c}{intl}</div>
+<aside><section class="card"><h2>Key facts</h2>{datos_h}</section>{cta}</aside></div>
+{fuentes([F_SC])}
+</div></main>''' + pie())
+        esc(f'universities/united-states/{u["slug"]}/index.html', h)
+        URLS.append(canon); hechas_us.append((est, u, d))
+    if hechas_us:
+        por_est = collections.defaultdict(list)
+        for est, u, d in hechas_us: por_est[est or 'Other'].append((u, d))
+        secs = ''.join(f'<details class="grupo-des" id="{slug(e_)}"><summary>{E(e_)} <small>{len(l)}</small></summary><ul class="cercanas">' + ''.join(
+            f'<li><a href="{US_BASE}{u["slug"]}/">{E(u["nombre"])}</a><small>{E(u["ciudad"] or "")}{" · " + pct(d["admision"]) + " acceptance rate" if d.get("admision") is not None else ""}</small></li>'
+            for u, d in sorted(l, key=lambda x: x[0]['nombre'])) + '</ul></details>' for e_, l in sorted(por_est.items()))
+        idx = cabeza(f'US universities: acceptance rates and tuition for {fmt(len(hechas_us) // 100 * 100)}+ colleges', f'Acceptance rate, tuition, net price and graduation rate of {fmt(len(hechas_us) // 100 * 100)}+ US colleges and universities, from official College Scorecard data, by state.',
+                     SITIO + US_BASE, SITIO + BASE + 'estados-unidos/').replace('og:locale" content="en_GB"', 'og:locale" content="en_US"') + topbar_us() + f'''
+<main><section class="hero"><div class="wrap">{migas(("US universities", ""))}<h1>US colleges and universities</h1><p class="lead">Acceptance rate, tuition, net price and graduation rate of {fmt(len(hechas_us) // 100 * 100)}+ institutions, from the U.S. Department of Education. Open a state to see its universities.</p></div></section>
+<div class="wrap" style="padding-top:28px">{secs}{fuentes([F_SC])}</div></main>''' + pie()
+        esc('universities/united-states/index.html', idx); URLS.append(SITIO + US_BASE)
+    print(f'EN: {len(hechas_us)} fichas de Estados Unidos en inglés')
+
     # sitemap propio (también lo recoge el mapa diario del dominio)
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'<url><loc>{E(u)}</loc><lastmod>{HOY.isoformat()}</lastmod></url>\n' for u in URLS) + '</urlset>\n'

@@ -655,11 +655,17 @@ CIUDAD_PAISES = collections.defaultdict(set)
 
 
 ES_CON_EN = set()   # fichas de España que tienen versión en inglés (univ/gen/en.py): se enlazan con hreflang
+US_CON_EN = set()  # 20/12/2026: fichas de EE. UU. con versión en inglés (en.py, con datos del College Scorecard)
 def _alt_en(canon):
+    mu = re.match(re.escape(SITIO + BASE) + r'estados-unidos/([^/]+)/$', canon)
+    if mu and mu.group(1) in US_CON_EN:
+        en = f'{SITIO}/en/universities/united-states/{mu.group(1)}/'
+        return f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="en" href="{e(en)}"><link rel="alternate" hreflang="x-default" href="{e(en)}">'
     m = re.match(re.escape(SITIO + BASE) + r'espana/([^/]+)/$', canon)
     en = (f'{SITIO}/en/universities/{m.group(1)}/' if m and m.group(1) in ES_CON_EN else (f'{SITIO}/en/universities/' if canon == SITIO + BASE + 'espana/' else ''))
     return (f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="en" href="{e(en)}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">') if en else ''
 ES_CON_EN.update(u['slug'] for u in por_pais.get('España', []) if u['n'])
+US_CON_EN.update(u['slug'] for u in por_pais.get('Estados Unidos', []) if SC.get(u['id']))
 
 
 def cabeza(titulo_pag, desc, canon, og_img=None, jsonld=None, robots=None, precarga=None):
