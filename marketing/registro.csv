@@ -1937,3 +1937,9 @@
 2026-12-20,6,youtube,frase-85319427,ok,https://youtu.be/654HoubowPY
 2026-12-20,7,tiktok,frase-2685476f,ok,v_inbox_file~v2.7721434685125249044 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-20,7,youtube,frase-c00b8712,ok,https://youtu.be/62axznb5KuA
+2026-12-20,2,telegram,promo-live,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-20,2,bluesky,promo-aurzane,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n54mqjpz2r2w
+2026-12-20,2,mastodon,promo-chequeo,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-20,2,instagram,promo-estres,ok,18102853196126458
+2026-12-20,2,facebook,promo-biblioteca,ok,29161579963512977
+2026-12-20,2,pinterest,promo-build,feed,
