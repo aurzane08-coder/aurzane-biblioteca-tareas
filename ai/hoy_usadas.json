@@ -41,38 +41,10 @@
   "fw-c71227aeb5",
   "fw-84f044a66d",
   "fw-1995375e1e",
-  "fw-4b9ee0318a"
+  "fw-4b9ee0318a",
+  "fw-4672380bd4"
  ],
  "dias": {
-  "2026-11-19": {
-   "fecha": "2026-11-19",
-   "frase": {
-    "texto": "Una de las alegrías de la amistad es saber en quien confiar.",
-    "autor": "Alessandro Manzoni",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-ce64b5dcbe",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Los terremotos se preparan en el colegio?",
-    "texto": "La preparación escolar ante terremotos ayuda a mantener la salud física y psicológica. Una revisión científica analiza cómo los colegios en zonas sísmicas pueden proteger el bienestar de los menores. Esto incluye desde prevenir lesiones hasta ofrecer apoyo emocional antes y después de un seísmo.",
-    "fuente": "Journal of multidisciplinary healthcare",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13729873/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración cuadrada (box breathing) guiada",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-cuadrada/"
-   },
-   "test": {
-    "titulo": "Test de autoestima de Rosenberg gratis y online",
-    "url": "https://mind.aurzane.com/test-de-autoestima/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1187638.mp3",
-    "credito": "«Come Home», Marc Reeves (Jamendo), CC BY"
-   }
-  },
   "2026-11-20": {
    "fecha": "2026-11-20",
    "frase": {
@@ -941,6 +913,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2152112.mp3",
     "credito": "«Ethereal interlude», zero-project (Jamendo), CC BY"
+   }
+  },
+  "2026-12-20": {
+   "fecha": "2026-12-20",
+   "frase": {
+    "texto": "El bien que hemos hecho nos da una satisfacción interior, que es la más dulce de todas las pasiones.",
+    "autor": "René Descartes",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-4672380bd4",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Sabías que tu cara controla lo que sientes?",
+    "texto": "Según la hipótesis del feedback facial de Strack, Martin y Stepper de 1988, sonreír puede hacerte sentir un poco más feliz. Los músculos de la cara envían señales al cerebro que modulan la intensidad de la emoción. Aunque no crea la emoción de la nada, la expresión física influye en cómo la procesamos.",
+    "fuente": "Strack, Martin y Stepper, 1988",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Suspiro cíclico (physiological sigh) guiado",
+    "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/"
+   },
+   "test": {
+    "titulo": "Test de autoestima de Rosenberg gratis y online",
+    "url": "https://mind.aurzane.com/test-de-autoestima/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1015364.mp3",
+    "credito": "«I want you », Lollita (Jamendo), CC BY-SA"
    }
   }
  }

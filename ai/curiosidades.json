@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-1fa24f438e",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué estudiar sin parar empeora tu nota?",
+  "dato": "Dejar tiempo entre sesiones de estudio mejora la retención a largo plazo frente al repaso masivo.",
+  "resumen": "Dejar tiempo entre sesiones de estudio mejora la retención a largo plazo frente al repaso masivo. Este fenómeno se conoce como efecto espaciado. Olvidar un poco la información y volver a esforzarse en recordarla consolida las conexiones neuronales de forma mucho más eficaz.",
+  "fuente": "Ebbinghaus, 1885",
+  "hashtags": [
+   "psicologia",
+   "estudiar",
+   "aprendizaje",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-354-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-20",
+  "auto": true,
+  "verificacion": "El efecto espaciado es un fenómeno psicológico sólidamente respaldado por la investigación desde Ebbinghaus hasta la ciencia cognitiva actual."
+ },
+ {
+  "id": "cur-240f303017",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué la ketamina combate la depresión?",
+  "dato": "Funciona combinando cinco procesos biológicos y psicológicos distintos a la vez.",
+  "resumen": "Funciona combinando cinco procesos biológicos y psicológicos distintos a la vez. Un estudio reciente muestra que sus rápidos efectos no dependen de un solo mecanismo. Actúa modulando receptores, reduciendo la inflamación, favoreciendo la neuroplasticidad y generando estados cerebrales y experiencias subjetivas particulares.",
+  "fuente": "Frontiers in Psychiatry",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "aurzane",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13834851",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13834851/",
+  "fecha": "2026-12-20",
+  "auto": true,
+  "verificacion": "La explicación refleja con precisión el mecanismo multifactorial y actual del efecto antidepresivo de la ketamina respaldado por la literatura científica."
+ },
+ {
+  "id": "cur-efcfa7726b",
+  "tipo": "curiosidad",
+  "titulo": "¿Funcionan las apps de mindfulness?",
+  "dato": "Las intervenciones digitales basadas en mindfulness reducen síntomas psiquiátricos clínicos.",
+  "resumen": "Las intervenciones digitales basadas en mindfulness reducen síntomas psiquiátricos clínicos. Una revisión sistemática analizó aplicaciones y plataformas online en pacientes con diagnóstico formal. Los resultados muestran efectos positivos en áreas como la ansiedad, la depresión y los trastornos del sueño.",
+  "fuente": "Journal of Medical Internet Research",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "mindfulness",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13870780",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13870780/",
+  "fecha": "2026-12-20",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por la literatura científica y se presenta de forma prudente y precisa."
+ },
+ {
   "id": "cur-085de0b577",
   "tipo": "curiosidad",
   "titulo": "El coste invisible de una guerra",
