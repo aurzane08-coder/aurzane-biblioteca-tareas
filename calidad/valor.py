@@ -134,19 +134,29 @@ POR_URL = {p['url']: p for p in paginas}
 # ---------------------------------------------------------------- 2. plantilla (frases repetidas en el mismo tipo)
 grupos = collections.defaultdict(list)
 for p in paginas: grupos[p['tipo']].append(p)
-for t, ps in (grupos.items() if MODO == '--medir' else []):
+# Plantilla a dos niveles: frases comunes en el tipo de página y, además, en la misma carpeta (por ejemplo, el bloque
+# «estudiar en Suiza» que llevan todas las fichas suizas). Las dos cuentan como plantilla.
+def comunes_de(ps):
+    if len(ps) < 8: return set()
     cuenta = collections.Counter()
     for p in ps: cuenta.update({h for h, _, _ in p['frases']})
     umbral = max(3, int(len(ps) * 0.25))
-    comunes = {h for h, n in cuenta.items() if n >= umbral} if len(ps) >= 8 else set()
+    return {h for h, n in cuenta.items() if n >= umbral}
+carpetas = collections.defaultdict(list)
+for p in paginas:
+    if MODO == '--medir': carpetas[p['tipo'] + '|' + p['url'].rstrip('/').rsplit('/', 1)[0]].append(p)
+com_carpeta = {k: comunes_de(v) for k, v in carpetas.items()}
+for t, ps in (grupos.items() if MODO == '--medir' else []):
+    comunes_t = comunes_de(ps)
     for p in ps:
+        comunes = comunes_t | com_carpeta.get(p['tipo'] + '|' + p['url'].rstrip('/').rsplit('/', 1)[0], set())
         unicas = [(n, x) for h, n, x in p['frases'] if h not in comunes]
         p['propias'] = sum(n for n, _ in unicas)
         p['plantilla'] = round(1 - p['propias'] / max(1, sum(n for _, n, _ in p['frases'])), 2)
         p['unico'] = ' '.join(x.lower() for _, x in unicas); p['frases'] = None
 
 # ---------------------------------------------------------------- 3. casi duplicadas (minhash del texto único: rápido)
-SEM = [0x9E3779B1, 0x85EBCA77, 0xC2B2AE3D, 0x27D4EB2F, 0x165667B1, 0xD3A2646C]
+SEM = [0x9E3779B1, 0x85EBCA77, 0xC2B2AE3D, 0x27D4EB2F, 0x165667B1, 0xD3A2646C, 0x7FEB352D, 0x846CA68B, 0x5BD1E995, 0x1B873593, 0xCC9E2D51, 0xE6546B64]
 for p in (paginas if MODO == '--medir' else []):
     w = p['unico'].split()
     if p['fuera'] or len(w) < 40: p['mh'] = None; continue
@@ -155,7 +165,7 @@ for p in (paginas if MODO == '--medir' else []):
 cubos = collections.defaultdict(list)
 for i, p in enumerate(paginas):
     if p.get('mh'):
-        for b in range(3): cubos[(b, p['mh'][2 * b], p['mh'][2 * b + 1])].append(i)
+        for b in range(6): cubos[(b, p['mh'][2 * b], p['mh'][2 * b + 1])].append(i)
 padre = list(range(len(paginas)))
 def raiz(i):
     while padre[i] != i: padre[i] = padre[padre[i]]; i = padre[i]
@@ -163,7 +173,7 @@ def raiz(i):
 for idx in cubos.values():
     if len(idx) < 2 or len(idx) > 500: continue
     for j in idx[1:]:
-        if sum(a == b for a, b in zip(paginas[idx[0]]['mh'], paginas[j]['mh'])) >= 4: padre[raiz(j)] = raiz(idx[0])
+        if sum(a == b for a, b in zip(paginas[idx[0]]['mh'], paginas[j]['mh'])) >= 9: padre[raiz(j)] = raiz(idx[0])   # parecido de 3/4 o más
 clus = collections.defaultdict(list)
 for i, p in enumerate(paginas):
     if p.get('mh'): clus[raiz(i)].append(i)
