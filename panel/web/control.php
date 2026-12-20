@@ -20,7 +20,7 @@ $in = json_decode(file_get_contents('php://input'), true) ?: [];
 $acc = $in['accion'] ?? 'estado';
 
 if ($acc === 'colegios_pausar') { @unlink("$col/activo"); echo '{"ok":true,"activo":false}'; exit; }
-if ($acc === 'colegios_activar') { @touch("$col/activo"); echo '{"ok":true,"activo":true}'; exit; }
+if ($acc === 'colegios_activar') { @touch("$col/activo"); if (is_file("$col/pausa.json")) { @mkdir(dirname(__DIR__, 2) . '/eliminar'); @rename("$col/pausa.json", dirname(__DIR__, 2) . '/eliminar/colegios-pausa-' . gmdate('YmdHi') . '.json'); } echo '{"ok":true,"activo":true}'; exit; }
 
 if ($acc === 'pedir') {
   // solo acciones conocidas, con datos limpios
@@ -64,7 +64,7 @@ arsort($pp);
 $sol = $leer("$raiz/privado-colegios/solicitudes.json");
 $out['colegios'] = ['catalogo' => count($cat), 'enviados' => array_sum($dias), 'enviados_hoy' => $hoy_n, 'errores' => $err, 'bajas' => count($bajas),
   'pendientes' => $pend, 'pendientes_por_pais' => array_slice($pp, 0, 20, true), 'enviados_por_pais' => $paises,
-  'por_dia' => array_slice($dias, -21, null, true), 'activo' => is_file("$col/activo"),
+  'por_dia' => array_slice($dias, -21, null, true), 'activo' => is_file("$col/activo"), 'pausa' => is_file("$col/pausa.json") ? json_decode(file_get_contents("$col/pausa.json"), true) : null,
   'tope_hoy' => (int)min(250, max(50, 100 + 25 * floor((time() - strtotime('2026-12-14')) / 86400))),
   'ultimo_envio' => $dias ? array_key_last($dias) : null,
   'solicitudes' => count($sol), 'solicitudes_nuevas' => count(array_filter($sol, fn($s) => ($s['estado'] ?? 'nueva') === 'nueva'))];
