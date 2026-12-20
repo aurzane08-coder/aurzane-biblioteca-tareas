@@ -108,6 +108,7 @@
 
 
 
+
 <meta name="robots" content="noindex,nofollow">
 <script>
   // Observabilidad de errores frontend (Fase 8-9 P1, ver observabilidad_errores_setup.sql).
@@ -3576,6 +3577,7 @@ details.az-des>div{padding:0 16px 14px}
 
 
 
+
 <script>
 /* Patrocinios (admin_patrocinios, 18/11/2026) y lecciones de los errores de la IA */
 (function(){
@@ -4616,7 +4618,7 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
     if(gen && Date.now() - gen > 2 * 36e5) L.push({c:'var(--az-sis)', t:'El centro de control lleva ' + hace(new Date(gen).toISOString()).replace('hace ', '') + ' sin actualizarse', d:'GitHub no ha lanzado la revisión a su hora. Se pone al día sola con la próxima tarea automática; las acciones que pidas esperan en la cola.', b:'<button class="az-btn" data-az-ir="automatizaciones">Ver automatizaciones</button>'});
     var C = E.colegios || {}, hora = new Date().getUTCHours(), dia = new Date().getUTCDay();
     if(C.catalogo){
-      if(!C.activo) L.push({c:'var(--az-ovp)', t:'El envío a colegios está en pausa', d:'No sale ningún correo hasta que lo reanudes.', b:'<button class="az-btn lleno" data-az-col="activar">Reanudar</button>'});
+      if(!C.activo) L.push({c:'var(--az-ovp)', t:'El envío a colegios está en pausa', d:(C.pausa ? 'Lo paró el freno de seguridad el ' + esc(C.pausa.fecha) + ' UTC: ' + esc(C.pausa.motivo) + '. ' : '') + 'No sale ningún correo hasta que lo reanudes.', b:'<button class="az-btn lleno" data-az-col="activar">Reanudar</button>'});
       else if(dia >= 1 && dia <= 5 && hora >= 16 && !C.enviados_hoy) L.push({c:'var(--az-ovp)', t:'Hoy no ha salido ningún correo a colegios', d:'Las tandas programadas no se han ejecutado. Puedes lanzar una ahora.', b:'<button class="az-btn lleno" data-az-tanda="40">Lanzar 40</button>'});
     }
     var A = (E.apps || {}).apps || [];
@@ -4694,7 +4696,7 @@ td.az-inf .ok{color:var(--ok)} td.az-inf .no{color:var(--silver-dim)}
       var todos = Object.keys(Object.assign({}, C.enviados_por_pais, C.pendientes_por_pais));
       todos.sort(function(a, b){ return (C.enviados_por_pais[b] || 0) - (C.enviados_por_pais[a] || 0) || (C.pendientes_por_pais[b] || 0) - (C.pendientes_por_pais[a] || 0); });
       box.innerHTML = '<div class="az-kpis" style="--az-c:var(--az-ovp)"><div class="az-kpi"><b>' + N(C.enviados) + '</b><span>Correos enviados en total</span></div><div class="az-kpi"><b>' + N(C.enviados_hoy) + ' / ' + N(C.tope_hoy) + '</b><span>Hoy, sobre el tope del día</span></div><div class="az-kpi"><b>' + N(C.pendientes) + '</b><span>Colegios por escribir</span></div><div class="az-kpi"><b>' + N(C.bajas) + '</b><span>Bajas</span></div><div class="az-kpi" style="--az-c:#c0503f"><b>' + N(C.errores) + '</b><span>Direcciones rechazadas</span></div><div class="az-kpi"><b>' + N(C.solicitudes) + '</b><span>Solicitudes recibidas (' + N(C.solicitudes_nuevas) + ' nuevas)</span></div></div>'
-        + '<div class="az-caja" style="--az-c:var(--az-ovp)"><h3>' + (C.activo ? 'El envío está activo' : 'El envío está en pausa') + '</h3><p>' + (C.activo ? 'De lunes a viernes salen tandas cada hora en horario escolar de Latinoamérica, hasta el tope del día. Cada colegio recibe un solo correo en toda la vida.' : 'No sale ningún correo hasta que lo reanudes.') + '</p>'
+        + '<div class="az-caja" style="--az-c:var(--az-ovp)"><h3>' + (C.activo ? 'El envío está activo' : 'El envío está en pausa') + '</h3><p>' + (C.activo ? 'De lunes a viernes salen tandas cada hora en horario escolar de Latinoamérica, hasta el tope del día. Cada colegio recibe un solo correo en toda la vida.' : (C.pausa ? 'Lo paró el freno de seguridad el ' + esc(C.pausa.fecha) + ' UTC: ' + esc(C.pausa.motivo) + '. ' : '') + 'No sale ningún correo hasta que lo reanudes.') + '</p>'
         + '<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">' + (C.activo ? '<button class="az-btn" data-az-col="pausar">Pausar el envío</button>' : '<button class="az-btn lleno" data-az-col="activar">Reanudar el envío</button>')
         + '<label class="az-mini" for="azTandaN">Tanda ahora:</label><select id="azTandaN" class="az-btn" style="padding:0 10px">' + [20,40,60,100].map(function(n){ return '<option value="' + n + '">' + n + ' correos</option>'; }).join('') + '</select><button class="az-btn lleno" data-az-tanda="sel">Lanzar tanda</button></div>'
         + '<p class="az-mini" style="margin-top:10px">La tanda sale en unos 20 minutos y nunca pasa del tope del día (' + N(C.tope_hoy) + '). Último envío: ' + esc(C.ultimo_envio || '–') + '.</p></div>'
