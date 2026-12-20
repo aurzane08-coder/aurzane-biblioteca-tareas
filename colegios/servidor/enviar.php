@@ -11,7 +11,9 @@ $modo = $argv[1] ?? 'estado';
 // Tope diario (13/12/2026, Adrián: «los máximos posibles»). El plan gratis de Brevo deja 300 al día para TODO el correo de
 // AURZANE: se dejan 50 para los avisos de la web. Se sube poco a poco para no quemar la reputación del dominio:
 // 100 el 14/12/2026 y 25 más cada día, hasta 250. El freno de seguridad (rebotes, bajas, spam) sigue igual.
-$TOPE_DIA = (int)min(250, max(50, 100 + 25 * floor((time() - strtotime('2026-12-14')) / 86400)));
+// 20/12/2026: tras la pausa por rebotes, la subida vuelve a empezar cada vez que se reanuda: 50 el primer día y 10 más cada día.
+$desde = is_file("$dir/activo") ? filemtime("$dir/activo") : time();
+$TOPE_DIA = (int)min(250, 50 + 10 * floor((time() - $desde) / 86400));
 $sec_f = "$dir/secreto.txt";
 if (!is_file($sec_f)) { file_put_contents($sec_f, bin2hex(random_bytes(32))); chmod($sec_f, 0600); }
 $sec = trim(file_get_contents($sec_f));
@@ -25,7 +27,7 @@ $hoy_n = count(array_filter($env, fn($x) => empty($x['error']) && substr($x['fec
 if ($modo === 'estado') {
   $pend = array_filter($cat, fn($c) => !isset($env[$c['correo']]) && !isset($bajas[$c['correo']]));
   $pp = []; foreach ($pend as $c) $pp[$c['pais']] = ($pp[$c['pais']] ?? 0) + 1; arsort($pp);
-  echo json_encode(['catalogo' => count($cat), 'enviados' => count(array_filter($env, fn($x) => empty($x['error']))), 'descartados' => count(array_filter($env, fn($x) => !empty($x['error']))), 'enviados_hoy' => $hoy_n, 'bajas' => count($bajas),
+  echo json_encode(['catalogo' => count($cat), 'enviados' => count(array_filter($env, fn($x) => empty($x['error']))), 'descartados' => count(array_filter($env, fn($x) => !empty($x['error']))), 'enviados_hoy' => $hoy_n, 'tope_dia' => $TOPE_DIA, 'bajas' => count($bajas),
     'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
   exit;
 }
