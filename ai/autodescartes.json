@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-20",
+  "id": "ia-dulley-shah-mice-irshad-2026",
+  "tipo": "libro",
+  "titulo": "Dulley Shah's Mice: From Physical Shell to Mental Bondage",
+  "url": "https://archive.org/details/dulley-shah-mice-irshad-2026",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/dulley-shah-mice-irshad-2026/Irshad-2026-Dulley-Shahs-Mice.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-19",
   "id": "ia-pianowell-04-why-pianowell-had-to-be-invented",
   "tipo": "libro",
@@ -3252,17 +3263,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/human-behaviour-decoded_20261126/Human-Behaviour-Decoded.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-aurzane-bib-dificil-ser-hombre-nuevas-masculinidades-latinoamericanas",
-  "tipo": "libro",
-  "titulo": "Difícil ser hombre : Nuevas masculinidades latinoamericanas",
-  "url": "https://archive.org/details/aurzane-bib-dificil-ser-hombre-nuevas-masculinidades-latinoamericanas",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-trastorno-especifico-lenguaje-diagnostico-e-intervencion/trastorno-es"
   ]
  }
 ]
