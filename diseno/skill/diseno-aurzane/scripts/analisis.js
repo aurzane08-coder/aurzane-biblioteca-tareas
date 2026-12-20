@@ -93,8 +93,8 @@
     }
     // subrayado: solo vale en un enlace dentro de un párrafo con más texto alrededor
     if ((s.textDecorationLine || '').includes('underline') && (el.innerText || '').trim()) {
-      const a = el.closest('a'), p = a && a.closest('p');
-      const corrido = p && (p.innerText || '').trim().length > (a.innerText || '').trim().length + 12;
+      const a = el.closest('a'), p = a && a.closest('p, label, figcaption, blockquote, small');   // 20/12/2026: «Acepto la política de privacidad» también es una frase
+      const corrido = p && (p.tagName === 'LABEL' || (p.innerText || '').trim().length > (a.innerText || '').trim().length + 12);
       if (!a) out.subrayados.push({el: sel(el), texto: el.innerText.trim().slice(0, 50), motivo: 'subrayado sin ser enlace', y: yDe(el)});
       else if (!corrido && el === a) out.subrayados.push({el: sel(el), texto: el.innerText.trim().slice(0, 50), motivo: 'enlace subrayado fuera de un párrafo (lista, tarjeta, tabla, menú o botón)', y: yDe(el)});
     }
