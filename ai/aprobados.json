@@ -1,5 +1,33 @@
 [
  {
+  "id": "oa-W7252721442",
+  "tipo": "libro",
+  "titulo": "Que vivir no quede pendiente: Ocho pilares para cuidar el bienestar y volver a elegir",
+  "url": "https://doi.org/10.64639/hre4eb51",
+  "autores": "Ignacio Bonasa Alzuria",
+  "anio": 2026,
+  "editorial": "",
+  "doi": "10.64639/hre4eb51",
+  "pdf": "https://fondoeditorial.redholosxxi.com/index.php/libros/catalog/download/33/35/64",
+  "pdfs": [
+   "https://fondoeditorial.redholosxxi.com/index.php/libros/catalog/download/33/35/64"
+  ],
+  "landings": [
+   "https://doi.org/10.64639/hre4eb51"
+  ],
+  "lic": "cc-by-nc-nd",
+  "idioma": "es",
+  "tema": "Psychological Well-being and Life Satisfaction",
+  "resumen": "Hay un cansancio difícil de nombrar: el de quien cumple con casi todo y siente que su propia vida ha quedado pendiente. En Que vivir no quede pendiente, el Dr. Ignacio Bonasa Alzuria acerca la investigación científica sobre el bienestar a la vida cotidiana, con una mirada humanista, cercana y práctica. A partir del modelo de los ocho pilares (cuerpo, pensamiento, emociones, trascendencia, vida social, vida profesional, finanzas y tecnología), fruto de su investigación doctoral y continuación de La receta del bienestar, el libro invita a comprender cómo se relacionan los distintos ámbitos de la vida antes de cambiar cualquiera de ellos. Las historias de Irene, Elena, Mateo y Carmen acompañan al lector en cinco movimientos sencillos: mirar, elegir, acordar, probar y revisar. Les siguen un itinerario flexible de seis semanas y herramientas prácticas para conversar, decidir y pedir apoyo. Si",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-ND, de una editorial académica.",
+  "pdf_origen": "https://fondoeditorial.redholosxxi.com/index.php/libros/catalog/download/33/35/64",
+  "paginas": 118,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7252721442.jpg",
+  "publicado": "2026-12-20",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13877673",
   "tipo": "estudio",
   "titulo": "Insights into perimenopausal depression: pathways for future practice",

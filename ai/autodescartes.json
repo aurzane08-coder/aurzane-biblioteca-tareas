@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-20",
+  "id": "oa-W7250232771",
+  "tipo": "libro",
+  "titulo": "Trabajo social y familias homoparentales en México",
+  "url": "https://doi.org/10.62621/ny2eft80",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://fondoeditorial.redholosxxi.com/index.php/libros/catalog/download/33/35/64"
+  ]
+ },
+ {
+  "fecha": "2026-12-20",
+  "id": "ia-iran-mental-burden-dec-2026-scholarly-fa",
+  "tipo": "libro",
+  "titulo": "The Architecture of Exhaustion: How the Clerical Regime Engineers Chronic Mental Burden Inside Iran and How People Are Breaking It (December 2026)",
+  "url": "https://archive.org/details/iran-mental-burden-dec-2026-scholarly-fa",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/iran-mental-burden-dec-2026-scholarly-fa/Iran_Mental_Burden_Dec2026_Scholarly_FA."
+  ]
+ },
+ {
+  "fecha": "2026-12-20",
   "id": "ia-dulley-shah-mice-irshad-2026",
   "tipo": "libro",
   "titulo": "Dulley Shah's Mice: From Physical Shell to Mental Bondage",
@@ -3241,28 +3263,6 @@
   "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13796326.1/PMC13796326.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "pmc-PMC13807094",
-  "tipo": "estudio",
-  "titulo": "Excitation-Inhibition Imbalance as a Framework for the rTMS Mechanism of Action in Depression",
-  "url": "https://europepmc.org/article/PMC/PMC13807094",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13796326.1/PMC13796326.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-human-behaviour-decoded_20261126",
-  "tipo": "libro",
-  "titulo": "Human Behaviour Decoded",
-  "url": "https://archive.org/details/human-behaviour-decoded_20261126",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/human-behaviour-decoded_20261126/Human-Behaviour-Decoded.pdf"
   ]
  }
 ]
