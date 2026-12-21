@@ -1,5 +1,28 @@
 [
  {
+  "fecha": "2026-12-21",
+  "id": "pmc-PMC13881800",
+  "tipo": "estudio",
+  "titulo": "Health system resilience and fragilities in the Central African Republic: a scoping review based on the WHO health system building blocks",
+  "url": "https://europepmc.org/article/PMC/PMC13881800",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13883815.1/PMC13883815.1.pdf",
+   "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/ia-pareja-sugestion-vicente-gabancho.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "id": "pmc-PMC13883815",
+  "tipo": "estudio",
+  "titulo": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+  "url": "https://europepmc.org/article/PMC/PMC13883815",
+  "motivo": "El PDF solo tiene 2 páginas",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13883815.1/PMC13883815.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-20",
   "id": "oa-W7250232771",
   "tipo": "libro",
@@ -3241,28 +3264,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13797482.1/PMC13797482.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "pmc-PMC13796326",
-  "tipo": "estudio",
-  "titulo": "Efficacy of mindfulness-based interventions and biofeedback for migraine management: a systematic review and meta-analysis of randomized controlled trials",
-  "url": "https://europepmc.org/article/PMC/PMC13796326",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13796326.1/PMC13796326.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "pmc-PMC13797463",
-  "tipo": "estudio",
-  "titulo": "Beyond Pills: Moving Towards the Use of Virtual Bikes and Virtual Reality Headsets to Treat Depression in Elderly People with Cognitive Impairments in Care Home",
-  "url": "https://europepmc.org/article/PMC/PMC13797463",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13796326.1/PMC13796326.1.pdf"
   ]
  }
 ]
