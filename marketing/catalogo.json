@@ -23548,6 +23548,31 @@
    "alta": "2026-12-21"
   },
   {
+   "id": "guia-cien-anos-de-soledad",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/cien-anos-de-soledad/",
+   "titulo": "Cien años de soledad",
+   "autor": "Gabriel García Márquez",
+   "ganchos": [
+    "Cien años de soledad: resumen y personajes",
+    "¿Te mandaron leer Cien años de soledad?",
+    "Cien años de soledad, de Gabriel García Márquez: guía de lectura"
+   ],
+   "texto": "La novela narra la historia de la familia Buendía a lo largo de varias generaciones en el pueblo ficticio de Macondo, fundado por José Arcadio Buendía y Úrsula Iguarán.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
    "id": "guia-crimen-y-castigo",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23561,6 +23586,106 @@
     "Crimen y castigo, de Fiódor Dostoievski: guía de lectura"
    ],
    "texto": "Raskólnikov, un estudiante empobrecido en San Petersburgo, idea una teoría donde los hombres extraordinarios tienen permiso moral para saltarse las leyes si buscan un bien mayor.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-dona-barbara",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/dona-barbara/",
+   "titulo": "Doña Bárbara",
+   "autor": "Rómulo Gallegos",
+   "ganchos": [
+    "Doña Bárbara: resumen y personajes",
+    "¿Te mandaron leer Doña Bárbara?",
+    "Doña Bárbara, de Rómulo Gallegos: guía de lectura"
+   ],
+   "texto": "La historia se desarrolla en los llanos venezolanos y enfrenta a dos visiones de la sociedad. Por un lado está Santos Luzardo, un hombre culto que regresa a su hacienda tras años de ausencia con la intención de poner orden y…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-el-arbol-de-la-ciencia",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-arbol-de-la-ciencia/",
+   "titulo": "El árbol de la ciencia",
+   "autor": "Pío Baroja",
+   "ganchos": [
+    "El árbol de la ciencia: resumen y personajes",
+    "¿Te mandaron leer El árbol de la ciencia?",
+    "El árbol de la ciencia, de Pío Baroja: guía de lectura"
+   ],
+   "texto": "Andrés Hurtado es un joven estudiante de Medicina que observa con desilusión la realidad española de finales del siglo XIX. Su vida es una búsqueda constante de sentido en un mundo que percibe como caótico y cruel.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-el-perfume",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-perfume/",
+   "titulo": "El perfume",
+   "autor": "Patrick Süskind",
+   "ganchos": [
+    "El perfume: resumen y personajes",
+    "¿Te mandaron leer El perfume?",
+    "El perfume, de Patrick Süskind: guía de lectura"
+   ],
+   "texto": "La historia comienza en el París del siglo XVIII con el nacimiento de Jean-Baptiste Grenouille en un mercado de pescado.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-el-retrato-de-dorian-gray",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-retrato-de-dorian-gray/",
+   "titulo": "El retrato de Dorian Gray",
+   "autor": "Oscar Wilde",
+   "ganchos": [
+    "El retrato de Dorian Gray: resumen y personajes",
+    "¿Te mandaron leer El retrato de Dorian Gray?",
+    "El retrato de Dorian Gray, de Oscar Wilde: guía de lectura"
+   ],
+   "texto": "Dorian Gray es un joven extremadamente bello cuya vida cambia para siempre al conocer al pintor Basil Hallward y al cínico Lord Henry Wotton. Basil retrata la belleza perfecta de Dorian.",
    "hashtags": [
     "LecturasEscolares",
     "Resumen",
@@ -23598,6 +23723,56 @@
    "alta": "2026-12-21"
   },
   {
+   "id": "guia-hamlet",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/hamlet/",
+   "titulo": "Hamlet",
+   "autor": "William Shakespeare",
+   "ganchos": [
+    "Hamlet: resumen y personajes",
+    "¿Te mandaron leer Hamlet?",
+    "Hamlet, de William Shakespeare: guía de lectura"
+   ],
+   "texto": "La historia comienza en Dinamarca cuando el joven príncipe Hamlet recibe la visita del fantasma de su padre, quien le revela que fue asesinado por su propio hermano, Claudio.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-la-casa-de-los-espiritus",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/la-casa-de-los-espiritus/",
+   "titulo": "La casa de los espíritus",
+   "autor": "Isabel Allende",
+   "ganchos": [
+    "La casa de los espíritus: resumen y personajes",
+    "¿Te mandaron leer La casa de los espíritus?",
+    "La casa de los espíritus, de Isabel Allende: guía de lectura"
+   ],
+   "texto": "La novela narra la historia de la familia Trueba a lo largo de cuatro generaciones en un país latinoamericano no nombrado, aunque claramente inspirado en Chile.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
    "id": "guia-la-odisea",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23611,6 +23786,131 @@
     "La Odisea, de Homero: guía de lectura"
    ],
    "texto": "La Odisea narra el accidentado regreso de Odiseo, rey de Ítaca, a su hogar tras la guerra de Troya. Durante diez años, el héroe enfrenta la ira del dios Poseidón, superando monstruos, tentaciones y naufragios que diezman a su…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-macbeth",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/macbeth/",
+   "titulo": "Macbeth",
+   "autor": "William Shakespeare",
+   "ganchos": [
+    "Macbeth: resumen y personajes",
+    "¿Te mandaron leer Macbeth?",
+    "Macbeth, de William Shakespeare: guía de lectura"
+   ],
+   "texto": "La historia comienza cuando tres brujas profetizan que el general Macbeth será rey de Escocia. Impulsado por su propia ambición y por las presiones de su esposa, Macbeth asesina al rey Duncan para ocupar el trono.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-maria",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/maria/",
+   "titulo": "María",
+   "autor": "Jorge Isaacs",
+   "ganchos": [
+    "María: resumen y personajes",
+    "¿Te mandaron leer María?",
+    "María, de Jorge Isaacs: guía de lectura"
+   ],
+   "texto": "Efraín y María crecen juntos en el Valle del Cauca y se enamoran profundamente durante su juventud. Antes de que Efraín viaje a Bogotá para terminar sus estudios de medicina, ambos confiesan su amor y prometen casarse a su…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-momo",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/momo/",
+   "titulo": "Momo",
+   "autor": "Michael Ende",
+   "ganchos": [
+    "Momo: resumen y personajes",
+    "¿Te mandaron leer Momo?",
+    "Momo, de Michael Ende: guía de lectura"
+   ],
+   "texto": "Momo es una niña muy especial que vive en las ruinas de un anfiteatro en una gran ciudad. Su mayor cualidad es que sabe escuchar a los demás, lo que le permite resolver conflictos y hacer amigos entrañables como Beppo el…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-niebla",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/niebla/",
+   "titulo": "Niebla",
+   "autor": "Miguel de Unamuno",
+   "ganchos": [
+    "Niebla: resumen y personajes",
+    "¿Te mandaron leer Niebla?",
+    "Niebla, de Miguel de Unamuno: guía de lectura"
+   ],
+   "texto": "Augusto Pérez camina distraído por la calle y se cruza con Eugenia, una joven pianista de la que se enamora al instante.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-orgullo-y-prejuicio",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/orgullo-y-prejuicio/",
+   "titulo": "Orgullo y prejuicio",
+   "autor": "Jane Austen",
+   "ganchos": [
+    "Orgullo y prejuicio: resumen y personajes",
+    "¿Te mandaron leer Orgullo y prejuicio?",
+    "Orgullo y prejuicio, de Jane Austen: guía de lectura"
+   ],
+   "texto": "La historia sigue a Elizabeth Bennet, la segunda de cinco hermanas, en la Inglaterra rural del siglo XIX. La llegada del adinerado señor Bingley y su amigo, el altivo señor Darcy, altera la tranquilidad de la familia Bennet, cuya…",
    "hashtags": [
     "LecturasEscolares",
     "Resumen",
@@ -29775,36 +30075,6 @@
    "emoji": "",
    "foto_q": "forest path light",
    "alta": "2026-12-21"
-  },
-  {
-   "id": "frase-1cce4cda",
-   "tipo": "frase",
-   "mundo": "learn",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "El agradecimiento es la memoria del corazón.",
-   "autor": "Lao-Tse (vía Wikiquote)",
-   "ganchos": [
-    "El agradecimiento es la memoria del corazón.",
-    "El agradecimiento es la memoria del corazón.",
-    "El agradecimiento es la memoria del corazón."
-   ],
-   "texto": "El agradecimiento es la memoria del corazón.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "pine forest fog",
-   "alta": "2026-11-17"
   },
   {
    "id": "frase-dba351e7",
@@ -37877,66 +38147,6 @@
    "alta": "2026-11-17"
   },
   {
-   "id": "frase-7f2e424d",
-   "tipo": "frase",
-   "mundo": "build",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "En la vejez se aprende mejor a esconder los fracasos, en la juventud, a soportarlos.",
-   "autor": "Arthur Schopenhauer (vía Wikiquote)",
-   "ganchos": [
-    "En la vejez se aprende mejor a esconder los fracasos, en la juventud, a soportarlos.",
-    "En la vejez se aprende mejor a esconder los fracasos, en la juventud, a soportarlos.",
-    "En la vejez se aprende mejor a esconder los fracasos, en la juventud, a soportarlos."
-   ],
-   "texto": "En la vejez se aprende mejor a esconder los fracasos, en la juventud, a soportarlos.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "lavender field",
-   "alta": "2026-11-17"
-  },
-  {
-   "id": "frase-eb655d4f",
-   "tipo": "frase",
-   "mundo": "live",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "La amabilidad es como una almohadilla, que aunque no tenga nada por dentro, al menos amortigua los embates de la vida.",
-   "autor": "Arthur Schopenhauer (vía Wikiquote)",
-   "ganchos": [
-    "La amabilidad es como una almohadilla, que aunque no tenga nada por dentro, al menos amortigua los embates de la vida.",
-    "La amabilidad es como una almohadilla, que aunque no tenga nada por dentro, al menos amortigua los embates de la vida.",
-    "La amabilidad es como una almohadilla, que aunque no tenga nada por dentro, al menos amortigua los embates de la vida."
-   ],
-   "texto": "La amabilidad es como una almohadilla, que aunque no tenga nada por dentro, al menos amortigua los embates de la vida.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "green leaves sunlight",
-   "alta": "2026-11-17"
-  },
-  {
    "id": "frase-54d0e430",
    "tipo": "frase",
    "mundo": "mind",
@@ -37994,66 +38204,6 @@
    "img": null,
    "emoji": "",
    "foto_q": "autumn leaves",
-   "alta": "2026-11-17"
-  },
-  {
-   "id": "frase-b89efdaf",
-   "tipo": "frase",
-   "mundo": "live",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "Los hombres vulgares solo piensan en cómo pasar el tiempo; un hombre inteligente procura aprovecharlo.",
-   "autor": "Arthur Schopenhauer (vía Wikiquote)",
-   "ganchos": [
-    "Los hombres vulgares solo piensan en cómo pasar el tiempo; un hombre inteligente procura aprovecharlo.",
-    "Los hombres vulgares solo piensan en cómo pasar el tiempo; un hombre inteligente procura aprovecharlo.",
-    "Los hombres vulgares solo piensan en cómo pasar el tiempo; un hombre inteligente procura aprovecharlo."
-   ],
-   "texto": "Los hombres vulgares solo piensan en cómo pasar el tiempo; un hombre inteligente procura aprovecharlo.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "rain drops window",
-   "alta": "2026-11-17"
-  },
-  {
-   "id": "frase-a1f4312a",
-   "tipo": "frase",
-   "mundo": "mind",
-   "origen": "frases",
-   "url": "https://mind.aurzane.com/",
-   "titulo": "Para millones y millones de seres humanos el verdadero infierno es la tierra.",
-   "autor": "Arthur Schopenhauer (vía Wikiquote)",
-   "ganchos": [
-    "Para millones y millones de seres humanos el verdadero infierno es la tierra.",
-    "Para millones y millones de seres humanos el verdadero infierno es la tierra.",
-    "Para millones y millones de seres humanos el verdadero infierno es la tierra."
-   ],
-   "texto": "Para millones y millones de seres humanos el verdadero infierno es la tierra.",
-   "hashtags": [
-    "FrasesMotivadoras",
-    "Superación",
-    "SaludMental",
-    "CrecimientoPersonal",
-    "Psicología",
-    "Bienestar",
-    "Motivación",
-    "FrasesDeLaVida"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "",
-   "foto_q": "calm ocean waves",
    "alta": "2026-11-17"
   },
   {
