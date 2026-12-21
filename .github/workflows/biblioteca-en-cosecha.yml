@@ -1,0 +1,21 @@
+name: Biblioteca en inglés (cosecha)
+# 21/12/2026: cada noche busca libros en inglés con licencia abierta y PDF (OAPEN, DOAB, Gutenberg) y guarda los candidatos.
+# No publica nada: la fase 2 (fichas, portadas, PDF y filtro de idioma) se revisa antes.
+on:
+  schedule: [{ cron: '41 23 * * *' }]
+  push: { paths: ['biblioteca_en/cosechar.py'] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: biblioteca-en
+jobs:
+  cosecha:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u biblioteca_en/cosechar.py
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add biblioteca_en/candidatos.json; git commit -qm "Biblioteca en inglés: candidatos" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
