@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-21",
+  "id": "ia-norma-pensamiento-vicente-gabancho",
+  "tipo": "libro",
+  "titulo": "Norma y pensamiento / Norm and Thought",
+  "url": "https://archive.org/details/norma-pensamiento-vicente-gabancho",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://downloads.editoracientifica.com.br/books/978-65-6155-148-9.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "id": "oa-W7250377242",
+  "tipo": "libro",
+  "titulo": "Autoeficacia Académica Percibida y Estrategias de Afrontamiento del Estrés Académico en Estudiantes Universitarios: Estudio Transversal con 738 Estudiantes de l",
+  "url": "https://doi.org/10.37885/978-65-6155-392-6",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 48 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://www.editoracientifica.com.br/pdf/book/1882"
+  ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "id": "oa-W7253025042",
+  "tipo": "libro",
+  "titulo": "Del primer aprendizaje a las competencias del mañana",
+  "url": "https://doi.org/10.70577/0x834n45",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "HTTP Error 415: Unsupported Media Type https://cidproseditorial.com/index.php/file/catalog/download/89/92/312"
+  ]
+ },
+ {
+  "fecha": "2026-12-21",
   "id": "pmc-PMC13881800",
   "tipo": "estudio",
   "titulo": "Health system resilience and fragilities in the Central African Republic: a scoping review based on the WHO health system building blocks",
@@ -3231,39 +3264,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-colectiva-1-participacion-inclusion/salud-mental-colecti"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "ia-aurzane-bib-escalas-mundiales-medicion-desarrollo-primera-infancia",
-  "tipo": "libro",
-  "titulo": "Escalas mundiales de medición del desarrollo en la primera infancia (GSED-SF) v. 1.0: Formulario corto de entrevista al cuidador. Guía de los ítems",
-  "url": "https://archive.org/details/aurzane-bib-escalas-mundiales-medicion-desarrollo-primera-infancia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escalas-mundiales-medicion-desarrollo-primera-infancia/escalas-mundia"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "ia-full-universal",
-  "tipo": "libro",
-  "titulo": "FULL UNIVERSAL: The Cliché Collector's Notebook: Popular Clichés and Original Lines, Graded by Their Keeper",
-  "url": "https://archive.org/details/full-universal",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/full-universal/FULL_UNIVERSAL.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-26",
-  "id": "pmc-PMC13797482",
-  "tipo": "estudio",
-  "titulo": "Proteomic Signatures of Vulnerability Across Late-Life Depression, Frailty, and Neurodegeneration",
-  "url": "https://europepmc.org/article/PMC/PMC13797482",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13797482.1/PMC13797482.1.pdf"
   ]
  }
 ]

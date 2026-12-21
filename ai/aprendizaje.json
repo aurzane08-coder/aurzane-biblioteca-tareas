@@ -121,11 +121,11 @@
  ],
  "ed:Internet Archive": [
   47,
-  256
+  257
  ],
  "ed:": [
   57,
-  57
+  58
  ],
  "ed:undefined": [
   0,
@@ -144,7 +144,7 @@
   0
  ],
  "tipo:libro": [
-  267,
+  268,
   9
  ],
  "Gambling Behavior and Treatments": [
@@ -276,7 +276,7 @@
   0
  ],
  "Education, Achievement, and Giftedness": [
-  2,
+  3,
   1
  ],
  "Student Stress and Coping": [
@@ -1405,6 +1405,10 @@
  ],
  "ed:Frontiers in health services": [
   0,
+  1
+ ],
+ "ed:Editora Cientifica Digital": [
+  1,
   1
  ]
 }
