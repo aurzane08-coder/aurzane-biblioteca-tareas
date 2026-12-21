@@ -1,0 +1,29 @@
+name: SEO Estados Unidos (qué buscan desde EE. UU.)
+# 21/12/2026: consultas y páginas con visitas desde Estados Unidos, en inglés y español, para priorizar las versiones en inglés. Cada lunes.
+on:
+  schedule: [{ cron: '37 6 * * 1' }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  eeuu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u seo/eeuu.py
+      - run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add seo/eeuu.json; git commit -qm "seo: búsquedas desde EE. UU." || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
