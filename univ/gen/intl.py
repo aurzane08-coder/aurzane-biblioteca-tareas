@@ -49,13 +49,20 @@ def _sub_en():
 def elegibles(G):
     """{(país, slug)} con datos suficientes, y el mapa de enlaces de idioma para las fichas españolas."""
     INVEST = G['INVEST']; rank_de = G['rank_de']; out = {}
+    # 21/12/2026: las que el detector de calidad (calidad/informe.json) marca como casi duplicadas o hechas en serie se generan con noindex
+    # y sin enlace de idioma desde la ficha española, hasta que tengan más datos propios (se revisa sola cada semana)
+    try:
+        L = json.load(open(os.path.join(os.path.dirname(__file__), '..', '..', 'calidad', 'informe.json'), encoding='utf-8')).get('listas') or {}
+        FLOJAS = set(L.get('duplicada') or []) | set(L.get('plantilla') or []) | set(L.get('vacia') or [])
+    except Exception: FLOJAS = set()
     # se publica cuando Adrian da el visto bueno a las muestras (archivo univ/intl.activo)
     if not os.path.exists(os.path.join(os.path.dirname(__file__), '..', 'intl.activo')) and not os.environ.get('INTL_PRUEBA'): return out
     for pais, (lg, ruta, _, _) in PAISES.items():
         for u in G['por_pais'].get(pais, []):
             r = rank_de(u); iid = r[5] if r and len(r) > 5 else None
             if len(u.get('carreras') or []) >= 10 or (iid and INVEST.get(iid, {}).get('campos')):
-                out[(pais, u['slug'])] = (lg, SITIO + ruta + u['slug'] + '/')
+                url = SITIO + ruta + u['slug'] + '/'
+                out[(pais, u['slug'])] = (lg, url, url in FLOJAS)
     return out
 
 
@@ -73,7 +80,7 @@ def generar(G):
 
     def url_es(u): return f'{SITIO}{BASE}{PSLUG[u["pais"]]}/{u["slug"]}/'
 
-    def cabeza(lg, titulo, desc, canon, alt_es, og=None, jsonld=None):
+    def cabeza(lg, titulo, desc, canon, alt_es, og=None, jsonld=None, noindex=False):
         alts = (f'<link rel="alternate" hreflang="{lg}" href="{E(canon)}"><link rel="alternate" hreflang="es" href="{E(alt_es)}">'
                 f'<link rel="alternate" hreflang="x-default" href="{E(canon if lg == "en" else alt_es)}">' if alt_es else f'<link rel="alternate" hreflang="{lg}" href="{E(canon)}">')
         loc = 'pt_BR' if lg == 'pt' else 'en_GB'
@@ -84,7 +91,7 @@ def generar(G):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="aurzane-idiomas" content="no">
 <script src="https://aurzane.com/aurzane-paleta.js"></script>
-<title>{E(titulo)}</title>
+<title>{E(titulo)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canon)}">
 {alts}
@@ -278,7 +285,8 @@ def generar(G):
             jl = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': u['nombre'], 'url': u.get('web') or canon,
                   'address': {k: v for k, v in {'@type': 'PostalAddress', 'addressLocality': u['ciudad'] or None, 'addressRegion': u['region'] or None, 'addressCountry': cc}.items() if v}}
             cuerpo = programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
-            h = (cabeza(lg, tit, desc, canon, es, og=commons(fa, 1280) if fa else None, jsonld=jl) + topbar(lg, pais, es) + f'''
+            floja = ELEG[(pais, u['slug'])][2]
+            h = (cabeza(lg, tit, desc, canon, None if floja else es, og=commons(fa, 1280) if fa else None, jsonld=jl, noindex=floja) + topbar(lg, pais, es) + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas([(("Universidades do Brasil" if lg == "pt" else "Universities in " + CORTO.get(nomp, nomp.replace("the ", ""))), ruta), (u["nombre"], "")])}
 <div class="fila" style="margin-top:16px"><span class="mono" aria-hidden="true">{E(iniciales(u["nombre"])[:5])}</span><div><h1 style="margin:0">{E(u["nombre"])}</h1></div></div>
 <p class="lead" style="margin-top:14px">{E(intro)}</p>
@@ -288,7 +296,8 @@ def generar(G):
 <aside><section class="card"><h2>{t["key"]}</h2><dl class="datos">{dl}</dl></section>{cerca}</aside></div>
 <p class="fuente">{t["fuente"]}: {"; ".join(f'<a href="{E(a)}" target="_blank" rel="noopener">{E(b)}</a>' for a, b in fuentes)}.</p>
 </div></main>''' + pie(lg))
-            esc(ruta + u['slug'] + '/index.html', h); URLS.append(canon); hechas[pais].append(u)
+            esc(ruta + u['slug'] + '/index.html', h); hechas[pais].append(u)
+            if not floja: URLS.append(canon)
         # portada del país, por regiones
         if hechas[pais]:
             por_r = collections.defaultdict(list)

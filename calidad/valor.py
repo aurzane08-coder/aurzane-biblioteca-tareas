@@ -91,7 +91,7 @@ def texto_de(fuente):
     # Una ficha con 200 carreras oficiales aporta, aunque sus frases sean de plantilla.
     global ULTIMOS_DATOS
     ULTIMOS_DATOS = sum(1 for li in re.findall(r'<li\b[^>]*>(.*?)</li>', s, re.S | re.I) if '<a ' not in li and len(re.sub(r'<[^>]+>', ' ', li).split()) >= 2) \
-        + len(re.findall(r'<tr\b', s, re.I))
+        + len(re.findall(r'<tr\b', s, re.I)) + len(re.findall(r'<dd\b', s, re.I))   # 21/12/2026: también cada dato de una lista de datos (<dd>): admisión, matrícula, sueldos...
     s = re.sub(r'<(br|p|li|h[1-6]|div|section|tr|dd|dt|summary|details|blockquote)\b[^>]*>', '\n', s, flags=re.I)
     return html.unescape(re.sub(r'<[^>]+>', ' ', s))
 

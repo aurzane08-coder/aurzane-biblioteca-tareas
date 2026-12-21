@@ -667,7 +667,7 @@ def _alt_en(canon):
     if mi:
         _p = next((p for p, s_ in PSLUG.items() if s_ == mi.group(1)), None)
         x = INTL_ELEG.get((_p, mi.group(2))) if _p else None
-        if x: return f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="{x[0]}" href="{e(x[1])}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">'
+        if x and not x[2]: return f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="{x[0]}" href="{e(x[1])}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">'
     m = re.match(re.escape(SITIO + BASE) + r'espana/([^/]+)/$', canon)
     en = (f'{SITIO}/en/universities/{m.group(1)}/' if m and m.group(1) in ES_CON_EN else (f'{SITIO}/en/universities/' if canon == SITIO + BASE + 'espana/' else ''))
     return (f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="en" href="{e(en)}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">') if en else ''
