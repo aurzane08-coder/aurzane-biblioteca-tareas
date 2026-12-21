@@ -38,7 +38,7 @@ jobs:
           $SSH 'python3 - www' < ai/parches/explorar_sin_repetir.py   # «Sigue explorando» sin los tests que la página ya enlaza (fotos repetidas)
           $SSH 'python3 - www' < ai/parches/indices_foto.py   # portada de temas y artículos en inglés con foto, etiquetas sin mayúsculas, pie con color
           $SSH 'python3 - www' < ai/parches/biblioteca_diseno.py   # biblioteca: sin portadas repetidas, «Ver todo» sin subrayar, temas con color y banda con foto
-          $SSH 'python3 - www' < ai/parches/ovp_clientes_noindex.py   # tests de OVP para clientes de colegios: fuera de Google
+          $SSH 'python3 - www' < ai/parches/ovp_clientes_noindex.py   # tests de OVP: en Google, con enlaces a privacidad y legales
           $SSH 'python3 - www' < ai/parches/subrayados.py   # sin subrayados en listas, tarjetas y menús de toda la web
           $SSH 'python3 - www' < ai/parches/colegio_diseno.py   # panel del colegio entero con foto y color
           $SSH 'python3 - www' < ai/parches/admin_borrar_cuenta.py   # borrar cuenta pedida desde la app con un botón
