@@ -51,7 +51,41 @@ SUB = {
     'Tourism, Leisure and Hospitality Management': 'Turismo y hostelería', 'Sports Science': 'Ciencias del deporte', 'Physical Therapy, Sports Therapy and Rehabilitation': 'Fisioterapia y rehabilitación',
     'Epidemiology': 'Epidemiología', 'Endocrinology, Diabetes and Metabolism': 'Endocrinología', 'Neurology': 'Neurología', 'Obstetrics and Gynecology': 'Obstetricia y ginecología',
     'Immunology': 'Inmunología', 'Microbiology': 'Microbiología', 'Veterinary': 'Veterinaria', 'Dentistry': 'Odontología', 'Gastroenterology': 'Gastroenterología',
-    'Pulmonary and Respiratory Medicine': 'Neumología', 'Ophthalmology': 'Oftalmología', 'Radiology, Nuclear Medicine and Imaging': 'Radiología', 'Nutrition and Dietetics': 'Nutrición y dietética',
+    'Pulmonary and Respiratory Medicine': 'Neumología', 'Algebra and Number Theory': 'Álgebra y teoría de números', 'Geometry and Topology': 'Geometría y topología',
+    'General Economics, Econometrics and Finance': 'Economía general', 'Computational Theory and Mathematics': 'Teoría de la computación',
+    'Human-Computer Interaction': 'Interacción persona-ordenador', 'Signal Processing': 'Procesamiento de señales', 'Hardware and Architecture': 'Arquitectura de computadores',
+    'Numerical Analysis': 'Análisis numérico', 'Modeling and Simulation': 'Modelado y simulación', 'Biochemistry': 'Bioquímica', 'Cell Biology': 'Biología celular',
+    'Biotechnology': 'Biotecnología', 'Physiology': 'Fisiología', 'Cancer Research': 'Investigación del cáncer', 'Aquatic Science': 'Ciencias acuáticas',
+    'Insect Science': 'Entomología', 'Forestry': 'Ciencias forestales', 'Soil Science': 'Edafología', 'Horticulture': 'Horticultura', 'Water Science and Technology': 'Agua',
+    'Environmental Engineering': 'Ingeniería ambiental', 'Ocean Engineering': 'Ingeniería oceánica', 'Automotive Engineering': 'Ingeniería de automoción',
+    'Safety, Risk, Reliability and Quality': 'Seguridad y calidad', 'Media Technology': 'Tecnología de medios', 'Instrumentation': 'Instrumentación',
+    'Electronic, Optical and Magnetic Materials': 'Materiales electrónicos y ópticos', 'Biomaterials': 'Biomateriales', 'Polymers and Plastics': 'Polímeros',
+    'Metals and Alloys': 'Metales y aleaciones', 'Ceramics and Composites': 'Cerámicas y compuestos', 'Surfaces, Coatings and Films': 'Superficies y recubrimientos',
+    'Atomic and Molecular Physics, and Optics': 'Física atómica y óptica', 'Nuclear and High Energy Physics': 'Física nuclear y de altas energías',
+    'Statistical and Nonlinear Physics': 'Física estadística', 'Inorganic Chemistry': 'Química inorgánica', 'Physical and Theoretical Chemistry': 'Química física',
+    'Spectroscopy': 'Espectroscopia', 'Electrochemistry': 'Electroquímica', 'Catalysis': 'Catálisis', 'Fluid Flow and Transfer Processes': 'Mecánica de fluidos',
+    'Process Chemistry and Technology': 'Ingeniería de procesos', 'Fuel Technology': 'Combustibles', 'Nuclear Energy and Engineering': 'Energía nuclear',
+    'Energy Engineering and Power Technology': 'Ingeniería energética', 'Urban Studies': 'Estudios urbanos', 'Demography': 'Demografía', 'Gender Studies': 'Estudios de género',
+    'Cultural Studies': 'Estudios culturales', 'Religious studies': 'Estudios religiosos', 'Archeology': 'Arqueología', 'Classics': 'Estudios clásicos',
+    'Museology': 'Museología', 'Conservation': 'Conservación', 'Organizational Behavior and Human Resource Management': 'Recursos humanos',
+    'Management Information Systems': 'Sistemas de información de gestión', 'Management of Technology and Innovation': 'Gestión de la innovación',
+    'Industrial relations': 'Relaciones laborales', 'Public Administration': 'Administración pública', 'Safety Research': 'Investigación en seguridad',
+    'Transportation': 'Transporte', 'Health Information Management': 'Información sanitaria', 'Health Policy': 'Política sanitaria', 'Rehabilitation': 'Rehabilitación',
+    'Speech and Hearing': 'Logopedia y audición', 'Emergency Medicine': 'Medicina de urgencias', 'Anesthesiology and Pain Medicine': 'Anestesiología',
+    'Dermatology': 'Dermatología', 'Hematology': 'Hematología', 'Nephrology': 'Nefrología', 'Urology': 'Urología', 'Orthopedics and Sports Medicine': 'Traumatología y deporte',
+    'Otorhinolaryngology': 'Otorrinolaringología', 'Rheumatology': 'Reumatología', 'Geriatrics and Gerontology': 'Geriatría', 'Family Practice': 'Medicina de familia',
+    'Internal Medicine': 'Medicina interna', 'Pathology and Forensic Medicine': 'Anatomía patológica y forense', 'Transplantation': 'Trasplantes',
+    'Reproductive Medicine': 'Medicina reproductiva', 'Hepatology': 'Hepatología', 'Pharmacy': 'Farmacia', 'Toxicology': 'Toxicología', 'Drug Discovery': 'Descubrimiento de fármacos',
+    'Parasitology': 'Parasitología', 'Virology': 'Virología', 'Applied Microbiology and Biotechnology': 'Microbiología aplicada', 'Small Animals': 'Pequeños animales',
+    'Food Animals': 'Animales de producción', 'Equine': 'Équidos', 'Orthodontics': 'Ortodoncia', 'Oral Surgery': 'Cirugía oral', 'Periodontics': 'Periodoncia',
+    'Neuropsychology and Physiological Psychology': 'Neuropsicología', 'Applied Psychology': 'Psicología aplicada', 'Biological Psychiatry': 'Psiquiatría biológica',
+    'Behavioral Neuroscience': 'Neurociencia conductual', 'Sensory Systems': 'Sistemas sensoriales', 'Developmental Neuroscience': 'Neurodesarrollo',
+    'Endocrine and Autonomic Systems': 'Sistemas endocrino y autónomo', 'Computational Mechanics': 'Mecánica computacional', 'Mechanics of Materials': 'Mecánica de materiales',
+    'Discrete Mathematics and Combinatorics': 'Matemática discreta', 'Mathematical Physics': 'Física matemática', 'Logic': 'Lógica', 'Control and Optimization': 'Control y optimización',
+    'Computational Mathematics': 'Matemática computacional', 'Earth-Surface Processes': 'Procesos de la superficie terrestre', 'Geophysics': 'Geofísica',
+    'Geochemistry and Petrology': 'Geoquímica', 'Paleontology': 'Paleontología', 'Space and Planetary Science': 'Ciencias del espacio', 'Stratigraphy': 'Estratigrafía',
+    'Ecology': 'Ecología', 'Nature and Landscape Conservation': 'Conservación de la naturaleza', 'Waste Management and Disposal': 'Gestión de residuos',
+    'Environmental Chemistry': 'Química ambiental', 'Health, Toxicology and Mutagenesis': 'Toxicología ambiental', 'Management, Monitoring, Policy and Law': 'Gestión y política ambiental', 'Ophthalmology': 'Oftalmología', 'Radiology, Nuclear Medicine and Imaging': 'Radiología', 'Nutrition and Dietetics': 'Nutrición y dietética',
 }
 
 
@@ -86,7 +120,8 @@ for i in range(0, len(ids), 50):
             if s: por_sub[s] = por_sub.get(s, 0) + n
         tot = sum(por_campo.values()) or 1
         campos = [[CAMPOS.get(f, f), round(100 * n / tot)] for f, n in sorted(por_campo.items(), key=lambda z: -z[1])[:5] if 100 * n / tot >= 3]
-        lineas = [SUB.get(s, s) for s, _ in sorted(por_sub.items(), key=lambda z: -z[1])[:6]]
+        # solo las líneas con traducción (una lista a medias en inglés queda rara en una ficha en español)
+        lineas = [SUB[s] for s, _ in sorted(por_sub.items(), key=lambda z: -z[1]) if s in SUB][:5]
         anos = sorted([[c['year'], c.get('works_count', 0), c.get('cited_by_count', 0)] for c in (x.get('counts_by_year') or [])
                        if ano_actual - 6 <= c['year'] < ano_actual], reverse=True)[:5]
         if campos: res[iid] = {'campos': campos, 'lineas': lineas, 'anos': anos}

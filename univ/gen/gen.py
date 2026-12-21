@@ -1237,7 +1237,7 @@ def bloque_investigacion(u, rk):
            if rk and rk[0] else '')
     principal = x['campos'][0][0].lower()
     return (f'<section class="card investigacion"><h2>En qué investiga {nom}</h2>'
-            f'<p>La mayor parte de lo que publica {nom} es de {e(principal)}. Así se reparte su investigación por áreas:{pos}</p>'
+            f'<p>La mayor parte de lo que publica {nom} es de {e(principal)}.{pos} Así se reparte su investigación por áreas:</p>'
             f'<ul class="inv-campos">{barras}</ul>{lin}'
             + (f'<details><summary>Publicaciones por año</summary>{tabla}</details>' if tabla else '')
             + '<p class="sub">Qué significa para ti: si te interesa investigar o hacer un posgrado, las áreas con más peso suelen tener más grupos, '
