@@ -270,6 +270,8 @@ tot = collections.Counter(p['veredicto'] for p in paginas)
 res['total'] = {VERED[k]: tot.get(k, 0) for k in VERED}
 # listas completas (para aplicar después lo que Adrián decida): solo direcciones públicas y cifras
 res['listas'] = {k: sorted('https://' + p['url'] for p in paginas if p['veredicto'] == k) for k in ('vacia', 'plantilla', 'duplicada')}
+# 21/12/2026: páginas con impresiones en Google (90 días): las que se ven en Google no se sacan de él aunque salgan flojas; se mejoran
+res['impresiones'] = {'https://' + p['url']: p['impresiones'] for p in paginas if p.get('impresiones', 0) >= 20}
 os.makedirs(D, exist_ok=True)
 json.dump(res, open(os.path.join(D, 'informe.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -289,5 +291,5 @@ for t in res['tipos']:
 open(os.path.join(D, 'informe.md'), 'w', encoding='utf-8').write('\n'.join(L))
 if SSH and DEST:
     subprocess.run(SSH.split() + [DEST, 'mkdir -p www/aurzane.com/privado-ai/control && cat > www/aurzane.com/privado-ai/control/calidad.json'],
-                   input=json.dumps({k: v for k, v in res.items() if k != 'listas'}, ensure_ascii=False), text=True, timeout=120)
+                   input=json.dumps({k: v for k, v in res.items() if k not in ('listas', 'impresiones')}, ensure_ascii=False), text=True, timeout=120)
 print(json.dumps(res['total'], ensure_ascii=False))
