@@ -1,0 +1,142 @@
+{
+ "anio": "2006",
+ "genero": "novela",
+ "movimiento": "literatura contemporánea",
+ "breve": "Bruno es un niño alemán de nueve años que debe mudarse de Berlín a un lugar aislado porque su padre, un oficial nazi, ha sido ascendido. Desde su ventana, Bruno ve a personas que visten pijamas de rayas detrás de una valla de espino. Aburrido y curioso, decide explorar y conoce a Shmuel, un niño judío que vive al otro lado de la alambrada. A pesar de las barreras físicas e ideológicas, desarrollan una amistad secreta. Cuando la familia de Bruno se prepara para volver a la ciudad, él decide cruzar la valla disfrazado con un pijama de rayas para ayudar a Shmuel a buscar a su padre desaparecido. Una vez dentro, ambos son conducidos por los soldados hacia una cámara de gas. La historia termina con la desaparición de Bruno y el posterior descubrimiento de su ropa por parte de su padre, quien comprende con horror el destino de su hijo.",
+ "partes": [
+  {
+   "titulo": "Capítulos 1 a 5",
+   "texto": "Bruno deja su cómoda vida en Berlín para mudarse a una casa aislada llamada Auchviz. Su padre, un oficial nazi de alto rango, ha sido ascendido por orden del Furias. Bruno se siente triste y confundido por el cambio, ya que extraña a sus tres mejores amigos y no entiende por qué deben vivir en un lugar tan gris, rodeado de soldados y sin otros niños con los que jugar."
+  },
+  {
+   "titulo": "Capítulos 6 a 10",
+   "texto": "Bruno observa desde su ventana a un grupo de personas que visten pijamas de rayas tras una valla. A pesar de que sus padres le prohíben acercarse a esa zona, su curiosidad como explorador le lleva a caminar junto a la alambrada. Allí conoce a Shmuel, un niño de su misma edad que vive al otro lado. Ambos comienzan a hablar y descubren que nacieron el mismo día."
+  },
+  {
+   "titulo": "Capítulos 11 a 15",
+   "texto": "La amistad entre los dos niños crece en secreto durante meses. Bruno le lleva comida a Shmuel siempre que puede y conversan sobre sus vidas. Mientras tanto, la tensión en el hogar aumenta. Gretel, la hermana de Bruno, se vuelve más fanática de la ideología nazi, y su madre empieza a mostrarse horrorizada por el entorno del campo, lo que genera conflictos con el padre de Bruno."
+  },
+  {
+   "titulo": "Capítulos 16 a 20",
+   "texto": "La madre de Bruno convence al padre para que los niños regresen a Berlín. Antes de la partida, Shmuel le cuenta a Bruno que su padre ha desaparecido. Bruno decide entrar al campo para ayudarle en su búsqueda. Se pone un pijama de rayas que Shmuel le consigue y cruza la valla. En ese momento, son agrupados por los soldados y llevados a una cámara de gas, donde mueren juntos."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Bruno",
+   "texto": "Es un niño de nueve años, curioso e ingenuo. Representa la inocencia pura que no entiende de prejuicios raciales ni políticos. Su deseo de exploración y su lealtad hacia su amigo Shmuel lo llevan a ignorar el peligro, culminando en un sacrificio involuntario que resalta la tragedia de la guerra."
+  },
+  {
+   "nombre": "Shmuel",
+   "texto": "Niño judío prisionero en el campo de concentración. Es el reflejo del sufrimiento y la deshumanización. Aunque está asustado y desnutrido, encuentra consuelo en la amistad con Bruno. Su personaje es una víctima pasiva de la crueldad de un sistema que no comprende y que acaba con su vida."
+  },
+  {
+   "nombre": "Gretel",
+   "texto": "Hermana mayor de Bruno. Al principio se interesa por sus muñecas, pero bajo la influencia de su tutor y el entorno militar, se convierte en una ferviente seguidora del nazismo. Representa cómo la educación y la propaganda pueden transformar la mentalidad de los jóvenes y alejarlos de la sensibilidad humana."
+  },
+  {
+   "nombre": "Padre (Ralf)",
+   "texto": "Comandante nazi estricto que prioriza su carrera militar y su deber hacia el régimen por encima de su familia. Su transformación es trágica al final de la obra, cuando comprende que su propia ideología y sus acciones directas en el campo de exterminio han provocado la muerte de su propio hijo."
+  },
+  {
+   "nombre": "Madre (Elsa)",
+   "texto": "Mujer que intenta mantener la normalidad familiar en un entorno atroz. Inicialmente apoya a su marido, pero al descubrir la realidad del exterminio, entra en una crisis moral y emocional. Su cambio refleja el despertar de la conciencia y el dolor insoportable de la complicidad silenciosa ante el mal."
+  },
+  {
+   "nombre": "Teniente Kotler",
+   "texto": "Joven soldado nazi cruel y arrogante que busca impresionar al Comandante. Es el antagonista más cercano a Bruno. Su comportamiento violento hacia los prisioneros y su actitud autoritaria sirven para mostrar la cara más despiadada y fanática de la juventud adoctrinada por el Tercer Reich durante la guerra."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La inocencia infantil",
+   "texto": "La obra utiliza la mirada de Bruno para mostrar lo absurdo del odio racial. Bruno no ve a un enemigo en Shmuel, sino a un igual. Esta falta de prejuicios resalta cómo el odio es una construcción social aprendida y no algo natural, contrastando la pureza de los niños con la corrupción moral de los adultos."
+  },
+  {
+   "tema": "La deshumanización",
+   "texto": "El uso de los pijamas de rayas y la sustitución de nombres por números simboliza cómo el régimen nazi intentó quitarle la identidad a las personas. La valla no solo separa dos espacios físicos, sino que marca la frontera artificial entre quienes son considerados humanos y quienes han sido reducidos a objetos sin valor."
+  },
+  {
+   "tema": "La obediencia ciega",
+   "texto": "A través del padre y los soldados, se explora cómo el cumplimiento del deber puede anular la moral individual. La estructura militar y el miedo hacen que personas comunes participen en actos de crueldad inimaginable, justificándose en que solo siguen órdenes, lo que plantea una profunda reflexión sobre la responsabilidad personal."
+  },
+  {
+   "tema": "Las fronteras invisibles",
+   "texto": "La valla de espino es una barrera física, pero el libro enfatiza las barreras mentales y sociales impuestas por los adultos. La amistad entre Bruno y Shmuel demuestra que estas fronteras son artificiales. Sin embargo, el final trágico advierte que, aunque las fronteras sean absurdas, sus consecuencias reales pueden ser letales."
+  }
+ ],
+ "contexto": "John Boyne publicó esta novela en 2006, convirtiéndose en un éxito mundial. La obra se sitúa durante la Segunda Guerra Mundial, específicamente en el Holocausto. Aunque el autor utiliza un tono de fábula y se toma licencias históricas, el trasfondo es el campo de exterminio de Auschwitz. Es fundamental entender este contexto para apreciar la ironía dramática: el lector sabe qué es ese lugar y qué significa el pijama, mientras que el protagonista lo ignora. Esta brecha de conocimiento genera una tensión constante y una reflexión necesaria sobre la memoria histórica y la educación en valores.",
+ "estilo": "El autor emplea un narrador en tercera persona con una perspectiva limitada al conocimiento de Bruno. El lenguaje es sencillo y directo, lo que contrasta fuertemente con la brutalidad del tema tratado. Destaca el uso de términos mal pronunciados por el niño para reforzar su ingenuidad. La estructura es lineal y utiliza la ironía dramática como principal recurso para involucrar emocionalmente al lector en la tragedia final.",
+ "psico": "Desde la psicología, la obra ilustra la etapa del desarrollo moral donde la empatía directa prevalece sobre las normas sociales abstractas. Bruno muestra una incapacidad para entender la ideología política, centrándose en la conexión humana. También se observa el fenómeno de la disonancia cognitiva en la madre, quien lucha por reconciliar su afecto familiar con la realidad del exterminio. La relación entre los niños ejemplifica la resiliencia y la necesidad humana de vinculación social, incluso en condiciones de privación extrema y miedo constante.",
+ "examen": [
+  [
+   "¿Por qué Bruno llama al lugar de su nueva casa Auchviz?",
+   "Bruno es un niño de nueve años que no comprende la terminología militar de su entorno. Al escuchar el nombre de Auschwitz, su mente lo adapta a una palabra que le resulta más fácil de pronunciar. Este recurso literario sirve para enfatizar su inocencia y el distanciamiento que tiene respecto a la cruel realidad del campo."
+  ],
+  [
+   "Explica el significado simbólico del pijama de rayas en la novela.",
+   "El pijama de rayas simboliza la deshumanización de los prisioneros. Al quitarles su ropa civil y obligarlos a vestir todos iguales, el régimen buscaba borrar su individualidad. Para Bruno, sin embargo, es solo una prenda que le permite igualarse a su amigo y entrar en su mundo sin ser detectado como alguien diferente."
+  ],
+  [
+   "¿Cómo evoluciona la relación entre Bruno y su hermana Gretel?",
+   "Al principio su relación es la típica de dos hermanos que pelean por cosas triviales. Sin embargo, Gretel se sumerge en el adoctrinamiento nazi, cambiando sus muñecas por mapas de guerra. Bruno se siente cada vez más solo y alejado de la nueva mentalidad de su hermana, lo que refuerza su vínculo con Shmuel."
+  ],
+  [
+   "Describe el papel del Teniente Kotler en la trama.",
+   "Kotler representa la cara más visible y violenta del nazismo dentro del hogar de Bruno. Su presencia genera miedo y tensión, especialmente en su trato con los prisioneros que sirven en la casa. Actúa como un catalizador que acelera el conflicto interno de la madre y resalta la vulnerabilidad de los niños."
+  ],
+  [
+   "¿Qué motiva a Bruno a cruzar la valla al final del libro?",
+   "La motivación de Bruno es la lealtad hacia su amigo y su espíritu de exploración. Shmuel está triste por la desaparición de su padre y Bruno decide ayudarle para compensar errores pasados. Además, ve el cruce como una última aventura antes de tener que regresar definitivamente a la ciudad de Berlín."
+  ],
+  [
+   "¿Cuál es la reacción final del padre de Bruno al descubrir la verdad?",
+   "Tras la desaparición de Bruno, el padre pasa meses buscándolo hasta que encuentra su ropa junto a la valla y comprende lo ocurrido. Su reacción es de colapso emocional y derrota total. Al final, cuando los soldados aliados llegan, él ya no tiene voluntad de resistir, pues comprende que sus acciones causaron la muerte de su hijo."
+  ]
+ ],
+ "actividades": [
+  "Realizar un debate en clase sobre si la ignorancia de Bruno es realista o si es un recurso simbólico del autor para resaltar la tragedia.",
+  "Escribir una entrada de diario desde la perspectiva de Shmuel, describiendo sus sentimientos tras conocer a Bruno por primera vez junto a la valla.",
+  "Crear un mapa visual que compare la vida de Bruno en Berlín con su vida en el campo, destacando los cambios en su entorno y emociones.",
+  "Investigar en grupos sobre la vida de los niños durante el Holocausto para contrastar la ficción de la novela con los datos históricos reales."
+ ],
+ "hoja": [
+  "¿Crees que el final de la historia habría sido diferente si Bruno hubiera sido un niño más obediente con sus padres?",
+  "¿Qué importancia tiene el personaje de Pavel en el desarrollo moral de Bruno durante su estancia en la nueva casa?",
+  "Analiza cómo influye el aislamiento geográfico de la casa en el comportamiento de cada miembro de la familia de Bruno.",
+  "¿De qué manera la amistad entre los dos niños desafía las leyes y prejuicios de la sociedad en la que viven?",
+  "Si pudieras cambiar una decisión de cualquier personaje para evitar el final trágico, ¿cuál sería y por qué razones la elegirías?",
+  "¿Qué mensaje crees que intenta transmitir el autor sobre la responsabilidad de los adultos en la educación de los jóvenes?"
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen de El niño con el pijama de rayas?",
+   "Es la historia de Bruno, hijo de un oficial nazi, que se muda cerca de un campo de concentración. Allí se hace amigo de Shmuel, un niño judío. Sin entender el peligro, Bruno cruza la valla para ayudar a su amigo y ambos mueren trágicamente en una cámara de gas."
+  ],
+  [
+   "¿Quiénes son los personajes principales y secundarios?",
+   "Los protagonistas son Bruno y Shmuel. Los personajes secundarios clave son el Padre (Ralf), la Madre (Elsa), la hermana Gretel, el cruel Teniente Kotler y Pavel, el prisionero que ayuda en la cocina y cura a Bruno cuando este sufre un pequeño accidente."
+  ],
+  [
+   "¿Qué sucede en el capítulo 9 del libro?",
+   "En el capítulo 9, Bruno descubre que no puede seguir explorando libremente y se siente frustrado. Esto le lleva a recordar su pasión por los libros de aventuras y decide que debe investigar qué hay realmente detrás de la valla que ve desde su ventana, iniciando su búsqueda secreta."
+  ],
+  [
+   "¿Cómo termina el libro de El niño con el pijama de rayas?",
+   "El libro termina cuando Bruno se pone un pijama de rayas para entrar al campo y ayudar a Shmuel. Son llevados a una cámara de gas junto a otros prisioneros. Tiempo después, su padre descubre la ropa de Bruno junto a la alambrada y comprende horrorizado lo que ha sucedido."
+  ]
+ ],
+ "t": "El niño con el pijama de rayas",
+ "t_en": "The Boy in the Striped Pyjamas",
+ "a": "John Boyne",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "ESO",
+  "Secundaria"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-21"
+}

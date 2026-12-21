@@ -1,0 +1,138 @@
+{
+ "genero": "novel",
+ "movimiento": "Romanticism",
+ "breve": "The story begins with Captain Walton in the Arctic, who rescues a nearly dead Victor Frankenstein from a sled. Victor recounts his obsession with conquering death and how he created a being from human remains, only to abandon it due to its monstrous appearance. The creature, intelligent but lonely, suffers constant rejection from society. Receiving no affection or understanding, it demands a companion from Victor. Upon his refusal, the creature kills the creator's loved ones, including his best friend and his wife. Victor pursues it to destroy it until reaching Walton's ship, where he dies. The creature, filled with remorse after its creator's death, disappears into the ice to end its own life.",
+ "partes": [
+  {
+   "titulo": "Initial Letters",
+   "texto": "Captain Robert Walton writes letters to his sister from an expedition in the North Sea. In them, he recounts his ambition to reach the North Pole and how he rescues a frozen and exhausted traveler named Victor Frankenstein, who begins to tell him his disastrous story of ambition and tragedy."
+  },
+  {
+   "titulo": "Youth and Creation",
+   "texto": "Victor grows up in Geneva surrounded by a loving family. After his mother's death, he becomes obsessed with natural sciences and chemistry at university. He spends months locked away studying corpses until he discovers the secret to giving life to inanimate matter and builds a giant creature."
+  },
+  {
+   "titulo": "Flight and Suffering",
+   "texto": "Terrified by the appearance of his work, Victor flees and falls ill. The creature survives alone, learning to speak and read by observing a humble family, but is met with violence whenever it tries to approach. It realizes that humans fear it and decides to take revenge on its creator."
+  },
+  {
+   "titulo": "The Revenge",
+   "texto": "The monster murders Victor's younger brother and frames the family's maid. Later, it encounters Victor and demands that he create a female equal so it will not be alone. Victor agrees at first but destroys the project out of fear, which triggers more crimes."
+  },
+  {
+   "titulo": "Conclusion on the Ice",
+   "texto": "The creature murders Victor's best friend and then his wife on their wedding night. Devastated, Victor swears revenge and pursues the monster to the frozen landscapes of the north. There, he finishes his story to Walton and dies shortly before the creature appears and takes its own life."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Victor Frankenstein",
+   "texto": "He is the young scientist who brings the creature to life, driven by arrogance and a desire for glory. He is intelligent but emotionally immature, unable to take responsibility for his actions. His evolution is tragic, as he moves from scientific enthusiasm to paranoia and destructive guilt."
+  },
+  {
+   "nombre": "The Creature",
+   "texto": "It is the being created by Victor from human remains. Tall, disproportionate, and terrifying, it is born with a kind soul and curiosity, but the cruelty of others transforms it into a vengeful being. It changes from initial innocence to extreme bitterness and subsequent remorse for its crimes."
+  },
+  {
+   "nombre": "Robert Walton",
+   "texto": "A ship captain seeking glory in the Arctic. He is ambitious and lonely, a reflection of Victor himself. Through his letters, we learn the tragedy. He changes after learning Victor's lesson, deciding to prioritize safety and human affection over his blind ambition."
+  },
+  {
+   "nombre": "Elizabeth Lavenza",
+   "texto": "Victor's cousin and later his wife. She is a kind, patient, and understanding young woman who represents domestic harmony and selfless affection. Her essential goodness does not change, but her tragic fate symbolizes how Victor's obsession destroys family peace and love."
+  },
+  {
+   "nombre": "Henry Clerval",
+   "texto": "Victor's best friend from childhood. He is an imaginative young man, a lover of poetry and nature, who balances Victor's excess of science. His kindness remains intact until he is murdered by the creature, representing the loss of innocence and friendship."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "The limits of scientific ambition",
+   "texto": "The work warns about the dangers of science without ethics or moral responsibility. Victor plays God by creating life without stopping to think about the consequences, which shows that technical progress must always be accompanied by human prudence and respect for natural limits."
+  },
+  {
+   "tema": "Loneliness and social rejection",
+   "texto": "The creature's suffering stems from the systematic marginalization it suffers due to its physical appearance. The book shows how the lack of acceptance and rejection by society can corrupt an individual who, originally, had good feelings and a great need for affection."
+  },
+  {
+   "tema": "Parental and affective responsibility",
+   "texto": "Victor acts as a negligent father who abandons his child as soon as it is born because it does not meet his aesthetic expectations. The novel suggests that creating life or bringing someone into the world carries the ethical obligation to care for, educate, and offer unconditional emotional support."
+  },
+  {
+   "tema": "Inner and outer monstrosity",
+   "texto": "It questions who the real monster of the story is. Although the creature commits horrible acts, its behavior is the result of the mistreatment it received. In contrast, Victor, being a respectable human, acts with selfishness and cruelty, showing that true monstrosity often resides in the lack of empathy."
+  }
+ ],
+ "contexto": "Mary Shelley wrote this work in 1818, in the middle of the Romantic era and in a context marked by early scientific advances, the Industrial Revolution, and philosophical reflections on human nature. The famous year without a summer of 1816 in Switzerland, together with her husband Percy Shelley and Lord Byron, led to a horror story contest. The novel reflects the Romantic fascination with wild nature, inner pain, rebellion against norms, and the fear that uncontrolled technology will destroy the human being itself.",
+ "estilo": "The novel uses a frame narrative structure, where one story contains another through letters and accounts told by the characters, which provides different points of view. The language is cultured, expressive, and highly descriptive, typical of Romanticism. A melancholic, tragic, and reflective tone predominates, with abundant descriptions of grand natural landscapes that reflect the characters' moods.",
+ "psico": "From evidence-based psychology, the work illustrates the crucial importance of secure attachment during childhood and development. The creature's early abandonment and lack of emotional validation cause a deep wound of rejection that leads to violent behavior and emotional dysregulation. Furthermore, Victor's case shows how neurotic guilt and the refusal to take responsibility for one's own mistakes can destroy mental health, generating isolation, extreme anxiety, and a total disconnection from reality.",
+ "examen": [
+  [
+   "Why does Victor Frankenstein flee from his creature as soon as he gives it life?",
+   "Victor flees in terror because the being's physical appearance does not match the beauty he had planned, but instead turns out to be frightening and grotesque. Unable to bear the sight of his work and overcome by fear and remorse, he abandons it without assuming his responsibility."
+  ],
+  [
+   "What role does Captain Robert Walton play in the novel's structure?",
+   "Walton acts as the initial and final narrator who frames Victor's story through his letters. His function is to serve as an impartial witness and reflect, through his own excessive ambition in the Arctic, the dangers of intellectual excesses warned about by Victor."
+  ],
+  [
+   "Why does the creature become a murderer throughout the story?",
+   "The creature becomes violent due to the constant rejection, hatred, and violence with which human beings receive it. By denying it affection, understanding, and a companion, society pushes it into isolation and revenge against its creator."
+  ],
+  [
+   "What is the relationship between the subtitle 'The Modern Prometheus' and the plot?",
+   "The subtitle alludes to the Greek myth of Prometheus, who stole fire from the gods to give to men and was punished. Victor does something similar by usurping the divine power to create life, and his punishment consists of the gradual destruction of his own life and happiness."
+  ],
+  [
+   "How do the aesthetics of the landscapes and the moods relate in the novel?",
+   "Natural landscapes, especially the Alpine mountains and Arctic ice, act as a reflection of the characters' souls. Their grandeur and loneliness underscore Victor's isolation and the tragic magnitude of his guilt and his pursuit."
+  ],
+  [
+   "What social criticism does Mary Shelley raise through the creature's education and isolation?",
+   "Shelley criticizes how society prejudges people by their external appearance and denies them integration. The creature learns to be kind by reading, but human cruelty shows that it is civilization itself that corrupts the marginalized individual."
+  ]
+ ],
+ "actividades": [
+  "Draft an apology letter written by Victor Frankenstein addressed to his creature before the final outcome.",
+  "Write a short debate in pairs about who is more to blame for the deaths, Victor for abandoning the being or the creature for committing the crimes.",
+  "Find images of Arctic or Alpine landscapes and explain what emotion from the novel you would convey with each one.",
+  "Imagine you are the creature and write a diary entry for the day you learn to speak and read."
+ ],
+ "hoja": [
+  "Do you consider that current scientific ambition in fields like artificial intelligence or genetics has clear ethical limits like those Victor Frankenstein ignored?",
+  "Explain in your own words why social isolation can change a person's character, relating it to what happens to the creature.",
+  "Analyze if Victor's attitude of fleeing from his responsibility can be seen today in people who avoid facing the consequences of their actions.",
+  "Do you think the creature had the right to demand a companion from its creator? Reason your answer based on the story.",
+  "Reflect on the concept of monstrosity: what makes a person considered a monster in today's society?",
+  "Evaluate the end of the novel: does it seem like a fair conclusion for both characters or would you have preferred another fate?"
+ ],
+ "faq": [
+  [
+   "What is the frankenstein summary about?",
+   "It is about a young scientist obsessed with conquering death who creates a living being from human remains. Upon abandoning it out of fear, the creature suffers deep social rejection and seeks revenge by killing his loved ones, in a story about ambition and loneliness."
+  ],
+  [
+   "Who wrote Frankenstein and in what year was it published?",
+   "The novel was written by the British author Mary Shelley and was published anonymously in 1818."
+  ],
+  [
+   "What are the names of the main frankenstein characters?",
+   "The main characters are Victor Frankenstein, the scientist creator; the creature or monster he brings to life; Captain Robert Walton, who narrates the story; Elizabeth Lavenza, Victor's wife; and Henry Clerval, his best friend."
+  ],
+  [
+   "What is the true ending of the original frankenstein book?",
+   "Victor Frankenstein dies exhausted and full of guilt on Captain Walton's ship. When the creature appears to mourn his body, it expresses its deep remorse for the crimes committed and leaves for the northern ice to take its own life."
+  ]
+ ],
+ "t": "Frankenstein",
+ "a": "Mary Shelley",
+ "anio": "1818",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}
