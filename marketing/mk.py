@@ -132,6 +132,18 @@ def catalogo():
                             alta=x.get('fecha', '')))
     except FileNotFoundError: pass
     except Exception as e: print('tienda', e)
+    # guías de lecturas escolares (lecturas/hacer.py, 21/12/2026): también a Pinterest y a las demás redes
+    try:
+        R_ = os.path.dirname(D); est_l = json.load(open(os.path.join(R_, 'lecturas', 'estado.json'), encoding='utf-8')) if os.path.exists(os.path.join(R_, 'lecturas', 'estado.json')) else {}
+        gd = os.path.join(R_, 'lecturas', 'guias')
+        for f in sorted(os.listdir(gd)) if os.path.isdir(gd) else []:
+            g = json.load(open(os.path.join(gd, f), encoding='utf-8')); k = f[:-5]
+            out.append(dict(id='guia-' + k, tipo='lectura', mundo='aurzane', origen='lecturas', url=f'https://aurzane.com/biblioteca/lecturas/{k}/',
+                            titulo=g['t'], autor=g['a'],
+                            ganchos=[f'{g["t"]}: resumen y personajes', f'¿Te mandaron leer {g["t"]}?', f'{g["t"]}, de {g["a"]}: guía de lectura'],
+                            texto=recorta(g.get('breve', ''), 230), hashtags=['LecturasEscolares', 'Resumen', 'Literatura', 'Libros'], aviso='', emoji='📘',
+                            img=None, alta=g.get('fecha', '')))
+    except Exception as e: print('lecturas', e)
     # notas de corte: carreras con muchas universidades
     try:
         NC = json.load(open(os.path.join(D, '..', 'univ', 'data', 'notas_corte.json'), encoding='utf-8'))
