@@ -1,31 +1,41 @@
-# Contenido de poco valor: informe del 20/12/2026
+# Contenido de poco valor: informe del 21/12/2026
 
-32101 páginas revisadas en los 7 sitios con los datos de Google de los últimos 90 días.
+35717 páginas revisadas en los 7 sitios con los datos de Google de los últimos 90 días.
 
 | Veredicto | Páginas |
 |---|---|
-| Valiosa | 6677 |
-| Mejorable | 4301 |
-| Hecha en serie (plantilla) | 10276 |
+| Valiosa | 9584 |
+| Mejorable | 11161 |
+| Hecha en serie (plantilla) | 2505 |
 | Casi vacía | 55 |
-| Casi duplicada | 8107 |
-| Ya fuera de Google | 2685 |
+| Casi duplicada | 11685 |
+| Ya fuera de Google | 727 |
 
 ## Por tipo de página
 
 ### Fichas de universidades (26709 páginas)
 
-Valiosas 4747 · mejorables 2490 · en serie 10196 · casi vacías 0 · duplicadas 7005 · ya fuera de Google 2271. Palabras propias (mediana): 89. Google, 90 días: 92 clics y 118500 impresiones.
+Valiosas 5431 · mejorables 9016 · en serie 1621 · casi vacías 0 · duplicadas 10329 · ya fuera de Google 312. Palabras propias (mediana): 112. Google, 90 días: 92 clics y 118504 impresiones.
 
-**Qué hacer:** La mayoría son páginas hechas en serie o casi vacías: sacar de Google las señaladas (noindex, siguen en la web) y dejar indexadas solo las que tienen texto propio o reciben clics. Después, enriquecer poco a poco las más buscadas.
+**Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
-- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/espana/ie-universidad-madrid](https://nexus.aurzane.com/universidades/espana/ie-universidad-madrid/) (69 palabras propias), [nexus.aurzane.com/universidades/italia/universita-commercial](https://nexus.aurzane.com/universidades/italia/universita-commerciale-luigi-bocconi/) (53 palabras propias), [nexus.aurzane.com/universidades/italia/sapienza-universita-d](https://nexus.aurzane.com/universidades/italia/sapienza-universita-di-roma/) (29 palabras propias)
-- Casi duplicada: [nexus.aurzane.com/universidades/mexico/tecnologico-de-monter](https://nexus.aurzane.com/universidades/mexico/tecnologico-de-monterrey-campus-monterrey/) (231 palabras propias), [nexus.aurzane.com/universidades/estados-unidos/lim-college/](https://nexus.aurzane.com/universidades/estados-unidos/lim-college/) (275 palabras propias), [nexus.aurzane.com/universidades/ecuador/instituto-superior-t](https://nexus.aurzane.com/universidades/ecuador/instituto-superior-tecnologico-el-condor/) (162 palabras propias)
-- Mejorable: [nexus.aurzane.com/universidades/canada/universite-du-quebec-](https://nexus.aurzane.com/universidades/canada/universite-du-quebec-a-trois-rivieres-uqtr/) (178 palabras propias), [nexus.aurzane.com/universidades/italia/politecnico-di-milano](https://nexus.aurzane.com/universidades/italia/politecnico-di-milano/) (152 palabras propias), [nexus.aurzane.com/universidades/brasil/universidade-federal-](https://nexus.aurzane.com/universidades/brasil/universidade-federal-do-abc-ufabc/) (157 palabras propias)
+- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/espana/ie-universidad-madrid](https://nexus.aurzane.com/universidades/espana/ie-universidad-madrid/) (69 palabras propias), [nexus.aurzane.com/universidades/estados-unidos/university-of](https://nexus.aurzane.com/universidades/estados-unidos/university-of-north-america/) (49 palabras propias), [nexus.aurzane.com/universidades/estados-unidos/arizona-colle](https://nexus.aurzane.com/universidades/estados-unidos/arizona-college-of-nursing-tempe/) (99 palabras propias)
+- Casi duplicada: [nexus.aurzane.com/universidades/ecuador/instituto-superior-t](https://nexus.aurzane.com/universidades/ecuador/instituto-superior-tecnologico-el-condor/) (162 palabras propias), [nexus.aurzane.com/universidades/italia/universita-degli-stud](https://nexus.aurzane.com/universidades/italia/universita-degli-studi-di-roma-tor-vergata/) (88 palabras propias), [nexus.aurzane.com/universidades/ecuador/instituto-superior-t](https://nexus.aurzane.com/universidades/ecuador/instituto-superior-tecnologico-blez/) (127 palabras propias)
+- Mejorable: [nexus.aurzane.com/universidades/italia/politecnico-di-milano](https://nexus.aurzane.com/universidades/italia/politecnico-di-milano/) (193 palabras propias), [nexus.aurzane.com/universidades/brasil/universidade-federal-](https://nexus.aurzane.com/universidades/brasil/universidade-federal-do-abc-ufabc/) (206 palabras propias), [nexus.aurzane.com/universidades/italia/sapienza-universita-d](https://nexus.aurzane.com/universidades/italia/sapienza-universita-di-roma/) (81 palabras propias)
+
+### Fichas de universidades en inglés (3711 páginas)
+
+Valiosas 2323 · mejorables 348 · en serie 805 · casi vacías 0 · duplicadas 235 · ya fuera de Google 0. Palabras propias (mediana): 72. Google, 90 días: 0 clics y 0 impresiones.
+
+**Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
+
+- Hecha en serie (plantilla): [nexus.aurzane.com/en/universities/united-states/ranger-colle](https://nexus.aurzane.com/en/universities/united-states/ranger-college/) (16 palabras propias), [nexus.aurzane.com/en/universities/united-states/pacific-isla](https://nexus.aurzane.com/en/universities/united-states/pacific-islands-university/) (16 palabras propias), [nexus.aurzane.com/en/universities/united-states/pathways-col](https://nexus.aurzane.com/en/universities/united-states/pathways-college/) (17 palabras propias)
+- Casi duplicada: [nexus.aurzane.com/en/universities/united-states/american-edu](https://nexus.aurzane.com/en/universities/united-states/american-educational-college/) (40 palabras propias), [nexus.aurzane.com/en/universities/united-states/valley-colle](https://nexus.aurzane.com/en/universities/united-states/valley-college-martinsburg/) (40 palabras propias), [nexus.aurzane.com/en/universities/united-states/dongguk-univ](https://nexus.aurzane.com/en/universities/united-states/dongguk-university-los-angeles/) (40 palabras propias)
+- Mejorable: [nexus.aurzane.com/en/universities/united-states/northern-mar](https://nexus.aurzane.com/en/universities/united-states/northern-marianas-college/) (15 palabras propias), [nexus.aurzane.com/en/universities/united-states/chipola-coll](https://nexus.aurzane.com/en/universities/united-states/chipola-college/) (16 palabras propias), [nexus.aurzane.com/en/universities/united-states/landmark-col](https://nexus.aurzane.com/en/universities/united-states/landmark-college/) (17 palabras propias)
 
 ### Ciudades y países de NEXUS (2949 páginas)
 
-Valiosas 441 · mejorables 1666 · en serie 39 · casi vacías 1 · duplicadas 801 · ya fuera de Google 1. Palabras propias (mediana): 158. Google, 90 días: 47 clics y 13384 impresiones.
+Valiosas 434 · mejorables 1654 · en serie 38 · casi vacías 1 · duplicadas 821 · ya fuera de Google 1. Palabras propias (mediana): 158. Google, 90 días: 47 clics y 13384 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
@@ -36,7 +46,7 @@ Valiosas 441 · mejorables 1666 · en serie 39 · casi vacías 1 · duplicadas 8
 
 ### Fichas de libros (1496 páginas)
 
-Valiosas 1093 · mejorables 83 · en serie 40 · casi vacías 8 · duplicadas 272 · ya fuera de Google 0. Palabras propias (mediana): 450. Google, 90 días: 623 clics y 30457 impresiones.
+Valiosas 1093 · mejorables 83 · en serie 40 · casi vacías 8 · duplicadas 272 · ya fuera de Google 0. Palabras propias (mediana): 450. Google, 90 días: 630 clics y 30774 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
@@ -45,9 +55,9 @@ Valiosas 1093 · mejorables 83 · en serie 40 · casi vacías 8 · duplicadas 27
 - Casi duplicada: [aurzane.com/biblioteca/libro/romancero-gitano.html](https://aurzane.com/biblioteca/libro/romancero-gitano.html) (387 palabras propias), [aurzane.com/biblioteca/libro/abel-sanchez.html](https://aurzane.com/biblioteca/libro/abel-sanchez.html) (396 palabras propias), [aurzane.com/biblioteca/libro/tormento.html](https://aurzane.com/biblioteca/libro/tormento.html) (387 palabras propias)
 - Mejorable: [aurzane.com/biblioteca/libro/ref-montana-eres-tu.html](https://aurzane.com/biblioteca/libro/ref-montana-eres-tu.html) (249 palabras propias), [aurzane.com/biblioteca/libro/ref-silencio-era-ruido.html](https://aurzane.com/biblioteca/libro/ref-silencio-era-ruido.html) (199 palabras propias), [aurzane.com/biblioteca/libro/ref-elogio-ociosidad.html](https://aurzane.com/biblioteca/libro/ref-elogio-ociosidad.html) (181 palabras propias)
 
-### Biblioteca (441 páginas)
+### Biblioteca (442 páginas)
 
-Valiosas 47 · mejorables 0 · en serie 0 · casi vacías 1 · duplicadas 5 · ya fuera de Google 388. Palabras propias (mediana): 99. Google, 90 días: 108 clics y 4567 impresiones.
+Valiosas 47 · mejorables 0 · en serie 0 · casi vacías 1 · duplicadas 5 · ya fuera de Google 389. Palabras propias (mediana): 99. Google, 90 días: 110 clics y 4596 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
@@ -56,25 +66,15 @@ Valiosas 47 · mejorables 0 · en serie 0 · casi vacías 1 · duplicadas 5 · y
 
 ### Artículos (118 páginas)
 
-Valiosas 107 · mejorables 1 · en serie 0 · casi vacías 0 · duplicadas 10 · ya fuera de Google 0. Palabras propias (mediana): 434. Google, 90 días: 3 clics y 417 impresiones.
+Valiosas 108 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 10 · ya fuera de Google 0. Palabras propias (mediana): 426. Google, 90 días: 3 clics y 421 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
-- Casi duplicada: [aurzane.com/articulos/telerehabilitacion-fisioterapia/](https://aurzane.com/articulos/telerehabilitacion-fisioterapia/) (319 palabras propias), [aurzane.com/articulos/gamificacion-y-aprendizaje/](https://aurzane.com/articulos/gamificacion-y-aprendizaje/) (341 palabras propias), [aurzane.com/articulos/tutores-inteligentes-vs-humanos/](https://aurzane.com/articulos/tutores-inteligentes-vs-humanos/) (364 palabras propias)
-- Mejorable: [aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/](https://aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/) (242 palabras propias)
-
-### Fichas de universidades en inglés (96 páginas)
-
-Valiosas 94 · mejorables 1 · en serie 0 · casi vacías 0 · duplicadas 1 · ya fuera de Google 0. Palabras propias (mediana): 1485. Google, 90 días: 0 clics y 0 impresiones.
-
-**Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
-
-- Casi duplicada: [nexus.aurzane.com/en/universities/universidad-alfonso-x-el-s](https://nexus.aurzane.com/en/universities/universidad-alfonso-x-el-sabio-mare-nostrum/) (256 palabras propias)
-- Mejorable: [nexus.aurzane.com/en/universities/universidad-intercontinent](https://nexus.aurzane.com/en/universities/universidad-intercontinental-de-la-empresa/) (221 palabras propias)
+- Casi duplicada: [aurzane.com/articulos/telerehabilitacion-fisioterapia/](https://aurzane.com/articulos/telerehabilitacion-fisioterapia/) (327 palabras propias), [aurzane.com/articulos/gamificacion-y-aprendizaje/](https://aurzane.com/articulos/gamificacion-y-aprendizaje/) (351 palabras propias), [aurzane.com/articulos/tutores-inteligentes-vs-humanos/](https://aurzane.com/articulos/tutores-inteligentes-vs-humanos/) (364 palabras propias)
 
 ### Otras (65 páginas)
 
-Valiosas 13 · mejorables 31 · en serie 0 · casi vacías 9 · duplicadas 5 · ya fuera de Google 7. Palabras propias (mediana): 145. Google, 90 días: 26 clics y 220 impresiones.
+Valiosas 13 · mejorables 31 · en serie 0 · casi vacías 9 · duplicadas 5 · ya fuera de Google 7. Palabras propias (mediana): 145. Google, 90 días: 26 clics y 219 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
@@ -128,7 +128,7 @@ Valiosas 20 · mejorables 3 · en serie 0 · casi vacías 1 · duplicadas 0 · y
 
 ### Calculadoras (19 páginas; contenido central)
 
-Valiosas 19 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 0 · ya fuera de Google 0. Palabras propias (mediana): 1469. Google, 90 días: 2 clics y 2432 impresiones.
+Valiosas 19 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 0 · ya fuera de Google 0. Palabras propias (mediana): 1469. Google, 90 días: 3 clics y 2559 impresiones.
 
 **Qué hacer:** Mantener: no hay problemas importantes.
 
@@ -160,7 +160,7 @@ Valiosas 6 · mejorables 1 · en serie 0 · casi vacías 0 · duplicadas 0 · ya
 
 ### Frases (1 páginas)
 
-Valiosas 1 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 0 · ya fuera de Google 0. Palabras propias (mediana): 12721. Google, 90 días: 0 clics y 0 impresiones.
+Valiosas 1 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 0 · ya fuera de Google 0. Palabras propias (mediana): 12721. Google, 90 días: 0 clics y 1 impresiones.
 
 **Qué hacer:** Mantener: no hay problemas importantes.
 
