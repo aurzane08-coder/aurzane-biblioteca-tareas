@@ -130,6 +130,25 @@ for s_ in sitios:
     except Exception as e: print('paises', e)
 res['paises'] = sorted(paises, key=lambda z: -z[2])[:30]
 
+# de qué parte de Google llega la gente (web, imágenes, Discover, noticias...) y a qué secciones (21/12/2026)
+def _seccion(u):
+    m = re.match(r'https?://([^/]+)/([^/?#]*)', u or '')
+    return (m.group(1).replace('www.', '') + '/' + (m.group(2) if '.' not in m.group(2) else '')) if m else u
+canales = {}
+for tipo in ('web', 'image', 'video', 'news', 'discover', 'googleNews'):
+    tot = collections.defaultdict(lambda: [0, 0])
+    for s_ in sitios:
+        try:
+            r = pedir('https://www.googleapis.com/webmasters/v3/sites/' + urllib.parse.quote(s_, safe='') + '/searchAnalytics/query',
+                      {'startDate': ini, 'endDate': fin, 'dimensions': ['page'], 'type': tipo, 'rowLimit': 25000}, AUT)
+            for x in r.get('rows', []):
+                a = tot[_seccion(x['keys'][0])]; a[0] += x['clicks']; a[1] += x['impressions']
+        except Exception as e: print('canal', tipo, e)
+    canales[tipo] = {'clics': sum(a[0] for a in tot.values()), 'impresiones': sum(a[1] for a in tot.values()),
+                     'secciones': [[k, a[0], a[1]] for k, a in sorted(tot.items(), key=lambda z: -z[1][0] * 1000 - z[1][1])[:15]]}
+    print('canal', tipo, canales[tipo]['clics'], canales[tipo]['impresiones'])
+res['canales'] = canales
+
 # ---------------------------------------------------------------- 2. títulos y descripciones
 cambios = leer('cambios.json', [])
 hace45 = (HOY - datetime.timedelta(days=45)).isoformat()
