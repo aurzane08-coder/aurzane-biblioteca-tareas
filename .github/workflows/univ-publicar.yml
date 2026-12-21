@@ -88,6 +88,9 @@ jobs:
             rsync -az --checksum -e "$SSH" salida/en/ "$SG_USER@$SG_HOST:$DEST/en/"
             rsync -az -e "$SSH" salida/sitemap-en.xml "$SG_USER@$SG_HOST:$DEST/sitemap-en.xml"
           fi
+          # fichas en portugués (Brasil) y en inglés de otros países (univ/gen/intl.py, 21/12/2026)
+          if [ -d salida/pt ]; then rsync -az --checksum -e "$SSH" salida/pt/ "$SG_USER@$SG_HOST:$DEST/pt/"; fi
+          if [ -f salida/sitemap-intl.xml ]; then rsync -az -e "$SSH" salida/sitemap-intl.xml "$SG_USER@$SG_HOST:$DEST/sitemap-intl.xml"; fi
           # lo que ya no existe no se borra: se mueve a la carpeta eliminar (fuera de la web)
           if [ -s retirados.txt ]; then
             FECHA=$(date +%Y%m%d)

@@ -8,7 +8,9 @@
   const vis = el => { const d = el.closest('details:not([open])'); if (d && !el.closest('summary')) return false;
     const r = el.getBoundingClientRect(), s = getComputedStyle(el);
     return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
-  const rgb = c => { const m = c && c.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number);
+  const rgb = c => { const k = c && c.match(/color\(srgb ([\d.e-]+) ([\d.e-]+) ([\d.e-]+)(?: \/ ([\d.e-]+))?\)/);   // color-mix() da «color(srgb r g b / a)» con valores de 0 a 1
+    if (k) return {r: +k[1] * 255, g: +k[2] * 255, b: +k[3] * 255, a: k[4] === undefined ? 1 : +k[4]};
+    const m = c && c.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,\/]+/).filter(Boolean).map(Number);
     return {r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1}; };
   const lum = c => { const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; return .2126 * f(c.r) + .7152 * f(c.g) + .0722 * f(c.b); };
   const sat = c => { const mx = Math.max(c.r, c.g, c.b), mn = Math.min(c.r, c.g, c.b); return mx === 0 ? 0 : (mx - mn) / mx; };
@@ -136,7 +138,7 @@
   if (W >= 1100) {
     const main = document.querySelector('main') || document.body, izq = [], der = [];
     for (const el of main.querySelectorAll('h1,h2,h3,p,li,img,a,figure,table,form,.card,[class*=card]')) {
-      if (!vis(el) || el.closest('header,nav,footer,aside,dialog,[hidden]')) continue;
+      if (!vis(el) || el.closest('header,nav,footer,dialog,[hidden]')) continue;
       const r = el.getBoundingClientRect(); if (r.width < 40 || r.height < 12) continue;
       izq.push(r.left); der.push(r.right);
     }

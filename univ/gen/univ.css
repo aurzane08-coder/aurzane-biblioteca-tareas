@@ -465,3 +465,16 @@ details.plegable>:last-child{margin-bottom:14px}
 .bloque-us{margin:0 0 34px}.bloque-us h2{margin:0 0 14px}.bloque-us .grupo-des{margin-top:14px}
 .etqs a.etq{text-decoration:none;font-weight:600}.etqs a.etq:hover{text-decoration:underline;text-underline-offset:3px}
 .etq.priv{color:#5B3AA8}
+/* Fichas en portugués e inglés de otros países (intl.py, 21/12/2026): cada bloque con su color, sin secciones planas */
+:is(.nexus-pt,.nexus-en) .ficha .card{border-left:5px solid var(--t2,#2457B0);background:color-mix(in srgb,var(--t,#A9C6F5) 18%,var(--surface,#fff))}
+:is(.nexus-pt,.nexus-en) .ficha>div>.card:nth-child(4n+1){--t:#A9C6F5;--t2:#2457B0}:is(.nexus-pt,.nexus-en) .ficha>div>.card:nth-child(4n+2){--t:#C9B2F7;--t2:#6A41C4}
+:is(.nexus-pt,.nexus-en) .ficha>div>.card:nth-child(4n+3){--t:#F2D06B;--t2:#7A5B00}:is(.nexus-pt,.nexus-en) .ficha>div>.card:nth-child(4n){--t:#F5A05A;--t2:#A84B0C}
+:is(.nexus-pt,.nexus-en) .ficha aside .card{--t:#E8DFC9;--t2:#6B5E40}
+:is(.nexus-pt,.nexus-en) .ficha .card h2{color:var(--t2)}
+:root[data-tema="oscuro"] :is(.nexus-pt,.nexus-en) .ficha .card h2{color:var(--t)}
+:is(.nexus-pt,.nexus-en) .wrap>.card,:is(.nexus-pt,.nexus-en) .wrap>.grupo-des{border-left:5px solid #2457B0;background:color-mix(in srgb,#A9C6F5 18%,var(--surface,#fff));border-radius:14px;padding:6px 16px;margin-bottom:10px}
+:is(.nexus-pt,.nexus-en) .wrap>.card{padding:18px 20px}
+:is(.nexus-pt,.nexus-en) .grupo-des>summary{font-weight:600}
+:is(.nexus-pt,.nexus-en) .ficha aside .card{background:color-mix(in srgb,#E8DFC9 40%,var(--surface,#fff))}
+:is(.nexus-pt,.nexus-en) footer a,:is(.nexus-pt,.nexus-en) .datos dd a{text-decoration:none;font-weight:600}
+:is(.nexus-pt,.nexus-en) footer a:hover,:is(.nexus-pt,.nexus-en) .datos dd a:hover{text-decoration:underline;text-underline-offset:3px}

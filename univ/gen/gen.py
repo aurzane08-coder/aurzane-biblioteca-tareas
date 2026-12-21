@@ -662,9 +662,16 @@ def _alt_en(canon):
     if mu and mu.group(1) in US_CON_EN:
         en = f'{SITIO}/en/universities/united-states/{mu.group(1)}/'
         return f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="en" href="{e(en)}"><link rel="alternate" hreflang="x-default" href="{e(en)}">'
+    mi = re.match(re.escape(SITIO + BASE) + r'([^/]+)/([^/]+)/$', canon)
+    if mi:
+        _p = next((p for p, s_ in PSLUG.items() if s_ == mi.group(1)), None)
+        x = INTL_ELEG.get((_p, mi.group(2))) if _p else None
+        if x: return f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="{x[0]}" href="{e(x[1])}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">'
     m = re.match(re.escape(SITIO + BASE) + r'espana/([^/]+)/$', canon)
     en = (f'{SITIO}/en/universities/{m.group(1)}/' if m and m.group(1) in ES_CON_EN else (f'{SITIO}/en/universities/' if canon == SITIO + BASE + 'espana/' else ''))
     return (f'<link rel="alternate" hreflang="es" href="{e(canon)}"><link rel="alternate" hreflang="en" href="{e(en)}"><link rel="alternate" hreflang="x-default" href="{e(canon)}">') if en else ''
+import intl as _intl   # 21/12/2026: fichas en portugués (Brasil) e inglés (Reino Unido, Irlanda, Australia, Nueva Zelanda, Canadá)
+INTL_ELEG = _intl.elegibles(globals())
 ES_CON_EN.update(u['slug'] for u in por_pais.get('España', []) if u['n'])
 US_CON_EN.update(u['slug'] for u in por_pais.get('Estados Unidos', []) if SC.get(u['id']))
 
@@ -2227,6 +2234,7 @@ htaccess()
 sys.path.insert(0, AQUI)
 import en as _en   # versión en inglés «Study in Spain» (nexus.aurzane.com/en/)
 _en.generar(globals())
+_intl.generar(globals())
 print(f'OK {TOTAL_U} universidades, {TOTAL_C} carreras, {len(ORDEN_P)} países, {len(URLS)} URLs')
 json.dump(PAG_UNI, open(os.path.join(DATOS, 'universidades_paginas.json'), 'w', encoding='utf-8'), ensure_ascii=False)   # para univ/universidades_info.py
 json.dump(PAG_CIU, open(os.path.join(DATOS, 'ciudades_paginas.json'), 'w', encoding='utf-8'), ensure_ascii=False)   # para univ/ciudades.py
