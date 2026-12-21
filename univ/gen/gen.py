@@ -1367,6 +1367,14 @@ def fmt_nota(x):
 
 
 FINAS = []
+# 21/12/2026 (AdSense): fichas que el detector de calidad marca como casi duplicadas o hechas en serie, sin impresiones en Google y sin datos
+# propios (menos de 10 carreras y sin la sección de investigación): visibles para quien llega, pero fuera de Google hasta que tengan datos.
+# Se revisa sola cada semana con el informe nuevo (calidad/informe.json): si la ficha mejora y deja de salir floja, vuelve a Google.
+try:
+    _inf = json.load(open(os.path.join(AQUI, '..', '..', 'calidad', 'informe.json'), encoding='utf-8'))
+    FLOJAS_Q = (set(_inf['listas'].get('duplicada') or []) | set(_inf['listas'].get('plantilla') or [])) - set((_inf.get('impresiones') or {}).keys())
+except Exception: FLOJAS_Q = set()
+FLOJAS_FUERA = []
 def ficha(u, vecinas):
     p = u['pais']; iso = PAISES[p][0]; ps = PSLUG[p]
     url = f'{SITIO}{BASE}{ps}/{u["slug"]}/'
@@ -1480,6 +1488,8 @@ def ficha(u, vecinas):
     PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or ''])
     bloque_sobre = sobre_uni(u, _clave) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
+    if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
+        fina = True; FLOJAS_FUERA.append(url)
     if fina: FINAS.append(url)
     _est = u.get('estado')
     if _est in ('sin_licencia', 'cerrada', 'duplicada'):
@@ -2230,7 +2240,7 @@ try:
     print('Secciones de la app activas:', sorted(k for k, v in _mods.items() if v.get('n')))
 except Exception as _ex: print('modulos:', _ex)
 sitemap()
-print('fichas casi vacías fuera de Google:', len(FINAS))
+print('fichas casi vacías fuera de Google:', len(FINAS), '· de ellas, casi iguales sin datos propios:', len(FLOJAS_FUERA))
 htaccess()
 sys.path.insert(0, AQUI)
 import en as _en   # versión en inglés «Study in Spain» (nexus.aurzane.com/en/)
