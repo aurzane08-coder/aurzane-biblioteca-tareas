@@ -1,0 +1,137 @@
+{
+ "anio": "1967",
+ "genero": "novela",
+ "movimiento": "realismo mágico",
+ "breve": "La novela narra la historia de la familia Buendía a lo largo de varias generaciones en el pueblo ficticio de Macondo, fundado por José Arcadio Buendía y Úrsula Iguarán. Desde sus optimistas inicios hasta su decadencia, la estirpe vive atrapada en un ciclo implacable de repetición, soledad y amores imposibles. A lo largo de los años, el pueblo pasa de ser un lugar aislado y próspero a sufrir guerras civiles, la industrialización y la violencia externa. Los distintos miembros de la familia repiten los mismos nombres, errores y obsesiones, incapaces de aprender de los aciertos de sus antepasados. Hacia el final, la soledad se convierte en una condena absoluta y el último descendiente logra descifrar unos misteriosos manuscritos que revelan la historia familiar justo cuando un viento huracanado borra Macondo del mapa para siempre.",
+ "partes": [
+  {
+   "titulo": "Fundación y primeros años",
+   "texto": "La historia arranca cuando José Arcadio Buendía y su esposa Úrsula deciden marchar de su tierra tras un trágico duelo. Junto a otros fundadores, levantan Macondo en un paraje aislado. En esta primera etapa, el pueblo vive ajeno al progreso exterior, visitado con frecuencia por gitanos que traen inventos asombrosos como el hielo o los catalejos, despertando una profunda fascinación científica y quimérica en el patriarca."
+  },
+  {
+   "titulo": "Llegada del mundo exterior y guerras",
+   "texto": "Macondo deja su aislamiento inicial al conectarse con el exterior y recibir la influencia de la política nacional. Aureliano Buendía se adentra en la política y lidera la causa liberal, participando en numerosas guerras civiles que duran décadas y desgarran al país. Paralelamente, el pueblo experimenta un crecimiento desordenado con la llegada de la compañía bananera, lo que trae una falsa bonanza económica seguida de una brutal represión laboral y violencia institucional."
+  },
+  {
+   "titulo": "Decadencia y olvido",
+   "texto": "Tras la tragedia de la bananera, Macondo cae en una profunda decadencia marcada por lluvias incesantes que duran años y sumen a los habitantes en la ruina y la apatía. La familia Buendía se reduce a unos pocos miembros que malviven entre los recuerdos, el desgaste físico y la incapacidad de conectar emocionalmente entre ellos, arrastrados por la desidia y el deterioro progresivo de su otrora gran hogar."
+  },
+  {
+   "titulo": "Desenlace y profecía",
+   "texto": "En la última etapa, Aureliano Babilonia regresa a Macondo y se dedica a descifrar los pergaminos dejados por el gitano Melquíades décadas atrás. Al final, comprende que todo lo escrito en ellos es la historia anticipada de su propia familia. Justo cuando lee el momento exacto de su nacimiento y su muerte, un violento huracán destruye por completo el pueblo, cumpliendo el sino trágico de la soledad."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Úrsula Iguarán",
+   "texto": "Es el pilar fundamental y la matriarca de la familia Buendía. Una mujer trabajadora, muy práctica y de enorme fortaleza que sostiene el hogar durante más de un siglo. Aunque intenta evitar que sus descendientes repitan los errores del pasado, su control no frena el sino trágico familiar, y termina ciega y consumida por la vejez."
+  },
+  {
+   "nombre": "José Arcadio Buendía",
+   "texto": "Fundador de Macondo, es un hombre de mente inquieta, obsesionado con la ciencia, la alquimia y los grandes inventos. Su afán de conocimiento le lleva a aislarse de la realidad práctica. Con el tiempo, su exceso de curiosidad sin freno deriva en un delirio mental que obliga a su familia a atarle a un árbol hasta el final de sus días."
+  },
+  {
+   "nombre": "Coronel Aureliano Buendía",
+   "texto": "Hijo de los fundadores, participa en numerosas guerras civiles como líder de la causa liberal. Es un hombre taciturno, frío y solitario que se refugia en la fabricación de pescaditos de oro. La guerra lo deshumaniza por completo, y pasa de buscar ideales políticos a acumular una profunda indiferencia afectiva hacia los demás."
+  },
+  {
+   "nombre": "Amaranta",
+   "texto": "Hija de Úrsula y José Arcadio, crece marcada por un sentimiento de culpa infantil tras la muerte de una amiga. Desarrolla un carácter orgulloso, celoso y solitario, rechazando sistemáticamente el amor y dedicando su vida adulta a tejer y a esperar la llegada de su propia muerte, que ella misma predice con precisión."
+  },
+  {
+   "nombre": "Aureliano Babilonia",
+   "texto": "Último varón de la estirpe, criado entre libros y un gran aislamiento. Es un joven erudito que dedica su juventud a investigar los misterios de Macondo y a descifrar los enigmáticos manuscritos de Melquíades. En él se cierra el círculo generacional de la familia al comprender el destino fatal que pesaba sobre todos ellos."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La soledad",
+   "texto": "Es el eje central de toda la obra. Prácticamente todos los personajes sufren una incapacidad radical para amar y comunicarse de verdad. A pesar de vivir en familia o en comunidad, se refugian en sus propias obsesiones, manías o recuerdos, lo que genera un aislamiento emocional del que ninguno logra escapar a lo largo de su vida."
+  },
+  {
+   "tema": "El determinismo y el ciclo temporal",
+   "texto": "La novela plantea que el tiempo no avanza de forma lineal, sino circular. Los miembros de la familia repiten los mismos nombres, comportamientos, errores y destinos trágicos de sus antepasados, como si estuvieran atrapados en una condena ineludible escrita de antemano que les impide cambiar su futuro."
+  },
+  {
+   "tema": "La realidad y la magia",
+   "texto": "El realismo mágico integra elementos fantásticos, como fantasmas, levitaciones o profecías cumplidas, dentro de un entorno cotidiano y realista. Los personajes aceptan estos sucesos extraños con absoluta naturalidad, lo que refleja una forma muy particular de entender el mundo donde lo mítico y lo real conviven sin contradicción."
+  },
+  {
+   "tema": "La memoria y el olvido",
+   "texto": "La memoria colectiva e individual resulta frágil frente a los traumas y el paso del tiempo. Macondo sufre episodios de amnesia generalizada que obligan a sus habitantes a etiquetar las cosas para recordar su utilidad. Olvidar la historia propia condena a los personajes a repetir los mismos desastres una y otra vez."
+  }
+ ],
+ "contexto": "Gabriel García Márquez nació en Colombia en 1927 y se convirtió en uno de los máximos exponentes del boom latinoamericano. Su infancia en Aracataca, un pueblo caribeño lleno de historias familiares, supersticiones y mitos populares, marcó profundamente su imaginario literario. Publicada en 1967, esta obra sintetiza las tensiones políticas, la violencia de las guerras civiles, la explotación económica extranjera y el sincretismo cultural de América Latina. El contexto histórico de la región, caracterizado por dictaduras, desigualdades y levantamientos populares, impregna el trasfondo social de un pueblo que vive atrapado entre la modernidad y el atraso.",
+ "estilo": "El narrador adopta un tono omnisciente pero distante, capaz de contar sucesos extraordinarios con total naturalidad, una técnica clave del realismo mágico. La estructura circular empieza y termina con el mismo episodio clave, reforzando la idea de destino cerrado. El lenguaje destaca por su riqueza visual, la fluidez de sus oraciones largas y el uso de la hipérbole para magnificar los acontecimientos cotidianos y míticos.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra con claridad cómo los patrones de apego inseguro, el trauma no procesado y la evitación emocional se transmiten de generación en generación. Los personajes muestran dificultades para la regulación afectiva, refugiándose en conductas repetitivas y aislamiento como mecanismos de defensa frente al dolor. El ciclo de los Buendía refleja cómo la falta de introspección y la incapacidad para comunicar la vulnerabilidad perpetúan el sufrimiento psicológico familiar.",
+ "examen": [
+  [
+   "¿Qué papel desempeña el hielo en el inicio de la novela?",
+   "El hielo es presentado por el gitano Melquíades como un gran descubrimiento científico. Para José Arcadio Buendía, que lo toca y se asombra ante su frialdad, representa la cúspide del progreso y el conocimiento humano, marcando el tono de asombro inicial que caracteriza la fundación de Macondo."
+  ],
+  [
+   "Explica por qué el coronel Aureliano Buendía fabrica pescaditos de oro.",
+   "El coronel fabrica pescaditos de oro en su taller como un mecanismo de evasión y control emocional tras su experiencia destructiva en la guerra. Funde los pescaditos, los vende y vuelve a fundirlos en un bucle interminable que refleja su profunda soledad y su desconexión del mundo."
+  ],
+  [
+   "¿Qué simboliza la plaga del insomnio en Macondo?",
+   "La plaga del insomnio simboliza la pérdida de memoria y la incapacidad de la comunidad para retener su pasado. Al no poder dormir, los habitantes empiezan a olvidar el nombre y la función de los objetos, lo que obliga a crear un sistema de carteles para recordar la realidad."
+  ],
+  [
+   "¿Cómo se relaciona el final de la obra con el tema del determinismo?",
+   "El final muestra a Aureliano Babilonia descifrando los pergaminos de Melquíades y descubriendo que su destino ya estaba escrito palabra por palabra. Esto confirma que los Buendía nunca tuvieron libre albedrío, sino que cumplían un sino trágico marcado desde el origen."
+  ],
+  [
+   "¿Qué representa la compañía bananera en la historia de Macondo?",
+   "La compañía bananera representa la llegada del capitalismo extranjero y la modernidad explotadora. Su presencia trae una bonanza económica artificial seguida de una fuerte represión laboral, violencia institucional y la posterior decadencia total del pueblo."
+  ],
+  [
+   "¿Por qué se considera una obra clave del realismo mágico?",
+   "Se considera clave porque funde con absoluta naturalidad elementos sobrenaturales, como fantasmas o levitaciones, con hechos cotidianos y realidades históricas de América Latina, sin que los personajes ni el narrador cuestionen lo insólito de dichos fenómenos."
+  ]
+ ],
+ "actividades": [
+  "Dibuja el árbol genealógico de la familia Buendía destacando las repeticiones de nombres y sus rasgos principales.",
+  "Escribe un breve relato imitando el estilo del realismo mágico donde un hecho cotidiano cotidiano tenga un matiz fantástico aceptado con total normalidad.",
+  "Analiza en grupos cómo la soledad afecta de forma diferente a dos personajes femeninos de la novela.",
+  "Debate en clase sobre si los personajes son responsables de sus actos o si están totalmente condicionados por su estirpe."
+ ],
+ "hoja": [
+  "¿De qué manera el aislamiento geográfico y emocional de Macondo influye en la desgracia de sus habitantes?",
+  "Compara la actitud ante la ciencia de José Arcadio Buendía con la actitud hacia los libros y el conocimiento de Aureliano Babilonia.",
+  "¿Por qué crees que los miembros de la familia repiten los mismos nombres y errores a lo largo de las generaciones?",
+  "Analiza el papel de Úrsula Iguarán como figura de contención frente al caos y la destrucción de su familia.",
+  "¿Qué función narrativa cumple la presencia constante de los gitanos y los manuscritos de Melquíades en la novela?",
+  "Reflexiona sobre el significado del viento huracanado que borra Macondo al final del libro."
+ ],
+ "faq": [
+  [
+   "resumen de cien años de soledad",
+   "La novela narra la historia de la familia Buendía a lo largo de varias generaciones en el pueblo de Macondo. La trama explora temas como la soledad, el amor y la repetición de errores trágicos hasta que un huracán destruye el pueblo al final."
+  ],
+  [
+   "cien años de soledad personajes principales",
+   "Los personajes principales incluyen a José Arcadio Buendía y Úrsula Iguarán, fundadores del clan, además de descendientes destacados como el coronel Aureliano Buendía, Amaranta y Aureliano Babilonia, quienes cargan con el peso de la soledad familiar."
+  ],
+  [
+   "resumen de cien años de soledad por capitulos",
+   "La obra no está dividida en capítulos numerados, sino en veinte partes fluidas que relatan de forma cronológica el nacimiento, auge, guerras, decadencia y destrucción final de Macondo y de la estirpe de los Buendía."
+  ],
+  [
+   "resumen de cien años de soledad corto",
+   "Es la crónica de la familia Buendía en Macondo, un pueblo aislado donde varias generaciones repiten los mismos destinos de soledad y desamor. La historia culmina cuando el último descendiente descifra los pergaminos familiares y el pueblo desaparece."
+  ]
+ ],
+ "t": "Cien años de soledad",
+ "a": "Gabriel García Márquez",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

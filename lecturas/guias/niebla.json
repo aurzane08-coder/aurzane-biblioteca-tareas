@@ -1,0 +1,139 @@
+{
+ "anio": "1914",
+ "genero": "novela",
+ "movimiento": "Generación del 98",
+ "breve": "Augusto Pérez camina distraído por la calle y se cruza con Eugenia, una joven pianista de la que se enamora al instante. A partir de ese momento, su vida monótona se llena de una supuesta pasión amorosa que le lleva a perseguirla, aunque ella en realidad quiere a otro hombre llamado Mauricio. Augusto intenta conquistarla de diversas maneras, pero su indecisión y su carácter dubitativo le juegan malas pasadas. Tras varios rechazos y decepciones sentimentales, decide que su vida ya no tiene sentido y planea quitarse la vida. Antes de hacerlo, viaja a Salamanca para visitar a su autor, Miguel de Unamuno, en una entrevista insólita donde el escritor le revela que es un personaje de ficción y que va a morir. Augusto se rebela contra su creador, discute sobre la libertad de los personajes y finalmente fallece tal como estaba escrito, dejando al lector reflexionando sobre los límites de la existencia.",
+ "partes": [
+  {
+   "titulo": "Planteamiento inicial",
+   "texto": "Augusto Pérez sale de su casa sin rumbo fijo, observando el mundo con una actitud contemplativa y aburrida. En su paseo se cruza con una mujer misteriosa llamada Eugenia y queda prendado de ella. Decide averiguar quién es, dónde vive y cuáles son sus costumbres, iniciando una persecución amorosa que trastoca su tranquila rutina de soltero adinerado y reflexivo."
+  },
+  {
+   "titulo": "El conflicto amoroso",
+   "texto": "Augusto intenta acercarse a Eugenia enviándole una carta y regalos, pero descubre que ella mantiene una relación con Mauricio, un joven vago que no trabaja. A pesar de los indicios de rechazo y de las advertencias de su entorno, Augusto persiste en su empeño. Incluso llega a involucrarse con otra mujer de la casa, Rosario, en un intento confuso por aclarar sus verdaderos sentimientos."
+  },
+  {
+   "titulo": "El clímax y el encuentro con el autor",
+   "texto": "Tras ser abandonada por Eugenia antes de la boda, con la complicidad de Mauricio a quien Augusto financiaba, el protagonista cae en una profunda crisis existencial. Desesperado, recuerda un ensayo escrito por Miguel de Unamuno y decide viajar a Salamanca para hablar con él. En esa famosa charla, el creador le confiesa que no existe realmente, sino que es producto de su imaginación y que su destino final es morir."
+  },
+  {
+   "titulo": "Desenlace",
+   "texto": "Tras la discusión con su creador, donde Augusto llega a amenazar con suicidarse para demostrar su libre albedrío, Unamuno le recuerda que solo puede morir si él lo decide. Augusto regresa a su casa muy afectado por la revelación y fallece esa misma noche. Su perro Orto acompaña el dolor final, mientras el autor reflexiona sobre si realmente somos dueños de nuestro propio destino."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Augusto Pérez",
+   "texto": "Es el protagonista de la obra, un joven rico, soltero y muy dado a la especulación filosófica. Se caracteriza por su pasividad e indecisión. A lo largo de la historia pasa de creerse una persona real a descubrir que es un ente de ficción, lo que provoca una crisis sobre su propia identidad y libertad."
+  },
+  {
+   "nombre": "Eugenia Domingo del Arco",
+   "texto": "Una joven huérfana, orgullosa y trabajadora que da clases de piano. Representa la firmeza frente a la indecisión de Augusto. No cede ante los cortejos económicos del protagonista porque ama a Mauricio, y mantiene una postura clara y distante durante toda la trama."
+  },
+  {
+   "nombre": "Víctor Goti",
+   "texto": "Amigo intelectual de Augusto que funciona como el alter ego del propio Unamuno dentro de la novela. Es quien expone las teorías sobre la nivola, un género nuevo que rompe con las normas tradicionales y donde los personajes cobran vida propia y discuten con el narrador."
+  },
+  {
+   "nombre": "Miguel de Unamuno",
+   "texto": "Aparece como personaje dentro de su propia obra en los capítulos finales. Representa a la figura de Dios o del creador todopoderoso ante su criatura. Su intervención rompe la cuarta pared y plantea cuestiones profundas sobre la autoría, el libre albedrío y la realidad de la existencia humana."
+  },
+  {
+   "nombre": "Mauricio",
+   "texto": "El novio de Eugenia, un joven vividor y poco trabajador que prefiere mantenerse a costa de otros. Es el rival de Augusto en el plano amoroso y representa la terrenalidad y el pragmatismo frente a la abstracción mental del protagonista."
+  },
+  {
+   "nombre": "Rosario",
+   "texto": "Una muchacha humilde que trabaja planchando y con la que Augusto experimenta un afecto más tierno y sencillo. Sirve para mostrar la incapacidad de Augusto para comprometerse de verdad con el amor, ya que su mente siempre está en otra parte."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La existencia y la identidad",
+   "texto": "La obra cuestiona constantemente qué significa existir. A través del juego metaliterario, Unamuno plantea si los seres humanos somos libres o si estamos controlados por una fuerza superior, borrando las fronteras entre la realidad y la ficción, y sugiriendo que la vida misma puede ser un sueño o una creación divina."
+  },
+  {
+   "tema": "El amor y el desamor",
+   "texto": "El amor en esta historia no surge de un sentimiento genuino, sino de la necesidad de Augusto de inventarse una trama novelesca para llenar su vacío vital. El enamoramiento es visto como una construcción mental, un espejismo que choca con la cruda realidad de los intereses materiales de los demás personajes."
+  },
+  {
+   "tema": "La libertad y el libre albedrío",
+   "texto": "El debate central ocurre cuando Augusto discute con su creador sobre quién manda en su vida. Este conflicto refleja la eterna lucha del ser humano por sentirse libre frente al destino o Dios, planteando si realmente tomamos nuestras propias decisiones o si todo está ya escrito."
+  },
+  {
+   "tema": "La metaliteratura",
+   "texto": "Unamuno inventa el concepto de nivola para distanciarse de la novela realista tradicional. La obra reflexiona sobre el propio proceso de escritura, rompiendo la barrera entre el autor, los personajes y el lector, convirtiendo el libro en un artefacto que se analiza a sí mismo mientras avanza."
+  }
+ ],
+ "contexto": "Miguel de Unamuno fue uno de los intelectuales más importantes de la España de finales del siglo XIX y principios del XX, perteneciente a la Generación del 98. Esta generación literaria surgió marcada por el pesimismo tras el desastre colonial de 1898, reflexionando sobre la identidad de España, el sentido de la vida y la crisis espiritual del ser humano moderno. Para entender Niebla, publicada en 1914, es fundamental saber que Unamuno rechazaba las normas fijas del arte y utilizaba sus obras, a las que llamaba nivolas, como herramientas para filosofar sobre la inmortalidad, la angustia existencial y la necesidad de encontrar un propósito en un mundo lleno de dudas.",
+ "estilo": "El estilo de Niebla destaca por su gran originalidad y rechazo de las normas realistas. Unamuno bautizó la obra como nivola para indicar que no seguía las reglas de la novela clásica. Utiliza un narrador omnisciente que interviene de forma directa y un diálogo muy ágil y filosófico. Predomina el monólogo interior y la reflexión constante. No hay descripciones minuciosas de ambientes; el peso recae en las conversaciones y en los debates dialécticos y existenciales entre los personajes, rompiendo la cuarta pared con total libertad.",
+ "psico": "Desde la perspectiva de la psicología basada en la evidencia, Niebla ilustra conceptos como la rumiación mental, la evitación experiencial y la disonancia cognitiva. Augusto vive atrapado en sus propias construcciones mentales, idealizando la realidad en lugar de aceptarla tal como es. Su tendencia a sobreanalizar cada estímulo le impide conectar de forma genuina con las emociones y con los demás. La obra muestra cómo la falta de un propósito vital activo y la desconexión del momento presente pueden generar una profunda sensación de vacío existencial y despersonalización.",
+ "examen": [
+  [
+   "¿Por qué bautizó Unamuno a esta obra como nivola en lugar de novela?",
+   "Unamuno utilizó el término nivola para distanciarse deliberadamente de las reglas del realismo decimonónico. Con esta etiqueta irónica y transgresora indicaba que su obra no seguía las estructuras tradicionales, permitiéndose total libertad creativa, la inclusión de reflexiones filosóficas directas y la ruptura de la barrera entre la ficción y la realidad."
+  ],
+  [
+   "¿Qué papel desempeña el personaje de Víctor Goti en la trama?",
+   "Víctor Goti actúa como el portavoz de las teorías literarias del propio Unamuno. Es quien introduce y explica el concepto de la nivola dentro de la historia, defendiendo que los personajes deben tener autonomía y debatir con su autor, lo que refuerza el carácter metaliterario y experimental de la obra."
+  ],
+  [
+   "¿Cómo se manifiesta el tema del libre albedrío en el encuentro entre Augusto y Unamuno?",
+   "El libre albedrío se convierte en el núcleo de su discusión cuando Augusto se rebela al enterarse de que es un personaje ficticio y que va a morir. Augusto reclama su derecho a decidir su propio destino e incluso amenaza con suicidarse, a lo que Unamuno responde que no puede hacerlo porque su existencia depende exclusivamente de la voluntad del autor."
+  ],
+  [
+   "¿Por qué se enamora Augusto Pérez de Eugenia?",
+   "El enamoramiento de Augusto no responde a un afecto real y profundo, sino a su necesidad de inventarse una trama novelesca para escapar del aburrimiento y dar sentido a su vida. Ve a Eugenia por la calle y decide convertirla en la protagonista de su propia novela sentimental ideada en su mente."
+  ],
+  [
+   "¿Qué relación hay entre el perro Orto y el protagonista?",
+   "El perro Orto es el fiel compañero de Augusto en su casa. Su presencia aporta un contraste tierno y cotidiano frente a las grandes y abstractas discusiones filosóficas del protagonista, siendo además el único ser que muestra una lealtad sincera y un dolor genuino tras el fallecimiento de su dueño."
+  ],
+  [
+   "¿Qué crítica realiza la obra a la novela tradicional de la época?",
+   "Niebla critica la obsesión del realismo por imitar fielmente la vida exterior y por mantener al lector como un sujeto pasivo. Unamuno aboga por una literatura centrada en los conflictos íntimos, la intrahistoria y la filosofía, donde la ficción se muestre a sí misma como un artificio creado conscientemente."
+  ]
+ ],
+ "actividades": [
+  "Redacta un breve diálogo imaginario entre un personaje secundario de la obra y su autor, discutiendo sobre las decisiones que este le ha obligado a tomar.",
+  "Busca ejemplos actuales de historias en cine o literatura que rompan la cuarta pared de manera similar a como lo hace Unamuno en su encuentro con Augusto.",
+  "Analiza el comportamiento de Augusto Pérez desde la perspectiva de la rumiación mental y discute en clase cómo afecta a sus relaciones afectivas.",
+  "Escribe un ensayo corto reflexionando sobre la frase en la que se afirma que cuando creemos soñar es cuando estamos más despiertos."
+ ],
+ "hoja": [
+  "¿Hasta qué punto crees que las personas somos libres en nuestras decisiones o actuamos guiados por guiones impuestos por la sociedad o el entorno?",
+  "Compara la forma en que Augusto idealiza el amor con las relaciones afectivas actuales que se muestran en redes sociales.",
+  "¿Qué opinas de la decisión de Unamuno de aparecer como personaje en su propia obra? ¿Te parece un recurso genial o un exceso de vanidad?",
+  "Si descubrieras de repente que tu vida pertenece a la imaginación de otro, ¿cambiaría tu forma de valorar tus sentimientos y tus actos?",
+  "Analiza la evolución psicológica de Augusto desde el inicio de sus paseos hasta su enfrentamiento final con su creador en Salamanca.",
+  "¿Qué simboliza el personaje de Eugenia frente a la pasividad contemplativa del protagonista masculino en la trama?"
+ ],
+ "faq": [
+  [
+   "resumen de niebla de unamuno",
+   "Niebla narra la historia de Augusto Pérez, un joven adinerado y reflexivo que se enamora por capricho de Eugenia. Tras múltiples rechazos y desengaños amorosos, Augusto viaja a Salamanca para visitar a su autor, Miguel de Unamuno, quien le revela que es un personaje de ficción destinado a morir. La obra explora la existencia, el libre albedrío y la metaliteratura."
+  ],
+  [
+   "niebla personajes principales y secundarios",
+   "Los personajes principales son Augusto Pérez, el protagonista indeciso; Eugenia, la joven pianista que no le corresponde; y el propio Miguel de Unamuno como autor. Entre los secundarios destacan Víctor Goti, el amigo intelectual que expone la teoría de la nivola; Mauricio, el novio de Eugenia; y Rosario, la joven que despierta un afecto pasajero en Augusto."
+  ],
+  [
+   "resumen de niebla por capitulos",
+   "La novela comienza con los paseos sin rumbo de Augusto Pérez y su enamoramiento de Eugenia. Continúa con los intentos de cortejo, la intromisión de Mauricio, las charlas filosóficas con Víctor Goti sobre la nivola y la crisis existencial del protagonista. Culpa al destino, viaja para ver a Unamuno, discute sobre su propia creación y muere tras regresar a su casa."
+  ],
+  [
+   "por qué se llama nivola niebla",
+   "Unamuno rechazó llamarla novela e inventó el término nivola para burlarse de las reglas literarias tradicionales. El título Niebla refleja el estado de confusión mental y existencial en el que vive el protagonista, atrapado entre la duda sobre su propia realidad, sus sentimientos inventados y los límites difusos entre la ficción y la vida real."
+  ]
+ ],
+ "t": "Niebla",
+ "a": "Miguel de Unamuno",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

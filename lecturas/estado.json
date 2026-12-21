@@ -1,14 +1,34 @@
 {
  "huellas": {
   "lecturas.css": "3a8f2027f4241afa",
-  "index.html": "1d497fe689706333",
-  "1984/index.html": "ab942f143574ac0d",
-  "aura/index.html": "fec00b9a15b86fe8",
-  "crimen-y-castigo/index.html": "e373b20e02c33c87",
-  "frankenstein/index.html": "71ba5318e951f3be",
-  "la-odisea/index.html": "7beeb5edfc7cc503",
-  "rebelion-en-la-granja/index.html": "8d6fd4c1cee6971d",
-  "sitemap.xml": "9995347aec487b76"
+  "index.html": "54366051327fa2c7",
+  "1984/index.html": "f36e6358079d0ff4",
+  "aura/index.html": "a66aa558cf2a83d5",
+  "crimen-y-castigo/index.html": "453b39c70c2f1f2f",
+  "frankenstein/index.html": "46a67758e53986a8",
+  "la-odisea/index.html": "699c21a76f9280d8",
+  "rebelion-en-la-granja/index.html": "ad737fb0f3d53cfd",
+  "sitemap.xml": "7552df4805a0443c",
+  "cien-anos-de-soledad/index.html": "bbfabc9b2d63178e",
+  "el-perfume/index.html": "eb08f693fd601b64",
+  "la-casa-de-los-espiritus/index.html": "21c4f5170701dce1",
+  "macbeth/index.html": "14fa8231557ba009",
+  "niebla/index.html": "b06be994850ac20d",
+  "orgullo-y-prejuicio/index.html": "366e38009018fe78"
  },
- "publicadas": 6
+ "publicadas": 12,
+ "portada_es": {
+  "1984": true,
+  "aura": false,
+  "cien-anos-de-soledad": true,
+  "crimen-y-castigo": true,
+  "el-perfume": true,
+  "frankenstein": true,
+  "la-casa-de-los-espiritus": true,
+  "la-odisea": true,
+  "macbeth": true,
+  "niebla": true,
+  "orgullo-y-prejuicio": true,
+  "rebelion-en-la-granja": true
+ }
 }

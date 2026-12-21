@@ -1,0 +1,144 @@
+{
+ "anio": "1982",
+ "genero": "novela",
+ "movimiento": "realismo mágico y literatura latinoamericana del siglo XX",
+ "breve": "La novela narra la historia de la familia Trueba a lo largo de cuatro generaciones en un país latinoamericano no nombrado, aunque claramente inspirado en Chile. Comienza con la llegada de Clara del Valle a la familia del Valle y su matrimonio con Esteban Trueba, un hombre ambicioso y violento que construye una gran fortuna en la hacienda Las Tres Marías. A través de los años, la familia experimenta cambios políticos y sociales profundos. Clara utiliza sus poderes de clarividencia y su diario para registrar la vida doméstica. Su nieta Alba hereda esa sensibilidad y sobrevive a la terrible represión política tras el golpe de estado militar que derroca al gobierno socialista. Al final, encerrada y torturada, Alba escribe estas mismas memorias para rescatar su historia familiar del olvido, cerrar heridas del pasado y encontrar la paz junto a su abuelo anciano y arrepentido.",
+ "partes": [
+  {
+   "titulo": "La familia del Valle y los inicios",
+   "texto": "Esta primera parte introduce a los miembros de la familia del Valle y la infancia de Clara, una niña dotada de facultades paranormales. Se detalla la trágica muerte de su hermana Rosa la Bella y cómo Esteban Trueba, el novio de esta, se marcha a trabajar duramente a las minas y luego a la hacienda abandonada Las Tres Marías para recuperar su fortuna y poder casarse con Clara años después. Se establece el carácter autoritario de Esteban frente a los campesinos y su compleja relación con Clara."
+  },
+  {
+   "titulo": "La vida en la gran casa de la esquina",
+   "texto": "La historia se traslada a la ciudad, donde Esteban y Clara se establecen en una gran residencia que se convierte en el centro de la vida familiar. Nacen sus hijos Blanca, Jaime y Nicolás. Mientras Esteban acumula poder político y económico, Clara vive en su propio mundo espiritual, lleno de fantasmas y objetos que se mueven solos. Blanca crece y desarrolla un amor secreto y apasionado por Pedro Tercero García, un líder campesino de origen humilde, lo que desata la furia patriarcal de Esteban."
+  },
+  {
+   "titulo": "La segunda generación y la llegada de Alba",
+   "texto": "Blanca da a luz a Alba, fruto de su relación clandestina con Pedro Tercero, y la niña se convierte en la alegría de la casa y en la nieta favorita de Clara. Los hijos de Esteban toman caminos muy distintos: Jaime estudia medicina y busca ayudar a los más pobres, mientras que Nicolás se pierde en excentricidades espirituales. La tensión social en el país aumenta notablemente, reflejando el descontento de las clases trabajadoras y el miedo de las clases privilegiadas."
+  },
+  {
+   "titulo": "La crisis política y el golpe de Estado",
+   "texto": "El país experimenta un giro político histórico con la llegada de la izquierda al poder, un proceso que afecta directamente los intereses de Esteban Trueba y fractura aún más a la familia. Se desencadena un violento golpe de estado militar que transforma radicalmente la vida cotidiana. La represión se instala en las calles, los opositores son perseguidos y detenidos, y la violencia institucional entra de lleno en la gran casa de la esquina, destruyendo la frágil seguridad de los Trueba."
+  },
+  {
+   "titulo": "El encierro, la supervivencia y el final",
+   "texto": "Tras el golpe militar, Alba es detenida por colaborar con la resistencia y ocultar a perseguidos políticos, entre ellos su propio abuelo ideológico. Es llevada a un centro clandestino de tortura, donde su abuelo Esteban logra rescatarla gracias a sus antiguas influencias políticas. Tras la liberación, Alba y un arrepentido Esteban se refugian en la casa casi en ruinas. Alba se dedica a poner por escrito los cuadernos de su abuela Clara para dar sentido a su linaje y mirar al futuro."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Clara del Valle",
+   "texto": "Es el eje espiritual de la novela. Posee dones de clarividencia, telequinesis y una visión poética de la realidad. Es excéntrica, silenciosa y profundamente bondadosa. A lo largo de la historia, no cambia sus principios, pero actúa como un ancla emocional inquebrantable para toda su familia, incluso después de su muerte física."
+  },
+  {
+   "nombre": "Esteban Trueba",
+   "texto": "Es un hombre de pasiones extremas, trabajador infatigable, ambicioso y muy violento. Al principio es un joven pobre que busca riqueza, pero al envejecer se convierte en un patriarca autoritario incapaz de expresar afecto. Cambia profundamente hacia el final, cuando la soledad, el arrepentimiento y el sufrimiento de su nieta Alba lo humanizan."
+  },
+  {
+   "nombre": "Alba Trueba",
+   "texto": "Es la nieta de Esteban y Clara, hija de Blanca. Hereda la sensibilidad de su abuela, pero también la valentía y el compromiso social. Es una joven moderna y luminosa. Su paso por la tortura tras el golpe militar la destruye temporalmente, pero logra transformar ese trauma en fortaleza gracias a la escritura de sus memorias."
+  },
+  {
+   "nombre": "Blanca Trueba",
+   "texto": "Hija de Esteban y Clara. Es una mujer aparentemente frágil pero de una enorme fortaleza interior. Desafía la autoridad paterna manteniendo un amor prohibido de por vida con Pedro Tercero García. Su evolución muestra la resistencia silenciosa frente al machismo y las convenciones sociales de su época."
+  },
+  {
+   "nombre": "Pedro Tercero García",
+   "texto": "Hijo de campesinos en Las Tres Marías y líder sindical de izquierda. Es un hombre íntegro, músico y comprometido con la justicia social. Representa la voz de los oprimidos. Su relación con Blanca se mantiene firme a pesar de los años, la distancia y la implacable persecución de Esteban Trueba."
+  },
+  {
+   "nombre": "Jaime Trueba",
+   "texto": "Hermano mellizo de Nicolás, es un joven médico idealista que dedica su vida a la medicina social en los barrios pobres. Rechaza la riqueza y el autoritarismo de su padre. Su final trágico durante el golpe militar simboliza la destrucción de la esperanza democrática y humanitaria en el país."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El realismo mágico y la convivencia de lo cotidiano con lo sobrenatural",
+   "texto": "La novela integra de manera natural fenómenos paranormales, fantasmas y premoniciones en la vida ordinaria de los personajes. Este recurso literario no solo aporta belleza estética, sino que refleja una forma particular de entender el mundo en Latinoamérica, donde lo insólito forma parte de la experiencia vital y la memoria colectiva sin causar extrañeza en quienes lo experimentan."
+  },
+  {
+   "tema": "El papel de la mujer y la resistencia al patriarcado",
+   "texto": "A través de las distintas generaciones de mujeres de la familia, la obra muestra cómo el universo femenino resiste el dominio masculino representado por Esteban Trueba. Las mujeres de la casa poseen una fuerza interior superior, son el verdadero motor emocional y práctico del hogar, y transmiten la memoria familiar frente a un sistema social opresivo."
+  },
+  {
+   "tema": "La memoria como herramienta de supervivencia y sanación",
+   "texto": "Escribir las propias vivencias se presenta como el único medio para vencer el olvido y superar el trauma histórico y personal. Clara y Alba utilizan los cuadernos para ordenar el caos del mundo. La memoria individual y familiar actúa como un refugio ético frente a la violencia política y la amnesia colectiva impuesta por los regímenes autoritarios."
+  },
+  {
+   "tema": "El impacto de la política en la vida privada",
+   "texto": "Isabel Allende demuestra que las grandes decisiones ideológicas y los conflictos de clases no son ajenos al hogar. La política penetra en la cocina, en las relaciones de pareja y en la educación de los hijos. La polarización social destruye familias y demuestra que la represión estatal tiene rostros humanos y consecuencias devastadoras en el ámbito íntimo."
+  }
+ ],
+ "contexto": "Isabel Allende escribió esta novela en el exilio en Venezuela, tras el golpe de estado de 1973 en Chile que derrocó a su tío Salvador Allende. Esta obra refleja directamente la historia política chilena del siglo XX, desde las luchas sociales hasta la dictadura militar. Para entender la novela es fundamental conocer este trasfondo histórico, ya que los acontecimientos trágicos del final no son ficción pura, sino el eco literario de un trauma nacional real que marcó la biografía de la autora y de miles de latinoamericanos.",
+ "estilo": "La novela está escrita con un narrador omnisciente que en las últimas páginas cede la voz a Alba para cerrar el círculo testimonial. El lenguaje es rico, colorista y accesible, combinando el tono de la crónica histórica con la fantasía desbordante. Destaca el uso de la hipérbole, la ironía y la simbolización de los espacios domésticos como reflejo del estado del país.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra cómo los traumas intergeneracionales y la violencia política afectan a la salud mental. El personaje de Alba muestra resiliencia: la capacidad de reconstruir la identidad tras sufrir abusos extremos mediante la expresión narrativa y el apoyo afectivo. Asimismo, el caso de Esteban Trueba evidencia cómo el autoritarismo y la incapacidad para gestionar la frustración y la rabia conducen a la soledad afectiva y al arrepentimiento tardío.",
+ "examen": [
+  [
+   "¿Qué relación familiar une a Clara del Valle con Esteban Trueba?",
+   "Esteban Trueba es el marido de Clara del Valle. Al principio, Esteban había estado prometido con la hermana mayor de Clara, Rosa, pero tras la muerte de esta, Esteban pasa años trabajando en las minas y en el campo hasta que regresa para casarse con Clara."
+  ],
+  [
+   "¿Por qué se dice que el realismo mágico es importante en esta novela?",
+   "Porque permite integrar elementos fantásticos, como fantasmas, levitaciones y premoniciones, dentro de la vida cotidiana sin que los personajes se sorprendan. Esto enriquece la narración y refleja una visión del mundo donde lo invisible y lo real conviven sin contradicción."
+  ],
+  [
+   "¿Qué simboliza la gran casa de la esquina en la novela?",
+   "Simboliza el microcosmos de la sociedad del país y el centro del poder familiar de los Trueba. Su evolución física, desde el esplendor inicial hasta el deterioro y la ruina, refleja el declive político y moral de la familia y de la nación."
+  ],
+  [
+   "¿Cómo influye la política chilena en el argumento de la obra?",
+   "La política marca el conflicto central de la última parte de la novela. El ascenso de la izquierda y el posterior golpe militar destruyen la estabilidad económica de Esteban Trueba, politizan a sus hijos y provocan la persecución, detención y tortura de su nieta Alba."
+  ],
+  [
+   "¿Qué función cumple la escritura de los cuadernos al final del libro?",
+   "Los cuadernos escritos por Clara y completados por Alba sirven para rescatar los hechos del olvido, sanar los traumas del pasado y dar sentido al sufrimiento vivido. La escritura es el vehículo mediante el cual Alba logra sobrevivir psicológicamente a la violencia de la dictadura."
+  ],
+  [
+   "¿Cómo evoluciona el personaje de Esteban Trueba a lo largo de los años?",
+   "Esteban pasa de ser un joven apasionado y trabajador a convertirse en un terrateniente cruel, machista y obsesionado con el control político. Al final de su vida, tras la pérdida de su poder, la muerte de sus seres queridos y el sufrimiento de Alba, se transforma en un anciano vulnerable y arrepentido."
+  ]
+ ],
+ "actividades": [
+  "Redacta una breve entrada de diario imitando el estilo de Clara del Valle sobre un acontecimiento actual.",
+  "Compara en un cuadro las posturas ideológicas y vitales de Esteban Trueba y su nieto Jaime Trueba.",
+  "Investiga qué fue el realismo mágico en la literatura latinoamericana y menciona otros dos autores destacados.",
+  "Analiza el papel de las mujeres en la novela y escribe un párrafo explicando cuál de ellas te parece más fuerte."
+ ],
+ "hoja": [
+  "¿De qué manera refleja la novela la frase de que la historia personal y la historia política de un país están unidas?",
+  "Explica qué papel juegan los fantasmas y las premoniciones en la vida de Clara del Valle y qué significan para el lector.",
+  "Analiza cómo se manifiesta la violencia machista en el personaje de Esteban Trueba y cómo responde su familia ante ella.",
+  "¿Por qué crees que Alba decide escribir su testimonio al final de la novela en lugar de guardar silencio por miedo?",
+  "Compara la relación entre Esteban y Clara con la relación entre Blanca y Pedro Tercero García.",
+  "Reflexiona sobre el concepto de perdón en la vejez de Esteban Trueba tras los abusos cometidos en el pasado."
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen de La casa de los espíritus de Isabel Allende?",
+   "Es una saga familiar que narra cuatro generaciones de la familia Trueba en un país latinoamericano. Mezcla la vida doméstica, marcada por los poderes paranormales de Clara, con los profundos conflictos sociales y políticos que culminan en un golpe de estado militar y en la supervivencia final de su nieta Alba."
+  ],
+  [
+   "¿Quiénes son los personajes principales de La casa de los espíritus?",
+   "Los personajes principales son Clara del Valle, una mujer clarividente; Esteban Trueba, su esposo y patriarca autoritario; su hija Blanca; el líder campesino Pedro Tercero García; y su nieta Alba, quien protagoniza la última parte de la historia y rescata las memorias familiares."
+  ],
+  [
+   "¿En qué año se publicó La casa de los espíritus?",
+   "La novela fue publicada en el año 1982 y se convirtió de inmediato en un éxito internacional de ventas, consagrando a Isabel Allende como una de las voces fundamentales de la literatura hispanoamericana contemporánea."
+  ],
+  [
+   "¿Cómo termina La casa de los espíritus?",
+   "La novela termina con Alba liberada de su encierro y tortura gracias a la ayuda de su anciano abuelo Esteban. Ambos conviven en la casa familiar destruida. Alba, embarazada y en paz, se dedica a escribir estas memorias para honrar a su abuela Clara y cerrar el ciclo familiar."
+  ]
+ ],
+ "t": "La casa de los espíritus",
+ "a": "Isabel Allende",
+ "paises": [
+  "Chile",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

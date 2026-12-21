@@ -1,0 +1,133 @@
+{
+ "anio": "1623",
+ "genero": "teatro",
+ "movimiento": "Teatro isabelino y jacobino",
+ "breve": "La historia comienza cuando tres brujas profetizan que el general Macbeth será rey de Escocia. Impulsado por su propia ambición y por las presiones de su esposa, Macbeth asesina al rey Duncan para ocupar el trono. A partir de ese momento, la culpa y el miedo a perder el poder lo arrastran a una espiral de crímenes y tiranía para eliminar a cualquiera que sospeche de él. Mientras tanto, el legítimo heredero y otros nobles escoceses organizan un ejército para derrotarle. Las brujas realizan nuevas profecías que confunden a Macbeth haciéndole creer que es invencible. Finalmente, las tropas enemigas avanzan ocultas tras ramas de árboles, cumpliendo uno de los vaticinios, y Macduff derrota y mata a Macbeth en combate singular. La obra termina con la restauración del orden legítimo en el reino.",
+ "partes": [
+  {
+   "titulo": "Planteamiento y profecía",
+   "texto": "Macbeth y Banquo regresan victoriosos de una batalla cuando tres brujas les salen al paso. Las criaturas profetizan que Macbeth será primero señor y luego rey, y que los descendientes de Banquo también reinarán. Poco después, el rey Duncan nombra a Macbeth señor de Cawdor, lo que hace que la ambición comience a germinar con fuerza en su mente."
+  },
+  {
+   "titulo": "El asesinato del rey",
+   "texto": "Lady Macbeth lee una carta de su marido y decide empujarle a aprovechar la ocasión. Cuando el rey Duncan se aloja en su castillo, ambos aprovechan la noche para asesinarle mientras duerme y culpar del crimen a los guardias. Macbeth es coronado rey, pero la culpa y el terror empiezan a atormentar a la pareja desde el primer momento."
+  },
+  {
+   "titulo": "La tiranía y el miedo",
+   "texto": "Para proteger su corona, Macbeth manda asesinar a Banquo, aunque su hijo Fleance logra escapar. En un banquete, Macbeth sufre alucinaciones y ve el fantasma de Banquo, lo que delata su inestabilidad ante los nobles. Desesperado, acude de nuevo a ver a las brujas, quienes le advierten que se cuide de Macduff pero le aseguran que ningún hombre nacido de mujer podrá hacerle daño."
+  },
+  {
+   "titulo": "El fin de la tiranía",
+   "texto": "Macduff huye a Inglaterra para unirse al príncipe Malcolm y organizar la venganza contra el tirano. Al enterarse, Macbeth ordena matar a toda la familia de Macduff. Las tropas rebeldes avanzan cortando ramas del bosque de Birnam para camuflarse, cumpliendo la última profecía. En el enfrentamiento final, Macduff revela que nació por cesárea y mata a Macbeth."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Macbeth",
+   "texto": "Es un valiente general escocés al comienzo de la obra, respetado y leal. Sin embargo, la ambición y la influencia de su esposa despiertan su crueldad oculta. A medida que comete crímenes para mantener el poder, su conciencia se corrompe y se convierte en un tirano aislado y desesperado que pierde todo sentido de la humanidad."
+  },
+  {
+   "nombre": "Lady Macbeth",
+   "texto": "Esposa de Macbeth, destaca por su enorme determinación y frialdad inicial, llegando a pedir a los espíritus que le quiten la compasión para poder planear el asesinato del rey. Sin embargo, su dureza se quiebra con el tiempo; el remordimiento la devora hasta el punto de sonámbula e intentar limpiar unas manchas de sangre imaginarias."
+  },
+  {
+   "nombre": "Banquo",
+   "texto": "Compañero de armas de Macbeth y testigo de las profecías de las brujas. A diferencia de Macbeth, él muestra integridad moral y decide no actuar de forma deshonesta para cumplir las predicciones. Su lealtad le cuesta la vida, ya que Macbeth lo manda asesinar al ver a sus descendientes como una amenaza."
+  },
+  {
+   "nombre": "Macduff",
+   "texto": "Noble escocés que desde el principio desconfía de Macbeth. Tras el asesinato de su mujer y sus hijos, su dolor se transforma en un deseo irrefrenable de justicia. Es el encargado de enfrentarse al tirano en el combate final, representando la ley natural y el orden que logran restaurar la paz en Escocia."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La ambición desmedida",
+   "texto": "Es el motor principal de la tragedia. La obra muestra cómo el deseo irrefrenable de poder, cuando no está acompañado de principios morales, destruye la conciencia humana y corrompe incluso a las personas inicialmente nobles, arrastrándolas a la perdición y convirtiendo sus mayores anhelos en su propia tumba."
+  },
+  {
+   "tema": "La culpa y el remordimiento",
+   "texto": "Shakespeare analiza cómo la mente humana reacciona ante actos atroces. A través de las alucinaciones, el insomnio y el sonambulismo de los protagonistas, se observa que el peso de la mala conciencia es imposible de eludir, destruyendo la estabilidad psicológica mucho antes de que llegue el castigo físico."
+  },
+  {
+   "tema": "Apariencia y realidad",
+   "texto": "Desde la famosa frase de que lo bueno es malo y lo malo es bueno hasta las profecías ambiguas de las brujas, la obra demuestra que las cosas rara vez son lo que parecen. La falsedad, la traición y las máscaras sociales ocultan intenciones destructivas bajo una fachada de lealtad y cortesía."
+  },
+  {
+   "tema": "El destino y el libre albedrío",
+   "texto": "La obra plantea el dilema de si los sucesos están predeterminados por las profecías o si son las decisiones personales las que los provocan. Macbeth elige actuar según las palabras de las brujas, lo que demuestra que son sus propias elecciones y debilidades las que convierten la profecía en una realidad."
+  }
+ ],
+ "contexto": "William Shakespeare escribió esta obra en los primeros años del siglo XVII, bajo el reinado de Jacobo I de Inglaterra, quien también era rey de Escocia. El monarca tenía un gran interés por la brujería y descendía históricamente de Banquo, lo que explica la inclusión de estos elementos en la trama. La obra refleja la preocupación de la época por la estabilidad política, el miedo a las conspiraciones tras el intento de golpe de Estado conocido como la conjura de la pólvora y la idea de que el asesinato de un rey legítimo altera el orden natural del universo.",
+ "estilo": "Escrita principalmente en verso blanco con fragmentos en prosa para los personajes populares, la obra destaca por su ritmo vertiginoso y su atmósfera oscura y opresiva. Shakespeare utiliza un lenguaje lleno de metáforas violentas, imágenes relacionadas con la sangre, la noche y la enfermedad, y recursos poéticos que reflejan con gran fuerza plástica el conflicto interno y el deterioro psicológico de los personajes.",
+ "psico": "Desde la perspectiva de la psicología basada en la evidencia, la obra ilustra con precisión cómo la disonancia cognitiva y la represión emocional afectan a la salud mental. Cuando las personas actúan en contra de sus valores morales fundamentales para conseguir un objetivo, el cerebro experimenta un sufrimiento crónico que se manifiesta en alteraciones del sueño, ansiedad extrema y pérdida de contacto con la realidad. El aislamiento social al que se somete Macbeth al no poder confiar en nadie acelera su colapso psicológico.",
+ "examen": [
+  [
+   "¿Qué papel desempeñan las brujas en el destino de Macbeth?",
+   "Las brujas plantan la semilla de la ambición en la mente de Macbeth mediante profecías ambiguas, pero no le obligan a actuar. Su influencia funciona como un catalizador que despierta los deseos oscuros que él ya albergaba, demostrando que es su libre albedrío el que le conduce al crimen."
+  ],
+  [
+   "¿Por qué Lady Macbeth sufre un cambio tan drástico?",
+   "Aunque al principio muestra una dureza extrema y empuja a su marido a matar al rey, su mente no soporta el peso sostenido del remordimiento. La culpa reprimida aflora en forma de sonambulismo y episodios de ansiedad severa, reflejando que la crueldad inicial era una coraza insostenible a largo plazo."
+  ],
+  [
+   "¿Qué simboliza la sangre a lo largo de toda la obra?",
+   "La sangre es el símbolo principal de la culpa, el asesinato y la violencia. Al principio aparece como un signo de valor en batalla, pero tras el regicidio se convierte en una mancha indeleble que persigue a los protagonistas y evidencia la corrupción moral de sus almas."
+  ],
+  [
+   "¿Cómo se cumple la profecía del bosque de Birnam?",
+   "Las tropas rebeldes lideradas por Malcolm y Macduff cortan ramas de los árboles de ese bosque para utilizarlas como camuflaje mientras avanzan hacia el castillo de Dunsinane, cumpliendo así de forma literal y astuta la predicción de las brujas."
+  ],
+  [
+   "¿Por qué puede derrotar Macduff a Macbeth a pesar de la profecía?",
+   "Las brujas habían asegurado que ningún hombre nacido de mujer podría dañar a Macbeth. Sin embargo, Macduff revela en el último momento que nació mediante una intervención quirúrgica antes de término, lo que invalida la aparente inmunidad de Macbeth y sella su destino."
+  ],
+  [
+   "¿Cuál es la moraleja política de la obra?",
+   "La obra transmite que la tiranía basada en la traición y el baño de sangre está aborrecida por la naturaleza y destinada al fracaso. El orden legítimo siempre acaba por restablecerse, castigando al usurpador y devolviendo la paz a la sociedad."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta desde el punto de vista de Lady Macbeth antes del asesinato, intentando convencerse a sí misma de que hacer el mal es necesario.",
+  "Imagina que eres un psicólogo y escribe un breve informe clínico sobre el estado mental de Macbeth tras el asesinato de Banquo.",
+  "Compara en un cuadro las actitudes iniciales y finales de Macbeth y de Lady Macbeth ante la culpa.",
+  "Diseña un cartel publicitario para el estreno de una adaptación cinematográfica moderna de la obra ambientada en una corporación empresarial actual."
+ ],
+ "hoja": [
+  "¿Crees que Macbeth era una persona malvada desde el principio o fue corrompido únicamente por las circunstancias y las profecías?",
+  "Analiza de qué manera la presión social y el deseo de complacer o impresionar a la pareja influyen en las decisiones de Macbeth.",
+  "¿Por qué crees que el ser humano a veces busca explicaciones en el destino o en supersticiones en lugar de asumir la responsabilidad de sus actos?",
+  "Explica por qué el insomnio y las alucinaciones son herramientas literarias tan eficaces para mostrar el castigo psicológico en la obra.",
+  "Reflexiona sobre el concepto de poder en la actualidad y si se siguen cometiendo actos inmorales similares para conservarlo.",
+  "¿Qué enseñanza aporta el final de la obra respecto a la inevitabilidad de las consecuencias de nuestros actos?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata Macbeth de forma breve?",
+   "Es una tragedia sobre un noble escocés que, impulsado por una profecía y su propia ambición, asesina al rey para ocupar el trono. Su tiranía desata una espiral de crímenes y culpa que termina provocando su propia destrucción y la restauración del orden en el reino."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Macbeth?",
+   "Los personajes principales son Macbeth, un general ambicioso que se convierte en tirano; Lady Macbeth, su esposa y cómplice que termina consumida por la culpa; Banquo, su leal compañero traicionado; y Macduff, el noble que lidera la rebelión para derrotar al tirano."
+  ],
+  [
+   "¿Cómo se estructura Macbeth por actos?",
+   "La obra se divide en cinco actos que recogen el planteamiento con la profecía de las brujas, el asesinato del rey Duncan, la coronación y el aumento de la tiranía, la visita a las brujas con las nuevas advertencias, y finalmente el asedio al castillo y el combate final."
+  ],
+  [
+   "¿Qué papel juega Lady Macbeth en la historia?",
+   "Lady Macbeth es el motor psicológico inicial que empuja a su marido a cometer el regicidio cuando él duda. Sin embargo, su evolución muestra el reverso de la culpa, ya que su fortaleza inicial se desmorona hasta llevarla al delirio y a la muerte."
+  ]
+ ],
+ "t": "Macbeth",
+ "a": "William Shakespeare",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}
