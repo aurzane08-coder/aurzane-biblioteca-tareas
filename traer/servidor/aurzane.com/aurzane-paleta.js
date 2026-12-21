@@ -319,7 +319,7 @@
               'Science-based psychology, learning and wellbeing. Free tests, courses and tools, created and reviewed by a clinical psychologist.',
             'Mundos': 'Worlds', 'Mente y tests': 'Mind and tests', 'Universidades y carreras': 'Universities and degrees', 'Salud y día a día': 'Health and everyday life',
             'Cursos': 'Courses', 'Dinero, ingresos y vivienda': 'Money, income and housing', 'Orientación vocacional': 'Career guidance', 'Conocimiento': 'Knowledge',
-            'Biblioteca de libros': 'Book library', 'Libros recomendados': 'Recommended books', 'Artículos': 'Articles (Spanish)', 'Frases': 'Quotes (Spanish)',
+            'Biblioteca de libros': 'Book library', 'Libros recomendados': 'Recommended books', 'Guías AURZANE': 'AURZANE guides', 'Artículos': 'Articles (Spanish)', 'Frases': 'Quotes (Spanish)',
             'Mi AURZANE': 'My AURZANE', 'Sobre AURZANE': 'About AURZANE', 'Política editorial': 'Editorial policy', 'Contacto': 'Contact', 'Mapa del sitio': 'Site map',
             'Apoya AURZANE': 'Support AURZANE', 'Privacidad': 'Privacy', 'Condiciones de uso': 'Terms of use', 'Aviso legal': 'Legal notice',
             '¿Algo no funciona en esta página?': 'Something not working on this page?', 'Avísanos': 'Let us know', '¿Algo no funciona en esta página? Avísanos': 'Something not working on this page? Let us know' };
@@ -332,7 +332,7 @@
             'Psicologia, aprendizagem e bem-estar com base científica. Testes, cursos e ferramentas gratuitos, criados e revisados por um psicólogo clínico.',
           'Mundos': 'Mundos', 'Mente y tests': 'Mente e testes', 'Universidades y carreras': 'Universidades e cursos', 'Salud y día a día': 'Saúde e dia a dia',
           'Cursos': 'Cursos', 'Dinero, ingresos y vivienda': 'Dinheiro, renda e moradia', 'Orientación vocacional': 'Orientação vocacional', 'Conocimiento': 'Conhecimento',
-          'Biblioteca de libros': 'Biblioteca de livros', 'Libros recomendados': 'Livros recomendados', 'Artículos': 'Artigos (em espanhol)', 'Frases': 'Frases (em espanhol)',
+          'Biblioteca de libros': 'Biblioteca de livros', 'Libros recomendados': 'Livros recomendados', 'Guías AURZANE': 'Guias AURZANE', 'Artículos': 'Artigos (em espanhol)', 'Frases': 'Frases (em espanhol)',
           'Sobre AURZANE': 'Sobre o AURZANE', 'Política editorial': 'Política editorial', 'Contacto': 'Contato', 'Mapa del sitio': 'Mapa do site',
           'Apoya AURZANE': 'Apoie o AURZANE', 'Privacidad': 'Privacidade', 'Condiciones de uso': 'Termos de uso', 'Aviso legal': 'Aviso legal',
           '¿Algo no funciona en esta página?': 'Algo não funciona nesta página?', 'Avísanos': 'Avise-nos', '¿Algo no funciona en esta página? Avísanos': 'Algo não funciona nesta página? Avise-nos' };
