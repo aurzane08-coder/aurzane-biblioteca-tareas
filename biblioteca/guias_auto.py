@@ -69,14 +69,14 @@ def poner(pagina, titulo, g):
 
 guias = json.load(open(F, encoding='utf-8')) if os.path.exists(F) else {}
 # 1) fichas que aún no tienen guía, en orden de impresiones en Google
-sin = remoto(f'cd {DIR} && grep -L "class=\\"bloque guia" ref-*.html').split()
+sin = remoto(f'cd {DIR} && grep -L "class=\\"bloque guia" *.html').split()   # 21/12/2026: también las de dominio público (Marianela es de las más visitadas)
 imp = {}
 try:
     for u, c, i, *_ in json.load(open(os.path.join(R, 'seo', 'resumen.json'), encoding='utf-8')).get('paginas', []):
-        m = re.search(r'ref-[a-z0-9-]+', u)
-        if m: imp[m.group(0) + '.html'] = imp.get(m.group(0) + '.html', 0) + i
+        m = re.search(r'/biblioteca/libro/([a-z0-9-]+)\.html', u)
+        if m: imp[m.group(1) + '.html'] = imp.get(m.group(1) + '.html', 0) + i
 except Exception as e: print('seo', e)
-sin.sort(key=lambda f: (-imp.get(f, 0), f))
+sin.sort(key=lambda f: (-imp.get(f, 0), not f.startswith('ref-'), f))
 print('fichas sin guía:', len(sin), '| guías guardadas:', len(guias))
 # 2) volver a poner las guías guardadas que un despliegue haya quitado
 pend = [f for f in sin if f in guias]

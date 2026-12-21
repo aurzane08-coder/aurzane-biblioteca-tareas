@@ -1,0 +1,465 @@
+# -*- coding: utf-8 -*-
+"""Lecturas escolares de AURZANE (21/12/2026): guías de lectura de las obras que se mandan leer en el colegio y el instituto.
+Las fichas de libros son lo que más visitas trae de Google (sobre todo estudiantes que buscan Marianela, El árbol de la ciencia…).
+Trabaja solo, por la noche y por fases:
+  demanda   mide en el autocompletado de Google si la gente busca «resumen de <obra>», «<obra> personajes»… (sin IA, rápido)
+  ampliar   (domingos) la IA propone lecturas por país y curso; solo entran las que tienen búsquedas
+  escribir  la IA escribe las guías de las obras más buscadas (MAX por pasada); una segunda pasada las puntúa y solo se publican con 8/10
+  publicar  rehace todas las páginas (sin IA), la portada de lecturas y el sitemap, y sube solo lo que cambió
+Páginas: aurzane.com/biblioteca/lecturas/<obra>/ con resumen, argumento por partes, personajes, temas, contexto, lectura desde la
+psicología, preguntas tipo examen y un apartado para el aula (actividades, hoja imprimible para el alumno y enlace para el aula virtual).
+Fotos reales del banco (sin repetir en la página) y portadas de Open Library. Nunca borra: copia previa en eliminar/lecturas-FECHA."""
+import os, re, sys, json, html, time, random, hashlib, unicodedata, subprocess, datetime, urllib.request, urllib.parse, urllib.error
+R = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(R)
+sys.path.insert(0, os.path.join(RAIZ, 'ai')); from ia_respaldo import generar as _respaldo
+sys.path.insert(0, R); from semilla import S as SEMILLA
+SSH = os.environ.get('SSH', ''); DEST = os.environ.get('SG_DEST', '')
+WEB = 'www/aurzane.com/public_html'; DIRW = WEB + '/biblioteca/lecturas'; URL = 'https://aurzane.com/biblioteca/lecturas/'
+HOY = datetime.date.today(); ANIO = HOY.year
+MAX = int(os.environ.get('MAX', '6')); FASES = (sys.argv[1:] or ['demanda', 'escribir', 'publicar'])
+LISTA_F = os.path.join(R, 'lista.json'); GUIAS_D = os.path.join(R, 'guias'); EST_F = os.path.join(R, 'estado.json')
+os.makedirs(GUIAS_D, exist_ok=True)
+E = lambda s: html.escape(str(s or ''), quote=True)
+
+
+def nrm(t):
+    t = unicodedata.normalize('NFD', str(t).lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
+
+
+slug = lambda t: nrm(t).replace(' ', '-')[:70]
+leer = lambda f, d: json.load(open(f, encoding='utf-8')) if os.path.exists(f) else d
+guardar = lambda f, v: json.dump(v, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def remoto(orden, entrada=None, t=180):
+    if not SSH: return ''
+    return subprocess.run(SSH.split() + [DEST, orden], capture_output=True, text=True, timeout=t, input=entrada).stdout
+
+
+def remoto_bin(orden, datos):
+    return subprocess.run(SSH.split() + [DEST, orden], capture_output=True, timeout=120, input=datos).stdout.decode('utf-8', 'replace')
+
+
+def http(url, datos=None, cab=None, t=40):
+    req = urllib.request.Request(url, json.dumps(datos).encode() if datos is not None else None, {'User-Agent': 'Mozilla/5.0 (AURZANE lecturas)', **(cab or {})})
+    with urllib.request.urlopen(req, timeout=t) as r: return r.read()
+
+
+def ia(prompt, temp=0.3):
+    k = os.environ.get('GEMINI_API_KEY', '')
+    for m in ('gemini-flash-latest', 'gemini-flash-lite-latest'):
+        if not k: break
+        try:
+            j = json.loads(http(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}',
+                                {'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': temp, 'responseMimeType': 'application/json'}},
+                                {'Content-Type': 'application/json'}, 150))
+            return json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+        except Exception as e: print('IA', m, str(e)[:90])
+    t = _respaldo(prompt, json_mode=True)
+    try: return json.loads(t[min([i for i in (t.find('{'), t.find('[')) if i >= 0]):]) if t else None
+    except Exception as e: print('respaldo IA', str(e)[:90]); return None
+
+
+# ------------------------------------------------------------------ lista de obras
+lista = leer(LISTA_F, {})
+for t, a, p, c in SEMILLA:
+    x = lista.setdefault(slug(t), {'t': t, 'a': a, 'paises': p, 'cursos': c, 'origen': 'semilla'})
+    x.update(t=t, a=a); x['paises'] = sorted(set(x.get('paises', [])) | set(p)); x['cursos'] = sorted(set(x.get('cursos', [])) | set(c))
+
+
+def sugerencias(q):
+    try:
+        j = json.loads(http('https://suggestqueries.google.com/complete/search?client=firefox&hl=es&q=' + urllib.parse.quote(q), t=15).decode('utf-8', 'replace'))
+        return j[1] if isinstance(j, list) and len(j) > 1 else []
+    except Exception as e: print('autocompletado', q, str(e)[:60]); return None
+
+
+def demanda(x):
+    """Cuántas búsquedas sobre la obra sugiere Google (0 = nadie la busca). También guarda las búsquedas, que se usan para las preguntas."""
+    clave = nrm(x['t']); pal = [w for w in clave.split() if len(w) > 2] or clave.split()
+    total, vistas = 0, []
+    for q in (f'resumen de {x["t"]}', f'{x["t"]} personajes', f'{x["t"]} resumen por capitulos', f'{x["t"]} analisis'):
+        s = sugerencias(q)
+        if s is None: return None
+        for v in s:
+            nv = nrm(v)
+            if all(w in nv for w in pal[:3]):
+                total += 1
+                if v not in vistas: vistas.append(v)
+        time.sleep(0.6)
+    return total, vistas[:20]
+
+
+if 'demanda' in FASES:
+    n = 0
+    for k, x in sorted(lista.items(), key=lambda z: z[1].get('dem_fecha', '')):
+        if x.get('dem_fecha', '') >= (HOY - datetime.timedelta(days=30)).isoformat(): continue
+        r = demanda(x)
+        if r is None: break
+        x['dem'], x['busquedas'] = r; x['dem_fecha'] = HOY.isoformat(); n += 1
+        if n >= 400: break
+    print('demanda medida en', n, 'obras')
+    guardar(LISTA_F, lista)
+
+if 'ampliar' in FASES:
+    for pais, curso in (('España', 'ESO'), ('España', 'Bachillerato'), ('España', 'Primaria'), ('México', 'secundaria y preparatoria'), ('Perú', 'secundaria (plan lector)'),
+                        ('Ecuador', 'educación general básica y bachillerato'), ('Colombia', 'secundaria'), ('Argentina', 'secundaria'), ('Chile', 'enseñanza media'),
+                        ('Estados Unidos (estudiantes hispanohablantes)', 'high school, en español')):
+        r = ia(f'Lista 40 obras literarias que se mandan leer con frecuencia en {pais}, en {curso}: lecturas obligatorias, del plan lector o muy habituales en clase. '
+               'Solo obras que existen de verdad y que conoces con seguridad, con su título habitual en español. Responde JSON: [{"t": "título", "a": "autor"}]', 0.2)
+        if not isinstance(r, list): print('ampliar: sin respuesta para', pais); continue
+        nuevas = 0
+        for o in r[:40]:
+            if not isinstance(o, dict) or not o.get('t') or not o.get('a'): continue
+            k = slug(o['t'])
+            if k in lista:
+                if pais not in lista[k]['paises']: lista[k]['paises'].append(pais.split(' (')[0])
+                continue
+            x = {'t': o['t'].strip(), 'a': o['a'].strip(), 'paises': [pais.split(' (')[0]], 'cursos': [curso], 'origen': 'ia'}
+            d = demanda(x)
+            if d is None: break
+            if d[0] >= 2: x['dem'], x['busquedas'] = d; x['dem_fecha'] = HOY.isoformat(); lista[k] = x; nuevas += 1
+        print('ampliar', pais, '+', nuevas)
+        guardar(LISTA_F, lista)
+
+
+# ------------------------------------------------------------------ escribir guías
+PROMPT = '''Eres profesor de Lengua y Literatura y psicólogo, y escribes guías de lectura para AURZANE, una web educativa en español.
+Obra: «{t}», de {a}. Se lee en {p} ({c}). Lo que la gente busca sobre ella: {b}.
+Si no conoces bien esta obra concreta (argumento, personajes y final), responde solo {{"conozco": false}}.
+Si la conoces, escribe en español de España, con tus palabras, claro para un estudiante de 14 a 18 años. Sin citas literales del libro,
+sin rayas largas y sin inventar nada: si no estás seguro de un dato (fecha, capítulo, nombre), no lo pongas.
+Responde JSON:
+{{"conozco": true,
+ "anio": "año de publicación si lo sabes con seguridad, si no cadena vacía",
+ "genero": "novela, teatro, poesía, cuento, ensayo…",
+ "movimiento": "movimiento o época literaria, breve",
+ "breve": "resumen de 120 a 170 palabras, con el final",
+ "partes": [{{"titulo": "nombre de la parte (por ejemplo «Planteamiento» o «Capítulos 1 a 5» solo si lo sabes)", "texto": "60 a 120 palabras"}}],  (de 4 a 7)
+ "personajes": [{{"nombre": "…", "texto": "30 a 60 palabras: quién es, cómo es y qué cambia en él"}}],  (de 4 a 9)
+ "temas": [{{"tema": "…", "texto": "40 a 70 palabras"}}],  (de 4 a 6)
+ "contexto": "70 a 110 palabras sobre el autor y la época, y por qué importa para entender la obra",
+ "estilo": "50 a 90 palabras sobre la forma: narrador, estructura, lenguaje, recursos",
+ "psico": "70 a 110 palabras: qué ayuda a entender la obra sobre la mente, las emociones o las relaciones, desde la psicología basada en la evidencia",
+ "examen": [["pregunta tipo examen", "respuesta modelo de 30 a 70 palabras"]],  (6)
+ "actividades": ["actividad para clase, una o dos frases"],  (4)
+ "hoja": ["pregunta abierta para que el alumno responda por escrito"],  (6)
+ "faq": [["pregunta que la gente busca", "respuesta de 25 a 60 palabras"]]  (4, basadas en lo que busca la gente)
+}}'''
+
+REVISA = '''Eres catedrático de literatura. Revisa esta guía de lectura de «{t}», de {a}. Comprueba que el argumento, el final, los personajes y los datos
+son correctos y que no hay nada inventado ni citas literales largas. Responde JSON: {{"nota": número de 0 a 10, "errores": ["error concreto"]}}
+Guía: {g}'''
+
+
+def valida(g):
+    try:
+        return (g.get('conozco') is True and 600 <= len(g['breve']) <= 1500 and 4 <= len(g['partes']) <= 8 and all(p.get('titulo') and len(p.get('texto', '')) > 150 for p in g['partes'])
+                and 4 <= len(g['personajes']) <= 10 and all(p.get('nombre') and p.get('texto') for p in g['personajes']) and 3 <= len(g['temas']) <= 7
+                and all(p.get('tema') and p.get('texto') for p in g['temas']) and len(g['contexto']) > 250 and len(g['estilo']) > 200 and len(g['psico']) > 250
+                and len(g['examen']) >= 5 and all(isinstance(q, list) and len(q) == 2 for q in g['examen']) and len(g['actividades']) >= 3 and len(g['hoja']) >= 4
+                and len(g['faq']) >= 3 and all(isinstance(q, list) and len(q) == 2 for q in g['faq']))
+    except Exception: return False
+
+
+def limpia(v):
+    if isinstance(v, str): return re.sub(r'\s*—\s*', ', ', v).replace('–', '-').strip()
+    if isinstance(v, list): return [limpia(x) for x in v]
+    if isinstance(v, dict): return {k: limpia(x) for k, x in v.items()}
+    return v
+
+
+if 'escribir' in FASES:
+    hechas, fallos = 0, 0
+    pend = [(k, x) for k, x in lista.items() if not os.path.exists(os.path.join(GUIAS_D, k + '.json')) and x.get('dem', 0) >= 1
+            and x.get('saltar_hasta', '') <= HOY.isoformat()]
+    pend.sort(key=lambda z: (-z[1].get('dem', 0), z[1]['origen'] != 'semilla', z[0]))
+    print('obras pendientes con búsquedas:', len(pend))
+    for k, x in pend:
+        if hechas >= MAX or fallos >= 2: break
+        g = ia(PROMPT.format(t=x['t'], a=x['a'], p=', '.join(x['paises']), c=', '.join(x['cursos']), b='; '.join(x.get('busquedas', [])[:12]) or 'resumen y personajes'))
+        if g is None: fallos += 1; continue
+        if isinstance(g, dict) and g.get('conozco') is False:
+            x['saltar_hasta'] = (HOY + datetime.timedelta(days=90)).isoformat(); print('la IA no conoce la obra:', x['t']); continue
+        if not valida(g):
+            x['saltar_hasta'] = (HOY + datetime.timedelta(days=3)).isoformat(); print('guía incompleta, se reintenta otro día:', x['t']); continue
+        g = limpia(g); time.sleep(4)
+        rv = ia(REVISA.format(t=x['t'], a=x['a'], g=json.dumps(g, ensure_ascii=False)[:14000]), 0.1)
+        nota = rv.get('nota') if isinstance(rv, dict) else None
+        if not isinstance(nota, (int, float)): fallos += 1; continue
+        if nota < 8:
+            x['saltar_hasta'] = (HOY + datetime.timedelta(days=14)).isoformat(); print('nota', nota, 'no se publica:', x['t'], (rv.get('errores') or [])[:2]); continue
+        g.pop('conozco', None); g.update(t=x['t'], a=x['a'], paises=x['paises'], cursos=x['cursos'], nota=nota, fecha=HOY.isoformat())
+        guardar(os.path.join(GUIAS_D, k + '.json'), g); hechas += 1; fallos = 0
+        print('guía nueva:', x['t'], 'nota', nota); time.sleep(4)
+    guardar(LISTA_F, lista)
+    print(f'::notice title=Lecturas escolares::{hechas} guías nuevas')
+
+
+# ------------------------------------------------------------------ publicar
+BANCO = leer(os.path.join(RAIZ, 'banco', 'banco.json'), {})
+def fotos(cats):
+    out = []
+    for m, c in cats:
+        out += [dict(f, _c=c) for f in BANCO.get(m, {}).get(c, [])]
+    return out
+F_HERO = fotos([('learn', 'libros'), ('learn', 'lectura'), ('nexus', 'biblioteca'), ('learn', 'escritura')])
+F_PSI = fotos([('mind', 'emociones'), ('mind', 'calma'), ('mind', 'adolescentes'), ('mind', 'amistad'), ('general', 'luz'), ('general', 'camino')])
+F_AULA = fotos([('learn', 'aula'), ('learn', 'estudiar'), ('learn', 'apuntes'), ('nexus', 'clase'), ('nexus', 'estudiantes')])
+
+
+def elige(lista_f, k, usadas):
+    if not lista_f: return None
+    h = int(hashlib.md5(k.encode()).hexdigest(), 16)
+    for i in range(len(lista_f)):
+        f = lista_f[(h + i) % len(lista_f)]
+        if f['r'] not in usadas: usadas.add(f['r']); return f
+    return None
+
+
+src = lambda f, w=1600: f['r'] + ('&' if '?' in f['r'] else '?') + f'w={w}&q=70&auto=format&fit=crop'
+cred = lambda f: f'Foto: {E(f.get("a", ""))} / Unsplash' if f else ''
+
+CSS = '''
+:root{--lt-fondo:#F6F3EC;--lt-tinta:#14201B;--lt-suave:#4A5852;--lt-linea:#E2DCCD;--lt-tarj:#FFFFFF;
+--az:#A9C6F5;--az2:#2457B0;--am:#F2D06B;--am2:#7A5B00;--vi:#C9B2F7;--vi2:#6A41C4;--na:#F5A05A;--na2:#A84B0C;--ar:#E8DFC9;--ar2:#6B5E40;--arc:#7A6136;--ve:#1F5C47}
+html[data-tema="oscuro"]{--lt-fondo:#101A16;--lt-tinta:#ECE7DA;--lt-suave:#B3BDB6;--lt-linea:#2A3A33;--lt-tarj:#17241F;--az2:#9FC3FF;--am2:#F2C14E;--vi2:#C9B2F7;--na2:#F5A05A;--ar2:#E8DFC9;--arc:#E2C58A;--ve:#8FD3B5}
+body{background:var(--lt-fondo);color:var(--lt-tinta);margin:0;font-family:"Instrument Sans",system-ui,sans-serif}
+.lt{max-width:1240px;margin:0 auto;padding:0 24px}
+.lt h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(1.5rem,2.4vw,2rem);margin:0 0 14px}
+.lt p,.lt li{line-height:1.6;font-size:.95rem}
+.lt-hero{position:relative;color:#F7F4EC;background:#0F241D center/cover no-repeat;border-radius:0 0 26px 26px;overflow:hidden}
+.lt-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,36,29,.95) 30%,rgba(15,36,29,.45))}
+.lt-hero .lt{position:relative;display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center;padding-top:56px;padding-bottom:48px}
+.lt-hero h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:6px 0 12px}
+.lt-hero .lt-sub{margin:0;border:0;padding:0;background:none;font-size:1.05rem;opacity:.92;max-width:62ch}
+.lt-hero .ruta a{color:#F7F4EC;opacity:.85;text-decoration:none;font-size:.85rem;display:inline-block;padding:6px 0}
+.lt-hero .ruta a:hover{text-decoration:underline}
+.lt-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.lt-chips li{background:rgba(247,244,236,.14);border:1px solid rgba(247,244,236,.25);border-radius:999px;padding:6px 12px;font-size:.85rem}
+.lt-port{width:220px;aspect-ratio:2/3;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);background:linear-gradient(160deg,#2457B0,#0F241D);display:flex;align-items:flex-end}
+.lt-port img{width:100%;height:100%;object-fit:cover;display:block}
+.lt-port span{padding:16px;font-family:"Bodoni Moda",Georgia,serif;font-size:1.3rem;color:#F7F4EC}
+.lt-cred{position:absolute;right:14px;bottom:8px;font-size:.7rem;opacity:.7;color:#F7F4EC}
+.lt-ir{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+.lt-ir a,.lt-ir button{font:inherit;cursor:pointer;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--ve);background:var(--lt-tarj);border:1px solid var(--lt-linea);border-radius:999px;padding:9px 16px;min-height:22px}
+.lt-ir a:hover,.lt-ir button:hover,.lt-ir button[aria-pressed="true"]{border-color:var(--ve);background:color-mix(in srgb,var(--ve) 12%,var(--lt-tarj))}
+.lt-sec.t{border-radius:22px;padding:26px 26px 20px;background:color-mix(in srgb,var(--tc) 28%,var(--lt-fondo));border:1px solid color-mix(in srgb,var(--tc) 35%,var(--lt-linea));border-top:5px solid var(--tc2)}
+.t-az{--tc:var(--az);--tc2:var(--az2)}.t-am{--tc:var(--am);--tc2:var(--am2)}.t-vi{--tc:var(--vi);--tc2:var(--vi2)}.t-ar{--tc:var(--ar);--tc2:#A8874A}.t-ve{--tc:#9FD8C2;--tc2:#2E8A68}
+.lt-sec.t>h2{color:var(--lt-tinta)}
+.lt-sec{margin:34px 0}
+.lt-dos{display:grid;grid-template-columns:1.25fr 1fr;gap:22px}
+.lt-caja{border-radius:18px;padding:24px 26px;background:var(--lt-tarj);border:1px solid var(--lt-linea);border-top:5px solid var(--c2,var(--ve))}
+.lt-caja.az{--c2:var(--az2);background:color-mix(in srgb,var(--az) 16%,var(--lt-tarj))}
+.lt-caja.am{--c2:var(--am2);background:color-mix(in srgb,var(--am) 14%,var(--lt-tarj))}
+.lt-caja.vi{--c2:var(--vi2);background:color-mix(in srgb,var(--vi) 14%,var(--lt-tarj))}
+.lt-caja.ar{--c2:var(--arc);background:color-mix(in srgb,var(--ar) 30%,var(--lt-tarj))}
+.lt-caja h3{margin:0 0 8px;font-size:1.08rem;color:var(--c2)}
+.lt-partes details{background:var(--lt-tarj);border:1px solid var(--lt-linea);border-left:5px solid var(--az2);border-radius:14px;margin:0 0 10px}
+.lt-partes summary{cursor:pointer;padding:15px 18px;font-weight:600;list-style:none;display:flex;gap:12px;align-items:center}
+.lt-partes summary::-webkit-details-marker{display:none}
+.lt-partes summary b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:color-mix(in srgb,var(--az) 45%,var(--lt-tarj));color:var(--az2);font-size:.85rem;flex:none}
+.lt-partes details p{padding:0 20px 16px 60px;margin:0}
+.lt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.lt-pers{display:flex;gap:14px;background:var(--lt-tarj);border:1px solid var(--lt-linea);border-radius:16px;padding:18px}
+.lt-pers .av{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#14201B}
+.lt-pers h3{margin:0 0 4px;font-size:1rem}.lt-pers p{margin:0;font-size:.9rem}
+.lt-tema{background:color-mix(in srgb,var(--am) 14%,var(--lt-tarj));border:1px solid var(--lt-linea);border-top:5px solid var(--am2);border-radius:16px;padding:18px}
+.lt-tema h3{margin:0 0 6px;font-size:1rem;color:var(--am2)}.lt-tema p{margin:0;font-size:.9rem}
+.lt-banda{position:relative;border-radius:22px;overflow:hidden;color:#F7F4EC;background:#0F241D center/cover no-repeat}
+.lt-banda:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,36,29,.94) 35%,rgba(15,36,29,.55))}
+.lt-banda>div{position:relative;padding:34px 36px;max-width:780px}
+.lt-banda h2{color:#F7F4EC}.lt-banda .lt-cred{position:absolute}
+.lt-faq details{background:var(--lt-tarj);border:1px solid var(--lt-linea);border-radius:14px;margin:0 0 10px}
+.lt-faq summary{cursor:pointer;padding:15px 18px;font-weight:600}
+.lt-faq details p{margin:0;padding:0 18px 16px}
+.lt-aula{border-radius:22px;padding:30px;background:color-mix(in srgb,var(--na) 16%,var(--lt-tarj));border:1px solid var(--lt-linea);border-top:5px solid var(--na2)}
+.lt-aula h2{color:var(--na2)}
+.lt-aula ol{padding-left:20px}
+.lt-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;align-items:center}
+.lt-btn{font:inherit;font-weight:600;font-size:.92rem;min-height:42px;padding:0 18px;border-radius:999px;border:0;cursor:pointer;background:var(--ve);color:#F7F4EC;text-decoration:none;display:inline-flex;align-items:center}
+html[data-tema="oscuro"] .lt-btn{color:#0F241D}
+html[data-tema="oscuro"] .lt-btn.sec{color:var(--na2)}
+html[data-tema="oscuro"] .lt-caja.ar{background:color-mix(in srgb,var(--ar) 10%,var(--lt-tarj))}
+.lt-btn.sec{background:transparent;color:var(--na2);border:2px solid var(--na2)}
+.lt-btn:focus-visible,.lt-ir a:focus-visible,summary:focus-visible{outline:3px solid var(--az2);outline-offset:2px}
+.lt-ok{font-size:.88rem;color:var(--ve);font-weight:600}
+.lt-mas{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.lt-mas a{text-decoration:none;color:inherit;background:var(--lt-tarj);border:1px solid var(--lt-linea);border-radius:14px;overflow:hidden;display:block}
+.lt-mas a:hover{border-color:var(--ve)}
+.lt-mas .pt{aspect-ratio:2/3;background:linear-gradient(160deg,var(--az2),#0F241D);display:flex;align-items:flex-end;color:#F7F4EC;font-family:"Bodoni Moda",Georgia,serif;padding:12px;box-sizing:border-box}
+.lt-mas .pt img{width:100%;height:100%;object-fit:cover}
+.lt-mas .pt.ci{padding:0}
+.lt-mas b{display:block;padding:10px 12px 2px;font-size:.92rem}.lt-mas small{display:block;padding:0 12px 12px;color:var(--lt-suave)}
+footer.site a{text-decoration:none;font-weight:600}footer.site a:hover{text-decoration:underline}
+.lt-firma{font-size:.85rem;color:var(--lt-suave);border-top:1px solid var(--lt-linea);padding-top:14px;margin:40px 0}
+.lt-hoja{display:none}
+@media (max-width:860px){.lt-hero .lt{grid-template-columns:1fr}.lt-port{width:150px}.lt-dos{grid-template-columns:1fr}.lt-banda>div{padding:26px 22px}.lt-partes details p{padding-left:20px}}
+@media print{body{background:#fff;color:#000}.topbar,.lt-hero,.lt-ir,.lt-sec,.lt-firma,footer,.az-pie,ins,#azDock{display:none!important}
+.lt-hoja{display:block!important;font-family:Georgia,serif;color:#000}.lt-hoja h1{font-size:20pt;margin:0 0 4pt}.lt-hoja .dat{display:flex;gap:30pt;margin:10pt 0 18pt}
+.lt-hoja ol li{margin:0 0 14pt;break-inside:avoid}.lt-hoja .ln{border-bottom:1px solid #999;height:20pt}}
+'''
+
+AV = ['#A9C6F5', '#F2D06B', '#C9B2F7', '#F5A05A', '#E8DFC9', '#9FD8C2']
+ADS = '<meta name="google-adsense-account" content="ca-pub-8763758728010451">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010451" crossorigin="anonymous"></script>\n'
+
+
+def cabeza(titulo, desc, url, img, ld):
+    return f'''<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://aurzane.com/aurzane-paleta.js"></script>
+<title>{E(titulo)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="AURZANE">
+<meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{E(img)}"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/biblioteca/biblioteca.css?v=20261025a">
+<link rel="stylesheet" href="/biblioteca/lecturas/lecturas.css?v={hashlib.md5(CSS.encode()).hexdigest()[:8]}">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+{ADS}</head>
+<body>
+<header class="topbar" data-nosnippet><div class="wrap"><a class="brand" href="https://aurzane.com/">AUR<b>Z</b>ANE</a>
+<nav class="topnav" aria-label="Principal"><a href="https://aurzane.com/">Inicio</a><a href="https://aurzane.com/articulos/">Artículos</a><a href="/biblioteca/">Biblioteca</a><a href="/biblioteca/lecturas/" aria-current="page">Lecturas escolares</a><a href="https://ovp.aurzane.com/">Test vocacional gratis</a></nav></div></header>
+'''
+
+
+PIE = '''<footer class="site"><div class="wrap"><p>AURZANE · Guías de lectura para estudiantes y docentes · <a href="/biblioteca/lecturas/">Todas las lecturas</a> · <a href="/biblioteca/">Biblioteca</a></p></div></footer>
+<script>document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){var u=location.origin+location.pathname,o=document.getElementById('ltOk');
+(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){o.textContent='Enlace copiado: pégalo en tu aula virtual.'},function(){o.textContent='Copia este enlace: '+u});});});
+document.querySelectorAll('[data-imprimir]').forEach(function(b){b.addEventListener('click',function(){window.print()})});</script>
+</body>
+</html>
+'''
+
+
+def portada_html(g, k, cls='lt-port'):
+    if g.get('_portada'): return f'<div class="{cls}"><img src="{URL}portadas/{k}.jpg" alt="Portada de {E(g["t"])}" loading="lazy"></div>'
+    return f'<div class="{cls}"><span>{E(g["t"])}</span></div>'
+
+
+def pagina(k, g, todas, ficha_libro):
+    usadas = set(); fh, fp, fa = elige(F_HERO, k, usadas), elige(F_PSI, k, usadas), elige(F_AULA, k, usadas)
+    url = URL + k + '/'
+    titulo = f'{g["t"]}, de {g["a"]}: resumen, personajes y análisis'
+    if len(titulo) > 70: titulo = f'{g["t"]}: resumen, personajes y análisis'
+    desc = re.sub(r'\s+', ' ', g['breve'])[:150].rsplit(' ', 1)[0] + '… Resumen por partes, personajes, temas y preguntas de examen.'
+    cursos = ', '.join(g.get('cursos', [])); paises = ', '.join(g.get('paises', []))
+    chips = [x for x in (g.get('genero', '').capitalize(), g.get('anio', ''), g.get('movimiento', ''), f'Se lee en {cursos}' if cursos else '') if x]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Article', 'headline': titulo, 'inLanguage': 'es', 'url': url, 'image': src(fh) if fh else '', 'datePublished': g['fecha'],
+         'author': {'@type': 'Organization', 'name': 'AURZANE'}, 'about': {'@type': 'Book', 'name': g['t'], 'author': {'@type': 'Person', 'name': g['a']}}},
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in g['faq']]},
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(
+            [('Inicio', 'https://aurzane.com/'), ('Biblioteca', 'https://aurzane.com/biblioteca/'), ('Lecturas escolares', URL), (g['t'], url)])]}]}
+    h = cabeza(titulo, desc, url, src(fh, 1200) if fh else '', ld)
+    h += f'''<main>
+<section class="lt-hero" style="background-image:url('{src(fh) if fh else ''}')"><div class="lt">
+<div><nav class="ruta" aria-label="Ruta"><a href="/biblioteca/">Biblioteca</a> / <a href="/biblioteca/lecturas/">Lecturas escolares</a></nav>
+<h1>{E(g["t"])}</h1><p class="lt-sub">{E(g["a"])}. Resumen, argumento por partes, personajes, temas y preguntas de examen, con ideas para el aula.</p>
+<ul class="lt-chips">{''.join(f'<li>{E(c)}</li>' for c in chips)}</ul></div>
+{portada_html(g, k)}</div><span class="lt-cred">{cred(fh)}</span></section>
+<div class="lt">
+<nav class="lt-ir" aria-label="En esta guía"><a href="#resumen">Resumen</a><a href="#argumento">Argumento</a><a href="#personajes">Personajes</a><a href="#temas">Temas</a><a href="#examen">Preguntas de examen</a><a href="#aula">Para el aula</a></nav>
+<section class="lt-sec lt-dos t t-ve" id="resumen"><div class="lt-caja az"><h2>Resumen de {E(g["t"])}</h2><p>{E(g["breve"])}</p></div>
+<div class="lt-caja ar"><h3>Contexto y autor</h3><p>{E(g["contexto"])}</p><h3 style="margin-top:16px">Estilo y forma</h3><p>{E(g["estilo"])}</p></div></section>
+<section class="lt-sec lt-partes t t-az" id="argumento"><h2>Argumento por partes</h2>
+{''.join(f'<details{" open" if i == 0 else ""}><summary><b>{i + 1}</b>{E(p["titulo"])}</summary><p>{E(p["texto"])}</p></details>' for i, p in enumerate(g["partes"]))}</section>
+<section class="lt-sec t t-vi" id="personajes"><h2>Personajes</h2><div class="lt-grid">
+{''.join(f'<div class="lt-pers"><span class="av" style="background:{AV[i % len(AV)]}" aria-hidden="true">{E(p["nombre"].strip()[:1].upper())}</span><div><h3>{E(p["nombre"])}</h3><p>{E(p["texto"])}</p></div></div>' for i, p in enumerate(g["personajes"]))}</div></section>
+<section class="lt-sec t t-am" id="temas"><h2>Temas principales</h2><div class="lt-grid">
+{''.join(f'<div class="lt-tema"><h3>{E(p["tema"])}</h3><p>{E(p["texto"])}</p></div>' for p in g["temas"])}</div></section>
+<section class="lt-sec lt-banda" style="background-image:url('{src(fp) if fp else ''}')"><div><h2>{E(g["t"])} desde la psicología</h2><p>{E(g["psico"])}</p>
+<p><a class="lt-btn" href="https://mind.aurzane.com/">Explorar AURZANE MIND</a></p></div><span class="lt-cred">{cred(fp)}</span></section>
+<section class="lt-sec lt-faq t t-vi" id="examen"><h2>Preguntas tipo examen</h2><p>Pulsa cada pregunta para ver una respuesta modelo.</p>
+{''.join(f'<details><summary>{E(q)}</summary><p>{E(r)}</p></details>' for q, r in g["examen"])}</section>
+<section class="lt-sec lt-aula" id="aula"><h2>Para el aula</h2><p>Ideas para trabajar {E(g["t"])} en clase:</p><ol>{''.join(f'<li>{E(a)}</li>' for a in g["actividades"])}</ol>
+<div class="lt-btns"><button class="lt-btn" type="button" data-imprimir>Imprimir hoja para el alumno</button><button class="lt-btn sec" type="button" data-copiar>Copiar enlace para el aula virtual</button><span class="lt-ok" id="ltOk" role="status"></span></div></section>
+'''
+    if ficha_libro:
+        h += f'<section class="lt-sec lt-caja vi"><h3>¿Quieres leerlo?</h3><p>{E(g["t"])} está en la biblioteca de AURZANE.</p><p><a class="lt-btn" href="{ficha_libro}">Ver el libro en la biblioteca</a></p></section>\n'
+    h += f'<section class="lt-sec lt-faq t t-ar"><h2>Preguntas frecuentes</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(r)}</p></details>" for q, r in g["faq"])}</section>\n'
+    rel = sorted([(kk, gg) for kk, gg in todas.items() if kk != k], key=lambda z: (-len(set(z[1].get('paises', [])) & set(g.get('paises', []))) - len(set(z[1].get('cursos', [])) & set(g.get('cursos', []))), z[0]))[:6]
+    if rel:
+        h += '<section class="lt-sec t t-ve"><h2>Más lecturas</h2><div class="lt-mas">' + ''.join(
+            f'<a href="{URL}{kk}/">{portada_html(gg, kk, "pt ci" if gg.get("_portada") else "pt")}<b>{E(gg["t"])}</b><small>{E(gg["a"])}</small></a>' for kk, gg in rel) + '</div></section>\n'
+    h += f'<p class="lt-firma">Guía de lectura propia de AURZANE, elaborada con ayuda de IA y revisada con un segundo control de calidad. Edición {ANIO}. Si ves un error, <a href="/contacto.html">escríbenos</a>.</p>\n</div>\n'
+    h += (f'<section class="lt-hoja"><h1>{E(g["t"])}</h1><p>{E(g["a"])}</p><div class="dat"><span>Nombre: ______________________</span><span>Curso: __________</span><span>Fecha: __________</span></div>'
+          '<ol>' + ''.join(f'<li>{E(q)}<div class="ln"></div><div class="ln"></div><div class="ln"></div></li>' for q in g['hoja']) + '</ol><p>aurzane.com/biblioteca/lecturas</p></section>\n')
+    return h + '</main>\n' + PIE
+
+
+def indice(todas):
+    usadas = set(); fh = elige(F_HERO, 'indice-lecturas', usadas)
+    n = len(todas); nr = n if n < 10 else (n // 10) * 10
+    paises = sorted({p for g in todas.values() for p in g.get('paises', [])})
+    titulo = 'Lecturas escolares: resúmenes, personajes y análisis | AURZANE'
+    desc = f'Guías de lectura de {nr}{"+" if n >= 10 else ""} obras que se leen en el colegio y el instituto: resumen, argumento por partes, personajes, temas y preguntas de examen.'
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Lecturas escolares', 'url': URL, 'inLanguage': 'es'}
+    h = cabeza(titulo, desc, URL, src(fh, 1200) if fh else '', ld)
+    h += f'''<main><section class="lt-hero" style="background-image:url('{src(fh) if fh else ''}')"><div class="lt" style="grid-template-columns:1fr">
+<div><nav class="ruta" aria-label="Ruta"><a href="/biblioteca/">Biblioteca</a></nav><h1>Lecturas escolares</h1>
+<p class="lt-sub">Guías para entender las obras que se leen en clase: resumen, argumento por partes, personajes, temas, preguntas de examen y una hoja imprimible para el aula.</p>
+<ul class="lt-chips"><li>{nr}{"+" if n >= 10 else ""} obras</li><li>España y Latinoamérica</li><li>Para estudiantes y docentes</li></ul></div></div><span class="lt-cred">{cred(fh)}</span></section>
+<div class="lt"><div class="lt-ir" role="group" aria-label="Filtrar por país"><button type="button" data-p="" aria-pressed="true">Todas</button>{"".join(f'<button type="button" data-p="{E(p)}" aria-pressed="false">{E(p)}</button>' for p in paises)}</div>
+<section class="lt-sec t t-ve"><div class="lt-mas" id="ltLista">'''
+    for kk, gg in sorted(todas.items(), key=lambda z: nrm(z[1]['t'])):
+        h += f'<a href="{URL}{kk}/" data-paises="{E("|".join(gg.get("paises", [])))}">{portada_html(gg, kk, "pt ci" if gg.get("_portada") else "pt")}<b>{E(gg["t"])}</b><small>{E(gg["a"])}</small></a>'
+    h += '''</div></section><p class="lt-firma">Guías propias de AURZANE, elaboradas con ayuda de IA y revisadas con un segundo control de calidad. Se añaden obras nuevas cada semana, empezando por las más buscadas.</p></div></main>
+<script>document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){var p=a.getAttribute('data-p');document.querySelectorAll('[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b===a)});
+document.querySelectorAll('#ltLista a').forEach(function(c){c.hidden=!!p&&c.getAttribute('data-paises').split('|').indexOf(p)<0;});});});</script>
+''' + PIE
+    return h
+
+
+def portada_ol(g):
+    """Portada real de Open Library (se descarga una vez y se sube al servidor)."""
+    try:
+        j = json.loads(http('https://openlibrary.org/search.json?' + urllib.parse.urlencode({'title': g['t'], 'author': g['a'].split(',')[0].split(' y ')[0], 'limit': 5, 'fields': 'cover_i,language'}), t=25))
+        for d in j.get('docs', []):
+            if d.get('cover_i'):
+                b = http(f'https://covers.openlibrary.org/b/id/{d["cover_i"]}-L.jpg?default=false', t=25)
+                if len(b) > 8000: return b
+    except Exception as e: print('portada', g['t'], str(e)[:60])
+    return None
+
+
+if 'publicar' in FASES and SSH:
+    est = leer(EST_F, {})
+    todas = {f[:-5]: json.load(open(os.path.join(GUIAS_D, f), encoding='utf-8')) for f in sorted(os.listdir(GUIAS_D)) if f.endswith('.json')}
+    hay = set(remoto(f'ls {DIRW}/portadas 2>/dev/null').split())
+    for k, g in todas.items():
+        if k + '.jpg' in hay: g['_portada'] = True; continue
+        if est.get('sin_portada', {}).get(k, '') > (HOY - datetime.timedelta(days=30)).isoformat(): continue
+        b = portada_ol(g); time.sleep(1)
+        if b and 'OK' in remoto_bin(f'mkdir -p {DIRW}/portadas && cat > {DIRW}/portadas/{k}.jpg && echo OK', b):
+            g['_portada'] = True
+        else: est.setdefault('sin_portada', {})[k] = HOY.isoformat()
+    # fichas de la biblioteca de la misma obra (para enlazar «leerlo»)
+    cat = remoto(f'cat {WEB}/biblioteca/catalogo.js')
+    fichas = {}
+    try:
+        c = json.loads(cat[cat.index('{'):cat.rindex('}') + 1])
+        for l in c.get('libros', []): fichas.setdefault(nrm(l['titulo']), f'/biblioteca/libro/{l["id"]}.html')
+    except Exception as e: print('catálogo', str(e)[:80])
+    archivos = {'lecturas.css': CSS, 'index.html': indice(todas)}
+    for k, g in todas.items(): archivos[f'{k}/index.html'] = pagina(k, g, todas, fichas.get(nrm(g['t'])))
+    archivos['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + f'<url><loc>{URL}</loc><lastmod>{HOY}</lastmod></url>\n'
+                               + ''.join(f'<url><loc>{URL}{k}/</loc><lastmod>{g["fecha"]}</lastmod></url>\n' for k, g in todas.items()) + '</urlset>\n')
+    hu = est.setdefault('huellas', {}); subidos = 0
+    for ruta, cont in archivos.items():
+        hh = hashlib.sha1(cont.encode()).hexdigest()[:16]
+        if hu.get(ruta) == hh: continue
+        dst = f'{DIRW}/{ruta}'; cp = f'www/aurzane.com/eliminar/lecturas-{HOY}/{ruta}'
+        r = remoto(f'if [ -f {dst} ] && [ ! -f {cp} ]; then mkdir -p "$(dirname {cp})" && cp -p {dst} {cp}; fi; mkdir -p "$(dirname {dst})" && cat > {dst}.tmp && mv {dst}.tmp {dst} && echo OK', cont)
+        if 'OK' in r: hu[ruta] = hh; subidos += 1
+    # el sitemap, en robots.txt (una vez)
+    remoto(f"grep -q 'biblioteca/lecturas/sitemap.xml' {WEB}/robots.txt || (mkdir -p www/aurzane.com/eliminar/lecturas-{HOY} && cp -p {WEB}/robots.txt www/aurzane.com/eliminar/lecturas-{HOY}/robots.txt && echo 'Sitemap: {URL}sitemap.xml' >> {WEB}/robots.txt)")
+    if subidos: remoto('site-tools-client domain-all update id=aurzane.com flush_cache=1 >/dev/null 2>&1; true')
+    est['publicadas'] = len(todas); guardar(EST_F, est)
+    print(f'::notice title=Lecturas escolares::{len(todas)} guías publicadas, {subidos} archivos subidos')

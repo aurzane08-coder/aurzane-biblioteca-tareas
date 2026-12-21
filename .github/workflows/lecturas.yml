@@ -1,0 +1,45 @@
+name: Lecturas escolares
+# 21/12/2026: guías de lectura de las obras que se leen en clase (lecturas/hacer.py).
+# Noche: mide qué obras busca la gente (autocompletado de Google), escribe guías con la IA (cupo sobrante) y publica.
+# Domingos: la IA propone más lecturas por país y curso (solo entran las que tienen búsquedas).
+on:
+  schedule:
+    - cron: '47 22 * * *'
+    - cron: '23 3 * * *'
+    - cron: '11 5 * * 0'
+  push:
+    paths: ['lecturas/hacer.py', 'lecturas/semilla.py']
+  workflow_dispatch:
+    inputs:
+      fases: { description: 'demanda escribir publicar ampliar', default: 'demanda escribir publicar' }
+      max: { description: 'guías por pasada', default: '8' }
+permissions: { contents: write }
+concurrency: lecturas
+jobs:
+  lecturas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MAX: ${{ inputs.max || (github.event_name == 'push' && '6' || '12') }}
+      FASES: ${{ inputs.fases || (github.event.schedule == '11 5 * * 0' && 'demanda ampliar publicar' || 'demanda escribir publicar') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u lecturas/hacer.py $FASES
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add lecturas/lista.json lecturas/guias lecturas/estado.json 2>/dev/null; git commit -qm "Lecturas escolares: demanda y guías" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

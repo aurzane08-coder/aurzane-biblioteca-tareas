@@ -589,7 +589,10 @@ def generar(G):
         cta = (f'<section class="cta"><b>¿Prefieres español?</b><p>Esta ficha también está en español.</p>'
                f'<a class="btn btn-luz" href="{url_es_us(u)}" hreflang="es" lang="es">Ver en español</a></section>')
         meta = [f'<li>📍 {E(lugar)}</li>'] + ([f'<li>🏛️ {E(tipo.capitalize())}</li>'] if tipo else []) + ([f'<li>✅ {pct(d["admision"])} acceptance rate</li>'] if d.get('admision') is not None else [])
-        tit = next((t for t in (f'{u["nombre"]}: acceptance rate, tuition and costs', f'{u["nombre"]}: admissions and tuition', f'{u["nombre"]}: admissions and costs') if len(t) <= 65), u['nombre'])
+        tit = next((t for t in ((f'{u["nombre"]}: {pct(d["admision"])} acceptance rate, tuition and costs' if d.get('admision') is not None else ''),
+                                (f'{u["nombre"]}: {pct(d["admision"])} acceptance, tuition, costs' if d.get('admision') is not None else ''),
+                                (f'{u["nombre"]}: {pct(d["admision"])} acceptance rate and costs' if d.get('admision') is not None else ''),
+                                f'{u["nombre"]}: acceptance rate, tuition and costs', f'{u["nombre"]}: admissions and tuition', f'{u["nombre"]}: admissions and costs') if t and len(t) <= 65), u['nombre'])
         partes = [x for x in (f'{pct(d["admision"])} acceptance rate' if d.get('admision') is not None else '', f'{usd(d["matricula_fuera"])} tuition' if d.get('matricula_fuera') is not None else '',
                               f'{usd(neto)} average net price' if neto is not None else '', f'{pct(d["graduacion_6"])} graduation rate' if d.get('graduacion_6') is not None else '') if x]
         desc = f'{u["nombre"]} ({lugar}): ' + ', '.join(partes) + '.'

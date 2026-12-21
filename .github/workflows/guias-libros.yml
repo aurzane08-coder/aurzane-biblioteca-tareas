@@ -4,6 +4,8 @@ name: Guías de libros (IA)
 on:
   schedule:
     - cron: '17 7 * * *'
+    - cron: '37 22 * * *'   # 21/12/2026: pasadas nocturnas con el cupo de IA que sobra
+    - cron: '37 2 * * *'
   workflow_run:
     workflows: ['Desplegar archivos a SiteGround']
     types: [completed]
@@ -26,7 +28,7 @@ jobs:
       SG_PASS: ${{ secrets.SG_PASS }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      GUIAS_DIA: ${{ github.event_name == 'workflow_run' && '0' || '4' }}
+      GUIAS_DIA: ${{ github.event_name == 'workflow_run' && '0' || (github.event.schedule == '17 7 * * *' && '4' || '20') }}
     steps:
       - uses: actions/checkout@v4
       - name: SSH
