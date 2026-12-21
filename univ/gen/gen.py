@@ -141,6 +141,7 @@ RANK = cargar_json('ranking.json') or {'dom': {}, 'nom': {}}
 # patrocinios (17/11/2026, etapa 4, tarea 46): solo los vigentes hoy; caducan solos
 PRECIO = (cargar_json('patrocinios.json') or {}).get('precio') or {}
 PINFO = cargar_json('paises_info.json') or {}
+INVEST = cargar_json('investigacion.json') or {}   # en qué investiga cada universidad (univ/investigacion.py, OpenAlex, 21/12/2026)
 UINFO = cargar_json('universidades_info.json') or {}   # «Sobre la universidad»: Wikidata y Wikipedia (univ/universidades_info.py, 29/11/2026)
 PAG_UNI = []
 CIU = cargar_json('ciudades_info.json') or {}   # «Vivir en [ciudad]»: Wikidata, Wikipedia y Banco Mundial (univ/ciudades.py)
@@ -1219,6 +1220,30 @@ def vivir_en(p, c, iso):
             + f'<p class="sub">{fuente}</p></section>')
 
 
+def bloque_investigacion(u, rk):
+    """En qué investiga (21/12/2026): áreas con su peso, líneas más fuertes y publicaciones por año, de OpenAlex (CC0).
+    Contenido propio de cada institución para las fichas que el detector de calidad marcaba como «hechas en serie»."""
+    x = INVEST.get(rk[5]) if rk and len(rk) > 5 else None
+    if not x or not x.get('campos'): return ''
+    nom = e(u['nombre'])
+    barras = ''.join(f'<li><span>{e(c)}</span><b>{v} %</b><i style="--v:{max(4, v)}%"></i></li>' for c, v in x['campos'])
+    lineas = x.get('lineas') or []
+    lin = (f'<p>Sus líneas más fuertes son {e(", ".join(lineas[:-1]))} y {e(lineas[-1])}.</p>' if len(lineas) > 1 else
+           f'<p>Su línea más fuerte es {e(lineas[0])}.</p>' if lineas else '')
+    anos = x.get('anos') or []
+    tabla = ('<table class="inv-anos"><thead><tr><th>Año</th><th>Publicaciones</th><th>Citas recibidas</th></tr></thead><tbody>'
+             + ''.join(f'<tr><td>{a}</td><td>{fmt(p_)}</td><td>{fmt(c_)}</td></tr>' for a, p_, c_ in anos) + '</tbody></table>') if anos else ''
+    pos = (f' Por citas, ocupa el puesto {fmt(rk[0])} del mundo y el {fmt(rk[1])} de su país entre las instituciones educativas de OpenAlex.'
+           if rk and rk[0] else '')
+    principal = x['campos'][0][0].lower()
+    return (f'<section class="card investigacion"><h2>En qué investiga {nom}</h2>'
+            f'<p>La mayor parte de lo que publica {nom} es de {e(principal)}. Así se reparte su investigación por áreas:{pos}</p>'
+            f'<ul class="inv-campos">{barras}</ul>{lin}'
+            + (f'<details><summary>Publicaciones por año</summary>{tabla}</details>' if tabla else '')
+            + '<p class="sub">Qué significa para ti: si te interesa investigar o hacer un posgrado, las áreas con más peso suelen tener más grupos, '
+              'laboratorios y profesorado activo. Fuente: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (datos abiertos), actualizado cada mes.</p></section>')
+
+
 def sobre_uni(u, clave):
     """Sobre la universidad (29/11/2026): resumen de Wikipedia en español, año de fundación y estudiantes (Wikidata). Sin datos, nada."""
     x = UINFO.get(clave) or {}
@@ -1393,7 +1418,7 @@ def ficha(u, vecinas):
     bloque_sc = bloque_scorecard(u) if p == 'Estados Unidos' else ''
     _clave = f'{ps}/{u["slug"]}'; _rk = rank_de(u) or []
     PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or ''])
-    bloque_sobre = sobre_uni(u, _clave)
+    bloque_sobre = sobre_uni(u, _clave) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if fina: FINAS.append(url)
     _est = u.get('estado')
