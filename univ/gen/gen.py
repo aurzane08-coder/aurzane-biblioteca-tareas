@@ -1269,7 +1269,10 @@ def bloque_cifras(u):
     filas = [('Estudiantes matriculados', c['matriculas']), ('Nuevos estudiantes en el último año', c.get('ingressantes')),
              ('Titulados en el último año', c.get('concluintes')), ('Plazas ofrecidas', c.get('vagas')), ('Inscripciones recibidas', c.get('inscritos'))]
     dl = ''.join(f'<div><dt>{a}</dt><dd>{fmt(b)}</dd></div>' for a, b in filas if b)
-    frases = [f'Según el último censo oficial, {e(u["nombre"])} tiene {fmt(c["matriculas"])} estudiantes matriculados.']
+    frases = [f'Según {"el anuario oficial de la ANUIES" if u["pais"] == "México" else "el último censo oficial"}, {e(u["nombre"])} tiene {fmt(c["matriculas"])} estudiantes matriculados'
+              + (f' en {fmt(len([x for x in u.get("carreras") or [] if x.get("mat")]))} programas.' if u.get('carreras') else '.')]
+    _tot = c['matriculas']; _top = max((x.get('mat') or 0 for x in u.get('carreras') or []), default=0)
+    if _top and _tot: frases.append(f'Su programa más grande reúne al {round(_top / _tot * 100)} % de sus estudiantes.')
     if c.get('vagas') and c.get('inscritos'):
         r = c['inscritos'] / c['vagas']
         frases.append(f'Recibió {fmt(c["inscritos"])} inscripciones para {fmt(c["vagas"])} plazas: unas {str(round(r, 1)).replace(".", ",")} por plaza, '

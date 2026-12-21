@@ -534,14 +534,17 @@ def mexico():
                                'tipo': 'pública' if 'PÚBLIC' in limpio(r.get('SOSTENIMIENTO')).upper() else 'privada',
                                'tipo_ies': 'Universidad' if 'UNIVERSIDAD' in nom_i.upper() else 'Instituto tecnológico' if 'TECNOL' in nom_i.upper() else 'Escuela normal' if 'NORMAL' in nom_i.upper() else 'Institución de educación superior',
                                'ciudad': '', 'region': '', 'web': '', 'extra': {}, 'carreras': [], '_v': {}, '_m': collections.Counter()}
-        u['_m'][(mun, ent)] += int(r.get('MAT_TOTAL') or 0) + 1
+        _mt = int(r.get('MAT_TOTAL') or 0)
+        u['_m'][(mun, ent)] += _mt + 1
+        u.setdefault('cifras', {'matriculas': 0})['matriculas'] += _mt   # 21/12/2026: matrícula del anuario, por institución y por programa
         grupo = NIVEL_MX.get(limpio(r.get('NIVEL')).upper(), cap(r.get('NIVEL')) or 'Otros')
         nom = acentuar(cap(car)); clave = (nrm(nom), grupo)
         mod = MOD_MX.get(limpio(r.get('MODALIDAD')).upper(), cap(r.get('MODALIDAD')))
         x = u['_v'].get(clave)
         if not x:
-            x = {'n': nom, 'grupo': grupo, 'area': acentuar(cap(r.get('CAMPO_AMPLIO') or '')), 'mod': [], 'sedes': [], 'cred': ''}
+            x = {'n': nom, 'grupo': grupo, 'area': acentuar(cap(r.get('CAMPO_AMPLIO') or '')), 'mod': [], 'sedes': [], 'cred': '', 'mat': 0}
             u['_v'][clave] = x; u['carreras'].append(x)
+        x['mat'] = x.get('mat', 0) + _mt
         if mod and mod not in x['mod']: x['mod'].append(mod)
         if mun and mun not in x['sedes']: x['sedes'].append(mun)
     for u in inst.values():
