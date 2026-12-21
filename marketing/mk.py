@@ -132,6 +132,12 @@ def catalogo():
                             alta=x.get('fecha', '')))
     except FileNotFoundError: pass
     except Exception as e: print('tienda', e)
+    # lista «Lecturas escolares» de la tienda de AURZANE en Amazon (22/12/2026, enlace de Adrian)
+    out.append(dict(id='amazon-lecturas-escolares', tipo='libro', mundo='aurzane', origen='amazon', url='https://amzn.to/3VN3w70',
+                    titulo='Lecturas escolares: la lista de AURZANE en Amazon', autor='AURZANE',
+                    ganchos=['Las lecturas del cole, en una sola lista', '¿Qué libros mandan leer en el instituto?', 'Lecturas escolares elegidas por un psicólogo'],
+                    texto='Los libros que más se leen en el colegio y el instituto, reunidos en una lista. La guía de lectura de cada uno está gratis en aurzane.com.',
+                    hashtags=['LecturasEscolares', 'Libros', 'QueLeer'], aviso='Contiene enlace de afiliado.', img=None, emoji='📚', alta='2026-12-22'))
     # guías de lecturas escolares (lecturas/hacer.py, 21/12/2026): también a Pinterest y a las demás redes
     try:
         R_ = os.path.dirname(D); est_l = json.load(open(os.path.join(R_, 'lecturas', 'estado.json'), encoding='utf-8')) if os.path.exists(os.path.join(R_, 'lecturas', 'estado.json')) else {}
