@@ -460,3 +460,8 @@ details.plegable>:last-child{margin-bottom:14px}
 .investigacion .inv-anos{width:100%;border-collapse:collapse;margin-top:10px;font-size:.92rem}
 .investigacion .inv-anos th,.investigacion .inv-anos td{padding:7px 10px;border-bottom:1px solid var(--border,rgba(127,127,127,.25));text-align:left}
 .investigacion details summary{cursor:pointer;font-weight:700;margin:10px 0}
+
+/* Páginas de estados y ciudades de EE. UU. (21/12/2026) */
+.bloque-us{margin:0 0 34px}.bloque-us h2{margin:0 0 14px}.bloque-us .grupo-des{margin-top:14px}
+.etqs a.etq{text-decoration:none;font-weight:600}.etqs a.etq:hover{text-decoration:underline;text-underline-offset:3px}
+.etq.priv{color:#5B3AA8}

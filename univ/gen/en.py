@@ -527,6 +527,12 @@ def generar(G):
 '''
     F_SC = ('https://collegescorecard.ed.gov/', 'College Scorecard, U.S. Department of Education')
     hechas_us = []
+    # páginas por estado y por ciudad (21/12/2026): desde EE. UU. se busca «community colleges chicago», «tech schools in texas»,
+    # «technical schools chattanooga»... y solo había fichas sueltas
+    def url_estado(est): return f'{US_BASE}in/{slug(est)}/'
+    def url_ciudad(est, c): return f'{US_BASE}in/{slug(est)}/{slug(c)}/'
+    _ciu_n = collections.Counter((estado_en(u), u['ciudad']) for u in us_us if u['ciudad'] and estado_en(u))
+    CIU_PAG = {k for k, v in _ciu_n.items() if v >= 3}
     for u in us_us:
         d = SC[u['id']]; canon = url_en_us(u); est = estado_en(u)
         lugar = ', '.join(x for x in [u['ciudad'], est] if x) or 'United States'
@@ -573,8 +579,8 @@ def generar(G):
         if d.get('admision') is not None: intro += f' It admits {round(d["admision"] * 100)}% of applicants'
         intro += (f' and its published out-of-state tuition is {usd(d["matricula_fuera"])} a year.' if d.get('matricula_fuera') is not None else '.') if d.get('admision') is not None else (f' Its published out-of-state tuition is {usd(d["matricula_fuera"])} a year.' if d.get('matricula_fuera') is not None else '')
         dato = [('Country', 'United States')]
-        if u['ciudad']: dato.append(('City', E(u['ciudad'])))
-        if est: dato.append(('State', E(est)))
+        if u['ciudad']: dato.append(('City', f'<a href="{url_ciudad(est, u["ciudad"])}">{E(u["ciudad"])}</a>' if (est, u['ciudad']) in CIU_PAG else E(u['ciudad'])))
+        if est: dato.append(('State', f'<a href="{url_estado(est)}">{E(est)}</a>'))
         if tipo: dato.append(('Type', tipo.capitalize()))
         if u['web']:
             dom = re.sub(r'^https?://(www\.)?', '', u['web']).rstrip('/')
@@ -596,7 +602,7 @@ def generar(G):
         cred = (f'<a class="credito-foto" href="https://commons.wikimedia.org/wiki/File:{E(fa.replace(" ", "_"))}" target="_blank" rel="noopener">📷 Photo: Wikimedia Commons</a>') if fa else ''
         h = (cabeza(tit, desc, canon, url_es_us(u), og=commons(fa, 1280) if fa else None, jsonld=jl, precarga=commons(fa, 960) if fa else None).replace('og:locale" content="en_GB"', 'og:locale" content="en_US"')
              + topbar_us(url_es_us(u)) + f'''
-<main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("US universities", US_BASE), *([(est, US_BASE + "#" + slug(est))] if est else []), (u["nombre"], ""))}
+<main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("US universities", US_BASE), *([(est, url_estado(est))] if est else []), *([(u["ciudad"], url_ciudad(est, u["ciudad"]))] if (est, u["ciudad"]) in CIU_PAG else []), (u["nombre"], ""))}
 <div class="fila" style="margin-top:16px"><span class="mono" aria-hidden="true">{E(iniciales(u["nombre"])[:5])}</span><div><h1 style="margin:0">{E(u["nombre"])}</h1></div></div>
 <ul class="meta">{''.join(meta)}</ul><p class="lead" style="margin-top:14px">{E(intro)}</p>
 <div class="acc">{f'<a class="btn btn-luz" href="{E(u["web"])}" target="_blank" rel="noopener nofollow">Official website ↗</a>' if u["web"] else ''}<a class="btn btn-claro" href="#admissions">Admissions and costs</a>{'<a class="btn btn-claro" href="#programs">Programs</a>' if n else ''}<a class="btn btn-claro" href="{url_es_us(u)}" hreflang="es" lang="es">Español</a></div>
@@ -607,10 +613,81 @@ def generar(G):
 </div></main>''' + pie())
         esc(f'universities/united-states/{u["slug"]}/index.html', h)
         URLS.append(canon); hechas_us.append((est, u, d))
+    TECNICO = re.compile(r'community college|technical|technology|trade|career|vocational|institute of|beauty|cosmetology|nursing', re.I)
+    def tipo_us(d): return {1: 'Public', 2: 'Private nonprofit', 3: 'Private for-profit'}.get(d.get('control'), '')
+    def tarjeta_us(u, d, usadas):
+        f = u.get('foto') if u.get('foto') and u.get('foto') not in usadas else None
+        if f: usadas.add(f)
+        foto = (f'<div class="uc-foto"><img src="{E(f)}" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'sin\');this.remove()"><span>{E(iniciales(u["nombre"]))}</span></div>'
+                if f else f'<div class="uc-foto sin"><span>{E(iniciales(u["nombre"]))}</span></div>')
+        neto = d.get('precio_neto_pub') if d.get('control') == 1 else d.get('precio_neto_priv')
+        datos = [x for x in ((f'<span><b>{pct(d["admision"])}</b> accepted</span>' if d.get('admision') is not None else ''),
+                             (f'<span><b>{usd(neto)}</b> net price</span>' if neto is not None else ''),
+                             (f'<span><b>{pct(d["graduacion_6"])}</b> graduate</span>' if d.get('graduacion_6') is not None else '')) if x]
+        return (f'<article class="uc">{foto}<div class="top"><span class="mono" aria-hidden="true">{E(iniciales(u["nombre"]))}</span><div style="min-width:0;flex:1">'
+                f'<h3><a href="{US_BASE}{u["slug"]}/">{E(u["nombre"])}</a></h3><p class="lugar">📍 {E(u["ciudad"] or "")}</p></div></div>'
+                f'<div class="etqs"><span class="etq {"pub" if d.get("control") == 1 else "priv"}">{E(tipo_us(d))}</span>' +
+                ('<span class="etq">Technical / career</span>' if TECNICO.search(u['nombre']) else '') + f'</div><div class="pie">{" ".join(datos) or "<span>Official data</span>"}</div></article>')
+    def resumen_us(lista, donde):
+        """Frase con los datos del grupo: cuántas, públicas, la más barata, la media de admisión y de graduación."""
+        n = len(lista); pub = sum(1 for _, d in lista if d.get('control') == 1); tec = sum(1 for u, _ in lista if TECNICO.search(u['nombre']))
+        netos = [((d.get('precio_neto_pub') if d.get('control') == 1 else d.get('precio_neto_priv')), u) for u, d in lista]
+        netos = [(v, u) for v, u in netos if v is not None]
+        adm = [d['admision'] for _, d in lista if d.get('admision') is not None]; gr = [d['graduacion_6'] for _, d in lista if d.get('graduacion_6') is not None]
+        t = [f'{donde} has {fmt(n)} colleges and universities with official federal data: {fmt(pub)} public and {fmt(n - pub)} private.']
+        if tec: t.append(f'{fmt(tec)} of them are community, technical or career colleges.')
+        if netos:
+            v, u = min(netos, key=lambda z: z[0]); t.append(f'The lowest average net price is at {u["nombre"]} ({usd(v)} a year after grants).')
+        if len(adm) >= 3: t.append(f'On average they admit {round(sum(adm) / len(adm) * 100)}% of applicants.')
+        if len(gr) >= 3: t.append(f'The average graduation rate is {round(sum(gr) / len(gr) * 100)}%.')
+        return ' '.join(t)
+    def tabla_us(lista):
+        filas = ''.join(f'<tr><td><a href="{US_BASE}{u["slug"]}/">{E(u["nombre"])}</a></td><td>{E(tipo_us(d))}</td><td>{pct(d["admision"]) if d.get("admision") is not None else "–"}</td>'
+                        f'<td>{usd(d["matricula_fuera"]) if d.get("matricula_fuera") is not None else "–"}</td>'
+                        f'<td>{(lambda v: usd(v) if v is not None else "–")(d.get("precio_neto_pub") if d.get("control") == 1 else d.get("precio_neto_priv"))}</td>'
+                        f'<td>{pct(d["graduacion_6"]) if d.get("graduacion_6") is not None else "–"}</td></tr>' for u, d in sorted(lista, key=lambda z: z[0]['nombre']))
+        return ('<details class="grupo-des"><summary>Compare all in a table</summary><div style="overflow-x:auto"><table class="inv-anos"><thead><tr><th>College</th><th>Type</th><th>Acceptance</th>'
+                f'<th>Tuition (out-of-state)</th><th>Net price</th><th>Graduation</th></tr></thead><tbody>{filas}</tbody></table></div></details>')
+    def pagina_lugar(ruta, canon, tit, desc, h1, lead, lista, migas_, extra='', foto=None):
+        usadas = set(); lista = sorted(lista, key=lambda z: (-(z[1].get('estudiantes_grado') or 0)))
+        tec = [z for z in lista if TECNICO.search(z[0]['nombre'])]; resto = [z for z in lista if not TECNICO.search(z[0]['nombre'])]
+        bloques = ''
+        def grupo_us(titulo, l):
+            # las 12 más grandes a la vista; el resto en un desplegable para no hacer la página eterna
+            vista = ''.join(tarjeta_us(u, d, usadas) for u, d in l[:12])
+            mas = (f'<details class="grupo-des"><summary>See {len(l) - 12} more</summary><div class="grid-u">{"".join(tarjeta_us(u, d, usadas) for u, d in l[12:])}</div></details>' if len(l) > 12 else '')
+            return f'<section class="bloque-us"><h2>{titulo}</h2><div class="grid-u">{vista}</div>{mas}</section>'
+        if resto: bloques += grupo_us('Universities and colleges', resto)
+        if tec: bloques += grupo_us('Community, technical and career colleges', tec)
+        hf = f' style="--foto:url(\'{commons(foto, 1280)}\')"' if foto else ''
+        h = (cabeza(tit, desc, canon, og=commons(foto, 1280) if foto else None).replace('og:locale" content="en_GB"', 'og:locale" content="en_US"') + topbar_us() + f'''
+<main><section class="hero{' ficha-h con-foto' if hf else ''}"{hf}><div class="wrap">{migas(*migas_)}<h1>{E(h1)}</h1><p class="lead">{E(lead)}</p></div></section>
+<div class="wrap" style="padding-top:28px">{bloques}{extra}{tabla_us(lista)}{fuentes([F_SC])}</div></main>''' + pie())
+        esc(ruta, h); URLS.append(canon)
+    n_est = n_ciu = 0
+    if hechas_us:
+        _pe = collections.defaultdict(list)
+        for est, u, d in hechas_us:
+            if est: _pe[est].append((u, d))
+        for est, l in _pe.items():
+            cius = collections.Counter(u['ciudad'] for u, _ in l if (est, u['ciudad']) in CIU_PAG)
+            for c in cius:
+                lc = [(u, d) for u, d in l if u['ciudad'] == c]
+                foto = next((u.get('foto_ciudad') for u, _ in lc if u.get('foto_ciudad')), None)
+                pagina_lugar(f'universities/united-states/in/{slug(est)}/{slug(c)}/index.html', SITIO + url_ciudad(est, c),
+                             f'Colleges in {c}, {est}: community colleges, tuition and acceptance'[:68], f'{len(lc)} colleges and universities in {c}, {est}, including community and technical colleges, with acceptance rate, tuition, net price and graduation rate from official data.'[:160],
+                             f'Colleges and universities in {c}, {est}', resumen_us(lc, c), lc,
+                             (("US universities", US_BASE), (est, url_estado(est)), (c, "")), foto=foto); n_ciu += 1
+            enl = (f'<section class="bloque-us"><h2>Cities in {E(est)}</h2><div class="etqs">' + ''.join(f'<a class="etq" href="{url_ciudad(est, c)}">{E(c)} ({n})</a>' for c, n in cius.most_common()) + '</div></section>') if cius else ''
+            foto = next((u.get('foto_ciudad') for u, _ in l if u.get('foto_ciudad')), None)
+            pagina_lugar(f'universities/united-states/in/{slug(est)}/index.html', SITIO + url_estado(est),
+                         f'Colleges in {est}: universities, community colleges and tuition'[:68], f'{len(l)} colleges and universities in {est}, from community and technical colleges to research universities, with acceptance rate, tuition and graduation rate from official data.'[:160],
+                         f'Colleges and universities in {est}', resumen_us(l, est), l, (("US universities", US_BASE), (est, "")), extra=enl, foto=foto); n_est += 1
+    print(f'EN: {n_est} páginas de estado y {n_ciu} de ciudad de EE. UU.')
     if hechas_us:
         por_est = collections.defaultdict(list)
         for est, u, d in hechas_us: por_est[est or 'Other'].append((u, d))
-        secs = ''.join(f'<details class="grupo-des" id="{slug(e_)}"><summary>{E(e_)} <small>{len(l)}</small></summary><ul class="cercanas">' + ''.join(
+        secs = ''.join(f'<details class="grupo-des" id="{slug(e_)}"><summary>{E(e_)} <small>{len(l)}</small></summary>' + (f'<p><a class="btn btn-claro" href="{url_estado(e_)}">All colleges in {E(e_)}</a></p>' if e_ != 'Other' else '') + '<ul class="cercanas">' + ''.join(
             f'<li><a href="{US_BASE}{u["slug"]}/">{E(u["nombre"])}</a><small>{E(u["ciudad"] or "")}{" · " + pct(d["admision"]) + " acceptance rate" if d.get("admision") is not None else ""}</small></li>'
             for u, d in sorted(l, key=lambda x: x[0]['nombre'])) + '</ul></details>' for e_, l in sorted(por_est.items()))
         idx = cabeza(f'US universities: acceptance rates and tuition for {fmt(len(hechas_us) // 100 * 100)}+ colleges', f'Acceptance rate, tuition, net price and graduation rate of {fmt(len(hechas_us) // 100 * 100)}+ US colleges and universities, from official College Scorecard data, by state.',
