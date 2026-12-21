@@ -1,5 +1,61 @@
 [
  {
+  "id": "calor-bill-buford",
+  "titulo": "Calor",
+  "autor": "Bill Buford",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-21",
+  "isbn": "9788433974594",
+  "portada": "",
+  "anio": "2007",
+  "editorial": "Alfaguara",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Ideal para contrastar el frío de diciembre con lecturas sobre cocina y temperatura.",
+  "tendencia_fecha": "2026-12-21",
+  "porque": "Es para quienes aman la gastronomía y desean conocer las interioridades de las cocinas profesionales en Italia y Nueva York. Aporta una mirada cercana sobre el esfuerzo físico y la pasión que exige el aprendizaje culinario."
+ },
+ {
+  "id": "cuentos-de-invierno-isak-dinesen",
+  "titulo": "Cuentos de invierno",
+  "autor": "Isak Dinesen",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-21",
+  "isbn": "9788447300884",
+  "portada": "https://covers.openlibrary.org/b/id/7389532-M.jpg?default=false",
+  "anio": "1994",
+  "editorial": "RBA Editores",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una obra clásica y evocadora perfecta para regalar y leer en esta estación.",
+  "tendencia_fecha": "2026-12-21"
+ },
+ {
+  "id": "el-poder-del-frio-wim-hof",
+  "titulo": "El poder del frío",
+  "autor": "Wim Hof",
+  "temas": [
+   "bienestar"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-21",
+  "isbn": "9788491112068",
+  "portada": "https://covers.openlibrary.org/b/id/12344187-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "Obelisco",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Explora el entrenamiento físico y mental aprovechando las bajas temperaturas invernales.",
+  "tendencia_fecha": "2026-12-21",
+  "porque": "Es para personas interesadas en explorar los límites físicos y mentales a través del entrenamiento con bajas temperaturas. Aporta un método basado en la respiración y la exposición al frío para mejorar la resistencia y el bienestar."
+ },
+ {
   "id": "la-buena-suerte-alex-rovira-y-fernando-trias-de-bes",
   "titulo": "La buena suerte",
   "autor": "Álex Rovira y Fernando Trías de Bes",
@@ -683,7 +739,7 @@
   "origen": "semilla",
   "fecha": "2026-11-09",
   "isbn": "9788490746783",
-  "portada": "https://covers.openlibrary.org/b/id/13499066-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788490746783-M.jpg?default=false",
   "anio": "2018",
   "editorial": "Editorial Verbum, S.L.",
   "idioma": "spa",
