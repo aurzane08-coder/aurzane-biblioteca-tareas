@@ -4,6 +4,7 @@ name: Artículos en inglés
 on:
   schedule:
     - cron: '17 9 * * *'   # después de que se renueve el cupo diario gratuito de Gemini (08:00 UTC)
+    - cron: '7 20 * * *'   # 21/12/2026: segunda pasada por la tarde con el cupo que sobra (hasta 10; para sola si se acaba)
   push:
     paths: ['articulos_en/lista.txt', 'articulos_en/traducir.py', '.github/workflows/articulos-en.yml']
   workflow_dispatch:
@@ -17,7 +18,7 @@ jobs:
   traducir:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     env:
       SG_KEY: ${{ secrets.SG_KEY }}
       SG_HOST: ${{ secrets.SG_HOST }}
@@ -26,7 +27,7 @@ jobs:
       SG_PASS: ${{ secrets.SG_PASS }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      MAX: ${{ github.event.inputs.max }}
+      MAX: ${{ github.event.inputs.max || (github.event.schedule == '7 20 * * *' && '10' || '3') }}
     steps:
       - uses: actions/checkout@v4
       - name: SSH

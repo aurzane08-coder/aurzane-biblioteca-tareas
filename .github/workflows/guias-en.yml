@@ -3,7 +3,7 @@ name: Guías de MIND en inglés
 # publica mind.aurzane.com/en/guides/ y enlaza cada guía española con su versión inglesa (hreflang). Si una guía española cambia,
 # su versión inglesa se rehace sola. Lo anterior del servidor queda en www/aurzane.com/eliminar/guias-en-FECHA/.
 on:
-  schedule: [{ cron: '43 10 * * *' }]   # después de que se renueve el cupo diario gratuito de Gemini (08:00 UTC) y de los artículos en inglés
+  schedule: [{ cron: '43 10 * * *' }, { cron: '13 21 * * *' }]   # 21/12/2026: la de la noche usa el cupo que sobra (hasta 8; para sola si se acaba)   # después de que se renueve el cupo diario gratuito de Gemini (08:00 UTC) y de los artículos en inglés
   workflow_dispatch:
     inputs:
       max: { description: 'guías nuevas por ejecución', required: false, default: '2' }
@@ -12,7 +12,7 @@ concurrency: guias-en
 jobs:
   en:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     env:
       SG_KEY: ${{ secrets.SG_KEY }}
       SG_PASS: ${{ secrets.SG_PASS }}
@@ -20,12 +20,12 @@ jobs:
       SG_HOST: ${{ secrets.SG_HOST }}
       SG_PORT: ${{ secrets.SG_PORT }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      MAX: ${{ github.event.inputs.max || '2' }}
+      MAX: ${{ github.event.inputs.max || (github.event.schedule == '13 21 * * *' && '8' || '2') }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow pyphen
       - name: Traducir
-        run: timeout 2700 python3 -u guias-autor/traducir_en.py || true
+        run: timeout 6000 python3 -u guias-autor/traducir_en.py || true
       - name: Guardar las traducciones
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com

@@ -75,7 +75,7 @@ def nota(es, en):
 
 def main():
     os.makedirs(EN, exist_ok=True)
-    hechas = 0
+    hechas = seguidos = 0
     for f in sorted(os.listdir(ES)):
         if not f.endswith('.json'): continue
         g = json.load(open(os.path.join(ES, f), encoding='utf-8'))
@@ -88,7 +88,11 @@ def main():
         print('Traduciendo', g['slug'])
         textos = recoger(g)
         en = traducir(textos)
-        if not en: print('::warning::Sin traducción válida para', g['slug']); continue
+        if not en:
+            print('::warning::Sin traducción válida para', g['slug']); seguidos += 1
+            if seguidos >= 2: print('Dos fallos seguidos: sin cupo de IA por hoy, se sigue mañana'); break
+            continue
+        seguidos = 0
         restos = [k for k, v in en.items() if len(ESP.findall(re.sub(r'<[^>]+>', ' ', v).lower())) >= 3]
         if restos: print('::warning::Quedan frases en español en', g['slug'], restos[:3]); continue
         nt, motivo = nota(textos, en)

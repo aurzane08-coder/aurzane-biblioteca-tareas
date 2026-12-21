@@ -249,6 +249,7 @@ def portada(hechos, plantilla):
 # ------------------------------------------------------------------ programa
 if not SSH: raise SystemExit('Falta SSH')
 nuevos, cambios, plantilla = 0, False, ''
+SEGUIDOS = [0]
 pendientes_rel = []   # artículos ya traducidos: se les ponen al día las tarjetas «Keep reading»
 hechos = {s: v for s, v in EST.items() if v.get('titulo')}
 for slug in LISTA:
@@ -270,7 +271,11 @@ for slug in LISTA:
     print('Traduciendo', slug)
     mapa = mapa_ingles(HREF.findall(main))
     main_en = traducir_main(main)
-    if not main_en: print('::warning::Sin traducción válida para', slug); continue
+    if not main_en:
+        print('::warning::Sin traducción válida para', slug); SEGUIDOS[0] += 1
+        if SEGUIDOS[0] >= 2: print('Dos fallos seguidos: sin cupo de IA por hoy, se sigue mañana'); break
+        continue
+    SEGUIDOS[0] = 0
     for es_u, en_u in mapa.items(): main_en = main_en.replace(f'href="{es_u}"', f'href="{en_u}"')
     nt, motivo = nota(main, main_en)
     print(f'  nota {nt}/10: {motivo}')
