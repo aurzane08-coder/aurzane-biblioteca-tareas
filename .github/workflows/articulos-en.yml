@@ -37,6 +37,8 @@ jobs:
           echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
       - name: Traducir y publicar
         run: python3 -u articulos_en/traducir.py
+      - name: Fotos en las tarjetas (portada y «Keep reading»)
+        run: $SSH $SG_DEST 'python3 - www' < ai/parches/indices_foto.py
       - name: Guardar el estado
         if: always()
         run: |
