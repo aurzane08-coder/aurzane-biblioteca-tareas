@@ -1,114 +1,5 @@
 [
  {
-  "consulta": "ansiedad examenes universidad",
-  "titulo": "Cómo superar la ansiedad por los exámenes de admisión en Perú",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "el camino de las lágrimas resumen",
-  "titulo": "El camino de las lágrimas de Jorge Bucay: Resumen y análisis",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "CUB",
-  "pais_nombre": "Cuba",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "universidad de são paulo carreras",
-  "titulo": "Estudiar en la Universidad de São Paulo desde Cuba: Carreras y guía",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CUB",
-  "pais_nombre": "Cuba",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-27"
- },
- {
-  "consulta": "grado en ciencia de datos e inteligencia artificial nota de corte",
-  "titulo": "Notas de corte en Ciencia de Datos e Inteligencia Artificial",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "dinamarca universidades",
-  "titulo": "Estudiar en Dinamarca: guía de universidades y oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "cuba universidad",
-  "titulo": "Sistema universitario en Cuba: carreras y acceso a la educación",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "cuantas universidades hay en concepcion",
-  "titulo": "Universidades en Concepción: Guía completa y oferta académica en Chile",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "carreras universitarias en chile",
-  "titulo": "Cómo elegir carrera universitaria en Chile: Opciones y guía vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "test",
-  "pais": "CHL",
-  "pais_nombre": "Chile",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "como superar la ansiedad por la crisis y emigrar",
-  "titulo": "Ansiedad al emigrar desde Venezuela: cómo gestionar el duelo migratorio",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "test",
-  "pais": "VEN",
-  "pais_nombre": "Venezuela",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "cuáles son las mejores carreras universitarias con futuro en Venezuela",
-  "titulo": "Carreras con más futuro en Venezuela: guía de orientación vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "VEN",
-  "pais_nombre": "Venezuela",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "orientacion vocacional",
-  "titulo": "Cómo elegir carrera en Honduras: guía y test vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "HND",
-  "pais_nombre": "Honduras",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-28"
- },
- {
   "consulta": "ansiedad examenes",
   "titulo": "Cómo superar el estrés y la ansiedad ante exámenes en Honduras",
   "mundo": "mind",
@@ -1838,5 +1729,106 @@
   "mundo": "nexus",
   "test": "",
   "fecha": "2026-12-20"
+ },
+ {
+  "consulta": "diversidad familiar",
+  "titulo": "Diversidad familiar: tipos, impacto psicológico y bienestar en el hogar",
+  "mundo": "mind",
+  "test": "bienestar",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "que es la diversidad familiar",
+  "titulo": "¿Qué es la diversidad familiar y cómo influye en el desarrollo emocional?",
+  "mundo": "mind",
+  "test": "",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "nota de corte periodismo",
+  "titulo": "Nota de corte de Periodismo: ¿qué necesitas para entrar en la universidad?",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "catalogo carreras universidad autonoma",
+  "titulo": "Catálogo de carreras en la Universidad Autónoma: guía de orientación",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "universidades en chicago",
+  "titulo": "Estudiar en Chicago: guía de universidades y orientación académica",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "volar sobre el pantano",
+  "titulo": "Cómo superar la adversidad juvenil: Guía inspiradora en Perú",
+  "mundo": "live",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "PER",
+  "pais_nombre": "Perú",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "permiso para sentir autor",
+  "titulo": "Educación emocional en Perú: Claves de la inteligencia emocional",
+  "mundo": "mind",
+  "test": "bienestar",
+  "oferta": "test",
+  "pais": "PER",
+  "pais_nombre": "Perú",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "universidades de cali",
+  "titulo": "Cómo elegir universidad en Cali y examen de admisión en Colombia",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "estres",
+  "titulo": "Técnicas efectivas para manejar el estrés académico en Colombia",
+  "mundo": "learn",
+  "test": "estres",
+  "oferta": "test",
+  "pais": "COL",
+  "pais_nombre": "Colombia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "carreras universitarias en costa rica",
+  "titulo": "Carreras universitarias en Costa Rica: guía de orientación vocacional",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "los dones de la imperfeccion",
+  "titulo": "Los dones de la imperfección: cómo superar el miedo en Costa Rica",
+  "mundo": "mind",
+  "test": "autocompasion",
+  "oferta": "libros",
+  "pais": "CRI",
+  "pais_nombre": "Costa Rica",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-21"
  }
 ]
