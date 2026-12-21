@@ -42,7 +42,7 @@ def remoto_bin(orden, datos):
 
 
 def http(url, datos=None, cab=None, t=40):
-    req = urllib.request.Request(url, json.dumps(datos).encode() if datos is not None else None, {'User-Agent': 'Mozilla/5.0 (AURZANE lecturas)', **(cab or {})})
+    req = urllib.request.Request(url, json.dumps(datos).encode() if datos is not None else None, {'User-Agent': 'AURZANE-lecturas/1.0 (https://aurzane.com/contacto.html)', **(cab or {})})
     with urllib.request.urlopen(req, timeout=t) as r: return r.read()
 
 
@@ -100,6 +100,9 @@ def demanda(x):
     return es[0], es[1], en[0], en[1]
 
 
+WD_429 = [0]
+
+
 def wikidata(x):
     """Título en inglés y en español, año y género de la obra según Wikidata (datos que ya vienen en los dos idiomas)."""
     try:
@@ -121,14 +124,17 @@ def wikidata(x):
             except Exception: pass
             return out
         return {}
-    except Exception as e: print('wikidata', x['t'], str(e)[:70]); return None
+    except Exception as e:
+        print('wikidata', x['t'], str(e)[:70])
+        if '429' in str(e): WD_429[0] += 1; time.sleep(30)
+        return None
 
 
 if 'demanda' in FASES:
     n = 0
     for k, x in sorted(lista.items(), key=lambda z: z[1].get('dem_fecha', '')):
-        if 'wd' not in x and not x.get('wd_no'):
-            w = wikidata(x)
+        if 'wd' not in x and not x.get('wd_no') and WD_429[0] < 3:
+            w = wikidata(x); time.sleep(2)
             if w is None: pass
             elif w: x.update({kk: vv for kk, vv in w.items() if kk != 't_en' or not x.get('t_en')})
             else: x['wd_no'] = HOY.isoformat()
@@ -251,7 +257,8 @@ GUIAS_EN = os.path.join(R, 'guias_en'); os.makedirs(GUIAS_EN, exist_ok=True)
 TRADUCE = ('You translate a reading guide from AURZANE (a free educational website) from Spanish into natural, clear English for secondary school '
            'students and teachers. The book: "{t}" by {a}; its usual English title is "{ten}". Use the names of characters and places as they appear in the usual '
            'English edition. Translate every value, keep every key and the same number of items, add nothing, no em dashes. In "faq", adapt the questions to what '
-           'English speakers search: {b}. Reply ONLY with the JSON.\n{g}')
+           'English speakers search: {b}. Add one more key, "titulo_en": the title of the usual published English edition (if the book is usually '
+           'known by its original title in English-speaking countries, that title). Reply ONLY with the JSON.\n{g}')
 REVISA_EN = ('You are a literature professor. Check this English reading guide of "{t}" by {a}: plot, ending, characters and facts must be correct and the '
              'English natural. Reply ONLY with JSON: {{"score": 0-10, "errors": ["..."]}}\nGuide: {g}')
 
@@ -270,6 +277,8 @@ if 'traducir' in FASES:
         if not isinstance(e, dict) or not valida(dict(e, conozco=True)) or len(e.get('partes', [])) != len(g['partes']) or len(e.get('personajes', [])) != len(g['personajes']):
             x['saltar_en'] = (HOY + datetime.timedelta(days=3)).isoformat(); print('traducción incompleta:', g['t']); continue
         e = limpia(e); time.sleep(4)
+        if not x.get('t_en') and e.get('titulo_en'): ten = x['t_en'] = e['titulo_en'].strip().strip('"«»')
+        e.pop('titulo_en', None)
         rv = ia(REVISA_EN.format(t=ten, a=g['a'], g=json.dumps(e, ensure_ascii=False)[:14000]), 0.1)
         nota = rv.get('score') if isinstance(rv, dict) else None
         if not isinstance(nota, (int, float)): fallos += 1; continue
@@ -639,6 +648,11 @@ if 'publicar' in FASES and SSH:
         for k, g in todas_en.items():
             ex = {'alt': alt_de(k, todas, todas_en), 'otro': url_de('es', k, todas[k]) if k in todas else ''}
             subidos += subir(f'{DIRE}/{g["_slug"]}/index.html', pagina('en', k, g, todas_en, todas, ex), hu, f'en/{g["_slug"]}/index.html')
+    if todas_en:
+        vivas = {g['_slug'] for g in todas_en.values()}
+        for d in remoto(f'ls -d {DIRE}/*/ 2>/dev/null').split():
+            n_ = d.rstrip('/').rsplit('/', 1)[-1]
+            if n_ not in vivas: remoto(f'mkdir -p www/aurzane.com/eliminar/lecturas-{HOY}/en && mv {d.rstrip("/")} www/aurzane.com/eliminar/lecturas-{HOY}/en/{n_}-$(date +%H%M%S)')
     xml = lambda urls: '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>{f}</lastmod></url>\n' for u, f in urls) + '</urlset>\n'
     subidos += subir(f'{DIRW}/sitemap.xml', xml([(URL, HOY)] + [(url_de('es', k, g), g['fecha']) for k, g in todas.items()]
                                             + ([(TX['en']['base'], HOY)] + [(url_de('en', k, g), g['fecha']) for k, g in todas_en.items()] if todas_en else [])), hu, 'sitemap.xml')
