@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-882890879f",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué crees que tu opinión siempre es la mejor?",
+  "dato": "Tendemos a sobreestimar cuánto se parecen las opiniones de los demás a las nuestras.",
+  "resumen": "Tendemos a sobreestimar cuánto se parecen las opiniones de los demás a las nuestras. Es el efecto falso consenso, descrito por Ross, Greene y House en 1977. Asumimos de forma inconsciente que nuestras creencias y conductas son las habituales en la sociedad.",
+  "fuente": "Ross, Greene y House (1977)",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "sesgoscognitivos",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-355-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-21",
+  "auto": true,
+  "verificacion": "El concepto, los autores y el año del efecto falso consenso son históricamente exactos y científicamente sólidos."
+ },
+ {
+  "id": "cur-1a7e5189ce",
+  "tipo": "curiosidad",
+  "titulo": "¿La soledad de los mayores depende de algo más que estar solos?",
+  "dato": "Un estudio revela que la soledad en personas mayores tiene dimensiones individuales, interpersonales, comunitarias y estructurales.",
+  "resumen": "Un estudio revela que la soledad en personas mayores tiene dimensiones individuales, interpersonales, comunitarias y estructurales. La investigación demuestra que el aislamiento no surge solo de la falta de compañía. Factores sociales, comunitarios y la salud física influyen profundamente en cómo los mayores experimentan este sentimiento.",
+  "fuente": "The Indian journal of medical research",
+  "hashtags": [
+   "psicologia",
+   "divulgacion",
+   "soledad",
+   "aurzane"
+  ],
+  "fuente_id": "pmc-PMC13770452",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13770452/",
+  "fecha": "2026-12-21",
+  "auto": true,
+  "verificacion": "El dato refleja con precisión un enfoque multifactorial de la soledad validado por la investigación científica actual."
+ },
+ {
+  "id": "cur-21e1e6cd4a",
+  "tipo": "curiosidad",
+  "titulo": "¿Comes por ansiedad?",
+  "dato": "Tu flora intestinal podría estar influyendo en tus ganas de comer cuando estás estresado.",
+  "resumen": "Tu flora intestinal podría estar influyendo en tus ganas de comer cuando estás estresado. Una revisión científica sugiere que las bacterias del intestino podrían modular el eje del estrés, el cual está relacionado con comer sin hambre física para calmar la ansiedad y las emociones negativas.",
+  "fuente": "Microorganisms",
+  "hashtags": [
+   "psicologia",
+   "nutricion",
+   "saludmental",
+   "curiosidades"
+  ],
+  "fuente_id": "pmc-PMC13806304",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13806304/",
+  "fecha": "2026-12-21",
+  "auto": true,
+  "verificacion": "La conexión microbiota-intestino-cerebro y su modulación del estrés y la conducta alimentaria está respaldada por la literatura científica actual."
+ },
+ {
   "id": "cur-1fa24f438e",
   "tipo": "curiosidad",
   "titulo": "¿Por qué estudiar sin parar empeora tu nota?",
