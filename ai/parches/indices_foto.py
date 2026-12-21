@@ -28,6 +28,9 @@ CSS = (".art-eyebrow,.tema-card .cat,.related-card .cat{text-transform:none!impo
        ":is([class*=grid],[class*=rasgos],[class*=tarjetas])>a.azg-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:0!important;padding:16px 20px!important}"
        "body:has(#resHero) section.bloque details{border-left:4px solid var(--gold,#2F7A55);padding-left:12px}"
        "footer.site{border-top:4px solid var(--gold,#2F7A55)!important;background:color-mix(in srgb,var(--gold,#2F7A55) 14%,var(--navy-2,#F6F5F0))!important}"
+       # Insertar (aurzane.com/insertar/): en oscuro las tarjetas eran grises claras con texto crema, casi ilegible
+       "[data-tema=oscuro] main .g>article.w{background:#1C2F28!important;border:1px solid rgba(217,205,178,.18)}"
+       "main .g>article.w .acc a{text-decoration:none!important;font-weight:700}main .g>article.w .acc a:hover{text-decoration:underline!important;text-underline-offset:3px}"
        "[data-tema=oscuro] footer.site{background:color-mix(in srgb,var(--gold,#C7B99B) 10%,#141B18)!important}")
 INI, FIN = '/*indices:inicio*/', '/*indices:fin*/'
 
