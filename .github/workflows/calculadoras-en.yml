@@ -32,4 +32,4 @@ jobs:
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com
           git add calculadoras_en/estado.json; git commit -qm "Calculadoras en inglés" || exit 0
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
