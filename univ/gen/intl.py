@@ -111,9 +111,9 @@ def generar(G):
         lg_, ruta, nom, _ = PAISES[pais]
         if lg == 'pt':
             return (f'<header class="topbar"><div class="wrap"><a class="brand" href="{ruta}">AUR<span class="z">Z</span>ANE<small>/ Universidades do Brasil</small></a>'
-                    f'<nav class="topnav" aria-label="NEXUS"><a href="{ruta}">Universidades do Brasil</a><a class="cuenta" href="{E(es_url)}" hreflang="es" lang="es">Español</a></nav></div></header>\n')
+                    f'<nav class="topnav" id="topnav" aria-label="NEXUS"><a href="{ruta}">Universidades do Brasil</a><a class="cuenta" href="{E(es_url)}" hreflang="es" lang="es">Español</a></nav></div></header>\n')
         return (f'<header class="topbar"><div class="wrap"><a class="brand" href="{ruta}">AUR<span class="z">Z</span>ANE<small>/ Universities in {E(CORTO.get(nom, nom.replace("the ", "")))}</small></a>'
-                f'<nav class="topnav" aria-label="NEXUS"><a href="{ruta}">Universities in {E(CORTO.get(nom, nom.replace("the ", "")))}</a><a href="/en/universities/united-states/">US universities</a><a href="/en/">Study in Spain</a>'
+                f'<nav class="topnav" id="topnav" aria-label="NEXUS"><a href="{ruta}">Universities in {E(CORTO.get(nom, nom.replace("the ", "")))}</a><a href="/en/universities/united-states/">US universities</a><a href="/en/">Study in Spain</a>'
                 f'<a class="cuenta" href="{E(es_url)}" hreflang="es" lang="es">Español</a></nav></div></header>\n')
 
     def pie(lg):

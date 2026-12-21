@@ -41,7 +41,7 @@ todas = []
 for s in SITIOS:
     for f in glob.glob(os.path.join(raiz(s), '**', '*.html'), recursive=True):
         rel = '/' + os.path.relpath(f, raiz(s)).replace(os.sep, '/')
-        if any(x in rel for x in FUERA): continue
+        if any(x in rel for x in FUERA) or re.match(r'^/google[0-9a-f]+\.html$', rel): continue   # el archivo de verificación de Google no es una página
         todas.append((s, rel, f))
 res['paginas'] = len(todas)
 cmp_vistos = {}
