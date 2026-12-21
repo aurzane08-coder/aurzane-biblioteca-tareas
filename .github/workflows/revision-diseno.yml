@@ -60,6 +60,18 @@ jobs:
         run: |
           mkdir -p diseno/revision && mv resumen.md diseno/revision/resumen.md
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
-          git add diseno/revision/resumen.md
+          # detalle compacto (sin capturas) para poder arreglar desde fuera sin bajar el artefacto
+          python3 - <<'PY'
+          import json
+          d = json.load(open('revision/informe.json'))
+          out = {}
+          for k, v in d.items():
+              if not isinstance(v, dict): continue
+              c = {kk: vv[:25] for kk, vv in v.items() if isinstance(vv, list) and vv and kk not in ('pantallas', 'secciones', 'faltan_en_copia')}
+              for x in c.get('planas', []): x.pop('captura', None)
+              if c: out[k] = c
+          json.dump(out, open('diseno/revision/detalle.json', 'w'), ensure_ascii=False, indent=0)
+          PY
+          git add diseno/revision/resumen.md diseno/revision/detalle.json
           git commit -qm "Revisión de diseño semanal" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done
