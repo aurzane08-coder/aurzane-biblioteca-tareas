@@ -19548,6 +19548,81 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-cuentos-de-invierno-isak-dinesen",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cuentos-de-invierno-isak-dinesen/",
+   "titulo": "Cuentos de invierno",
+   "autor": "Isak Dinesen",
+   "ganchos": [
+    "Libro recomendado: Cuentos de invierno",
+    "Cuentos de invierno, de Isak Dinesen",
+    "¿Qué leer este mes? Cuentos de invierno"
+   ],
+   "texto": "Es para quienes disfrutan de la narrativa evocadora y los relatos breves de corte tradicional. Aporta una atmósfera de misterio y reflexión a través de historias sobre el destino y la condición humana.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "lectura-el-poder-del-frio-wim-hof",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-poder-del-frio-wim-hof/",
+   "titulo": "El poder del frío",
+   "autor": "Wim Hof",
+   "ganchos": [
+    "Libro recomendado: El poder del frío",
+    "El poder del frío, de Wim Hof",
+    "¿Qué leer este mes? El poder del frío"
+   ],
+   "texto": "Es para personas interesadas en explorar los límites físicos y mentales a través del entrenamiento con bajas temperaturas.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "lectura-invierno-ali-smith",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/invierno-ali-smith/",
+   "titulo": "Invierno",
+   "autor": "Ali Smith",
+   "ganchos": [
+    "Libro recomendado: Invierno",
+    "Invierno, de Ali Smith",
+    "¿Qué leer este mes? Invierno"
+   ],
+   "texto": "Es para lectores interesados en la literatura contemporánea que aborda la realidad social y el tiempo actual. Aporta una mirada lúcida y poética sobre las relaciones humanas y la calidez en los meses más fríos.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-21"
+  },
+  {
    "id": "lectura-superficiales-que-esta-haciendo-internet-con-nuestras-mentes-nicholas-",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23421,6 +23496,156 @@
    "img": null,
    "emoji": "📚",
    "alta": "2026-11-09"
+  },
+  {
+   "id": "guia-1984",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/1984/",
+   "titulo": "1984",
+   "autor": "George Orwell",
+   "ganchos": [
+    "1984: resumen y personajes",
+    "¿Te mandaron leer 1984?",
+    "1984, de George Orwell: guía de lectura"
+   ],
+   "texto": "Winston Smith vive en una sociedad totalitaria gobernada por el Gran Hermano en Oceanía. Trabaja alterando el pasado en el Ministerio de la Verdad, pero empieza a cuestionar al sistema.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-aura",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/aura/",
+   "titulo": "Aura",
+   "autor": "Carlos Fuentes",
+   "ganchos": [
+    "Aura: resumen y personajes",
+    "¿Te mandaron leer Aura?",
+    "Aura, de Carlos Fuentes: guía de lectura"
+   ],
+   "texto": "Felipe Montero, un joven historiador, encuentra un anuncio en el periódico que le ofrece un trabajo bien pagado para ordenar y terminar las memorias del general Llorente.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-crimen-y-castigo",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/crimen-y-castigo/",
+   "titulo": "Crimen y castigo",
+   "autor": "Fiódor Dostoievski",
+   "ganchos": [
+    "Crimen y castigo: resumen y personajes",
+    "¿Te mandaron leer Crimen y castigo?",
+    "Crimen y castigo, de Fiódor Dostoievski: guía de lectura"
+   ],
+   "texto": "Raskólnikov, un estudiante empobrecido en San Petersburgo, idea una teoría donde los hombres extraordinarios tienen permiso moral para saltarse las leyes si buscan un bien mayor.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-frankenstein",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/frankenstein/",
+   "titulo": "Frankenstein",
+   "autor": "Mary Shelley",
+   "ganchos": [
+    "Frankenstein: resumen y personajes",
+    "¿Te mandaron leer Frankenstein?",
+    "Frankenstein, de Mary Shelley: guía de lectura"
+   ],
+   "texto": "La historia comienza con el capitán Walton en el Ártico, quien rescata a Victor Frankenstein casi muerto sobre un trineo.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-la-odisea",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/la-odisea/",
+   "titulo": "La Odisea",
+   "autor": "Homero",
+   "ganchos": [
+    "La Odisea: resumen y personajes",
+    "¿Te mandaron leer La Odisea?",
+    "La Odisea, de Homero: guía de lectura"
+   ],
+   "texto": "La Odisea narra el accidentado regreso de Odiseo, rey de Ítaca, a su hogar tras la guerra de Troya. Durante diez años, el héroe enfrenta la ira del dios Poseidón, superando monstruos, tentaciones y naufragios que diezman a su…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-rebelion-en-la-granja",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/rebelion-en-la-granja/",
+   "titulo": "Rebelión en la granja",
+   "autor": "George Orwell",
+   "ganchos": [
+    "Rebelión en la granja: resumen y personajes",
+    "¿Te mandaron leer Rebelión en la granja?",
+    "Rebelión en la granja, de George Orwell: guía de lectura"
+   ],
+   "texto": "La historia comienza cuando los animales de una granja, cansados de los abusos de su dueño humano, se organizan y logran expulsarlo tras una revuelta inesperada.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-21"
   },
   {
    "id": "nc-medicina",
