@@ -1962,3 +1962,9 @@
 2026-12-21,5,facebook,cur-024367d24c,ok,1189726010196599
 2026-12-21,5,youtube,frase-a360d6da,ok,https://youtu.be/QQFhkxxrfZ8
 2026-12-21,5,telegram,cur-200cb947c4,ok,310
+2026-12-21,3,telegram,frase-9da11f1d,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-21,3,bluesky,frase-2685476f,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n56jaqstem2g
+2026-12-21,3,mastodon,frase-79488d27,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-21,3,instagram,frase-a360d6da,ok,17881590687579973
+2026-12-21,3,facebook,frase-33c99dba,ok,1384618857007457
+2026-12-21,3,pinterest,frase-a4e376fb,feed,
