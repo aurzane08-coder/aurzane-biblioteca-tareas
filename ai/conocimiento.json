@@ -421,5 +421,14 @@
   "fallo": 0,
   "fecha": "2026-12-19",
   "ejemplo": "Prueba fallida en https://ovp.aurzane.com/apt-a-cliente.html: El portal carga vacío o sin botones · error de JavaScript: Access to font at 'https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2'"
+ },
+ "tienda|tienda: portada rota: duérmete, niño": {
+  "receta": "relanzar_enlaces",
+  "motivo": "portada de tienda rota para el producto Duérmete, niño",
+  "explicacion": "Causa probable: error temporal en la resolución de rutas relativas o assets dinámicos en PHP al generar la vista de la tienda. Para arreglarlo a mano si la acción no basta, revisa el script PHP que renderiza el catálogo en la raíz del servidor, comprueba los permisos de los archivos estéticos de dicho producto y verifica que las URLs apuntan correctamente a los recursos en SiteGround sin errores 404.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-12-21",
+  "ejemplo": "Tienda: portada rota: Duérmete, niño"
  }
 }
