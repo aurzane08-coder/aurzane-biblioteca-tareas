@@ -308,7 +308,9 @@
 })(document);
 /* Páginas en inglés (html lang="en"): la cabecera común en inglés y sin el menú del mundo en español (la página trae el suyo) */
 (function (d) {
-  if (!/^en\b/i.test(d.documentElement.lang || '')) return;
+  // 21/12/2026: también portugués (fichas de NEXUS de Brasil en /pt/)
+  var PT = /^pt\b/i.test(d.documentElement.lang || '');
+  if (!/^en\b/i.test(d.documentElement.lang || '') && !PT) return;
   var T = { 'Buscar en AURZANE': 'Search AURZANE', 'Guardados': 'Saved', 'Tema': 'Theme', 'Mi AURZANE': 'My AURZANE', 'Entrar': 'Sign in', 'Saltar al contenido': 'Skip to content',
             'Cerrar': 'Close', 'Buscar': 'Search', 'Menú': 'Menu', 'Guardar': 'Save', 'Guardado': 'Saved', 'Guardar esta página': 'Save this page',
             'Quitar de guardados': 'Remove from saved', 'Opciones: idioma, colores y reportar un problema': 'Options: language, colours and report a problem' };
@@ -322,13 +324,27 @@
             'Apoya AURZANE': 'Support AURZANE', 'Privacidad': 'Privacy', 'Condiciones de uso': 'Terms of use', 'Aviso legal': 'Legal notice',
             '¿Algo no funciona en esta página?': 'Something not working on this page?', 'Avísanos': 'Let us know', '¿Algo no funciona en esta página? Avísanos': 'Something not working on this page? Let us know' };
   var PS = [['Contenido orientativo: no sustituye la valoración de un profesional.', 'Guidance only: it does not replace an assessment by a professional.']];
+  if (PT) {
+    T = { 'Buscar en AURZANE': 'Buscar no AURZANE', 'Guardados': 'Salvos', 'Tema': 'Tema', 'Mi AURZANE': 'Meu AURZANE', 'Entrar': 'Entrar', 'Saltar al contenido': 'Pular para o conteúdo',
+          'Cerrar': 'Fechar', 'Buscar': 'Buscar', 'Menú': 'Menu', 'Guardar': 'Salvar', 'Guardado': 'Salvo', 'Guardar esta página': 'Salvar esta página',
+          'Quitar de guardados': 'Remover dos salvos', 'Opciones: idioma, colores y reportar un problema': 'Opções: idioma, cores e relatar um problema' };
+    P = { 'Psicología, aprendizaje y bienestar con base científica. Tests, cursos y herramientas gratis, creados y revisados por un psicólogo clínico.':
+            'Psicologia, aprendizagem e bem-estar com base científica. Testes, cursos e ferramentas gratuitos, criados e revisados por um psicólogo clínico.',
+          'Mundos': 'Mundos', 'Mente y tests': 'Mente e testes', 'Universidades y carreras': 'Universidades e cursos', 'Salud y día a día': 'Saúde e dia a dia',
+          'Cursos': 'Cursos', 'Dinero, ingresos y vivienda': 'Dinheiro, renda e moradia', 'Orientación vocacional': 'Orientação vocacional', 'Conocimiento': 'Conhecimento',
+          'Biblioteca de libros': 'Biblioteca de livros', 'Libros recomendados': 'Livros recomendados', 'Artículos': 'Artigos (em espanhol)', 'Frases': 'Frases (em espanhol)',
+          'Sobre AURZANE': 'Sobre o AURZANE', 'Política editorial': 'Política editorial', 'Contacto': 'Contato', 'Mapa del sitio': 'Mapa do site',
+          'Apoya AURZANE': 'Apoie o AURZANE', 'Privacidad': 'Privacidade', 'Condiciones de uso': 'Termos de uso', 'Aviso legal': 'Aviso legal',
+          '¿Algo no funciona en esta página?': 'Algo não funciona nesta página?', 'Avísanos': 'Avise-nos', '¿Algo no funciona en esta página? Avísanos': 'Algo não funciona nesta página? Avise-nos' };
+    PS = [['Contenido orientativo: no sustituye la valoración de un profesional.', 'Conteúdo orientativo: não substitui a avaliação de um profissional.']];
+  }
   function pasar() {
     var sub = d.querySelector('nav.az-subnav');
     var nav = d.querySelector('header.az-cab .az-cab-in > nav:not(.az-mundos)');
     if (sub && nav && !nav.getAttribute('data-en')) {   // los enlaces en inglés de la página ocupan el menú del mundo: una sola fila
       var ul = d.createElement('ul');
-      [].forEach.call(sub.querySelectorAll('a'), function (a) { var li = d.createElement('li'), b = a.cloneNode(true); b.className = ''; if (location.pathname.indexOf(a.getAttribute('href')) === 0 && a.getAttribute('href') !== '/en/') b.setAttribute('aria-current', 'page'); li.appendChild(b); ul.appendChild(li); });
-      nav.innerHTML = ''; nav.appendChild(ul); nav.setAttribute('data-en', '1'); nav.setAttribute('aria-label', /nexus\./.test(location.hostname) ? 'Study in Spain' : 'AURZANE in English'); sub.style.display = 'none';
+      [].forEach.call(sub.querySelectorAll('a'), function (a) { var li = d.createElement('li'), b = a.cloneNode(true); b.className = ''; if (location.pathname.indexOf(a.getAttribute('href')) === 0 && a.getAttribute('href') !== '/en/' && a.getAttribute('href') !== '/pt/') b.setAttribute('aria-current', 'page'); li.appendChild(b); ul.appendChild(li); });
+      nav.innerHTML = ''; nav.appendChild(ul); nav.setAttribute('data-en', '1'); nav.setAttribute('aria-label', PT ? 'Universidades do Brasil' : /nexus\./.test(location.hostname) ? 'Study in Spain' : 'AURZANE in English'); sub.style.display = 'none';
     }
     [].forEach.call(d.querySelectorAll('.az-pie *'), function (el) {
       [].forEach.call(el.childNodes, function (n) { if (n.nodeType !== 3) return; var k = n.nodeValue.trim(); if (P[k]) n.nodeValue = n.nodeValue.replace(k, P[k]);
