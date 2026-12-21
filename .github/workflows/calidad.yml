@@ -30,9 +30,21 @@ jobs:
           python3 -c "import json; print(len(json.load(open('/tmp/medidas.json'))), 'páginas medidas')"
       - name: Datos de Google, veredictos e informe
         run: python3 -u calidad/valor.py --informe /tmp/medidas.json
+      - name: Lista de AdSense (legales, ads.txt, consentimiento, páginas en construcción)
+        run: |
+          $SSH $SG_DEST 'nice -n 10 python3 - www' < calidad/adsense.py > calidad/adsense.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('calidad/adsense.json'))
+          l = ['', '## Lista de AdSense', '', f"{d['paginas']} páginas revisadas; {d['adsense_paginas']} llevan el código de AdSense.", '']
+          l += [f'- {a}' for a in d['avisos']] or ['- Todo en orden.']
+          l += ['', 'ads.txt: ' + ', '.join(f'{k} {v}' for k, v in d['ads_txt'].items())]
+          open('calidad/informe.md', 'a').write('\n'.join(l) + '\n')
+          print('\n'.join(l))
+          PY
       - name: Guardar el informe
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com
-          git add calidad/informe.json calidad/informe.md
+          git add calidad/informe.json calidad/informe.md calidad/adsense.json
           git commit -qm "calidad: informe semanal de contenido de poco valor" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
