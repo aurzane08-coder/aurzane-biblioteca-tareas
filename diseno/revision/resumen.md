@@ -1,21 +1,134 @@
 # Revisión de diseño de toda la web
 
-11 páginas, 269 secciones, 33 secciones planas.
+125 páginas, 1441 secciones, 349 secciones planas.
 
-- **bloqueante**: desborde 1
-- **importante**: secciones planas 33, contraste 97, fotos repetidas 12, subrayados 64, rayas largas 1
-- **mejora**: botones pequeños 99, campos con letra pequeña 25, fuentes fuera de marca 1
+- **bloqueante**: 
+- **importante**: secciones planas 349, contraste 62, fotos repetidas 68, subrayados 51, enlaces sin destino 2, rayas largas 8
+- **mejora**: mayúsculas 143, botones pequeños 230, campos con letra pequeña 69, fuentes fuera de marca 7
 
 ## Páginas por arreglar (peor primero)
 
-- https://aurzane.com/en/research.html: desborde 1, secciones planas 4, contraste 4, subrayados 34, botones pequeños 34, campos con letra pequeña 4
-- https://aurzane.com/insertar/index.html: secciones planas 13, contraste 36, campos con letra pequeña 12
-- https://nexus.aurzane.com/universidades/espana/index.html: secciones planas 3, contraste 28, botones pequeños 25, campos con letra pequeña 1
-- https://aurzane.com/frases/index.html: secciones planas 2, subrayados 25, campos con letra pequeña 2
-- https://mind.aurzane.com/tecnicas-clinicas/exposicion/index.html: contraste 21, fuentes fuera de marca 1
-- https://nexus.aurzane.com/universidades/oman/index.html: secciones planas 3, contraste 4, subrayados 2, rayas largas 1, botones pequeños 23, campos con letra pequeña 2
-- https://aurzane.com/libros/index.html: secciones planas 1, fotos repetidas 8, subrayados 2, botones pequeños 1, campos con letra pequeña 2
-- https://mind.aurzane.com/test-de-personalidad/index.html: secciones planas 3, fotos repetidas 4, campos con letra pequeña 1
-- https://aurzane.com/biblioteca/index.html: secciones planas 1, contraste 2, subrayados 1, botones pequeños 16, campos con letra pequeña 1
-- https://aurzane.com/temas/index.html: secciones planas 2, contraste 1
-- https://aurzane.com/en/articles/index.html: secciones planas 1, contraste 1
+- https://nexus.aurzane.com/en/universities/united-states/in/ohio/index.html: secciones planas 19, subrayados 1, botones pequeños 22
+- https://mind.aurzane.com/tecnicas-clinicas/exposicion/index.html: contraste 20, fuentes fuera de marca 1
+- https://nexus.aurzane.com/en/universities/united-states/in/iowa/index.html: secciones planas 16, subrayados 1, botones pequeños 22
+- https://nexus.aurzane.com/universidades/iran/index.html: secciones planas 3, contraste 9, fotos repetidas 2, subrayados 2, botones pequeños 14, campos con letra pequeña 2
+- https://mind.aurzane.com/tecnicas-clinicas/sueno/index.html: contraste 15, fuentes fuera de marca 1
+- https://aurzane.com/insertar/index.html: secciones planas 13, campos con letra pequeña 12
+- https://aurzane.com/novedades/index.html: fotos repetidas 1, subrayados 1, rayas largas 2, mayúsculas 77
+- https://nexus.aurzane.com/en/universities/index.html: contraste 3, fotos repetidas 1, botones pequeños 76
+- https://nexus.aurzane.com/universidades/iran/ciudad/qom/index.html: secciones planas 3, contraste 3, fotos repetidas 2, subrayados 2, botones pequeños 10, campos con letra pequeña 2
+- https://nexus.aurzane.com/universidades/index.html: secciones planas 2, fotos repetidas 8
+- https://mind.aurzane.com/index.html: secciones planas 2, fotos repetidas 5, subrayados 1, rayas largas 1, mayúsculas 5, campos con letra pequeña 1
+- https://build.aurzane.com/calculadora-reforma/index.html: secciones planas 7, fotos repetidas 1
+- https://learn.aurzane.com/index.html: secciones planas 3, fotos repetidas 1, subrayados 2, rayas largas 1, mayúsculas 8, campos con letra pequeña 1
+- https://nexus.aurzane.com/universidades/fiyi/index.html: secciones planas 4, contraste 1, subrayados 2, botones pequeños 6, campos con letra pequeña 2
+- https://aurzane.com/colegios/index.html: secciones planas 6, botones pequeños 3, campos con letra pequeña 11
+- https://nexus.aurzane.com/universidades/austria/tgm/index.html: secciones planas 5, subrayados 2, botones pequeños 2
+- https://nexus.aurzane.com/calculadora-nota-pau/index.html: secciones planas 5, fotos repetidas 1, botones pequeños 1, campos con letra pequeña 10
+- https://mind.aurzane.com/guias/sueno-bien/index.html: secciones planas 7, fuentes fuera de marca 1
+- https://mind.aurzane.com/guias/estres-leve/index.html: secciones planas 7, fuentes fuera de marca 1
+- https://mind.aurzane.com/en/guides/ansiedad-leve/index.html: secciones planas 7, fuentes fuera de marca 1
+- https://live.aurzane.com/calculadora-calorias/index.html: secciones planas 6, fotos repetidas 1
+- https://build.aurzane.com/calculadora-rentabilidad-alquiler/index.html: secciones planas 6, fotos repetidas 1
+- https://build.aurzane.com/index.html: secciones planas 3, fotos repetidas 1, subrayados 1, rayas largas 1, mayúsculas 6, campos con letra pequeña 1
+- https://aurzane.com/mapa/index.html: secciones planas 5, mayúsculas 13
+- https://learn.aurzane.com/curso/dormir-mejor/index.html: secciones planas 4, contraste 1, subrayados 1, botones pequeños 1
+- https://learn.aurzane.com/curso/ansiedad-dia-a-dia/index.html: secciones planas 4, contraste 1, subrayados 1, botones pequeños 1
+- https://live.aurzane.com/calculadora-peso-ideal/index.html: secciones planas 5, fotos repetidas 1
+- https://live.aurzane.com/calculadora-embarazo/index.html: secciones planas 5, fotos repetidas 1
+- https://live.aurzane.com/calculadora-ovulacion/index.html: secciones planas 5, fotos repetidas 1
+- https://build.aurzane.com/calculadora-finiquito/index.html: secciones planas 5, fotos repetidas 1
+- https://build.aurzane.com/calculadora-interes-compuesto/index.html: secciones planas 6
+- https://build.aurzane.com/calculadora-sueldo-neto/index.html: secciones planas 5, fotos repetidas 1
+- https://build.aurzane.com/calculadora-jubilacion/index.html: secciones planas 5, fotos repetidas 1
+- https://build.aurzane.com/calculadora-hipoteca/index.html: secciones planas 5, fotos repetidas 1
+- https://build.aurzane.com/calculadora-gastos-compra-vivienda/index.html: secciones planas 5, fotos repetidas 1
+- https://nexus.aurzane.com/universidades/iran/ciudad/bam/index.html: secciones planas 3, subrayados 2, botones pequeños 3, campos con letra pequeña 2
+- https://live.aurzane.com/index.html: secciones planas 2, fotos repetidas 1, subrayados 1, rayas largas 1, mayúsculas 3, campos con letra pequeña 1
+- https://live.aurzane.com/calculadora-edad/index.html: secciones planas 5, campos con letra pequeña 2
+- https://live.aurzane.com/calculadora-dias-entre-fechas/index.html: secciones planas 5, campos con letra pequeña 2
+- https://aurzane.com/articulos/index.html: secciones planas 2, fotos repetidas 2, rayas largas 1, campos con letra pequeña 1
+- https://live.aurzane.com/test-de-habitos/index.html: secciones planas 3, fotos repetidas 2
+- https://live.aurzane.com/calculadora-porcentajes/index.html: secciones planas 5
+- https://live.aurzane.com/calculadora-imc/index.html: secciones planas 4, fotos repetidas 1
+- https://live.aurzane.com/calculadora-agua/index.html: secciones planas 4, fotos repetidas 1
+- https://live.aurzane.com/test-de-bienestar/index.html: secciones planas 3, fotos repetidas 2
+- https://live.aurzane.com/calculadora-sueno/index.html: secciones planas 4, fotos repetidas 1
+- https://nexus.aurzane.com/universidades/mexico/cent/index.html: secciones planas 4, subrayados 1
+- https://mind.aurzane.com/ejercicios/lugar-seguro/index.html: secciones planas 3, fotos repetidas 2
+- https://mind.aurzane.com/ejercicios/tecnica-stop/index.html: secciones planas 3, fotos repetidas 2
+- https://mind.aurzane.com/test-de-autoestima/index.html: secciones planas 3, fotos repetidas 2
+- https://mind.aurzane.com/test-de-burnout/index.html: secciones planas 3, fotos repetidas 2
+- https://aurzane.com/admin.html: secciones planas 3, enlaces sin destino 1, mayúsculas 6, campos con letra pequeña 4
+- https://aurzane.com/panel/index.html: secciones planas 3, enlaces sin destino 1, mayúsculas 6, campos con letra pequeña 4
+- https://build.aurzane.com/calculadora-ahorro/index.html: secciones planas 4, fotos repetidas 1
+- https://aurzane.com/articulos/apps-escaner-alimentos/index.html: secciones planas 3, rayas largas 1, mayúsculas 2, botones pequeños 2, campos con letra pequeña 1
+- https://aurzane.com/biblioteca/recientes/oa-W7202277567/index.html: secciones planas 1, subrayados 3, botones pequeños 4
+- https://aurzane.com/biblioteca/recientes/oa-W7164312832/index.html: secciones planas 1, subrayados 3, botones pequeños 3
+- https://live.aurzane.com/test-de-sueno/index.html: secciones planas 3, fotos repetidas 1
+- https://learn.aurzane.com/aula/index.html: secciones planas 1, contraste 2, subrayados 1
+- https://mind.aurzane.com/pt/teste-de-ansiedade-gad-7/index.html: secciones planas 2, contraste 1, subrayados 1
+- https://mind.aurzane.com/pt/teste-de-bem-estar-who-5/index.html: secciones planas 2, contraste 1, subrayados 1
+- https://mind.aurzane.com/test-de-autocompasion/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-ansiedad/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-depresion/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-tdah/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-soledad/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-estres/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-autoeficacia/index.html: secciones planas 3, fotos repetidas 1
+- https://mind.aurzane.com/test-de-resiliencia/index.html: secciones planas 3, fotos repetidas 1
+- https://build.aurzane.com/alquiler-por-municipio/index.html: secciones planas 4
+- https://aurzane.com/biblioteca/index.html: secciones planas 1, contraste 1, botones pequeños 16, campos con letra pequeña 1
+- https://aurzane.com/articulos/wearables-y-sueno/index.html: secciones planas 3, mayúsculas 2, botones pequeños 1, campos con letra pequeña 1
+- https://aurzane.com/en/articles/teleterapia-vs-presencial/index.html: secciones planas 3, mayúsculas 2, botones pequeños 2
+- https://aurzane.com/biblioteca/libro/sab.html: secciones planas 1, subrayados 2, botones pequeños 3
+- https://aurzane.com/biblioteca/libro/miau.html: secciones planas 1, subrayados 2, botones pequeños 3
+- https://aurzane.com/en/articles/gamificacion-y-aprendizaje/index.html: secciones planas 3, mayúsculas 2, botones pequeños 1
+- https://aurzane.com/frases/index.html: secciones planas 2, subrayados 1, campos con letra pequeña 2
+- https://aurzane.com/libros/index.html: secciones planas 1, fotos repetidas 1, subrayados 1, botones pequeños 1, campos con letra pequeña 1
+- https://aurzane.com/libros/regalar/index.html: secciones planas 1, fotos repetidas 1, subrayados 1, botones pequeños 1, campos con letra pequeña 1
+- https://aurzane.com/temas/deporte/index.html: secciones planas 3, mayúsculas 1
+- https://aurzane.com/temas/habitos/index.html: secciones planas 3, mayúsculas 1
+- https://learn.aurzane.com/cursos/index.html: secciones planas 2, subrayados 1
+- https://mind.aurzane.com/pt/index.html: secciones planas 1, contraste 2
+- https://mind.aurzane.com/en/exercises/body-scan/index.html: secciones planas 3
+- https://ovp.aurzane.com/index.html: secciones planas 2, mayúsculas 7
+- https://mind.aurzane.com/ejercicios/index.html: secciones planas 1, fotos repetidas 1, botones pequeños 6
+- https://aurzane.com/libros/calor-bill-buford/index.html: contraste 1, subrayados 1, botones pequeños 1, campos con letra pequeña 1
+- https://nexus.aurzane.com/index.html: fotos repetidas 1, subrayados 1, mayúsculas 1
+- https://mind.aurzane.com/test-de-personalidad/p/sol/index.html: secciones planas 2, campos con letra pequeña 1
+- https://mind.aurzane.com/test-de-personalidad/p/raiz/index.html: secciones planas 2, campos con letra pequeña 1
+- https://learn.aurzane.com/404.html: secciones planas 1, subrayados 1
+- https://learn.aurzane.com/certificado/index.html: secciones planas 1, subrayados 1
+- https://nexus.aurzane.com/en/cities/index.html: secciones planas 1, subrayados 1
+- https://mind.aurzane.com/en/index.html: secciones planas 1, contraste 1
+- https://aurzane.com/temas/index.html: secciones planas 2
+- https://aurzane.com/en/index.html: secciones planas 2
+- https://nexus.aurzane.com/en/universities/united-states/in/ohio/lima/index.html: subrayados 1, botones pequeños 3
+- https://nexus.aurzane.com/en/universities/united-states/in/texas/waco/index.html: subrayados 1, botones pequeños 3
+- https://nexus.aurzane.com/en/universities/canada/adler/index.html: subrayados 1, botones pequeños 2
+- https://nexus.aurzane.com/en/universities/canada/ciraig/index.html: subrayados 1, botones pequeños 2
+- https://mind.aurzane.com/test-de-personalidad/index.html: secciones planas 1, campos con letra pequeña 1
+- https://mind.aurzane.com/en/guides/index.html: fotos repetidas 1, fuentes fuera de marca 1
+- https://aurzane.com/legal/apps/index.html: subrayados 1, botones pequeños 1
+- https://aurzane.com/legal/apps/ia/index.html: subrayados 1, botones pequeños 1
+- https://aurzane.com/legal/apps/plus/index.html: subrayados 1, botones pequeños 1
+- https://aurzane.com/biblioteca/leer.html: secciones planas 1, botones pequeños 1
+- https://aurzane.com/en/about.html: subrayados 1, botones pequeños 1
+- https://live.aurzane.com/404.html: secciones planas 1
+- https://ovp.aurzane.com/404.html: secciones planas 1
+- https://nexus.aurzane.com/404.html: secciones planas 1
+- https://nexus.aurzane.com/pt/universidades/brasil/index.html: secciones planas 1
+- https://nexus.aurzane.com/pt/universidades/brasil/faculdade-umfg/index.html: secciones planas 1
+- https://mind.aurzane.com/404.html: secciones planas 1
+- https://mind.aurzane.com/guias/index.html: fotos repetidas 1
+- https://mind.aurzane.com/en/exercises/index.html: secciones planas 1
+- https://aurzane.com/404.html: secciones planas 1
+- https://aurzane.com/ai/index.html: secciones planas 1
+- https://aurzane.com/en/articles/index.html: secciones planas 1
+- https://build.aurzane.com/404.html: secciones planas 1
+- https://nexus.aurzane.com/en/index.html: mayúsculas 1, botones pequeños 5
+- https://nexus.aurzane.com/en/cities/murcia/index.html: botones pequeños 3
+- https://nexus.aurzane.com/en/cities/burgos/index.html: botones pequeños 2
+- https://mind.aurzane.com/tecnicas-clinicas/index.html: fuentes fuera de marca 1
