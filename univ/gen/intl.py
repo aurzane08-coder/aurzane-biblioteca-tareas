@@ -60,7 +60,7 @@ def elegibles(G):
     for pais, (lg, ruta, _, _) in PAISES.items():
         for u in G['por_pais'].get(pais, []):
             r = rank_de(u); iid = r[5] if r and len(r) > 5 else None
-            if len(u.get('carreras') or []) >= 10 or (iid and INVEST.get(iid, {}).get('campos')):
+            if len(u.get('carreras') or []) >= 10 or (iid and INVEST.get(iid, {}).get('campos')) or (u.get('cifras') or {}).get('matriculas'):
                 url = SITIO + ruta + u['slug'] + '/'
                 out[(pais, u['slug'])] = (lg, url, url in FLOJAS)
     return out
@@ -210,6 +210,24 @@ def generar(G):
         return (f'<section class="card investigacion"><h2>{t["inv_t"].format(n=nom)}</h2><p>{" ".join(frases)}</p><ul class="inv-campos">{barras}</ul>{lin}{tabla}'
                 f'<p class="sub">{t["inv_sub"]} {"Source" if lg == "en" else "Fonte"}: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>.</p></section>')
 
+    def cifras_pt(u):
+        c = u.get('cifras') or {}
+        if not c.get('matriculas'): return ''
+        f = fmt['pt']
+        filas = [('Estudantes matriculados', c['matriculas']), ('Ingressantes no último ano', c.get('ingressantes')), ('Concluintes no último ano', c.get('concluintes')),
+                 ('Vagas oferecidas', c.get('vagas')), ('Inscrições recebidas', c.get('inscritos'))]
+        dl = ''.join(f'<div><dt>{a}</dt><dd>{f(b)}</dd></div>' for a, b in filas if b)
+        fr = [f'Segundo o último Censo da Educação Superior, {E(u["nombre"])} tem {f(c["matriculas"])} estudantes matriculados.']
+        if c.get('vagas') and c.get('inscritos'):
+            r = c['inscritos'] / c['vagas']
+            fr.append(f'Recebeu {f(c["inscritos"])} inscrições para {f(c["vagas"])} vagas: cerca de {str(round(r, 1)).replace(".", ",")} por vaga, '
+                      + ('ou seja, a disputa é alta.' if r >= 5 else 'uma concorrência média.' if r >= 1.5 else 'por isso costuma sobrar vaga.'))
+        if c.get('concluintes'): fr.append(f'Todo ano se formam cerca de {f(c["concluintes"])} estudantes.')
+        top = sorted([x for x in u.get('carreras') or [] if x.get('mat')], key=lambda x: -x['mat'])[:6]
+        lista = ('<h3 style="margin-top:16px">Os cursos com mais estudantes</h3><ul class="inv-campos">' + ''.join(
+            f'<li><span>{E(x["n"])}</span><b>{f(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / top[0]["mat"] * 100))}%"></i></li>' for x in top) + '</ul>') if len(top) >= 2 else ''
+        return f'<section class="card investigacion cifras-censo"><h2>{E(u["nombre"])} em números</h2><p>{" ".join(fr)}</p><dl class="datos">{dl}</dl>{lista}<p class="sub">Fonte: Censo da Educação Superior (INEP).</p></section>'
+
     def programas(u, lg):
         cs = u.get('carreras') or []
         if not cs: return ''
@@ -284,7 +302,7 @@ def generar(G):
             desc = intro[:157] + ('…' if len(intro) > 157 else '')
             jl = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': u['nombre'], 'url': u.get('web') or canon,
                   'address': {k: v for k, v in {'@type': 'PostalAddress', 'addressLocality': u['ciudad'] or None, 'addressRegion': u['region'] or None, 'addressCountry': cc}.items() if v}}
-            cuerpo = programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
+            cuerpo = (cifras_pt(u) if lg == 'pt' else '') + programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
             floja = ELEG[(pais, u['slug'])][2]
             h = (cabeza(lg, tit, desc, canon, None if floja else es, og=commons(fa, 1280) if fa else None, jsonld=jl, noindex=floja) + topbar(lg, pais, es) + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas([(("Universidades do Brasil" if lg == "pt" else "Universities in " + CORTO.get(nomp, nomp.replace("the ", ""))), ruta), (u["nombre"], "")])}

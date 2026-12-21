@@ -351,12 +351,22 @@ def brasil():
         inst[cod] = {'cod': cod, 'nombre': cap(nom), 'tipo': 'pública' if cat in ('1', '2', '3', '7') else 'privada',
                      'tipo_ies': ORG_BR.get(r.get('TP_ORGANIZACAO_ACADEMICA') or '', 'Instituição de ensino superior'),
                      'ciudad': cap(r.get('NO_MUNICIPIO_IES') or ''), 'region': limpio(r.get('SG_UF_IES') or r.get('NO_UF_IES') or ''), 'web': '',
-                     'extra': {'cod': cod, 'acronimo': limpio(r.get('SG_IES'))}, 'carreras': [], '_v': {}}
+                     'extra': {'cod': cod, 'acronimo': limpio(r.get('SG_IES'))}, 'carreras': [], '_v': {},
+                     'cifras': {'vagas': 0, 'inscritos': 0, 'ingressantes': 0, 'matriculas': 0, 'concluintes': 0}}
     n_c = 0
     for r in tabla(r'CADASTRO_CURSOS'):
         u = inst.get(r.get('CO_IES'))
         if not u or r.get('TP_SITUACAO', '1') not in ('1', ''): continue   # 1 = em atividade
         n_c += 1
+        # 21/12/2026: cifras del censo por institución y por curso (plazas, inscritos, ingresantes, matriculados y titulados)
+        def q(*ks):
+            for k in ks:
+                v = (r.get(k) or '').strip()
+                if v.isdigit(): return int(v)
+            return 0
+        cif = {'vagas': q('QT_VG_TOTAL', 'QT_VAGA_TOTAL'), 'inscritos': q('QT_INSCRITO_TOTAL'), 'ingressantes': q('QT_ING', 'QT_INGRESSANTE'),
+               'matriculas': q('QT_MAT', 'QT_MATRICULA'), 'concluintes': q('QT_CONC', 'QT_CONCLUINTE')}
+        for k_, v_ in cif.items(): u['cifras'][k_] += v_
         nom = cap(r.get('NO_CURSO') or '')
         if not nom: continue
         grupo = GRAU_BR.get(r.get('TP_GRAU_ACADEMICO') or '', 'Graduação')
@@ -367,8 +377,10 @@ def brasil():
         if x:
             if sede and sede not in x['sedes'] and len(x['sedes']) < 30: x['sedes'].append(sede)
             if mod not in x['mod']: x['mod'].append(mod)
+            x['mat'] = x.get('mat', 0) + cif['matriculas']; x['conc'] = x.get('conc', 0) + cif['concluintes']
             continue
-        x = {'n': nom, 'grupo': grupo, 'area': limpio(r.get('NO_CINE_AREA_GERAL') or ''), 'mod': [mod], 'sedes': [sede] if sede else [], 'cred': ''}
+        x = {'n': nom, 'grupo': grupo, 'area': limpio(r.get('NO_CINE_AREA_GERAL') or ''), 'mod': [mod], 'sedes': [sede] if sede else [], 'cred': '',
+             'mat': cif['matriculas'], 'conc': cif['concluintes']}
         u['_v'][clave] = x; u['carreras'].append(x)
     # posgrado stricto sensu (mestrado y doutorado) de la CAPES, unido por el código e-MEC de cada institución (02/12/2026)
     try:
@@ -389,8 +401,9 @@ def brasil():
     lista = []
     for u in inst.values():
         u.pop('_v')
+        if not any(u['cifras'].values()): u.pop('cifras')
         if u['carreras']: lista.append(u)
-    log(f'  {n_c} cursos en actividad')
+    log(f'  {n_c} cursos en actividad · con cifras del censo: {sum(1 for u in lista if u.get("cifras"))}')
     guardar('br', {'pais': 'Brasil', 'fuente': f'INEP, Censo da Educação Superior {anio} (Ministério da Educação do Brasil)', 'fuente_url': 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior',
                    'fecha': datetime.date.today().isoformat(), 'nota': f'Cursos de graduación en actividad en el censo {anio}; los nombres aparecen en portugués, como en la fuente oficial.', 'instituciones': lista})
 

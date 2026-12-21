@@ -323,7 +323,7 @@ for _f in sorted(os.listdir(DATOS)):
         return u if u and u['id'] not in _usadas else None
     for x in _o['instituciones']:
         cs = [{'n': c['n'], 'area': c.get('area', ''), 'grupo': c.get('grupo') or 'Grado', 'campo': '', 'mod': c.get('mod') or [], 'sedes': c.get('sedes') or [],
-               'cred': c.get('cred', ''), 'prof': '', 'titulo': c.get('titulo', '')} for c in x['carreras']]
+               'cred': c.get('cred', ''), 'prof': '', 'titulo': c.get('titulo', ''), 'mat': c.get('mat') or 0, 'conc': c.get('conc') or 0} for c in x['carreras']]
         u = _pareja(x)
         if u:
             _usadas.add(u['id']); _n_casan += 1
@@ -344,6 +344,7 @@ for _f in sorted(os.listdir(DATOS)):
                  'ciudad': x.get('ciudad', ''), 'region': x.get('region', ''), 'nivel': 'programas' if cs else 'basico', 'carreras': cs, 'descripcion': '', 'destacada': False,
                  'extra': dict(x.get('extra') or {}), 'alias': x.get('alias') or []}
             UNIS.append(u)
+        if x.get('cifras'): u['cifras'] = x['cifras']   # 21/12/2026: cifras del censo (Brasil)
         u['fuente'] = _o['fuente']; u['extra']['fuente_url'] = _o.get('fuente_url', ''); u['extra']['fuente_fecha'] = _o.get('fecha', '')
         if _o.get('nota'): u['extra']['fuente_nota'] = _o['nota']
     print(f'Oficiales {_p}: {_n_casan} fichas completadas · {_n_nuevas} nuevas · {sum(len(x["carreras"]) for x in _o["instituciones"])} carreras')
@@ -1260,6 +1261,28 @@ def _frase_peso(v, area):
     return f'Su área con más trabajos es {area}, con un {v} %, en un reparto muy variado.'
 
 
+def bloque_cifras(u):
+    """Cifras oficiales del censo de la institución (21/12/2026; Brasil, INEP): matriculados, ingresantes, titulados, plazas, candidatos por
+    plaza y los cursos con más estudiantes. Son datos propios de cada institución: lo que más la distingue de otras parecidas."""
+    c = u.get('cifras') or {}
+    if not c or not c.get('matriculas'): return ''
+    filas = [('Estudiantes matriculados', c['matriculas']), ('Nuevos estudiantes en el último año', c.get('ingressantes')),
+             ('Titulados en el último año', c.get('concluintes')), ('Plazas ofrecidas', c.get('vagas')), ('Inscripciones recibidas', c.get('inscritos'))]
+    dl = ''.join(f'<div><dt>{a}</dt><dd>{fmt(b)}</dd></div>' for a, b in filas if b)
+    frases = [f'Según el último censo oficial, {e(u["nombre"])} tiene {fmt(c["matriculas"])} estudiantes matriculados.']
+    if c.get('vagas') and c.get('inscritos'):
+        r = c['inscritos'] / c['vagas']
+        frases.append(f'Recibió {fmt(c["inscritos"])} inscripciones para {fmt(c["vagas"])} plazas: unas {str(round(r, 1)).replace(".", ",")} por plaza, '
+                      + ('así que entrar es muy competido.' if r >= 5 else 'una competencia media.' if r >= 1.5 else 'por lo que suele haber plazas libres.'))
+    if c.get('concluintes') and c.get('matriculas'):
+        frases.append(f'Cada año se titulan unos {fmt(c["concluintes"])} estudiantes.')
+    top = sorted([x for x in u.get('carreras') or [] if x.get('mat')], key=lambda x: -x['mat'])[:6]
+    lista = (f'<h3 style="margin-top:16px">Los cursos con más estudiantes</h3><ul class="inv-campos">' + ''.join(
+        f'<li><span>{e(x["n"])}</span><b>{fmt(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / top[0]["mat"] * 100))}%"></i></li>' for x in top) + '</ul>') if len(top) >= 2 else ''
+    return (f'<section class="card investigacion cifras-censo"><h2>{e(u["nombre"])} en cifras</h2><p>{" ".join(frases)}</p><dl class="datos">{dl}</dl>{lista}'
+            f'<p class="sub">Fuente: {e(u.get("fuente") or "censo oficial")}.</p></section>')
+
+
 def bloque_investigacion(u, rk):
     """En qué investiga (21/12/2026): áreas con su peso, líneas más fuertes y publicaciones por año, de OpenAlex (CC0).
     El texto sale de los datos de cada institución (comparada con la media de su país, su evolución en 5 años y su puesto en el país),
@@ -1489,7 +1512,7 @@ def ficha(u, vecinas):
     bloque_sc = bloque_scorecard(u) if p == 'Estados Unidos' else ''
     _clave = f'{ps}/{u["slug"]}'; _rk = rank_de(u) or []
     PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or ''])
-    bloque_sobre = sobre_uni(u, _clave) + bloque_investigacion(u, _rk)
+    bloque_sobre = sobre_uni(u, _clave) + bloque_cifras(u) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
         fina = True; FLOJAS_FUERA.append(url)
