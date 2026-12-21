@@ -16,7 +16,7 @@ sys.path.insert(0, R); from semilla import S as SEMILLA
 SSH = os.environ.get('SSH', ''); DEST = os.environ.get('SG_DEST', '')
 WEB = 'www/aurzane.com/public_html'; DIRW = WEB + '/biblioteca/lecturas'; URL = 'https://aurzane.com/biblioteca/lecturas/'
 HOY = datetime.date.today(); ANIO = HOY.year
-MAX = int(os.environ.get('MAX', '6')); FASES = (sys.argv[1:] or ['demanda', 'escribir', 'publicar'])
+MAX = int(os.environ.get('MAX', '6')); FASES = (sys.argv[1:] or ['demanda', 'escribir', 'traducir', 'publicar'])
 LISTA_F = os.path.join(R, 'lista.json'); GUIAS_D = os.path.join(R, 'guias'); EST_F = os.path.join(R, 'estado.json')
 os.makedirs(GUIAS_D, exist_ok=True)
 E = lambda s: html.escape(str(s or ''), quote=True)
@@ -68,58 +68,107 @@ for t, a, p, c in SEMILLA:
     x.update(t=t, a=a); x['paises'] = sorted(set(x.get('paises', [])) | set(p)); x['cursos'] = sorted(set(x.get('cursos', [])) | set(c))
 
 
-def sugerencias(q):
+def sugerencias(q, hl='es'):
     try:
-        j = json.loads(http('https://suggestqueries.google.com/complete/search?client=firefox&hl=es&q=' + urllib.parse.quote(q), t=15).decode('utf-8', 'replace'))
+        j = json.loads(http(f'https://suggestqueries.google.com/complete/search?client=firefox&hl={hl}&q=' + urllib.parse.quote(q), t=15).decode('utf-8', 'replace'))
         return j[1] if isinstance(j, list) and len(j) > 1 else []
     except Exception as e: print('autocompletado', q, str(e)[:60]); return None
 
 
-def demanda(x):
-    """Cuántas búsquedas sobre la obra sugiere Google (0 = nadie la busca). También guarda las búsquedas, que se usan para las preguntas."""
-    clave = nrm(x['t']); pal = [w for w in clave.split() if len(w) > 2] or clave.split()
+def _dem(titulo, consultas, hl):
+    clave = nrm(titulo); pal = [w for w in clave.split() if len(w) > 2] or clave.split()
     total, vistas = 0, []
-    for q in (f'resumen de {x["t"]}', f'{x["t"]} personajes', f'{x["t"]} resumen por capitulos', f'{x["t"]} analisis'):
-        s = sugerencias(q)
+    for q in consultas:
+        s = sugerencias(q, hl)
         if s is None: return None
         for v in s:
-            nv = nrm(v)
-            if all(w in nv for w in pal[:3]):
+            if all(w in nrm(v) for w in pal[:3]):
                 total += 1
                 if v not in vistas: vistas.append(v)
         time.sleep(0.6)
     return total, vistas[:20]
 
 
+def demanda(x):
+    """Cuántas búsquedas sobre la obra sugiere Google en español y en inglés (0 = nadie la busca). Las búsquedas se usan para las preguntas frecuentes."""
+    es = _dem(x['t'], (f'resumen de {x["t"]}', f'{x["t"]} personajes', f'{x["t"]} resumen por capitulos', f'{x["t"]} analisis'), 'es')
+    if es is None: return None
+    en = (0, [])
+    if x.get('t_en'):
+        en = _dem(x['t_en'], (f'{x["t_en"]} summary', f'{x["t_en"]} characters', f'{x["t_en"]} themes', f'{x["t_en"]} chapter summary'), 'en')
+        if en is None: return None
+    return es[0], es[1], en[0], en[1]
+
+
+def wikidata(x):
+    """Título en inglés y en español, año y género de la obra según Wikidata (datos que ya vienen en los dos idiomas)."""
+    try:
+        r = json.loads(http('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({'action': 'wbsearchentities', 'search': x['t'], 'language': 'es', 'uselang': 'es', 'type': 'item', 'limit': 7, 'format': 'json'}), t=20))
+        ids = [d['id'] for d in r.get('search', [])]
+        if not ids: return {}
+        ents = json.loads(http('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({'action': 'wbgetentities', 'ids': '|'.join(ids), 'props': 'labels|claims', 'languages': 'es|en', 'format': 'json'}), t=20))['entities']
+        ape = nrm(x['a'].split(',')[0]).split()[-1:] if x['a'] and 'anonimo' not in nrm(x['a']) else []
+        for i in ids:
+            e = ents.get(i, {}); c = e.get('claims', {})
+            if 'P50' not in c: continue
+            autores = [z['mainsnak'].get('datavalue', {}).get('value', {}).get('id') for z in c['P50']]
+            if ape:
+                la = json.loads(http('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({'action': 'wbgetentities', 'ids': '|'.join(a for a in autores if a)[:200], 'props': 'labels', 'languages': 'es|en', 'format': 'json'}), t=20))['entities']
+                if not any(ape[0] in nrm(v.get('value', '')) for a in la.values() for v in a.get('labels', {}).values()): continue
+            lab = e.get('labels', {}); out = {'wd': i}
+            if lab.get('en'): out['t_en'] = lab['en']['value']
+            try: out['anio'] = c['P577'][0]['mainsnak']['datavalue']['value']['time'][1:5]
+            except Exception: pass
+            return out
+        return {}
+    except Exception as e: print('wikidata', x['t'], str(e)[:70]); return None
+
+
 if 'demanda' in FASES:
     n = 0
     for k, x in sorted(lista.items(), key=lambda z: z[1].get('dem_fecha', '')):
-        if x.get('dem_fecha', '') >= (HOY - datetime.timedelta(days=30)).isoformat(): continue
+        if 'wd' not in x and not x.get('wd_no'):
+            w = wikidata(x)
+            if w is None: pass
+            elif w: x.update({kk: vv for kk, vv in w.items() if kk != 't_en' or not x.get('t_en')})
+            else: x['wd_no'] = HOY.isoformat()
+        if x.get('dem_fecha', '') >= (HOY - datetime.timedelta(days=30)).isoformat() and ('dem_en' in x or not x.get('t_en')): continue
         r = demanda(x)
         if r is None: break
-        x['dem'], x['busquedas'] = r; x['dem_fecha'] = HOY.isoformat(); n += 1
+        x['dem'], x['busquedas'], x['dem_en'], x['busquedas_en'] = r; x['dem_fecha'] = HOY.isoformat(); n += 1
         if n >= 400: break
-    print('demanda medida en', n, 'obras')
+    print('demanda medida en', n, 'obras;', sum(1 for x in lista.values() if x.get('t_en')), 'con título en inglés')
     guardar(LISTA_F, lista)
 
+# Lecturas escolares de todo el mundo: la gente lee lo mismo en muchos países (y en inglés y en español)
+SISTEMAS = [('España', 'ESO y Bachillerato'), ('España', 'Primaria'), ('México', 'secundaria y preparatoria'), ('Perú', 'secundaria (plan lector)'),
+            ('Ecuador', 'educación básica y bachillerato'), ('Colombia', 'secundaria'), ('Argentina', 'secundaria'), ('Chile', 'enseñanza media'),
+            ('Venezuela, Uruguay, Bolivia, Paraguay y Centroamérica', 'secundaria'), ('Estados Unidos', 'middle school y high school (English y Spanish class)'),
+            ('Reino Unido e Irlanda', 'GCSE y A level'), ('Canadá', 'high school'), ('Australia y Nueva Zelanda', 'secondary school'),
+            ('Francia', 'collège y lycée'), ('Alemania y Austria', 'Gymnasium'), ('Italia', 'scuola media y liceo'), ('Portugal', 'ensino básico e secundário'),
+            ('Brasil', 'ensino médio y vestibular'), ('Países nórdicos', 'secundaria'), ('Polonia, Chequia y Europa del Este', 'secundaria'), ('Rusia', 'secundaria'),
+            ('India', 'CBSE e ICSE (English literature)'), ('Japón y Corea', 'secundaria'), ('Sudáfrica y Nigeria', 'secondary school'),
+            ('Bachillerato Internacional (IB)', 'Literature'), ('cualquier país', 'clásicos juveniles y literatura infantil más leída')]
+
 if 'ampliar' in FASES:
-    for pais, curso in (('España', 'ESO'), ('España', 'Bachillerato'), ('España', 'Primaria'), ('México', 'secundaria y preparatoria'), ('Perú', 'secundaria (plan lector)'),
-                        ('Ecuador', 'educación general básica y bachillerato'), ('Colombia', 'secundaria'), ('Argentina', 'secundaria'), ('Chile', 'enseñanza media'),
-                        ('Estados Unidos (estudiantes hispanohablantes)', 'high school, en español')):
-        r = ia(f'Lista 40 obras literarias que se mandan leer con frecuencia en {pais}, en {curso}: lecturas obligatorias, del plan lector o muy habituales en clase. '
-               'Solo obras que existen de verdad y que conoces con seguridad, con su título habitual en español. Responde JSON: [{"t": "título", "a": "autor"}]', 0.2)
+    hoy_sis = [SISTEMAS[(HOY.toordinal() // 7 * 6 + i) % len(SISTEMAS)] for i in range(6)]   # 6 sistemas por semana, rotando
+    for pais, curso in hoy_sis:
+        r = ia(f'Lista 40 obras literarias que se mandan leer con frecuencia en {pais}, en {curso}: lecturas obligatorias, del currículo o muy habituales en clase. '
+               'Solo obras que existen de verdad, que conoces con seguridad y que tienen traducción publicada al español y al inglés (o están escritas en uno de los dos). '
+               'Responde JSON: [{"t": "título habitual en español", "t_en": "título habitual en inglés", "a": "autor"}]', 0.2)
         if not isinstance(r, list): print('ampliar: sin respuesta para', pais); continue
         nuevas = 0
         for o in r[:40]:
             if not isinstance(o, dict) or not o.get('t') or not o.get('a'): continue
             k = slug(o['t'])
             if k in lista:
-                if pais not in lista[k]['paises']: lista[k]['paises'].append(pais.split(' (')[0])
+                if pais not in lista[k]['paises']: lista[k]['paises'].append(pais)
+                if o.get('t_en') and not lista[k].get('t_en'): lista[k]['t_en'] = o['t_en'].strip()
                 continue
-            x = {'t': o['t'].strip(), 'a': o['a'].strip(), 'paises': [pais.split(' (')[0]], 'cursos': [curso], 'origen': 'ia'}
+            x = {'t': o['t'].strip(), 't_en': (o.get('t_en') or '').strip(), 'a': o['a'].strip(), 'paises': [pais], 'cursos': [curso], 'origen': 'ia'}
             d = demanda(x)
             if d is None: break
-            if d[0] >= 2: x['dem'], x['busquedas'] = d; x['dem_fecha'] = HOY.isoformat(); lista[k] = x; nuevas += 1
+            if d[0] + d[2] >= 2: x['dem'], x['busquedas'], x['dem_en'], x['busquedas_en'] = d; x['dem_fecha'] = HOY.isoformat(); lista[k] = x; nuevas += 1
         print('ampliar', pais, '+', nuevas)
         guardar(LISTA_F, lista)
 
@@ -172,9 +221,9 @@ def limpia(v):
 
 if 'escribir' in FASES:
     hechas, fallos = 0, 0
-    pend = [(k, x) for k, x in lista.items() if not os.path.exists(os.path.join(GUIAS_D, k + '.json')) and x.get('dem', 0) >= 1
+    pend = [(k, x) for k, x in lista.items() if not os.path.exists(os.path.join(GUIAS_D, k + '.json')) and x.get('dem', 0) + x.get('dem_en', 0) >= 1
             and x.get('saltar_hasta', '') <= HOY.isoformat()]
-    pend.sort(key=lambda z: (-z[1].get('dem', 0), z[1]['origen'] != 'semilla', z[0]))
+    pend.sort(key=lambda z: (-(z[1].get('dem', 0) + z[1].get('dem_en', 0)), z[1]['origen'] != 'semilla', z[0]))
     print('obras pendientes con búsquedas:', len(pend))
     for k, x in pend:
         if hechas >= MAX or fallos >= 2: break
@@ -190,11 +239,46 @@ if 'escribir' in FASES:
         if not isinstance(nota, (int, float)): fallos += 1; continue
         if nota < 8:
             x['saltar_hasta'] = (HOY + datetime.timedelta(days=14)).isoformat(); print('nota', nota, 'no se publica:', x['t'], (rv.get('errores') or [])[:2]); continue
-        g.pop('conozco', None); g.update(t=x['t'], a=x['a'], paises=x['paises'], cursos=x['cursos'], nota=nota, fecha=HOY.isoformat())
+        g.pop('conozco', None); g.update(t=x['t'], t_en=x.get('t_en', ''), a=x['a'], paises=x['paises'], cursos=x['cursos'], nota=nota, fecha=HOY.isoformat())
         guardar(os.path.join(GUIAS_D, k + '.json'), g); hechas += 1; fallos = 0
         print('guía nueva:', x['t'], 'nota', nota); time.sleep(4)
     guardar(LISTA_F, lista)
     print(f'::notice title=Lecturas escolares::{hechas} guías nuevas')
+
+
+# ------------------------------------------------------------------ versión en inglés de cada guía
+GUIAS_EN = os.path.join(R, 'guias_en'); os.makedirs(GUIAS_EN, exist_ok=True)
+TRADUCE = ('You translate a reading guide from AURZANE (a free educational website) from Spanish into natural, clear English for secondary school '
+           'students and teachers. The book: "{t}" by {a}; its usual English title is "{ten}". Use the names of characters and places as they appear in the usual '
+           'English edition. Translate every value, keep every key and the same number of items, add nothing, no em dashes. In "faq", adapt the questions to what '
+           'English speakers search: {b}. Reply ONLY with the JSON.\n{g}')
+REVISA_EN = ('You are a literature professor. Check this English reading guide of "{t}" by {a}: plot, ending, characters and facts must be correct and the '
+             'English natural. Reply ONLY with JSON: {{"score": 0-10, "errors": ["..."]}}\nGuide: {g}')
+
+if 'traducir' in FASES:
+    hechas, fallos = 0, 0
+    pend = [f[:-5] for f in sorted(os.listdir(GUIAS_D)) if f.endswith('.json') and not os.path.exists(os.path.join(GUIAS_EN, f))]
+    pend.sort(key=lambda k: -lista.get(k, {}).get('dem_en', 0))
+    for k in pend:
+        if hechas >= MAX or fallos >= 2: break
+        x = lista.get(k, {}); g = json.load(open(os.path.join(GUIAS_D, k + '.json'), encoding='utf-8'))
+        ten = x.get('t_en') or g['t']
+        if x.get('saltar_en', '') > HOY.isoformat(): continue
+        cuerpo = {c: g[c] for c in ('genero', 'movimiento', 'breve', 'partes', 'personajes', 'temas', 'contexto', 'estilo', 'psico', 'examen', 'actividades', 'hoja', 'faq') if c in g}
+        e = ia(TRADUCE.format(t=g['t'], a=g['a'], ten=ten, b='; '.join(x.get('busquedas_en', [])[:12]) or 'summary, characters, themes', g=json.dumps(cuerpo, ensure_ascii=False)), 0.2)
+        if e is None: fallos += 1; continue
+        if not isinstance(e, dict) or not valida(dict(e, conozco=True)) or len(e.get('partes', [])) != len(g['partes']) or len(e.get('personajes', [])) != len(g['personajes']):
+            x['saltar_en'] = (HOY + datetime.timedelta(days=3)).isoformat(); print('traducción incompleta:', g['t']); continue
+        e = limpia(e); time.sleep(4)
+        rv = ia(REVISA_EN.format(t=ten, a=g['a'], g=json.dumps(e, ensure_ascii=False)[:14000]), 0.1)
+        nota = rv.get('score') if isinstance(rv, dict) else None
+        if not isinstance(nota, (int, float)): fallos += 1; continue
+        if nota < 8: x['saltar_en'] = (HOY + datetime.timedelta(days=14)).isoformat(); print('nota EN', nota, g['t'], (rv.get('errors') or [])[:2]); continue
+        e.update(t=ten, a=g['a'], anio=g.get('anio', ''), paises=g.get('paises', []), cursos=[], nota=nota, fecha=HOY.isoformat())
+        guardar(os.path.join(GUIAS_EN, k + '.json'), e); hechas += 1; fallos = 0
+        print('guía en inglés:', ten, 'nota', nota); time.sleep(4)
+    guardar(LISTA_F, lista)
+    print(f'::notice title=Reading guides::{hechas} guías nuevas en inglés')
 
 
 # ------------------------------------------------------------------ publicar
@@ -237,6 +321,8 @@ body{background:var(--lt-fondo);color:var(--lt-tinta);margin:0;font-family:"Inst
 .lt-hero .ruta a{color:#F7F4EC;opacity:.85;text-decoration:none;font-size:.85rem;display:inline-block;padding:6px 0}
 .lt-hero .ruta a:hover{text-decoration:underline}
 .lt-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.lt-chips a{color:inherit;text-decoration:none}.lt-chips a:hover{text-decoration:underline}
+.lt-otro{margin:16px 0 0}.lt-otro a{text-decoration:none!important;display:inline-flex;align-items:center;min-height:40px;color:#0F241D!important;background:#F7F4EC;font-weight:600;text-decoration:none;border-radius:999px;padding:0 18px}.lt-otro a:hover{background:#fff}
 .lt-chips li{background:rgba(247,244,236,.14);border:1px solid rgba(247,244,236,.25);border-radius:999px;padding:6px 12px;font-size:.85rem}
 .lt-port{width:220px;aspect-ratio:2/3;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);background:linear-gradient(160deg,#2457B0,#0F241D);display:flex;align-items:flex-end}
 .lt-port img{width:100%;height:100%;object-fit:cover;display:block}
@@ -305,16 +391,71 @@ AV = ['#A9C6F5', '#F2D06B', '#C9B2F7', '#F5A05A', '#E8DFC9', '#9FD8C2']
 ADS = '<meta name="google-adsense-account" content="ca-pub-8763758728010451">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010451" crossorigin="anonymous"></script>\n'
 
 
-def cabeza(titulo, desc, url, img, ld):
+GENEROS = [('novela', 'Novela', 'Novels', 'az'), ('teatro', 'Teatro', 'Plays and drama', 'vi'), ('poesia', 'Poesía', 'Poetry', 'am'),
+           ('cuento', 'Cuentos y relatos', 'Short stories', 'na'), ('epica', 'Épica, mitos y clásicos antiguos', 'Epics, myths and ancient classics', 've'),
+           ('ensayo', 'Ensayo, diarios y no ficción', 'Essays, diaries and non-fiction', 'ar'), ('grafica', 'Novela gráfica', 'Graphic novels', 'vi')]
+GEN = {g[0]: g for g in GENEROS}
+
+
+def genero_de(g):
+    t = nrm((g.get('genero') or '') + ' ' + (g.get('movimiento') or ''))
+    for k, pals in (('grafica', ('grafica', 'comic', 'graphic')), ('teatro', ('teatro', 'tragedia', 'comedia', 'drama', 'play', 'auto sacramental')),
+                    ('epica', ('epica', 'epopeya', 'epic', 'mito', 'cantar')), ('poesia', ('poesia', 'poema', 'poetry', 'verso', 'romancero', 'lirica')),
+                    ('cuento', ('cuento', 'relato', 'short stor', 'leyenda', 'tradiciones')), ('ensayo', ('ensayo', 'diario', 'memorias', 'cronica', 'essay', 'diary', 'no ficcion'))):
+        if any(p in t for p in pals): return k
+    return 'novela'
+
+
+TX = {
+ 'es': dict(lang='es', base=URL, titulo='{t}, de {a}: resumen, personajes y análisis', titulo_c='{t}: resumen, personajes y análisis',
+            desc=' Resumen por partes, personajes, temas y preguntas de examen.', sub='{a}. Resumen, argumento por partes, personajes, temas y preguntas de examen, con ideas para el aula.',
+            ruta=[('/biblioteca/', 'Biblioteca'), ('/biblioteca/lecturas/', 'Lecturas escolares')], ir=['Resumen', 'Argumento', 'Personajes', 'Temas', 'Preguntas de examen', 'Para el aula'],
+            resumen='Resumen de {t}', contexto='Contexto y autor', estilo='Estilo y forma', argumento='Argumento por partes', personajes='Personajes', temas='Temas principales',
+            psico='{t} desde la psicología', psico_btn=('https://mind.aurzane.com/', 'Explorar AURZANE MIND'), examen='Preguntas tipo examen', examen_sub='Pulsa cada pregunta para ver una respuesta modelo.',
+            aula='Para el aula', aula_sub='Ideas para trabajar {t} en clase:', imprimir='Imprimir hoja para el alumno', copiar='Copiar enlace para el aula virtual',
+            copiado='Enlace copiado: pégalo en tu aula virtual.', copia='Copia este enlace: ', leer='¿Quieres leerlo?', leer_sub='{t} está en la biblioteca de AURZANE.', leer_btn='Ver el libro en la biblioteca',
+            tienda='Ver el libro en la tienda de AURZANE', faq='Preguntas frecuentes', mas='Más lecturas', otro=('en', 'Read this guide in English'),
+            firma='Guía de lectura propia de AURZANE, elaborada con ayuda de IA y revisada con un segundo control de calidad. Edición {anio}. Si ves un error, <a href="/contacto.html">escríbenos</a>.',
+            hoja=('Nombre', 'Curso', 'Fecha'), nav=[('https://aurzane.com/', 'Inicio'), ('https://aurzane.com/articulos/', 'Artículos'), ('/biblioteca/', 'Biblioteca'), ('/biblioteca/lecturas/', 'Lecturas escolares'), ('https://ovp.aurzane.com/', 'Test vocacional gratis')],
+            pie='AURZANE · Guías de lectura para estudiantes y docentes', pie_l=[('/biblioteca/lecturas/', 'Todas las lecturas'), ('/biblioteca/', 'Biblioteca')],
+            i_titulo='Lecturas escolares: resúmenes, personajes y análisis | AURZANE', i_h1='Lecturas escolares',
+            i_sub='Guías para entender las obras que se leen en clase en todo el mundo: resumen, argumento por partes, personajes, temas, preguntas de examen y una hoja imprimible para el aula.',
+            i_desc='Guías de lectura de {n} obras que se leen en el colegio y el instituto: resumen, argumento por partes, personajes, temas y preguntas de examen.',
+            i_chips=['{n} obras', 'En español y en inglés', 'Para estudiantes y docentes'], todas='Todas', obras='obras',
+            i_firma='Guías propias de AURZANE, elaboradas con ayuda de IA y revisadas con un segundo control de calidad. Cada semana se añaden obras nuevas, empezando por las más buscadas.'),
+ 'en': dict(lang='en', base='https://aurzane.com/en/reading-guides/', titulo='{t} by {a}: summary, characters and analysis', titulo_c='{t}: summary, characters and analysis',
+            desc=' Plot summary by part, characters, themes and exam questions.', sub='{a}. Summary, plot by part, characters, themes and exam-style questions, with classroom ideas.',
+            ruta=[('/en/', 'AURZANE'), ('/en/reading-guides/', 'Reading guides')], ir=['Summary', 'Plot', 'Characters', 'Themes', 'Exam questions', 'Classroom'],
+            resumen='{t} summary', contexto='Context and author', estilo='Style and form', argumento='Plot, part by part', personajes='Characters', temas='Main themes',
+            psico='{t} through psychology', psico_btn=('https://mind.aurzane.com/en/guides/', 'Explore AURZANE MIND guides'), examen='Exam-style questions', examen_sub='Tap each question to see a model answer.',
+            aula='For the classroom', aula_sub='Ideas for teaching {t}:', imprimir='Print the student worksheet', copiar='Copy the link for your class page',
+            copiado='Link copied: paste it into your class page.', copia='Copy this link: ', leer='', leer_sub='', leer_btn='', tienda='',
+            faq='Frequently asked questions', mas='More reading guides', otro=('es', 'Leer esta guía en español'),
+            firma='Reading guide written by AURZANE with the help of AI and checked by a second quality review. {anio} edition. Spotted a mistake? <a href="/en/contact.html">Tell us</a>.',
+            hoja=('Name', 'Class', 'Date'), nav=[('https://aurzane.com/en/', 'Home'), ('https://aurzane.com/en/articles/', 'Articles'), ('/en/reading-guides/', 'Reading guides'), ('https://ovp.aurzane.com/', 'Free career test')],
+            pie='AURZANE · Reading guides for students and teachers', pie_l=[('/en/reading-guides/', 'All reading guides'), ('/en/', 'AURZANE in English')],
+            i_titulo='Reading guides: summaries, characters and analysis | AURZANE', i_h1='Reading guides',
+            i_sub='Guides to the books students read in class around the world: summary, plot by part, characters, themes, exam questions and a printable worksheet.',
+            i_desc='Reading guides for {n} books read in schools: plot summary, characters, themes and exam-style questions.',
+            i_chips=['{n} books', 'In English and Spanish', 'For students and teachers'], todas='All', obras='books',
+            i_firma='Reading guides written by AURZANE with the help of AI and checked by a second quality review. New books are added every week, starting with the most searched.')}
+
+
+def url_de(lang, k, g):
+    return URL + k + '/' if lang == 'es' else TX['en']['base'] + g['_slug'] + '/'
+
+
+def cabeza(L, titulo, desc, url, img, ld, alt=''):
+    nav = ''.join(f'<a href="{u}"{" aria-current=\"page\"" if i == len(L["nav"]) - 2 else ""}>{E(n)}</a>' for i, (u, n) in enumerate(L['nav']))
     return f'''<!doctype html>
-<html lang="es">
+<html lang="{L['lang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="https://aurzane.com/aurzane-paleta.js"></script>
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{url}">
+<link rel="canonical" href="{url}">{alt}
 <meta property="og:type" content="article"><meta property="og:site_name" content="AURZANE">
 <meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{E(img)}"><meta name="twitter:card" content="summary_large_image">
@@ -324,107 +465,114 @@ def cabeza(titulo, desc, url, img, ld):
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 {ADS}</head>
 <body>
-<header class="topbar" data-nosnippet><div class="wrap"><a class="brand" href="https://aurzane.com/">AUR<b>Z</b>ANE</a>
-<nav class="topnav" aria-label="Principal"><a href="https://aurzane.com/">Inicio</a><a href="https://aurzane.com/articulos/">Artículos</a><a href="/biblioteca/">Biblioteca</a><a href="/biblioteca/lecturas/" aria-current="page">Lecturas escolares</a><a href="https://ovp.aurzane.com/">Test vocacional gratis</a></nav></div></header>
+<header class="topbar" data-nosnippet><div class="wrap"><a class="brand" href="{L['nav'][0][0]}">AUR<b>Z</b>ANE</a>
+<nav class="topnav" aria-label="{'Principal' if L['lang'] == 'es' else 'Main'}">{nav}</nav></div></header>
 '''
 
 
-PIE = '''<footer class="site"><div class="wrap"><p>AURZANE · Guías de lectura para estudiantes y docentes · <a href="/biblioteca/lecturas/">Todas las lecturas</a> · <a href="/biblioteca/">Biblioteca</a></p></div></footer>
-<script>document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){var u=location.origin+location.pathname,o=document.getElementById('ltOk');
-(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){o.textContent='Enlace copiado: pégalo en tu aula virtual.'},function(){o.textContent='Copia este enlace: '+u});});});
-document.querySelectorAll('[data-imprimir]').forEach(function(b){b.addEventListener('click',function(){window.print()})});</script>
-</body>
-</html>
-'''
+def pie(L):
+    return (f'<footer class="site"><div class="wrap"><p>{E(L["pie"])} · ' + ' · '.join(f'<a href="{u}">{E(n)}</a>' for u, n in L['pie_l']) + '</p></div></footer>\n'
+            + "<script>document.querySelectorAll('[data-copiar]').forEach(function(b){b.addEventListener('click',function(){var u=location.origin+location.pathname,o=document.getElementById('ltOk');"
+            + f"(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){{o.textContent={json.dumps(L['copiado'])}}},function(){{o.textContent={json.dumps(L['copia'])}+u}});}});}});"
+            + "document.querySelectorAll('[data-imprimir]').forEach(function(b){b.addEventListener('click',function(){window.print()})});"
+            + "document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){var p=a.getAttribute('data-p');document.querySelectorAll('[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b===a)});"
+            + "document.querySelectorAll('.lt-gen').forEach(function(c){c.hidden=!!p&&c.id!=='g-'+p;});});});</script>\n</body>\n</html>\n")
 
 
-def portada_html(g, k, cls='lt-port'):
-    if g.get('_portada'): return f'<div class="{cls}"><img src="{URL}portadas/{k}.jpg" alt="Portada de {E(g["t"])}" loading="lazy"></div>'
+def portada_html(g, cls='lt-port'):
+    if g.get('_img'): return f'<div class="{cls}"><img src="{g["_img"]}" alt="{E(g["t"])}" width="400" height="600" loading="lazy"></div>'
     return f'<div class="{cls}"><span>{E(g["t"])}</span></div>'
 
 
-def pagina(k, g, todas, ficha_libro):
-    usadas = set(); fh, fp, fa = elige(F_HERO, k, usadas), elige(F_PSI, k, usadas), elige(F_AULA, k, usadas)
-    url = URL + k + '/'
-    titulo = f'{g["t"]}, de {g["a"]}: resumen, personajes y análisis'
-    if len(titulo) > 70: titulo = f'{g["t"]}: resumen, personajes y análisis'
-    desc = re.sub(r'\s+', ' ', g['breve'])[:150].rsplit(' ', 1)[0] + '… Resumen por partes, personajes, temas y preguntas de examen.'
-    cursos = ', '.join(g.get('cursos', [])); paises = ', '.join(g.get('paises', []))
-    chips = [x for x in (g.get('genero', '').capitalize(), g.get('anio', ''), g.get('movimiento', ''), f'Se lee en {cursos}' if cursos else '') if x]
+def alt_de(k, todas_es, todas_en):
+    if k in todas_es and k in todas_en:
+        es, en = url_de('es', k, todas_es[k]), url_de('en', k, todas_en[k])
+        return f'\n<link rel="alternate" hreflang="es" href="{es}"><link rel="alternate" hreflang="en" href="{en}"><link rel="alternate" hreflang="x-default" href="{en}">'
+    return ''
+
+
+def pagina(lang, k, g, todas, otras, extra):
+    L = TX[lang]; usadas = set(); fh, fp = elige(F_HERO, k + lang, usadas), elige(F_PSI, k + lang, usadas)
+    url = url_de(lang, k, g); gen = GEN[genero_de(g)]
+    titulo = L['titulo'].format(t=g['t'], a=g['a'])
+    if len(titulo) > 70: titulo = L['titulo_c'].format(t=g['t'])
+    desc = re.sub(r'\s+', ' ', g['breve'])[:150].rsplit(' ', 1)[0] + '…' + L['desc']
+    chips = [f'<li><a href="{L["base"]}#g-{gen[0]}">{E(gen[1] if lang == "es" else gen[2])}</a></li>'] + [f'<li>{E(c)}</li>' for c in (g.get('anio', ''), g.get('movimiento', '')) if c]
+    if lang == 'es' and g.get('cursos'): chips.append(f'<li>Se lee en {E(", ".join(g["cursos"][:3]))}</li>')
     ld = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'Article', 'headline': titulo, 'inLanguage': 'es', 'url': url, 'image': src(fh) if fh else '', 'datePublished': g['fecha'],
+        {'@type': 'Article', 'headline': titulo, 'inLanguage': lang, 'url': url, 'image': src(fh) if fh else '', 'datePublished': g['fecha'],
          'author': {'@type': 'Organization', 'name': 'AURZANE'}, 'about': {'@type': 'Book', 'name': g['t'], 'author': {'@type': 'Person', 'name': g['a']}}},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in g['faq']]},
-        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(
-            [('Inicio', 'https://aurzane.com/'), ('Biblioteca', 'https://aurzane.com/biblioteca/'), ('Lecturas escolares', URL), (g['t'], url)])]}]}
-    h = cabeza(titulo, desc, url, src(fh, 1200) if fh else '', ld)
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': 'https://aurzane.com' + u} for i, (u, n) in enumerate(L['ruta'])]
+                                                    + [{'@type': 'ListItem', 'position': len(L['ruta']) + 1, 'name': g['t'], 'item': url}]}]}
+    h = cabeza(L, titulo, desc, url, src(fh, 1200) if fh else '', ld, extra.get('alt', ''))
+    otro = f'<p class="lt-otro"><a href="{extra["otro"]}" hreflang="{L["otro"][0]}" lang="{L["otro"][0]}">{E(L["otro"][1])}</a></p>' if extra.get('otro') else ''
     h += f'''<main>
 <section class="lt-hero" style="background-image:url('{src(fh) if fh else ''}')"><div class="lt">
-<div><nav class="ruta" aria-label="Ruta"><a href="/biblioteca/">Biblioteca</a> / <a href="/biblioteca/lecturas/">Lecturas escolares</a></nav>
-<h1>{E(g["t"])}</h1><p class="lt-sub">{E(g["a"])}. Resumen, argumento por partes, personajes, temas y preguntas de examen, con ideas para el aula.</p>
-<ul class="lt-chips">{''.join(f'<li>{E(c)}</li>' for c in chips)}</ul></div>
-{portada_html(g, k)}</div><span class="lt-cred">{cred(fh)}</span></section>
+<div><nav class="ruta" aria-label="Ruta">{' / '.join(f'<a href="{u}">{E(n)}</a>' for u, n in L['ruta'])}</nav>
+<h1>{E(g["t"])}</h1><p class="lt-sub">{E(L["sub"].format(a=g["a"]))}</p>
+<ul class="lt-chips">{''.join(chips)}</ul>{otro}</div>
+{portada_html(g)}</div><span class="lt-cred">{cred(fh)}</span></section>
 <div class="lt">
-<nav class="lt-ir" aria-label="En esta guía"><a href="#resumen">Resumen</a><a href="#argumento">Argumento</a><a href="#personajes">Personajes</a><a href="#temas">Temas</a><a href="#examen">Preguntas de examen</a><a href="#aula">Para el aula</a></nav>
-<section class="lt-sec lt-dos t t-ve" id="resumen"><div class="lt-caja az"><h2>Resumen de {E(g["t"])}</h2><p>{E(g["breve"])}</p></div>
-<div class="lt-caja ar"><h3>Contexto y autor</h3><p>{E(g["contexto"])}</p><h3 style="margin-top:16px">Estilo y forma</h3><p>{E(g["estilo"])}</p></div></section>
-<section class="lt-sec lt-partes t t-az" id="argumento"><h2>Argumento por partes</h2>
+<nav class="lt-ir" aria-label="Índice">{''.join(f'<a href="#{a}">{E(n)}</a>' for a, n in zip(('resumen', 'argumento', 'personajes', 'temas', 'examen', 'aula'), L['ir']))}</nav>
+<section class="lt-sec lt-dos t t-ve" id="resumen"><div class="lt-caja az"><h2>{E(L["resumen"].format(t=g["t"]))}</h2><p>{E(g["breve"])}</p></div>
+<div class="lt-caja ar"><h3>{L["contexto"]}</h3><p>{E(g["contexto"])}</p><h3 style="margin-top:16px">{L["estilo"]}</h3><p>{E(g["estilo"])}</p></div></section>
+<section class="lt-sec lt-partes t t-az" id="argumento"><h2>{L["argumento"]}</h2>
 {''.join(f'<details{" open" if i == 0 else ""}><summary><b>{i + 1}</b>{E(p["titulo"])}</summary><p>{E(p["texto"])}</p></details>' for i, p in enumerate(g["partes"]))}</section>
-<section class="lt-sec t t-vi" id="personajes"><h2>Personajes</h2><div class="lt-grid">
+<section class="lt-sec t t-vi" id="personajes"><h2>{L["personajes"]}</h2><div class="lt-grid">
 {''.join(f'<div class="lt-pers"><span class="av" style="background:{AV[i % len(AV)]}" aria-hidden="true">{E(p["nombre"].strip()[:1].upper())}</span><div><h3>{E(p["nombre"])}</h3><p>{E(p["texto"])}</p></div></div>' for i, p in enumerate(g["personajes"]))}</div></section>
-<section class="lt-sec t t-am" id="temas"><h2>Temas principales</h2><div class="lt-grid">
+<section class="lt-sec t t-am" id="temas"><h2>{L["temas"]}</h2><div class="lt-grid">
 {''.join(f'<div class="lt-tema"><h3>{E(p["tema"])}</h3><p>{E(p["texto"])}</p></div>' for p in g["temas"])}</div></section>
-<section class="lt-sec lt-banda" style="background-image:url('{src(fp) if fp else ''}')"><div><h2>{E(g["t"])} desde la psicología</h2><p>{E(g["psico"])}</p>
-<p><a class="lt-btn" href="https://mind.aurzane.com/">Explorar AURZANE MIND</a></p></div><span class="lt-cred">{cred(fp)}</span></section>
-<section class="lt-sec lt-faq t t-vi" id="examen"><h2>Preguntas tipo examen</h2><p>Pulsa cada pregunta para ver una respuesta modelo.</p>
+<section class="lt-sec lt-banda" style="background-image:url('{src(fp) if fp else ''}')"><div><h2>{E(L["psico"].format(t=g["t"]))}</h2><p>{E(g["psico"])}</p>
+<p><a class="lt-btn" href="{L["psico_btn"][0]}">{E(L["psico_btn"][1])}</a></p></div><span class="lt-cred">{cred(fp)}</span></section>
+<section class="lt-sec lt-faq t t-vi" id="examen"><h2>{L["examen"]}</h2><p>{L["examen_sub"]}</p>
 {''.join(f'<details><summary>{E(q)}</summary><p>{E(r)}</p></details>' for q, r in g["examen"])}</section>
-<section class="lt-sec lt-aula" id="aula"><h2>Para el aula</h2><p>Ideas para trabajar {E(g["t"])} en clase:</p><ol>{''.join(f'<li>{E(a)}</li>' for a in g["actividades"])}</ol>
-<div class="lt-btns"><button class="lt-btn" type="button" data-imprimir>Imprimir hoja para el alumno</button><button class="lt-btn sec" type="button" data-copiar>Copiar enlace para el aula virtual</button><span class="lt-ok" id="ltOk" role="status"></span></div></section>
+<section class="lt-sec lt-aula" id="aula"><h2>{L["aula"]}</h2><p>{E(L["aula_sub"].format(t=g["t"]))}</p><ol>{''.join(f'<li>{E(a)}</li>' for a in g["actividades"])}</ol>
+<div class="lt-btns"><button class="lt-btn" type="button" data-imprimir>{L["imprimir"]}</button><button class="lt-btn sec" type="button" data-copiar>{L["copiar"]}</button><span class="lt-ok" id="ltOk" role="status"></span></div></section>
 '''
-    if ficha_libro:
-        h += f'<section class="lt-sec lt-caja vi"><h3>¿Quieres leerlo?</h3><p>{E(g["t"])} está en la biblioteca de AURZANE.</p><p><a class="lt-btn" href="{ficha_libro}">Ver el libro en la biblioteca</a></p></section>\n'
-    h += f'<section class="lt-sec lt-faq t t-ar"><h2>Preguntas frecuentes</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(r)}</p></details>" for q, r in g["faq"])}</section>\n'
-    rel = sorted([(kk, gg) for kk, gg in todas.items() if kk != k], key=lambda z: (-len(set(z[1].get('paises', [])) & set(g.get('paises', []))) - len(set(z[1].get('cursos', [])) & set(g.get('cursos', []))), z[0]))[:6]
+    if lang == 'es' and (extra.get('ficha') or extra.get('tienda')):
+        bt = (f'<a class="lt-btn" href="{extra["ficha"]}">{L["leer_btn"]}</a> ' if extra.get('ficha') else '') + (f'<a class="lt-btn sec" href="{extra["tienda"]}">{L["tienda"]}</a>' if extra.get('tienda') else '')
+        h += f'<section class="lt-sec lt-caja vi"><h3>{L["leer"]}</h3><p>{E(L["leer_sub"].format(t=g["t"]))}</p><div class="lt-btns">{bt}</div></section>\n'
+    h += f'<section class="lt-sec lt-faq t t-ar"><h2>{L["faq"]}</h2>{"".join(f"<details><summary>{E(q)}</summary><p>{E(r)}</p></details>" for q, r in g["faq"])}</section>\n'
+    mio = genero_de(g)
+    rel = sorted([(kk, gg) for kk, gg in todas.items() if kk != k], key=lambda z: (genero_de(z[1]) != mio, -len(set(z[1].get('paises', [])) & set(g.get('paises', []))), z[0]))[:6]
     if rel:
-        h += '<section class="lt-sec t t-ve"><h2>Más lecturas</h2><div class="lt-mas">' + ''.join(
-            f'<a href="{URL}{kk}/">{portada_html(gg, kk, "pt ci" if gg.get("_portada") else "pt")}<b>{E(gg["t"])}</b><small>{E(gg["a"])}</small></a>' for kk, gg in rel) + '</div></section>\n'
-    h += f'<p class="lt-firma">Guía de lectura propia de AURZANE, elaborada con ayuda de IA y revisada con un segundo control de calidad. Edición {ANIO}. Si ves un error, <a href="/contacto.html">escríbenos</a>.</p>\n</div>\n'
-    h += (f'<section class="lt-hoja"><h1>{E(g["t"])}</h1><p>{E(g["a"])}</p><div class="dat"><span>Nombre: ______________________</span><span>Curso: __________</span><span>Fecha: __________</span></div>'
-          '<ol>' + ''.join(f'<li>{E(q)}<div class="ln"></div><div class="ln"></div><div class="ln"></div></li>' for q in g['hoja']) + '</ol><p>aurzane.com/biblioteca/lecturas</p></section>\n')
-    return h + '</main>\n' + PIE
+        h += f'<section class="lt-sec t t-ve"><h2>{L["mas"]}</h2><div class="lt-mas">' + ''.join(
+            f'<a href="{url_de(lang, kk, gg)}">{portada_html(gg, "pt ci" if gg.get("_img") else "pt")}<b>{E(gg["t"])}</b><small>{E(gg["a"])}</small></a>' for kk, gg in rel) + '</div></section>\n'
+    h += f'<p class="lt-firma">{L["firma"].format(anio=ANIO)}</p>\n</div>\n'
+    h += (f'<section class="lt-hoja"><h1>{E(g["t"])}</h1><p>{E(g["a"])}</p><div class="dat">' + ''.join(f'<span>{x}: ______________________</span>' for x in L['hoja']) + '</div>'
+          '<ol>' + ''.join(f'<li>{E(q)}<div class="ln"></div><div class="ln"></div><div class="ln"></div></li>' for q in g['hoja']) + '</ol><p>aurzane.com</p></section>\n')
+    return h + '</main>\n' + pie(L)
 
 
-def indice(todas):
-    usadas = set(); fh = elige(F_HERO, 'indice-lecturas', usadas)
-    n = len(todas); nr = n if n < 10 else (n // 10) * 10
-    paises = sorted({p for g in todas.values() for p in g.get('paises', [])})
-    titulo = 'Lecturas escolares: resúmenes, personajes y análisis | AURZANE'
-    desc = f'Guías de lectura de {nr}{"+" if n >= 10 else ""} obras que se leen en el colegio y el instituto: resumen, argumento por partes, personajes, temas y preguntas de examen.'
-    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Lecturas escolares', 'url': URL, 'inLanguage': 'es'}
-    h = cabeza(titulo, desc, URL, src(fh, 1200) if fh else '', ld)
+def indice(lang, todas, otro_url):
+    L = TX[lang]; usadas = set(); fh = elige(F_HERO, 'indice-lecturas-' + lang, usadas)
+    n = len(todas); nr = f'{n}' if n < 10 else f'{(n // 10) * 10}+'
+    grupos = [(g, sorted([(k, x) for k, x in todas.items() if genero_de(x) == g[0]], key=lambda z: nrm(z[1]['t']))) for g in GENEROS]
+    grupos = [(g, xs) for g, xs in grupos if xs]
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': L['i_h1'], 'url': L['base'], 'inLanguage': lang}
+    alt = (f'\n<link rel="alternate" hreflang="es" href="{URL}"><link rel="alternate" hreflang="en" href="{TX["en"]["base"]}"><link rel="alternate" hreflang="x-default" href="{TX["en"]["base"]}">' if otro_url else '')
+    h = cabeza(L, L['i_titulo'], L['i_desc'].format(n=nr), L['base'], src(fh, 1200) if fh else '', ld, alt)
+    otro = f'<p class="lt-otro"><a href="{otro_url}" hreflang="{L["otro"][0]}" lang="{L["otro"][0]}">{E("Reading guides in English" if lang == "es" else "Guías de lectura en español")}</a></p>' if otro_url else ''
     h += f'''<main><section class="lt-hero" style="background-image:url('{src(fh) if fh else ''}')"><div class="lt" style="grid-template-columns:1fr">
-<div><nav class="ruta" aria-label="Ruta"><a href="/biblioteca/">Biblioteca</a></nav><h1>Lecturas escolares</h1>
-<p class="lt-sub">Guías para entender las obras que se leen en clase: resumen, argumento por partes, personajes, temas, preguntas de examen y una hoja imprimible para el aula.</p>
-<ul class="lt-chips"><li>{nr}{"+" if n >= 10 else ""} obras</li><li>España y Latinoamérica</li><li>Para estudiantes y docentes</li></ul></div></div><span class="lt-cred">{cred(fh)}</span></section>
-<div class="lt"><div class="lt-ir" role="group" aria-label="Filtrar por país"><button type="button" data-p="" aria-pressed="true">Todas</button>{"".join(f'<button type="button" data-p="{E(p)}" aria-pressed="false">{E(p)}</button>' for p in paises)}</div>
-<section class="lt-sec t t-ve"><div class="lt-mas" id="ltLista">'''
-    for kk, gg in sorted(todas.items(), key=lambda z: nrm(z[1]['t'])):
-        h += f'<a href="{URL}{kk}/" data-paises="{E("|".join(gg.get("paises", [])))}">{portada_html(gg, kk, "pt ci" if gg.get("_portada") else "pt")}<b>{E(gg["t"])}</b><small>{E(gg["a"])}</small></a>'
-    h += '''</div></section><p class="lt-firma">Guías propias de AURZANE, elaboradas con ayuda de IA y revisadas con un segundo control de calidad. Se añaden obras nuevas cada semana, empezando por las más buscadas.</p></div></main>
-<script>document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){var p=a.getAttribute('data-p');document.querySelectorAll('[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b===a)});
-document.querySelectorAll('#ltLista a').forEach(function(c){c.hidden=!!p&&c.getAttribute('data-paises').split('|').indexOf(p)<0;});});});</script>
-''' + PIE
-    return h
+<div><nav class="ruta" aria-label="Ruta"><a href="{L['ruta'][0][0]}">{E(L['ruta'][0][1])}</a></nav><h1>{E(L['i_h1'])}</h1>
+<p class="lt-sub">{E(L['i_sub'])}</p><ul class="lt-chips">{''.join(f'<li>{E(c.format(n=nr))}</li>' for c in L['i_chips'])}</ul>{otro}</div></div><span class="lt-cred">{cred(fh)}</span></section>
+<div class="lt"><div class="lt-ir" role="group" aria-label="Género"><button type="button" data-p="" aria-pressed="true">{L['todas']}</button>{"".join(f'<button type="button" data-p="{g[0]}" aria-pressed="false">{E(g[1] if lang == "es" else g[2])} ({len(xs)})</button>' for g, xs in grupos)}</div>
+'''
+    for g, xs in grupos:
+        h += (f'<section class="lt-sec t t-{g[3]} lt-gen" id="g-{g[0]}"><h2>{E(g[1] if lang == "es" else g[2])}</h2><div class="lt-mas">'
+              + ''.join(f'<a href="{url_de(lang, k, x)}">{portada_html(x, "pt ci" if x.get("_img") else "pt")}<b>{E(x["t"])}</b><small>{E(x["a"])}</small></a>' for k, x in xs) + '</div></section>\n')
+    return h + f'<p class="lt-firma">{L["i_firma"]}</p></div></main>\n' + pie(L)
 
 
-def portada_ol(g, solo_es=False):
+def portada_ol(g, solo_es=False, idioma='spa'):
     """Portada real de Open Library (se descarga una vez y se sube al servidor). Primero una edición en español."""
     aut = g['a'].split(',')[0].split(' y ')[0]
-    for extra in ([{'language': 'spa'}] + ([] if solo_es else [{}])):
+    for extra in ([{'language': idioma}] + ([] if solo_es else [{}])):
         try:
             j = json.loads(http('https://openlibrary.org/search.json?' + urllib.parse.urlencode({'title': g['t'], 'author': aut, 'limit': 8, 'fields': 'cover_i,language', **extra}), t=25))
             for d in j.get('docs', []):
-                if d.get('cover_i') and (not extra or 'spa' in (d.get('language') or [])):
+                if d.get('cover_i') and (not extra or idioma in (d.get('language') or [])):
                     b = http(f'https://covers.openlibrary.org/b/id/{d["cover_i"]}-L.jpg?default=false', t=25)
                     if len(b) > 8000: return b
         except Exception as e: print('portada', g['t'], str(e)[:60])
@@ -434,12 +582,27 @@ def portada_ol(g, solo_es=False):
 
 if 'publicar' in FASES and SSH:
     est = leer(EST_F, {})
+
+
+def subir(ruta_srv, cont, hu, clave):
+    hh = hashlib.sha1(cont.encode()).hexdigest()[:16]
+    if hu.get(clave) == hh: return 0
+    cp = f'www/aurzane.com/eliminar/lecturas-{HOY}/' + ruta_srv.replace(WEB + '/', '')
+    r = remoto(f'if [ -f {ruta_srv} ] && [ ! -f {cp} ]; then mkdir -p "$(dirname {cp})" && cp -p {ruta_srv} {cp}; fi; mkdir -p "$(dirname {ruta_srv})" && cat > {ruta_srv}.tmp && mv {ruta_srv}.tmp {ruta_srv} && echo OK', cont)
+    if 'OK' in r: hu[clave] = hh; return 1
+    return 0
+
+
+if 'publicar' in FASES and SSH:
+    est = leer(EST_F, {})
     todas = {f[:-5]: json.load(open(os.path.join(GUIAS_D, f), encoding='utf-8')) for f in sorted(os.listdir(GUIAS_D)) if f.endswith('.json')}
-    hay = set(remoto(f'ls {DIRW}/portadas 2>/dev/null').split())
+    todas_en = {f[:-5]: json.load(open(os.path.join(GUIAS_EN, f), encoding='utf-8')) for f in sorted(os.listdir(GUIAS_EN)) if f.endswith('.json')}
+    for k, g in todas_en.items(): g['_slug'] = slug(g['t']) or k
+    hay = set(remoto(f'ls {DIRW}/portadas 2>/dev/null').split()); hay_en = set(remoto(f'ls {DIRW}/portadas-en 2>/dev/null').split())
     for k, g in todas.items():
         if k + '.jpg' in hay:
-            g['_portada'] = True
-            if k not in est.setdefault('portada_es', {}):   # 21/12/2026: cambiar las portadas de ediciones en otro idioma por una en español, si la hay
+            g['_img'] = f'/biblioteca/lecturas/portadas/{k}.jpg'
+            if k not in est.setdefault('portada_es', {}):   # cambiar las portadas de ediciones en otro idioma por una en español, si la hay
                 b = portada_ol(g, solo_es=True)
                 if b: remoto_bin(f'mkdir -p www/aurzane.com/eliminar/lecturas-{HOY}/portadas && cp -p {DIRW}/portadas/{k}.jpg www/aurzane.com/eliminar/lecturas-{HOY}/portadas/ ; cat > {DIRW}/portadas/{k}.jpg && echo OK', b)
                 est['portada_es'][k] = bool(b)
@@ -447,28 +610,39 @@ if 'publicar' in FASES and SSH:
         if est.get('sin_portada', {}).get(k, '') > (HOY - datetime.timedelta(days=30)).isoformat(): continue
         b = portada_ol(g); time.sleep(1)
         if b and 'OK' in remoto_bin(f'mkdir -p {DIRW}/portadas && cat > {DIRW}/portadas/{k}.jpg && echo OK', b):
-            g['_portada'] = True; est.setdefault('portada_es', {})[k] = True
+            g['_img'] = f'/biblioteca/lecturas/portadas/{k}.jpg'; est.setdefault('portada_es', {})[k] = True
         else: est.setdefault('sin_portada', {})[k] = HOY.isoformat()
-    # fichas de la biblioteca de la misma obra (para enlazar «leerlo»)
-    cat = remoto(f'cat {WEB}/biblioteca/catalogo.js')
-    fichas = {}
+    for k, g in todas_en.items():   # portada de una edición en inglés; si no hay, la española
+        if k + '.jpg' in hay_en: g['_img'] = f'/biblioteca/lecturas/portadas-en/{k}.jpg'; continue
+        if est.get('sin_portada_en', {}).get(k, '') <= (HOY - datetime.timedelta(days=30)).isoformat():
+            b = portada_ol(g, idioma='eng'); time.sleep(1)
+            if b and 'OK' in remoto_bin(f'mkdir -p {DIRW}/portadas-en && cat > {DIRW}/portadas-en/{k}.jpg && echo OK', b):
+                g['_img'] = f'/biblioteca/lecturas/portadas-en/{k}.jpg'; continue
+            est.setdefault('sin_portada_en', {})[k] = HOY.isoformat()
+        if todas.get(k, {}).get('_img'): g['_img'] = todas[k]['_img']
+    # la misma obra en la biblioteca (para leerla) y en la tienda
+    cat = remoto(f'cat {WEB}/biblioteca/catalogo.js'); fichas = {}
     try:
         c = json.loads(cat[cat.index('{'):cat.rindex('}') + 1])
         for l in c.get('libros', []): fichas.setdefault(nrm(l['titulo']), f'/biblioteca/libro/{l["id"]}.html')
     except Exception as e: print('catálogo', str(e)[:80])
-    archivos = {'lecturas.css': CSS, 'index.html': indice(todas)}
-    for k, g in todas.items(): archivos[f'{k}/index.html'] = pagina(k, g, todas, fichas.get(nrm(g['t'])))
-    archivos['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + f'<url><loc>{URL}</loc><lastmod>{HOY}</lastmod></url>\n'
-                               + ''.join(f'<url><loc>{URL}{k}/</loc><lastmod>{g["fecha"]}</lastmod></url>\n' for k, g in todas.items()) + '</urlset>\n')
+    tienda = {nrm(x['titulo']): f'/libros/{x["id"]}/' for x in leer(os.path.join(RAIZ, 'tienda', 'catalogo.json'), [])}
     hu = est.setdefault('huellas', {}); subidos = 0
-    for ruta, cont in archivos.items():
-        hh = hashlib.sha1(cont.encode()).hexdigest()[:16]
-        if hu.get(ruta) == hh: continue
-        dst = f'{DIRW}/{ruta}'; cp = f'www/aurzane.com/eliminar/lecturas-{HOY}/{ruta}'
-        r = remoto(f'if [ -f {dst} ] && [ ! -f {cp} ]; then mkdir -p "$(dirname {cp})" && cp -p {dst} {cp}; fi; mkdir -p "$(dirname {dst})" && cat > {dst}.tmp && mv {dst}.tmp {dst} && echo OK', cont)
-        if 'OK' in r: hu[ruta] = hh; subidos += 1
-    # el sitemap, en robots.txt (una vez)
+    subidos += subir(f'{DIRW}/lecturas.css', CSS, hu, 'lecturas.css')
+    subidos += subir(f'{DIRW}/index.html', indice('es', todas, TX['en']['base'] if todas_en else ''), hu, 'index.html')
+    for k, g in todas.items():
+        ex = {'alt': alt_de(k, todas, todas_en), 'otro': url_de('en', k, todas_en[k]) if k in todas_en else '', 'ficha': fichas.get(nrm(g['t'])), 'tienda': tienda.get(nrm(g['t']))}
+        subidos += subir(f'{DIRW}/{k}/index.html', pagina('es', k, g, todas, todas_en, ex), hu, f'{k}/index.html')
+    DIRE = WEB + '/en/reading-guides'
+    if todas_en:
+        subidos += subir(f'{DIRE}/index.html', indice('en', todas_en, URL), hu, 'en/index.html')
+        for k, g in todas_en.items():
+            ex = {'alt': alt_de(k, todas, todas_en), 'otro': url_de('es', k, todas[k]) if k in todas else ''}
+            subidos += subir(f'{DIRE}/{g["_slug"]}/index.html', pagina('en', k, g, todas_en, todas, ex), hu, f'en/{g["_slug"]}/index.html')
+    xml = lambda urls: '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>{f}</lastmod></url>\n' for u, f in urls) + '</urlset>\n'
+    subidos += subir(f'{DIRW}/sitemap.xml', xml([(URL, HOY)] + [(url_de('es', k, g), g['fecha']) for k, g in todas.items()]
+                                            + ([(TX['en']['base'], HOY)] + [(url_de('en', k, g), g['fecha']) for k, g in todas_en.items()] if todas_en else [])), hu, 'sitemap.xml')
     remoto(f"grep -q 'biblioteca/lecturas/sitemap.xml' {WEB}/robots.txt || (mkdir -p www/aurzane.com/eliminar/lecturas-{HOY} && cp -p {WEB}/robots.txt www/aurzane.com/eliminar/lecturas-{HOY}/robots.txt && echo 'Sitemap: {URL}sitemap.xml' >> {WEB}/robots.txt)")
     if subidos: remoto('site-tools-client domain-all update id=aurzane.com flush_cache=1 >/dev/null 2>&1; true')
-    est['publicadas'] = len(todas); guardar(EST_F, est)
-    print(f'::notice title=Lecturas escolares::{len(todas)} guías publicadas, {subidos} archivos subidos')
+    est['publicadas'] = len(todas); est['publicadas_en'] = len(todas_en); guardar(EST_F, est)
+    print(f'::notice title=Lecturas escolares::{len(todas)} guías en español y {len(todas_en)} en inglés publicadas, {subidos} archivos subidos')

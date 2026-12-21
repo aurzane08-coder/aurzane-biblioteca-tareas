@@ -11,7 +11,7 @@ on:
     paths: ['lecturas/hacer.py', 'lecturas/semilla.py']
   workflow_dispatch:
     inputs:
-      fases: { description: 'demanda escribir publicar ampliar', default: 'demanda escribir publicar' }
+      fases: { description: 'demanda escribir traducir publicar ampliar', default: 'demanda escribir traducir publicar' }
       max: { description: 'guías por pasada', default: '8' }
 permissions: { contents: write }
 concurrency: lecturas
@@ -28,7 +28,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       MAX: ${{ inputs.max || (github.event_name == 'push' && '6' || '12') }}
-      FASES: ${{ inputs.fases || (github.event.schedule == '11 5 * * 0' && 'demanda ampliar publicar' || 'demanda escribir publicar') }}
+      FASES: ${{ inputs.fases || (github.event.schedule == '11 5 * * 0' && 'demanda ampliar traducir publicar' || 'demanda escribir traducir publicar') }}
     steps:
       - uses: actions/checkout@v4
       - name: SSH
@@ -41,5 +41,5 @@ jobs:
       - if: always()
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com
-          git add lecturas/lista.json lecturas/guias lecturas/estado.json 2>/dev/null; git commit -qm "Lecturas escolares: demanda y guías" || exit 0
+          git add lecturas/lista.json lecturas/guias lecturas/guias_en lecturas/estado.json 2>/dev/null; git commit -qm "Lecturas escolares: demanda y guías" || exit 0
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
