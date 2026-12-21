@@ -1220,28 +1220,80 @@ def vivir_en(p, c, iso):
             + f'<p class="sub">{fuente}</p></section>')
 
 
+_INV_PAIS = {}
+
+
+def _inv_pais(pais):
+    """Media de su país (instituciones con datos de OpenAlex): peso de cada área y volumen de publicaciones de 5 años, para comparar."""
+    if pais in _INV_PAIS: return _INV_PAIS[pais]
+    vistos, pesos, vols = set(), collections.defaultdict(list), []
+    for v in UNIS:
+        if v.get('pais') != pais: continue
+        r = rank_de(v); iid = r[5] if r and len(r) > 5 else None
+        x = INVEST.get(iid) if iid else None
+        if not x or iid in vistos: continue
+        vistos.add(iid)
+        d = dict(x.get('campos') or [])
+        for c in set(c for c, _ in x.get('campos') or []): pesos[c].append(d.get(c, 0))
+        vols.append((sum(a[1] for a in x.get('anos') or []), iid))
+    n = len(vistos)
+    media = {c: sum(l) / n for c, l in pesos.items()} if n else {}
+    vols.sort(reverse=True)
+    _INV_PAIS[pais] = (n, media, {iid: k + 1 for k, (_, iid) in enumerate(vols)})
+    return _INV_PAIS[pais]
+
+
+def _frase_peso(v, area):
+    if v >= 80: return f'Casi todas sus publicaciones son de {area} ({v} %).'
+    if v >= 60: return f'La mayoría de sus publicaciones son de {area} ({v} %).'
+    if v >= 45: return f'Cerca de la mitad de sus publicaciones son de {area} ({v} %).'
+    if v >= 30: return f'Aproximadamente una de cada tres de sus publicaciones es de {area} ({v} %).'
+    if v >= 22: return f'Aproximadamente una de cada cuatro de sus publicaciones es de {area} ({v} %).'
+    return f'Su área con más trabajos es {area}, con un {v} %, en un reparto muy variado.'
+
+
 def bloque_investigacion(u, rk):
     """En qué investiga (21/12/2026): áreas con su peso, líneas más fuertes y publicaciones por año, de OpenAlex (CC0).
-    Contenido propio de cada institución para las fichas que el detector de calidad marcaba como «hechas en serie»."""
-    x = INVEST.get(rk[5]) if rk and len(rk) > 5 else None
+    El texto sale de los datos de cada institución (comparada con la media de su país, su evolución en 5 años y su puesto en el país),
+    así cada ficha dice algo distinto y no una misma frase con otras cifras."""
+    iid = rk[5] if rk and len(rk) > 5 else None
+    x = INVEST.get(iid) if iid else None
     if not x or not x.get('campos'): return ''
-    nom = e(u['nombre'])
-    barras = ''.join(f'<li><span>{e(c)}</span><b>{v} %</b><i style="--v:{max(4, v)}%"></i></li>' for c, v in x['campos'])
+    nom = e(u['nombre']); pais = u.get('pais') or ''
+    campos = x['campos']; principal, peso = campos[0]
+    barras = ''.join(f'<li><span>{e(c)}</span><b>{v} %</b><i style="--v:{max(4, v)}%"></i></li>' for c, v in campos)
+    frases = [_frase_peso(peso, e(principal.lower()))]
+    n, media, puesto = _inv_pais(pais)
+    if n >= 3 and media:
+        difs = sorted(((v - media.get(c, 0), c, v) for c, v in campos), reverse=True)
+        mas = difs[0]
+        if mas[0] >= 5 and mas[1] == principal:
+            frases.append(f'Es mucho más de lo habitual en {e(pais)}: entre sus {fmt(n)} instituciones con datos, la media en esa área es del {round(media.get(mas[1], 0))} %.')
+        elif mas[0] >= 5:
+            frases.append(f'Frente a las otras {fmt(n - 1)} instituciones de {e(pais)} con datos, destaca en {e(mas[1].lower())}: '
+                          f'le dedica un {mas[2]} % de su trabajo, cuando la media allí es del {round(media.get(mas[1], 0))} %.')
+        else:
+            frases.append(f'Su reparto por áreas se parece al de la media de las {fmt(n)} instituciones de {e(pais)} con datos.')
+        pp = puesto.get(iid)
+        if pp: frases.append(f'Por número de publicaciones en los últimos cinco años es la {fmt(pp)}.ª de {e(pais)} de esa lista.')
+    anos = sorted(x.get('anos') or [])
+    if len(anos) >= 3 and anos[0][1] > 0:
+        a0, a1 = anos[0], anos[-1]; cambio = round((a1[1] - a0[1]) / a0[1] * 100)
+        if cambio >= 10: frases.append(f'Su producción va en aumento: de {fmt(a0[1])} trabajos en {a0[0]} a {fmt(a1[1])} en {a1[0]} (un {cambio} % más).')
+        elif cambio <= -10: frases.append(f'Publica menos que hace unos años: de {fmt(a0[1])} trabajos en {a0[0]} a {fmt(a1[1])} en {a1[0]}.')
+        else: frases.append(f'Publica de forma estable, unos {fmt(round(sum(a[1] for a in anos) / len(anos)))} trabajos al año desde {a0[0]}.')
+    pos = (f' Por citas, ocupa el puesto {fmt(rk[0])} del mundo entre las instituciones educativas de OpenAlex.' if rk and rk[0] else '')
     lineas = x.get('lineas') or []
     lin = (f'<p>Sus líneas más fuertes son {e(", ".join(lineas[:-1]))} y {e(lineas[-1])}.</p>' if len(lineas) > 1 else
            f'<p>Su línea más fuerte es {e(lineas[0])}.</p>' if lineas else '')
-    anos = x.get('anos') or []
     tabla = ('<table class="inv-anos"><thead><tr><th>Año</th><th>Publicaciones</th><th>Citas recibidas</th></tr></thead><tbody>'
-             + ''.join(f'<tr><td>{a}</td><td>{fmt(p_)}</td><td>{fmt(c_)}</td></tr>' for a, p_, c_ in anos) + '</tbody></table>') if anos else ''
-    pos = (f' Por citas, ocupa el puesto {fmt(rk[0])} del mundo y el {fmt(rk[1])} de su país entre las instituciones educativas de OpenAlex.'
-           if rk and rk[0] else '')
-    principal = x['campos'][0][0].lower()
+             + ''.join(f'<tr><td>{a}</td><td>{fmt(p_)}</td><td>{fmt(c_)}</td></tr>' for a, p_, c_ in reversed(anos)) + '</tbody></table>') if anos else ''
     return (f'<section class="card investigacion"><h2>En qué investiga {nom}</h2>'
-            f'<p>La mayor parte de lo que publica {nom} es de {e(principal)}.{pos} Así se reparte su investigación por áreas:</p>'
+            f'<p>{" ".join(frases)}{pos}</p>'
             f'<ul class="inv-campos">{barras}</ul>{lin}'
             + (f'<details><summary>Publicaciones por año</summary>{tabla}</details>' if tabla else '')
-            + '<p class="sub">Qué significa para ti: si te interesa investigar o hacer un posgrado, las áreas con más peso suelen tener más grupos, '
-              'laboratorios y profesorado activo. Fuente: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (datos abiertos), actualizado cada mes.</p></section>')
+            + '<p class="sub">Si te interesa investigar o hacer un posgrado, las áreas con más peso suelen tener más grupos, laboratorios y profesorado activo. '
+              'Fuente: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (datos abiertos), actualizado cada mes.</p></section>')
 
 
 def sobre_uni(u, clave):
