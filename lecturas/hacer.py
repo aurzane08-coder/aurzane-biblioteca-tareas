@@ -417,15 +417,18 @@ document.querySelectorAll('#ltLista a').forEach(function(c){c.hidden=!!p&&c.getA
     return h
 
 
-def portada_ol(g):
-    """Portada real de Open Library (se descarga una vez y se sube al servidor)."""
-    try:
-        j = json.loads(http('https://openlibrary.org/search.json?' + urllib.parse.urlencode({'title': g['t'], 'author': g['a'].split(',')[0].split(' y ')[0], 'limit': 5, 'fields': 'cover_i,language'}), t=25))
-        for d in j.get('docs', []):
-            if d.get('cover_i'):
-                b = http(f'https://covers.openlibrary.org/b/id/{d["cover_i"]}-L.jpg?default=false', t=25)
-                if len(b) > 8000: return b
-    except Exception as e: print('portada', g['t'], str(e)[:60])
+def portada_ol(g, solo_es=False):
+    """Portada real de Open Library (se descarga una vez y se sube al servidor). Primero una edición en español."""
+    aut = g['a'].split(',')[0].split(' y ')[0]
+    for extra in ([{'language': 'spa'}] + ([] if solo_es else [{}])):
+        try:
+            j = json.loads(http('https://openlibrary.org/search.json?' + urllib.parse.urlencode({'title': g['t'], 'author': aut, 'limit': 8, 'fields': 'cover_i,language', **extra}), t=25))
+            for d in j.get('docs', []):
+                if d.get('cover_i') and (not extra or 'spa' in (d.get('language') or [])):
+                    b = http(f'https://covers.openlibrary.org/b/id/{d["cover_i"]}-L.jpg?default=false', t=25)
+                    if len(b) > 8000: return b
+        except Exception as e: print('portada', g['t'], str(e)[:60])
+        time.sleep(1)
     return None
 
 
@@ -434,11 +437,17 @@ if 'publicar' in FASES and SSH:
     todas = {f[:-5]: json.load(open(os.path.join(GUIAS_D, f), encoding='utf-8')) for f in sorted(os.listdir(GUIAS_D)) if f.endswith('.json')}
     hay = set(remoto(f'ls {DIRW}/portadas 2>/dev/null').split())
     for k, g in todas.items():
-        if k + '.jpg' in hay: g['_portada'] = True; continue
+        if k + '.jpg' in hay:
+            g['_portada'] = True
+            if k not in est.setdefault('portada_es', {}):   # 21/12/2026: cambiar las portadas de ediciones en otro idioma por una en español, si la hay
+                b = portada_ol(g, solo_es=True)
+                if b: remoto_bin(f'mkdir -p www/aurzane.com/eliminar/lecturas-{HOY}/portadas && cp -p {DIRW}/portadas/{k}.jpg www/aurzane.com/eliminar/lecturas-{HOY}/portadas/ ; cat > {DIRW}/portadas/{k}.jpg && echo OK', b)
+                est['portada_es'][k] = bool(b)
+            continue
         if est.get('sin_portada', {}).get(k, '') > (HOY - datetime.timedelta(days=30)).isoformat(): continue
         b = portada_ol(g); time.sleep(1)
         if b and 'OK' in remoto_bin(f'mkdir -p {DIRW}/portadas && cat > {DIRW}/portadas/{k}.jpg && echo OK', b):
-            g['_portada'] = True
+            g['_portada'] = True; est.setdefault('portada_es', {})[k] = True
         else: est.setdefault('sin_portada', {})[k] = HOY.isoformat()
     # fichas de la biblioteca de la misma obra (para enlazar «leerlo»)
     cat = remoto(f'cat {WEB}/biblioteca/catalogo.js')
