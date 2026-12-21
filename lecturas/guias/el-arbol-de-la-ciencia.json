@@ -1,0 +1,132 @@
+{
+ "anio": "1911",
+ "genero": "novela",
+ "movimiento": "Generación del 98",
+ "breve": "Andrés Hurtado es un joven estudiante de Medicina que observa con desilusión la realidad española de finales del siglo XIX. Su vida es una búsqueda constante de sentido en un mundo que percibe como caótico y cruel. A través de sus estudios y su trabajo como médico, se enfrenta a la miseria, la enfermedad y la hipocresía social. A pesar de encontrar un refugio emocional en su relación con Lulú, una mujer sencilla y auténtica, la muerte de esta durante el parto de su hijo, que también fallece, lo sume en una depresión profunda. Incapaz de encontrar un propósito vital o una justificación racional para el sufrimiento humano, Andrés decide quitarse la vida. La obra es un retrato amargo de la frustración existencial y la imposibilidad de conciliar la inteligencia con la felicidad en una sociedad decadente.",
+ "partes": [
+  {
+   "titulo": "La vida universitaria",
+   "texto": "Andrés comienza sus estudios de Medicina en Madrid. Durante esta etapa, se siente profundamente decepcionado por la mediocridad de sus profesores y la falta de rigor científico. Conoce a diversos compañeros que representan diferentes tipos sociales y políticos, lo que le genera un sentimiento de alienación. Su carácter reflexivo y crítico le impide integrarse en la vida estudiantil convencional, marcando el inicio de su aislamiento intelectual y su desprecio por las convenciones sociales de la época."
+  },
+  {
+   "titulo": "La vida de médico",
+   "texto": "Tras graduarse, Andrés ejerce como médico en un pueblo manchego, Alcolea del Campo. Allí descubre la cruda realidad de la España rural: el caciquismo, la ignorancia, la falta de higiene y la crueldad de los habitantes. Esta experiencia refuerza su pesimismo existencial y su visión de España como un país enfermo y sin remedio. Su estancia en el pueblo le confirma que la ciencia, aunque necesaria, es insuficiente para curar los males profundos de la sociedad."
+  },
+  {
+   "titulo": "La vida en Madrid y el doctor Iturrioz",
+   "texto": "De regreso a Madrid, Andrés se reencuentra con su tío, el doctor Iturrioz, quien se convierte en su mentor filosófico. A través de sus conversaciones, ambos debaten sobre el sentido de la vida, el determinismo y la filosofía de Schopenhauer. Estas charlas son fundamentales para entender la visión del mundo de Hurtado, quien busca desesperadamente una lógica que explique el dolor. Iturrioz representa la visión pragmática y escéptica, mientras que Andrés encarna la angustia del intelectual que no halla respuestas."
+  },
+  {
+   "titulo": "La vida nueva y el desenlace",
+   "texto": "Andrés se casa con Lulú, una mujer que representa la sencillez y la bondad, alejándose de las pretensiones intelectuales. Por un tiempo, parece encontrar una paz relativa en su vida doméstica. Sin embargo, la tragedia golpea cuando Lulú muere al dar a luz a un hijo que también fallece. Este golpe final destruye cualquier esperanza de felicidad para Andrés. Incapaz de superar el vacío y el absurdo de la existencia, decide terminar con su vida mediante el suicidio."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Andrés Hurtado",
+   "texto": "Es el protagonista y alter ego de Baroja. Un joven médico reflexivo, hipersensible y profundamente pesimista. Su evolución es un descenso hacia la desesperanza, marcado por su incapacidad para adaptarse a un entorno que considera hostil y carente de sentido."
+  },
+  {
+   "nombre": "Lulú",
+   "texto": "Es la pareja de Andrés. Representa la autenticidad, la sencillez y la vida instintiva frente a la intelectualidad de Hurtado. Es el único vínculo emocional real que Andrés establece, y su muerte simboliza la derrota definitiva de la vida frente al dolor."
+  },
+  {
+   "nombre": "Doctor Iturrioz",
+   "texto": "Tío de Andrés y su contrapunto filosófico. Es un hombre pragmático, escéptico y seguidor de las ideas de Schopenhauer. Actúa como guía intelectual, ayudando a Andrés a articular su visión del mundo, aunque no logra evitar su autodestrucción."
+  },
+  {
+   "nombre": "Aracil",
+   "texto": "Compañero de estudios de Andrés. Representa el tipo de persona pragmática, ambiciosa y adaptada al sistema. Su éxito social contrasta con el fracaso existencial de Hurtado, evidenciando la brecha entre quienes aceptan la realidad y quienes la cuestionan."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El pesimismo existencial",
+   "texto": "La obra está impregnada por la filosofía de Schopenhauer. El protagonista percibe la vida como un proceso doloroso y carente de propósito, donde el sufrimiento es la norma y la felicidad una ilusión pasajera. Esta visión domina toda la trayectoria del personaje."
+  },
+  {
+   "tema": "La crítica social a España",
+   "texto": "Baroja retrata una España decadente, marcada por el atraso cultural, la corrupción política y el caciquismo. El protagonista analiza estas deficiencias desde una perspectiva crítica, viendo al país como un organismo enfermo que no logra modernizarse ni progresar."
+  },
+  {
+   "tema": "La ciencia frente a la vida",
+   "texto": "El título hace referencia al árbol de la ciencia y el árbol de la vida. Andrés descubre que el conocimiento científico no garantiza la felicidad y que, a menudo, la razón es un obstáculo para vivir de forma instintiva y natural."
+  },
+  {
+   "tema": "La soledad y la inadaptación",
+   "texto": "Andrés es un inadaptado crónico. Su incapacidad para conectar con los valores de su tiempo lo condena a una soledad profunda. La obra explora cómo el aislamiento intelectual puede llevar a la alienación total del individuo respecto a su comunidad."
+  }
+ ],
+ "contexto": "Pío Baroja fue una figura central de la Generación del 98, un grupo de escritores preocupados por la crisis de identidad de España tras la pérdida de las últimas colonias en 1898. Esta obra es fundamental para entender el desencanto de la época, donde los intelectuales cuestionaban los valores tradicionales y buscaban respuestas en la filosofía europea. El contexto de crisis nacional y el auge del pensamiento irracionalista influyen directamente en la construcción de un protagonista que encarna la angustia de una generación que no encuentra su lugar en un país que parece estancado en el pasado.",
+ "estilo": "Baroja utiliza un estilo directo, sencillo y sin adornos innecesarios, buscando la claridad por encima de la brillantez retórica. El narrador es omnisciente, pero se centra casi exclusivamente en la perspectiva de Andrés Hurtado. La estructura es episódica, casi como una sucesión de cuadros que reflejan las distintas etapas de la vida del protagonista. El lenguaje es preciso y funcional, evitando el exceso de descripciones poéticas para centrarse en la crudeza de la realidad social y psicológica que describe.",
+ "psico": "Desde la psicología, la obra ilustra un cuadro de distimia o depresión existencial. Andrés Hurtado muestra una incapacidad para encontrar gratificación en las actividades cotidianas, lo que se conoce como anhedonia. Su búsqueda de sentido es una lucha contra el vacío existencial. La relación con Lulú representa un intento de apego seguro que, al romperse, desencadena una crisis insuperable. La obra permite analizar cómo la falta de propósito y la rumiación constante sobre el sufrimiento pueden erosionar la resiliencia, llevando al individuo a un estado de desesperanza aprendida donde el suicidio se percibe como la única salida lógica.",
+ "examen": [
+  [
+   "¿Qué simbolizan el árbol de la ciencia y el árbol de la vida?",
+   "El árbol de la ciencia simboliza el conocimiento racional que, al final, solo trae dolor y desilusión. El árbol de la vida representa la existencia instintiva, sencilla y sin preguntas, que es la única que permite alcanzar una felicidad efímera pero real."
+  ],
+  [
+   "¿Por qué Andrés Hurtado se siente un inadaptado?",
+   "Andrés es un inadaptado porque su inteligencia y su espíritu crítico le impiden aceptar las convenciones sociales, la hipocresía y la mediocridad que observa a su alrededor. No encuentra un propósito que justifique el esfuerzo de vivir en una sociedad que desprecia."
+  ],
+  [
+   "¿Qué papel juega el doctor Iturrioz en la novela?",
+   "Iturrioz actúa como mentor y contrapunto filosófico. Sus conversaciones con Andrés ayudan a este a estructurar su visión pesimista del mundo. Representa la voz de la experiencia y el escepticismo, ofreciendo una perspectiva pragmática frente a la angustia existencial de su sobrino."
+  ],
+  [
+   "¿Cómo influye el ambiente de Alcolea en la visión de Andrés?",
+   "La estancia en Alcolea es crucial porque le permite ver la realidad de la España rural. La miseria, el caciquismo y la falta de higiene confirman sus peores sospechas sobre la decadencia del país, reforzando su pesimismo y su desprecio por la sociedad."
+  ],
+  [
+   "¿Por qué el final de la novela es trágico?",
+   "El final es trágico porque la muerte de Lulú y su hijo elimina el único anclaje emocional de Andrés. Al perder la posibilidad de una vida sencilla y afectiva, su estructura mental colapsa, confirmando que, para él, la vida es un absurdo insoportable."
+  ],
+  [
+   "¿Qué importancia tiene la Generación del 98 en esta obra?",
+   "La obra es un exponente del 98 porque refleja la crisis de identidad española, el pesimismo ante el futuro del país y la búsqueda de respuestas en la filosofía europea, temas recurrentes en los autores de este movimiento."
+  ]
+ ],
+ "actividades": [
+  "Debate en clase sobre si la búsqueda de la verdad científica es compatible con la felicidad personal.",
+  "Redacta una carta de Andrés Hurtado a su tío Iturrioz explicando por qué se siente fuera de lugar en Madrid.",
+  "Analiza el papel de la mujer en la novela comparando a Lulú con otros personajes femeninos secundarios.",
+  "Crea un mapa conceptual que conecte las etapas de la vida de Andrés con sus cambios de pensamiento."
+ ],
+ "hoja": [
+  "¿Crees que el suicidio de Andrés es una consecuencia inevitable de su forma de pensar o podría haber elegido otro camino?",
+  "¿Cómo influye el entorno social en la salud mental de los personajes de la novela?",
+  "¿Qué significa para ti la frase 'el árbol de la ciencia' en el contexto actual?",
+  "¿Consideras que la crítica de Baroja a la España de su tiempo sigue teniendo vigencia hoy en día?",
+  "¿Qué importancia tiene el personaje de Lulú para entender la evolución emocional de Andrés?",
+  "¿Es posible encontrar un equilibrio entre la razón y la vida instintiva según lo que plantea la novela?"
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen principal de El árbol de la ciencia?",
+   "Es la historia de Andrés Hurtado, un joven médico que, tras decepcionarse con la sociedad española y la ciencia, busca sentido a su vida. Tras una serie de fracasos y la pérdida de su familia, termina suicidándose al no encontrar un propósito existencial."
+  ],
+  [
+   "¿Quiénes son los personajes principales de El árbol de la ciencia?",
+   "Los personajes principales son Andrés Hurtado, el protagonista; su tío, el doctor Iturrioz, que es su guía intelectual; y Lulú, su pareja, quien representa la sencillez y el único refugio afectivo de Andrés."
+  ],
+  [
+   "¿Cómo se estructura la novela por partes?",
+   "La novela se divide en partes que siguen la vida de Andrés: sus años de estudiante, su experiencia como médico rural en Alcolea, su regreso a Madrid con las lecciones de su tío y, finalmente, su vida matrimonial y desenlace trágico."
+  ],
+  [
+   "¿Qué es lo más importante para el examen de EBAU?",
+   "Es fundamental comprender el pesimismo existencial de Andrés, la crítica a la España de la época, la influencia de la filosofía de Schopenhauer y el simbolismo del título, además de conocer el desenlace y los personajes clave."
+  ]
+ ],
+ "t": "El árbol de la ciencia",
+ "t_en": "",
+ "a": "Pío Baroja",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

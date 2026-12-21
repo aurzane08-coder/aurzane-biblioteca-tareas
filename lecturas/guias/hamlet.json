@@ -1,0 +1,146 @@
+{
+ "anio": "1603",
+ "genero": "teatro",
+ "movimiento": "Renacimiento tardío y teatro isabelino",
+ "breve": "La historia comienza en Dinamarca cuando el joven príncipe Hamlet recibe la visita del fantasma de su padre, quien le revela que fue asesinado por su propio hermano, Claudio. Claudio ha usurpado el trono y se ha casado con la madre de Hamlet, Gertrudis. Ante esta situación, Hamlet finge demencia para planear su venganza mientras duda sobre si el espíritu dice la verdad. Su indecisión provoca una espiral de locura aparente, rechazos amorosos y la muerte accidental de varios inocentes, como Polonio. Finalmente, Claudio organiza un duelo trampa con una espada envenenada y una copa de vino tóxica. En el desenlace, todos los implicados clave mueren, incluyendo a Hamlet, su madre, el propio Claudio y su oponente Laertes, dejando el reino en manos ajenas.",
+ "partes": [
+  {
+   "titulo": "Acto I",
+   "texto": "En el castillo de Elsinor, los guardias y el amigo de Hamlet, Horacio, ven un fantasma idéntico al rey muerto. Tras enterarse, Hamlet se reúne con el espectro, el cual le confiesa que Claudio lo envenenó y le exige venganza, pidiendo que no dañe a la reina."
+  },
+  {
+   "titulo": "Acto II",
+   "texto": "Hamlet comienza a fingir locura para proteger sus intenciones y confundir a su tío. El rey y la reina, preocupados por este cambio repentino, piden a los antiguos amigos de Hamlet que lo vigilen. Llega una compañía de actores al palacio."
+  },
+  {
+   "titulo": "Acto III",
+   "texto": "Hamlet organiza una representación teatral cuya trama imita el asesinato de su padre para observar la reacción de Claudio. Al verse descubierto, el rey se marcha alterado. Después, Hamlet discute con su madre y mata por error a Polonio, quien se escondía tras una cortina."
+  },
+  {
+   "titulo": "Acto IV",
+   "texto": "Claudio envía a Hamlet a Inglaterra con órdenes de ejecutarlo, pero el príncipe logra regresar. Mientras tanto, Ofelia enloquece de dolor por la muerte de su padre y se ahoga en un río. Su hermano Laertes regresa furioso y busca venganza contra Hamlet."
+  },
+  {
+   "titulo": "Acto V",
+   "texto": "Se celebra un duelo de esgrima entre Hamlet y Laertes. Claudio prepara un plan mortal con un arma envenenada y una copa tóxica. Gertrudis bebe el veneno sin saberlo, Laertes hiere a Hamlet con el acero letal, pero antes de morir intercambian golpes y todos los responsables mueren."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Hamlet",
+   "texto": "Es el príncipe de Dinamarca, un joven inteligente y estudioso que cae en una profunda depresión tras la muerte de su padre. Su tendencia a sobrepensar todo frena su acción. Al final, acepta su trágico destino y actúa contra su tío."
+  },
+  {
+   "nombre": "Claudio",
+   "texto": "Es el actual rey de Dinamarca, tío y padrastro de Hamlet. Un hombre ambicioso, manipulador y sin escrúpulos que no duda en matar a su propia familia para retener el poder. Al final, su propia trampa lo destruye."
+  },
+  {
+   "nombre": "Gertrudis",
+   "texto": "Es la reina de Dinamarca y madre de Hamlet. Una mujer influenciable que busca la seguridad y el afecto rápido, casándose con Claudio poco después de enviudar. Su evolución muestra el peso de la culpa cuando su hijo la enfrenta."
+  },
+  {
+   "nombre": "Ofelia",
+   "texto": "Es una joven noble, hija de Polonio y amada de Hamlet. Es sumisa a los deseos familiares y queda atrapada entre el amor y la locura de Hamlet. Su tragedia culmina en un colapso mental y su posterior muerte ahogada."
+  },
+  {
+   "nombre": "Laertes",
+   "texto": "Es el hermano de Ofelia e hijo de Polonio. Un joven impulsivo, apasionado y directo que actúa rápido ante la injusticia, lo opuesto a Hamlet. Busca venganza por su familia y cae en la trampa de Claudio."
+  },
+  {
+   "nombre": "El espectro del rey",
+   "texto": "Es el espíritu del padre de Hamlet que vaga por el castillo. Su aparición desencadena toda la trama al exigir venganza, aunque deja dudas sobre si es un enviado del bien o una trampa mental."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La duda y la indecisión",
+   "texto": "El dilema central es cómo la excesiva reflexión paraliza la acción. Hamlet piensa tanto las consecuencias morales y existenciales de sus actos que es incapaz de vengar a su padre con rapidez, generando una tragedia mayor."
+  },
+  {
+   "tema": "La venganza",
+   "texto": "La obra explora los límites morales de ajustar cuentas por cuenta propia. Mientras Laertes actúa por impulso visceral, Hamlet busca justificaciones éticas, mostrando que el ciclo de violencia solo destruye a los inocentes y culpables por igual."
+  },
+  {
+   "tema": "La locura real y fingida",
+   "texto": "Se contrasta la locura estratégica que adopta Hamlet para sobrevivir y espiar, con el colapso mental genuino que sufren personajes como Ofelia ante el dolor insoportable, cuestionando los límites de la cordura humana."
+  },
+  {
+   "tema": "La corrupción y el poder",
+   "texto": "El entorno político de Dinamarca se presenta como un espacio podrido por la ambición. El asesinato del rey contamina todo el reino, simbolizando cómo la corrupción en la cúpula social arruina las bases de la comunidad."
+  }
+ ],
+ "contexto": "William Shakespeare escribió esta obra a principios del siglo XVII, durante el periodo isabelino y jacobino en Inglaterra. Fue una época de incertidumbre política, cambios religiosos y cuestionamiento de las estructuras de poder tradicionales. El teatro de entonces reflejaba las ansiedades humanas y la transición del pensamiento medieval al renacentista, donde el individuo empieza a reflexionar sobre su propia identidad, la muerte y su lugar en el universo. Entender este contexto ayuda a ver por qué Hamlet se convirtió en el arquetipo del hombre moderno atrapado entre sus dudas y sus deberes.",
+ "estilo": "La obra combina verso blanco y prosa, utilizando un lenguaje poético, rico en metáforas, juegos de palabras y soliloquios memorables. La estructura dramática incluye una obra dentro de otra obra para desvelar la verdad. Shakespeare utiliza recursos como la ironía trágica y personajes complejos que hablan consigo mismos, permitiendo al espectador acceder a su mundo interior de manera directa y realista.",
+ "psico": "Desde la psicología actual, la obra aborda de manera brillante el duelo patológico, la depresión profunda y la parálisis por análisis. Hamlet experimenta un trauma severo tras la pérdida repentina de su padre y la traición de su madre, lo que le sumerge en una crisis existencial paralizante. La psicología basada en la evidencia recuerda que rumiar en exceso sin actuar ni validar las emociones suele bloquear la resolución de problemas, algo que se observa claramente en el comportamiento errático y las dudas constantes del príncipe.",
+ "examen": [
+  [
+   "¿Por qué duda Hamlet en matar a Claudio al principio?",
+   "Hamlet duda porque teme que el fantasma sea un demonio que lo engañe para condenar su alma. Además, cuando encuentra a Claudio rezando, piensa que matarlo en ese momento lo enviaría directamente al cielo, lo cual no sería una venganza justa según sus criterios morales."
+  ],
+  [
+   "¿Qué papel juega la obra de teatro dentro de la obra?",
+   "La representación teatral sirve como trampa psicológica para comprobar la culpabilidad de Claudio. Al ver representada la escena del asesinato, Claudio reacciona de forma alterada y huye, lo que confirma a Hamlet que el relato del fantasma era completamente verdadero."
+  ],
+  [
+   "¿Cómo muere Ofelia y qué representa su muerte?",
+   "Ofelia muere ahogada en un río tras enloquecer por el dolor de perder a su padre a manos de Hamlet y por el rechazo amoroso. Su muerte representa la destrucción de los inocentes atrapados en las venganzas y luchas de poder de los hombres."
+  ],
+  [
+   "¿Por qué se considera a Hamlet un personaje moderno?",
+   "Se le considera moderno porque rompe con el héroe plano y valiente tradicional. Hamlet es un ser lleno de contradicciones, con ansiedad, dudas existenciales, miedos y una profunda introspección sobre el sentido de la vida y de la muerte."
+  ],
+  [
+   "¿Cuál es la función del monólogo 'Ser o no ser'?",
+   "Es una reflexión filosófica profunda sobre el sufrimiento humano, el miedo a lo desconocido tras la muerte y la carga de soportar los golpes de la vida en lugar de terminar con ellos mediante el suicidio."
+  ],
+  [
+   "¿Cómo se resuelve el conflicto final de la obra?",
+   "Se resuelve mediante un trágico duelo de esgrima organizado con trampas. Todos los personajes principales mueren por el veneno, cumpliendo una purificación sangrienta del reino que deja el trono libre para el príncipe Fortinbras."
+  ]
+ ],
+ "actividades": [
+  "Redacta un párrafo corto explicando qué harías tú si descubrieras un secreto familiar tan grave como el que descubre Hamlet.",
+  "Compara en dos líneas la forma de actuar de Laertes frente a la de Hamlet ante una misma tragedia.",
+  "Identifica en el texto una frase famosa de Hamlet y explica su significado actual.",
+  "Dibuja un esquema rápido con las relaciones entre los personajes principales de la corte de Dinamarca."
+ ],
+ "hoja": [
+  "¿Crees que la indecisión de Hamlet es un defecto de carácter o una muestra de prudencia moral? Justifica tu respuesta.",
+  "Analiza cómo influye la presión familiar en las decisiones y en la salud mental de Ofelia.",
+  "¿De qué manera el dolor por la pérdida de un padre cambia la visión del mundo del protagonista?",
+  "Explica si consideras que la venganza trae algún tipo de justicia o si solo multiplica el sufrimiento.",
+  "Valora el papel de los amigos de Hamlet, como Horacio, frente a los amigos interesados.",
+  "Reflexiona sobre el significado del monólogo más famoso de la obra en relación con la salud mental juvenil actual."
+ ],
+ "faq": [
+  [
+   "Resumen de Hamlet corto",
+   "Hamlet es un príncipe de Dinamarca que debe vengar el asesinato de su padre, cometido por su tío Claudio, quien usurpó el trono y se casó con la reina. Tras dudar mucho y fingir locura, se desencadena un trágico duelo final donde mueren todos los protagonistas."
+  ],
+  [
+   "Hamlet personajes principales",
+   "Los personajes principales son Hamlet, el príncipe dubitativo; Claudio, el rey usurpador; Gertrudis, la reina madre; Ofelia, la joven amada por Hamlet; Laertes, el hermano vengativo; y el fantasma del rey anterior."
+  ],
+  [
+   "Resumen de Hamlet por actos",
+   "La obra se divide en cinco actos: el encuentro con el fantasma, el inicio de la falsa locura, la obra de teatro para probar la culpa, la muerte de Polonio y el exilio, y finalmente el duelo mortal donde todos perecen."
+  ],
+  [
+   "De qué trata la película de Hamlet",
+   "Las adaptaciones cinematográficas de Hamlet replican la tragedia clásica de Shakespeare sobre la venganza, la traición en la realeza, la locura y las dudas existenciales del príncipe danés ante la corrupción de su familia."
+  ]
+ ],
+ "t": "Hamlet",
+ "t_en": "",
+ "a": "William Shakespeare",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

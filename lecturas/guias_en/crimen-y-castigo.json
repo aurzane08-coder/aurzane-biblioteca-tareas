@@ -1,0 +1,142 @@
+{
+ "genero": "novel",
+ "movimiento": "Psychological realism",
+ "breve": "Raskolnikov, an impoverished student in Saint Petersburg, devises a theory that extraordinary men have the moral permission to break the law if they seek a greater good. Convinced he belongs to this group, he murders a pawnbroker with an axe to steal from her and escape his misery. However, after the crime, his mind collapses. Fever, delirium, and guilt consume him. He forms a relationship with Sonya, a young woman who sacrifices herself for her family, and with Porfiry Petrovich, a shrewd judge who suspects him and closes in on him psychologically. Cornered by his own conscience and the evidence, Raskolnikov suffers a deep internal crisis. Finally, driven by Sonya's love and the need for redemption, he decides to turn himself in to the authorities. He is sentenced to forced labor in Siberia, where, after a long process of spiritual transformation, he accepts his guilt and begins a new life with Sonya.",
+ "partes": [
+  {
+   "titulo": "Setup and crime",
+   "texto": "Rodion Raskolnikov lives in a tiny room in Saint Petersburg, burdened by debt and hunger. After dropping out of his studies, he concocts a theory about the superiority of certain individuals over the common masses. He decides to kill an old pawnbroker to test if he is an extraordinary man. After much hesitation, he commits the double murder, also accidentally killing the pawnbroker's sister, Lizaveta, who appears unexpectedly on the scene."
+  },
+  {
+   "titulo": "Delirium and investigation",
+   "texto": "After the murder, Raskolnikov is gripped by brain fever and paralyzing panic. He hides the loot without ever using it and isolates himself from his family, who arrive in the city. His mother and his sister Dunya suffer from financial pressure, and the latter becomes engaged to an opportunistic and cruel man named Luzhin. The protagonist comes into contact with the investigating judge Porfiry Petrovich, who senses his guilt and plays with his mind through subtle interrogations."
+  },
+  {
+   "titulo": "The meeting with Sonya",
+   "texto": "Raskolnikov seeks refuge in Sonya Marmeladova, a young woman forced into prostitution to support her family after her father's alcoholic death. A deep connection based on shared suffering arises between them. She represents faith and Christian self-abnegation. The protagonist confesses the crime to her indirectly and then explicitly, driven by the need to unburden his tremendous mental load to someone who will not judge him harshly."
+  },
+  {
+   "titulo": "The net closes and confession",
+   "texto": "The pressure from Judge Porfiry increases and Raskolnikov's world crumbles. Svidrigailov, a dark character obsessed with Dunya, commits suicide after hitting his own moral limits. Raskolnikov realizes that his theory has failed and that he cannot live outside of humanity. Convinced by Sonya and his own tortured conscience, he goes to the police station to confess the crime and accepts his sentence."
+  },
+  {
+   "titulo": "Epilogue in Siberia",
+   "texto": "Raskolnikov serves his sentence in a Siberian prison. At first, he maintains his wounded pride and despises the other inmates. Sonya moves there to faithfully accompany him. After a long illness caused by remorse, the protagonist experiences an emotional catharsis. He understands that he loves Sonya and that true salvation lies in humility, affection, and the renunciation of his intellectual pride."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Rodion Romanovich Raskolnikov",
+   "texto": "The protagonist, a brilliant but self-absorbed and impoverished former student. He creates a nihilistic theory that justifies crime based on moral superiority. Initially cold and arrogant, he evolves toward extreme guilt and paranoia, eventually accepting repentance and compassion thanks to Sonya."
+  },
+  {
+   "nombre": "Sofya Semyonovna Marmeladova (Sonya)",
+   "texto": "A sweet and deeply religious young woman who sacrifices herself by working as a prostitute to save her family. She is the moral antithesis of Raskolnikov: against his cold and destructive intellect, she offers unconditional love, sacrifice, and faith. Her influence is decisive for the protagonist to achieve final redemption."
+  },
+  {
+   "nombre": "Porfiry Petrovich",
+   "texto": "An intelligent and insightful investigating judge who probes the murder. He understands human psychology deeply and uses mental pressure, irony, and confusion instead of direct physical evidence to force Raskolnikov to collapse and confess."
+  },
+  {
+   "nombre": "Dunya (Avdotya Romanovna Raskolnikova)",
+   "texto": "Rodion's sister, a woman of strong principles, brave and proud. She is willing to sacrifice herself by marrying a man she does not love to lift her family out of poverty. Her evolution shows the defense of personal dignity in the face of suffering."
+  },
+  {
+   "nombre": "Arkady Ivanovich Svidrigailov",
+   "texto": "A cynical, amoral, and dark character who pursues Dunya. He represents the dark reverse of Raskolnikov's theories, someone who has taken selfishness and moral transgression to the end. Unable to find redemption, his arc ends in suicide."
+  },
+  {
+   "nombre": "Dmitri Prokofich Razumikhin",
+   "texto": "Raskolnikov's loyal friend, cheerful, hardworking, and optimistic. He represents mental health, solidarity, and simple humanity. His role is to look after the protagonist and his family when they are destitute."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Guilt and psychological torment",
+   "texto": "The work analyzes how human beings cannot trample their own conscience without suffering serious mental consequences. The crime is punished not only by police law but by the devastating feeling of guilt that destroys the murderer's mind from within, causing delirium, isolation, and fever."
+  },
+  {
+   "tema": "Individualism and the superman theory",
+   "texto": "Raskolnikov divides humanity into ordinary beings and extraordinary beings with the right to transgress moral norms. The novel criticizes this intellectual arrogance that isolates the individual from society and justifies violence in the name of abstract ideologies."
+  },
+  {
+   "tema": "Redemption through suffering and love",
+   "texto": "Dostoevsky posits that pain and the acceptance of guilt are necessary paths for moral regeneration. Only through the renunciation of pride, the admission of error, and the selfless love represented by figures like Sonya can the human soul heal and be reborn."
+  },
+  {
+   "tema": "Poverty and social degradation",
+   "texto": "The context of Saint Petersburg shows how extreme misery, alcoholism, overcrowding, and lack of opportunities destroy people's dignity and push the most vulnerable into extreme situations, such as crime or prostitution."
+  }
+ ],
+ "contexto": "Fyodor Dostoevsky wrote this work in Tsarist Russia in the second half of the 19th century, a time marked by deep political tensions, the arrival of Western ideas such as nihilism and utopian socialism, and great social inequality. The author himself suffered a sentence of forced labor in Siberia for participating in radical intellectual circles, an experience he poured directly into the novel. To understand the book, it is key to know that Dostoevsky uses fiction to debate the dangers of extreme rationalism and to defend the need to recover traditional spiritual and moral values against modern selfishness.",
+ "estilo": "The novel employs a third-person narrator who adopts a point of view focused almost entirely on the protagonist's mind, combined with long philosophical dialogues and scenes of great dramatic intensity. It stands out for the use of interior monologue, which reflects Raskolnikov's mental chaos and fever. The language is direct and passionate, reflecting psychological realism where physical spaces like the oppressive garrets of Saint Petersburg symbolize the characters' mental state.",
+ "psico": "From evidence-based psychology, Crime and Punishment masterfully illustrates the mechanisms of trauma, cognitive dissonance, and the somatization of severe stress. Raskolnikov shows clear symptoms of post-traumatic stress disorder, extreme anxiety, paranoia, and depression after committing the violent act. His mind tries to rationally justify the crime through cognitive biases, but the emotional system rejects the transgression, generating an unsustainable internal conflict that manifests in fever and delirium. The novel demonstrates that social connection and emotional validation, exemplified by Sonya, are fundamental to mental health and overcoming guilt.",
+ "examen": [
+  [
+   "What is the main theory that justifies Raskolnikov's actions at the beginning of the novel?",
+   "Raskolnikov argues that there are two types of people: the common mass, who must obey the laws, and extraordinary men, who have the moral right to transgress those laws and commit crimes if their final goal benefits society or their own intellectual evolution."
+  ],
+  [
+   "What role does Sonya Marmeladova play in the protagonist's transformation?",
+   "Sonya represents faith, self-abnegation, and unconditional love. Despite her own misery and working as a prostitute to support her family, she is the only person before whom Raskolnikov sheds his pride, confesses his crime, and finds the path to repentance and redemption."
+  ],
+  [
+   "How does Porfiry Petrovich investigate Raskolnikov without having conclusive evidence?",
+   "Porfiry uses reverse psychology and mental pressure instead of direct physical evidence. He talks to him by analyzing an article Raskolnikov wrote about crime, dropping hints and playing with his paranoia to make the culprit himself collapse and confess on his own."
+  ],
+  [
+   "Why is Crime and Punishment considered a novel of psychological realism?",
+   "Because it does not focus on police action or adventure, but on the deep analysis of the human mind, showing realistically how suffering, guilt, delirium, and moral conflicts destroy and transform the characters' inner selves."
+  ],
+  [
+   "What does the character of Svidrigailov symbolize in the work?",
+   "Svidrigailov symbolizes the dark reverse of Raskolnikov himself. He is a man who has taken selfishness and lack of morality to the final consequences, demonstrating that living without principles or remorse leads inexorably to existential emptiness and self-destruction."
+  ],
+  [
+   "How does Raskolnikov's psychological and moral evolution conclude at the end of the story?",
+   "After turning himself in to justice and serving his sentence in Siberia, Raskolnikov overcomes his intellectual pride and isolation. Through accepted suffering and Sonya's love, he experiences a deep spiritual transformation that allows him to begin to reconcile with life and others."
+  ]
+ ],
+ "actividades": [
+  "Write a short essay analyzing whether you think Raskolnikov's superman theory still has parallels in today's society.",
+  "Reread the moment when Raskolnikov confesses the crime to Sonya and write an alternative scene from her point of view.",
+  "Research the living conditions in 19th-century Saint Petersburg and explain how the urban environment influences the characters' psychological state.",
+  "Create a concept map that connects the main characters according to their degree of positive or negative influence on the protagonist."
+ ],
+ "hoja": [
+  "To what extent do you think the feeling of guilt is an inevitable human reaction to a bad action, or can it be nullified by ideology?",
+  "What differences do you see between the concept of justice applied by Judge Porfiry Petrovich and the concept of justice in formal law?",
+  "Why does Raskolnikov not use the money and stolen objects after committing the murder?",
+  "Explain how the figure of Sonya's father, Marmeladov, influences the understanding of misery and sacrifice in the novel.",
+  "How does the physical space (small rooms, stifling heat, dirty streets) reflect Raskolnikov's mental state?",
+  "Evaluate Sonya's final role in Raskolnikov's redemption: do you think it is a realistic solution or does it respond to religious symbolism?"
+ ],
+ "faq": [
+  [
+   "What is Crime and Punishment by Fyodor Dostoevsky about?",
+   "It is about an impoverished student in Saint Petersburg who murders a pawnbroker under the belief that he is a superior man with the right to break the law. The novel narrates his subsequent mental ordeal, guilt, police investigation, and his path toward redemption and love."
+  ],
+  [
+   "Who are the main characters in Crime and Punishment?",
+   "The main characters are Rodion Raskolnikov, the protagonist and murderer; Sonya Marmeladova, the young woman who guides him toward faith and love; Porfiry Petrovich, the shrewd judge who investigates him; Dunya, the protagonist's sister; and Razumikhin, his faithful friend."
+  ],
+  [
+   "How does Crime and Punishment end?",
+   "It ends with Raskolnikov turning himself in to the authorities after psychological pressure and Sonya's advice. He is sentenced to forced labor in Siberia, where, after a severe crisis and a process of inner transformation, he accepts his guilt and glimpses a new life with Sonya."
+  ],
+  [
+   "In what year was Crime and Punishment published?",
+   "Crime and Punishment was originally published in installments in the monthly magazine The Russian Messenger throughout 1866, quickly becoming one of the greatest works of world literature."
+  ]
+ ],
+ "t": "Crimen y castigo",
+ "a": "Fiódor Dostoievski",
+ "anio": "1866",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}
