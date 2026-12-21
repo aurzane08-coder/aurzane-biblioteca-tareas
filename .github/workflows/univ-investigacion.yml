@@ -1,0 +1,20 @@
+name: Universidades en qué investigan (OpenAlex)
+# 21/12/2026: áreas y líneas de investigación y publicaciones por año de cada universidad (OpenAlex, CC0), para que las
+# fichas de NEXUS tengan contenido propio en vez de solo plantilla. Cada mes, después del ranking.
+on:
+  schedule:
+    - cron: '17 4 4 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  investigacion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/investigacion.py univ/data
+      - run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/investigacion.json; git commit -qm "investigación OpenAlex: $(date +%F)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
