@@ -4,27 +4,27 @@ Actualizado: 2026-12-21. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 226 | 95 |
-| bluesky | 147 | 796 |
-| mastodon | 147 | 781 |
-| instagram | 201 | 0 |
-| facebook | 200 | 275 |
+| telegram | 229 | 95 |
+| bluesky | 149 | 805 |
+| mastodon | 149 | 778 |
+| instagram | 204 | 0 |
+| facebook | 203 | 280 |
 | threads | 0 | 0 |
-| pinterest | 98 | 2 |
+| pinterest | 99 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
+| calc-hipoteca | 30 |
 | test-tdah | 29 |
 | test-habitos | 29 |
-| calc-hipoteca | 28 |
+| test-autocompasion | 27 |
 | calc-calorias | 27 |
 | test-sueno | 25 |
 | curso-neuro | 25 |
 | test-personalidad | 25 |
 | calc-sueldo | 24 |
-| test-autocompasion | 24 |
 | test-ansiedad | 24 |
 | test-satisfaccion | 23 |
 | calc-reforma | 21 |
@@ -33,8 +33,8 @@ Actualizado: 2026-12-21. Clics de personas (sin bots ni vistas previas) que entr
 | calc-pau | 19 |
 | frase-8e70072e | 19 |
 | test-autoestima | 18 |
+| curso-metod | 18 |
 | frase-fe3fa4a3 | 18 |
-| curso-metod | 17 |
 | crea-l05-02 | 17 |
 | frase-30698848 | 16 |
 | promo-mind | 16 |

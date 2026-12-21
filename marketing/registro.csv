@@ -1968,5 +1968,5 @@
 2026-12-21,3,instagram,frase-a360d6da,ok,17881590687579973
 2026-12-21,3,facebook,frase-33c99dba,ok,1384618857007457
 2026-12-21,3,pinterest,frase-a4e376fb,feed,
-2026-12-21,3,telegram,frase-9da11f1d,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
-2026-12-21,3,mastodon,frase-79488d27,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-21,3,telegram,frase-9da11f1d,ok,311
+2026-12-21,3,mastodon,frase-79488d27,ok,https://mastodon.social/@auzane/117824434607952922
