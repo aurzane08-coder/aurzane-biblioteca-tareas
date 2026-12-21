@@ -98,7 +98,7 @@
     var m = (e && (e.message || e.msg)) || '';
     if (/fetch|network|Failed/i.test(m)) return 'No hay conexión. Revisa tu internet y vuelve a intentarlo.';
     if (/sin permiso|permission/i.test(m)) return 'No tienes permiso para hacer esto.';
-    return m && m.length < 220 ? m : 'Algo salió mal. Inténtalo de nuevo en un momento.';
+    return m && m.length < 220 ? m : 'No se pudo completar la acción. Inténtalo de nuevo en un momento.';
   }
   /* ----- archivos adjuntos (13/12/2026): material del DECE y entregas de las tareas, en un bucket privado ----- */
   var ADJ_ACEPTA = '.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.odt,.jpg,.jpeg,.png,.webp,.heic,.txt', ADJ_MAX = 10 * 1024 * 1024;

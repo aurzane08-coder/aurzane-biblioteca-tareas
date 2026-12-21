@@ -346,6 +346,12 @@
       [].forEach.call(sub.querySelectorAll('a'), function (a) { var li = d.createElement('li'), b = a.cloneNode(true); b.className = ''; if (location.pathname.indexOf(a.getAttribute('href')) === 0 && a.getAttribute('href') !== '/en/' && a.getAttribute('href') !== '/pt/') b.setAttribute('aria-current', 'page'); li.appendChild(b); ul.appendChild(li); });
       nav.innerHTML = ''; nav.appendChild(ul); nav.setAttribute('data-en', '1'); nav.setAttribute('aria-label', PT ? 'Universidades do Brasil' : /nexus\./.test(location.hostname) ? 'Study in Spain' : 'AURZANE in English'); sub.style.display = 'none';
     }
+    if (!PT) [].forEach.call(d.querySelectorAll('.az-pie a[href]'), function (a) {   // 21/12/2026: en inglés, el pie lleva a las páginas legales en inglés
+      var m = { 'privacidad.html': 'privacy.html', 'cookies.html': 'cookies.html', 'aviso-legal.html': 'legal-notice.html', 'condiciones.html': 'terms.html',
+                'contacto.html': 'contact.html', 'sobre-aurzane.html': 'about.html', 'politica-editorial.html': 'editorial-policy.html' };
+      var x = (a.getAttribute('href') || '').match(/^https:\/\/aurzane\.com\/([a-z-]+\.html)$/);
+      if (x && m[x[1]]) a.setAttribute('href', 'https://aurzane.com/en/' + m[x[1]]);
+    });
     [].forEach.call(d.querySelectorAll('.az-pie *'), function (el) {
       [].forEach.call(el.childNodes, function (n) { if (n.nodeType !== 3) return; var k = n.nodeValue.trim(); if (P[k]) n.nodeValue = n.nodeValue.replace(k, P[k]);
         else PS.forEach(function (x) { if (n.nodeValue.indexOf(x[0]) >= 0) n.nodeValue = n.nodeValue.replace(x[0], x[1]); }); });
