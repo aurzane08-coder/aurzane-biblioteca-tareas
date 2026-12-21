@@ -66,10 +66,11 @@ def dspace(base, nombre, tema, limite=100):
 
 def gutenberg(paginas=40):
     """Clásicos en inglés de dominio público, los más descargados (Gutendex)."""
-    n, url = 0, 'https://gutendex.com/books/?languages=en&sort=popular'
+    ya = sum(1 for k in C if k.startswith('pg-'))   # sigue donde lo dejó la noche anterior (32 libros por página)
+    n, url = 0, f'https://gutendex.com/books/?languages=en&sort=popular&page={ya // 32 + 1}'
     for _ in range(paginas):
         try: r = get(url)
-        except Exception as e: print('gutendex', str(e)[:80]); break
+        except Exception as e: print('gutendex', url, str(e)[:80]); time.sleep(20); continue
         for b in r.get('results', []):
             if b.get('copyright'): continue
             k = 'pg-' + str(b['id'])
