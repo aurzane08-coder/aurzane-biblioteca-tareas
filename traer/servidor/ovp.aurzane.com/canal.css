@@ -197,7 +197,7 @@ html.az-claro:not([data-tema="oscuro"]) .cn [style*="--t2"]{--ac:var(--t2)}
 .cn .cn-sub{font:500 1.18rem 'Bodoni Moda',serif;margin:28px 0 12px;color:var(--cn-ink)}
 
 /* tarjetas teñidas por tipo */
-.cn-card{background:color-mix(in srgb,var(--ac,#E8DFC9) 10%,var(--cn-bg));border-color:color-mix(in srgb,var(--ac,#E8DFC9) 28%,transparent)}
+.cn-card{background:color-mix(in srgb,var(--ac,#E2E0D8) 10%,var(--cn-bg));border-color:color-mix(in srgb,var(--ac,#E2E0D8) 28%,transparent)}
 .cn-cuerpo{border-top:4px solid var(--ac,var(--cn-oro))}
 .cn-meta svg{color:var(--ac);opacity:1}
 .cn-card .cn-b{border-color:color-mix(in srgb,var(--ac) 40%,transparent);background:color-mix(in srgb,var(--cn-bg) 70%,transparent)}
@@ -233,7 +233,7 @@ html:not(.az-claro) .cn-chip.punto[aria-pressed=true],html[data-tema="oscuro"] .
 .cn-hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end;padding:34px 28px 28px;width:100%}
 .cn-hero h2{font-size:clamp(1.8rem,3.6vw,2.5rem);color:#fff}
 .cn-hero .txt>p:not(.cn-hero-sup){color:#E7E4DC;font-size:.95rem;max-width:52ch;margin-top:8px;line-height:1.55}
-.cn-hero-sup{font:600 .84rem 'Instrument Sans',sans-serif;color:#E9DCB8;margin-bottom:6px}
+.cn-hero-sup{font:600 .84rem 'Instrument Sans',sans-serif;color:#DFDDD5;margin-bottom:6px}
 .cn-hero-datos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .cn-hero-datos>*{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px;color:#fff;text-align:left;font-family:inherit;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .cn-hero-datos b{display:block;font:500 2rem 'Bodoni Moda',serif;line-height:1}
