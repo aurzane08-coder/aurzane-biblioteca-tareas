@@ -15,6 +15,7 @@ SSH = os.environ.get('SSH', ''); DEST = os.environ.get('SG_DEST', '')
 HOY = datetime.date.today().isoformat()
 EST_F = os.path.join(R, 'estado.json'); EST = json.load(open(EST_F)) if os.path.exists(EST_F) else {}
 MAX = int(os.environ.get('MAX', '3'))
+VERSION = '2'   # al subirla se rehacen todas (21/12/2026: las categorías de las listas también se traducen)
 CALC = [('live.aurzane.com', 'calculadora-imc', 'bmi-calculator'), ('live.aurzane.com', 'calculadora-calorias', 'calorie-calculator'),
         ('live.aurzane.com', 'calculadora-embarazo', 'pregnancy-due-date-calculator'), ('live.aurzane.com', 'calculadora-porcentajes', 'percentage-calculator'),
         ('live.aurzane.com', 'calculadora-edad', 'age-calculator'), ('live.aurzane.com', 'calculadora-interes-compuesto', 'compound-interest-calculator'),
@@ -53,7 +54,7 @@ def segmentos(s):
                 if '="' in v or v.lstrip().startswith('<') or v.startswith('"'):
                     if not re.search(r'[a-záéíóúñ]{3,}', solo.lower()) or re.search(r'="[^"]*$|^[^"]*"', v): continue
                 lit = re.escape(q.group(0))
-                if re.search(r'(?:[=!]==?|case|includes\(|indexOf\(|\[)\s*' + lit, cuerpo) or re.search(lit + r'\s*(?:[=!]==?|\])', cuerpo) or re.search(r'[{,]\s*' + lit + r'\s*:', cuerpo): continue   # se usa como clave o se compara: no se toca
+                if re.search(r'(?:[=!]==?|case|includes\(|indexOf\()\s*' + lit, cuerpo) or re.search(r'\[\s*' + lit + r'\s*\]', cuerpo) or re.search(lit + r'\s*[=!]==?', cuerpo) or re.search(r'[{,]\s*' + lit + r'\s*:', cuerpo): continue   # se usa como clave o se compara: no se toca
                 segs.append((ini + q.start(g), ini + q.end(g), v, 'js' + "'\"`"[g - 1]))
     dentro = lambda p: any(a <= p < b for a, b in zonas)
     for m in re.finditer(r'>([^<>]+)<', s):
@@ -135,7 +136,7 @@ for dom, es, en in CALC:
     s = remoto(f'cat {web}/{es}/index.html', t=60)
     if '</html>' not in s: print(dom, es, 'no se pudo leer'); continue
     base = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', s)
-    h = hashlib.sha1(base.encode()).hexdigest()[:16]
+    h = hashlib.sha1((VERSION + base).encode()).hexdigest()[:16]
     if EST.get(es, {}).get('huella') == h and EST[es].get('ok'): continue
     print('traduciendo', dom, es)
     segs = segmentos(base)
@@ -167,7 +168,7 @@ for dom, es, en in CALC:
     if escribir(dom, f'en/{en}/index.html', out):
         nueva = re.sub(r'<link rel="canonical"[^>]*>', lambda m: m.group(0) + alt(es_url, en_url), base, count=1)
         escribir(dom, f'{es}/index.html', nueva)
-        EST[es] = {'huella': hashlib.sha1(re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', nueva).encode()).hexdigest()[:16], 'ok': True, 'fecha': HOY, 'nota': sc, 'en': en_url}
+        EST[es] = {'huella': hashlib.sha1((VERSION + re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>', '', nueva)).encode()).hexdigest()[:16], 'ok': True, 'fecha': HOY, 'nota': sc, 'en': en_url}
         hechas += 1; print('  publicada', en_url)
 
 # sitemap /en/ de cada mundo con calculadoras en inglés
