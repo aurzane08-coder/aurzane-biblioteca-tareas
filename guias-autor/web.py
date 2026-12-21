@@ -164,7 +164,11 @@ def pagina(g, todas):
           'author': {'@type': 'Person', 'name': a['nombre'], 'jobTitle': a.get('rol', '')},
           'reviewedBy': {'@type': 'Person', 'name': a['nombre'], 'jobTitle': a.get('rol', '')},
           'publisher': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}}
-    h = [cabeza(g['titulo'], desc, url, foto, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'),
+    # 21/12/2026: si ya hay versión en inglés (guias-autor/textos_en/), se enlaza con hreflang
+    en = os.path.exists(os.path.join(AQUI, 'textos_en', g['slug'] + '.json'))
+    alt = (f'<link rel="alternate" hreflang="es" href="{url}"><link rel="alternate" hreflang="en" href="https://mind.aurzane.com/en/guides/{g["slug"]}/">'
+           f'<link rel="alternate" hreflang="x-default" href="{url}">') if en else ''
+    h = [cabeza(g['titulo'], desc, url, foto, alt + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'),
          f'<main class="gw"><style>{CSS % {"acento": legible(est["acento"]), "tinta": est["tinta"], "claro": est["claro"], "pizarra": est["pizarra"], "portada": velo, "luz": luz}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(foto)}\')"><div class="in"><span class="tipo">{e(g.get("tipo", "Guía práctica"))}'
          + (f' · {e(g["nivel"])}' if not g.get('compacta') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
