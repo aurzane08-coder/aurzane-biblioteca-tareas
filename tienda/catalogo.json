@@ -34,7 +34,8 @@
   "idioma": "",
   "resumen": "",
   "tendencia": "Una obra clásica y evocadora perfecta para regalar y leer en esta estación.",
-  "tendencia_fecha": "2026-12-21"
+  "tendencia_fecha": "2026-12-21",
+  "porque": "Es para quienes disfrutan de la narrativa evocadora y los relatos breves de corte tradicional. Aporta una atmósfera de misterio y reflexión a través de historias sobre el destino y la condición humana."
  },
  {
   "id": "el-poder-del-frio-wim-hof",
@@ -54,6 +55,25 @@
   "tendencia": "Explora el entrenamiento físico y mental aprovechando las bajas temperaturas invernales.",
   "tendencia_fecha": "2026-12-21",
   "porque": "Es para personas interesadas en explorar los límites físicos y mentales a través del entrenamiento con bajas temperaturas. Aporta un método basado en la respiración y la exposición al frío para mejorar la resistencia y el bienestar."
+ },
+ {
+  "id": "invierno-ali-smith",
+  "titulo": "Invierno",
+  "autor": "Ali Smith",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-21",
+  "isbn": "9788418451256",
+  "portada": "https://covers.openlibrary.org/b/id/10710323-M.jpg?default=false",
+  "anio": "2021",
+  "editorial": "Nordica",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una obra perfecta para la temporada de invierno que reflexiona sobre la familia y las conexiones humanas en diciembre.",
+  "tendencia_fecha": "2026-12-21",
+  "porque": "Es para lectores interesados en la literatura contemporánea que aborda la realidad social y el tiempo actual. Aporta una mirada lúcida y poética sobre las relaciones humanas y la calidez en los meses más fríos."
  },
  {
   "id": "la-buena-suerte-alex-rovira-y-fernando-trias-de-bes",
@@ -701,7 +721,7 @@
   "origen": "semilla",
   "fecha": "2026-11-09",
   "isbn": "9789703702428",
-  "portada": "https://covers.openlibrary.org/b/id/10107644-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9789703702428-M.jpg?default=false",
   "anio": "2001",
   "editorial": "Insel Verlag",
   "idioma": "spa",
@@ -1240,7 +1260,7 @@
   "origen": "tendencia",
   "fecha": "2026-11-19",
   "isbn": "9788498925753",
-  "portada": "https://covers.openlibrary.org/b/id/13819935-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788498925753-M.jpg?default=false",
   "anio": "2013",
   "editorial": "",
   "idioma": "spa",
