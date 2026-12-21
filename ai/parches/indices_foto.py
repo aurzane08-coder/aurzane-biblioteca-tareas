@@ -21,7 +21,14 @@ CSS = (".art-eyebrow,.tema-card .cat,.related-card .cat{text-transform:none!impo
        ".tema-hero.az-con-foto :is(h1,p,.art-eyebrow){color:#F7F4EC!important}.tema-hero.az-con-foto .tema-count{display:inline-block;margin-top:8px;padding:6px 14px;"
        "border-radius:99px;background:rgba(247,244,236,.16);color:#F7F4EC;font-weight:600}"
        ".tema-hero.az-con-foto small.az-credito{position:absolute;right:16px;bottom:10px;font-size:.72rem;opacity:.8}"
-       "footer.site{border-top:4px solid var(--gold,#2F7A55)!important;background:color-mix(in srgb,var(--gold,#2F7A55) 14%,var(--navy-2,#F6F5F0))!important}")
+       # Tests de MIND (21/12/2026): «Cómo funciona», preguntas frecuentes y la guía eran bandas planas; ahora alternan bandas con color de la página
+       "body:has(#resHero) main section.bloque:nth-of-type(odd),body:has(#resHero) section.bloque.az-guia{background:color-mix(in srgb,var(--gold,#2F7A55) 10%,#F6F5F0)!important;border-top:4px solid var(--gold,#2F7A55)}"
+       "[data-tema=oscuro] body:has(#resHero) main section.bloque:nth-of-type(odd),[data-tema=oscuro] body:has(#resHero) section.bloque.az-guia{background:color-mix(in srgb,var(--gold,#C7B99B) 12%,#141B18)!important}"
+       # el enlace «Lee tu guía» que se añade dentro de una rejilla de tarjetas quedaba solo en una fila medio vacía: ocupa la fila entera
+       ":is([class*=grid],[class*=rasgos],[class*=tarjetas])>a.azg-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:0!important;padding:16px 20px!important}"
+       "body:has(#resHero) section.bloque details{border-left:4px solid var(--gold,#2F7A55);padding-left:12px}"
+       "footer.site{border-top:4px solid var(--gold,#2F7A55)!important;background:color-mix(in srgb,var(--gold,#2F7A55) 14%,var(--navy-2,#F6F5F0))!important}"
+       "[data-tema=oscuro] footer.site{background:color-mix(in srgb,var(--gold,#C7B99B) 10%,#141B18)!important}")
 INI, FIN = '/*indices:inicio*/', '/*indices:fin*/'
 
 

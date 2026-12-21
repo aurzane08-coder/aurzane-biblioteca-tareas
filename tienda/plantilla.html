@@ -107,8 +107,11 @@ document.addEventListener('DOMContentLoaded',function(){
     return '<a class="libro" href="'+e(x.f)+'"><span class="por">'+img+'</span><span class="dat"><span class="et '+(x.p==='g'?'gratis">Gratis · leer aquí':'pago">Amazon')+'</span><b>'+e(x.t)+'</b><span class="au">'+e(x.a)+'</span>'+(x.tend?'<span class="tend">'+e(x.tend)+'</span>':'')+'</span>'+
       '<button class="fav" type="button" data-i="'+x.i+'" aria-pressed="'+(fav[x.f]?'true':'false')+'" aria-label="Guardar en mi lista">♥</button></a>';
   }
+  // 21/12/2026: sin filtros, el catálogo no repite los libros que ya salen arriba (libro de la semana, lo más buscado): misma portada dos veces en la página
+  var arriba={};document.querySelectorAll('img').forEach(function(i){if(!lista.contains(i))arriba[i.getAttribute('src')]=1;});
   function filtrar(){
-    var l=T.filter(function(x){return (!st.p||(st.p==='fav'?fav[x.f]:x.p===st.p))&&(!st.s||x.s===st.s)&&(!st.q||x.q.indexOf(st.q)>=0);});
+    var nada=!st.p&&!st.s&&!st.q;
+    var l=T.filter(function(x){return (!nada||!x.img||!arriba[x.img])&&(!st.p||(st.p==='fav'?fav[x.f]:x.p===st.p))&&(!st.s||x.s===st.s)&&(!st.q||x.q.indexOf(st.q)>=0);});
     var o={top:function(a,b){return (b.top||0)-(a.top||0)||(b.img?1:0)-(a.img?1:0)||(b.tend?1:0)-(a.tend?1:0)||a.i-b.i;},nuevo:function(a,b){return String(b.d).localeCompare(String(a.d));},
       az:function(a,b){return a.t.localeCompare(b.t,'es');},anio:function(a,b){return (parseInt(b.y)||0)-(parseInt(a.y)||0);}}[st.o];
     return l.sort(o);
