@@ -1,0 +1,141 @@
+{
+ "anio": "1818",
+ "genero": "novela",
+ "movimiento": "Romanticismo",
+ "breve": "La historia comienza con el capitán Walton en el Ártico, quien rescata a Victor Frankenstein casi muerto sobre un trineo. Victor relata su obsesión por vencer a la muerte y cómo creó un ser con restos humanos a quien abandonó por su aspecto monstruoso. La criatura, inteligente pero sola, sufre el rechazo constante de la sociedad. Al no recibir afecto ni comprensión, exige a Victor una compañera. Ante la negativa, la criatura mata a los seres queridos de su creador, incluyendo a su mejor amigo y a su esposa. Victor lo persigue para destruirlo hasta el barco de Walton, donde muere. La criatura, llena de remordimiento tras la muerte de su creador, desaparece en el hielo para acabar con su vida.",
+ "partes": [
+  {
+   "titulo": "Cartas iniciales",
+   "texto": "El capitán Robert Walton escribe cartas a su hermana desde una expedición en el mar del Norte. En ellas relata su ambición por alcanzar el Polo Norte y cómo rescata a un viajero congelado y exhausto llamado Victor Frankenstein, quien comienza a contarle su desastrosa historia de ambición y tragedia."
+  },
+  {
+   "titulo": "Juventud y creación",
+   "texto": "Victor crece en Ginebra rodeado de una familia afectuosa. Tras la muerte de su madre, se obsesiona con las ciencias naturales y la química en la universidad. Pasa meses encerrado estudiando cadáveres hasta que descubre el secreto para dar vida a la materia inerte y construye una criatura gigante."
+  },
+  {
+   "titulo": "La huida y el sufrimiento",
+   "texto": "Aterrorizado por el aspecto de su obra, Victor huye y enferma. La criatura sobrevive sola, aprende a hablar y a leer observando a una familia humilde, pero es rechazada con violencia siempre que intenta acercarse. Comprende que los humanos le temen y decide vengarse de su creador."
+  },
+  {
+   "titulo": "La venganza",
+   "texto": "El monstruo asesina al hermano menor de Victor y hace que culpen injustamente a la criada de la familia. Más tarde, se encuentra con Victor y le exige que cree una mujer igual a él para no estar solo. Victor acepta al principio, pero destruye el proyecto por miedo, lo que desata más crímenes."
+  },
+  {
+   "titulo": "Desenlace en el hielo",
+   "texto": "La criatura asesina al mejor amigo de Victor y después a su esposa la noche de bodas. Devastado, Victor jura venganza y persigue al monstruo hasta los paisajes helados del norte. Allí termina su relato a Walton y muere poco antes de que la criatura aparezca y se quite la vida."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Victor Frankenstein",
+   "texto": "Es el joven científico que da vida a la criatura impulsado por la soberbia y el deseo de gloria. Es inteligente pero inmaduro emocionalmente, incapaz de asumir la responsabilidad de sus actos. Su evolución es trágica, ya que pasa del entusiasmo científico a la paranoia y la culpa destructiva."
+  },
+  {
+   "nombre": "La criatura",
+   "texto": "Es el ser creado por Victor a partir de restos humanos. Alto, desproporcionado y aterrorizador, nace con alma bondadosa y curiosidad, pero la crueldad ajena lo transforma en un ser vengativo. Cambia desde la inocencia inicial hasta la amargura extrema y el posterior remordimiento por sus crímenes."
+  },
+  {
+   "nombre": "Robert Walton",
+   "texto": "Capitán de barco que busca la gloria en el Ártico. Es ambicioso y solitario, un reflejo del propio Victor. A través de sus cartas conocemos la tragedia. Cambia al aprender la lección de Victor, decidiendo anteponer la seguridad y el afecto humano a su ciega ambición."
+  },
+  {
+   "nombre": "Elizabeth Lavenza",
+   "texto": "Prima y posterior esposa de Victor. Es una joven bondadosa, paciente y comprensiva que representa la armonía del hogar y el afecto desinteresado. No cambia su bondad esencial, pero su destino trágico simboliza cómo la obsesión de Victor destruye la paz familiar y el amor."
+  },
+  {
+   "nombre": "Henry Clerval",
+   "texto": "Mejor amigo de la infancia de Victor. Es un joven imaginativo, amante de la poesía y de la naturaleza, que equilibra el exceso de ciencia de Victor. Su bondad permanece intacta hasta que es asesinado por la criatura, representando la pérdida de la inocencia y la amistad."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Los límites de la ambición científica",
+   "texto": "La obra advierte sobre los peligros de la ciencia sin ética ni responsabilidad moral. Victor juega a ser Dios al crear vida sin pararse a pensar en las consecuencias, lo que demuestra que el avance técnico debe ir siempre acompañado de la prudencia humana y el respeto por los límites naturales."
+  },
+  {
+   "tema": "La soledad y el rechazo social",
+   "texto": "El sufrimiento de la criatura nace de la marginación sistemática que sufre por su aspecto físico. El libro muestra cómo la falta de aceptación y el rechazo de la sociedad pueden corromper a un individuo que, en origen, tenía buenos sentimientos y una gran necesidad de afecto."
+  },
+  {
+   "tema": "La responsabilidad paterna y afectiva",
+   "texto": "Victor actúa como un padre negligente que abandona a su hijo nada más nacer por no cumplir sus expectativas estéticas. La novela plantea que crear vida o traer a alguien al mundo conlleva la obligación ética de cuidarlo, educarlo y ofrecerle apoyo emocional incondicional."
+  },
+  {
+   "tema": "La monstruosidad interior y exterior",
+   "texto": "Se cuestiona quién es el verdadero monstruo de la historia. Aunque la criatura comete actos horribles, su conducta es el resultado del maltrato recibido. En cambio, Victor, siendo un humano respetable, actúa con egoísmo y crueldad, mostrando que la verdadera monstruosidad reside a menudo en la falta de empatía."
+  }
+ ],
+ "contexto": "Mary Shelley escribió esta obra en 1818, en plena época romántica y en un contexto marcado por los avances científicos iniciales, la Revolución Industrial y las reflexiones filosóficas sobre la naturaleza humana. El famoso verano sin sol de 1816 en Suiza, junto a su esposo Percy Shelley y Lord Byron, propició un concurso de historias de terror. La novela refleja la fascinación romántica por la naturaleza salvaje, el dolor interior, la rebeldía contra las normas y el miedo a que la tecnología descontrolada destruya al propio ser humano.",
+ "estilo": "La novela utiliza una estructura narrativa enmarcada, donde una historia contiene a otra a través de cartas y relatos contados por los personajes, lo que aporta diferentes puntos de vista. El lenguaje es culto, expresivo y muy descriptivo, propio del Romanticismo. Predomina un tono melancólico, trágico y reflexivo, con abundantes descripciones de paisajes naturales grandiosos que reflejan el estado de ánimo de los personajes.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra la importancia crucial del apego seguro durante la infancia y el desarrollo. El abandono temprano de la criatura y la falta de validación emocional provocan en ella una profunda herida de rechazo que desemboca en conductas violentas y desregulación emocional. Además, el caso de Victor muestra cómo la culpa neurótica y la negativa a asumir la responsabilidad de los propios errores pueden destruir la salud mental, generando aislamiento, ansiedad extrema y una desconexión total de la realidad.",
+ "examen": [
+  [
+   "¿Por qué huye Victor Frankenstein de su criatura nada más darle vida?",
+   "Victor huye aterrorizado porque el aspecto físico del ser no responde a la belleza que él había planeado, sino que resulta espantoso y grotesco. Incapaz de soportar la visión de su obra y superado por el miedo y el remordimiento, la abandona sin asumir su responsabilidad."
+  ],
+  [
+   "¿Qué papel desempeña el capitán Robert Walton en la estructura de la novela?",
+   "Walton actúa como el narrador inicial y final que enmarca la historia de Victor a través de sus cartas. Su función es servir de testigo imparcial y reflejar, mediante su propia ambición desmedida en el Ártico, los peligros de los excesos intelectuales advertidos por Victor."
+  ],
+  [
+   "¿Por qué la criatura se convierte en un asesino a lo largo de la historia?",
+   "La criatura se vuelve violenta debido al rechazo constante, el odio y la violencia con la que la reciben los seres humanos. Al negarle el afecto, la comprensión y una compañera, la sociedad lo empuja al aislamiento y a la venganza contra su creador."
+  ],
+  [
+   "¿Qué relación hay entre el subtítulo 'El moderno Prometeo' y el argumento?",
+   "El subtítulo alude al mito griego de Prometeo, quien robó el fuego a los dioses para dárselo a los hombres y fue castigado. Victor hace algo similar al usurpar el poder divino de crear vida, y su castigo consiste en la destrucción gradual de su propia vida y felicidad."
+  ],
+  [
+   "¿Cómo se relacionan la estética de los paisajes y los estados de ánimo en la novela?",
+   "Los paisajes naturales, especialmente los montes alpinos y los hielos árticos, actúan como un reflejo del alma de los personajes. Su grandeza y soledad subrayan el aislamiento de Victor y la magnitud trágica de su culpa y de su persecución."
+  ],
+  [
+   "¿Qué crítica social plantea Mary Shelley a través de la educación y el aislamiento de la criatura?",
+   "Shelley critica cómo la sociedad prejuzga a las personas por su apariencia externa y les niega la integración. La criatura aprende a ser bondadosa leyendo, pero la crueldad humana demuestra que es la propia civilización la que corrompe al individuo marginado."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta de disculpa escrita por Victor Frankenstein dirigida a su criatura antes del desenlace final.",
+  "Escribe un breve debate en parejas sobre quién tiene más culpa de las muertes, si Victor por abandonar al ser o la criatura por cometer los crímenes.",
+  "Busca imágenes de los paisajes del Ártico o de los Alpes y explica qué emoción de la novela transmitirías con cada una.",
+  "Imagina que eres la criatura y redacta una entrada de diario el día que aprendes a hablar y a leer."
+ ],
+ "hoja": [
+  "¿Consideras que la ambición científica actual en campos como la inteligencia artificial o la genética tiene límites éticos claros como los que se saltó Victor Frankenstein?",
+  "Explica con tus palabras por qué el aislamiento social puede cambiar el carácter de una persona, relacionándolo con lo que le ocurre a la criatura.",
+  "Analiza si la actitud de Victor al huir de su responsabilidad se puede ver hoy en día en personas que evitan afrontar las consecuencias de sus actos.",
+  "¿Crees que la criatura tenía derecho a exigir una compañera a su creador? Razona tu respuesta basándote en la historia.",
+  "Reflexiona sobre el concepto de monstruosidad: ¿qué hace que una persona sea considerada un monstruo en la sociedad actual?",
+  "Valora el final de la novela: ¿te parece una conclusión justa para ambos personajes o habrías preferido otro destino?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata el resumen de Frankenstein?",
+   "Trata sobre un joven científico obsesionado con vencer a la muerte que crea un ser vivo a partir de restos humanos. Al abandonarlo por miedo, la criatura sufre un profundo rechazo social y busca venganza matando a sus seres queridos, en una historia sobre la ambición y la soledad."
+  ],
+  [
+   "¿Quién escribió Frankenstein y en qué año se publicó?",
+   "La novela fue escrita por la autora británica Mary Shelley y se publicó de forma anónima en el año 1818."
+  ],
+  [
+   "¿Cómo se llaman los personajes principales de Frankenstein?",
+   "Los personajes principales son Victor Frankenstein, el científico creador; la criatura o el monstruo al que da vida; el capitán Robert Walton, que narra la historia; Elizabeth Lavenza, esposa de Victor; y Henry Clerval, su mejor amigo."
+  ],
+  [
+   "¿Cuál es el verdadero final de la novela original de Frankenstein?",
+   "Victor Frankenstein muere agotado y lleno de culpa en el barco del capitán Walton. Cuando la criatura aparece para velar su cuerpo, expresa su profundo arrepentimiento por los crímenes cometidos y se marcha a los hielos del norte para quitarse la vida."
+  ]
+ ],
+ "t": "Frankenstein",
+ "a": "Mary Shelley",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "ESO",
+  "Secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

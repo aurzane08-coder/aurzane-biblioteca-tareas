@@ -1,0 +1,145 @@
+{
+ "anio": "1866",
+ "genero": "novela",
+ "movimiento": "Realismo psicológico",
+ "breve": "Raskólnikov, un estudiante empobrecido en San Petersburgo, idea una teoría donde los hombres extraordinarios tienen permiso moral para saltarse las leyes si buscan un bien mayor. Convencido de pertenecer a ese grupo, asesina a una usurera con un hacha para robarle y salir de la miseria. Sin embargo, tras el crimen, su mente se derrumba. La fiebre, el delirio y la culpa lo consumen. Entabla relación con Sonia, una joven que se sacrifica por su familia, y con Porfirio Petróvich, un astuto juez que sospecha de él y le cerca psicológicamente. Acorralado por su propia conciencia y por las pruebas, Raskólnikov sufre una profunda crisis interna. Finalmente, impulsado por el amor de Sonia y la necesidad de redención, decide entregarse a las autoridades. Es condenado a trabajos forzados en Siberia, donde, tras un largo proceso de transformación espiritual, asume su culpa y comienza una nueva vida junto a Sonia.",
+ "partes": [
+  {
+   "titulo": "Planteamiento y crimen",
+   "texto": "Rodión Raskólnikov vive en un cuarto diminuto en San Petersburgo, agobiado por las deudas y el hambre. Tras abandonar sus estudios, maquina una teoría sobre la superioridad de ciertos individuos frente a la masa común. Decide matar a una vieja usurera para comprobar si él mismo es un hombre audaz. Tras muchas dudas, comete el doble asesinato, matando también por error a la hermana de la usurera, Lizaveta, que aparece de forma imprevista en la escena."
+  },
+  {
+   "titulo": "El delirio y la investigación",
+   "texto": "Tras el asesinato, Raskólnikov es presa de una fiebre cerebral y un pánico paralizante. Esconde el botín sin llegar a usarlo y se aísla de su familia, que llega a la ciudad. Su madre y su hermana Dunia sufren la presión económica, y esta última se compromete con un hombre advenedizo y cruel llamado Luzhin. El protagonista entra en contacto con el juez de instrucción Porfirio Petróvich, quien intuye su culpabilidad y juega con su mente mediante interrogatorios sutiles."
+  },
+  {
+   "titulo": "El encuentro con Sonia",
+   "texto": "Raskólnikov busca refugio en Sonia MarmelÁdova, una joven obligada a prostituirse para mantener a su familia tras la muerte alcohólica de su padre. Entre ambos surge una conexión profunda basada en el sufrimiento compartido. Ella representa la fe y la abnegación cristiana. El protagonista le confiesa el crimen de forma indirecta y luego explícita, empujado por la necesidad de desahogar su tremenda carga mental ante alguien que no le juzgará con dureza."
+  },
+  {
+   "titulo": "El cerco y la confesión",
+   "texto": "La presión del juez Porfirio aumenta y el entorno de Raskólnikov se desmorona. Svidrigáilov, un personaje oscuro obsesionado con Dunia, se suicida tras chocar contra sus propios límites morales. Raskólnikov comprende que su teoría ha fracasado y que no puede vivir al margen de la humanidad. Convencido por Sonia y por su propia conciencia torturada, acude a la comisaría a confesar el crimen y acepta la condena."
+  },
+  {
+   "titulo": "Epílogo en Siberia",
+   "texto": "Raskólnikov cumple condena en una prisión siberiana. Al principio mantiene su orgullo herido y desprecia a los demás reclusos. Sonia se traslada allí para acompañarle fielmente. Tras una larga enfermedad provocada por el remordimiento, el protagonista experimenta una catarsis emocional. Comprende que ama a Sonia y que la verdadera salvación radica en la humildad, el afecto y la renuncia a su orgullo intelectual."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Rodión Románovich Raskólnikov",
+   "texto": "Es el protagonista, un joven exestudiante brillante pero ensimismado y empobrecido. Crea una teoría nihilista que justifica el crimen basándose en la superioridad moral. Al principio es frío y arrogante, pero evoluciona hacia la culpa extrema y la paranoia, terminando por aceptar el arrepentimiento y la compasión gracias a Sonia."
+  },
+  {
+   "nombre": "Sofa Semiónovna MarmelÁdova (Sonia)",
+   "texto": "Una joven dulce y profundamente religiosa que se sacrifica prostituyéndose para salvar a su familia. Es la antítesis moral de Raskólnikov: frente al intelecto frío y destructor, ella ofrece amor incondicional, sacrificio y fe. Su influencia es decisiva para que el protagonista logre la redención final."
+  },
+  {
+   "nombre": "Porfirio Petróvich",
+   "texto": "Juez de instrucción inteligente y perspicaz que investiga el asesinato. Conoce la psicología humana a fondo y utiliza la presión mental, la ironía y el desconcierto en lugar de las pruebas físicas directas para obligar a Raskólnikov a derrumbarse y confesar."
+  },
+  {
+   "nombre": "Dunia (Avdotia Románovna Raskólnikova)",
+   "texto": "Hermana de Rodión, una mujer de fuertes principios, valiente y orgullosa. Está dispuesta a sacrificarse casándose con un hombre al que no ama para sacar a su familia de la miseria. Su evolución muestra la defensa de la dignidad personal frente al sufrimiento."
+  },
+  {
+   "nombre": "Arkadi Ivánovich Svidrigáilov",
+   "texto": "Personaje cínico, amoral y oscuro que persigue a Dunia. Representa el reverso tenebroso de las teorías de Raskólnikov, alguien que sí ha llevado el egoísmo y la transgresión moral hasta el final. Incapaz de encontrar la redención, su arco termina en el suicidio."
+  },
+  {
+   "nombre": "Dmitri Prokófich Razumijin",
+   "texto": "Amigo leal de Raskólnikov, alegre, trabajador y optimista. Representa la salud mental, la solidaridad y la humanidad sencilla. Su papel es cuidar del protagonista y de su familia cuando estos se encuentran desamparados."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La culpa y el tormento psicológico",
+   "texto": "La obra analiza cómo el ser humano no puede pisotear su propia conciencia sin sufrir graves consecuencias mentales. El crimen no se castiga solo por la ley policial, sino por el devastador sentimiento de culpa que destruye la mente del asesino desde el interior, provocando delirios, aislamiento y fiebre."
+  },
+  {
+   "tema": "El individualismo y la teoría del superhombre",
+   "texto": "Raskólnikov divide a la humanidad en seres ordinarios y seres extraordinarios con derecho a transgredir las normas morales. La novela critica esta soberbia intelectual que aísla al individuo de la sociedad y justifica la violencia en nombre de ideologías abstractas."
+  },
+  {
+   "tema": "La redención a través del sufrimiento y el amor",
+   "texto": "Dostoievski plantea que el dolor y la aceptación de la culpa son vías necesarias para la regeneración moral. Solo mediante la renuncia al orgullo, la asunción del error y el amor desinteresado que representan figuras como Sonia, el alma humana puede sanar y renacer."
+  },
+  {
+   "tema": "La pobreza y la degradación social",
+   "texto": "El contexto de San Petersburgo muestra cómo la miseria extrema, el alcoholismo, el hacinamiento y la falta de oportunidades destruyen la dignidad de las personas y empujan a los más vulnerables a situaciones límites, como la delincuencia o la prostitución."
+  }
+ ],
+ "contexto": "Fiódor Dostoievski escribió esta obra en la Rusia zarista de la segunda mitad del siglo XIX, una época marcada por profundas tensiones políticas, la llegada de ideas occidentales como el nihilismo y el socialismo utópico, y una gran desigualdad social. El propio autor sufrió una condena a trabajos forzados en Siberia por participar en círculos intelectuales radicales, una experiencia que volcó directamente en la novela. Para entender el libro es clave saber que Dostoievski utiliza la ficción para debatir los peligros del racionalismo extremo y defender la necesidad de recuperar los valores espirituales y morales tradicionales frente al egoísmo moderno.",
+ "estilo": "La novela emplea un narrador en tercera persona que adopta un punto de vista focalizado casi por completo en la mente del protagonista, combinándose con largos diálogos filosóficos y escenas de gran intensidad dramática. Destaca por el uso del monólogo interior, que refleja el caos mental y la fiebre de Raskólnikov. El lenguaje es directo y apasionado, reflejando el realismo psicológico donde los espacios físicos como las buhardillas agobiantes de San Petersburgo simbolizan el estado mental de los personajes.",
+ "psico": "Desde la psicología basada en la evidencia, Crimen y castigo ilustra de forma magistral los mecanismos del trauma, la disonancia cognitiva y somatización del estrés severo. Raskólnikov muestra síntomas claros de un trastorno por estrés postraumático, ansiedad extrema, paranoia y depresión tras cometer el acto violento. Su mente intenta justificar racionalmente el delito mediante sesgos cognitivos, pero el sistema emocional rechaza la transgresión, generando un conflicto interno insostenible que se manifiesta en fiebre y delirios. La novela demuestra que la conexión social y la validación emocional, ejemplificadas en Sonia, son fundamentales para la salud mental y la superación de la culpa.",
+ "examen": [
+  [
+   "¿Cuál es la teoría principal que justifica las acciones de Raskólnikov al principio de la novela?",
+   "Raskólnikov defiende que existen dos tipos de personas: la masa común, que debe obedecer las leyes, y los hombres extraordinarios, que tienen derecho moral a transgredir esas leyes y cometer crímenes si su objetivo final beneficia a la sociedad o a su propia evolución intelectual."
+  ],
+  [
+   "¿Qué papel juega Sonia MarmelÁdova en la transformación del protagonista?",
+   "Sonia representa la fe, la abnegación y el amor incondicional. A pesar de su propia miseria y de dedicarse a la prostitución para mantener a su familia, es la única persona ante la cual Raskólnikov se despoja de su orgullo, confiesa su crimen y encuentra la vía hacia el arrepentimiento y la redención."
+  ],
+  [
+   "¿Cómo investiga Porfirio Petróvich a Raskólnikov sin tener pruebas concluyentes?",
+   "Porfirio utiliza la psicología inversa y la presión mental en lugar de pruebas físicas directas. Conversa con él analizando un artículo que Raskólnikov escribió sobre el crimen, lanzando indirectas y jugando con su paranoia para hacer que el propio culpable se derrumbe y confiese por su propio pie."
+  ],
+  [
+   "¿Por qué se considera a Crimen y castigo una novela de realismo psicológico?",
+   "Porque no se centra en la acción policial o de aventuras, sino en el profundo análisis de la mente humana, mostrando de forma realista cómo el sufrimiento, la culpa, el delirio y los conflictos morales destrozan y transforman el interior de los personajes."
+  ],
+  [
+   "¿Qué simboliza el personaje de Svidrigáilov en la obra?",
+   "Svidrigáilov simboliza el reverso oscuro del propio Raskólnikov. Es un hombre que ha llevado el egoísmo y la falta de moral hasta las últimas consecuencias, demostrando que vivir sin principios ni remordimientos conduce inexorablemente al vacío existencial y a la autodestrucción."
+  ],
+  [
+   "¿Cómo concluye la evolución psicológica y moral de Raskólnikov al final de la historia?",
+   "Tras entregarse a la justicia y cumplir condena en Siberia, Raskólnikov supera su orgullo intelectual y su aislamiento. A través del sufrimiento asumido y del amor de Sonia, experimenta una profunda transformación espiritual que le permite empezar a reconciliarse con la vida y con los demás."
+  ]
+ ],
+ "actividades": [
+  "Escribe un breve ensayo analizando si crees que la teoría del superhombre de Raskólnikov sigue teniendo paralelismos en la sociedad actual.",
+  "Relee el momento en que Raskólnikov confiesa el crimen a Sonia y redacta una escena alternativa desde el punto de vista de ella.",
+  "Investiga las condiciones de vida en el San Petersburgo del siglo XIX y explica cómo influye el entorno urbano en el estado psicológico de los personajes.",
+  "Realiza un mapa conceptual que conecte a los personajes principales según su grado de influencia positiva o negativa sobre el protagonista."
+ ],
+ "hoja": [
+  "¿En qué medida crees que el sentimiento de culpa es una reacción inevitable del ser humano ante una mala acción o puede ser anulado por la ideología?",
+  "¿Qué diferencias aprecias entre el concepto de justicia que aplica el juez Porfirio Petróvich y el concepto de justicia de la ley formal?",
+  "¿Por qué Raskólnikov no utiliza el dinero y los objetos robados tras cometer el asesinato?",
+  "Explica cómo influye la figura del padre de Sonia, MarmelÁdov, en la comprensión de la miseria y el sacrificio en la novela.",
+  "¿De qué manera el espacio físico (habitaciones pequeñas, calor sofocante, calles sucias) refleja el estado mental de Raskólnikov?",
+  "Valora el papel final de Sonia en la redención de Raskólnikov: ¿crees que es una solución realista o responde a un simbolismo religioso?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata Crimen y castigo de Fiódor Dostoievski?",
+   "Trata sobre un estudiante empobrecido en San Petersburgo que asesina a una usurera bajo la creencia de que es un hombre superior con derecho a saltarse la ley. La novela narra su posterior vía crucis mental, la culpa, la investigación policial y su camino hacia la redención y el amor."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Crimen y castigo?",
+   "Los personajes principales son Rodión Raskólnikov, el protagonista y asesino; Sonia MarmelÁdova, la joven que lo guía hacia la fe y el amor; Porfirio Petróvich, el astuto juez que le investiga; Dunia, la hermana del protagonista; y Razumijin, su fiel amigo."
+  ],
+  [
+   "¿Cómo termina Crimen y castigo?",
+   "Termina con Raskólnikov entregándose a las autoridades tras la presión psicológica y los consejos de Sonia. Es condenado a trabajos forzados en Siberia, donde, tras una grave crisis y un proceso de transformación interior, acepta su culpa y vislumbra una nueva vida junto a Sonia."
+  ],
+  [
+   "¿En qué año se publicó Crimen y castigo?",
+   "Crimen y castigo se publicó originalmente por entregas en la revista mensuario El mensajero ruso a lo largo del año 1866, convirtiéndose rápidamente en una de las obras cumbres de la literatura universal."
+  ]
+ ],
+ "t": "Crimen y castigo",
+ "a": "Fiódor Dostoievski",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-21"
+}

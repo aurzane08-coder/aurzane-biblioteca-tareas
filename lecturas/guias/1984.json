@@ -1,0 +1,141 @@
+{
+ "anio": "1949",
+ "genero": "novela",
+ "movimiento": "distopía y literatura de posguerra",
+ "breve": "Winston Smith vive en una sociedad totalitaria gobernada por el Gran Hermano en Oceanía. Trabaja alterando el pasado en el Ministerio de la Verdad, pero empieza a cuestionar al sistema. Inicia un romance prohibido con Julia, buscando libertad y verdad. Sin embargo, son traicionados por O'Brien, un miembro del Partido Interior que fingía ser rebelde. Winston es arrestado y llevado al Ministerio del Amor, donde es sometido a torturas físicas y psicológicas extremas. En la Habitación 101, se enfrenta a su mayor miedo y termina traicionando a Julia para salvarse. Al final, su espíritu es quebrado por completo: ya no odia al sistema ni busca la libertad. La novela concluye con la desoladora imagen de Winston sentado en un café, habiendo aceptado la doctrina del Partido y sintiendo, finalmente, un amor sincero y sumiso hacia el Gran Hermano, perdiendo así su humanidad.",
+ "partes": [
+  {
+   "titulo": "Parte 1: El despertar de Winston",
+   "texto": "Winston Smith presenta la vida bajo la vigilancia constante de las telepantallas y la Policía del Pensamiento. Describe su trabajo manipulando archivos históricos y su creciente frustración interna. Empieza a escribir un diario, un acto de rebelión que sabe que le costará la vida tarde o temprano. En esta fase, el protagonista toma conciencia de la opresión y de cómo el Partido borra la memoria colectiva."
+  },
+  {
+   "titulo": "Parte 2: La relación con Julia",
+   "texto": "Winston conoce a Julia y descubren que ambos odian al Partido. Inician una relación clandestina en una habitación alquilada sobre una tienda de antigüedades. Este vínculo humano y sexual representa su mayor desafío al sistema, pues el Partido busca erradicar cualquier lealtad que no sea hacia el Estado. Juntos experimentan una breve sensación de libertad y esperanza mientras planean unirse a la resistencia secreta."
+  },
+  {
+   "titulo": "Parte 3: La traición y el arresto",
+   "texto": "Winston y Julia contactan con O'Brien, creyendo que pertenece a una organización rebelde. Él les entrega un libro que explica la estructura del poder y la manipulación social. Poco después, son arrestados en su escondite por la Policía del Pensamiento, descubriendo que el dueño de la tienda era un espía y O'Brien su verdadero torturador. La seguridad que sentían se desvanece al ser capturados por el sistema."
+  },
+  {
+   "titulo": "Parte 4: El Ministerio del Amor",
+   "texto": "En el Ministerio del Amor, Winston sufre interrogatorios y castigos físicos brutales. O'Brien no solo busca castigarlo, sino cambiar su forma de pensar mediante el dolor. Le explica que el poder es un fin en sí mismo y que el Partido desea controlar la mente. Winston resiste hasta que es llevado a la Habitación 101, donde se enfrenta a las ratas, su fobia más profunda y paralizante."
+  },
+  {
+   "titulo": "Parte 5: La derrota final",
+   "texto": "Para detener el horror de las ratas, Winston grita que se las hagan a Julia, no a él. Con esta traición, pierde su última pizca de dignidad. Tiempo después, libre pero vacío, se encuentra con Julia; ambos admiten su traición y ya no sienten nada el uno por el otro. La obra termina con Winston aceptando la victoria del sistema sobre su propia conciencia y amando al Gran Hermano."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Winston Smith",
+   "texto": "Protagonista de 39 años que trabaja en el Ministerio de la Verdad. Es un hombre físicamente débil pero intelectualmente inquieto. Su evolución va desde la duda privada hasta la rebelión activa, para terminar sufriendo una destrucción total de su identidad y voluntad a manos del Estado."
+  },
+  {
+   "nombre": "Julia",
+   "texto": "Joven que trabaja en el Departamento de Novela. A diferencia de Winston, su rebelión es práctica y sensorial, no política. Es pragmática y busca el placer personal. Al final, tras la tortura, se convierte en una sombra de lo que fue, habiendo perdido su capacidad de amar y su vitalidad."
+  },
+  {
+   "nombre": "O'Brien",
+   "texto": "Miembro del Partido Interior que actúa como el antagonista principal. Es inteligente, carismático y cruel. Engaña a Winston para que confiese sus ideas heréticas y luego dirige su tortura. Representa la cara intelectual y despiadada del poder absoluto que busca controlar la realidad misma y la mente humana."
+  },
+  {
+   "nombre": "Gran Hermano",
+   "texto": "Figura mítica y líder supremo de Oceanía. No se sabe si es una persona real o una creación del Partido. Su rostro está en todos los carteles con el lema de que siempre vigila. Funciona como un foco de adoración y miedo para mantener la cohesión social."
+  },
+  {
+   "nombre": "Emmanuel Goldstein",
+   "texto": "Supuesto enemigo del pueblo y líder de la Hermandad. Es el chivo expiatorio utilizado por el Partido para canalizar el odio de la población durante los Dos Minutos de Odio. Su existencia real es dudosa, sirviendo principalmente como herramienta de control psicológico y distracción para las masas."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El totalitarismo",
+   "texto": "La obra explora cómo un Estado puede ejercer un control absoluto sobre la vida pública y privada. No busca solo la obediencia, sino la anulación del individuo. El poder se mantiene mediante la vigilancia constante, la represión y la eliminación de cualquier forma de oposición o pensamiento crítico."
+  },
+  {
+   "tema": "La manipulación de la verdad",
+   "texto": "El Partido controla el pasado para controlar el futuro. Mediante la alteración de registros históricos y el uso de la neolengua, el sistema limita la capacidad de las personas para pensar o recordar hechos que contradigan la doctrina oficial, haciendo que la verdad sea algo subjetivo y mutable."
+  },
+  {
+   "tema": "El lenguaje y el pensamiento",
+   "texto": "La creación de la neolengua tiene como objetivo reducir el vocabulario para que sea imposible cometer crímenes del pensamiento. Si no existen palabras para la libertad o la rebelión, estas ideas desaparecen de la mente humana. El lenguaje se convierte así en una herramienta de opresión."
+  },
+  {
+   "tema": "La vigilancia y la privacidad",
+   "texto": "A través de las telepantallas y los micrófonos, el Estado elimina la intimidad. Esta falta de espacio privado genera una paranoia constante que rompe los vínculos de confianza entre las personas, incluso dentro de las familias, asegurando que la única lealtad posible sea hacia el Gran Hermano."
+  }
+ ],
+ "contexto": "George Orwell escribió la novela poco después de la Segunda Guerra Mundial, influenciado por el ascenso de regímenes totalitarios como el estalinismo y el nazismo. La obra refleja el temor a un futuro donde la tecnología y la propaganda anulen la libertad individual. Publicada en 1949, sirve como una advertencia sobre los peligros de la concentración de poder y la pérdida de la verdad objetiva en un mundo dividido por bloques ideológicos. Es una crítica feroz a cualquier sistema que intente controlar la conciencia humana mediante el miedo.",
+ "estilo": "La novela utiliza un narrador en tercera persona omnisciente que se focaliza en la perspectiva de Winston. El lenguaje es directo, seco y descriptivo, reflejando la atmósfera opresiva y gris de Oceanía. La estructura se divide en tres partes claras: el despertar de la conciencia, la rebelión y la destrucción del individuo. Orwell emplea la ironía y conceptos inventados que han pasado al lenguaje común para reforzar su crítica social.",
+ "psico": "Desde la psicología, la obra ilustra el condicionamiento operante y el uso del miedo extremo para modificar la conducta. El concepto de doblepensar muestra la disonancia cognitiva: la capacidad de sostener dos creencias contradictorias para evitar el castigo. También analiza cómo el aislamiento social y la ruptura de los vínculos afectivos debilitan la resiliencia del individuo, facilitando el control mental. La Habitación 101 representa el uso de fobias específicas para quebrar la voluntad, demostrando que el trauma puede ser utilizado como una herramienta de despersonalización.",
+ "examen": [
+  [
+   "¿Qué es el doblepensar y por qué es vital para el Partido?",
+   "Es la capacidad de aceptar simultáneamente dos opiniones contradictorias sabiendo que son opuestas. Permite al Partido alterar la realidad y que los ciudadanos acepten mentiras como verdades absolutas sin cuestionarlas, eliminando así cualquier base lógica para la resistencia o la crítica interna contra el sistema."
+  ],
+  [
+   "¿Cuál es la función de la neolengua en la sociedad de Oceanía?",
+   "Su objetivo es reducir el vocabulario para limitar el alcance del pensamiento. Al eliminar palabras que expresen conceptos como libertad o igualdad, el Partido busca que sea imposible concebir ideas subversivas, convirtiendo el pensamiento crítico en algo físicamente imposible de formular o comunicar."
+  ],
+  [
+   "¿Por qué es significativo el final de la novela para el mensaje de Orwell?",
+   "El final es pesimista porque muestra que el Estado ha ganado por completo. Winston no solo obedece, sino que ama al Gran Hermano. Esto advierte que el totalitarismo moderno no se conforma con el control externo, sino que busca destruir la esencia y el alma del individuo."
+  ],
+  [
+   "¿Qué representa la Habitación 101?",
+   "Representa el miedo definitivo y personalizado. Es el lugar donde el Partido utiliza la fobia más profunda de cada prisionero para obligarlo a traicionar lo que más ama. Al hacerlo, el individuo pierde su integridad moral y su última conexión humana, quedando totalmente a merced del Estado."
+  ],
+  [
+   "¿Cómo utiliza el Partido el odio en su beneficio?",
+   "A través de eventos como los Dos Minutos de Odio, el Partido canaliza la frustración y el miedo de la población hacia enemigos externos o traidores. Esto evita que el descontento se dirija contra el gobierno y refuerza la unidad social en torno a la figura del líder."
+  ],
+  [
+   "¿Qué papel juega el pasado en la novela?",
+   "El pasado es una herramienta de poder. El Ministerio de la Verdad lo reescribe constantemente para que las predicciones del Partido siempre parezcan correctas. Si el pasado puede cambiarse, no existe una base objetiva para comparar el presente, lo que facilita la manipulación de la población."
+  ]
+ ],
+ "actividades": [
+  "Crear un diccionario de neolengua con términos actuales que se usen para suavizar o manipular la realidad en las noticias.",
+  "Debatir en grupos sobre si la vigilancia tecnológica actual se parece a las telepantallas de la novela y qué libertades estamos cediendo.",
+  "Escribir una página del diario de Winston desde la perspectiva de Julia para comparar sus motivaciones y sentimientos.",
+  "Analizar anuncios publicitarios o discursos políticos buscando ejemplos de doblepensar o manipulación emocional similar a la de la obra."
+ ],
+ "hoja": [
+  "¿Crees que es posible que un gobierno controle totalmente los pensamientos de las personas hoy en día?",
+  "¿Qué importancia tiene la privacidad para que una persona pueda desarrollar su propia identidad?",
+  "¿Cómo influye el lenguaje que usamos habitualmente en nuestra manera de entender el mundo que nos rodea?",
+  "¿Es la traición de Winston a Julia algo inevitable dada la tortura que sufre o es una elección personal?",
+  "¿Qué elementos de nuestra sociedad actual te recuerdan más a la distopía descrita por George Orwell?",
+  "¿Por qué crees que el Partido prefiere que Winston le ame en lugar de simplemente ejecutarlo como un mártir?"
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen de 1984 de George Orwell?",
+   "Es una novela sobre Winston Smith, un hombre que intenta rebelarse contra un gobierno totalitario que vigila todo y manipula la verdad. Tras un romance prohibido y ser torturado, acaba perdiendo su identidad y aceptando el control absoluto del sistema."
+  ],
+  [
+   "¿Quiénes son los personajes principales y secundarios de 1984?",
+   "Winston Smith es el protagonista rebelde; Julia es su amante; y O'Brien es el antagonista que lo traiciona. Entre los secundarios destacan el Gran Hermano como líder simbólico, el traidor Goldstein y el vecino Parsons, que representa la obediencia ciega."
+  ],
+  [
+   "¿Cómo termina el libro 1984?",
+   "El libro termina de forma trágica. Winston es quebrado psicológicamente en el Ministerio del Amor tras traicionar a Julia. Al final, se convierte en un ciudadano sumiso que ha abandonado sus ideas de libertad y siente un amor sincero por el Gran Hermano."
+  ],
+  [
+   "¿Qué temas trata el resumen de 1984 por capítulos?",
+   "La obra analiza el control totalitario, la vigilancia masiva, la manipulación del lenguaje y la historia, y la destrucción de la individualidad. A través de sus capítulos, vemos cómo el Estado utiliza el miedo para anular cualquier rastro de humanidad."
+  ]
+ ],
+ "t": "1984",
+ "a": "George Orwell",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-21"
+}
