@@ -478,3 +478,6 @@ details.plegable>:last-child{margin-bottom:14px}
 :is(.nexus-pt,.nexus-en) .ficha aside .card{background:color-mix(in srgb,#E8DFC9 40%,var(--surface,#fff))}
 :is(.nexus-pt,.nexus-en) footer a,:is(.nexus-pt,.nexus-en) .datos dd a{text-decoration:none;font-weight:600}
 :is(.nexus-pt,.nexus-en) footer a:hover,:is(.nexus-pt,.nexus-en) .datos dd a:hover{text-decoration:underline;text-underline-offset:3px}
+/* en oscuro, los bloques con un tinte suave (con el 40 % de arena los datos quedaban grises sobre gris) */
+:root[data-tema="oscuro"] :is(.nexus-pt,.nexus-en) .ficha .card{background:color-mix(in srgb,var(--t,#A9C6F5) 9%,var(--surface,#1a2230))}
+:root[data-tema="oscuro"] :is(.nexus-pt,.nexus-en) .ficha aside .card{background:color-mix(in srgb,#E8DFC9 8%,var(--surface,#1a2230))}
