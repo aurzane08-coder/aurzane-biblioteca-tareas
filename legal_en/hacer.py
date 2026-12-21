@@ -154,9 +154,10 @@ if '<main class="article wrap">' in plantilla:
     n = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda x: x.group(1) + 'https://aurzane.com/en/', n, count=1)
     n = re.sub(r'<link rel="(canonical|alternate)"[^>]*>\s*', '', n)
     n = n.replace('</title>', '</title><link rel="canonical" href="https://aurzane.com/en/">' + alt('https://aurzane.com/', 'https://aurzane.com/en/'), 1)
-    n = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>', '<script type="application/ld+json">' + json.dumps(
+    _ld = '<script type="application/ld+json">' + json.dumps(
         {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'AURZANE', 'url': 'https://aurzane.com/en/', 'inLanguage': 'en',
-         'publisher': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego', 'jobTitle': 'Clinical psychologist'}}) + '</script>', n, count=1)
+         'publisher': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego', 'jobTitle': 'Clinical psychologist'}}, ensure_ascii=False) + '</script>'
+    n = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>', lambda x: _ld, n, count=1)
     if escribir(f'{WEB}/en/index.html', n): print('Portada en inglés publicada')
     t = remoto(f'cat {WEB}/index.html')
     n_es = enlazar_es(t, 'https://aurzane.com/', 'https://aurzane.com/en/') if '<html' in t else t
