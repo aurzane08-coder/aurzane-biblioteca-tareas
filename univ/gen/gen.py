@@ -1351,14 +1351,17 @@ def pagina_ciudad(p, c, us):
             {'@type': 'ListItem', 'position': 3, 'name': c, 'item': canon}]}]}
     fc = IMG.get('c', {}).get(iso, {}).get(_n(c))
     hf, cred = hero_foto(fc, 'Foto de ' + c)
-    h = cabeza(tit, desc, canon, og_img=commons(fc, 1280, local=False) if fc else None, jsonld=jsonld) + topbar('espana' if p == 'España' else 'paises') + f'''
+    # 21/12/2026 (AdSense): páginas de ciudad casi iguales a otras, sin impresiones en Google: fuera de Google hasta que mejoren (se revisa cada semana)
+    floja = canon in FLOJAS_Q
+    if floja: FLOJAS_FUERA.append(canon)
+    h = cabeza(tit, desc, canon, og_img=commons(fc, 1280, local=False) if fc else None, jsonld=jsonld, robots='noindex,follow' if floja else None) + topbar('espana' if p == 'España' else 'paises') + f'''
 <main><section class="hero{' con-foto' if hf else ''}"{hf.replace(' style="', ' style="padding-bottom:40px;') if hf else ' style="padding-bottom:40px"'}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{PSLUG[p]}/"), (c, ""))}
 <h1>{bandera(iso, "g")} Universidades en <em>{e(c)}</em></h1><p class="lead">{e(lead)}</p>{cred}</div></section>
 {panel_listado(p, us, ciudad_fija=c)}
 <div class="wrap"><section class="card" style="margin-top:28px"><h2>¿Cuántas universidades hay en {e(c)}?</h2><p>{e(respuesta)}</p></section>{vivir_en(p, c, iso)}
 <p class="fuente">{fuente_pais(p)}</p></div></main>''' + pie()
     escribir(f'{PSLUG[p]}/ciudad/{slug(c)}/index.html', h)
-    URLS.append((f'{SITIO}{BASE}{PSLUG[p]}/ciudad/{slug(c)}/', '0.6'))
+    if not floja: URLS.append((f'{SITIO}{BASE}{PSLUG[p]}/ciudad/{slug(c)}/', '0.6'))
 
 
 # ---------------------------------------------------------------- ficha de universidad
