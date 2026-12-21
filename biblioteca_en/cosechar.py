@@ -5,7 +5,7 @@ Casi toda la biblioteca está en español. Para el público de habla inglesa se 
   - Proyecto Gutenberg (vía Gutendex): clásicos de dominio público en inglés, los más descargados.
 Solo se guardan metadatos (título, autores, año, editorial, licencia, resumen, temas y enlace al PDF) en biblioteca_en/candidatos.json.
 La fase 2 (clasificar en los temas de la biblioteca, ficha en inglés, portada, descarga del PDF y filtro de idioma) va aparte y se revisa antes."""
-import os, re, json, time, datetime, urllib.request, urllib.parse
+import os, re, json, time, datetime, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 R = os.path.dirname(os.path.abspath(__file__)); F = os.path.join(R, 'candidatos.json')
 HOY = datetime.date.today().isoformat()
 C = json.load(open(F, encoding='utf-8')) if os.path.exists(F) else {}
@@ -87,12 +87,48 @@ def gutenberg(paginas=40):
     return n
 
 
+def oai(base, nombre, paginas=15):
+    """Recolección OAI-PMH (metadatos con licencia CC0, la vía que OAPEN y DOAB ofrecen a bibliotecas). Sigue donde lo dejó la noche anterior."""
+    est = C.setdefault('_estado', {}); tok = est.get(nombre + '_token'); n = 0
+    NS = {'o': 'http://www.openarchives.org/OAI/2.0/', 'dc': 'http://purl.org/dc/elements/1.1/', 'od': 'http://www.openarchives.org/OAI/2.0/oai_dc/'}
+    for _ in range(paginas):
+        url = f'{base}/oai/request?verb=ListRecords&' + (f'resumptionToken={urllib.parse.quote(tok)}' if tok else 'metadataPrefix=oai_dc')
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'AURZANE library harvester/1.0 (https://aurzane.com/contacto.html)'})
+            raiz = ET.fromstring(urllib.request.urlopen(req, timeout=120).read())
+        except Exception as e: print(nombre, 'OAI', str(e)[:90]); break
+        for rec in raiz.iter('{http://www.openarchives.org/OAI/2.0/}record'):
+            md = rec.find('.//od:dc', NS)
+            if md is None: continue
+            v = lambda t: [x.text or '' for x in md.findall('dc:' + t, NS)]
+            lang = ' '.join(v('language')).lower()
+            if 'en' not in lang: continue
+            texto = ' '.join(v('subject') + v('title') + v('description')).lower()
+            if not any(t.split()[0] in texto for t in TEMAS): continue
+            tit = (v('title') or [''])[0].strip(); k = re.sub(r'[^a-z0-9]+', '-', tit.lower())[:80].strip('-')
+            if not tit or k in C: continue
+            lic = ' '.join(v('rights'))
+            ids = v('identifier')
+            C[k] = {'t': tit, 'a': '; '.join(v('creator')[:4]), 'anio': (v('date') or [''])[0][:4], 'editorial': (v('publisher') or [''])[0],
+                    'licencia': lic[:200], 'lic_ok': bool(LIC_OK.search(lic)), 'resumen': (v('description') or [''])[0][:1500], 'temas': v('subject')[:8],
+                    'pdf': next((i for i in ids if i.lower().endswith('.pdf')), ''), 'url': next((i for i in ids if i.startswith('http')), ''),
+                    'fuente': nombre, 'fecha': HOY}
+            n += 1
+        rt = raiz.find('.//o:resumptionToken', NS)
+        tok = rt.text if rt is not None and rt.text else None
+        est[nombre + '_token'] = tok
+        if not tok: break
+        time.sleep(2)
+    return n
+
+
 ini = len(C)
 dia = datetime.date.today().toordinal()
 for tema in [TEMAS[(dia * 7 + i) % len(TEMAS)] for i in range(7)]:   # 7 temas por noche, rotando
-    print('OAPEN', tema, '+', dspace('https://library.oapen.org', 'OAPEN', tema))
-    print('DOAB', tema, '+', dspace('https://directory.doabooks.org', 'DOAB', tema))
+    pass   # la API de búsqueda de OAPEN y DOAB rechaza direcciones no autorizadas (403); se usa OAI-PMH
+print('OAPEN (OAI) +', oai('https://library.oapen.org', 'OAPEN'))
+print('DOAB (OAI) +', oai('https://directory.doabooks.org', 'DOAB'))
 print('Gutenberg +', gutenberg())
 json.dump(C, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-ok = [x for x in C.values() if x.get('lic_ok') and (x.get('pdf') or x.get('epub'))]
-print(f'::notice title=Biblioteca en inglés (cosecha)::{len(C) - ini} candidatos nuevos, {len(C)} en total, {len(ok)} con licencia abierta y archivo descargable')
+ok = [x for k, x in C.items() if k != '_estado' and x.get('lic_ok') and (x.get('pdf') or x.get('epub'))]
+print(f'::notice title=Biblioteca en inglés (cosecha)::{len(C) - ini} candidatos nuevos, {len(C) - 1} en total, {len(ok)} con licencia abierta y archivo descargable')
