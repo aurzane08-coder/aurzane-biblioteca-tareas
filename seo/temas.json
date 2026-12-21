@@ -1,30 +1,5 @@
 [
  {
-  "consulta": "ansiedad examenes",
-  "titulo": "Cómo superar el estrés y la ansiedad ante exámenes en Honduras",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "HND",
-  "pais_nombre": "Honduras",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-28"
- },
- {
-  "consulta": "efecto lucifer",
-  "titulo": "El Efecto Lucifer: qué es y cómo la situación influye en la conducta",
-  "mundo": "mind",
-  "test": "personalidad",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "grado en empresa y tecnología nota de corte",
-  "titulo": "Grado en Empresa y Tecnología: notas de corte y salidas profesionales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-29"
- },
- {
   "consulta": "calcular presupuesto reforma",
   "titulo": "Cómo calcular el presupuesto para una reforma paso a paso",
   "mundo": "build",
@@ -1829,6 +1804,27 @@
   "pais": "CRI",
   "pais_nombre": "Costa Rica",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "presupuesto reforma online",
+  "titulo": "Cómo calcular un presupuesto de reforma online paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "dinamarca universidades",
+  "titulo": "Estudiar en Dinamarca: guía de universidades y oferta académica",
+  "mundo": "nexus",
+  "test": "",
+  "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "presupuesto obras en casa",
+  "titulo": "Cómo planificar y pedir presupuestos para obras en casa",
+  "mundo": "build",
+  "test": "",
   "fecha": "2026-12-21"
  }
 ]

@@ -553,6 +553,160 @@
    9.4
   ]
  ],
+ "canales": {
+  "web": {
+   "clics": 476,
+   "impresiones": 72231,
+   "secciones": [
+    [
+     "aurzane.com/biblioteca",
+     444,
+     26092
+    ],
+    [
+     "nexus.aurzane.com/universidades",
+     23,
+     43109
+    ],
+    [
+     "aurzane.com/",
+     6,
+     61
+    ],
+    [
+     "build.aurzane.com/calculadora-reforma",
+     2,
+     1521
+    ],
+    [
+     "aurzane.com/ir",
+     1,
+     162
+    ],
+    [
+     "mind.aurzane.com/ejercicios",
+     0,
+     213
+    ],
+    [
+     "aurzane.com/en",
+     0,
+     181
+    ],
+    [
+     "aurzane.com/libros",
+     0,
+     145
+    ],
+    [
+     "live.aurzane.com/calculadora-embarazo",
+     0,
+     139
+    ],
+    [
+     "live.aurzane.com/calculadora-edad",
+     0,
+     121
+    ],
+    [
+     "aurzane.com/articulos",
+     0,
+     97
+    ],
+    [
+     "build.aurzane.com/calculadora-sueldo-neto",
+     0,
+     86
+    ],
+    [
+     "learn.aurzane.com/",
+     0,
+     39
+    ],
+    [
+     "live.aurzane.com/test-de-habitos",
+     0,
+     38
+    ],
+    [
+     "mind.aurzane.com/test-de-depresion",
+     0,
+     35
+    ]
+   ]
+  },
+  "image": {
+   "clics": 0,
+   "impresiones": 637,
+   "secciones": [
+    [
+     "aurzane.com/biblioteca",
+     0,
+     581
+    ],
+    [
+     "nexus.aurzane.com/universidades",
+     0,
+     22
+    ],
+    [
+     "nexus.aurzane.com/calculadora-nota-pau",
+     0,
+     15
+    ],
+    [
+     "aurzane.com/articulos",
+     0,
+     7
+    ],
+    [
+     "aurzane.com/temas",
+     0,
+     6
+    ],
+    [
+     "aurzane.com/",
+     0,
+     3
+    ],
+    [
+     "aurzane.com/ir",
+     0,
+     1
+    ],
+    [
+     "aurzane.com/libros",
+     0,
+     1
+    ],
+    [
+     "build.aurzane.com/",
+     0,
+     1
+    ]
+   ]
+  },
+  "video": {
+   "clics": 0,
+   "impresiones": 0,
+   "secciones": []
+  },
+  "news": {
+   "clics": 0,
+   "impresiones": 0,
+   "secciones": []
+  },
+  "discover": {
+   "clics": 0,
+   "impresiones": 0,
+   "secciones": []
+  },
+  "googleNews": {
+   "clics": 0,
+   "impresiones": 0,
+   "secciones": []
+  }
+ },
  "paises_trabajados": [
   [
    "2026-12-21",
@@ -615,7 +769,7 @@
    "Estrés académico en la universidad: claves para superarlo con éxito"
   ]
  ],
- "fichas_ampliadas": 97,
+ "fichas_ampliadas": 108,
  "cambios_titulos": [
   [
    "2026-12-19",
@@ -741,6 +895,21 @@
  "temas_nuevos": [
   [
    "2026-12-21",
+   "presupuesto obras en casa",
+   "Cómo planificar y pedir presupuestos para obras en casa"
+  ],
+  [
+   "2026-12-21",
+   "dinamarca universidades",
+   "Estudiar en Dinamarca: guía de universidades y oferta académica"
+  ],
+  [
+   "2026-12-21",
+   "presupuesto reforma online",
+   "Cómo calcular un presupuesto de reforma online paso a paso"
+  ],
+  [
+   "2026-12-21",
    "los dones de la imperfeccion",
    "Los dones de la imperfección: cómo superar el miedo en Costa Rica"
   ],
@@ -773,21 +942,6 @@
    "2026-12-21",
    "universidades en chicago",
    "Estudiar en Chicago: guía de universidades y orientación académica"
-  ],
-  [
-   "2026-12-21",
-   "catalogo carreras universidad autonoma",
-   "Catálogo de carreras en la Universidad Autónoma: guía de orientación"
-  ],
-  [
-   "2026-12-21",
-   "nota de corte periodismo",
-   "Nota de corte de Periodismo: ¿qué necesitas para entrar en la universidad?"
-  ],
-  [
-   "2026-12-21",
-   "que es la diversidad familiar",
-   "¿Qué es la diversidad familiar y cómo influye en el desarrollo emocional?"
   ]
  ]
 }
