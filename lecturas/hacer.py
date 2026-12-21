@@ -225,6 +225,32 @@ def limpia(v):
     return v
 
 
+def texto_real(x):
+    """Texto real de la obra si es de dominio público (Proyecto Gutenberg, vía Gutendex): índice de capítulos, inicio y final."""
+    try:
+        ape = nrm(x['a'].split(',')[0]).split()[-1] if x.get('a') and 'anonimo' not in nrm(x['a']) else ''
+        for q in (x['t'] + (' ' + ape if ape else ''), (x.get('t_en') or '') + (' ' + ape if ape else '')):
+            if not q.strip(): continue
+            r = json.loads(http('https://gutendex.com/books/?' + urllib.parse.urlencode({'search': q.strip()}), t=40))
+            for b in r.get('results', [])[:5]:
+                if b.get('copyright') or not set(b.get('languages', [])) & {'es', 'en'}: continue
+                if ape and not any(ape in nrm(a.get('name', '')) for a in b.get('authors', [])): continue
+                u = next((v for k, v in b.get('formats', {}).items() if k.startswith('text/plain') and not v.endswith('.zip')), '')
+                if not u: continue
+                t = http(u, t=90).decode('utf-8', 'replace')
+                i = t.find('*** START'); t = t[t.find('\n', i) + 1:] if i >= 0 else t
+                j = t.find('*** END'); t = t[:j] if j > 0 else t
+                cab = [l.strip() for l in t.splitlines() if re.match(r'^\s*(CAP[IÍ]TULO|Cap[ií]tulo|CHAPTER|Chapter|LIBRO|BOOK|CANTO|Canto|ACTO|ACT|PARTE|PART|ESCENA|SCENE)\b', l)][:150]
+                return {'url': f'https://www.gutenberg.org/ebooks/{b["id"]}', 'idioma': b['languages'][0], 'indice': cab, 'inicio': t[:14000], 'final': t[-14000:], 'todo': t}
+    except Exception as e: print('texto real', x['t'], str(e)[:80])
+    return None
+
+
+def cita_ok(c, tx):
+    q = re.sub(r'\s+', ' ', nrm(c))
+    return 3 <= len(q.split()) <= 35 and q in re.sub(r'\s+', ' ', nrm(tx))
+
+
 if 'escribir' in FASES:
     hechas, fallos = 0, 0
     pend = [(k, x) for k, x in lista.items() if not os.path.exists(os.path.join(GUIAS_D, k + '.json')) and x.get('dem', 0) + x.get('dem_en', 0) >= 1
@@ -233,7 +259,14 @@ if 'escribir' in FASES:
     print('obras pendientes con búsquedas:', len(pend))
     for k, x in pend:
         if hechas >= MAX or fallos >= 2: break
-        g = ia(PROMPT.format(t=x['t'], a=x['a'], p=', '.join(x['paises']), c=', '.join(x['cursos']), b='; '.join(x.get('busquedas', [])[:12]) or 'resumen y personajes'))
+        tr = texto_real(x); time.sleep(1)
+        extra_tr = ''
+        if tr:   # 21/12/2026: obras de dominio público: la guía se basa en el texto real del libro
+            extra_tr = ('\n\nTEXTO REAL DE LA OBRA (dominio público, Proyecto Gutenberg, en ' + tr['idioma'] + '). Básate en él para el argumento, los personajes y el final.\n'
+                        'Índice de capítulos: ' + ' | '.join(tr['indice'])[:6000] + '\nINICIO:\n' + tr['inicio'] + '\nFINAL:\n' + tr['final'] +
+                        '\nAñade además la clave "citas": 3 frases literales y breves (de 8 a 30 palabras) copiadas exactamente del texto anterior, en su idioma original, '
+                        'cada una como {"cita": "...", "contexto": "qué pasa en ese momento, en español"}.')
+        g = ia(PROMPT.format(t=x['t'], a=x['a'], p=', '.join(x['paises']), c=', '.join(x['cursos']), b='; '.join(x.get('busquedas', [])[:12]) or 'resumen y personajes') + extra_tr)
         if g is None: fallos += 1; continue
         if isinstance(g, dict) and g.get('conozco') is False:
             x['saltar_hasta'] = (HOY + datetime.timedelta(days=90)).isoformat(); print('la IA no conoce la obra:', x['t']); continue
@@ -245,6 +278,8 @@ if 'escribir' in FASES:
         if not isinstance(nota, (int, float)): fallos += 1; continue
         if nota < 8:
             x['saltar_hasta'] = (HOY + datetime.timedelta(days=14)).isoformat(); print('nota', nota, 'no se publica:', x['t'], (rv.get('errores') or [])[:2]); continue
+        if tr: g['citas'] = [c for c in (g.get('citas') or []) if isinstance(c, dict) and cita_ok(c.get('cita', ''), tr['todo'])][:3]; g['texto_real'] = tr['url']
+        else: g.pop('citas', None)
         g.pop('conozco', None); g.update(t=x['t'], t_en=x.get('t_en', ''), a=x['a'], paises=x['paises'], cursos=x['cursos'], nota=nota, fecha=HOY.isoformat())
         guardar(os.path.join(GUIAS_D, k + '.json'), g); hechas += 1; fallos = 0
         print('guía nueva:', x['t'], 'nota', nota); time.sleep(4)
@@ -272,6 +307,7 @@ if 'traducir' in FASES:
         ten = x.get('t_en') or g['t']
         if x.get('saltar_en', '') > HOY.isoformat(): continue
         cuerpo = {c: g[c] for c in ('genero', 'movimiento', 'breve', 'partes', 'personajes', 'temas', 'contexto', 'estilo', 'psico', 'examen', 'actividades', 'hoja', 'faq') if c in g}
+        if g.get('citas'): cuerpo['citas_contexto'] = [c.get('contexto', '') for c in g['citas']]
         e = ia(TRADUCE.format(t=g['t'], a=g['a'], ten=ten, b='; '.join(x.get('busquedas_en', [])[:12]) or 'summary, characters, themes', g=json.dumps(cuerpo, ensure_ascii=False)), 0.2)
         if e is None: fallos += 1; continue
         if not isinstance(e, dict) or not valida(dict(e, conozco=True)) or len(e.get('partes', [])) != len(g['partes']) or len(e.get('personajes', [])) != len(g['personajes']):
@@ -283,6 +319,9 @@ if 'traducir' in FASES:
         nota = rv.get('score') if isinstance(rv, dict) else None
         if not isinstance(nota, (int, float)): fallos += 1; continue
         if nota < 8: x['saltar_en'] = (HOY + datetime.timedelta(days=14)).isoformat(); print('nota EN', nota, g['t'], (rv.get('errors') or [])[:2]); continue
+        if g.get('citas'):
+            ctx = e.pop('citas_contexto', None) or []
+            e['citas'] = [dict(c, contexto=(ctx[i] if i < len(ctx) else '')) for i, c in enumerate(g['citas'])]; e['texto_real'] = g.get('texto_real', '')
         e.update(t=ten, a=g['a'], anio=g.get('anio', ''), paises=g.get('paises', []), cursos=[], nota=nota, fecha=HOY.isoformat())
         guardar(os.path.join(GUIAS_EN, k + '.json'), e); hechas += 1; fallos = 0
         print('guía en inglés:', ten, 'nota', nota); time.sleep(4)
@@ -388,6 +427,7 @@ html[data-tema="oscuro"] .lt-caja.ar{background:color-mix(in srgb,var(--ar) 10%,
 .lt-mas .pt.ci{padding:0}
 .lt-mas b{display:block;padding:10px 12px 2px;font-size:.92rem}.lt-mas small{display:block;padding:0 12px 12px;color:var(--lt-suave)}
 footer.site a{text-decoration:none;font-weight:600}footer.site a:hover{text-decoration:underline}
+.lt-citas blockquote{margin:0 0 8px;font-family:"Bodoni Moda",Georgia,serif;font-size:1.15rem;line-height:1.45}.lt-citas figcaption{font-size:.85rem;color:var(--lt-suave)}.lt-citas figure{margin:0}.lt-fuente{font-size:.82rem;color:var(--lt-suave);margin:12px 0 0}
 .lt-firma{font-size:.85rem;color:var(--lt-suave);border-top:1px solid var(--lt-linea);padding-top:14px;margin:40px 0}
 .lt-hoja{display:none}
 @media (max-width:860px){.lt-hero .lt{grid-template-columns:1fr}.lt-port{width:150px}.lt-dos{grid-template-columns:1fr}.lt-banda>div{padding:26px 22px}.lt-partes details p{padding-left:20px}}
@@ -500,6 +540,14 @@ def alt_de(k, todas_es, todas_en):
     return ''
 
 
+def citas_html(L, g):
+    if not g.get('citas'): return ''
+    t = 'Frases de la obra' if L['lang'] == 'es' else 'Quotes from the book'
+    f = (f'Texto de dominio público, del <a href="{g["texto_real"]}">Proyecto Gutenberg</a>.' if L['lang'] == 'es' else f'Public domain text from <a href="{g["texto_real"]}">Project Gutenberg</a>.')
+    return (f'<section class="lt-sec t t-am lt-citas"><h2>{t}</h2><div class="lt-grid">' + ''.join(f'<figure class="lt-tema"><blockquote>«{E(c["cita"])}»</blockquote><figcaption>{E(c.get("contexto", ""))}</figcaption></figure>' for c in g['citas'])
+            + f'</div><p class="lt-fuente">{f}</p></section>\n')
+
+
 def pagina(lang, k, g, todas, otras, extra):
     L = TX[lang]; usadas = set(); fh, fp = elige(F_HERO, k + lang, usadas), elige(F_PSI, k + lang, usadas)
     url = url_de(lang, k, g); gen = GEN[genero_de(g)]
@@ -532,7 +580,7 @@ def pagina(lang, k, g, todas, otras, extra):
 {''.join(f'<div class="lt-pers"><span class="av" style="background:{AV[i % len(AV)]}" aria-hidden="true">{E(p["nombre"].strip()[:1].upper())}</span><div><h3>{E(p["nombre"])}</h3><p>{E(p["texto"])}</p></div></div>' for i, p in enumerate(g["personajes"]))}</div></section>
 <section class="lt-sec t t-am" id="temas"><h2>{L["temas"]}</h2><div class="lt-grid">
 {''.join(f'<div class="lt-tema"><h3>{E(p["tema"])}</h3><p>{E(p["texto"])}</p></div>' for p in g["temas"])}</div></section>
-<section class="lt-sec lt-banda" style="background-image:url('{src(fp) if fp else ''}')"><div><h2>{E(L["psico"].format(t=g["t"]))}</h2><p>{E(g["psico"])}</p>
+{citas_html(L, g)}<section class="lt-sec lt-banda" style="background-image:url('{src(fp) if fp else ''}')"><div><h2>{E(L["psico"].format(t=g["t"]))}</h2><p>{E(g["psico"])}</p>
 <p><a class="lt-btn" href="{L["psico_btn"][0]}">{E(L["psico_btn"][1])}</a></p></div><span class="lt-cred">{cred(fp)}</span></section>
 <section class="lt-sec lt-faq t t-vi" id="examen"><h2>{L["examen"]}</h2><p>{L["examen_sub"]}</p>
 {''.join(f'<details><summary>{E(q)}</summary><p>{E(r)}</p></details>' for q, r in g["examen"])}</section>
