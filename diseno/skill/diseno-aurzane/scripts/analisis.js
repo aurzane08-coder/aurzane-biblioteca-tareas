@@ -3,7 +3,7 @@
    para revisar la web real: (FUNCION)() devuelve un objeto con el mapa de secciones y los avisos. */
 () => {
   const out = {secciones: [], contraste: [], subrayados: [], rayas: [], mayusculas: [], pequenos: [], vacios: [], sinAlt: [],
-    imagenes: [], relleno: [], anclasRotas: [], enlacesMuertos: [], inputsPeq: [], fuentes: {}, desborde: 0};
+    imagenes: [], relleno: [], anclasRotas: [], enlacesMuertos: [], inputsPeq: [], fuentes: {}, desborde: 0, espacio: []};
   const W = innerWidth;
   const vis = el => { const d = el.closest('details:not([open])'); if (d && !el.closest('summary')) return false;
     const r = el.getBoundingClientRect(), s = getComputedStyle(el);
@@ -132,6 +132,24 @@
   for (const el of todos) { if (!vis(el)) continue; const b = getComputedStyle(el).backgroundImage; const m = b && b.match(/url\(["']?([^"')]+)/);
     if (m && !/^data:/.test(m[1])) out.imagenes.push({src: m[1], rota: false, y: yDe(el), ancho: Math.round(el.getBoundingClientRect().width), fondo: true}); }
 
+  /* 5. Aprovechamiento del ancho: en pantallas anchas, que el contenido no se quede en una columna estrecha con un gran hueco vacío al lado */
+  if (W >= 1100) {
+    const main = document.querySelector('main') || document.body, izq = [], der = [];
+    for (const el of main.querySelectorAll('h1,h2,h3,p,li,img,a,figure,table,form,.card,[class*=card]')) {
+      if (!vis(el) || el.closest('header,nav,footer,aside,dialog,[hidden]')) continue;
+      const r = el.getBoundingClientRect(); if (r.width < 40 || r.height < 12) continue;
+      izq.push(r.left); der.push(r.right);
+    }
+    if (der.length >= 8) {
+      izq.sort((a, b) => a - b); der.sort((a, b) => a - b);
+      const L = izq[Math.floor(izq.length * 0.05)], R = der[Math.floor(der.length * 0.95)];
+      const huecoIzq = L, huecoDer = W - R, ancho = R - L;
+      const rejilla = !!main.querySelector('[class*=grid],[class*=card],.estante,.scard');
+      // hueco de un solo lado (columna lateral vacía) o página de tarjetas en una columna estrecha
+      if ((huecoDer - huecoIzq > W * 0.18 && ancho < W * 0.7) || (rejilla && ancho < W * 0.6))
+        out.espacio.push({motivo: `el contenido ocupa ${Math.round(ancho)} de ${W} px y deja ${Math.round(huecoDer)} px vacíos a la derecha y ${Math.round(huecoIzq)} a la izquierda`, y: 0});
+    }
+  }
   out.desborde = Math.max(0, document.documentElement.scrollWidth - W);
   out.alto = document.documentElement.scrollHeight;
   return out;

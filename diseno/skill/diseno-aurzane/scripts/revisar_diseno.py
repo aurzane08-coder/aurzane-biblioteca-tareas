@@ -56,13 +56,13 @@ JS_REND = r"""async () => {
 }"""
 GRAVEDAD = {
     'bloqueante': ['vistaFalsa', 'errores_js', 'rotas', 'relleno', 'anclasRotas', 'desborde'],
-    'importante': ['planas', 'contraste', 'repetidas', 'subrayados', 'vacios', 'enlacesMuertos', 'rayas'],
+    'importante': ['espacio', 'planas', 'contraste', 'repetidas', 'subrayados', 'vacios', 'enlacesMuertos', 'rayas'],
     'mejora': ['mayusculas', 'pequenos', 'inputsPeq', 'sinAlt', 'fuentes', 'lentitud'],
 }
 NOMBRES = {
     'vistaFalsa': 'La página no llegó a mostrarse', 'errores_js': 'Errores de JavaScript', 'rotas': 'Imágenes rotas', 'relleno': 'Textos de relleno o datos sin pintar',
     'anclasRotas': 'Enlaces a secciones que no existen', 'desborde': 'Desborde horizontal', 'planas': 'Secciones planas (sin foto ni color)',
-    'contraste': 'Contraste insuficiente', 'repetidas': 'Imágenes repetidas en la página', 'subrayados': 'Subrayados fuera de sitio',
+    'espacio': 'Espacio mal aprovechado (columna estrecha con hueco vacío)', 'contraste': 'Contraste insuficiente', 'repetidas': 'Imágenes repetidas en la página', 'subrayados': 'Subrayados fuera de sitio',
     'vacios': 'Botones o enlaces sin texto', 'enlacesMuertos': 'Enlaces que no llevan a ningún sitio', 'rayas': 'Rayas largas (—)',
     'mayusculas': 'Etiquetas en mayúsculas sostenidas', 'pequenos': 'Botones pequeños para el dedo', 'inputsPeq': 'Campos con letra menor de 16 px en móvil',
     'sinAlt': 'Imágenes sin texto alternativo', 'fuentes': 'Fuentes fuera de la marca', 'lentitud': 'Rendimiento (velocidad y saltos al cargar)',

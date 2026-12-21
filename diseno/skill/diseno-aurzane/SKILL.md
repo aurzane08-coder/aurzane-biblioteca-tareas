@@ -24,6 +24,8 @@ Adrian no quiere páginas blancas, planas ni monótonas, ni enlaces subrayados e
 
 Colores de categoría (suave / intenso): azul #A9C6F5 / #2457B0, ámbar #F2D06B / #7A5B00, violeta #C9B2F7 / #6A41C4, naranja #F5A05A / #A84B0C, arena #E8DFC9 / #6B5E40. **Nunca rosa.** Estrellas y notas en dorado #C98A0B (claro) / #F2C14E (oscuro). Nada de verde sobre verde.
 
+**Usar todo el ancho.** En pantallas de ordenador (1100 px o más) el contenido ocupa el ancho de la página (hasta 1280 px), sin una columna estrecha y un gran hueco vacío al lado. Las tarjetas van en rejilla de 3 columnas (4 desde 1500 px). Solo el texto de lectura de un artículo va en una columna cómoda de unos 740 px, y entonces la columna de al lado lleva contenido («También puedes explorar», índice), nunca un hueco. Una columna lateral sin contenido se quita.
+
 **Menos ruido.** Lo secundario o largo va en desplegables; lo pasado, retirado o antiguo, en un desplegable al final.
 
 **Imágenes.** Solo fotos reales de la web (banco `aurzane-biblioteca-tareas/banco/banco.json`, Unsplash, Pexels) con crédito «Foto: Autor / Unsplash»; nunca IA ni dibujos propios. **Ninguna foto se repite en la misma página**: portadas, accesos y tarjetas usan listas distintas, y si el usuario no elige foto se pone la menos usada. Portadas de guías: sin retratos ni rosa, color que contraste con la foto. Temas sensibles: paisajes, manos u objetos.
@@ -54,7 +56,7 @@ Inspirado en las revisiones de diseño de equipos como Stripe, Airbnb o Linear y
 
 **Gravedad** (la misma que usa el revisor):
 - **Bloqueante**: errores de JavaScript, imágenes rotas, textos de relleno, anclas rotas, desborde horizontal, funciones principales que no van. No se entrega con uno solo.
-- **Importante**: secciones planas, contraste, fotos repetidas, subrayados, rayas largas, botones vacíos o sin destino. Se corrigen antes de entregar.
+- **Importante**: espacio mal aprovechado, secciones planas, contraste, fotos repetidas, subrayados, rayas largas, botones vacíos o sin destino. Se corrigen antes de entregar.
 - **Mejora**: mayúsculas en etiquetas, botones pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca. Se corrigen si son de la página tocada; si no, se listan.
 
 ## 3. El revisor automático
@@ -76,7 +78,7 @@ python3 scripts/revisar_diseno.py "https://ovp.aurzane.com/portal.html?qa=estudi
   --rutas ejemplos/rutas_ovp.py --vistas "inicio=goToPage('resumen');colegio=goToPage('colegio');cuenta=goToPage('cuenta')"
 ```
 
-Avisa de: secciones planas, rendimiento (saltos al cargar, fotos sin medidas o enormes, imágenes sin lazy, scripts que frenan), contraste, fotos repetidas (misma foto aunque cambie el tamaño) y rotas, subrayados fuera de un párrafo, rayas largas, mayúsculas sostenidas, textos de relleno, anclas rotas y enlaces sin destino, botones vacíos o pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca, desbordes y errores de JavaScript.
+Avisa de: espacio mal aprovechado (columna estrecha con hueco vacío al lado), secciones planas, rendimiento (saltos al cargar, fotos sin medidas o enormes, imágenes sin lazy, scripts que frenan), contraste, fotos repetidas (misma foto aunque cambie el tamaño) y rotas, subrayados fuera de un párrafo, rayas largas, mayúsculas sostenidas, textos de relleno, anclas rotas y enlaces sin destino, botones vacíos o pequeños, campos con letra pequeña en móvil, imágenes sin alt, fuentes fuera de la marca, desbordes y errores de JavaScript.
 
 Con `--espejo` las fotos externas se cambian por una imagen neutra de prueba: sirve para la estructura, los colores y los avisos, no para juzgar las fotos. Las fotos y el tema real se miran en la web real (siguiente paso).
 
