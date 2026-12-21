@@ -22,7 +22,7 @@
       const s = getComputedStyle(e);
       if (s.backgroundImage && s.backgroundImage !== 'none') return 'imagen';
       if (e !== el && hayFotoDetras(e)) return 'imagen';
-      if (e !== el && ['::before', '::after'].some(ps => { const b = getComputedStyle(e, ps).backgroundImage; return b && b !== 'none'; })) return 'imagen';   // foto o degradado puesto con ::before/::after (cabeceras)
+      if (['::before', '::after'].some(ps => { const b = getComputedStyle(e, ps).backgroundImage; return b && b !== 'none'; })) return 'imagen';   // foto o degradado puesto con ::before/::after (cabeceras)
       const c = rgb(s.backgroundColor); if (c && c.a > 0) { capas.push(c); if (c.a >= 1) break; }
     }
     let base = {r: 255, g: 255, b: 255, a: 1};

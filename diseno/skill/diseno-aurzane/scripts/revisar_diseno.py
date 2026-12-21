@@ -189,7 +189,7 @@ async def revisar(url, tema, ancho, args, pw, carpeta, neutra, fuentes, vista=('
     d['errores_js'] = [e for e in errores if e not in externos]; d['avisos_espejo'] = externos
     grupos = {}
     for im in d['imagenes']: grupos.setdefault(clave_foto(im['src']), []).append(im)
-    d['repetidas'] = [{'foto': k, 'veces': len(v), 'y': [x['y'] for x in v]} for k, v in grupos.items() if len(v) > 1 and not k.startswith('data:')]
+    d['repetidas'] = [{'foto': k, 'veces': len(v), 'y': [x['y'] for x in v]} for k, v in grupos.items() if len(v) > 1 and not k.startswith('data:') and not k.split('?')[0].endswith('.svg')]   # iconos SVG repetidos no son fotos repetidas
     d['rotas'] = [{'src': im['src'][:120], 'y': im['y']} for im in d['imagenes'] if im['rota']]
     d['planas'] = [s for s in d['secciones'] if s['veredicto'] == 'plana']
     d['desborde'] = [{'px': d['desborde']}] if d['desborde'] else []

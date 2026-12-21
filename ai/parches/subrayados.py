@@ -15,6 +15,10 @@ CSS = ("main li>a:not([class]),main :is(nav,td,dd,dt,[class*=card],[class*=tarje
        "button.az-fallo{text-decoration:none!important}button.az-fallo:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px}"
        # botones y campos con la letra de la página (salían en Arial, la del sistema) (20/12/2026)
        "button,input,select,textarea{font-family:inherit}"
+       # 21/12/2026: botones con aspecto de enlace (autores en Frases, «Read full abstract» en Research): sin subrayar; subrayado solo al pasar el ratón
+       "main button{text-decoration:none!important}main button:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}"
+       # enlaces sin color propio en modo oscuro (salían en el azul por defecto del navegador, ilegible sobre fondo oscuro)
+       "[data-tema=oscuro] a:not([class]):not([style*=color]){color:#9FC3FF}"
        "main p>a:not([class]){text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}"
        # El botón flotante «⋯» (abajo a la izquierda) no tapa la última línea del pie: hueco al final (13/12/2026)
        ".az-pie{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important}"

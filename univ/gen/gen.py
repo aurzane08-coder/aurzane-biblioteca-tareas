@@ -552,6 +552,7 @@ _NOM_SLUG = {(u['pais'], _nrm(u['nombre'])): u['slug'] for u in UNIS}
 for u in EXCLUIDAS:
     if u.get('duplicada_de'): u['dup_slug'] = _NOM_SLUG.get((u['pais'], _nrm(u['duplicada_de'])), '')
 UNIS = [u for u in UNIS if u not in EXCLUIDAS]
+for _u in UNIS: _u['nombre'] = re.sub(r'\s+[—–]\s+', ', ', _u['nombre'])   # 21/12/2026: sin rayas largas en los nombres que vienen así de la fuente
 for p in list(por_pais):
     por_pais[p] = [u for u in por_pais[p] if u.get('estado') not in ('sin_licencia', 'cerrada', 'duplicada')]
 print('Fichas con aviso, fuera de listados:', len(EXCLUIDAS))
