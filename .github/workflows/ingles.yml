@@ -1,0 +1,31 @@
+name: Inglés en LEARN
+# Genera learn.aurzane.com/ingles/ (gramática A1 a C1 con ejercicios) desde ingles/datos.json y la sube.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ingles/web.py', 'ingles/datos.json']
+concurrency: ingles
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar
+        run: pip install -q markdown && python3 -u ingles/web.py
+      - name: Subir
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i ~/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40"
+          rsync -az --checksum -e "$SSH" ingles/web/ "$SG_USER@$SG_HOST:www/learn.aurzane.com/public_html/ingles/"
+          echo "Subidas: $(find ingles/web -name index.html | wc -l) páginas"
+          $SSH "$SG_USER@$SG_HOST" 'python3 - www' < ai/parches/ingles_learn.py
+          $SSH "$SG_USER@$SG_HOST" 'python3 - www' < ai/parches/versiones.py
