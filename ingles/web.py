@@ -258,7 +258,7 @@ body{margin:0;background:var(--ig-bg);color:var(--ig-tx)}
 .ig-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,36,29,.95) 0%,rgba(15,36,29,.78) 45%,rgba(15,36,29,.45) 100%)}
 .ig-hero .in{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:56px 28px 44px;box-sizing:border-box}
 .ig-hero h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;margin:.2em 0 .3em;max-width:900px;color:#fff}
-.ig-hero p{max-width:720px;font-size:1.05rem;color:#E6EFE9;margin:0}.ig-hero .ig-en{font-family:'Bodoni Moda',Georgia,serif;font-size:1.35rem;font-style:italic;color:#F2D06B;margin:-4px 0 14px}
+.ig-hero p{max-width:720px;font-size:1.05rem;color:#E6EFE9;margin:0}.translated-ltr .solo-es{display:none}.translated-ltr .ig-hero .ig-en{font-size:clamp(1.8rem,4vw,2.8rem);font-style:normal;color:#fff;line-height:1.12;margin:.2em 0 .4em}.ig-hero .ig-en{font-family:'Bodoni Moda',Georgia,serif;font-size:1.35rem;font-style:italic;color:#F2D06B;margin:-4px 0 14px}
 .ig-hero .migas{font-size:.85rem;color:#CFE3D8}.ig-hero .migas a{color:#F2D06B}
 .ig-hero .credito{position:absolute;right:12px;bottom:8px;font-size:.7rem;color:#DDE7E1;opacity:.85}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -617,7 +617,7 @@ def portada():
           'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'online', 'courseWorkload': 'P7D'}}
     h = [cabeza('Gramática inglesa completa de A1 a C1, gratis y con ejercicios | AURZANE LEARN', desc, BASE, f['url'], ld), '<main class="ig">',
          f'<section class="ig-hero" style="background-image:url(\'{E(f["url"])}\');min-height:520px"><div class="in"><div class="migas"><a href="https://learn.aurzane.com/">LEARN</a> › Inglés</div>'
-         '<h1>Toda la gramática inglesa, de A1 a C1, explicada en español</h1>'
+         '<h1 class="solo-es">Toda la gramática inglesa, de A1 a C1, explicada en español</h1>'
          '<p class="ig-en notranslate" translate="no" lang="en">The complete English grammar, from A1 to C1. Explained step by step, with exercises that correct themselves.</p>'
          '<p>Entiende cómo se construye el inglés, tema a tema: idea clave, forma, uso, ejemplos y los errores típicos de quien habla español. Cada tema trae su cuaderno de ejercicios, que se corrige solo.</p>'
          f'<div class="cifras"><div><span class="cifra">{len(D["capitulos"])}</span><small>temas de gramática</small></div><div><span class="cifra">{ncuad}</span><small>cuadernos de ejercicios</small></div>'
