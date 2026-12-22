@@ -16,7 +16,9 @@ n = re.sub(r'📈 Euríbor -?[0-9]+,[0-9]+%', f'📈 Euríbor {vc}%', n)
 n = re.sub(r'Último dato oficial: [a-záéíóú]+ [0-9]{4}', f'Último dato oficial: {m} {anio}', n)
 n = re.sub(r'El euríbor a 12 meses cerró [a-záéíóú]+ de [0-9]{4} en el -?[0-9]+,[0-9]+%, según el [A-Za-zéñ ]+?\.',
            f'El euríbor a 12 meses cerró {m} de {anio} en el {vc}% de media mensual, según el Banco Central Europeo.', n)
-n = re.sub(r'Euríbor a 12 meses: [^<]*?\([a-záéíóú]+ -?[0-9]+,[0-9]+%\)\.', f'Euríbor a 12 meses: Banco Central Europeo, media mensual oficial ({m} de {anio}: {vc}%).', n)
+n = re.sub(r'Euríbor a 12 meses: [^<]*?\([a-záéíóú]+(?: de [0-9]{4}:)? -?[0-9]+,[0-9]+%\)\.', f'Euríbor a 12 meses: Banco Central Europeo, media mensual oficial ({m} de {anio}: {vc}%).', n)
+# 22/12/2026: la fuente ya escrita («(octubre de 2026: 3,239%)») no casaba y se quedaba en el mes viejo; y la etiqueta de la cabecera también sigue al dato
+n = re.sub(r'Datos actualizados a [a-záéíóú]+ de [0-9]{4}', f'Datos actualizados a {m} de {anio}', n)
 if n == t:
     print(f'::notice::Euríbor ya al día ({m} {anio}: {vc}%)'); sys.exit(0)
 copia = base + '/build.aurzane.com/eliminar/euribor-' + datetime.date.today().strftime('%Y%m%d')
