@@ -8,15 +8,10 @@
  },
  "calculadora-calorias": {
   "huella": "44f32000744cb6a0",
-  "ok": false,
-  "fecha": "2026-12-21",
-  "nota": 7,
-  "sin": [
-   "Depende de tu edad, sexo, peso, altura y actividad. Como referencia, un adulto moderadamente activo suele necesitar entre 2.000 y 2.600 kcal si es hombre y entre 1.700 y 2.200 kcal si es mujer.",
-   "Según la OMS, un IMC entre 18,5 y 24,9 se considera peso normal en adultos. Por debajo de 18,5 es bajo peso, entre 25 y 29,9 sobrepeso y a partir de 30 obesidad.",
-   "De 25 a 29,9 sobrepeso y desde 30 obesidad. Pequeños cambios sostenidos ya mejoran la salud.",
-   "La Autoridad Europea de Seguridad Alimentaria recomienda unos 2 litros al día de agua total en mujeres y 2,5 litros en hombres, contando la que aportan los alimentos (alrededor del 20%). Con calor o ejercicio se necesita más."
-  ]
+  "ok": true,
+  "fecha": "2026-12-22",
+  "nota": 8,
+  "en": "https://live.aurzane.com/en/calorie-calculator/"
  },
  "calculadora-embarazo": {
   "huella": "ff89769214fc3a02",
@@ -31,5 +26,19 @@
   "fecha": "2026-12-21",
   "nota": 8,
   "en": "https://live.aurzane.com/en/percentage-calculator/"
+ },
+ "calculadora-edad": {
+  "huella": "3eb11bc6cd110301",
+  "ok": true,
+  "fecha": "2026-12-22",
+  "nota": 8,
+  "en": "https://live.aurzane.com/en/age-calculator/"
+ },
+ "calculadora-dias-entre-fechas": {
+  "huella": "e26a6f9f30483d3f",
+  "ok": true,
+  "fecha": "2026-12-22",
+  "nota": 10,
+  "en": "https://live.aurzane.com/en/days-between-dates-calculator/"
  }
 }
