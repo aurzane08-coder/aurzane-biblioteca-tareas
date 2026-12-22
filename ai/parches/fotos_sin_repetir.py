@@ -2,8 +2,8 @@
 La revisión de diseño marcaba fotos repetidas en unas 70 páginas: por ejemplo, en la portada de MIND la misma foto salía en
 «Lo más relevante» y en los temas. Muchas de esas fotos las pone el JavaScript de cada página, así que el arreglo va en
 aurzane-ds.js (común a los 7 sitios): cuando la página termina de pintarse, si una foto de Unsplash sale dos veces, la
-segunda se cambia por otra foto real del mismo tema del banco (banco/fotos_temas.json, por jsDelivr; solo se descarga si
-hay repeticiones) o, si no está en el banco, por una del mismo mundo. Fotos reales siempre, nunca generadas.
+segunda se cambia por otra foto real y tranquila del mismo mundo (paisajes, objetos, sitios) del banco (banco/fotos_temas.json,
+por jsDelivr; solo se descarga si hay repeticiones). Fotos reales siempre, nunca generadas.
 Repetible: el bloque marcado se cambia entero. Copia previa en aurzane.com/eliminar/fotos-FECHA/."""
 import os, sys, re, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
@@ -26,14 +26,13 @@ JS = r""";(function () {
       return;
     }
     var mundo = location.hostname.split('.')[0]; if (['mind', 'nexus', 'live', 'learn', 'build'].indexOf(mundo) < 0) mundo = 'general';
-    var tema = {}; Object.keys(datos).forEach(function (t) { datos[t].forEach(function (i) { if (!tema[i]) tema[i] = t; }); });
-    // si la foto no está en el banco, se cambia por una tranquila del mismo mundo (paisajes, objetos, sitios), nunca por una de un tema delicado
+    // la repetida se cambia por una foto tranquila del mismo mundo (paisajes, objetos, sitios), nunca por una de un tema delicado
     var NEUTRO = {mind: ['mind/calma', 'mind/esperanza', 'mind/meditacion', 'general/naturaleza', 'general/luz'], nexus: ['nexus/campus', 'nexus/biblioteca', 'nexus/edificio-historico', 'nexus/ciudad-universitaria'],
       live: ['live/bosque', 'live/descanso', 'live/cocina', 'general/naturaleza'], learn: ['learn/libros', 'learn/lectura', 'learn/apuntes', 'learn/escritura'],
       build: ['build/arquitectura', 'build/ciudad', 'build/pisos', 'general/cielo'], general: ['general/paisaje', 'general/luz', 'general/naturaleza', 'general/cielo', 'general/montana']};
     var delMundo = NEUTRO[mundo].filter(function (k) { return datos[k]; }).reduce(function (a, k) { return a.concat(datos[k]); }, []);
     rep.forEach(function (p) {
-      var e = p[0], i = p[1], cand = (tema[i] ? datos[tema[i]] : []).concat(delMundo), n = null;
+      var e = p[0], i = p[1], cand = delMundo, n = null;
       for (var k = 0; k < cand.length; k++) if (!vistas[cand[k]]) { n = cand[k]; break; }
       if (!n) return; vistas[n] = 1;
       var f = function (s) { return s ? s.split('photo-' + i).join('photo-' + n) : s; };
