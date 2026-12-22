@@ -22,14 +22,19 @@ $leer = fn($f, $d = []) => is_file("$dir/$f") ? (json_decode(file_get_contents("
 $guardar = function ($f, $v) use ($dir) { file_put_contents("$dir/$f.tmp", json_encode($v, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT)); rename("$dir/$f.tmp", "$dir/$f"); chmod("$dir/$f", 0600); };
 
 $cat = $leer('catalogo.json'); $env = $leer('enviados.json'); $bajas = $leer('bajas.json');
+// 22/12/2026 (Adrián, opción C): solo se envía a direcciones de listas oficiales actualizadas recientemente; las listas viejas
+// traían muchas direcciones que ya no existen (13 % de rebotes). La fecha mínima se puede cambiar en desde_fuente.txt.
+$DESDE_F = is_file("$dir/desde_fuente.txt") ? trim(file_get_contents("$dir/desde_fuente.txt")) : '2025-01-01';
+$reciente = fn($c) => ($c['fecha_fuente'] ?? '') >= $DESDE_F;
 $hoy = gmdate('Y-m-d');
 $hoy_n = count(array_filter($env, fn($x) => empty($x['error']) && substr($x['fecha'] ?? '', 0, 10) === $hoy));
 
 if ($modo === 'estado') {
   $pend = array_filter($cat, fn($c) => !isset($env[$c['correo']]) && !isset($bajas[$c['correo']]));
   $pp = []; foreach ($pend as $c) $pp[$c['pais']] = ($pp[$c['pais']] ?? 0) + 1; arsort($pp);
+  $pr = []; foreach ($pend as $c) if ($reciente($c)) $pr[$c['pais']] = ($pr[$c['pais']] ?? 0) + 1; arsort($pr);
   echo json_encode(['catalogo' => count($cat), 'enviados' => count(array_filter($env, fn($x) => empty($x['error']))), 'descartados' => count(array_filter($env, fn($x) => !empty($x['error']))), 'enviados_hoy' => $hoy_n, 'tope_dia' => $TOPE_DIA, 'bajas' => count($bajas),
-    'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
+    'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'desde_fuente' => $DESDE_F, 'pendientes_recientes' => array_sum($pr), 'pendientes_recientes_por_pais' => $pr, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
   exit;
 }
 
@@ -218,7 +223,7 @@ if ($modo === 'lote') {
   $ok = 0; $fallos = 0;
   // reparto entre países: cada vez se elige el país al que hoy se le ha enviado menos
   $colas = [];
-  foreach ($cat as $c) { $m = strtolower($c['correo']); if (!isset($env[$m]) && !isset($bajas[$m])) $colas[$c['pais']][] = $c; }
+  foreach ($cat as $c) { $m = strtolower($c['correo']); if (!isset($env[$m]) && !isset($bajas[$m]) && $reciente($c)) $colas[$c['pais']][] = $c; }
   $hoyPais = []; foreach ($env as $x) if (substr($x['fecha'] ?? '', 0, 10) === $hoy) $hoyPais[$x['pais']] = ($hoyPais[$x['pais']] ?? 0) + 1;
   $orden = [];
   for ($i = 0; $i < $n && $colas; $i++) {

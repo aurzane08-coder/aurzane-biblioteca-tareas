@@ -104,7 +104,7 @@ def nombre_col(cab):
     return pref[0] if pref else None
 
 
-def contactos(cab, fs, pais, fuente, todo_secundaria=False):
+def contactos(cab, fs, pais, fuente, todo_secundaria=False, fecha=''):
     cmail = [c for c in cab if re.search(r'mail|correo', c, re.I)]
     if not cmail: return []
     cnom = nombre_col(cab)
@@ -120,15 +120,15 @@ def contactos(cab, fs, pais, fuente, todo_secundaria=False):
         for c in cmail:
             for m in CORREO.findall(str(f.get(c) or '')):
                 out.append({'correo': m.lower().strip('.'), 'colegio': re.sub(r'\s+', ' ', nom)[:160], 'pais': pais,
-                            'ciudad': (f.get(cciu) or '').strip()[:80] if cciu else '', 'fuente': fuente[:120]})
+                            'ciudad': (f.get(cciu) or '').strip()[:80] if cciu else '', 'fuente': fuente[:120], 'fecha_fuente': (fecha or '')[:10]})
     return out
 
 
-def leer(url, nombre, pais, fuente, todo_secundaria=False):
+def leer(url, nombre, pais, fuente, todo_secundaria=False, fecha=''):
     b = bajar(url, 300)
     res = []
     for cab, fs in tablas(b, nombre or url):
-        res += contactos(cab, fs, pais, fuente, todo_secundaria)
+        res += contactos(cab, fs, pais, fuente, todo_secundaria, fecha)
     return res
 
 
@@ -150,7 +150,9 @@ def recursos_ckan(base, ids=(), consultas=()):
             rs = sorted(rs, key=lambda r: (r.get('last_modified') or r.get('created') or '', r.get('name') or ''))[-1:]
         for r in rs:
             u = r.get('url') or ''
-            if u and u not in vistos: vistos.add(u); res.append((t, r.get('name') or '', u))
+            # 22/12/2026: fecha de la última actualización de la fuente (Adrian: enviar solo a listas oficiales recientes)
+            f = r.get('last_modified') or r.get('metadata_modified') or p.get('metadata_modified') or r.get('created') or ''
+            if u and u not in vistos: vistos.add(u); res.append((t, r.get('name') or '', u, f))
     return res
 
 
@@ -163,13 +165,13 @@ def main(salida):
     for pais, base in CKAN.items():
         t0 = time.time()
         print(f'== {pais} ({base})', flush=True)
-        for (titulo, nom, u) in recursos_ckan(base, CONOCIDOS.get(pais, ()), BUSCAR):
+        for (titulo, nom, u, fecha) in recursos_ckan(base, CONOCIDOS.get(pais, ()), BUSCAR):
             if time.time() - t0 > TOPE_PAIS: print('  tope de tiempo del país', flush=True); break
-            try: anotar(pais, leer(u, nom, pais, titulo), titulo)
+            try: anotar(pais, leer(u, nom, pais, titulo, fecha=fecha), titulo)
             except Exception as e: print('  sin leer', titulo[:60], '|', str(e)[:140], flush=True)
     for pais, titulo, u in DIRECTOS:
         print(f'== {pais} directo: {titulo}', flush=True)
-        try: anotar(pais, leer(u, u, pais, titulo), titulo)
+        try: anotar(pais, leer(u, u, pais, titulo, fecha=time.strftime('%Y-%m-%d')), titulo)   # padrón vivo: se actualiza siempre
         except Exception as e: print('  sin leer', str(e)[:140], flush=True)
     for pais, base in SOCRATA.items():
         print(f'== {pais} ({base})', flush=True)
@@ -182,7 +184,7 @@ def main(salida):
                 if r['id'] in vistos or not any(re.search(r'mail|correo', c, re.I) for c in cols): continue
                 if not re.search(r'educa|colegi|escuel|establecim', r.get('name') or '', re.I): continue
                 vistos.add(r['id'])
-                try: anotar(pais, leer(f"{base}/api/views/{r['id']}/rows.csv?accessType=DOWNLOAD", 'x.csv', pais, r.get('name') or ''), r.get('name') or '')
+                try: anotar(pais, leer(f"{base}/api/views/{r['id']}/rows.csv?accessType=DOWNLOAD", 'x.csv', pais, r.get('name') or '', fecha=r.get('data_updated_at') or r.get('updatedAt') or ''), r.get('name') or '')
                 except Exception as e: print('  sin leer', r.get('name'), str(e)[:120], flush=True)
 
     OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
@@ -209,13 +211,14 @@ def main(salida):
             if not nom or EXCLUIR.search(nom): continue
             if not (OSM_SECUNDARIA.search(nom) or re.search(r'\b[23]\b|secondary|high|media|secundaria', nivel, re.I)): continue
             for m in CORREO.findall(tg.get('email', '') + ' ' + tg.get('contact:email', '')):
-                lista.append({'correo': m.lower().strip('.'), 'colegio': nom[:160], 'pais': pais, 'ciudad': (tg.get('addr:city') or '')[:80], 'fuente': 'OpenStreetMap'})
+                lista.append({'correo': m.lower().strip('.'), 'colegio': nom[:160], 'pais': pais, 'ciudad': (tg.get('addr:city') or '')[:80], 'fuente': 'OpenStreetMap', 'fecha_fuente': ''})
         anotar(pais, lista, 'OpenStreetMap')
         time.sleep(5)
 
     # sin duplicados; un mismo correo que aparece en muchos centros es de una oficina (supervisión, distrito): fuera
     usos = {}
     for c in todos: usos.setdefault(c['correo'], set()).add(c['colegio'].lower())
+    todos.sort(key=lambda c: c.get('fecha_fuente') or '', reverse=True)   # el mismo correo en varias fuentes: vale la más reciente
     final, vistos = [], set()
     for c in todos:
         e = c['correo']
@@ -224,10 +227,14 @@ def main(salida):
         if not c['colegio']: continue
         vistos.add(e); c['idioma'] = 'pt' if c['pais'] == 'br' else 'es'; final.append(c)
     for c in final: resumen[c['pais']] = resumen.get(c['pais'], 0) + 1
+    recientes = {}
+    for c in final:
+        if (c.get('fecha_fuente') or '') >= '2025-01-01': recientes[c['pais']] = recientes.get(c['pais'], 0) + 1
+    print('Con fuente oficial actualizada desde 2025:', json.dumps(recientes, ensure_ascii=False))
     json.dump(final, open(salida, 'w', encoding='utf-8'), ensure_ascii=False)
     print('\nColegios con correo (sin duplicados) por país:', json.dumps(dict(sorted(resumen.items(), key=lambda x: -x[1])), ensure_ascii=False))
     print('Total:', len(final))
-    json.dump({'fecha': time.strftime('%Y-%m-%d'), 'por_pais': resumen, 'total': len(final)},
+    json.dump({'fecha': time.strftime('%Y-%m-%d'), 'por_pais': resumen, 'total': len(final), 'recientes_por_pais': recientes},
               open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'resumen.json'), 'w'), ensure_ascii=False, indent=1)
 
 
