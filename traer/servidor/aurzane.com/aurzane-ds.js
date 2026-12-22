@@ -42,6 +42,21 @@
      Una sola cabecera por página (pautas de NN/g sobre navegación universal y local):
      fila 1, sutil: AURZANE, los mundos, buscar, cuenta y tema; fila 2: las secciones del mundo en el que estás.
      Sustituye a la barra de mundos, a la cabecera propia de cada página y a los paneles «Todo», que repetían enlaces. */
+/*menu-mundos:inicio*/
+  var AZ_DESC = { mind: 'Tests psicológicos, ejercicios guiados y guías de salud mental, con fuentes científicas.',
+    nexus: 'Universidades de todo el mundo, qué estudiar, carreras y notas de corte.',
+    live: 'Calculadoras de salud y del día a día: peso, embarazo, sueño, agua, calorías.',
+    learn: 'Cursos gratis con certificado y material para aprender a tu ritmo.',
+    build: 'Calculadoras de dinero y vivienda: hipoteca, sueldo neto, ahorro, jubilación.',
+    ovp: 'Orientación vocacional con tests validados e informe, para estudiantes y colegios.' };
+  function azPanel(x) {
+    var L = LOCAL[x[0]]; if (!L || !L.l) return '';
+    var enl = L.l.filter(function (y) { return y[2] !== 'g'; }).slice(0, 8).map(function (y) { return '<li><a href="' + y[1] + '">' + esc(y[0]) + '</a></li>'; }).join('');
+    return '<div class="az-mpanel" style="--c:' + COLOR[x[0]] + '" role="group" aria-label="' + x[1] + ': ' + esc(x[2]) + '"><p class="az-mp-t"><b class="notranslate" translate="no">' + x[1] + '</b> ' + esc(x[2]) + '</p>' +
+      '<p class="az-mp-d">' + esc(AZ_DESC[x[0]] || '') + '</p><ul class="az-mp-l">' + enl + '</ul>' +
+      '<a class="az-mp-ir" href="https://' + x[0] + '.aurzane.com/">Entrar en ' + x[1] + '</a></div>';
+  }
+/*menu-mundos:fin*/
   var LOCAL = {
     aurzane: { n: 'Conocimiento', u: 'https://aurzane.com/biblioteca/', l: [['Biblioteca de libros', 'https://aurzane.com/biblioteca/'], ['Libros recomendados', 'https://aurzane.com/libros/'], ['Guías AURZANE', 'https://mind.aurzane.com/guias/'], ['Artículos', 'https://aurzane.com/articulos/'], ['Research Hub', 'https://aurzane.com/research.html'], ['Frases', 'https://aurzane.com/frases/'], ['Novedades', 'https://aurzane.com/novedades/']] },
     mind: { n: 'MIND', u: 'https://mind.aurzane.com/', l: [['Tests', 'https://mind.aurzane.com/#tests'], ['Test de personalidad', 'https://mind.aurzane.com/test-de-personalidad/'], ['Ejercicios guiados', 'https://mind.aurzane.com/ejercicios/'], ['Guías', 'https://mind.aurzane.com/guias/'], ['Biblioteca', 'https://mind.aurzane.com/mind-biblioteca.html']] },
@@ -105,7 +120,7 @@
     var L = LOCAL[mundo], nombre = sesion();
     var cab = d.createElement('header'); cab.className = 'az-cab'; cab.setAttribute('data-nosnippet', '');
     var mundos = MUNDOS.map(function (x) {
-      return '<li><a href="https://' + x[0] + '.aurzane.com/" style="--c:' + COLOR[x[0]] + '"' + (x[0] === mundo ? ' aria-current="true"' : '') + ' title="' + x[2] + '"><i aria-hidden="true"></i><span class="notranslate" translate="no">' + x[1] + '</span><small>' + x[2] + '</small></a></li>';
+      return '<li><a href="https://' + x[0] + '.aurzane.com/" style="--c:' + COLOR[x[0]] + '"' + (x[0] === mundo ? ' aria-current="true"' : '') + ' title="' + x[2] + '"><i aria-hidden="true"></i><span class="notranslate" translate="no">' + x[1] + '</span><small>' + x[2] + '</small></a>' + (typeof azPanel === 'function' ? azPanel(x) : '') + '</li>';
     }).join('');
     var locales = (L && !esPortada && !sinFilaLocal) ? L.l.map(function (x) {
       return '<li><a href="' + x[1] + '"' + (actual(x[1]) ? ' aria-current="page"' : '') + (x[2] === 'g' ? ' class="az-guard"' : '') + '>' + esc(x[0]) + (x[2] === 'g' ? ' <span class="az-n" hidden></span>' : '') + '</a></li>';
@@ -606,6 +621,92 @@
 })();
 /*subrayados:inicio*/;(function () { var s = document.createElement('style'); s.id = 'az-subrayados'; s.textContent = 'main li>a:not([class]),main :is(nav,td,dd,dt,[class*=card],[class*=tarjeta],[class*=lista],[class*=grid],[class*=caja],[class*=panel],[class*=kpi]) a:not([class]){text-decoration:none!important}main li>a:not([class]),main :is([class*=card],[class*=tarjeta],[class*=lista],[class*=caja],[class*=panel]) li a:not([class]){font-weight:600}main li>a:not([class]):is(:hover,:focus-visible),main :is(nav,td,dd,dt,[class*=card],[class*=tarjeta],[class*=lista],[class*=grid],[class*=caja],[class*=panel],[class*=kpi]) a:not([class]):is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}button.az-fallo{text-decoration:none!important}button.az-fallo:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px}button,input,select,textarea{font-family:inherit}main button{text-decoration:none!important}main button:is(:hover,:focus-visible){text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px}[data-tema=oscuro] a:not([class]):not([style*=color]){color:#9FC3FF}main p>a:not([class]){text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}.az-pie{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important}body:has(#logoutBtn) .az-dock{left:auto!important;right:14px!important}body:has(#logoutBtn) :is(.azp-btn,.azi-btn,.azr-btn){left:auto!important;right:14px!important}body:has(#logoutBtn) .azp-pop{left:auto!important;right:62px!important}'; (document.head || document.documentElement).appendChild(s); })();/*subrayados:fin*/
 /*indices:inicio*/;(function () { var s = document.createElement('style'); s.id = 'az-indices'; s.textContent = '.art-eyebrow,.tema-card .cat,.related-card .cat{text-transform:none!important;letter-spacing:.02em!important}.tema-card,.related-card{border-left:4px solid var(--gold,#2F7A55)!important}.related-card.az-foto{padding:0!important;overflow:hidden}.related-card.az-foto>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.related-card.az-foto>:not(img){margin-left:18px;margin-right:18px}.related-card.az-foto>.cat{margin-top:14px}.related-card.az-foto>:last-child{margin-bottom:18px}.tema-hero.az-con-foto{position:relative;max-width:none!important;border-radius:22px;padding:56px 44px 40px!important;margin-top:18px;color:#F7F4EC;background:linear-gradient(100deg,rgba(15,36,29,.95) 0%,rgba(15,36,29,.72) 55%,rgba(15,36,29,.45) 100%),var(--foto) center/cover no-repeat}.tema-hero.az-con-foto :is(h1,p,.art-eyebrow){color:#F7F4EC!important}.tema-hero.az-con-foto .tema-count{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:99px;background:rgba(247,244,236,.16);color:#F7F4EC;font-weight:600}.tema-hero.az-con-foto small.az-credito{position:absolute;right:16px;bottom:10px;font-size:.72rem;opacity:.8}body:has(#resHero) main section.bloque:nth-of-type(odd),body:has(#resHero) section.bloque.az-guia{background:color-mix(in srgb,var(--gold,#2F7A55) 10%,#F6F5F0)!important;border-top:4px solid var(--gold,#2F7A55)}[data-tema=oscuro] body:has(#resHero) main section.bloque:nth-of-type(odd),[data-tema=oscuro] body:has(#resHero) section.bloque.az-guia{background:color-mix(in srgb,var(--gold,#C7B99B) 12%,#141B18)!important}:is([class*=grid],[class*=rasgos],[class*=tarjetas])>a.azg-cta{grid-column:1/-1;display:flex;align-items:center;justify-content:center;min-height:0!important;padding:16px 20px!important}body:has(#resHero) section.bloque details{border-left:4px solid var(--gold,#2F7A55);padding-left:12px}footer.site{border-top:4px solid var(--gold,#2F7A55)!important;background:color-mix(in srgb,var(--gold,#2F7A55) 14%,var(--navy-2,#F6F5F0))!important}[data-tema=oscuro] main .g>article.w{background:#1C2F28!important;border:1px solid rgba(217,205,178,.18)}main .g>article.w .acc a{text-decoration:none!important;font-weight:700}main .g>article.w .acc a:hover{text-decoration:underline!important;text-underline-offset:3px}[data-tema=oscuro] footer.site{background:color-mix(in srgb,var(--gold,#C7B99B) 10%,#141B18)!important}'; (document.head || document.documentElement).appendChild(s); })();/*indices:fin*/
+/*cabecera-ancho:inicio*/;(function () { var s = document.createElement('style'); s.id = 'az-cabecera-ancho'; s.textContent = '@media (min-width:901px){.az-mundos small{display:block!important}}@media (min-width:901px) and (max-width:1920px){.az-cab .az-gd-esta .txt,.az-cab .az-gd-btn .txt,.az-cab .az-tema .txt{display:none}.az-cab .az-gd-esta,.az-cab .az-gd-btn,.az-cab .az-tema{width:40px!important;min-width:40px!important;padding:0!important;justify-content:center}.az-acc{gap:4px}}@media (min-width:901px) and (max-width:1640px){.az-buscar{width:36px!important;padding:0!important;justify-content:center}.az-buscar .txt,.az-buscar kbd{display:none}.az-cuenta .txt{display:none}.az-cuenta{width:40px!important;min-width:40px!important;padding:0!important;justify-content:center}}@media (min-width:901px) and (max-width:1240px){.az-mundos a{padding:8px 6px!important;gap:5px}.az-mundos small{font-size:10.5px}.az-logo{font-size:17px;padding-right:10px}}'; (document.head || document.documentElement).appendChild(s); function t(){Array.prototype.forEach.call(document.querySelectorAll('.az-acc .az-btn,.az-acc .az-tema'),function(b){if(!b.title){var n=b.getAttribute('aria-label')||(b.querySelector('.txt')||{}).textContent;if(n)b.title=n.trim();}});}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(t,50)});else setTimeout(t,50);setTimeout(t,1500); })();/*cabecera-ancho:fin*/
+/*fotos-sin-repetir:inicio*/;(function () {
+  var RE = /images\.unsplash\.com\/photo-([0-9a-f]+-[0-9a-f]+)/, datos = null, pedido = null, veces = 0, espera = null;
+  var URL = 'https://cdn.jsdelivr.net/gh/aurzane08-coder/aurzane-biblioteca-tareas@main/banco/fotos_temas.json';
+  function lista() {
+    return Array.prototype.slice.call(document.querySelectorAll('img[src*="images.unsplash.com/photo-"],img[srcset*="images.unsplash.com/photo-"],[style*="images.unsplash.com/photo-"]'))
+      .filter(function (e) { return !(e.closest && e.closest('[data-foto-fija],.az-gd')); });
+  }
+  function idDe(e) { var m = RE.exec((e.tagName === 'IMG' ? (e.getAttribute('src') || e.getAttribute('srcset')) : e.getAttribute('style')) || ''); return m && m[1]; }
+  function cambiar() {
+    var vistas = {}, rep = [];
+    lista().forEach(function (e) { var i = idDe(e); if (!i) return; if (vistas[i]) rep.push([e, i]); else vistas[i] = 1; });
+    if (!rep.length) return;
+    if (!datos) {
+      if (!pedido && window.fetch) pedido = fetch(URL).then(function (r) { return r.json(); }).then(function (j) { datos = j; cambiar(); })['catch'](function () {});
+      return;
+    }
+    var mundo = location.hostname.split('.')[0]; if (['mind', 'nexus', 'live', 'learn', 'build'].indexOf(mundo) < 0) mundo = 'general';
+    // la repetida se cambia por una foto tranquila del mismo mundo (paisajes, objetos, sitios), nunca por una de un tema delicado
+    var NEUTRO = {mind: ['mind/calma', 'mind/esperanza', 'mind/meditacion', 'general/naturaleza', 'general/luz'], nexus: ['nexus/campus', 'nexus/biblioteca', 'nexus/edificio-historico', 'nexus/ciudad-universitaria'],
+      live: ['live/bosque', 'live/descanso', 'live/cocina', 'general/naturaleza'], learn: ['learn/libros', 'learn/lectura', 'learn/apuntes', 'learn/escritura'],
+      build: ['build/arquitectura', 'build/ciudad', 'build/pisos', 'general/cielo'], general: ['general/paisaje', 'general/luz', 'general/naturaleza', 'general/cielo', 'general/montana']};
+    var delMundo = NEUTRO[mundo].filter(function (k) { return datos[k]; }).reduce(function (a, k) { return a.concat(datos[k]); }, []);
+    rep.forEach(function (p) {
+      var e = p[0], i = p[1], cand = delMundo, n = null;
+      for (var k = 0; k < cand.length; k++) if (!vistas[cand[k]]) { n = cand[k]; break; }
+      if (!n) return; vistas[n] = 1;
+      var f = function (s) { return s ? s.split('photo-' + i).join('photo-' + n) : s; };
+      if (e.tagName === 'IMG') {
+        if (e.getAttribute('srcset')) e.setAttribute('srcset', f(e.getAttribute('srcset')));
+        if (e.getAttribute('src')) e.setAttribute('src', f(e.getAttribute('src')));
+        var pic = e.parentNode; if (pic && pic.tagName === 'PICTURE') Array.prototype.forEach.call(pic.querySelectorAll('source'), function (s) { s.setAttribute('srcset', f(s.getAttribute('srcset'))); });
+      } else e.setAttribute('style', f(e.getAttribute('style')));
+      e.setAttribute('data-foto-cambiada', i);
+    });
+  }
+  function pronto() { if (veces > 25) return; clearTimeout(espera); espera = setTimeout(function () { veces++; cambiar(); }, 400); }
+  function iniciar() {
+    pronto(); setTimeout(pronto, 2500);
+    if (window.MutationObserver && document.body) new MutationObserver(pronto).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})();/*fotos-sin-repetir:fin*/
+/*sin-rayas:inicio*/;(function () {
+  var NO = /^(SCRIPT|STYLE|CODE|PRE|TEXTAREA|INPUT|SELECT|OPTION|NOSCRIPT|SVG)$/, veces = 0, espera = null;
+  function limpiar(t) {
+    return t.replace(/(\d)\s*\u2014\s*(\d)/g, '$1-$2').replace(/^(\s*)\u2014\s*/, '$1').replace(/\s*\u2014\s*([.,;:!?)])/g, '$1').replace(/\s*\u2014\s*/g, ', ').replace(/,\s*,/g, ',');
+  }
+  function pasar(raiz) {
+    if (!raiz || !document.createTreeWalker) return;
+    var w = document.createTreeWalker(raiz, 4, { acceptNode: function (n) {
+      if (n.nodeValue.indexOf('\u2014') < 0) return 2;
+      for (var p = n.parentNode; p && p.nodeType === 1; p = p.parentNode) if (NO.test(p.nodeName.toUpperCase()) || p.isContentEditable) return 2;
+      return 1; } }), n, l = [];
+    while ((n = w.nextNode())) l.push(n);
+    l.forEach(function (x) { x.nodeValue = limpiar(x.nodeValue); });
+    if (document.title.indexOf('\u2014') >= 0) document.title = document.title.replace(/\s*\u2014\s*/g, ' | ');
+  }
+  function pronto() { if (veces > 40) return; clearTimeout(espera); espera = setTimeout(function () { veces++; pasar(document.body); }, 300); }
+  function iniciar() { pasar(document.body); if (window.MutationObserver && document.body) new MutationObserver(pronto).observe(document.body, { childList: true, subtree: true, characterData: true }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})();/*sin-rayas:fin*/
+/*menu-mundos-css:inicio*/;(function () { var s = document.createElement('style'); s.id = 'az-menu-mundos'; s.textContent = ".az-mpanel{display:none}.az-cajon .az-mpanel{display:none!important}@media (min-width:901px) and (hover:hover){.az-mundos li{position:relative}.az-mpanel{display:block;visibility:hidden;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s,visibility 0s .15s;position:absolute;top:calc(100% + 6px);left:-8px;z-index:1000;width:340px;padding:16px 18px 18px;border-radius:14px;background:var(--az-barra,#12251F);color:var(--az-barra-txt,#ECE8DF);border:1px solid var(--az-linea,rgba(255,255,255,.14));border-top:3px solid var(--c);box-shadow:0 18px 44px rgba(0,0,0,.38);text-align:left;white-space:normal}.az-mpanel::before{content:'';position:absolute;left:0;right:0;top:-10px;height:10px}.az-mundos li:hover>.az-mpanel,.az-mundos li:focus-within>.az-mpanel{visibility:visible;opacity:1;transform:none;transition:opacity .15s,transform .15s}.az-mundos li:last-child>.az-mpanel,.az-mundos li:nth-last-child(2)>.az-mpanel{left:auto;right:-8px}.az-mp-t{margin:0 0 4px;font:600 15px/1.3 var(--az-fuente,inherit);color:#fff}.az-mp-t b{color:var(--c);letter-spacing:.06em;margin-right:4px}.az-mp-d{margin:0 0 12px;font-size:13.5px;line-height:1.5;color:var(--az-barra-dim,#C5CAC8)}.az-mp-l{display:grid!important;grid-template-columns:1fr 1fr;gap:2px 10px;margin:0 0 12px!important}.az-cab .az-mp-l a{display:block;padding:7px 8px;border-radius:8px;font-size:13.5px;font-weight:500;letter-spacing:0;color:#ECE8DF!important;text-decoration:none!important;white-space:normal}.az-cab .az-mp-l a:hover,.az-cab .az-mp-l a:focus-visible{background:var(--az-barra-2,rgba(255,255,255,.08))}.az-cab .az-mp-ir{display:inline-flex!important;align-items:center;min-height:40px;padding:0 16px!important;border-radius:999px;background:var(--c)!important;color:#12251F!important;font-weight:700;font-size:13.5px;letter-spacing:0;text-decoration:none!important}.az-cab .az-mp-ir:hover{filter:brightness(1.08)}}"; (document.head || document.documentElement).appendChild(s); })();/*menu-mundos-css:fin*/
+/*temas-portada:inicio*/;(function () { var s = document.createElement('style'); s.id = 'az-temas-portada'; s.textContent = "main.article.wrap .tema-grid.tema-grid:not(:has(>:nth-child(3))),.tema-grid.tema-grid:not(:has(>:nth-child(3))){grid-template-columns:repeat(auto-fit,minmax(300px,1fr))!important}.tema-hero.az-th-foto{position:relative;overflow:hidden;border-radius:20px;padding:56px 48px!important;margin-top:12px;color:#F3EFE6;background:#12251F center/cover no-repeat}.tema-hero.az-th-foto::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,36,29,.95) 0%,rgba(15,36,29,.78) 45%,rgba(15,36,29,.45) 100%)}.tema-hero.az-th-foto>*{position:relative;color:inherit!important;max-width:760px}.tema-hero.az-th-foto .az-th-cred{position:absolute;right:16px;bottom:10px;font-size:11px;opacity:.75;max-width:none}@media (max-width:700px){.tema-hero.az-th-foto{padding:36px 22px!important;border-radius:14px}}"; (document.head || document.documentElement).appendChild(s); })();;(function () {
+  if (!/^\/temas\/[^/]+\/?$/.test(location.pathname)) return;
+  var URL = 'https://cdn.jsdelivr.net/gh/aurzane08-coder/aurzane-biblioteca-tareas@main/banco/fotos_temas.json';
+  var NEUTRO = {mind: ['mind/calma', 'mind/esperanza', 'mind/meditacion'], nexus: ['nexus/campus', 'nexus/biblioteca', 'nexus/estudiantes'],
+    live: ['live/bosque', 'live/alimentacion', 'live/descanso', 'live/correr'], learn: ['learn/libros', 'learn/estudiar', 'learn/lectura'],
+    build: ['build/arquitectura', 'build/vivienda', 'build/ahorro'], general: ['general/paisaje', 'general/luz', 'general/naturaleza']};
+  function poner() {
+    var h = document.querySelector('.tema-hero'); if (!h || h.classList.contains('az-th-foto') || !window.fetch) return;
+    var txt = (h.textContent || '').toUpperCase(), mundo = 'general';
+    ['MIND', 'NEXUS', 'LIVE', 'LEARN', 'BUILD'].forEach(function (m) { if (mundo === 'general' && txt.indexOf(m) >= 0) mundo = m.toLowerCase(); });
+    fetch(URL).then(function (r) { return r.json(); }).then(function (d) {
+      var usadas = {}; Array.prototype.forEach.call(document.querySelectorAll('img'), function (i) { var m = /photo-([0-9a-f]+-[0-9a-f]+)/.exec(i.getAttribute('src') || ''); if (m) usadas[m[1]] = 1; });
+      var lista = NEUTRO[mundo].filter(function (k) { return d[k]; }).reduce(function (a, k) { return a.concat(d[k].slice(0, 30)); }, []);
+      if (!lista.length) return;
+      var slug = location.pathname.split('/')[2] || '', n = 0; for (var i = 0; i < slug.length; i++) n = (n * 31 + slug.charCodeAt(i)) % 100003;
+      for (var k = 0; k < lista.length; k++) { var id = lista[(n + k) % lista.length]; if (!usadas[id]) break; }
+      h.style.backgroundImage = 'url(https://images.unsplash.com/photo-' + id + '?w=1600&q=70&auto=format&fit=crop)';
+      h.classList.add('az-th-foto');
+      var c = document.createElement('span'); c.className = 'az-th-cred'; c.textContent = 'Foto: Unsplash'; h.appendChild(c);
+    })['catch'](function () {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', poner); else poner();
+})();/*temas-portada:fin*/
 
 /* ==== AURZANE orden (diseno/v4_orden.js) ==== */
 /* AURZANE orden (pedido de Adrián, 02/12/2026): menos ruido visual en todos los mundos.
