@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21",
+ "generado": "2026-12-22",
  "productos": [
   {
    "id": "test-personalidad",
@@ -23519,6 +23519,52 @@
    "aviso": "Contiene enlace de afiliado.",
    "img": null,
    "emoji": "📚",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "amazon-estudiar-mejor",
+   "tipo": "libro",
+   "mundo": "learn",
+   "origen": "amazon",
+   "url": "https://www.amazon.es/shop/z5464099v/list/36G18K80VGAU9?tag=z5464099v-21",
+   "titulo": "Estudiar mejor: la lista de AURZANE en Amazon",
+   "autor": "AURZANE",
+   "ganchos": [
+    "Material para estudiar mejor, según la ciencia",
+    "Lo que de verdad ayuda a concentrarse",
+    "Tu escritorio de estudio, en una lista"
+   ],
+   "texto": "Libros y material para estudiar con técnicas que funcionan: concentración, organización y descanso. Más técnicas de estudio gratis en aurzane.com.",
+   "hashtags": [
+    "TecnicasDeEstudio",
+    "Estudiar",
+    "PAU"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📝",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "amazon-tienda",
+   "tipo": "libro",
+   "mundo": "aurzane",
+   "origen": "amazon",
+   "url": "https://www.amazon.es/shop/z5464099v?tag=z5464099v-21",
+   "titulo": "La tienda de AURZANE en Amazon",
+   "autor": "AURZANE",
+   "ganchos": [
+    "Lo que recomendamos, en un solo sitio",
+    "Libros y material elegidos por un psicólogo"
+   ],
+   "texto": "Lecturas escolares, material de estudio y libros de psicología y bienestar elegidos para AURZANE.",
+   "hashtags": [
+    "Libros",
+    "Recomendados"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "🛍️",
    "alta": "2026-12-22"
   },
   {
@@ -57522,6 +57568,87 @@
    "emoji": "",
    "foto_q": "wildflowers field",
    "alta": "2026-12-16"
+  },
+  {
+   "id": "cur-c033d98a81",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Repasas lo que estudias antes de dormir?",
+   "ganchos": [
+    "¿Repasas lo que estudias antes de dormir?",
+    "¿Repasas lo que estudias antes de dormir? 🧠",
+    "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la d"
+   ],
+   "texto": "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la de largo plazo. Durante el sueño, el cerebro repasa de forma inconsciente los conocimientos adquiridos. Este proceso de consolidación nocturna afianza los recuerdos para que no se olviden fácilmente.\n\nFuente: Stickgold, 2005",
+   "hashtags": [
+    "psicologia",
+    "cerebro",
+    "sueño",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la de largo plazo.",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "cur-b42c79f411",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13766658/",
+   "titulo": "¿Funcionan las apps para el insomnio?",
+   "ganchos": [
+    "¿Funcionan las apps para el insomnio?",
+    "¿Funcionan las apps para el insomnio? 🧠",
+    "Una gran revisión científica demuestra que las intervenciones digitales mejoran notablemen"
+   ],
+   "texto": "Una gran revisión científica demuestra que las intervenciones digitales mejoran notablemente el sueño. Un reciente metaanálisis evaluó el impacto de las herramientas de salud digital en múltiples variables del descanso. Los resultados confirman que estas tecnologías son eficaces para reducir la gravedad del insomnio y mejorar la calidad del sueño.\n\nFuente: Journal of Medical Internet Research",
+   "hashtags": [
+    "psicologia",
+    "sueno",
+    "insomnio",
+    "divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una gran revisión científica demuestra que las intervenciones digitales mejoran notablemente el sueño.",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "cur-8835831053",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13759840/",
+   "titulo": "¿La hipertensión y la mente están conectadas?",
+   "ganchos": [
+    "¿La hipertensión y la mente están conectadas?",
+    "¿La hipertensión y la mente están conectadas? 🧠",
+    "Un metaanálisis reciente revela que el mindfulness reduce síntomas depresivos en pacientes"
+   ],
+   "texto": "Un metaanálisis reciente revela que el mindfulness reduce síntomas depresivos en pacientes con hipertensión. Vivir con presión arterial alta suele generar malestar psicológico. Una revisión científica reciente muestra que las técnicas de atención plena ayudan a disminuir las emociones negativas en estos pacientes.\n\nFuente: Frontiers in cardiovascular medicine",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "mindfulness",
+    "salud",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un metaanálisis reciente revela que el mindfulness reduce síntomas depresivos en pacientes con hipertensión.",
+   "alta": "2026-12-22"
   },
   {
    "id": "cur-f68ef976a2",
