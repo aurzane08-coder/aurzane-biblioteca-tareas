@@ -1,7 +1,7 @@
 name: Arreglos de la revisión completa (cabecera, fotos)
 on:
   push:
-    paths: ['ai/parches/cabecera_ancho.py', 'ai/parches/fotos_sin_repetir.py', 'ai/parches/fotos_categorias_mind.py', 'ai/parches/sin_rayas.py', 'ai/parches/menu_mundos_desplegable.py', 'ai/parches/temas_portada.py', 'ai/parches/detalles_revision.py', '.github/workflows/parche-cabecera.yml']
+    paths: ['ai/parches/cabecera_ancho.py', 'ai/parches/fotos_sin_repetir.py', 'ai/parches/fotos_categorias_mind.py', 'ai/parches/sin_rayas.py', 'ai/parches/menu_mundos_desplegable.py', 'ai/parches/temas_portada.py', 'ai/parches/detalles_revision.py', 'ai/parches/informe_compacto.py', '.github/workflows/parche-cabecera.yml']
   workflow_dispatch:
 jobs:
   p:
@@ -25,5 +25,6 @@ jobs:
           $SSH 'python3 - www' < ai/parches/menu_mundos_desplegable.py
           $SSH 'python3 - www' < ai/parches/temas_portada.py
           $SSH 'python3 - www' < ai/parches/detalles_revision.py
+          $SSH 'python3 - www' < ai/parches/informe_compacto.py
           $SSH 'python3 - www' < ai/parches/versiones.py
           for h in aurzane.com mind.aurzane.com live.aurzane.com learn.aurzane.com nexus.aurzane.com build.aurzane.com ovp.aurzane.com; do $SSH "site-tools-client domain-all update id=$h flush_cache=1 >/dev/null 2>&1" || true; done
