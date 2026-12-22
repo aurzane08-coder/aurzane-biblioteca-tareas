@@ -36,9 +36,17 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:70]
 
 
+SIN_CUPO = {'n': 0}
+
+
 def ia_json(prompt, maxt=8192):
     for _ in range(3):
         r = generar(prompt, json_mode=True, maxt=maxt, temp=0.4)
+        if not r:
+            SIN_CUPO['n'] += 1
+            if SIN_CUPO['n'] >= 3: raise SystemExit('Gemini sin cupo: se sigue en la próxima ejecución')
+            continue
+        SIN_CUPO['n'] = 0
         try: return json.loads(r)
         except Exception: time.sleep(5)
     return None
@@ -57,6 +65,13 @@ def limpiar_html(h):
     h = h.replace('—', ', ').replace('–', ', ')
     h = re.sub(r'</?(?!(p|h3|h4|ul|ol|li|strong|em|table|thead|tbody|tr|th|td|blockquote)\b)[a-z][^>]*>', '', h)
     return re.sub(r'\s(class|style|id)="[^"]*"', '', h)
+
+
+def en_espanol(h):
+    """True si a un texto «en inglés» le queda español (tildes, ñ, ¿, ¡ o palabras muy comunes)."""
+    t = re.sub(r'<[^>]+>', ' ', h)
+    marcas = len(re.findall(r'[áéíóúñ¿¡]', t)) + len(re.findall(r'\b(que|para|con|los|las|una|por|del|tu|cómo|qué)\b', t, re.I))
+    return marcas > max(8, len(t.split()) * 0.01)
 
 
 def palabras(h): return len(re.sub(r'<[^>]+>', ' ', h).split())
@@ -130,12 +145,16 @@ def adaptar_en(g):
     sl = slug(t['titulo']); ruta = os.path.join(AQUI, 'en', sl + '.json')
     if os.path.exists(ruta): return None
     RE = ('Rewrite in natural, warm English as a native writer would (not a literal translation). Adapt examples, sayings and resources to an English-speaking audience. '
+          'Translate EVERYTHING into English: every paragraph, heading, list item and every table cell and table header. No Spanish words may remain. '
           'Never use em dashes or en dashes. Keep the same HTML tags and all the content and tables. Keep citations (author, year) unchanged. Return only the HTML.')
     caps = []
     for c in g['capitulos']:
         tt = ia_json(f'Translate to natural English. Return JSON with "titulo" and "entrada". titulo: «{c["titulo"]}». entrada: «{c.get("entrada", "")}»') or {}
-        h = limpiar_html(ia_txt(RE + '\n\n' + c['html'], maxt=7000))
-        if palabras(h) < 0.7 * palabras(c['html']): print('  capítulo inglés corto:', c['titulo']); return None
+        h = ''
+        for _ in range(2):
+            h = limpiar_html(ia_txt(RE + '\n\n' + c['html'], maxt=7000))
+            if palabras(h) >= 0.7 * palabras(c['html']) and not en_espanol(h): break
+        if palabras(h) < 0.7 * palabras(c['html']) or en_espanol(h): print('  capítulo inglés corto o con español:', c['titulo']); return None
         caps.append({'titulo': tt.get('titulo', c['titulo']), 'entrada': tt.get('entrada', ''), 'html': h})
     resto = ia_json('Translate to natural English. Return JSON with "introduccion" (list), "conclusion" (list) and "pausas" (list of objects with tras, frase, autor_frase; '
                     'use the well-known English wording of real quotes; Spanish sayings become an equivalent English saying with autor_frase "Proverb").\n'

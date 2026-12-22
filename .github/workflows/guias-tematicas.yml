@@ -4,7 +4,7 @@ name: Guías temáticas (borradores)
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 1,7,13,19 * * *'
+    - cron: '17 8,14,20 * * *'   # tras el reinicio diario del cupo gratuito de Gemini (08:00 UTC)
 permissions:
   contents: write
 concurrency: guias-tematicas
