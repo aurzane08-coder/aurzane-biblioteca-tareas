@@ -40,6 +40,10 @@ RUTA = [('Día 1', 'Los cimientos y los tiempos presentes', [1, 2, 3]),
         ('Día 6', 'Phrasal verbs, conectores y vocabulario', [17, 18, 19, 41, 42, 43, 44, 45, 46]),
         ('Día 7', 'Nivel C1', [23, 24, 28, 29, 30, 31, 32, 33, 34, 35, 49, 50, 51, 52])]
 OTROS = [20, 21, 22, 36, 37]
+BLOQUES = [('cimientos', 'Los cimientos', 'The foundations', range(1, 5)), ('palabras', 'Las palabras', 'Words', range(5, 11)),
+           ('estructuras', 'Estructuras clave', 'Key structures', range(11, 23)), ('avanzado', 'Nivel avanzado', 'Advanced level', range(23, 38)),
+           ('complementos', 'Complementos por nivel', 'Extra topics by level', range(38, 53))]
+BLOQUE = {n: b for b in BLOQUES for n in b[3]}
 
 
 def slug(t):
@@ -166,6 +170,7 @@ def md_html(t, nivel_sub=2):
     h = h.replace('<table>', '<div class="tabla"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'<h2>(.*?)</h2>', lambda m: f'<h2 id="s-{slug(re.sub("<.*?>", "", m.group(1)))}">{m.group(1)}</h2>', h)
     h = h.replace('—', ', ').replace('–', ', ')
+    h = h.replace('<em>', '<em class="notranslate" translate="no">')
     return h
 
 
@@ -211,7 +216,7 @@ def ejercicio_html(cid, e):
                     frase += inline(tz) if tz.strip() else E(tz)
                     if i < len(trozos) - 1:
                         frase += f'<input class="hueco" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Hueco {i + 1}" data-sol="{E(json.dumps(sol[i], ensure_ascii=False))}">'
-                h.append(f'<li data-n="{k}"><span class="frase">{frase}</span><span class="res" aria-live="polite"></span><span class="sol" hidden>{inline(so)}</span></li>')
+                h.append(f'<li data-n="{k}"><span class="frase">{frase}</span><span class="res" aria-live="polite"></span><span class="sol notranslate" translate="no" hidden>{inline(so)}</span></li>')
                 continue
         # ítem de frase completa
         alt = [x.strip() for x in re.split(r'\s+/\s+', so_l)] if ' / ' in so_l else [so_l]
@@ -221,7 +226,7 @@ def ejercicio_html(cid, e):
         h.append(f'<li data-n="{k}"><span class="frase">{inline(it)}</span>'
                  f'<input class="frase-in" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta {k}" value="{E(previo)}"'
                  f' data-sol="{E(json.dumps(alt, ensure_ascii=False))}" data-claves="{E(json.dumps(claves, ensure_ascii=False))}">'
-                 f'<span class="res" aria-live="polite"></span><span class="sol" hidden>{inline(so)}</span></li>')
+                 f'<span class="res" aria-live="polite"></span><span class="sol notranslate" translate="no" hidden>{inline(so)}</span></li>')
     h.append('</ol><div class="ej-acc"><button type="button" class="b-comprobar">Comprobar</button><button type="button" class="b-ver">Ver soluciones</button>'
              '<button type="button" class="b-borrar">Empezar de nuevo</button><span class="marcador" aria-live="polite"></span></div></div>')
     return '\n'.join(h)
@@ -253,7 +258,7 @@ body{margin:0;background:var(--ig-bg);color:var(--ig-tx)}
 .ig-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,36,29,.95) 0%,rgba(15,36,29,.78) 45%,rgba(15,36,29,.45) 100%)}
 .ig-hero .in{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:56px 28px 44px;box-sizing:border-box}
 .ig-hero h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08;margin:.2em 0 .3em;max-width:900px;color:#fff}
-.ig-hero p{max-width:720px;font-size:1.05rem;color:#E6EFE9;margin:0}
+.ig-hero p{max-width:720px;font-size:1.05rem;color:#E6EFE9;margin:0}.ig-hero .ig-en{font-family:'Bodoni Moda',Georgia,serif;font-size:1.35rem;font-style:italic;color:#F2D06B;margin:-4px 0 14px}
 .ig-hero .migas{font-size:.85rem;color:#CFE3D8}.ig-hero .migas a{color:#F2D06B}
 .ig-hero .credito{position:absolute;right:12px;bottom:8px;font-size:.7rem;color:#DDE7E1;opacity:.85}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -264,7 +269,7 @@ body{margin:0;background:var(--ig-bg);color:var(--ig-tx)}
 .ig-wrap{max-width:1240px;margin:0 auto;padding:0 28px;box-sizing:border-box}
 .ig-franja{background:var(--ig-crema);border-bottom:1px solid var(--ig-lin)}
 .ig-franja .ig-wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;padding-top:14px;padding-bottom:14px;font-size:.88rem;color:var(--ig-tx2)}
-.ig-franja b{color:var(--ig-tx)}.ini{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ig-ac);color:#fff;font-weight:800;font-size:.8rem;margin-right:8px}
+.ig-franja b{color:var(--ig-tx)}.ig-idioma{margin-left:auto;font:inherit;font-weight:700;font-size:.85rem;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--ig-ac);background:var(--ig-sup);color:var(--ig-ac);cursor:pointer}.ini{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ig-ac);color:#fff;font-weight:800;font-size:.8rem;margin-right:8px}
 [data-tema="oscuro"] .ini{color:#0B1714}
 .ig-dos{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;padding-top:34px;padding-bottom:60px}
 .ig-lado{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:.86rem}
@@ -328,6 +333,21 @@ body{margin:0;background:var(--ig-bg);color:var(--ig-tx)}
 .ig-banda h3{font-family:'Bodoni Moda',Georgia,serif;font-size:1.6rem;margin:0 0 6px;color:#fff}.ig-banda p{margin:0;color:#DCE8E1;max-width:640px}
 .ig-banda .ig-btn{border-color:#F2D06B;color:#0F241D;background:#F2D06B}.ig-banda .credito{position:absolute;right:10px;bottom:6px;font-size:.68rem;opacity:.8}
 /* portada */
+.filtro{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;padding:16px 18px;border-radius:16px;background:var(--ig-crema);border:1px solid var(--ig-lin);margin-bottom:20px;position:sticky;top:64px;z-index:5}
+.f-niv{display:flex;flex-wrap:wrap;gap:6px}.f-niv button{font:inherit;font-weight:800;font-size:.88rem;min-height:40px;min-width:46px;padding:0 12px;border-radius:10px;border:1.5px solid var(--ig-lin);background:var(--ig-sup);color:var(--ig-tx);cursor:pointer}
+.f-niv button[class*=c-]{border-color:var(--c2);color:var(--c2)}.f-niv button[aria-pressed=true]{background:var(--ig-ac);border-color:var(--ig-ac);color:#fff}
+.f-niv button[class*=c-][aria-pressed=true]{background:var(--c2);border-color:var(--c2);color:#fff}[data-tema="oscuro"] .f-niv button[aria-pressed=true]{color:#0B1714}
+.f-sel,.f-q{display:flex;flex-direction:column;gap:4px;font-size:.78rem;font-weight:700;color:var(--ig-tx2)}
+.f-sel select,.f-q input{font:inherit;font-size:16px;min-height:40px;padding:0 10px;border-radius:10px;border:1.5px solid var(--ig-lin);background:var(--ig-sup);color:var(--ig-tx)}.f-q input{width:240px}.f-sel select{max-width:300px}
+.f-cuenta{font-weight:800;color:var(--ig-ac);margin-left:auto;align-self:center}
+.temas-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.tema-c{display:flex;flex-direction:column;gap:8px;padding:16px 18px;border-radius:14px;background:color-mix(in srgb,var(--c1) 13%,var(--ig-sup));border:1px solid var(--ig-lin);border-top:5px solid var(--c2);color:var(--ig-tx)!important;min-height:120px}
+.tema-c:hover{text-decoration:none!important;border-color:var(--c2);transform:translateY(-2px)}.tema-c[hidden]{display:none}
+.tema-c b{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:1.18rem;line-height:1.25}.tema-c .num{color:var(--c2)}
+.tc-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.tc-b{font-size:.75rem;font-weight:700;color:var(--ig-tx2)}
+.tc-pie{margin-top:auto;font-size:.8rem;font-weight:700;color:var(--ig-tx2);display:flex;justify-content:space-between}.tc-pie .pc{color:var(--ok)}
+.f-vacio{padding:26px;border-radius:14px;background:var(--ig-crema);text-align:center;font-weight:700}
+@media (max-width:700px){.filtro{position:static}.f-q input{width:100%}.f-q{flex:1 1 100%}.f-cuenta{margin-left:0}}
 .sec{padding:54px 0}.sec h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 6px}.sec .lead{color:var(--ig-tx2);max-width:760px;margin:0 0 26px}
 .sec.crema{background:var(--ig-crema)}
 .cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;max-width:900px}
@@ -417,6 +437,18 @@ function progreso(){document.querySelectorAll('[data-prog]').forEach(function(el
  document.querySelectorAll('[data-hecho]').forEach(function(el){var pre=el.dataset.hecho.split(','),n=0,b=0;Object.keys(S).forEach(function(k){if(pre.some(function(p){return k.indexOf(p+'-')===0})){n++;if(S[k]===1)b++;}});
   var tot=+el.dataset.total||0;el.textContent=b?Math.floor(100*b/(tot||n))+' %':'';});}
 progreso();
+function idioma(){var en=/googtrans=\/es\/en/.test(document.cookie);document.querySelectorAll('.ig-idioma').forEach(function(b){b.hidden=(b.dataset.idioma==='en')===en;});}
+document.querySelectorAll('.ig-idioma').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.idioma;
+ if(window.AurzaneIdiomas&&AurzaneIdiomas.elegir){AurzaneIdiomas.elegir(l);}else{var v=l==='es'?'':'/es/'+l;document.cookie='googtrans='+v+';path=/;domain=.aurzane.com;max-age='+(l==='es'?0:31536000);location.reload();}
+ setTimeout(idioma,800);});});idioma();
+var F=document.querySelector('#igFiltro');if(F){var q=F.querySelector('input'),sel=F.querySelector('select'),niv='';
+ function filtrar(){var t=(q.value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),b=sel.value,n=0;
+  document.querySelectorAll('.tema-c').forEach(function(c){var ok=(!niv||c.dataset.nivel===niv)&&(!b||c.dataset.bloque===b)&&(!t||c.dataset.q.indexOf(t)>=0);c.hidden=!ok;if(ok)n++;});
+  document.querySelector('#igCuenta').textContent=n===1?'1 tema':n+' temas';document.querySelector('#igVacio').hidden=n>0;}
+ F.querySelectorAll('[data-niv]').forEach(function(b){b.addEventListener('click',function(){niv=b.dataset.niv;F.querySelectorAll('[data-niv]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});filtrar();});});
+ q.addEventListener('input',filtrar);sel.addEventListener('change',filtrar);
+ document.querySelector('#igLimpiar').addEventListener('click',function(){q.value='';sel.value='';niv='';F.querySelectorAll('[data-niv]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.niv===''?'true':'false');});filtrar();});
+ filtrar();}
 if(location.hash&&/^#cuaderno-/.test(location.hash)){var d=document.querySelector(location.hash);if(d)d.open=true;}
 document.querySelectorAll('a[href^="#cuaderno-"]').forEach(function(a){a.addEventListener('click',function(){var d=document.querySelector(a.getAttribute('href'));if(d)d.open=true;});});
 })();
@@ -456,7 +488,8 @@ def hero(titulo, sub, f, migas, chips=''):
 
 
 FRANJA = (f'<div class="ig-franja"><div class="ig-wrap"><span><span class="ini">AZ</span><b>Revisado por el equipo de AURZANE</b></span>'
-          f'<span>Edición {ANIO}</span><span>Gratis y sin registro: tu progreso se guarda en este navegador</span></div></div>')
+          f'<span>Edición {ANIO}</span><span>Gratis y sin registro: tu progreso se guarda en este navegador</span>'
+          '<button type="button" class="ig-idioma" data-idioma="en" lang="en">Read in English</button><button type="button" class="ig-idioma" data-idioma="es" hidden>Ver en español</button></div></div>')
 MIGA0 = '<a href="https://learn.aurzane.com/">LEARN</a> › <a href="/ingles/">Inglés</a>'
 
 
@@ -527,6 +560,52 @@ def pagina_simple(clave, titulo, sub, md, url, migas, tit_seo, desc):
                       '<div class="ig-wrap ig-dos">', lado, '<article class="teoria">', hh, '</article></div></main>', pie()])
 
 
+PV = json.load(open(os.path.join(AQUI, 'phrasal.json'), encoding='utf-8'))   # [día, verbo, significado, ejemplo, _]
+
+
+def pagina_phrasal():
+    f = foto('phrasal'); url = f'{BASE}vocabulario/phrasal-verbs/'
+    t = 'Los 200 phrasal verbs más útiles en inglés'
+    desc = 'Los 200 phrasal verbs más útiles con su significado en español, un ejemplo de cada uno y ejercicios que se corrigen solos, en 20 bloques de 10.'
+    ld = {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': t, 'description': desc, 'url': url, 'inLanguage': 'es', 'isAccessibleForFree': True,
+          'educationalLevel': 'A2 a C1', 'author': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}, 'image': f['url']}
+    intro = ('<h2 id="s-que-son">Qué es un phrasal verb</h2><p>Un <em class="notranslate" translate="no">phrasal verb</em> es un verbo seguido de una o dos partículas (<em class="notranslate" translate="no">up, out, off, on, in, over…</em>) '
+             'que juntos forman un significado nuevo, muchas veces imposible de deducir: <em class="notranslate" translate="no">give</em> es «dar», pero <em class="notranslate" translate="no">give up</em> es «rendirse». '
+             'Son la diferencia entre un inglés de libro y el que se oye en la calle, en las series y en el trabajo.</p>'
+             '<h3>Cómo aprenderlos</h3><ol><li><strong>Diez al día</strong>, siempre con su ejemplo: el significado se fija mejor dentro de una frase.</li>'
+             '<li><strong>Pruébate sin mirar</strong> con los dos ejercicios de cada bloque.</li><li><strong>Repasa</strong> los que falles a los 3 y a los 7 días.</li>'
+             '<li><strong>Úsalos</strong>: escribe una frase tuya con cada uno.</li></ol>'
+             '<p>Separables e inseparables: en muchos el objeto puede ir en medio (<em class="notranslate" translate="no">turn the light off</em>), y si es un pronombre tiene que ir en medio '
+             '(<em class="notranslate" translate="no">turn it off</em>, nunca <em class="notranslate" translate="no">turn off it</em>). Lo tienes explicado en el tema de phrasal verbs.</p>')
+    cuerpo = [intro]; indice = [('s-que-son', 'Qué es un phrasal verb')]
+    for d in range(1, 21):
+        filas = [r for r in PV if r[0] == d]
+        tabla = ('<div class="tabla"><table><thead><tr><th>Phrasal verb</th><th>Significado</th><th>Ejemplo</th></tr></thead><tbody>'
+                 + ''.join(f'<tr><td><strong class="notranslate" translate="no">{E(r[1])}</strong></td><td>{E(r[2])}</td><td><em class="notranslate" translate="no">{E(r[3])}</em></td></tr>' for r in filas)
+                 + '</tbody></table></div>')
+        a = {'letra': 'A', 'enunciado': 'Escribe el phrasal verb que significa…', 'nota': '', 'items': [r[2] for r in filas], 'respuestas': [r[1] for r in filas]}
+        bi, br = [], []
+        for r in filas:
+            p = r[1].split()[-1]
+            ms = list(re.finditer(r'\b' + re.escape(p) + r'\b', r[3], re.I))
+            if ms:
+                m = ms[-1]; bi.append(r[3][:m.start()] + '___' + r[3][m.end():]); br.append(p)
+        b = {'letra': 'B', 'enunciado': 'Completa con la partícula que falta.', 'nota': '', 'items': bi, 'respuestas': br}
+        cid = f'pv{d}'
+        cuerpo.append(f'<h2 id="s-bloque-{d}">Bloque {d}: del {filas[0][1]} al {filas[-1][1]}</h2>{tabla}'
+                      f'<details class="cuaderno" id="cuaderno-pv{d}" data-cuaderno="{cid}"><summary><span class="cq-n">Bloque {d}</span><span class="cq-t">Pruébate</span>'
+                      f'<span class="cq-m">{len(a["items"]) + len(bi)} ejercicios</span><span class="cq-p" data-prog="{cid}"></span></summary><div class="cq-cuerpo">'
+                      + ejercicio_html(cid, a) + ejercicio_html(cid, b) + '</div></details>')
+        indice.append((f's-bloque-{d}', f'Bloque {d}'))
+    lado = ('<aside class="ig-lado" aria-label="Contenido"><div class="prog"><b>Tu progreso</b><span id="igBarraT">Aún sin empezar</span><div class="barra"><i id="igBarra"></i></div></div>'
+            '<b>En esta página</b><ol>' + ''.join(f'<li><a href="#{a}">{E(x)}</a></li>' for a, x in indice) + '</ol></aside>')
+    chips = '<div class="chips"><span class="niv verde">A2 a C1</span><span class="chip">200 phrasal verbs</span><span class="chip">400 ejercicios con solución</span></div>'
+    return '\n'.join([cabeza(t + ' | AURZANE LEARN', desc, url, f['url'], ld), '<main class="ig">',
+                      hero(t, E('Con su significado, un ejemplo real y ejercicios que se corrigen solos. Diez al día y en 20 días los tienes.'), f,
+                           MIGA0 + ' › <a href="/ingles/#vocabulario">Vocabulario</a>', chips), FRANJA,
+                      '<div class="ig-wrap ig-dos">', lado, '<article class="teoria">', '\n'.join(cuerpo), '</article></div></main>', pie()])
+
+
 def portada():
     f = foto('portada')
     ncuad = sum(len(c['cuadernos']) for c in D['capitulos'])
@@ -539,6 +618,7 @@ def portada():
     h = [cabeza('Gramática inglesa completa de A1 a C1, gratis y con ejercicios | AURZANE LEARN', desc, BASE, f['url'], ld), '<main class="ig">',
          f'<section class="ig-hero" style="background-image:url(\'{E(f["url"])}\');min-height:520px"><div class="in"><div class="migas"><a href="https://learn.aurzane.com/">LEARN</a> › Inglés</div>'
          '<h1>Toda la gramática inglesa, de A1 a C1, explicada en español</h1>'
+         '<p class="ig-en notranslate" translate="no" lang="en">The complete English grammar, from A1 to C1. Explained step by step, with exercises that correct themselves.</p>'
          '<p>Entiende cómo se construye el inglés, tema a tema: idea clave, forma, uso, ejemplos y los errores típicos de quien habla español. Cada tema trae su cuaderno de ejercicios, que se corrige solo.</p>'
          f'<div class="cifras"><div><span class="cifra">{len(D["capitulos"])}</span><small>temas de gramática</small></div><div><span class="cifra">{ncuad}</span><small>cuadernos de ejercicios</small></div>'
          f'<div><span class="cifra">{redondo(nitems)}</span><small>ejercicios con solución</small></div><div><span class="cifra">12</span><small>hojas de resumen</small></div></div>'
@@ -559,14 +639,27 @@ def portada():
         lis = ''.join(f'<li><a href="/ingles/gramatica/{CAP[n]["slug"]}/">{E(CAP[n]["titulo"])}</a><span class="ok" data-hecho="{",".join("c" + str(q["n"]) for q in CAP[n]["cuadernos"])}" data-total="{sum(len(e["items"]) for q in CAP[n]["cuadernos"] for e in q["ejercicios"])}"></span></li>' for n in caps)
         h.append(f'<div class="dia" style="background-image:url(\'{E(fd["url"])}\')"><span class="credito">Foto: {E(fd["autor"])} / Unsplash</span><span class="d">{d}</span><h3>{E(tit)}</h3><ul>{lis}</ul></div>')
     h.append('</div></div></section>')
-    # niveles
-    h.append('<section class="sec" id="niveles"><div class="ig-wrap"><h2>Todos los temas por nivel</h2><p class="lead">Ordenados según el Marco Común Europeo. Los niveles son orientativos: muchos temas empiezan en un nivel y se profundizan en los siguientes.</p><div class="niveles">')
-    for nv, (nom, que, col) in NIV_INFO.items():
-        caps = [c for c in D['capitulos'] if c['nivel'] == nv]
-        temas = ''.join(f'<a class="tema" href="/ingles/gramatica/{c["slug"]}/"><span class="num">{c["n"]}</span><span>{E(c["titulo"])}</span>'
-                        f'<span class="pc" data-hecho="{",".join("c" + str(q["n"]) for q in c["cuadernos"])}" data-total="{sum(len(e["items"]) for q in c["cuadernos"] for e in q["ejercicios"])}"></span></a>' for c in caps)
-        h.append(f'<details class="nivel c-{col}"{" open" if nv == "A1" else ""}><summary><span class="nn">{nv}</span><span class="nt"><b>{nom}</b><span>{que} {len(caps)} temas.</span></span></summary><div class="temas">{temas}</div></details>')
-    h.append('</div></div></section>')
+    # temas con filtro por nivel, bloque y búsqueda
+    h.append('<section class="sec" id="niveles"><div class="ig-wrap"><h2>Todos los temas</h2><p class="lead">Filtra por nivel del Marco Común Europeo, por bloque o escribe lo que buscas (por ejemplo «pasiva», «would» o «preposiciones»). Los niveles son orientativos: muchos temas empiezan en un nivel y se profundizan en los siguientes.</p>')
+    h.append('<div class="filtro" id="igFiltro" role="search"><div class="f-niv" role="group" aria-label="Nivel"><button type="button" data-niv="" aria-pressed="true">Todos</button>'
+             + ''.join(f'<button type="button" class="c-{v[2]}" data-niv="{k}" aria-pressed="false" title="{E(v[0])}">{k}</button>' for k, v in NIV_INFO.items()) + '</div>'
+             '<label class="f-sel"><span>Bloque</span><select aria-label="Bloque"><option value="">Todos los bloques</option>'
+             + ''.join(f'<option value="{k}">{E(es)} · {E(en)}</option>' for k, es, en, _ in BLOQUES) + '</select></label>'
+             '<label class="f-q"><span>Buscar</span><input type="search" placeholder="Pasiva, would, artículos…" aria-label="Buscar un tema"></label>'
+             '<span class="f-cuenta" id="igCuenta" aria-live="polite"></span><button type="button" class="ig-btn" id="igLimpiar">Quitar filtros</button></div>')
+    h.append('<div class="temas-g">')
+    for c in D['capitulos']:
+        col = NIV_INFO[c['nivel']][2]; bl = BLOQUE[c['n']]
+        tot = sum(len(e['items']) for q in c['cuadernos'] for e in q['ejercicios'])
+        qtxt = unicodedata.normalize('NFKD', (c['titulo'] + ' ' + ' '.join(re.findall(r'^#{1,5} \*\*(.+?)\*\*', '\n'.join(b['md'] for b in c['bloques'] if b['tipo'] == 'teoria'), re.M))).lower()).encode('ascii', 'ignore').decode()
+        h.append(f'<a class="tema-c c-{col}" href="/ingles/gramatica/{c["slug"]}/" data-nivel="{c["nivel"]}" data-bloque="{bl[0]}" data-q="{E(qtxt)}">'
+                 f'<span class="tc-top"><span class="niv {col}">{RANGO.get(c["n"], c["nivel"])}</span><span class="tc-b">{E(bl[1])}</span></span>'
+                 f'<b><span class="num">{c["n"]}.</span> {E(c["titulo"])}</b>'
+                 f'<span class="tc-pie">{tot} ejercicios<span class="pc" data-hecho="{",".join("c" + str(q["n"]) for q in c["cuadernos"])}" data-total="{tot}"></span></span></a>' if tot else
+                 f'<a class="tema-c c-{col}" href="/ingles/gramatica/{c["slug"]}/" data-nivel="{c["nivel"]}" data-bloque="{bl[0]}" data-q="{E(qtxt)}">'
+                 f'<span class="tc-top"><span class="niv {col}">{RANGO.get(c["n"], c["nivel"])}</span><span class="tc-b">{E(bl[1])}</span></span>'
+                 f'<b><span class="num">{c["n"]}.</span> {E(c["titulo"])}</b><span class="tc-pie">Teoría y ejemplos</span></a>')
+    h.append('</div><p class="f-vacio" id="igVacio" hidden>No hay temas con esos filtros. Prueba con otra palabra o pulsa «Quitar filtros».</p></div></section>')
     # resúmenes y vocabulario
     h.append('<section class="sec crema" id="resumenes"><div class="ig-wrap"><h2>Hojas de resumen</h2><p class="lead">Una página por bloque para repasar antes de pasar al siguiente nivel o antes de un examen.</p><div class="tarjetas">')
     for hj in D['hojas']:
@@ -577,6 +670,8 @@ def portada():
     for ap in D['apendices']:
         ft = foto(f'ap-{ap["letra"]}', 700)
         h.append(f'<a class="tarjeta" href="/ingles/vocabulario/{AP_SLUG[ap["letra"]]}/" style="background-image:url(\'{E(ft["url"])}\')"><span class="credito">Foto: {E(ft["autor"])}</span><div><small>Lista {ap["letra"]}</small><b>{E(ap["titulo"].capitalize())}</b></div></a>')
+    fpv = foto('phrasal-tarjeta', 700)
+    h.append(f'<a class="tarjeta" href="/ingles/vocabulario/phrasal-verbs/" style="background-image:url(\'{E(fpv["url"])}\')"><span class="credito">Foto: {E(fpv["autor"])}</span><div><small>200 con ejercicios</small><b>Phrasal verbs más útiles</b></div></a>')
     h.append('</div></div></section>')
     # oficiales
     OF = [('azul', 'Test your English (Cambridge)', 'Test gratuito de 25 preguntas para saber tu nivel y qué examen te conviene.', 'https://www.cambridgeenglish.org/test-your-english/'),
@@ -625,6 +720,8 @@ def main():
             f'ap-p-{ap["letra"]}', t, dd + ' Aprende diez al día y repásalas a los 3 y a los 7 días.', ap['texto'], url,
             MIGA0 + ' › <a href="/ingles/#vocabulario">Vocabulario</a>', t + ' con traducción', dd))
         urls.append(url)
+    d = os.path.join(SAL, 'vocabulario', 'phrasal-verbs'); os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(pagina_phrasal()); urls.append(f'{BASE}vocabulario/phrasal-verbs/')
     open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(portada())
     hoy = datetime.date.today().isoformat()
     open(os.path.join(SAL, 'sitemap.xml'), 'w', encoding='utf-8').write(
