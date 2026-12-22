@@ -94,9 +94,13 @@ if ($modo === 'depurar') {   // 22/12/2026 (Adrián: «hacer una limpia de corre
   }
   $guardar('enviados.json', $env);
   $tasa = []; foreach ($porPais as $p => $k) $tasa[$p] = "$k de " . ($envPais[$p] ?? 0);
+  $GRATIS = '/@(gmail|googlemail|hotmail|outlook|live|yahoo|ymail|icloud|me|msn|aol|protonmail|uol|bol|terra|ig|zipmail)\./';
+  $tipo = ['rebotes' => ['gratuito' => 0, 'propio' => 0], 'enviados' => ['gratuito' => 0, 'propio' => 0], 'pendientes' => ['gratuito' => 0, 'propio' => 0]];
+  foreach ($env as $m => $x) if (empty($x['error'])) { $t = preg_match($GRATIS, $m) ? 'gratuito' : 'propio'; $tipo['enviados'][$t]++; if (!empty($x['rebote'])) $tipo['rebotes'][$t]++; }
+  foreach ($cat as $c) { $m = strtolower(trim($c['correo'])); if (!isset($env[$m]) && !isset($bajas[$m])) $tipo['pendientes'][preg_match($GRATIS, $m) ? 'gratuito' : 'propio']++; }
   echo json_encode(['rebotes_brevo_30_dias' => count(array_filter($rebotes, fn($r) => $r['ev'] !== 'softBounces')), 'rebotes_suaves' => count(array_filter($rebotes, fn($r) => $r['ev'] === 'softBounces')),
     'enviados_marcados_como_rebote' => $marc, 'rebotes_por_pais' => $tasa, 'dominios_que_rebotan' => count($dom_malo), 'dominios_revisados' => count($mx),
-    'pendientes_apartados' => $apart], JSON_UNESCAPED_UNICODE) . "\n";
+    'pendientes_apartados' => $apart, 'por_tipo_de_correo' => $tipo], JSON_UNESCAPED_UNICODE) . "\n";
   exit;
 }
 
