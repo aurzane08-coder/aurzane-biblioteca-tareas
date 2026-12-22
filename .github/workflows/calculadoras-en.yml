@@ -18,7 +18,7 @@ jobs:
       SG_PASS: ${{ secrets.SG_PASS }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      MAX: '3'
+      MAX: '8'
     steps:
       - uses: actions/checkout@v4
       - name: SSH

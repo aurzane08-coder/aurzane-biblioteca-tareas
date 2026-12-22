@@ -15,7 +15,7 @@ SSH = os.environ.get('SSH', ''); DEST = os.environ.get('SG_DEST', '')
 HOY = datetime.date.today().isoformat()
 EST_F = os.path.join(R, 'estado.json'); EST = json.load(open(EST_F)) if os.path.exists(EST_F) else {}
 MAX = int(os.environ.get('MAX', '3'))
-VERSION = '2'   # al subirla se rehacen todas (21/12/2026: las categorías de las listas también se traducen)
+VERSION = '3'   # 22/12/2026: cifras con coma decimal ya no dejan textos en español; al subirla se rehacen todas (21/12/2026: las categorías de las listas también se traducen)
 CALC = [('live.aurzane.com', 'calculadora-imc', 'bmi-calculator'), ('live.aurzane.com', 'calculadora-calorias', 'calorie-calculator'),
         ('live.aurzane.com', 'calculadora-embarazo', 'pregnancy-due-date-calculator'), ('live.aurzane.com', 'calculadora-porcentajes', 'percentage-calculator'),
         ('live.aurzane.com', 'calculadora-edad', 'age-calculator'), ('live.aurzane.com', 'calculadora-interes-compuesto', 'compound-interest-calculator'),
@@ -87,9 +87,15 @@ def traducir_lote(textos, nombre):
     return None
 
 
+def cifras(t):
+    # las cifras se comparan sin separadores: «18,5» y «18.5», o «2.601» y «2,601», son la misma (22/12/2026: antes se
+    # rechazaban y la respuesta se quedaba en español en las calculadoras en inglés)
+    return sorted(re.sub(r'[.,]', '', n) for n in NUM.findall(re.sub(r'\$\{[^}]*\}|<[^>]*>', '', t)))
+
+
 def ok_seg(es, en):
     return (isinstance(en, str) and TAGS.findall(es) == TAGS.findall(en) and sorted(VARS.findall(es)) == sorted(VARS.findall(en))
-            and sorted(NUM.findall(re.sub(r'\$\{[^}]*\}|<[^>]*>', '', es))) == sorted(NUM.findall(re.sub(r'\$\{[^}]*\}|<[^>]*>', '', en)))
+            and cifras(es) == cifras(en)
             and es.startswith(' ') == en.startswith(' ') and es.endswith(' ') == en.endswith(' ') and ('\n' not in en.strip() or '\n' in es))
 
 
