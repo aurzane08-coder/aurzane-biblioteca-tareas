@@ -411,7 +411,7 @@ def cabeza(titulo, desc, url, img, ld, extra=''):
 
 def pie():
     v = hashlib.md5((CSS + JS).encode()).hexdigest()[:8]
-    return (f'<footer class="ig-pie"><div class="ig-wrap">© {ANIO} Adrián Sánchez Samaniego y AURZANE. Todos los derechos reservados. '
+    return (f'<footer class="ig-pie"><div class="ig-wrap">© {ANIO} AURZANE. Todos los derechos reservados. '
             '<a href="/ingles/">Inglés</a> · <a href="https://learn.aurzane.com/">LEARN</a> · <a href="https://aurzane.com/privacidad.html">Privacidad</a> · '
             '<a href="https://aurzane.com/contacto.html">Contacto</a></div></footer>'
             f'<script src="/ingles/ingles.js?v={v}" defer></script></body></html>')
@@ -422,7 +422,7 @@ def hero(titulo, sub, f, migas, chips=''):
             f'<h1>{E(titulo)}</h1><p>{sub}</p>{chips}</div><span class="credito">Foto: {E(f["autor"])} / Unsplash</span></section>')
 
 
-FRANJA = (f'<div class="ig-franja"><div class="ig-wrap"><span><span class="ini">AS</span><b>Escrito y revisado por Adrián Sánchez Samaniego</b>, psicólogo clínico</span>'
+FRANJA = (f'<div class="ig-franja"><div class="ig-wrap"><span><span class="ini">AZ</span><b>Revisado por el equipo de AURZANE</b></span>'
           f'<span>Edición {ANIO}</span><span>Gratis y sin registro: tu progreso se guarda en este navegador</span></div></div>')
 MIGA0 = '<a href="https://learn.aurzane.com/">LEARN</a> › <a href="/ingles/">Inglés</a>'
 
@@ -450,7 +450,7 @@ def pagina_capitulo(c, previo, siguiente):
     titulo = f'{c["titulo"]} en inglés: explicación y ejercicios con soluciones' if nitems else f'{c["titulo"]} en inglés: explicación con ejemplos'
     ld = {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': titulo, 'description': desc, 'url': url, 'inLanguage': 'es',
           'educationalLevel': RANGO.get(c['n'], c['nivel']), 'learningResourceType': 'Explicación y ejercicios', 'isAccessibleForFree': True,
-          'teaches': c['titulo'], 'author': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego'},
+          'teaches': c['titulo'], 'author': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'},
           'publisher': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}, 'image': f['url']}
     cuerpo = []; indice = []
     for b in c['bloques']:
@@ -484,7 +484,7 @@ def pagina_capitulo(c, previo, siguiente):
 def pagina_simple(clave, titulo, sub, md, url, migas, tit_seo, desc):
     f = foto(clave)
     ld = {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': tit_seo, 'description': desc, 'url': url, 'inLanguage': 'es',
-          'isAccessibleForFree': True, 'author': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego'}, 'image': f['url']}
+          'isAccessibleForFree': True, 'author': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}, 'image': f['url']}
     hh = md_html(md)
     indice = [(m.group(1), re.sub('<.*?>', '', m.group(2))) for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', hh)]
     lado = ('<aside class="ig-lado" aria-label="Contenido">' + ('<b>En esta página</b><ol>' + ''.join(f'<li><a href="#{a}">{E(t)}</a></li>' for a, t in indice) + '</ol>' if indice else '')
