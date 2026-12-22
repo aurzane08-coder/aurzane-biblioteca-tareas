@@ -2292,6 +2292,10 @@ try:
     _mp = os.path.join(SALIDA, 'datos', 'app', 'modulos.json'); _mods = json.load(open(_mp, encoding='utf-8'))
     for _k, _v in _conf.items():
         if isinstance(_v, dict) and _v.get('requiere') and not os.path.exists(os.path.join(SALIDA, _v['requiere'])): _mods[_k] = {'n': 0}
+    # contenido de cada sección en JSON para las pantallas propias de la app (22/12/2026)
+    import secciones_app
+    for _k in secciones_app.generar(SALIDA, _conf):
+        if _mods.get(_k, {}).get('n'): _mods[_k]['nativa'] = 1
     open(_mp, 'w', encoding='utf-8').write(json.dumps(_mods, ensure_ascii=False, separators=(',', ':')))
     print('Secciones de la app activas:', sorted(k for k, v in _mods.items() if v.get('n')))
 except Exception as _ex: print('modulos:', _ex)
