@@ -39,8 +39,11 @@ def ejercicios(c):
                 R[x.group(1)] = ' '.join(x.group(2).split()).rstrip(' -')
             continue
         letra, enun, resto = m.group(1), m.group(2).strip(), m.group(3).strip()
+        linea = re.sub(r'^\s*(?:-\s*)?(?:#{3,6} )?\*\*[A-Z]\.\s*', '', m.group(0))
         items = numerados(bloque)
         texto_libre = ' '.join((resto + ' ' + re.sub(r'^\s*\d+\..*$', '', bloque, flags=re.M)).split())
+        if items:   # el enunciado entero, aunque venga en varias negritas (**At, on o** **_in_** **(tiempo).**)
+            enun, resto = ' '.join(re.sub(r'\*\*', ' ', linea).split()), ''
         ej.append({'letra': letra, 'enunciado': enun.rstrip('.') + '.', 'nota': texto_libre if not items else resto, 'items': items})
     if not ej:
         partes = re.split(RESP, c, maxsplit=1, flags=re.M)
