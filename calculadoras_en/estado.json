@@ -1,51 +1,54 @@
 {
  "calculadora-imc": {
-  "huella": "7e3381a202757e30",
+  "huella": "5c5613edc5b0f6bf",
   "ok": true,
-  "fecha": "2026-12-21",
-  "nota": 8,
+  "fecha": "2026-12-22",
+  "nota": 9,
   "en": "https://live.aurzane.com/en/bmi-calculator/"
  },
  "calculadora-calorias": {
-  "huella": "44f32000744cb6a0",
+  "huella": "e7edb3d4f60241ad",
   "ok": true,
   "fecha": "2026-12-22",
-  "nota": 8,
+  "nota": 9,
   "en": "https://live.aurzane.com/en/calorie-calculator/"
  },
  "calculadora-embarazo": {
-  "huella": "ff89769214fc3a02",
-  "ok": true,
-  "fecha": "2026-12-21",
-  "nota": 9,
-  "en": "https://live.aurzane.com/en/pregnancy-due-date-calculator/"
+  "huella": "ced581ca02c0d8c6",
+  "ok": false,
+  "fecha": "2026-12-22",
+  "nota": 5,
+  "sin": [
+   "Imagina que tu última regla fue el uno de marzo y tu ciclo dura veintiocho días exactos; la calculadora sumará los días correspondientes para señalar el final de la semana cuarenta. Recuerda que este número es una orientación estadística y no una cita inamovible, ya que cada feto madura a su propio ritmo dentro de los márgenes considerados normales.",
+   "Es exacta al cien por cien la fecha probable de parto calculada?"
+  ]
  },
  "calculadora-porcentajes": {
-  "huella": "15d919d90247712b",
+  "huella": "a3c81f9372ddba40",
   "ok": true,
-  "fecha": "2026-12-21",
-  "nota": 8,
+  "fecha": "2026-12-22",
+  "nota": 10,
   "en": "https://live.aurzane.com/en/percentage-calculator/"
  },
  "calculadora-edad": {
-  "huella": "3eb11bc6cd110301",
+  "huella": "587f4ed212c3f91f",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 8,
   "en": "https://live.aurzane.com/en/age-calculator/"
  },
  "calculadora-dias-entre-fechas": {
-  "huella": "e26a6f9f30483d3f",
+  "huella": "e4d24dbf58291cd7",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 10,
   "en": "https://live.aurzane.com/en/days-between-dates-calculator/"
  },
  "calculadora-agua": {
-  "huella": "35923dfb76f8a562",
+  "huella": "977ae1e206ccfbb8",
   "ok": true,
   "fecha": "2026-12-22",
-  "nota": 8,
+  "nota": 10,
   "en": "https://live.aurzane.com/en/water-intake-calculator/"
  }
 }
