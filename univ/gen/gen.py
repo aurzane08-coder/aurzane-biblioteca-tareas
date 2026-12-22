@@ -2117,6 +2117,35 @@ def pagina_ia():
     return sum(len(v) for v in por_grupo.values())
 
 
+def futuro_app():
+    """El futuro de cada carrera en la app (22/12/2026): para cada profesión ESCO, su grupo de trabajo (CIUO-08) y su exposición
+    a la IA generativa (OIT 2025); para cada país, el salario medio y la variación del empleo de cada grupo. La app los cruza con
+    las salidas profesionales de cada carrera. Sale en datos/app/futuro.json."""
+    I, E, S, M = _sec('ia_ilo.json'), _sec('esco.json'), _sec('salarios.json'), _sec('empleo.json')
+    if not E or not I: return 0
+    o = {}
+    for u, x in E['ocupaciones'].items():
+        isco = x.get('isco') or ''
+        g = _grad((I['isco'].get(isco) or {}).get('gradiente'))
+        if isco: o[u.rsplit('/', 1)[-1]] = [isco[:1], g[0] if g else -1]
+    iso2 = {}
+    for c, nm in _NOM_ISO3.items():
+        if nm in PAISES: iso2[c] = PAISES[nm][0]
+    sal, dem = {}, {}
+    for c, v in ((S or {}).get('paises') or {}).items():
+        if c not in iso2: continue
+        g = {k: [x.get('local'), x.get('ppa')] for k, x in v.items() if k in ('1', '2', '3') and x.get('local')}
+        if len(g) >= 2: sal[iso2[c]] = {'anio': max(x.get('local_anio') or 0 for k, x in v.items() if k in g), 'g': g}
+    for c, v in ((M or {}).get('paises') or {}).items():
+        if c not in iso2: continue
+        g = {k: x['var_pct'] for k, x in v.items() if k in ('1', '2', '3') and 'var_pct' in x}
+        if g: dem[iso2[c]] = {'a0': next(iter(v.values())).get('antes'), 'a1': next(iter(v.values())).get('anio'), 'g': g}
+    d = {'niveles': [[et, col, ex] for _, et, col, ex in _GRAD], 'grupos': {k: v for k, v in ((S or {}).get('grupos') or {}).items() if k in ('1', '2', '3')},
+         'o': o, 'sal': sal, 'dem': dem, 'fuentes': ['OIT, índice de exposición a la IA generativa (2025)', 'OIT ILOSTAT: ingresos y empleo por ocupación', 'ESCO, Comisión Europea']}
+    escribir('datos/app/futuro.json', json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+    return len(o)
+
+
 def pagina_competencias():
     """Lo que necesitas: las competencias esenciales de cada profesión (ESCO, en español), agrupadas por tipo de trabajo (CIUO-08)."""
     E = _sec('esco.json'); S = _sec('salarios.json') or {}
@@ -2284,6 +2313,7 @@ comparar()
 anunciate()
 acerca()
 print("Preparar el acceso:", acceso_pagina(), "países")
+print('Futuro de las carreras para la app:', futuro_app(), 'profesiones')
 print('Secciones: salarios', pagina_salarios(), '· demanda', pagina_demanda(), '· IA', pagina_ia(), '· competencias', pagina_competencias())
 print('Guías: emergentes', pagina_guia('emergentes'), '· idiomas', pagina_guia('idiomas'), '· digitales', pagina_guia('digitales'), '· certificaciones', pagina_guia('certificaciones'), '· crecimiento', pagina_crecimiento())
 # una sección de la app con «requiere» solo se activa si su página se ha generado (sin datos sigue «Pronto»)
