@@ -1,15 +1,18 @@
 {
- "fecha": "2026-12-21T15:56:47.340Z",
- "fallos": [],
- "avisos": [],
+ "fecha": "2026-12-22T14:33:05.758Z",
+ "fallos": [
+  "Mapa https://nexus.aurzane.com/sitemap-universidades.xml · 202 false"
+ ],
+ "avisos": [
+  "Desafío anti-robots de SiteGround en https://aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://mind.aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://nexus.aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://live.aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://learn.aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://build.aurzane.com/",
+  "Desafío anti-robots de SiteGround en https://ovp.aurzane.com/"
+ ],
  "bien": [
-  "Portada https://aurzane.com/ · 200",
-  "Portada https://mind.aurzane.com/ · 200",
-  "Portada https://nexus.aurzane.com/ · 200",
-  "Portada https://live.aurzane.com/ · 200",
-  "Portada https://learn.aurzane.com/ · 200",
-  "Portada https://build.aurzane.com/ · 200",
-  "Portada https://ovp.aurzane.com/ · 200",
   "Portada https://aurzane.com/biblioteca/ · 200",
   "Test: resultado · 7 preguntas",
   "Test: botón «Ver resultado» lleva al resultado",
@@ -17,7 +20,6 @@
   "Test: la IA responde · 200 ok",
   "404 propia · 404",
   "Mapa https://aurzane.com/sitemap-paginas.xml · 200 true",
-  "Mapa https://nexus.aurzane.com/sitemap-universidades.xml · 200 true",
   "Mapa https://mind.aurzane.com/sitemap-paginas.xml · 200 true",
   "Mapa https://aurzane.com/robots.txt · 200 true",
   "AVIF servido · image/avif"
