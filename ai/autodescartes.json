@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-22",
+  "id": "pmc-PMC13893444",
+  "tipo": "estudio",
+  "titulo": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13893444",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13893444.1/PMC13893444.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-22",
   "id": "pmc-PMC13889786",
   "tipo": "estudio",
   "titulo": "Coffee genomics: recent approaches toward improved cup quality and climate resilience",
@@ -3251,17 +3262,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13799534.1/PMC13799534.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "oa-W7221047192",
-  "tipo": "libro",
-  "titulo": "Statistics in Psychological Science",
-  "url": "https://doi.org/10.25885/4d0d-q036",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-cognicion-neurociencia-aprendizaje-adolescente-educacion-sup/cognicio"
   ]
  }
 ]
