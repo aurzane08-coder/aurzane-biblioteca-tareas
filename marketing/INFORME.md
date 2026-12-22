@@ -5,10 +5,10 @@ Actualizado: 2026-12-22. Clics de personas (sin bots ni vistas previas) que entr
 | Red | Publicaciones | Clics |
 |---|---|---|
 | telegram | 234 | 95 |
-| bluesky | 152 | 818 |
-| mastodon | 152 | 797 |
+| bluesky | 152 | 823 |
+| mastodon | 152 | 807 |
 | instagram | 209 | 0 |
-| facebook | 208 | 290 |
+| facebook | 208 | 292 |
 | threads | 0 | 0 |
 | pinterest | 101 | 2 |
 
@@ -24,8 +24,8 @@ Actualizado: 2026-12-22. Clics de personas (sin bots ni vistas previas) que entr
 | calc-calorias | 27 |
 | curso-neuro | 25 |
 | test-personalidad | 25 |
+| test-ansiedad | 25 |
 | calc-sueldo | 24 |
-| test-ansiedad | 24 |
 | calc-reforma | 24 |
 | test-satisfaccion | 23 |
 | calc-embarazo | 21 |
