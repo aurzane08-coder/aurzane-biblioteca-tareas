@@ -5,7 +5,7 @@ o fuera de la vista. Arreglo por anchos (solo escritorio; el móvil ya tiene su 
   - el subtítulo en español de cada mundo («Mente y tests», «Universidades y carreras»…) se ve siempre (Adrian, 22/12/2026);
   - hasta 1.920 px: «Guardar», «Guardados» y «Tema» se quedan en icono (llevan aria-label y title con su nombre);
   - hasta 1.640 px: el buscador y «Mi AURZANE» también en icono;
-  - hasta 1.240 px: los mundos algo más juntos.
+  - hasta 1.240 px: los mundos algo más juntos y en una segunda fila, para que nada se salga (tabletas y portátiles pequeños).
 Va en aurzane-ds.css y en aurzane-ds.js (se aplica al momento aunque la hoja esté en caché).
 Repetible: el bloque marcado se cambia entero. Copia previa en aurzane.com/eliminar/cabecera-FECHA/."""
 import os, sys, re, shutil, datetime
@@ -19,7 +19,7 @@ CSS = ("@media (min-width:901px){.az-mundos small{display:block!important}}"   #
        ".az-cab .az-gd-esta,.az-cab .az-gd-btn,.az-cab .az-tema{" + ICONO + "}.az-acc{gap:4px}}"
        "@media (min-width:901px) and (max-width:1640px){.az-buscar{width:36px!important;padding:0!important;justify-content:center}"
        ".az-buscar .txt,.az-buscar kbd{display:none}.az-cuenta .txt{display:none}.az-cuenta{" + ICONO + "}}"
-       "@media (min-width:901px) and (max-width:1240px){.az-mundos a{padding:8px 6px!important;gap:5px}.az-mundos small{font-size:10.5px}.az-logo{font-size:17px;padding-right:10px}}")
+       "@media (min-width:901px) and (max-width:1240px){.az-mundos a{padding:8px 6px!important;gap:5px}.az-mundos small{font-size:10.5px}.az-logo{font-size:17px;padding-right:10px}.az-cab-in{flex-wrap:wrap;row-gap:2px}.az-mundos{order:3;flex:1 1 100%;min-width:0}.az-mundos ul{flex-wrap:wrap;justify-content:flex-start}}")   # 22/12/2026: entre 901 y 1.240 px los mundos pasan a una segunda fila (antes la cabecera se salía por la derecha)
 # los botones en icono enseñan su nombre al pasar el ratón
 JS_TITULOS = ("function t(){Array.prototype.forEach.call(document.querySelectorAll('.az-acc .az-btn,.az-acc .az-tema'),function(b){"
               "if(!b.title){var n=b.getAttribute('aria-label')||(b.querySelector('.txt')||{}).textContent;if(n)b.title=n.trim();}});}"
