@@ -628,7 +628,7 @@ def bloque_auto(u, orden_g, grupos):
 
 
 def bloque_ia(url):
-    g = FICHAS_IA.get(url)
+    g = FICHAS_IA.get(url) or TEXTOS.get(url)
     if not g: return ''
     par = ''.join(f'<p>{e(x)}</p>' for x in g.get('parrafos', []))
     faq = ''.join(f'<details><summary>{e(f["p"])}</summary><p>{e(f["r"])}</p></details>' for f in g.get('faq', []))
@@ -1404,6 +1404,21 @@ try:
     FLOJAS_Q = (set(_inf['listas'].get('duplicada') or []) | set(_inf['listas'].get('plantilla') or [])) - set((_inf.get('impresiones') or {}).keys())
 except Exception: FLOJAS_Q = set()
 FLOJAS_FUERA = []
+# 22/12/2026 (Adrian): fichas casi iguales a otras. Las que no tienen ninguna impresión en Google salen de Google (noindex, fuera del
+# sitemap) y se quedan fuera aunque el informe siguiente ya no las vea (una ficha fuera de Google no se mide): el estado se guarda en
+# univ/data/fuera_duplicadas.json. Vuelven solas a Google cuando tienen su texto propio (univ/textos_propios.py, revisado por la IA).
+# Para escribir ese texto se dejan sus datos en univ/data/fichas_hechos_pend.json (primero las que tienen impresiones).
+try: TEXTOS = {k: v for k, v in json.load(open(os.path.join(DATOS, 'textos_propios.json'), encoding='utf-8')).items() if not k.startswith('_')}
+except Exception: TEXTOS = {}
+try: FUERA_D = set(json.load(open(os.path.join(DATOS, 'fuera_duplicadas.json'), encoding='utf-8')))
+except Exception: FUERA_D = set()
+try:
+    DUP_TODAS = set(_inf['listas'].get('duplicada') or []) | set(_inf['listas'].get('plantilla') or [])
+    IMP_Q = _inf.get('impresiones') or {}
+except Exception: DUP_TODAS, IMP_Q = set(), {}
+HECHOS_PEND = {}
+def _plano(h, m=1800):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<(script|style)[^>]*>.*?</\1>|<[^>]+>', ' ', h or '', flags=re.S))).strip()[:m]
 def ficha(u, vecinas):
     p = u['pais']; iso = PAISES[p][0]; ps = PSLUG[p]
     url = f'{SITIO}{BASE}{ps}/{u["slug"]}/'
@@ -1519,6 +1534,18 @@ def ficha(u, vecinas):
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
         fina = True; FLOJAS_FUERA.append(url)
+    _txt = TEXTOS.get(url)
+    if _txt: FUERA_D.discard(url)
+    elif (url in FLOJAS_Q or url in FUERA_D) and not IMP_Q.get(url):
+        FUERA_D.add(url)
+        if not fina: fina = True; FLOJAS_FUERA.append(url)
+    if not _txt and (url in DUP_TODAS or url in FUERA_D) and not u.get('estado'):
+        HECHOS_PEND[url] = {'nombre': u['nombre'], 'pais': p, 'lugar': lugar, 'tipo': u.get('tipo_txt') or '', 'ies': u.get('tipo_ies') or '',
+                            'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
+                            'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),
+                            'datos': _plano(bloque_sc + bloque_sobre, 2200),
+                            'areas': [[a, len(grupos[a])] for a in orden_g[:6]],
+                            'carreras': [c.get('n') for a in orden_g[:4] for c in grupos[a][:4] if c.get('n')][:14]}
     if fina: FINAS.append(url)
     _est = u.get('estado')
     if _est in ('sin_licencia', 'cerrada', 'duplicada'):
@@ -2270,6 +2297,14 @@ try:
 except Exception as _ex: print('modulos:', _ex)
 sitemap()
 print('fichas casi vacías fuera de Google:', len(FINAS), '· de ellas, casi iguales sin datos propios:', len(FLOJAS_FUERA))
+json.dump(sorted(FUERA_D), open(os.path.join(DATOS, 'fuera_duplicadas.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+_PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezuela', 'espana', 'estados-unidos', 'brasil', 'bolivia', 'guatemala']
+def _prio(x):
+    url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]
+    return (-h['imp'], _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or ''))
+_pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
+json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print('fichas casi iguales fuera de Google hasta tener texto propio:', len(FUERA_D), '· con texto propio:', len(TEXTOS), '· pendientes de texto:', len(HECHOS_PEND))
 htaccess()
 sys.path.insert(0, AQUI)
 import en as _en   # versión en inglés «Study in Spain» (nexus.aurzane.com/en/)

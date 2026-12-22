@@ -1,0 +1,29 @@
+name: Texto propio de las fichas de universidades
+# 22/12/2026 (Adrian): la IA escribe una guía propia, revisada, para las fichas casi iguales a otras (univ/textos_propios.py).
+# Con su texto, cada ficha vuelve sola a Google en la siguiente publicación de NEXUS (univ-publicar.yml, 03:17 y 15:17 UTC).
+on:
+  schedule:
+    - cron: '43 0 * * *'
+    - cron: '43 5 * * *'
+    - cron: '43 12 * * *'
+  workflow_dispatch:
+    inputs: { max: { description: 'fichas por pasada', default: '120' } }
+permissions: { contents: write }
+concurrency: { group: univ-textos, cancel-in-progress: false }
+jobs:
+  textos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MAX: ${{ inputs.max || '120' }}
+      SEGUNDOS: '3900'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u univ/textos_propios.py
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add univ/data/textos_propios.json; git commit -qm "Texto propio de fichas de universidades" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
