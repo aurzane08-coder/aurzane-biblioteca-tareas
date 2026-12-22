@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-22",
+  "id": "pmc-PMC13889657",
+  "tipo": "estudio",
+  "titulo": "Non-coding RNAs at the neuroimmune interface of depression: a critical narrative review of cellular states and translational challenges",
+  "url": "https://europepmc.org/article/PMC/PMC13889657",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13889657.1/PMC13889657.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-22",
   "id": "oa-W7253840213",
   "tipo": "libro",
   "titulo": "Suicide and Self-Harm Studies [Working Title]",
@@ -3251,17 +3262,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-cual-salud-mental-hablamos-tiempos-covid/cual-salud-mental-hablamos-t"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "ia-aurzane-bib-escala-calidad-vida-familiar-manual-aplicacion",
-  "tipo": "libro",
-  "titulo": "Escala de calidad de vida familiar: manual de aplicación",
-  "url": "https://archive.org/details/aurzane-bib-escala-calidad-vida-familiar-manual-aplicacion",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-escala-calidad-vida-familiar-manual-aplicacion/escala-calidad-vida-fa"
   ]
  }
 ]
