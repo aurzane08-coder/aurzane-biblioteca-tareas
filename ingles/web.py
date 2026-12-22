@@ -96,12 +96,45 @@ def unir_tablas(t):
     return '\n'.join(out)
 
 
+LETRA = re.compile(r'[A-Za-zÁÉÍÓÚáéíóúñÑ0-9]')
+SUFIJO = {'s', 'es', 'ed', 'd', 'ing', 'ies'}
+
+
+def negritas(l):
+    """Recorre los pares de ** de una línea y pone espacio donde el PDF lo quitó (pasó**antes**de)."""
+    p = l.split('**')
+    if len(p) < 3 or len(p) % 2 == 0: return l
+    out = p[0]
+    for i in range(1, len(p), 2):
+        dentro = p[i].strip(); despues = p[i + 1]
+        if not dentro: out += despues; continue
+        if out and LETRA.match(out[-1]) and dentro not in SUFIJO: out += ' '
+        elif dentro in SUFIJO: out = out.rstrip()
+        out += '**' + dentro + '**'
+        if despues and LETRA.match(despues[0]): despues = ' ' + despues
+        out += despues
+    return out
+
+
+def sublistas(t):
+    """'1. Regla. - ✗ ejemplo - ✓ ejemplo' (sublista aplastada por el PDF) -> sublista de verdad."""
+    o = []
+    for l in t.split('\n'):
+        m = re.match(r'^(\s*)(\d+\.|[-*])\s', l)
+        if m and re.search(r'\s-\s+(?=[✗✓×"¿A-ZÁÉÍÓÚ_*(])', l[m.end():]):
+            ind = m.group(1) + '    '
+            trozos = re.split(r'\s-\s+(?=[✗✓×"¿A-ZÁÉÍÓÚ_*(])', l)
+            o.append(trozos[0]); o += [ind + '- ' + x for x in trozos[1:]]
+        else:
+            o.append(l)
+    return '\n'.join(o)
+
+
 def arreglar(t):
     """Espacios que el paso de PDF a Markdown rompe."""
     t = re.sub(r'(\*\*|_)[ \t]+([.,;:?!)])', r'\1\2', t)
     t = re.sub(r'\*\*[ \t]+\*\*', ' ', t)
-    t = re.sub(r'([A-Za-zÁÉÍÓÚáéíóúñÑ])\*\*([^*\n]{3,}?)\*\*(?=[A-Za-zÁÉÍÓÚáéíóúñÑ])', r'\1 **\2** ', t)
-    t = re.sub(r'([A-Za-zÁÉÍÓÚáéíóúñÑ])\*\*([^*\n]{3,}?)\*\*', r'\1 **\2**', t)
+    t = '\n'.join(negritas(l) for l in t.split('\n'))
     t = re.sub(r'([A-Za-zÁÉÍÓÚáéíóúñÑ?])_([A-Za-z¿][^_\n]*?)_', r'\1 _\2_', t)
     t = re.sub(r'(\w) \*\*(s|es|ed|d|ing|ies)\*\*', r'\1**\2**', t)        # work **s** -> work**s**
     t = re.sub(r'[ \t]+_([.,;:?!])_', r'\1', t)
@@ -120,7 +153,7 @@ def frase_caso(txt):
 
 def md_html(t, nivel_sub=2):
     t = unir_tablas(t)
-    t = arreglar(t)
+    t = sublistas(arreglar(t))
     t = re.sub(r'^(\s*)[-*]\s*$', '', t, flags=re.M)
     def cab(m):
         txt = frase_caso(re.sub(r'\*\*|<u>|</u>|(?<![\w])_|_(?![\w])', '', m.group(2)).strip())
@@ -447,7 +480,8 @@ def pagina_capitulo(c, previo, siguiente):
     url = f'{BASE}gramatica/{c["slug"]}/'
     nitems = sum(len(e['items']) for q in c['cuadernos'] for e in q['ejercicios'])
     desc = (primer_parrafo(c) or f'{c["titulo"]} en inglés explicado en español, con ejemplos y ejercicios con soluciones.')[:155]
-    titulo = f'{c["titulo"]} en inglés: explicación y ejercicios con soluciones' if nitems else f'{c["titulo"]} en inglés: explicación con ejemplos'
+    base_t = c['titulo'] if 'inglés' in c['titulo'].lower() else c['titulo'] + ' en inglés'
+    titulo = f'{base_t}: explicación y ejercicios con soluciones' if nitems else f'{base_t}: explicación con ejemplos'
     ld = {'@context': 'https://schema.org', '@type': 'LearningResource', 'name': titulo, 'description': desc, 'url': url, 'inLanguage': 'es',
           'educationalLevel': RANGO.get(c['n'], c['nivel']), 'learningResourceType': 'Explicación y ejercicios', 'isAccessibleForFree': True,
           'teaches': c['titulo'], 'author': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'},
