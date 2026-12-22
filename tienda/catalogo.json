@@ -1,5 +1,63 @@
 [
  {
+  "id": "el-cine-segun-hitchcock-francois-truffaut",
+  "titulo": "El cine según Hitchcock",
+  "autor": "François Truffaut",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-22",
+  "isbn": "9788420638560",
+  "portada": "https://covers.openlibrary.org/b/id/969951-M.jpg?default=false",
+  "anio": "1966",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Ideal para cinéfilos que buscan profundizar en la técnica tras ver clásicos o biografías de directores.",
+  "tendencia_fecha": "2026-12-22",
+  "porque": "Es una obra esencial para los amantes del séptimo arte que desean comprender el proceso creativo y la técnica de uno de los mejores directores de la historia. Aporta una conversación profunda y reveladora donde Hitchcock desgrana su filmografía plano a plano."
+ },
+ {
+  "id": "el-hombre-que-confundio-a-su-mujer-con-un-sombrero-oliver-sacks",
+  "titulo": "El hombre que confundió a su mujer con un sombrero",
+  "autor": "Oliver Sacks",
+  "temas": [
+   "ciencia",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-22",
+  "isbn": "9788476694213",
+  "portada": "https://covers.openlibrary.org/b/id/6986188-M.jpg?default=false",
+  "anio": "1980",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico imprescindible sobre la mente humana para quienes buscan lecturas fascinantes en vacaciones.",
+  "tendencia_fecha": "2026-12-22",
+  "porque": "Va dirigido a cualquier lector interesado en la mente humana y en las complejas y sorprendentes historias de pacientes con trastornos neurológicos. Aporta una mirada profundamente humana y compasiva sobre la neurología a través de casos clínicos reales."
+ },
+ {
+  "id": "cuentos-de-navidad-louisa-may-alcott",
+  "titulo": "Cuentos de Navidad",
+  "autor": "Louisa May Alcott",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-22",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/10775158-M.jpg?default=false",
+  "anio": "1999",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Lectura estacional perfecta para conectar con el espíritu navideño de diciembre.",
+  "tendencia_fecha": "2026-12-22",
+  "porque": "Es ideal para quienes disfrutan de la lectura tradicional y entrañable en las tardes de invierno y fiestas navideñas. Aporta relatos conmovedores sobre la generosidad, el amor familiar y el espíritu de la Navidad escritos por la autora de Mujercitas."
+ },
+ {
   "id": "calor-bill-buford",
   "titulo": "Calor",
   "autor": "Bill Buford",
@@ -1794,6 +1852,23 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "la-opcion-b-sheryl-sandberg",
+  "titulo": "La opción B",
+  "autor": "Sheryl Sandberg",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-22",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/7984710-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Está pensado para quienes atraviesan momentos de duelo, pérdida o adversidad profunda y buscan un camino hacia la recuperación. Aporta herramientas prácticas y testimonios sinceros para desarrollar la resiliencia y encontrar fortaleza tras un golpe duro."
  },
  {
   "id": "minimalismo-digital-cal-newport",
