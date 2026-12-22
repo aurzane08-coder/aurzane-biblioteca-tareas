@@ -1,0 +1,133 @@
+{
+ "anio": "1915",
+ "genero": "novela",
+ "movimiento": "Novela de la Revolución Mexicana",
+ "breve": "La historia sigue a Demetrio Macías, un campesino que se ve obligado a huir tras un enfrentamiento con los federales. Al unirse a la Revolución, su grupo crece y se transforma en una banda de rebeldes sin un objetivo político claro. A medida que avanzan, la violencia y el caos se apoderan de ellos, perdiendo el sentido de justicia inicial. Se unen a intelectuales como Luis Cervantes, quien intenta darles una ideología, pero la ambición y la brutalidad terminan por desintegrar al grupo. La novela retrata el desencanto de la lucha armada, donde los ideales se pierden en la sangre. Finalmente, tras la derrota de las facciones revolucionarias, Demetrio regresa a su hogar, donde muere en una emboscada en el mismo lugar donde comenzó su aventura, simbolizando un ciclo de violencia sin sentido que no logra transformar la realidad social del país.",
+ "partes": [
+  {
+   "titulo": "El inicio del conflicto",
+   "texto": "Demetrio Macías vive tranquilo en su rancho hasta que los soldados federales lo acosan. Tras un enfrentamiento, se ve forzado a huir a la sierra. Allí, comienza a reunir a otros hombres que, por diversas razones, también han sido marginados o perseguidos. Este grupo inicial, formado por campesinos rudos, empieza a realizar pequeñas incursiones, convirtiéndose en una guerrilla improvisada que se mueve por instinto de supervivencia más que por una convicción política definida."
+  },
+  {
+   "titulo": "La expansión y el intelectual",
+   "texto": "El grupo crece y se encuentra con Luis Cervantes, un médico que se une a ellos. Cervantes aporta una visión más intelectual y trata de convencer a los hombres de que están luchando por una causa noble. Sin embargo, la realidad de la guerra es muy distinta. La banda se vuelve más numerosa y violenta, saqueando pueblos y perdiendo la disciplina. La llegada de nuevos integrantes altera la dinámica del grupo, introduciendo tensiones y ambiciones personales."
+  },
+  {
+   "titulo": "La desilusión y el caos",
+   "texto": "A medida que la Revolución avanza, el grupo participa en batallas importantes, pero la victoria no trae la paz esperada. Los líderes revolucionarios empiezan a pelear entre sí por el poder. La moral de los hombres de Demetrio se desmorona al ver que la lucha se ha convertido en una guerra de facciones. El saqueo y la crueldad se normalizan, y la figura de Demetrio, antes un líder respetado, se vuelve más solitaria y sombría."
+  },
+  {
+   "titulo": "El desenlace fatal",
+   "texto": "Tras la derrota de las fuerzas villistas, los hombres de Demetrio se dispersan. Muchos mueren o abandonan la lucha. Demetrio, cansado y desilusionado, regresa a su pueblo natal. Allí se encuentra con su esposa, pero ya no es el mismo hombre. En una última batalla en el cañón donde comenzó todo, Demetrio es abatido. Su muerte marca el fin de una lucha que, aunque intensa, no logró cambiar el destino de los de abajo."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Demetrio Macías",
+   "texto": "Es el protagonista, un campesino valiente pero analfabeto. Su evolución va desde la defensa de su hogar hasta convertirse en un jefe militar endurecido por la violencia. Representa al pueblo que lucha sin entender las causas políticas, terminando consumido por la misma guerra que inició."
+  },
+  {
+   "nombre": "Luis Cervantes",
+   "texto": "Un médico que se une a la guerrilla. Es un oportunista que utiliza su educación para ascender en la jerarquía revolucionaria. Representa a los intelectuales que intentan manipular el movimiento para su propio beneficio, manteniendo siempre una distancia emocional con los campesinos."
+  },
+  {
+   "nombre": "La Pintada",
+   "texto": "Una mujer violenta y apasionada que se une al grupo. Es una figura compleja que desafía los roles de género tradicionales de la época. Su presencia añade tensión al grupo y refleja la brutalidad y el caos que caracterizaron a la Revolución Mexicana."
+  },
+  {
+   "nombre": "Venancio",
+   "texto": "El barbero del grupo que actúa como médico improvisado. Es un personaje que intenta mantener algo de humanidad en medio de la barbarie, aunque a menudo se ve superado por la crueldad de sus compañeros y las circunstancias extremas de la guerra."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La deshumanización por la violencia",
+   "texto": "La obra muestra cómo la guerra constante erosiona la empatía. Los personajes pasan de ser personas con vínculos familiares a convertirse en máquinas de matar. La violencia deja de ser un medio para un fin y se convierte en una forma de vida, destruyendo la moralidad de los individuos."
+  },
+  {
+   "tema": "La traición a los ideales",
+   "texto": "La Revolución comienza con la promesa de justicia social, pero rápidamente se corrompe. Los líderes se vuelven tiranos y los objetivos políticos se pierden en luchas de poder. La novela critica cómo las élites y los oportunistas traicionan el sacrificio de los campesinos."
+  },
+  {
+   "tema": "El fatalismo",
+   "texto": "Existe una sensación constante de que los personajes no tienen control sobre su destino. La muerte es inevitable y el esfuerzo por cambiar la realidad parece inútil. Este fatalismo refleja la desesperanza de quienes, a pesar de luchar, siguen siendo los oprimidos."
+  },
+  {
+   "tema": "La lucha de clases",
+   "texto": "El título mismo alude a la división social. Los de abajo son los campesinos y trabajadores que ponen el cuerpo en la guerra, mientras que los de arriba siguen manteniendo el poder. La obra cuestiona si la Revolución realmente cambió esta estructura jerárquica."
+  }
+ ],
+ "contexto": "Mariano Azuela fue médico durante la Revolución Mexicana, lo que le permitió observar de cerca la crudeza del conflicto. La obra se publicó en 1915, en pleno fragor de la lucha. A diferencia de otras narrativas que idealizaban la Revolución como una gesta heroica, Azuela ofrece una visión realista y desencantada. Esta obra es fundamental para entender la historia de México, ya que rompe el mito de la unidad revolucionaria y expone las contradicciones, el caos y el sufrimiento de quienes vivieron la guerra desde las trincheras.",
+ "estilo": "El estilo es directo, crudo y dinámico, utilizando un lenguaje sencillo que refleja el habla popular de los campesinos. El narrador es omnisciente pero se mantiene cerca de la acción, creando una sensación de inmediatez. La estructura es episódica, avanzando a través de escenas rápidas que imitan el ritmo caótico de la guerra. Azuela emplea descripciones sensoriales potentes para transmitir la violencia y el paisaje árido, evitando adornos innecesarios para centrarse en la realidad descarnada de los hechos.",
+ "psico": "Desde la psicología, la obra ilustra el trauma colectivo y la desensibilización emocional. Los personajes sufren una pérdida de identidad al ser arrancados de sus entornos sociales y lanzados a un contexto de supervivencia extrema. La conducta de Demetrio muestra cómo el estrés postraumático y la exposición constante a la violencia pueden alterar la toma de decisiones y la capacidad de empatía. Además, el grupo funciona como una masa donde la responsabilidad individual se diluye, facilitando comportamientos agresivos que, de forma aislada, los individuos no habrían cometido, demostrando la influencia del entorno en la psique humana.",
+ "examen": [
+  [
+   "¿Por qué se dice que la novela es una crítica a la Revolución?",
+   "Porque muestra que la lucha armada no trajo la justicia social prometida, sino que se convirtió en una guerra de facciones donde la violencia y la ambición personal prevalecieron sobre los ideales colectivos."
+  ],
+  [
+   "¿Qué papel juega Luis Cervantes en la banda?",
+   "Cervantes actúa como el elemento intelectual que intenta justificar la lucha, pero su verdadera motivación es el ascenso social y el beneficio personal, representando la corrupción de los ideales revolucionarios."
+  ],
+  [
+   "¿Cómo cambia Demetrio Macías a lo largo de la historia?",
+   "Pasa de ser un campesino que busca justicia para su familia a ser un jefe militar cínico y desilusionado que, al final, comprende que su lucha no ha logrado cambiar nada."
+  ],
+  [
+   "¿Qué simboliza el final de la novela?",
+   "Simboliza la inutilidad de la violencia y el ciclo eterno de opresión; Demetrio muere en el mismo lugar donde empezó, sugiriendo que la Revolución no resolvió los problemas de los más desfavorecidos."
+  ],
+  [
+   "¿Cómo influye el entorno en el comportamiento de los personajes?",
+   "El entorno de guerra constante y falta de recursos deshumaniza a los personajes, obligándolos a actuar por instinto de supervivencia y normalizando la crueldad como única forma de relación."
+  ],
+  [
+   "¿Por qué es importante que el autor fuera médico?",
+   "Su profesión le permitió observar la guerra con una mirada clínica y objetiva, sin el romanticismo de otros escritores, capturando la realidad física y psicológica de los heridos y los combatientes."
+  ]
+ ],
+ "actividades": [
+  "Debate en clase sobre si la violencia es un medio justificable para lograr cambios sociales.",
+  "Redacta un diario personal desde la perspectiva de un campesino que se une a la guerrilla.",
+  "Analiza cómo el lenguaje de los personajes refleja su origen social y su nivel educativo.",
+  "Crea un mapa conceptual que conecte las motivaciones de los personajes principales con sus acciones finales."
+ ],
+ "hoja": [
+  "¿Crees que Demetrio Macías es un héroe o una víctima de su tiempo?",
+  "¿Cómo influye la presencia de personajes femeninos en la dinámica del grupo?",
+  "¿Qué significa el título 'Los de abajo' en el contexto de la desigualdad social?",
+  "¿Es posible mantener la integridad moral en medio de una guerra civil?",
+  "¿Qué lecciones sobre el poder nos deja la trayectoria de Luis Cervantes?",
+  "¿Cómo describirías la evolución de la esperanza en la novela?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata Los de abajo de Mariano Azuela?",
+   "Es una novela sobre la Revolución Mexicana que narra la vida de un grupo de campesinos rebeldes, mostrando cómo la violencia y la ambición corrompen sus ideales iniciales."
+  ],
+  [
+   "¿Quiénes son los personajes principales?",
+   "Los principales son Demetrio Macías, el líder campesino; Luis Cervantes, el médico oportunista; La Pintada, una mujer rebelde; y Venancio, el barbero del grupo."
+  ],
+  [
+   "¿Cuál es el final de la novela?",
+   "Demetrio Macías regresa a su hogar tras la derrota de su facción y muere en una emboscada en el mismo cañón donde comenzó su lucha, cerrando un ciclo de violencia."
+  ],
+  [
+   "¿Es un libro recomendable para estudiantes?",
+   "Sí, es una obra fundamental para entender la historia y la literatura mexicana, ofreciendo una visión realista y crítica que invita a reflexionar sobre la política y la ética."
+  ]
+ ],
+ "t": "Los de abajo",
+ "t_en": "The Underdogs",
+ "a": "Mariano Azuela",
+ "paises": [
+  "México"
+ ],
+ "cursos": [
+  "Preparatoria y bachillerato",
+  "Secundaria"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-22"
+}

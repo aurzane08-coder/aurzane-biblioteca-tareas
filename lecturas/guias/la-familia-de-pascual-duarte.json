@@ -1,0 +1,132 @@
+{
+ "anio": "1942",
+ "genero": "novela",
+ "movimiento": "tremendismo",
+ "breve": "Pascual Duarte es un campesino extremeño marcado por la violencia y la fatalidad. A través de una serie de cartas escritas desde la cárcel, narra su vida, marcada por una infancia traumática con un padre alcohólico y una madre cruel. Su existencia es una sucesión de desgracias: la muerte de sus hijos, la pérdida de su esposa y sus constantes conflictos con los vecinos. Incapaz de gestionar su ira y su frustración, Pascual recurre al asesinato como única vía de escape ante un destino que siente impuesto. Tras matar a su madre, el protagonista es condenado a muerte. La obra culmina con su ejecución, dejando al lector una reflexión sobre la brutalidad humana y la falta de libertad de un hombre que, aunque es un criminal, también es víctima de un entorno hostil y carente de afecto.",
+ "partes": [
+  {
+   "titulo": "Introducción y cartas",
+   "texto": "La novela comienza con una nota del transcriptor que explica cómo encontró los manuscritos de Pascual Duarte. El protagonista escribe desde la celda de los condenados a muerte, dirigiéndose a un antiguo conocido. En estas primeras páginas, Pascual justifica su relato como una forma de desahogo antes de su ejecución. Establece un tono confesional y sombrío, donde el pasado se mezcla con la angustia del presente, preparando al lector para una historia cargada de violencia, odio y una profunda sensación de inevitabilidad ante el destino trágico que le espera."
+  },
+  {
+   "titulo": "Infancia y juventud",
+   "texto": "Pascual describe su hogar en Extremadura como un lugar lleno de miseria y falta de cariño. Su padre, un hombre violento y alcohólico, y su madre, una mujer amargada y cruel, crean un ambiente tóxico. La muerte de su hermano pequeño, Rafael, y la relación con su hermana Rosario marcan profundamente su carácter. Desde joven, Pascual aprende que la violencia es la única respuesta posible ante los problemas, una lección que le acompañará durante toda su vida adulta y que condicionará cada una de sus futuras decisiones."
+  },
+  {
+   "titulo": "Vida adulta y desgracias",
+   "texto": "Ya adulto, Pascual se casa con Lola, pero su matrimonio está lleno de tensiones y tragedias. La muerte de sus hijos y la infidelidad de su mujer lo empujan a un estado de desesperación constante. Pascual intenta buscar la paz, pero su incapacidad para controlar sus impulsos lo lleva a cometer actos violentos. Cada vez que intenta mejorar su situación, el destino parece conspirar en su contra, reforzando su visión pesimista del mundo y su convicción de que está condenado a sufrir y a hacer sufrir a los demás."
+  },
+  {
+   "titulo": "El desenlace y la ejecución",
+   "texto": "En la parte final, Pascual comete el acto más atroz de su vida: el matricidio. Tras este crimen, es capturado y encarcelado. La narración se cierra con el relato de sus últimos días en la cárcel, donde espera la muerte con una mezcla de resignación y miedo. A través de sus confesiones finales, se percibe a un hombre que, aunque reconoce sus crímenes, no logra comprender las causas profundas de su conducta, dejando al lector con una sensación de vacío y horror ante la espiral de violencia que ha definido su existencia."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Pascual Duarte",
+   "texto": "Es el protagonista y narrador. Un hombre tosco, impulsivo y profundamente infeliz. Su vida está marcada por la violencia que aprendió en su hogar. A medida que avanza la obra, se muestra como un ser atrapado por sus propios instintos, incapaz de empatizar o de romper el ciclo de odio que lo rodea."
+  },
+  {
+   "nombre": "La madre",
+   "texto": "Representa la figura más oscura del entorno de Pascual. Es una mujer cruel, alcohólica y carente de instinto maternal. Su presencia es una fuente constante de conflicto y dolor para el protagonista, siendo el detonante final de su tragedia personal al convertirse en la última víctima de su hijo."
+  },
+  {
+   "nombre": "Lola",
+   "texto": "La primera esposa de Pascual. Su relación es tormentosa y está marcada por la falta de comunicación y la tragedia. Su muerte prematura y las circunstancias que la rodean contribuyen a la inestabilidad emocional de Pascual, quien la ve como un símbolo de sus fracasos personales."
+  },
+  {
+   "nombre": "Rosario",
+   "texto": "La hermana de Pascual. Es uno de los pocos personajes que muestra cierta humanidad, aunque también vive marcada por la dureza del entorno. Su relación con Pascual es compleja, oscilando entre el afecto y el resentimiento, siendo un reflejo de la disfuncionalidad de toda la familia Duarte."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La violencia como destino",
+   "texto": "La obra plantea que la violencia no es solo una elección, sino una herencia. Pascual parece estar condenado a repetir los patrones de conducta de sus padres, sugiriendo que el entorno social y familiar determina el destino del individuo, anulando su capacidad de elegir un camino diferente."
+  },
+  {
+   "tema": "La fatalidad y el determinismo",
+   "texto": "Pascual se siente una víctima del destino. Cree que todo lo que le ocurre está escrito y que no puede escapar de sus desgracias. Esta visión fatalista justifica, en su mente, sus actos criminales, al considerarlos inevitables ante una vida llena de dolor y carencias."
+  },
+  {
+   "tema": "La soledad y la incomunicación",
+   "texto": "A pesar de estar rodeado de gente, Pascual vive en una soledad absoluta. La incapacidad de expresar sus sentimientos y la falta de vínculos afectivos sanos lo aíslan, convirtiendo su mundo interior en un lugar oscuro donde solo habitan el rencor y la frustración."
+  },
+  {
+   "tema": "La degradación moral",
+   "texto": "La novela explora cómo la miseria y el abandono pueden degradar la moral de una persona. Pascual pierde progresivamente cualquier noción de bien o mal, actuando por impulsos primarios, lo que nos obliga a cuestionar la responsabilidad individual frente a las condiciones de vida extremas."
+  }
+ ],
+ "contexto": "Camilo José Cela publicó esta obra en 1942, en plena posguerra española. Este periodo se caracterizó por la censura, el hambre y una profunda crisis moral. El libro inaugura el tremendismo, una corriente que se enfoca en la crudeza, la violencia y los aspectos más sórdidos de la realidad. La obra es fundamental para entender la literatura española del siglo XX, ya que rompió con el realismo tradicional, ofreciendo una visión descarnada y pesimista que reflejaba el trauma de una sociedad marcada por la guerra civil y la desesperanza.",
+ "estilo": "La novela utiliza una estructura epistolar y autobiográfica, donde el narrador es el propio Pascual. El lenguaje es directo, crudo y a veces arcaico, adaptado al habla rural de la época. El estilo destaca por su realismo brutal, evitando adornos innecesarios para centrarse en la descripción de actos violentos y estados mentales perturbados. El uso de la primera persona permite al lector entrar en la psicología del protagonista, creando una cercanía incómoda con sus crímenes y sus justificaciones.",
+ "psico": "Desde la psicología, Pascual Duarte es un caso de estudio sobre el trauma complejo y el apego desorganizado. Su conducta violenta es el resultado de un entorno carente de seguridad emocional, donde el aprendizaje social se basó en la agresión. La falta de regulación emocional y la ausencia de modelos de conducta positivos explican su incapacidad para gestionar la frustración. Su relato muestra cómo el trauma no resuelto y el aislamiento social pueden derivar en una deshumanización progresiva, donde el individuo pierde la capacidad de conectar con los demás y consigo mismo.",
+ "examen": [
+  [
+   "¿Qué importancia tiene el entorno familiar en la conducta de Pascual?",
+   "El entorno familiar es el origen de su trauma. Al crecer en un ambiente de violencia, alcoholismo y falta de afecto, Pascual interioriza la agresión como el único mecanismo de defensa y resolución de conflictos, lo que condiciona toda su vida adulta."
+  ],
+  [
+   "¿Por qué se considera una novela tremendista?",
+   "Se considera tremendista por su enfoque en lo sórdido, la violencia explícita y la degradación humana. La obra no suaviza la realidad, sino que la muestra de forma cruda para impactar al lector y reflejar la miseria moral de su tiempo."
+  ],
+  [
+   "¿Qué función cumple la estructura de cartas en la obra?",
+   "La estructura de cartas permite que Pascual sea su propio juez y narrador. Esto da veracidad al relato y permite al lector conocer sus pensamientos íntimos, sus justificaciones y su angustia ante la muerte inminente."
+  ],
+  [
+   "¿Cómo influye el destino en la vida del protagonista?",
+   "Pascual cree firmemente en el destino como una fuerza ineludible. Esta creencia le sirve de consuelo y excusa, permitiéndole aceptar sus desgracias y crímenes como algo que no podía evitar, reforzando su visión pesimista de la existencia."
+  ],
+  [
+   "¿Qué simboliza el matricidio en la novela?",
+   "El matricidio es el clímax de la degradación de Pascual. Simboliza la ruptura total con cualquier vínculo humano y el triunfo definitivo de su lado más oscuro, marcando el punto de no retorno en su vida criminal."
+  ],
+  [
+   "¿Es Pascual Duarte un personaje totalmente malvado?",
+   "No es un villano convencional, sino un personaje complejo. Aunque comete actos horribles, el lector puede percibir su sufrimiento y las carencias que lo llevaron a actuar así, lo que genera una ambivalencia entre el rechazo moral y la compasión."
+  ]
+ ],
+ "actividades": [
+  "Debate en clase sobre si el entorno justifica las acciones de Pascual Duarte.",
+  "Redacta una carta desde la perspectiva de otro personaje sobre los actos de Pascual.",
+  "Analiza cómo influye el lenguaje rural en la caracterización del protagonista.",
+  "Crea un mapa conceptual que conecte las desgracias de Pascual con sus reacciones violentas."
+ ],
+ "hoja": [
+  "¿Crees que Pascual Duarte es responsable de sus actos o es solo una víctima de su entorno?",
+  "Analiza la relación entre Pascual y su madre: ¿cómo influyó ella en su personalidad?",
+  "¿Qué papel juega la religión o la falta de ella en la mentalidad de Pascual?",
+  "¿Cómo cambia la percepción del lector sobre Pascual desde el primer capítulo hasta el final?",
+  "Explica por qué el autor eligió el formato de confesión para contar esta historia.",
+  "¿Qué elementos del tremendismo son más evidentes en la descripción de la vida rural de Pascual?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata la familia de Pascual Duarte?",
+   "Es la historia de un campesino marcado por la violencia y la tragedia. A través de sus memorias desde la cárcel, narra una vida llena de crímenes y desgracias, intentando explicar cómo llegó a convertirse en un asesino."
+  ],
+  [
+   "¿Quiénes son los personajes principales?",
+   "Los personajes principales son Pascual Duarte, su madre, su esposa Lola y su hermana Rosario. Cada uno representa una pieza clave en la red de relaciones tóxicas y violentas que definen la vida del protagonista."
+  ],
+  [
+   "¿Qué es el tremendismo en esta obra?",
+   "Es un estilo literario que busca impactar al lector mediante la descripción cruda de la violencia, la miseria y la crueldad humana, reflejando una visión pesimista y desgarradora de la realidad de la posguerra."
+  ],
+  [
+   "¿Cómo termina la novela?",
+   "La novela termina con la ejecución de Pascual Duarte. Tras haber confesado sus crímenes, incluyendo el asesinato de su madre, el protagonista enfrenta su destino final en la cárcel, cerrando así su trágica historia."
+  ]
+ ],
+ "t": "La familia de Pascual Duarte",
+ "t_en": "The Family of Pascual Duarte",
+ "a": "Camilo José Cela",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-22"
+}
