@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-18 11:41 UTC",
- "paginas": 180,
+ "fecha": "2026-12-22 13:03 UTC",
+ "paginas": 165,
  "resultados": [
   {
    "url": "https://aurzane.com",
@@ -42,7 +42,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/cuanto-tiempo-toma-formar-un-habito/",
+   "url": "https://aurzane.com/articulos/ia-diagnostico-diferencial-amie/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -55,7 +55,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/entrenamiento-cognitivo-digital/",
+   "url": "https://aurzane.com/articulos/practica-deliberada-cuanto-explica-la-experticia/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -68,7 +68,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/motivacion-autonoma-persistencia-aprendizaje-metaanalisis/",
+   "url": "https://aurzane.com/articulos/realidad-virtual-fobias-tept/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -81,7 +81,20 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/articulos/naturaleza-asombro-bienestar-subjetivo/",
+   "url": "https://aurzane.com/articulos/telenutricion-consulta-remota/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/articulos/aprendizaje-en-linea-vs-presencial/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -120,7 +133,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/tema/psicoterapia-e-intervencion-psicologica.html",
+   "url": "https://aurzane.com/biblioteca/recientes/ia-aurzane-bib-teorias-e-intervenciones-psicologia-social/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -133,7 +146,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13487852/",
+   "url": "https://aurzane.com/biblioteca/tema/psicobiologia-y-bases-biologicas-de-la-conducta.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -146,7 +159,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/libro/ref-no-amargarse-vida.html",
+   "url": "https://aurzane.com/biblioteca/recientes/oa-W7252085615/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -159,7 +172,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13806304/",
+   "url": "https://aurzane.com/biblioteca/tema/duelo-y-perdidas.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -172,7 +185,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/biblioteca/libro/ref-hiroshima.html",
+   "url": "https://aurzane.com/biblioteca/tema/prevencion-adaptacion-y-salud-psicologica.html",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -237,7 +250,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/",
+   "url": "https://aurzane.com/en/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -250,7 +263,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/research.html?q=climate+change",
+   "url": "https://aurzane.com/en/research.html?q=artificial+intelligence",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -263,33 +276,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/en/research.html",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/en/articles/elegir-carrera-tipos-de-indecision/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/en/research.html?q=exercise",
+   "url": "https://aurzane.com/en/research.html?q=anxiety",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -303,6 +290,32 @@
   },
   {
    "url": "https://aurzane.com/en/research.html?q=nutrition",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/articles/proposito-vida-mecanismos-cognitivos-afectivos/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/en/research.html?q=education",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -367,7 +380,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/el-poder-de-los-habitos-charles-duhigg/",
+   "url": "https://aurzane.com/libros/una-breve-historia-de-casi-todo-bill-bryson/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -380,7 +393,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/razones-para-seguir-viviendo-matt-haig/",
+   "url": "https://aurzane.com/libros/la-buena-cocina-karlos-arguinano/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -393,7 +406,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/disciplina-sin-lagrimas-daniel-j-siegel/",
+   "url": "https://aurzane.com/libros/la-ciencia-de-la-larga-vida-valentin-fuster-y-josep-corbella/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -406,7 +419,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/el-elemento-lou-aronica-y-ken-robinson/",
+   "url": "https://aurzane.com/libros/en-busca-del-sentido-viktor-e-frankl/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -419,7 +432,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/libros/la-casa-de-bernarda-alba-federico-garcia-lorca/",
+   "url": "https://aurzane.com/libros/la-libreria-del-senor-livingstone-monica-gutierrez/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -497,7 +510,20 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/research.html?q=nutrition",
+   "url": "https://aurzane.com/research.html?q=exercise",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://aurzane.com/research.html?mundo=build",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -523,7 +549,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/research.html?q=adolescents",
+   "url": "https://aurzane.com/research.html?q=nutrition",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -536,20 +562,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/research.html?q=mental+health",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/research.html?mundo=mind",
+   "url": "https://aurzane.com/research.html?q=artificial+intelligence",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -588,59 +601,7 @@
    "avisos": []
   },
   {
-   "url": "https://aurzane.com/temas/accesibilidad/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/temas/bienestar/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/temas/dominio-experticia/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/temas/economia-inmobiliaria/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://aurzane.com/temas/educacion/",
+   "url": "https://aurzane.com/temas/aventura/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -939,19 +900,6 @@
    "avisos": []
   },
   {
-   "url": "https://build.aurzane.com/index.html",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
    "url": "https://learn.aurzane.com",
    "estado": 200,
    "anclas": [],
@@ -1030,7 +978,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/curso/dormir-mejor/",
+   "url": "https://learn.aurzane.com/curso/dormir-mejor/?c=dormir-mejor",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1043,7 +991,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/",
+   "url": "https://learn.aurzane.com/curso/ansiedad-dia-a-dia/?c=ansiedad-dia-a-dia",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1056,7 +1004,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/curso/introduccion-psicologia/",
+   "url": "https://learn.aurzane.com/curso/neuroanatomia-funcional/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1069,7 +1017,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/curso/introduccion-psicologia/?c=introduccion-psicologia",
+   "url": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/?c=autoestima-dia-a-dia",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1108,32 +1056,6 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/cursos.html?c=",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://learn.aurzane.com/cursos.html?c=tecnicas-neurociencias",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
    "url": "https://learn.aurzane.com/cursos.html?c=introduccion-psicologia",
    "estado": 200,
    "anclas": [],
@@ -1160,6 +1082,19 @@
    "avisos": []
   },
   {
+   "url": "https://learn.aurzane.com/cursos.html?c=neuroanatomia-funcional",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
    "url": "https://learn.aurzane.com/cursos.html?c=dormir-mejor",
    "estado": 200,
    "anclas": [],
@@ -1173,7 +1108,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/cursos/",
+   "url": "https://learn.aurzane.com/cursos.html?c=tecnicas-neurociencias",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1186,7 +1121,7 @@
    "avisos": []
   },
   {
-   "url": "https://learn.aurzane.com/index.html",
+   "url": "https://learn.aurzane.com/cursos/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1528,7 +1463,7 @@
    "avisos": []
   },
   {
-   "url": "https://live.aurzane.com/index.html",
+   "url": "https://live.aurzane.com/en/bmi-calculator/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1536,6 +1471,50 @@
    "rotas": [],
    "cargando": false,
    "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Share calculator",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/en/percentage-calculator/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 2,
+    "boton": "Share the calculator",
+    "cambia": true,
+    "malo": []
+   },
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://live.aurzane.com/en/pregnancy-due-date-calculator/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "calc": {
+    "campos": 1,
+    "boton": "Share the calculator",
+    "cambia": true,
+    "malo": []
+   },
    "errores": [],
    "fallos": [],
    "avisos": []
@@ -1619,20 +1598,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/",
+   "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1658,7 +1624,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/",
+   "url": "https://mind.aurzane.com/ejercicios/respiracion-alterna/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1671,7 +1637,20 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/ejercicios/relajacion-muscular-progresiva/",
+   "url": "https://mind.aurzane.com/ejercicios/escaneo-corporal/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/ejercicios/suspiro-ciclico/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1697,7 +1676,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/en/exercises/body-scan/",
+   "url": "https://mind.aurzane.com/en/adhd-test-asrs/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1710,7 +1689,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/en/stress-test-dass-21/",
+   "url": "https://mind.aurzane.com/en/wellbeing-test-who-5/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1723,20 +1702,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/en/exercises/diaphragmatic-breathing/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://mind.aurzane.com/en/self-compassion-test-scs-sf/",
+   "url": "https://mind.aurzane.com/en/anxiety-test-gad-7/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1762,6 +1728,19 @@
    "avisos": []
   },
   {
+   "url": "https://mind.aurzane.com/en/self-efficacy-test-gse/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
    "url": "https://mind.aurzane.com/guias/",
    "estado": 200,
    "anclas": [],
@@ -1775,7 +1754,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/guias/autoestima-media/",
+   "url": "https://mind.aurzane.com/guias/soledad-severa/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1788,7 +1767,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/guias/estres-leve/",
+   "url": "https://mind.aurzane.com/guias/sueno-bien/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1801,20 +1780,7 @@
    "avisos": []
   },
   {
-   "url": "https://mind.aurzane.com/guias/burnout-moderado/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://mind.aurzane.com/guias/satisfaccion-alta/",
+   "url": "https://mind.aurzane.com/guias/satisfaccion-muy-alta/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -1828,6 +1794,19 @@
   },
   {
    "url": "https://mind.aurzane.com/guias/personalidad-estabilidad-emocional/",
+   "estado": 200,
+   "anclas": [],
+   "muertos": [],
+   "vacios": [],
+   "rotas": [],
+   "cargando": false,
+   "relleno": [],
+   "errores": [],
+   "fallos": [],
+   "avisos": []
+  },
+  {
+   "url": "https://mind.aurzane.com/guias/autocompasion-moderada/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2053,12 +2032,19 @@
    "anclas": [],
    "muertos": [],
    "vacios": [],
-   "rotas": [],
+   "rotas": [
+    "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+   ],
    "cargando": false,
    "relleno": [],
    "errores": [],
    "fallos": [],
-   "avisos": []
+   "avisos": [
+    [
+     "bloqueante",
+     "foto rota: https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+    ]
+   ]
   },
   {
    "url": "https://nexus.aurzane.com/",
@@ -2066,12 +2052,19 @@
    "anclas": [],
    "muertos": [],
    "vacios": [],
-   "rotas": [],
+   "rotas": [
+    "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+   ],
    "cargando": false,
    "relleno": [],
    "errores": [],
    "fallos": [],
-   "avisos": []
+   "avisos": [
+    [
+     "bloqueante",
+     "foto rota: https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+    ]
+   ]
   },
   {
    "url": "https://nexus.aurzane.com/calculadora-nota-pau/",
@@ -2130,7 +2123,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/en/universities/universidad-euneiz/",
+   "url": "https://nexus.aurzane.com/en/universities/united-states/clovis-community-college-ca/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2143,7 +2136,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/en/universities/universidad-cardenal-herrera-ceu/",
+   "url": "https://nexus.aurzane.com/en/universities/united-states/national-aviation-academy-of-tampa-bay/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2156,7 +2149,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/en/universities/universidad-de-diseno-innovacion-y-tecnologia-udit/",
+   "url": "https://nexus.aurzane.com/en/universities/united-states/los-angeles-valley-college/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2169,7 +2162,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/en/universities/universidad-politecnica-de-cartagena/",
+   "url": "https://nexus.aurzane.com/en/universities/united-states/albany-technical-college/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2182,7 +2175,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/en/universities/universidad-de-almeria/",
+   "url": "https://nexus.aurzane.com/en/universities/united-states/savannah-technical-college/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2200,12 +2193,19 @@
    "anclas": [],
    "muertos": [],
    "vacios": [],
-   "rotas": [],
+   "rotas": [
+    "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+   ],
    "cargando": false,
    "relleno": [],
    "errores": [],
    "fallos": [],
-   "avisos": []
+   "avisos": [
+    [
+     "bloqueante",
+     "foto rota: https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+    ]
+   ]
   },
   {
    "url": "https://nexus.aurzane.com/nexus.html",
@@ -2213,12 +2213,19 @@
    "anclas": [],
    "muertos": [],
    "vacios": [],
-   "rotas": [],
+   "rotas": [
+    "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?q=80&w=700&h=500&fit=crop&auto=format"
+   ],
    "cargando": false,
    "relleno": [],
    "errores": [],
    "fallos": [],
-   "avisos": []
+   "avisos": [
+    [
+     "bloqueante",
+     "foto rota: https://images.unsplash.com/photo-1554473675-d0904f3cbf38?q=80&w=700&h=500&fit=crop&auto=format"
+    ]
+   ]
   },
   {
    "url": "https://nexus.aurzane.com/universidades/",
@@ -2247,19 +2254,6 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/finlandia/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
    "url": "https://nexus.aurzane.com/universidades/malaui/",
    "estado": 200,
    "anclas": [],
@@ -2273,7 +2267,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/anunciate/?u=iran/malayer-university",
+   "url": "https://nexus.aurzane.com/universidades/luxemburgo/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2286,33 +2280,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/comparar/?u=japon/national-graduate-institute-for-policy-studies-grips",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [
-    "consola: Failed to load resource: the server responded with a status of 404 ()"
-   ],
-   "fallos": [
-    "404 fetch: https://nexus.aurzane.com/universidades/datos/japon-carreras.json?v=84c1e263ed"
-   ],
-   "avisos": [
-    [
-     "bloqueante",
-     "consola: Failed to load resource: the server responded with a status of 404 ()"
-    ],
-    [
-     "bloqueante",
-     "404 fetch: https://nexus.aurzane.com/universidades/datos/japon-carreras.json?v=84c1e263ed"
-    ]
-   ]
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/santa-lucia/",
+   "url": "https://nexus.aurzane.com/universidades/dinamarca/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2325,7 +2293,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/afganistan/ciudad/ghazni/",
+   "url": "https://nexus.aurzane.com/universidades/kazajistan/",
    "estado": 200,
    "anclas": [],
    "muertos": [],
@@ -2338,137 +2306,7 @@
    "avisos": []
   },
   {
-   "url": "https://nexus.aurzane.com/universidades/taiwan/ciudad/changhua/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/paises-bajos/ciudad/breda/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/uzbekistan/ciudad/urgench/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/rusia/ciudad/yekaterinburg/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/belgica/ciudad/hasselt/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/afganistan/kandahar-university/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/ucrania/odesa-state-agrarian-university/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/tailandia/boromarajonani-college-of-nursing-phayao/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/polonia/humanitas-university-in-sosnowiec/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/tanzania/mzumbe-university/",
-   "estado": 200,
-   "anclas": [],
-   "muertos": [],
-   "vacios": [],
-   "rotas": [],
-   "cargando": false,
-   "relleno": [],
-   "errores": [],
-   "fallos": [],
-   "avisos": []
-  },
-  {
-   "url": "https://nexus.aurzane.com/universidades/turquia/eskisehir-technical-university/",
+   "url": "https://nexus.aurzane.com/universidades/burkina-faso/",
    "estado": 200,
    "anclas": [],
    "muertos": [],

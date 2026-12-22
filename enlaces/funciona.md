@@ -1,13 +1,11 @@
-# ¿Funciona? Revisión en navegador real (18/12/2026)
+# ¿Funciona? Revisión en navegador real (22/12/2026)
 
-Páginas abiertas: 180. Fallos distintos: 2 bloqueantes, 1 importantes.
+Páginas abiertas: 165. Fallos distintos: 1 bloqueantes, 1 importantes.
 
 ## Bloqueantes
 
-- consola: Failed to load resource: the server responded with a status of 404 ()  
-  en 1 página(s): https://nexus.aurzane.com/universidades/comparar/?u=japon/national-graduate-institute-for-policy-studies-grips
-- 404 fetch: https://nexus.aurzane.com/universidades/datos/japon-carreras.json  
-  en 1 página(s): https://nexus.aurzane.com/universidades/comparar/?u=japon/national-graduate-institute-for-policy-studies-grips
+- foto rota: https://images.unsplash.com/photo-1554473675-d0904f3cbf38  
+  en 4 página(s): https://nexus.aurzane.com, https://nexus.aurzane.com/, https://nexus.aurzane.com/index.html …
 
 ## Importantes
 
