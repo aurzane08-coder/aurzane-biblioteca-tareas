@@ -76,7 +76,15 @@ try:
         m = re.search(r'/biblioteca/libro/([a-z0-9-]+)\.html', u)
         if m: imp[m.group(1) + '.html'] = imp.get(m.group(1) + '.html', 0) + i
 except Exception as e: print('seo', e)
-sin.sort(key=lambda f: (-imp.get(f, 0), not f.startswith('ref-'), f))
+# 22/12/2026: primero las fichas que el informe de calidad marca como casi iguales a otras (su guía les da texto propio)
+dup = set()
+try:
+    for e in json.load(open(os.path.join(R, 'calidad', 'informe.json'), encoding='utf-8')).get('listas', {}).get('duplicada', []):
+        m = re.search(r'/biblioteca/libro/([a-z0-9-]+\.html)', e if isinstance(e, str) else (e.get('url') or e.get('u') or ''))
+        if m: dup.add(m.group(1))
+except Exception as e: print('calidad', e)
+print('fichas casi iguales sin guía:', len([f for f in sin if f in dup]))
+sin.sort(key=lambda f: (f not in dup, -imp.get(f, 0), not f.startswith('ref-'), f))
 print('fichas sin guía:', len(sin), '| guías guardadas:', len(guias))
 # 2) volver a poner las guías guardadas que un despliegue haya quitado
 pend = [f for f in sin if f in guias]

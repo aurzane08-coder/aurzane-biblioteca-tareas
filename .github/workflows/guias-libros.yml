@@ -28,7 +28,7 @@ jobs:
       SG_PASS: ${{ secrets.SG_PASS }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      GUIAS_DIA: ${{ github.event_name == 'workflow_run' && '0' || (github.event.schedule == '17 7 * * *' && '4' || '20') }}
+      GUIAS_DIA: ${{ github.event_name == 'workflow_run' && '0' || (github.event.schedule == '17 7 * * *' && '4' || '35') }}
     steps:
       - uses: actions/checkout@v4
       - name: SSH
