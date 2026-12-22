@@ -1,106 +1,5 @@
 [
  {
-  "consulta": "calcular presupuesto reforma",
-  "titulo": "Cómo calcular el presupuesto para una reforma paso a paso",
-  "mundo": "build",
-  "test": "",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "relajacion progresiva",
-  "titulo": "Técnica de relajación progresiva de Jacobson en España",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "test",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "universidad en canarias",
-  "titulo": "Estudiar en universidades de Canarias: oferta y grados en España",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ESP",
-  "pais_nombre": "España",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "cuantas universidades hay en santa cruz",
-  "titulo": "Universidades en Santa Cruz de la Sierra: Guía y opciones",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "BOL",
-  "pais_nombre": "Bolivia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "un grito desesperado carlos cuauhtémoc sánchez",
-  "titulo": "Cómo superar las crisis de la juventud según Carlos Cuauhtémoc",
-  "mundo": "learn",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "BOL",
-  "pais_nombre": "Bolivia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "carreras de universidad",
-  "titulo": "Orientación vocacional en Nicaragua: cómo elegir tu carrera universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "NIC",
-  "pais_nombre": "Nicaragua",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "ansiedad",
-  "titulo": "Cómo superar el estrés y la ansiedad ante los exámenes en Nicaragua",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "NIC",
-  "pais_nombre": "Nicaragua",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-29"
- },
- {
-  "consulta": "el don de la terapia",
-  "titulo": "El don de la terapia: lecciones esenciales de Irvin Yalom para pacientes",
-  "mundo": "mind",
-  "test": "bienestar",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "dean college",
-  "titulo": "Dean College: oferta académica, admisiones y guía para estudiantes",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "hamilton college",
-  "titulo": "Hamilton College: características, programas de estudio y admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "fordham university",
-  "titulo": "Fordham University: facultades, vida universitaria y requisitos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-30"
- },
- {
   "consulta": "concordia university",
   "titulo": "Concordia University: carreras, campus y guía de acceso para nuevos alumnos",
   "mundo": "nexus",
@@ -1826,5 +1725,106 @@
   "mundo": "nexus",
   "test": "vocacional",
   "fecha": "2026-12-21"
+ },
+ {
+  "consulta": "presupuesto reforma",
+  "titulo": "Cómo calcular el presupuesto de una reforma paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "presupuesto de reforma online",
+  "titulo": "Herramientas de presupuesto online para reformar tu casa",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "presupuesto reforma gratis",
+  "titulo": "Calcula tu presupuesto de reforma gratis y sin compromiso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "calcular reforma",
+  "titulo": "Guía práctica para calcular el coste real de una reforma",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "presupuesto reformar casa",
+  "titulo": "Presupuesto para reformar casa: estimación y costes reales",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "carreras universitarias en chile",
+  "titulo": "Cómo elegir carrera universitaria en Chile: Guía y claves vocacionales",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "CHL",
+  "pais_nombre": "Chile",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia",
+  "titulo": "Manejo de emociones en la adolescencia: herramientas prácticas para Chile",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "CHL",
+  "pais_nombre": "Chile",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al *4141 (Chile, gratis, 24 horas). ",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "el cerebro emocional",
+  "titulo": "Cómo gestionar el cerebro emocional y el estrés diario en Venezuela",
+  "mundo": "mind",
+  "test": "estres",
+  "oferta": "libros",
+  "pais": "VEN",
+  "pais_nombre": "Venezuela",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "andrews university",
+  "titulo": "Universidades extranjeras y equivalencias de títulos en Venezuela",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "VEN",
+  "pais_nombre": "Venezuela",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "universidades de el salvador",
+  "titulo": "Guía de universidades en El Salvador: carreras y opciones",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "SLV",
+  "pais_nombre": "El Salvador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "los dones de la imperfección",
+  "titulo": "Cómo superar el perfeccionamiento y la ansiedad en El Salvador",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "SLV",
+  "pais_nombre": "El Salvador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-22"
  }
 ]
