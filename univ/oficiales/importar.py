@@ -79,14 +79,14 @@ def cap(t):
     t = limpio(t)
     letras = [c for c in t if c.isalpha()]
     if not letras or sum(c.isupper() for c in letras) < 0.8 * len(letras): return arreglar(t)
-    menores = {'de', 'del', 'la', 'las', 'los', 'y', 'e', 'en', 'o', 'u', 'a', 'el', 'para', 'con', 'por', 'al', 'as', 'os'}
+    menores = {'de', 'del', 'la', 'las', 'los', 'y', 'e', 'en', 'o', 'u', 'a', 'el', 'para', 'con', 'por', 'al', 'as', 'os', 'do', 'da', 'dos', 'das', 'no', 'na', 'nos', 'nas'}
     n = [0]
     def r(m):
         w = m.group(0); i = n[0]; n[0] += 1
         if re.fullmatch(r'[ivx]{1,4}', w) and w not in ('vi',) or w in ('uc', 'tic', 'ii'): return w.upper()
         if i and w in menores: return w
         return w[:1].upper() + w[1:]
-    return arreglar(re.sub(r'[a-záéíóúñü]+', r, t.lower()))
+    return arreglar(re.sub(r'[^\W\d_]+', r, t.lower()))
 
 
 def arreglar(t):
