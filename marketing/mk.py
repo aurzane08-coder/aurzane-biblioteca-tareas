@@ -138,6 +138,16 @@ def catalogo():
                     ganchos=['Las lecturas del cole, en una sola lista', '¿Qué libros mandan leer en el instituto?', 'Lecturas escolares elegidas por un psicólogo'],
                     texto='Los libros que más se leen en el colegio y el instituto, reunidos en una lista. La guía de lectura de cada uno está gratis en aurzane.com.',
                     hashtags=['LecturasEscolares', 'Libros', 'QueLeer'], aviso='Contiene enlace de afiliado.', img=None, emoji='📚', alta='2026-12-22'))
+    out.append(dict(id='amazon-estudiar-mejor', tipo='libro', mundo='learn', origen='amazon', url='https://www.amazon.es/shop/z5464099v/list/36G18K80VGAU9?tag=z5464099v-21',
+                    titulo='Estudiar mejor: la lista de AURZANE en Amazon', autor='AURZANE',
+                    ganchos=['Material para estudiar mejor, según la ciencia', 'Lo que de verdad ayuda a concentrarse', 'Tu escritorio de estudio, en una lista'],
+                    texto='Libros y material para estudiar con técnicas que funcionan: concentración, organización y descanso. Más técnicas de estudio gratis en aurzane.com.',
+                    hashtags=['TecnicasDeEstudio', 'Estudiar', 'PAU'], aviso='Contiene enlace de afiliado.', img=None, emoji='📝', alta='2026-12-22'))
+    out.append(dict(id='amazon-tienda', tipo='libro', mundo='aurzane', origen='amazon', url='https://www.amazon.es/shop/z5464099v?tag=z5464099v-21',
+                    titulo='La tienda de AURZANE en Amazon', autor='AURZANE',
+                    ganchos=['Lo que recomendamos, en un solo sitio', 'Libros y material elegidos por un psicólogo'],
+                    texto='Lecturas escolares, material de estudio y libros de psicología y bienestar elegidos para AURZANE.',
+                    hashtags=['Libros', 'Recomendados'], aviso='Contiene enlace de afiliado.', img=None, emoji='🛍️', alta='2026-12-22'))
     # guías de lecturas escolares (lecturas/hacer.py, 21/12/2026): también a Pinterest y a las demás redes
     try:
         R_ = os.path.dirname(D); est_l = json.load(open(os.path.join(R_, 'lecturas', 'estado.json'), encoding='utf-8')) if os.path.exists(os.path.join(R_, 'lecturas', 'estado.json')) else {}
