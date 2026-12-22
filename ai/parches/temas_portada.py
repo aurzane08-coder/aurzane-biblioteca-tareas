@@ -10,7 +10,7 @@ import os, sys, re, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www')); hoy = datetime.date.today().strftime('%Y%m%d')
 pub = os.path.join(base, 'aurzane.com', 'public_html')
 
-CSS = (".tema-grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))!important}"
+CSS = ("main.article.wrap .tema-grid.tema-grid:not(:has(>:nth-child(3))),.tema-grid.tema-grid:not(:has(>:nth-child(3))){grid-template-columns:repeat(auto-fit,minmax(300px,1fr))!important}"
        ".tema-hero.az-th-foto{position:relative;overflow:hidden;border-radius:20px;padding:56px 48px!important;margin-top:12px;color:#F3EFE6;"
        "background:#12251F center/cover no-repeat}"
        ".tema-hero.az-th-foto::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,36,29,.95) 0%,rgba(15,36,29,.78) 45%,rgba(15,36,29,.45) 100%)}"
