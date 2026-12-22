@@ -27,7 +27,11 @@ JS = r""";(function () {
     }
     var mundo = location.hostname.split('.')[0]; if (['mind', 'nexus', 'live', 'learn', 'build'].indexOf(mundo) < 0) mundo = 'general';
     var tema = {}; Object.keys(datos).forEach(function (t) { datos[t].forEach(function (i) { if (!tema[i]) tema[i] = t; }); });
-    var delMundo = Object.keys(datos).filter(function (k) { return k.indexOf(mundo + '/') === 0; }).reduce(function (a, k) { return a.concat(datos[k]); }, []);
+    // si la foto no está en el banco, se cambia por una tranquila del mismo mundo (paisajes, objetos, sitios), nunca por una de un tema delicado
+    var NEUTRO = {mind: ['mind/calma', 'mind/esperanza', 'mind/meditacion', 'general/naturaleza', 'general/luz'], nexus: ['nexus/campus', 'nexus/biblioteca', 'nexus/edificio-historico', 'nexus/ciudad-universitaria'],
+      live: ['live/bosque', 'live/descanso', 'live/cocina', 'general/naturaleza'], learn: ['learn/libros', 'learn/lectura', 'learn/apuntes', 'learn/escritura'],
+      build: ['build/arquitectura', 'build/ciudad', 'build/pisos', 'general/cielo'], general: ['general/paisaje', 'general/luz', 'general/naturaleza', 'general/cielo', 'general/montana']};
+    var delMundo = NEUTRO[mundo].filter(function (k) { return datos[k]; }).reduce(function (a, k) { return a.concat(datos[k]); }, []);
     rep.forEach(function (p) {
       var e = p[0], i = p[1], cand = (tema[i] ? datos[tema[i]] : []).concat(delMundo), n = null;
       for (var k = 0; k < cand.length; k++) if (!vistas[cand[k]]) { n = cand[k]; break; }
