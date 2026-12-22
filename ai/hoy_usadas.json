@@ -43,38 +43,10 @@
   "fw-1995375e1e",
   "fw-4b9ee0318a",
   "fw-4672380bd4",
-  "cita-36357ac7e4"
+  "cita-36357ac7e4",
+  "fw-1f88664e86"
  ],
  "dias": {
-  "2026-11-21": {
-   "fecha": "2026-11-21",
-   "frase": {
-    "texto": "En la naturaleza las cosas están mucho más separadas que las almas.",
-    "autor": "Georg Simmel",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-469a9bf497",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Sabías que la depresión y el corazón están conectados?",
-    "texto": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común. Un estudio reciente muestra que la depresión y los problemas del corazón están vinculados por mecanismos biológicos compartidos. La inflamación juega un papel clave en ambas condiciones y en sus procesos relacionados.",
-    "fuente": "Depression and Anxiety",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13695868/"
-   },
-   "ejercicio": {
-    "titulo": "Técnica STOP de mindfulness guiada (1 minuto)",
-    "url": "https://mind.aurzane.com/ejercicios/tecnica-stop/"
-   },
-   "test": {
-    "titulo": "Test de ansiedad GAD-7 gratis y online",
-    "url": "https://mind.aurzane.com/test-de-ansiedad/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/785434.mp3",
-    "credito": "«Quand je serai grand - INSTRUMENTAL VERSION », Löhstana David (Jamendo), CC BY"
-   }
-  },
   "2026-11-22": {
    "fecha": "2026-11-22",
    "frase": {
@@ -943,6 +915,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2146790.mp3",
     "credito": "«Touching The Sky», Sevennotes (Jamendo), CC BY"
+   }
+  },
+  "2026-12-22": {
+   "fecha": "2026-12-22",
+   "frase": {
+    "texto": "El conocimiento es poder.",
+    "autor": "Sir Francis Bacon",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-1f88664e86",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Sabías que tu cerebro se limpia solo de noche?",
+    "texto": "Mientras duermes, tu cerebro activa el sistema glinfático para eliminar toxinas acumuladas durante el día. Investigaciones de Maiken Nedergaard y su equipo demostraron que las células gliales se contraen durante el sueño profundo. Esto crea espacios que permiten al líquido cefalorraquídeo limpiar sustancias de desecho, como las placas amiloides asociadas al Alzheimer.",
+    "fuente": "Xie et al., 2013 (Science)",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
+   },
+   "test": {
+    "titulo": "Test de resiliencia gratis (Brief Resilience Scale)",
+    "url": "https://mind.aurzane.com/test-de-resiliencia/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1015364.mp3",
+    "credito": "«I want you », Lollita (Jamendo), CC BY-SA"
    }
   }
  }

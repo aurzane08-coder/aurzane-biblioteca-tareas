@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-c033d98a81",
+  "tipo": "curiosidad",
+  "titulo": "¿Repasas lo que estudias antes de dormir?",
+  "dato": "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la de largo plazo.",
+  "resumen": "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la de largo plazo. Durante el sueño, el cerebro repasa de forma inconsciente los conocimientos adquiridos. Este proceso de consolidación nocturna afianza los recuerdos para que no se olviden fácilmente.",
+  "fuente": "Stickgold, 2005",
+  "hashtags": [
+   "psicologia",
+   "cerebro",
+   "sueño",
+   "aurzane"
+  ],
+  "fuente_id": "tema-356-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-22",
+  "auto": true,
+  "verificacion": "El dato es científicamente preciso, refrendado por la investigación del sueño y la consolidación de la memoria de Robert Stickgold."
+ },
+ {
+  "id": "cur-b42c79f411",
+  "tipo": "curiosidad",
+  "titulo": "¿Funcionan las apps para el insomnio?",
+  "dato": "Una gran revisión científica demuestra que las intervenciones digitales mejoran notablemente el sueño.",
+  "resumen": "Una gran revisión científica demuestra que las intervenciones digitales mejoran notablemente el sueño. Un reciente metaanálisis evaluó el impacto de las herramientas de salud digital en múltiples variables del descanso. Los resultados confirman que estas tecnologías son eficaces para reducir la gravedad del insomnio y mejorar la calidad del sueño.",
+  "fuente": "Journal of Medical Internet Research",
+  "hashtags": [
+   "psicologia",
+   "sueno",
+   "insomnio",
+   "divulgacion"
+  ],
+  "fuente_id": "pmc-PMC13766658",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13766658/",
+  "fecha": "2026-12-22",
+  "auto": true,
+  "verificacion": "El metaanálisis en revistas como el JMIR respalda sólidamente la eficacia de las apps basadas en TCC-I para el insomnio sin exagerar."
+ },
+ {
+  "id": "cur-8835831053",
+  "tipo": "curiosidad",
+  "titulo": "¿La hipertensión y la mente están conectadas?",
+  "dato": "Un metaanálisis reciente revela que el mindfulness reduce síntomas depresivos en pacientes con hipertensión.",
+  "resumen": "Un metaanálisis reciente revela que el mindfulness reduce síntomas depresivos en pacientes con hipertensión. Vivir con presión arterial alta suele generar malestar psicológico. Una revisión científica reciente muestra que las técnicas de atención plena ayudan a disminuir las emociones negativas en estos pacientes.",
+  "fuente": "Frontiers in cardiovascular medicine",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "mindfulness",
+   "salud"
+  ],
+  "fuente_id": "pmc-PMC13759840",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13759840/",
+  "fecha": "2026-12-22",
+  "auto": true,
+  "verificacion": "El dato está respaldado por metaanálisis en literatura cardiovascular y la explicación es precisa y sin exageraciones."
+ },
+ {
   "id": "cur-f68ef976a2",
   "tipo": "curiosidad",
   "titulo": "¿Por qué crees que ganarás la lotería?",

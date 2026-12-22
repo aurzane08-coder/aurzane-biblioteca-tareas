@@ -426,7 +426,7 @@
   "receta": "relanzar_enlaces",
   "motivo": "portada de tienda rota para el producto Duérmete, niño",
   "explicacion": "Causa probable: error temporal en la resolución de rutas relativas o assets dinámicos en PHP al generar la vista de la tienda. Para arreglarlo a mano si la acción no basta, revisa el script PHP que renderiza el catálogo en la raíz del servidor, comprueba los permisos de los archivos estéticos de dicho producto y verifica que las URLs apuntan correctamente a los recursos en SiteGround sin errores 404.",
-  "ok": 0,
+  "ok": 1,
   "fallo": 0,
   "fecha": "2026-12-21",
   "ejemplo": "Tienda: portada rota: Duérmete, niño"
