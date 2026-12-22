@@ -1280,7 +1280,7 @@ def bloque_cifras(u):
     if c.get('concluintes') and c.get('matriculas'):
         frases.append(f'Cada año se titulan unos {fmt(c["concluintes"])} estudiantes.')
     top = sorted([x for x in u.get('carreras') or [] if x.get('mat')], key=lambda x: -x['mat'])[:6]
-    lista = (f'<h3 style="margin-top:16px">Los cursos con más estudiantes</h3><ul class="inv-campos">' + ''.join(
+    lista = (f'<h3 style="margin-top:16px">{"Los cursos" if u.get("pais") == "Brasil" else "Las carreras"} con más estudiantes</h3><ul class="inv-campos">' + ''.join(
         f'<li><span>{e(x["n"])}</span><b>{fmt(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / top[0]["mat"] * 100))}%"></i></li>' for x in top) + '</ul>') if len(top) >= 2 else ''
     return (f'<section class="card investigacion cifras-censo"><h2>{e(u["nombre"])} en cifras</h2><p>{" ".join(frases)}</p><dl class="datos">{dl}</dl>{lista}'
             f'<p class="sub">Fuente: {e(u.get("fuente") or "censo oficial")}.</p></section>')
