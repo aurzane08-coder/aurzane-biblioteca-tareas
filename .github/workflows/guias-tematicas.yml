@@ -1,0 +1,26 @@
+name: Guías temáticas (borradores)
+# Redacta con Gemini las guías temáticas que faltan, en español y en inglés (guias-autor/tematicas/redactar.py).
+# Quedan como borrador ("borrador_ia": true) hasta que Claude las revise; aquí no se publica nada.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1,7,13,19 * * *'
+permissions:
+  contents: write
+concurrency: guias-tematicas
+jobs:
+  redactar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Redactar
+        run: python3 -u guias-autor/tematicas/redactar.py 2
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "aurzane08@gmail.com"
+          git add guias-autor/tematicas/es guias-autor/tematicas/en; git commit -qm "Guías temáticas: nuevos borradores" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
