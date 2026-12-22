@@ -6,7 +6,7 @@ Actualizado: 2026-12-22. Clics de personas (sin bots ni vistas previas) que entr
 |---|---|---|
 | telegram | 231 | 95 |
 | bluesky | 150 | 812 |
-| mastodon | 150 | 791 |
+| mastodon | 150 | 793 |
 | instagram | 206 | 0 |
 | facebook | 205 | 285 |
 | threads | 0 | 0 |
