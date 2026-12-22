@@ -1,51 +1,48 @@
 {
  "calculadora-imc": {
-  "huella": "5c5613edc5b0f6bf",
+  "huella": "a888c507768a47dd",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 9,
   "en": "https://live.aurzane.com/en/bmi-calculator/"
  },
  "calculadora-calorias": {
-  "huella": "e7edb3d4f60241ad",
+  "huella": "906d064cef37c0be",
   "ok": true,
   "fecha": "2026-12-22",
-  "nota": 9,
+  "nota": 8,
   "en": "https://live.aurzane.com/en/calorie-calculator/"
  },
  "calculadora-embarazo": {
-  "huella": "ced581ca02c0d8c6",
-  "ok": false,
+  "huella": "b01a4d311906c7b6",
+  "ok": true,
   "fecha": "2026-12-22",
-  "nota": 5,
-  "sin": [
-   "Imagina que tu última regla fue el uno de marzo y tu ciclo dura veintiocho días exactos; la calculadora sumará los días correspondientes para señalar el final de la semana cuarenta. Recuerda que este número es una orientación estadística y no una cita inamovible, ya que cada feto madura a su propio ritmo dentro de los márgenes considerados normales.",
-   "Es exacta al cien por cien la fecha probable de parto calculada?"
-  ]
+  "nota": 10,
+  "en": "https://live.aurzane.com/en/pregnancy-due-date-calculator/"
  },
  "calculadora-porcentajes": {
-  "huella": "a3c81f9372ddba40",
+  "huella": "08a19522b579ee24",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 10,
   "en": "https://live.aurzane.com/en/percentage-calculator/"
  },
  "calculadora-edad": {
-  "huella": "587f4ed212c3f91f",
+  "huella": "85359da4c5c1c40e",
   "ok": true,
   "fecha": "2026-12-22",
-  "nota": 8,
+  "nota": 10,
   "en": "https://live.aurzane.com/en/age-calculator/"
  },
  "calculadora-dias-entre-fechas": {
-  "huella": "e4d24dbf58291cd7",
+  "huella": "5c7e7c3fcc47b2e8",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 10,
   "en": "https://live.aurzane.com/en/days-between-dates-calculator/"
  },
  "calculadora-agua": {
-  "huella": "977ae1e206ccfbb8",
+  "huella": "22d054301cc0544e",
   "ok": true,
   "fecha": "2026-12-22",
   "nota": 10,
