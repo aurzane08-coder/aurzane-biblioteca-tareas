@@ -145,18 +145,18 @@
  },
  "como-calmar-la-ansiedad-en-el-momento": {
   "titulo": "How to calm anxiety in the moment with science",
-  "resumen": "Discover clinically proven techniques to stop acute anxiety, regain control, and calm your mind simply.",
+  "resumen": "Discover clinically evidence-based techniques to stop acute anxiety, regain control, and calm your mind in a simple way.",
   "categoria": "Anxiety",
-  "huella": "25b5006886f13c8f",
-  "fecha": "2026-12-21",
-  "nota": 9
+  "huella": "eecdd26f64b35d6d",
+  "fecha": "2026-12-22",
+  "nota": 10
  },
  "insomnio-en-adolescentes-causas-consecuencias-y-como-ayudarlos": {
-  "titulo": "Insomnia in teenagers: causes, guidelines and how to help them",
-  "resumen": "Discover why teenagers suffer from insomnia, what consequences it brings and how you can help them from home with science-backed guidelines.",
+  "titulo": "Insomnia in adolescents: causes, guides and how to help them",
+  "resumen": "Discover why adolescents suffer from insomnia, what the consequences are and how you can help them from home with science-based guidelines.",
   "categoria": "Sleep",
-  "huella": "53ca7ccde48803eb",
-  "fecha": "2026-12-21",
+  "huella": "423222f72ce6a1eb",
+  "fecha": "2026-12-22",
   "nota": 10
  },
  "salud-mental-adolescentes-ansiedad-depresion": {
@@ -169,26 +169,66 @@
  },
  "limites-sanos-pareja-sin-culpa": {
   "titulo": "Healthy boundaries in relationships without guilt: a psychological guide",
-  "resumen": "Learn how to set healthy boundaries in your romantic relationship assertively, overcoming guilt and protecting your emotional and mental well-being.",
+  "resumen": "Learn how to set healthy boundaries in your relationship assertively, overcoming guilt and taking care of your emotional and mental well-being.",
   "categoria": "Relationships",
-  "huella": "3b9fc8cff18e7d49",
-  "fecha": "2026-12-21",
+  "huella": "fd6ccdf73bc83ccc",
+  "fecha": "2026-12-22",
   "nota": 10
  },
  "como-superar-el-duelo-y-la-perdida-guia-psicologica": {
-  "titulo": "How to cope with grief and loss: a psychological guide",
-  "resumen": "Discover science-backed psychological keys to navigate grief and loss in a healthy way, with practical guidance.",
+  "titulo": "How to overcome grief and loss: a psychological guide",
+  "resumen": "Discover science-based psychological keys to navigate grief and loss in a healthy way, with practical guidance.",
   "categoria": "Mental health",
-  "huella": "e58f5c0e12c5f3b0",
-  "fecha": "2026-12-21",
+  "huella": "09105ab612b6571c",
+  "fecha": "2026-12-22",
   "nota": 10
  },
  "cerebro-aprende-mejor-cuando-descansas": {
   "titulo": "Why your brain learns better when you rest",
-  "resumen": "Discover how sleep consolidates memory and transfers what you have learned into the long term. A key process for retaining complex information.",
+  "resumen": "Discover how sleep consolidates memory and moves what you have learned into long-term storage. A key process for retaining complex information.",
   "categoria": "Memory",
-  "huella": "9a1d53bf704ca3db",
-  "fecha": "2026-12-21",
+  "huella": "3502d966fc9b3557",
+  "fecha": "2026-12-22",
+  "nota": 10
+ },
+ "terapia-cognitivo-conductual-digital": {
+  "titulo": "A cognitive behavioral therapy app doubled the anxiety remission rate",
+  "resumen": "In a trial with 351 adults, 71% of those who used a digital CBT app for generalized anxiety achieved remission at 10 weeks, compared to 34.6% in the control group.",
+  "categoria": "Mental Health",
+  "huella": "2eb7f6a7ae388ea5",
+  "fecha": "2026-12-22",
+  "nota": 10
+ },
+ "realidad-virtual-fobias-tept": {
+  "titulo": "Virtual reality for treating phobias and post-traumatic stress",
+  "resumen": "A review of 10 studies found that virtual reality exposure is as effective as traditional exposure, and up to 90% of patients no longer met the criteria for PTSD.",
+  "categoria": "Mental Health",
+  "huella": "65c043fd30eb8d0a",
+  "fecha": "2026-12-22",
+  "nota": 10
+ },
+ "musica-ansiedad-aguda-examenes-pruebas": {
+  "titulo": "Music for acute anxiety before exams and tests",
+  "resumen": "Discover how music helps reduce acute anxiety and calm the body before high-pressure situations or evaluations.",
+  "categoria": "anxiety",
+  "huella": "13dd0a675f64fbe1",
+  "fecha": "2026-12-22",
+  "nota": 10
+ },
+ "mejores-libros-kristin-neff-autocompasion": {
+  "titulo": "The best books by Kristin Neff on self-compassion",
+  "resumen": "Discover the essential works by Kristin Neff to learn how to treat yourself with kindness and understand the science behind self-compassion.",
+  "categoria": "Self-esteem",
+  "huella": "edb0745a25981389",
+  "fecha": "2026-12-22",
+  "nota": 9
+ },
+ "memento-mori-aceptacion-muerte-mejora-vida": {
+  "titulo": "Memento Mori: How accepting death improves your life",
+  "resumen": "Discover how accepting the finiteness of life transforms your perspective, reduces fear, and gives deeper meaning to your day to day.",
+  "categoria": "Mental Health",
+  "huella": "3fb16790d56f6e49",
+  "fecha": "2026-12-22",
   "nota": 10
  }
 }
