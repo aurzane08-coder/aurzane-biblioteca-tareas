@@ -25,6 +25,7 @@ def limpiar(t):
 
 def ejercicios(c):
     """Separa un cuaderno en ejercicios con ítems y respuestas (puede haber varios bloques de respuestas)."""
+    c = re.sub(r'\*\*([A-Z])\.\*\*\s*\*\*', r'**\1. ', c)
     c = re.sub(r'\*\*Respuestas\.?\s*([A-Z]):\*\*', r'**Respuestas.**\n**\1:**', c)
     RESP = r'^(?:#{3,6} )?\*\*Respuestas\.?\*\*\s*'
     EJ = r'^\s*(?:-\s*)?(?:#{3,6} )?\*\*([A-Z])\.\s*(.+?)\*\*(.*)$'
