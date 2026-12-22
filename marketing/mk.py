@@ -776,9 +776,22 @@ def indexnow():
     clave = open(os.path.join(D, 'indexnow.key')).read().strip()
     enviados = set(leer('indexnow.json', []))
     urls = set()
-    for sm in ['https://aurzane.com/sitemap.xml', 'https://aurzane.com/sitemap-biblioteca.xml', 'https://nexus.aurzane.com/sitemap-universidades.xml']:
-        try: urls |= set(re.findall(r'<loc>([^<]+)</loc>', get(sm)))
-        except Exception as e: print('Sitemap', sm, e)
+    # 22/12/2026: todos los sitemaps de los 7 sitios (los que anuncia cada robots.txt, más los índices de sitemaps), no solo tres
+    pend = ['https://aurzane.com/sitemap.xml', 'https://aurzane.com/sitemap-biblioteca.xml', 'https://nexus.aurzane.com/sitemap-universidades.xml']
+    for h in ('aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com'):
+        try: pend += re.findall(r'(?im)^\s*sitemap:\s*(\S+)', get(f'https://{h}/robots.txt'))
+        except Exception as e: print('robots', h, e)
+    vistos = set()
+    while pend:
+        sm = pend.pop()
+        if sm in vistos or len(vistos) > 300: continue
+        vistos.add(sm)
+        try: x = get(sm)
+        except Exception as e: print('Sitemap', sm, e); continue
+        locs = re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', x)
+        if '<sitemapindex' in x: pend += locs
+        else: urls |= {u for u in locs if u.startswith('https://') and 'aurzane.com' in urllib.parse.urlparse(u).netloc}
+    print('IndexNow:', len(vistos), 'sitemaps,', len(urls), 'páginas')
     nuevos = sorted(urls - enviados)
     por_host = collections.defaultdict(list)
     for u in nuevos: por_host[urllib.parse.urlparse(u).netloc].append(u)
