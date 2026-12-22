@@ -1,0 +1,137 @@
+{
+ "anio": "1918",
+ "genero": "Cuentos",
+ "movimiento": "Modernismo y Realismo",
+ "breve": "Cuentos de la selva es una colección de relatos protagonizados por animales que interactúan con el entorno natural y, en ocasiones, con los seres humanos. A través de sus páginas, Quiroga explora la lucha por la supervivencia, la lealtad, la astucia y la crueldad inherente a la naturaleza. En historias como la de la tortuga que salva a un hombre o la guerra de los yacarés contra los barcos de vapor, los animales demuestran poseer virtudes y defectos humanos. El autor nos sumerge en una selva donde la vida y la muerte conviven constantemente. Al final, los protagonistas logran superar sus conflictos mediante el sacrificio, la solidaridad o la adaptación, dejando claro que la selva es un escenario implacable donde solo aquellos que aprenden a respetar sus leyes y a valorar la cooperación consiguen sobrevivir y encontrar su lugar en el ecosistema.",
+ "partes": [
+  {
+   "titulo": "La tortuga gigante",
+   "texto": "Un hombre enfermo de Buenos Aires se traslada a la selva siguiendo el consejo médico. Tras salvar a una tortuga de un tigre, esta le devuelve el favor cuando él enferma gravemente, cargándolo durante kilómetros hasta llegar a la ciudad. Es una historia sobre la gratitud y la reciprocidad entre especies."
+  },
+  {
+   "titulo": "El loro pelado",
+   "texto": "Un loro es capturado por un niño y se convierte en su mascota, aprendiendo a hablar. Sin embargo, un tigre lo engaña y le arranca las plumas. El loro, herido y humillado, planea una venganza astuta utilizando al niño para atraer al felino a una trampa mortal."
+  },
+  {
+   "titulo": "La gama ciega",
+   "texto": "Una pequeña gama, desobedeciendo a su madre, se acerca a un panal y es picada por avispas, quedando ciega. Su madre busca ayuda en un cazador, quien, conmovido por el dolor del animal, la cura. Este relato destaca la importancia de la prudencia y la compasión."
+  },
+  {
+   "titulo": "La guerra de los yacarés",
+   "texto": "Los yacarés descubren que un barco de vapor espanta a los peces de los que se alimentan. Deciden construir un dique para impedir el paso del navío. Tras varios intentos fallidos, logran hundir el barco con un torpedo, defendiendo su territorio frente a la invasión humana."
+  },
+  {
+   "titulo": "Anaconda",
+   "texto": "Las serpientes de la selva se organizan para expulsar a los hombres que invaden su territorio. A través de una compleja estructura social y estratégica, las víboras intentan defender su hogar. Es el relato más extenso y muestra la organización colectiva frente a una amenaza externa."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "El hombre (La tortuga gigante)",
+   "texto": "Un habitante de la ciudad que busca salud en la selva. Su relación con la naturaleza cambia de la indiferencia a la gratitud profunda tras ser salvado por un animal, reconociendo la humanidad en otras especies."
+  },
+  {
+   "nombre": "El loro pelado",
+   "texto": "Un ave inteligente y vanidosa que aprende a hablar. Su carácter cambia tras sufrir una agresión, pasando de ser un animal doméstico juguetón a un estratega capaz de planear una venganza fría y calculada."
+  },
+  {
+   "nombre": "La gama ciega",
+   "texto": "Una cría curiosa e imprudente que sufre las consecuencias de no escuchar los consejos de sus mayores. Su experiencia le enseña sobre la vulnerabilidad y la importancia de la protección materna y la ayuda ajena."
+  },
+  {
+   "nombre": "Los yacarés",
+   "texto": "Un grupo de reptiles que actúa como una comunidad organizada. Su evolución es notable: pasan de ser animales pasivos a convertirse en una fuerza colectiva capaz de usar herramientas para defender su hábitat."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La lucha por la supervivencia",
+   "texto": "La selva es un entorno hostil donde la vida depende de la capacidad de adaptación. Los personajes deben enfrentarse a depredadores, enfermedades y la intervención humana, demostrando que la supervivencia requiere instinto, astucia y, a menudo, la ayuda de otros."
+  },
+  {
+   "tema": "La relación hombre-naturaleza",
+   "texto": "Quiroga presenta la naturaleza no como un decorado, sino como un ente vivo y poderoso. El hombre suele ser un intruso que altera el equilibrio, lo que provoca conflictos que obligan a ambas partes a redefinir su convivencia."
+  },
+  {
+   "tema": "La solidaridad y la lealtad",
+   "texto": "A pesar de la dureza del entorno, los vínculos afectivos son fundamentales. La ayuda mutua entre animales o entre animales y humanos demuestra que la empatía es una herramienta poderosa para superar situaciones críticas y salvar la vida."
+  },
+  {
+   "tema": "La astucia frente a la fuerza",
+   "texto": "Muchos conflictos se resuelven no mediante la violencia bruta, sino a través del ingenio. El loro o los yacarés utilizan la inteligencia y la planificación para vencer a enemigos que, en teoría, son más fuertes o poderosos que ellos."
+  }
+ ],
+ "contexto": "Horacio Quiroga, escritor uruguayo radicado en Argentina, vivió gran parte de su vida en la selva misionera. Esta experiencia directa con un entorno salvaje y peligroso marcó profundamente su literatura. La obra se publica en un momento donde el modernismo empezaba a ceder paso a un realismo más crudo. Su importancia radica en cómo humaniza a los animales sin perder de vista la realidad biológica y violenta de la selva, creando una literatura que, aunque dirigida a jóvenes, no es condescendiente con la dureza de la vida.",
+ "estilo": "Quiroga utiliza un estilo directo, preciso y carente de adornos innecesarios, lo que otorga a los relatos un ritmo ágil. El narrador suele ser omnisciente, manteniendo una distancia que permite observar la crueldad de la naturaleza con objetividad. Emplea un lenguaje sencillo pero rico en detalles descriptivos sobre la flora y fauna, logrando que el lector visualice perfectamente el entorno. La estructura es episódica, permitiendo que cada cuento funcione de manera independiente dentro de un mismo universo temático.",
+ "psico": "Desde la psicología, la obra permite analizar la teoría del apego y la inteligencia emocional. Los animales de Quiroga muestran comportamientos que reflejan la necesidad de pertenencia, el miedo al abandono y la capacidad de resiliencia ante el trauma. La forma en que los personajes gestionan la ira, la venganza o la gratitud ofrece una ventana para entender cómo las emociones guían la toma de decisiones. Además, la obra ilustra la importancia de la cooperación social como mecanismo de defensa frente a entornos estresantes, un concepto clave en la psicología evolutiva y social.",
+ "examen": [
+  [
+   "¿Qué papel juega la inteligencia en la supervivencia de los animales de Quiroga?",
+   "La inteligencia es el recurso principal para compensar la falta de fuerza física. Los animales utilizan la planificación, la observación y el engaño para superar amenazas, demostrando que la capacidad de razonar es vital para sobrevivir en un entorno hostil."
+  ],
+  [
+   "¿Cómo se representa la figura humana en los cuentos?",
+   "El humano suele ser un elemento disruptivo. A veces es un protector que cuida de los animales, pero otras veces es un invasor que altera el equilibrio natural, provocando que los animales deban organizarse para defender su territorio."
+  ],
+  [
+   "¿Por qué es importante la lealtad en 'La tortuga gigante'?",
+   "La lealtad es el motor de la historia. La tortuga no abandona al hombre enfermo a pesar del cansancio extremo, lo que demuestra que los vínculos afectivos pueden superar las barreras entre especies y las leyes de la naturaleza."
+  ],
+  [
+   "¿Qué simboliza la guerra de los yacarés?",
+   "Simboliza la resistencia colectiva frente a la modernidad y la explotación. Los yacarés representan a los habitantes locales que se organizan para proteger sus recursos naturales frente a la llegada de tecnología externa que amenaza su modo de vida."
+  ],
+  [
+   "¿Qué lección aprende la gama ciega tras su accidente?",
+   "Aprende sobre la importancia de la obediencia y la prudencia. Su experiencia subraya que ignorar las advertencias de quienes tienen más experiencia puede llevar a consecuencias graves, aunque también descubre el valor de la compasión ajena."
+  ],
+  [
+   "¿Cómo influye el entorno selvático en el comportamiento de los personajes?",
+   "La selva impone sus propias reglas de vida o muerte. Este entorno obliga a los personajes a estar siempre alerta, a desarrollar habilidades específicas y a valorar la cooperación, ya que el aislamiento suele conducir al fracaso o la muerte."
+  ]
+ ],
+ "actividades": [
+  "Debate en clase sobre si los animales de Quiroga actúan realmente como humanos o si el autor proyecta emociones humanas en ellos.",
+  "Escribe un nuevo final para 'El loro pelado' donde el loro decide perdonar al tigre en lugar de vengarse.",
+  "Dibuja un mapa de la selva donde ocurrieron los hechos de los cuentos, situando a cada protagonista en su zona.",
+  "Realiza una entrevista ficticia a uno de los personajes animales preguntándole por qué tomó su decisión más importante."
+ ],
+ "hoja": [
+  "¿Crees que la naturaleza en los cuentos es cruel o simplemente sigue sus propias leyes?",
+  "¿Qué cuento te ha parecido más emocionante y por qué?",
+  "¿Cómo cambia tu percepción sobre los animales después de leer estos relatos?",
+  "Si pudieras ser un animal de la selva de Quiroga, ¿cuál elegirías y cómo te adaptarías?",
+  "¿Qué importancia tiene la comunicación entre los personajes para resolver sus problemas?",
+  "¿Consideras que el final de los cuentos es justo para los protagonistas?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata la tortuga gigante?",
+   "Narra la historia de un hombre que, tras ser salvado por una tortuga, enferma gravemente. La tortuga, en un acto de lealtad, lo traslada a cuestas hasta Buenos Aires para que reciba atención médica, salvándole la vida."
+  ],
+  [
+   "¿Qué sucede en el cuento del loro pelado?",
+   "Un loro mascota es atacado por un tigre que le arranca las plumas. Humillado, el loro convence al niño que lo cuida para tenderle una trampa al tigre, logrando que el niño lo mate con su escopeta."
+  ],
+  [
+   "¿Cuál es el conflicto principal en Anaconda?",
+   "El conflicto es la invasión de los hombres en el territorio de las serpientes. Las víboras se organizan en una gran asamblea para decidir cómo expulsar a los humanos que amenazan su existencia."
+  ],
+  [
+   "¿Qué ocurre en la guerra de los yacarés?",
+   "Los yacarés se enfrentan a un barco de vapor que espanta a los peces. Tras varios intentos, logran hundir el barco utilizando un torpedo, defendiendo así su derecho a alimentarse y vivir en paz en su río."
+  ]
+ ],
+ "t": "Cuentos de la selva",
+ "t_en": "Cuentos de la selva",
+ "a": "Horacio Quiroga",
+ "paises": [
+  "Argentina",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Primaria"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-22"
+}

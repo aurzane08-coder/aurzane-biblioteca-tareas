@@ -1,0 +1,133 @@
+{
+ "genero": "theatre",
+ "movimiento": "Baroque",
+ "breve": "The Trickster of Seville tells the story of Don Juan Tenorio, a young nobleman who dedicates his life to seducing and deceiving women through false promises of marriage while abusing his social standing. The play begins in Naples, where he deceives Duchess Isabela, and continues in Spain with deceptions against the fisherwoman Tisbea, Doña Ana de Ulloa, and the peasant girl Aminta. Don Juan continually ignores warnings about the final judgment after death, repeating that he still has plenty of time left to live. His fate turns when he kills Don Gonzalo de Ulloa, the father of Doña Ana. Some time later, Don Juan finds the tomb of Don Gonzalo and defiantly invites his stone statue to dinner. The ghost accepts the invitation and attends. At a second dinner in the sepulchre, the statue drags Don Juan down to Hell without giving him time to repent, showing that there is no term that is not met nor debt that is not paid.",
+ "partes": [
+  {
+   "titulo": "Act I: Deceptions in Naples and the shipwreck",
+   "texto": "Don Juan is in the royal palace of Naples, where he seduces Duchess Isabela by pretending to be her fiancé, Duke Octavio. Upon being discovered, he manages to flee to Spain with the help of his uncle. After being shipwrecked on the coast of Tarragona, he is rescued by the fisherwoman Tisbea. Far from thanking her, Don Juan makes her fall in love with promises of marriage, takes advantage of her, and flees after stealing her horses, leaving Tisbea dishonored and heartbroken."
+  },
+  {
+   "titulo": "Act II: Intrigues in Seville and the death of Don Gonzalo",
+   "texto": "Don Juan returns to Seville, where he reunites with his servant Catalinón. The king of Castile tries to resolve his scandals by having him marry Isabela, but Don Juan plans a new deception after intercepting a letter from Doña Ana de Ulloa meant for the Marquis of Mota. He poses as the marquis to enter Doña Ana's room. The young woman's father, Don Gonzalo de Ulloa, tries to defend her, but Don Juan kills him in a duel and flees unpunished."
+  },
+  {
+   "titulo": "Act III: The wedding of Aminta and the stone invitation",
+   "texto": "On the way to Lebrija, Don Juan interrupts the peasant wedding of Batricio and Aminta. Using his noble rank and false promises, he convinces the groom to renounce her and seduces the bride that very night. Later, upon returning to Seville, he enters the church where Don Gonzalo is buried. In a mocking manner, the young nobleman pulls the beard of the deceased man's statue and invites it to dinner at his inn that same night."
+  },
+  {
+   "titulo": "Act III (continued): Divine punishment and outcome",
+   "texto": "The statue of Don Gonzalo attends the dinner with Don Juan and, in turn, invites him to dinner at the sepulchre. The next day, Don Juan goes to the temple and accepts the hand of the statue, which transmits a burning fire to him. Don Juan asks for a priest to confess, but it is too late: a violent death drags him down to Hell. Finally, the victims recover their honor, and the king restores order by marrying off the survivors."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Don Juan Tenorio",
+   "texto": "He is a young nobleman, arrogant, impulsive, and selfish, who enjoys deceiving women and breaking the law. He uses his status to escape the consequences. He does not change throughout the work, as he ignores all moral warnings until he receives an eternal and inevitable punishment."
+  },
+  {
+   "nombre": "Catalinón",
+   "texto": "He is Don Juan's servant and acts as a comic counterpart and the voice of conscience. He is cowardly but prudent, and constantly warns his master of the dangers of his actions. He does not change in essence either, but survives to tell the truth of what happened."
+  },
+  {
+   "nombre": "Don Gonzalo de Ulloa",
+   "texto": "Commander of Calatrava and father of Doña Ana. He is a man of rigid honor and a protector. After being murdered by Don Juan while defending his daughter, he returns as a stone statue to execute divine justice and punish the trickster's pride."
+  },
+  {
+   "nombre": "Tisbea",
+   "texto": "She is a humble fisherwoman from Tarragona who boasts of being immune to love. Her attitude changes drastically after meeting Don Juan, who seduces and abandons her, transforming her initial pride into despair and pain upon seeing her honor destroyed."
+  },
+  {
+   "nombre": "Doña Isabela and Doña Ana",
+   "texto": "They are noble ladies who are victims of Don Juan's deceptions. Isabela loses her reputation in Naples, and Ana suffers the attempted seduction and the death of her father. Both go from innocence to demanding royal justice to restore their honor."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Divine justice and salvation",
+   "texto": "The work shows that human justice can fail due to social favoritism, but God's justice is inescapable. The famous warning that there is no term that is not met reminds us that postponing repentance leads to eternal punishment without the possibility of last-minute forgiveness."
+  },
+  {
+   "tema": "Honor and reputation",
+   "texto": "Honor represents public reputation and personal worth in Baroque society. Don Juan destroys the honor of noble and commoner women alike, demonstrating the fragility of this social code and the hypocrisy of the privileged classes."
+  },
+  {
+   "tema": "Abuse of power and social impunity",
+   "texto": "Don Juan constantly uses his noble lineage and the protection of his powerful relatives to escape his crimes. The drama criticizes how privileges of birth allow the powerful to trample on the rights and dignity of the humblest."
+  },
+  {
+   "tema": "Deception and lying",
+   "texto": "The driving force of the plot is Don Juan's ability to manipulate language and take advantage of the naivety or desire for social advancement of his victims. Lying becomes a systematic tool of personal domination."
+  }
+ ],
+ "contexto": "Attributed to Tirso de Molina, pseudonym of the Mercedarian friar Gabriel Téllez, the work belongs to the Spanish Golden Age and fits into the New Comedy created by Lope de Vega. In the seventeenth-century Baroque period, Spanish society experienced a time of economic crisis and strong Counter-Reformation religiosity. The play addresses crucial theological debates of the moment, such as free will, grace, and salvation. Tirso de Molina uses theater as a didactic and moral vehicle to warn the public about the dangers of immoral conduct and false confidence in delayed repentance.",
+ "estilo": "It belongs to the Baroque dramatic genre and breaks with the classical unities of time and place. It is written in octosyllabic verse with varied meter, adapting the type of stanza to the dramatic situation. It highlights the use of dynamism in action, the mixture of the tragic and the comic through the figure of the gracioso Catalinón, and tragic irony in the dialogues, constantly anticipating the final outcome.",
+ "psico": "From current psychology, Don Juan's behavior reflects clear traits of narcissism and psychopathy: lack of empathy, a constant impulse for domination, and a marked inability to anticipate or evaluate the negative consequences of his actions. His famous attitude toward the future illustrates a cognitive bias called temporal discounting, where immediate rewards distort the perception of future risk. In addition, the work helps to understand how the dynamics of psychological manipulation alter the perception of victims, who fall into deceptions guided by false expectations and illusions of status or affection.",
+ "examen": [
+  [
+   "What is the meaning of the famous phrase repeated by Don Juan about death being far away?",
+   "It is the expression with which he manifests his belief that death and divine judgment are very far off. This attitude represents the false confidence of the sinner who postpones repentance thinking that he will always have time to rectify before dying."
+  ],
+  [
+   "What function does the character of Catalinón fulfill in the drama?",
+   "Catalinón is the figure of the comic gracioso, but he also acts as the voice of prudence and moral conscience. He repeatedly warns Don Juan of the consequences of his actions, although his status as a servant prevents him from stopping his master's abuses."
+  ],
+  [
+   "How is the theme of divine justice manifested at the end of the play?",
+   "It is manifested when the statue of Don Gonzalo drags Don Juan down to Hell. When the trickster asks for a confessor at the last moment, the statue replies that it is late, demonstrating that immoral acts entail a responsibility that cannot be evaded at the last hour."
+  ],
+  [
+   "What differences exist in the way Don Juan deceives noblewomen and commoner women?",
+   "He deceives noble ladies through disguise or impersonation of identity in the darkness of their chambers. He seduces commoners with false promises of marriage and by taking advantage of the fascination or ambition generated by his high social rank."
+  ],
+  [
+   "Why is the concept of honor important in this Baroque comedy?",
+   "Because honor determines a person's reputation and place in society. By deceiving women, Don Juan destroys the family honor of all of them, forcing the men and the king himself to seek the restitution of that trampled dignity."
+  ],
+  [
+   "Why is the play representative of the Baroque New Comedy?",
+   "Because it breaks the unities of time, place, and action by taking place in several countries and years. In addition, it mixes tragic and comic elements, uses a variety of stanzas according to the situation, and addresses popular themes to connect with the audience."
+  ]
+ ],
+ "actividades": [
+  "Hold a class debate comparing Don Juan's decisions with behaviors of manipulation and narcissism in current social media.",
+  "Role-play in pairs a brief scene adapting the Baroque language to current Spanish without losing the original meaning.",
+  "Draft a fictional profile for Don Juan and Tisbea reflecting their psychological motivations and conflicts.",
+  "Write a reflective essay on the differences between the divine justice proposed in the seventeenth century and the modern penal judicial system."
+ ],
+ "hoja": [
+  "Analyze how Don Juan uses his social position to escape punishment in the first two acts.",
+  "Explain what role the character of Tisbea plays and how her attitude changes from her appearance until her deception.",
+  "What does the figure of the stone statue of Don Gonzalo symbolize within the Baroque mentality?",
+  "Compare the behavior of the gracioso Catalinón with that of Don Juan Tenorio throughout the plot.",
+  "Reflect on the final moral message in relation to the tragic outcome of the protagonist.",
+  "Do you consider Don Juan's final punishment to be proportional to his actions? Argue your answer from an ethical perspective."
+ ],
+ "faq": [
+  [
+   "What is the short summary of The Trickster of Seville?",
+   "Don Juan Tenorio is a nobleman who deceives various women by abusing his status. After killing Don Gonzalo de Ulloa, he ignores all moral warnings. Finally, the stone statue of the deceased drags him to Hell, showing that immoral actions receive their punishment."
+  ],
+  [
+   "What happens in Act 1 of The Trickster of Seville?",
+   "Don Juan deceives Duchess Isabela in Naples by pretending to be her fiancé. He flees to Spain, suffers a shipwreck, and is rescued by the fisherwoman Tisbea, whom he makes fall in love with false promises of marriage before leaving after stealing her horses."
+  ],
+  [
+   "What happens in Act 2 of the play?",
+   "Don Juan arrives in Seville and intercepts a letter for Doña Ana de Ulloa. He tries to seduce her by posing as her fiancé, but upon being discovered, he kills the young woman's father, Don Gonzalo. Afterward, he flees toward Lebrija to continue his deceptions."
+  ],
+  [
+   "Who are the main characters of The Trickster of Seville?",
+   "The main characters are Don Juan Tenorio, the trickster nobleman; Catalinón, his sensible servant; Don Gonzalo de Ulloa, the murdered commander who returns as a stone statue; and the deceived women: Isabela, Tisbea, Doña Ana, and Aminta."
+  ]
+ ],
+ "t": "The Trickster of Seville and the Stone Guest",
+ "a": "Tirso de Molina",
+ "anio": "1630",
+ "paises": [
+  "España"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-22"
+}

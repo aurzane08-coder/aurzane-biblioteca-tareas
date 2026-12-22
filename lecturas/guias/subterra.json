@@ -1,0 +1,136 @@
+{
+ "anio": "1904",
+ "genero": "Libro de cuentos",
+ "movimiento": "Realismo social y naturalismo",
+ "breve": "Subterra es una colección de relatos de denuncia social ambientada en las minas de carbón de Lota, en Chile, a finales del siglo XIX. A través de sus historias, la obra muestra la dura cotidianeidad de los mineros y sus familias, atrapados en un sistema de explotación despiadado donde la vida humana vale menos que el carbón extraído. Entre los cuentos más célebres destacan La compuerta número 12, donde un padre resignado ata a su joven hijo para obligarlo a trabajar en la oscuridad subterránea, y Los inválidos, que retrata el triste destino de los caballos viejos y los mineros lesionados desechados por la empresa. La colección muestra de forma cruda las tragedias causadas por derrumbes, explosiones de gas grisú y la desesperanza absoluta. El libro concluye proyectando un panorama desolador donde las futuras generaciones continúan inevitablemente el mismo ciclo de miseria y sometimiento, sin atisbo de justicia ni libertad.",
+ "partes": [
+  {
+   "titulo": "La compuerta número 12",
+   "texto": "Este relato presenta a un minero anciano que lleva a su hijo Pablo, de ocho años, a trabajar a las galerías subterráneas. Como el padre ya no rinde por su avanzada edad, necesita el salario del niño para evitar ser despedido. Pablo debe permanecer a oscuras controlando una puerta de ventilación. A pesar de sus ruegos y llantos de terror, el padre lo ata a una estaca para que no huya, atrapando al menor en el triste ciclo familiar."
+  },
+  {
+   "titulo": "Los inválidos",
+   "texto": "La narración describe el traslado fuera de la mina de Diamante, un viejo caballo ciego y tullido tras años de empujar vagonetas en las profundidades. Los trabajadores contemplan al animal y ven en él un reflejo de su propia suerte. Al igual que la bestia de carga, los mineros son exprimidos hasta agotar su salud física y luego desechados sin contemplación por los dueños de la compañía cuando ya no resultan rentables."
+  },
+  {
+   "titulo": "El chiflón del diablo",
+   "texto": "En este temido sector de la mina, caracterizado por su extrema peligrosidad, es enviado a trabajar un joven conocido como Cabeza de Cobre tras enfermar su padre. A pesar de los grandes riesgos de derrumbe, las familias necesitan el dinero. La tragedia ocurre cuando la galería colapsa y el joven fallece. Al enterarse del desastre, su madre sufre un colapso psicológico ante la pérdida y termina arrojándose al abismo del pozo subterráneo."
+  },
+  {
+   "titulo": "El grisú y la vida en la mina",
+   "texto": "Relatos como El grisú o El pago exploran las trampas mortales de los gases acumulados en los túneles y el abuso de los economatos de la empresa. Los mineros reciben pagos miserables que terminan devolviendo a los comercios de los propios dueños de la mina. La violencia del entorno rompe las relaciones personales y expone la crueldad de la administración, la cual prioriza el beneficio económico por encima de cualquier norma de seguridad o empatía humana."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Pablo (La compuerta número 12)",
+   "texto": "Niño de ocho años introducido abruptamente al trabajo minero por su propio padre. Pasa del miedo infantil a la desesperada resignación, representando la pérdida forzada de la infancia y la transmisión generacional de la pobreza en la mina."
+  },
+  {
+   "nombre": "El padre de Pablo",
+   "texto": "Minero anciano desgastado por décadas de trabajo físico. Aunque siente angustia por someter a su hijo a la oscuridad del subsuelo, se ve obligado a hacerlo por la necesidad económica de mantener el sustento familiar."
+  },
+  {
+   "nombre": "Cabeza de Cobre (El chiflón del diablo)",
+   "texto": "Joven trabajador caracterizado por su valentía e ímpetu. Acepta adentrarse en uno de los sectores más peligrosos de la mina para sostener a su madre, perdiendo la vida trágicamente en un derrumbe que destruye a su familia."
+  },
+  {
+   "nombre": "Diamante (Los inválidos)",
+   "texto": "Caballo ciego y decrépito que representa simbólicamente la explotación de los trabajadores. Pasa de ser una bestia de carga sacrificada a ser un espejo donde los mineros descubren su propio e inevitable destino de marginación."
+  },
+  {
+   "nombre": "La madre de Cabeza de Cobre",
+   "texto": "Mujer humilde cuya estabilidad emocional depende enteramente de la supervivencia de su hijo. Al enterarse de la muerte del joven en el pozo, cae en el desamor absoluto y sucumbe al suicidio arrastrada por la desesperación."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La explotación laboral y la miseria humana",
+   "texto": "El texto expone la ausencia total de derechos laborales a comienzos del siglo XX. Las jornadas extenuantes, los salarios miserables y la falta de medidas de seguridad reducen a los trabajadores a meros instrumentos de producción desechables por las grandes corporaciones."
+  },
+  {
+   "tema": "La perpetuación de la pobreza generacional",
+   "texto": "La obra muestra cómo la falta de oportunidades condena a las familias a perpetuar el ciclo de sufrimiento. Los niños son apartados del juego y la escuela para ingresar tempranamente a las minas y suplir la falta de ingresos de sus progenitores."
+  },
+  {
+   "tema": "La cosificación y deshumanización del individuo",
+   "texto": "Los trabajadores y los animales reciben el mismo trato utilitario dentro de la mina. La pérdida de la individualidad y de la salud se asume como algo normal dentro de un sistema económico que antepone el lucro a la dignidad humana."
+  },
+  {
+   "tema": "La desesperanza y el desamparo social",
+   "texto": "La atmósfera de los cuentos refleja un entorno opresivo del que es imposible escapar. La angustia constante y la ausencia de justicia social generan un estado de indefensión donde la muerte aparece a menudo como única salida."
+  }
+ ],
+ "contexto": "Baldomero Lillo escribió Subterra a principios del siglo XX, inspirado en las vivencias directas que tuvo en la zona minera de Lota, Chile, donde su padre trabajaba como capataz. En esa época, Chile vivía un auge de la extracción mineral bajo un capitalismo voraz y sin regulación laboral. El autor perteneció a una corriente preocupada por la denuncia social que dio voz a las clases populares marginadas. Conocer este entorno es fundamental para comprender cómo la literatura funcionó como un altavoz testimonial sobre la dramática realidad de la cuestión social minera en Hispanoamérica.",
+ "estilo": "Lillo utiliza un lenguaje realista y naturalista cargado de descripciones sensoriales minuciosas que recrean la atmósfera claustrofóbica de la mina. El narrador omnisciente adopta un tono grave y empático con el sufrimiento de los personajes. Mediante el uso de metáforas visuales y un léxico preciso sobre las labores mineras, el autor logra un marcado contraste entre la oscuridad subterránea y la luz exterior.",
+ "psico": "Desde la psicología basada en la evidencia, la obra refleja el impacto de la indefensión aprendida y el trauma acumulativo en entornos de alta opresión. La constante exposición al peligro y la imposibilidad de modificar las condiciones de vida deterioran el sentido de autoeficacia y distorsionan la toma de decisiones. Los personajes experimentan hipervigilancia, desesperanza aprendida y episodios de duelo complicado no resuelto ante las muertes repentinas. El texto ayuda a entender cómo la falta prolongada de control sobre la propia vida destruye la resiliencia e incrementa la vulnerabilidad hacia trastornos afectivos y conductas desesperadas.",
+ "examen": [
+  [
+   "¿Qué simboliza la figura del caballo Diamante en el cuento Los inválidos?",
+   "El caballo Diamante simboliza la cosificación y el desecho de los trabajadores por parte de la empresa. Al quedar ciego y tullido tras años de esfuerzo, es sacado de la mina sin valor alguno, mostrando a los mineros el espejo de su propio e inevitable futuro desamparado."
+  ],
+  [
+   "¿Por qué el padre de Pablo lo obliga a trabajar en La compuerta número 12?",
+   "El padre se ve obligado a llevar a Pablo a la mina debido a su reducida capacidad física por la edad. Si no demuestra un rendimiento adecuado o no suma un nuevo trabajador que complete la cuota, la empresa los dejará en la miseria e indigencia absoluta."
+  ],
+  [
+   "¿Qué movimiento literario influye de forma predominante en Subterra y cómo se manifiesta?",
+   "Se manifiesta el naturalismo y el realismo social. Se observa en el interés por mostrar con crudeza los determinismos sociales, la descripción detallada de la miseria, la influencia del entorno hostil sobre el comportamiento humano y la denuncia explícita de las injusticias laborales."
+  ],
+  [
+   "¿Cuál es el desenlace de la madre de Cabeza de Cobre en El chiflón del diablo?",
+   "Tras confirmar la muerte de su único hijo debido al colapso en la galería minera, la madre sufre una grave crisis emocional. Superada por la desesperación y la pérdida total de sentido vital, decide quitarse la vida arrojándose al abismo del pozo subterráneo."
+  ],
+  [
+   "¿Cómo afecta la mina a las relaciones familiares de los personajes en la obra?",
+   "La mina destruye la dinámica familiar al forzar la maduración prematura de los niños y desgastar emocionalmente a los adultos. La necesidad de supervivencia económica sustituye el afecto y la protección por el sacrificio forzado de las futuras generaciones en el trabajo subterráneo."
+  ],
+  [
+   "¿De qué manera refleja Subterra la denominada cuestión social chilena?",
+   "La obra refleja la cuestión social al visibilizar las deplorables condiciones de vida, la explotación infantil, los salarios pagados con fichas de economato y la completa falta de legislación protectora para la clase obrera en el Chile de principios del siglo XX."
+  ]
+ ],
+ "actividades": [
+  "Realizar un debate en grupo comparando la legislación laboral actual con los derechos de los trabajadores descritos en Subterra.",
+  "Escribir una carta empática desde la perspectiva de Pablo dirigida a su padre expresando sus miedos y sentimientos al trabajar a oscuras.",
+  "Analizar en parejas los recursos literarios empleados por el autor para transmitir la atmósfera de claustrofobia dentro de la mina.",
+  "Elaborar un periódico escolar de la época donde se informe sobre un incidente de la mina y se analicen sus causas sociales."
+ ],
+ "hoja": [
+  "¿De qué manera el entorno físico de la mina influye en la personalidad y el estado emocional de los trabajadores?",
+  "Analiza cómo se justifica la explotación infantil en la historia y reflexiona sobre las razones de su aceptación en esa época.",
+  "¿Por qué la pérdida de la esperanza es un tema central en los relatos de Subterra?",
+  "Compara la actitud del padre de Pablo en La compuerta número 12 con la de la madre de Cabeza de Cobre en El chiflón del diablo.",
+  "¿Crees que el determinismo social impide a los personajes cambiar su destino en la obra? Argumenta tu respuesta.",
+  "¿Qué elementos simbólicos utiliza Baldomero Lillo para representar la brecha entre la luz del exterior y la oscuridad de la mina?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata el cuento La compuerta número 12 de Subterra?",
+   "Trata sobre un niño de ocho años llamado Pablo al que su padre lleva a trabajar a la mina. El menor debe quedarse completamente a oscuras vigilando una puerta de ventilación, sufriendo un terrible temor mientras comprende su triste destino como futuro minero."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Subterra?",
+   "No hay un solo protagonista, pues el libro recopila varios cuentos. Destacan Pablo y su padre en La compuerta número 12, el joven Cabeza de Cobre y su madre en El chiflón del diablo, y el viejo caballo Diamante en Los inválidos."
+  ],
+  [
+   "¿Qué representa el relato Los inválidos dentro de Subterra?",
+   "Representa la crueldad del sistema industrial que desecha a los trabajadores tras arruinar su salud. La salida del caballo ciego Diamante simboliza la vejez desamparada y el destino trágico que aguarda a los propios mineros exhaustos por la explotación."
+  ],
+  [
+   "¿De qué trata el relato El chiflón del diablo?",
+   "Narra la historia de Cabeza de Cobre, un joven obligado a trabajar en una de las galerías más peligrosas de la mina. Tras un derrumbe que le cuesta la vida, su desgarrada madre se suicida lanzándose al pozo minero al no poder soportar la pérdida."
+  ]
+ ],
+ "t": "Subterra",
+ "t_en": "",
+ "a": "Baldomero Lillo",
+ "paises": [
+  "Chile"
+ ],
+ "cursos": [
+  "Secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-22"
+}

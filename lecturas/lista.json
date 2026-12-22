@@ -1038,7 +1038,8 @@
   "dem_en": 1,
   "busquedas_en": [
    "romancero gitano summary"
-  ]
+  ],
+  "saltar_hasta": "2026-12-25"
  },
  "la-familia-de-pascual-duarte": {
   "t": "La familia de Pascual Duarte",
@@ -1117,7 +1118,8 @@
    "la colmena cela analisis"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "saltar_hasta": "2026-12-25"
  },
  "nada": {
   "t": "Nada",
@@ -1407,7 +1409,8 @@
   ],
   "dem_fecha": "2026-12-21",
   "wd": "Q5966784",
-  "anio": "1974"
+  "anio": "1974",
+  "saltar_hasta": "2026-12-25"
  },
  "tiempo-de-silencio": {
   "t": "Tiempo de silencio",
@@ -1472,7 +1475,8 @@
   "busquedas_en": [
    "requiem for a spanish peasant summary",
    "requiem for a spanish peasant analysis"
-  ]
+  ],
+  "saltar_hasta": "2026-12-25"
  },
  "el-cuarto-de-atras": {
   "t": "El cuarto de atrás",
@@ -4289,7 +4293,8 @@
    "octavio paz the labyrinth of solitude summary",
    "the labyrinth of solitude chapter 1 summary",
    "the labyrinth of solitude summary"
-  ]
+  ],
+  "saltar_en": "2026-12-25"
  },
  "las-batallas-en-el-desierto": {
   "t": "Las batallas en el desierto",
@@ -4494,7 +4499,8 @@
   "t_en": "Yawar Fiesta",
   "anio": "1941",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-25"
  },
  "la-ciudad-y-los-perros": {
   "t": "La ciudad y los perros",
@@ -4669,7 +4675,8 @@
   "t_en": "Peruvian Traditions",
   "anio": "1872",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-25"
  },
  "aves-sin-nido": {
   "t": "Aves sin nido",
@@ -5482,7 +5489,8 @@
   "wd": "Q27865750",
   "t_en": "Papelucho",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-25"
  },
  "la-casa-de-los-espiritus": {
   "t": "La casa de los espíritus",

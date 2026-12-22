@@ -1,0 +1,136 @@
+{
+ "anio": "1630",
+ "genero": "teatro",
+ "movimiento": "Barroco",
+ "breve": "El burlador de Sevilla narra la historia de Don Juan Tenorio, un noble joven que dedica su vida a seducir y engañar a las mujeres mediante promesas falsas de matrimonio y abusando de su posición social. La obra comienza en Nápoles, donde engaña a la duquesa Isabela, y continúa en España con engaños a la pescadora Tisbea, a doña Ana de Ulloa y a la campesina Aminta. Don Juan desoye continuamente las advertencias sobre el juicio final tras la muerte, repitiendo que aún le queda mucho tiempo de vida. Su destino se tuerce cuando asesina a don Gonzalo de Ulloa, padre de doña Ana. Tiempo después, Don Juan encuentra la tumba de don Gonzalo y, de forma desafiante, invita a cenar a su estatua de piedra. El fantasma acepta la invitación y acude a cumplirla. En una segunda cena en el sepulcro, la estatua arrastra a Don Juan al Infierno sin darle tiempo a arrepentirse, demostrando que no hay plazo que no se cumpla ni deuda que no se pague.",
+ "partes": [
+  {
+   "titulo": "Acto I: Engaños en Nápoles y el naufragio",
+   "texto": "Don Juan se encuentra en el palacio real de Nápoles donde seduce a la duquesa Isabela haciéndose pasar por su prometido, el duque Octavio. Al ser descubierto, consigue huir a España con la ayuda de su tío. Tras naufragar en la costa de Tarragona, es rescatado por la pescadora Tisbea. Lejos de agradecer el gesto, Don Juan la enamora con promesas de matrimonio, se aprovecha de ella y huye robándole sus caballos, dejando a Tisbea deshonrada y rota de dolor."
+  },
+  {
+   "titulo": "Acto II: Intrigas en Sevilla y la muerte de don Gonzalo",
+   "texto": "Don Juan regresa a Sevilla, donde se reencuentra con su sirviente Catalinón. El rey de Castilla intenta solucionar sus escándalos casándolo con Isabela, pero Don Juan planea un nuevo engaño tras interceptar una carta de doña Ana de Ulloa destinada al marqués de la Mota. Se hace pasar por el marqués para entrar en la habitación de doña Ana. El padre de la joven, don Gonzalo de Ulloa, intenta defenderla, pero Don Juan lo mata en un duelo y huye impune."
+  },
+  {
+   "titulo": "Acto III: La boda de Aminta y la invitación de piedra",
+   "texto": "De camino a Lebrija, Don Juan interrumpe la boda campesina de Batricio y Aminta. Usando su rango noble y promesas falsas, convence al novio para que renuncie a ella y seduce a la novia esa misma noche. Más tarde, de regreso a Sevilla, entra en la iglesia donde está enterrado don Gonzalo. De forma burlona, el joven noble tira de la barba a la estatua del difunto y la invita a cenar a su posada esa misma noche."
+  },
+  {
+   "titulo": "Acto III (continuación): El castigo divino y desenlace",
+   "texto": "La estatua de don Gonzalo acude a la cena con Don Juan y, a su vez, lo invita a cenar al sepulcro. Al día siguiente, Don Juan acude al templo y acepta la mano de la estatua, que le transmite un fuego abrasador. Don Juan pide un sacerdote para confesarse, pero es demasiado tarde: la muerte violenta lo arrastra al Infierno. Finalmente, las víctimas recuperan su honor y el rey restablece el orden casando a los supervivientes."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Don Juan Tenorio",
+   "texto": "Es un noble joven, arrogante, impulsivo y egoísta que disfruta engañando a las mujeres y burlando la ley. Utiliza su estatus para escapar de las consecuencias. No cambia a lo largo de la obra, pues ignora todos los avisos morales hasta que recibe un castigo eterno e inevitable."
+  },
+  {
+   "nombre": "Catalinón",
+   "texto": "Es el criado de Don Juan y actúa como contrapunto cómico y voz de la conciencia. Es cobarde pero prudente, y advierte constantemente a su dueño de los peligros de sus actos. Tampoco cambia en esencia, pero sobrevive para contar la verdad de lo ocurrido."
+  },
+  {
+   "nombre": "Don Gonzalo de Ulloa",
+   "texto": "Comendador mayor de Calatrava y padre de doña Ana. Es un hombre de honor rígido y protector. Tras ser asesinado por Don Juan al defender a su hija, regresa como estatua de piedra para ejecutar la justicia divina y castigar la soberbia del burlador."
+  },
+  {
+   "nombre": "Tisbea",
+   "texto": "Es una humilde pescadora de Tarragona que presume de ser inmune al amor. Su actitud cambia drásticamente tras conocer a Don Juan, quien la seduce y la abandona, transformando su orgullo inicial en desesperación y dolor al ver su honra destruida."
+  },
+  {
+   "nombre": "Doña Isabela y Doña Ana",
+   "texto": "Son damas de la nobleza víctimas de los engaños de Don Juan. Isabela pierde su reputación en Nápoles y Ana sufre el intento de seducción y la muerte de su padre. Ambas pasan de la inocencia a exigir justicia real para restituir su honor."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La justicia divina y la salvación",
+   "texto": "La obra muestra que la justicia humana puede fallar por favoritismo social, pero la justicia de Dios es ineludible. El célebre aviso de que no hay plazo que no se cumpla recuerda que posponer el arrepentimiento conduce al castigo eterno sin posibilidad de perdón de última hora."
+  },
+  {
+   "tema": "El honor y la honra",
+   "texto": "El honor representa la reputación pública y la valía personal en la sociedad barroca. Don Juan destruye la honra de mujeres nobles y plebeyas por igual, demostrando la fragilidad de este código social y la hipocresía de las clases privilegiadas."
+  },
+  {
+   "tema": "El abuso de poder y la impunidad social",
+   "texto": "Don Juan utiliza constantemente su linaje noble y la protección de sus familiares poderosos para escapar de sus delitos. El drama critica cómo los privilegios de cuna permiten a los poderosos pisotear los derechos y la dignidad de los más humildes."
+  },
+  {
+   "tema": "El engaño y la mentira",
+   "texto": "El motor de la trama es la habilidad de Don Juan para manipular el lenguaje y aprovechar la ingenuidad o el deseo de ascenso social de sus víctimas. La mentira se convierte en una herramienta sistemática de dominación personal."
+  }
+ ],
+ "contexto": "Atribuida a Tirso de Molina, seudónimo del fraile mercedario Gabriel Téllez, la obra pertenece al Siglo de Oro español y se encuadra en la Comedia Nueva creada por Lope de Vega. En el Barroco del siglo XVII, la sociedad española vivía una época de crisis económica y fuerte religiosidad contrarreformista. La obra aborda debates teológicos cruciales del momento, como el libre albedrío, la gracia y la salvación. Tirso de Molina utiliza el teatro como vehículo didáctico y moral para advertir al público sobre los peligros de la conducta inmoral y la falsa confianza en el arrepentimiento tardío.",
+ "estilo": "Pertenece al género dramático barroco y rompe con las unidades clásicas de tiempo y lugar. Está escrita en verso octosílabo con métrica variada, adaptando el tipo de estrofa a la situación dramática. Destaca el uso del dinamismo en la acción, la mezcla de lo trágico y lo cómico mediante la figura del gracioso Catalinón, y la ironía trágica en los diálogos, anticipando constantemente el desenlace definitivo.",
+ "psico": "Desde la psicología actual, la conducta de Don Juan refleja rasgos claros de narcisismo y psicopatía: ausencia de empatía, impulso constante de dominación y una marcada incapacidad para anticipar o valorar las consecuencias negativas de sus actos. Su famosa actitud ante el futuro ilustra un sesgo cognitivo denominado descuento temporal, donde las recompensas inmediatas distorsionan la percepción del riesgo futuro. Además, la obra ayuda a comprender cómo la dinámica de manipulación psicológica altera la percepción de las víctimas, que caen en engaños guiadas por falsas expectativas e ilusiones de estatus o afecto.",
+ "examen": [
+  [
+   "¿Cuál es el significado de la famosa frase que repite Don Juan sobre la lejanía de la muerte?",
+   "Es la expresión con la que manifiesta su creencia de que la muerte y el juicio divino están muy lejanos. Esta actitud representa la falsa confianza del pecador que aplaza el arrepentimiento pensando que siempre tendrá tiempo para rectificar antes de morir."
+  ],
+  [
+   "¿Qué función cumple el personaje de Catalinón en el drama?",
+   "Catalinón es la figura del gracioso cómico, pero también actúa como la voz de la prudencia y la conciencia moral. Advierte repetidamente a Don Juan de las consecuencias de sus acciones, aunque su condición de sirviente le impide detener los abusos de su amo."
+  ],
+  [
+   "¿Cómo se manifiesta el tema de la justicia divina al final de la obra?",
+   "Se manifiesta cuando la estatua de don Gonzalo arrastra a Don Juan al Infierno. Cuando el burlador pide un confesor en el último momento, la estatua le responde que es tarde, demostrando que los actos inmorales conllevan una responsabilidad que no se puede eludir a última hora."
+  ],
+  [
+   "¿Qué diferencias existen en el modo en que Don Juan engaña a nobles y plebeyas?",
+   "A las damas nobles las engaña mediante el embozo o suplantación de identidad en la oscuridad de sus aposentos. A las plebeyas las seduce con falsas promesas de matrimonio y aprovechando la fascinación o ambición que genera su elevado rango social."
+  ],
+  [
+   "¿Por qué es importante el concepto de honra en esta comedia barroca?",
+   "Porque la honra determina la reputación y el lugar de una persona en la sociedad. Al engañar a las mujeres, Don Juan destruye el honor familiar de todas ellas, obligando a los hombres y al propio rey a buscar la restitución de esa dignidad pisotada."
+  ],
+  [
+   "¿Por qué la obra es representativa de la Comedia Nueva barroca?",
+   "Porque rompe las unidades de tiempo, lugar y acción al desarrollarse en varios países y años. Además, mezcla elementos trágicos y cómicos, utiliza variedad de estrofas según la situación y aborda temas populares para conectar con el público."
+  ]
+ ],
+ "actividades": [
+  "Realizar un debate en clase comparando las decisiones de Don Juan con conductas de manipulación y narcisismo en las redes sociales actuales.",
+  "Representar en parejas una escena breve adaptando el lenguaje barroco al castellano actual sin perder el sentido original.",
+  "Elaborar un perfil ficticio para Don Juan y Tisbea donde se reflejen sus motivaciones psicológicas y sus conflictos.",
+  "Escribir un ensayo reflexivo sobre las diferencias entre la justicia divina propuesta en el siglo XVII y el sistema judicial penal moderno."
+ ],
+ "hoja": [
+  "Analiza de qué manera utiliza Don Juan su posición social para escapar del castigo en los dos primeros actos.",
+  "Explica qué papel juega el personaje de Tisbea y cómo cambia su actitud desde su aparición hasta su engaño.",
+  "¿Qué simboliza la figura de la estatua de piedra de don Gonzalo dentro de la mentalidad barroca?",
+  "Compara la conducta del gracioso Catalinón con la de Don Juan Tenorio a lo largo de la trama.",
+  "Reflexiona sobre el mensaje moral final en relación con el desenlace trágico del protagonista.",
+  "¿Consideras que el castigo final de Don Juan es proporcionado a sus actos? Argumenta tu respuesta desde una perspectiva ética."
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen corto de «El burlador de Sevilla»?",
+   "Don Juan Tenorio es un noble que engaña a diversas mujeres abusando de su estatus. Tras matar a don Gonzalo de Ulloa, desoye todas las advertencias morales. Finalmente, la estatua de piedra del difunto lo arrastra al Infierno, demostrando que las acciones inmorales reciben su castigo."
+  ],
+  [
+   "¿Qué ocurre en el Acto 1 de «El burlador de Sevilla»?",
+   "Don Juan engaña en Nápoles a la duquesa Isabela haciéndose pasar por su novio. Huye a España, sufre un naufragio y es rescatado por la pescadora Tisbea, a quien enamora con falsas promesas de matrimonio para marcharse tras robarle sus caballos."
+  ],
+  [
+   "¿Qué sucede en el Acto 2 de la obra?",
+   "Don Juan llega a Sevilla e intercepta una carta para doña Ana de Ulloa. Intenta seducirla haciéndose pasar por su prometido, pero al ser descubierto mata al padre de la joven, don Gonzalo. Después huye hacia Lebrija para continuar con sus burlas."
+  ],
+  [
+   "¿Cuáles son los personajes principales de «El burlador de Sevilla»?",
+   "Los personajes principales son Don Juan Tenorio, el noble burlador; Catalinón, su criado sensato; don Gonzalo de Ulloa, el comendador asesinado que regresa como estatua de piedra; y las mujeres engañadas: Isabela, Tisbea, doña Ana y Aminta."
+  ]
+ ],
+ "t": "El burlador de Sevilla",
+ "t_en": "The Trickster of Seville and the Stone Guest",
+ "a": "Tirso de Molina",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "ESO"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-22"
+}
