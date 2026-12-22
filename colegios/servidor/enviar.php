@@ -33,8 +33,9 @@ if ($modo === 'estado') {
   $pend = array_filter($cat, fn($c) => !isset($env[$c['correo']]) && !isset($bajas[$c['correo']]));
   $pp = []; foreach ($pend as $c) $pp[$c['pais']] = ($pp[$c['pais']] ?? 0) + 1; arsort($pp);
   $pr = []; foreach ($pend as $c) if ($reciente($c)) $pr[$c['pais']] = ($pr[$c['pais']] ?? 0) + 1; arsort($pr);
+  $pa = []; foreach ($pend as $c) { $a = substr($c['fecha_fuente'] ?? '', 0, 4) ?: 'sin fecha'; $pa[$c['pais']][$a] = ($pa[$c['pais']][$a] ?? 0) + 1; }
   echo json_encode(['catalogo' => count($cat), 'enviados' => count(array_filter($env, fn($x) => empty($x['error']))), 'descartados' => count(array_filter($env, fn($x) => !empty($x['error']))), 'enviados_hoy' => $hoy_n, 'tope_dia' => $TOPE_DIA, 'bajas' => count($bajas),
-    'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'desde_fuente' => $DESDE_F, 'pendientes_recientes' => array_sum($pr), 'pendientes_recientes_por_pais' => $pr, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
+    'pendientes' => count($pend), 'pendientes_por_pais' => $pp, 'desde_fuente' => $DESDE_F, 'pendientes_recientes' => array_sum($pr), 'pendientes_recientes_por_pais' => $pr, 'pendientes_por_anio_de_la_fuente' => $pa, 'activo' => is_file("$dir/activo"), 'pausa' => $leer('pausa.json', null)], JSON_UNESCAPED_UNICODE) . "\n";
   exit;
 }
 
