@@ -194,7 +194,7 @@
           '</div>' +
           '<div class="rh-meta"><div class="rh-meta-lbl">Fecha de la evaluación</div><div class="rh-meta-val">' + fecha + '</div></div>' +
         '</div>' +
-        '<div class="rh-sub">Informe Integrado de Orientación Vocacional-Profesional</div>' +
+        '<div class="rh-sub">Informe Integrado de Orientación Vocacional y Profesional</div>' +
         '<div class="rh-rule"></div>' +
       '</div>';
 
@@ -212,7 +212,7 @@
 
     html += h2('Motivo de la consulta') +
       '<div class="brief-row" style="grid-template-columns:1fr;"><div class="brief-col">' +
-      '<p>' + (motivo || 'Proceso de orientación vocacional-profesional para apoyar la decisión de carrera de ' + nombre + ', a partir de los instrumentos que eligió completar.') + '</p>' +
+      '<p>' + (motivo || 'Proceso de orientación vocacional y profesional para apoyar la decisión de carrera de ' + nombre + ', a partir de los instrumentos que eligió completar.') + '</p>' +
       (expectativas ? '<p style="margin-top:12px;"><b>Expectativas de la persona y su familia:</b> ' + expectativas + '</p>' : '') +
       (dudas ? '<p style="margin-top:12px;"><b>Dudas o conflictos iniciales:</b> ' + dudas + '</p>' : '') +
       '</div></div>';
@@ -225,7 +225,7 @@
     var fichas = {
       chaside: ['CHASIDE: Evaluación de Orientación Vocacional', 'identificar hacia qué áreas de formación profesional se orienta con mayor fuerza el perfil.', 'intereses y aptitudes autopercibidas en siete áreas ocupacionales (Administrativas, Humanidades, Artísticas, Salud, Ingeniería, Defensa y Ciencias Exactas), mediante 98 preguntas Sí/No.'],
       holland: ['Holland: Intereses Vocacionales (RIASEC)', 'identificar qué tipos de actividades resultan más atractivas, como ángulo de intereses complementario.', 'preferencia por actividades de tipo Realista, Investigador, Artístico, Social, Emprendedor y Convencional, mediante 60 preguntas Sí/No, con un instrumento propio de AURZANE.'],
-      af5: ['AF5: Autoconcepto Forma 5', 'conocer cómo se percibe a sí mismo/a en distintas áreas de su vida.', 'autoconcepto académico/laboral, social, emocional, familiar y físico, mediante 30 frases de respuesta graduada (1-99), contrastadas con baremos por edad y sexo.'],
+      af5: ['AF5: Autoconcepto Forma 5', 'conocer cómo se percibe a sí mismo/a en distintas áreas de su vida.', 'autoconcepto académico/laboral, social, emocional, familiar y físico, mediante 30 frases de respuesta graduada (de 1 a 99), contrastadas con baremos por edad y sexo.'],
       chte: ['Cuestionario AURZANE de Hábitos de Estudio', 'identificar con qué herramientas prácticas cuenta hoy para sostener el estudio.', 'actitud, lugar de estudio, estado físico, plan de trabajo, técnicas de estudio, exámenes y trabajos académicos, mediante 56 preguntas Sí/No.'],
       apt_b: ['APT-B: Ortografía, Lenguaje, Relaciones Espaciales y Velocidad', 'medir aptitudes de desempeño real (no autopercibidas) con un instrumento propio de AURZANE.', 'Ortografía, Lenguaje, Relaciones Espaciales y Velocidad y Precisión perceptiva, mediante 410 ítems cronometrados, corregidos por adivinación y expresados en una escala propia (Bajo/Medio/Alto).'],
       apt_a: ['APT-A: Batería de Aptitudes', 'medir aptitudes de desempeño real con un instrumento propio de AURZANE.', 'Razonamiento Verbal, Numérico, Abstracto y Comprensión Mecánica, mediante 160 ítems cronometrados, corregidos por adivinación y expresados en una escala propia (Bajo/Medio/Alto).']
@@ -327,7 +327,7 @@
 
     if(holland){
       var top3 = holland.rows.slice(0, 3);
-      var hi = '<p>El código Holland resultante es <b>' + holland.codigo + '</b>: ' + top3.map(function(d){ return HOLLAND_INFO[d.key].name; }).join(' – ') +
+      var hi = '<p>El código Holland resultante es <b>' + holland.codigo + '</b>: ' + top3.map(function(d){ return HOLLAND_INFO[d.key].name; }).reduce(function(a, n, i, l){ return a + (i ? (i === l.length - 1 ? ' y ' : ', ') : '') + n; }, '') +
         '. Las actividades que más atraen a ' + primerNombre + ' combinan rasgos de estos tres tipos, con <b>' + HOLLAND_INFO[top3[0].key].name + '</b> como el más marcado (' + top3[0].score + '/10).</p>' +
         '<p>' + HOLLAND_INFO[top3[0].key].desc + ' En términos vocacionales, este tipo ' + HOLLAND_INFO[top3[0].key].fieldsNote + '</p>';
       if(top3[0].score - top3[1].score <= 1){

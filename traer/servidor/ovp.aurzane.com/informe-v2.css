@@ -120,7 +120,9 @@
 /*informe-compacto:inicio*/
 @media print{
   @page{size:A4;margin:11mm 11mm 12mm}
-  html{font-size:13px}
+  html{font-size:16px}
+  .aurzane-report p,.aurzane-report li,.aurzane-report td,.aurzane-report th,.aurzane-report .career-list,.aurzane-report .dim-name,.aurzane-report .a-val{font-size:12pt!important}
+  .aurzane-report .a-item:first-child .a-val{font-size:13pt!important}
   .aurzane-report.report,.aurzane-report .report{padding:0 4px!important}
   .aurzane-report .report-head{margin:0 0 14px!important;padding:16px 22px 14px!important}
   .aurzane-report p,.aurzane-report li{line-height:1.45!important}
@@ -129,6 +131,8 @@
   .aurzane-report .module-divider{margin:14px 0 6px!important;padding:0!important}
   .aurzane-report .section-note{margin-bottom:8px!important;break-after:avoid;page-break-after:avoid}
   .aurzane-report .methodology,.aurzane-report .interpretive-disclaimer{padding:10px 14px!important;margin:8px 0 14px!important;line-height:1.45!important}
+  .aurzane-report .brief-row{grid-template-columns:1fr!important;gap:8px!important;margin-bottom:10px!important;padding-bottom:8px!important}
+  .aurzane-report .brief-col p,.aurzane-report .section-note,.aurzane-report .methodology,.aurzane-report .interpretive-disclaimer,.aurzane-report .conclusion-box,.aurzane-report .fb-body,.aurzane-report .interp-def{font-size:12pt!important}
   .aurzane-report .chart-box{padding:8px 10px!important;margin:0 auto 10px!important;max-width:520px;break-inside:avoid;page-break-inside:avoid}
   .aurzane-report .chart-box svg{width:100%!important;height:auto!important;max-height:190px}
   .aurzane-report .chart-box svg[viewBox="0 0 420 410"]{max-height:230px}
@@ -154,10 +158,16 @@
   .aurzane-report .fichas-grid{gap:8px!important}
   .aurzane-report .fichas-grid>*{padding:8px 12px!important;margin:0!important}
   .aurzane-report .balance-grid{gap:10px!important}
-  .aurzane-report .applicant-box{padding:8px 0!important;margin-bottom:10px!important}
+  .aurzane-report .applicant-box{display:grid!important;grid-template-columns:1.4fr .6fr 1.3fr 1fr;gap:0!important;padding:4px 0 8px!important;margin-bottom:6px!important;border-bottom:1px solid var(--hair)}
+  .aurzane-report .a-item{border-top:none!important;border-left:1px solid var(--hair)!important;padding:0 12px!important}
+  .aurzane-report .a-item:first-child{border-left:none!important;padding-left:0!important}
+  .aurzane-report .a-item .a-val{margin-top:3px!important}
+  .aurzane-report .applicant-box+.section-note{margin-top:6px!important;margin-bottom:14px!important}
   .aurzane-report .signature-block{margin-top:16px!important;break-inside:avoid}
 }
-/* misma compactación en la descarga en PDF (informe-export.js copia el informe con la clase exportando-pdf) */
+/* misma compactación en la descarga en PDF (informe-export.js copia el informe con la clase exportando-pdf); 17 px en esa copia = 12 pt en la hoja A4 */
+.exportando-pdf p,.exportando-pdf li,.exportando-pdf td,.exportando-pdf th,.exportando-pdf .career-list,.exportando-pdf .dim-name,.exportando-pdf .a-val{font-size:17px!important}
+.exportando-pdf .a-item:first-child .a-val{font-size:19px!important}
 .exportando-pdf,.exportando-pdf .report{padding:0 4px!important}
 .exportando-pdf .report-head{margin:0 0 14px!important;padding:16px 22px 14px!important}
 .exportando-pdf p,.exportando-pdf li{line-height:1.45!important}
@@ -166,6 +176,8 @@
 .exportando-pdf .module-divider{margin:14px 0 6px!important;padding:0!important}
 .exportando-pdf .section-note{margin-bottom:8px!important;break-after:avoid;page-break-after:avoid}
 .exportando-pdf .methodology,.exportando-pdf .interpretive-disclaimer{padding:10px 14px!important;margin:8px 0 14px!important;line-height:1.45!important}
+.exportando-pdf .brief-row{grid-template-columns:1fr!important;gap:8px!important;margin-bottom:10px!important;padding-bottom:8px!important}
+.exportando-pdf .brief-col p,.exportando-pdf .section-note,.exportando-pdf .methodology,.exportando-pdf .interpretive-disclaimer,.exportando-pdf .conclusion-box,.exportando-pdf .fb-body,.exportando-pdf .interp-def{font-size:17px!important}
 .exportando-pdf .chart-box{padding:8px 10px!important;margin:0 auto 10px!important;max-width:520px;break-inside:avoid;page-break-inside:avoid}
 .exportando-pdf .chart-box svg{width:100%!important;height:auto!important;max-height:190px}
 .exportando-pdf .chart-box svg[viewBox="0 0 420 410"]{max-height:230px}
@@ -191,7 +203,12 @@
 .exportando-pdf .fichas-grid{gap:8px!important}
 .exportando-pdf .fichas-grid>*{padding:8px 12px!important;margin:0!important}
 .exportando-pdf .balance-grid{gap:10px!important}
-.exportando-pdf .applicant-box{padding:8px 0!important;margin-bottom:10px!important}
+.exportando-pdf .applicant-box{display:grid!important;grid-template-columns:1.4fr .6fr 1.3fr 1fr;gap:0!important;padding:4px 0 8px!important;margin-bottom:6px!important;border-bottom:1px solid var(--hair)}
+.exportando-pdf .a-item{border-top:none!important;border-left:1px solid var(--hair)!important;padding:0 12px!important}
+.exportando-pdf .a-item:first-child{border-left:none!important;padding-left:0!important}
+.exportando-pdf .a-item .a-val{margin-top:3px!important}
+.exportando-pdf .applicant-box+.section-note{margin-top:6px!important;margin-bottom:14px!important}
 .exportando-pdf .signature-block{margin-top:16px!important;break-inside:avoid}
 .exportando-pdf .chart-box img{max-height:200px!important}
+.exportando-pdf h2.section-title{font-size:23px!important}.exportando-pdf h3.sub-title{font-size:20px!important}
 /*informe-compacto:fin*/
