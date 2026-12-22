@@ -26,7 +26,7 @@ FUNC = r"""/*menu-mundos:inicio*/
   }
 /*menu-mundos:fin*/
 """
-CSS = (".az-mpanel{display:none}"
+CSS = (".az-mpanel{display:none}.az-cajon .az-mpanel{display:none!important}"
        "@media (min-width:901px) and (hover:hover){"
        ".az-mundos li{position:relative}"
        ".az-mpanel{display:block;visibility:hidden;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s,visibility 0s .15s;"
