@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       accion:
-        description: 'catalogo | prueba | estado | salud | limpiar | activar | pausar | lote'
+        description: 'catalogo | prueba | estado | salud | limpiar | depurar | activar | pausar | lote'
         required: true
         default: estado
       n:
@@ -58,6 +58,7 @@ jobs:
           case "$ACCION" in
             activar) $SSH_EU "touch $PRIV/activo && mkdir -p www/aurzane.com/eliminar && { [ -f $PRIV/pausa.json ] && mv $PRIV/pausa.json www/aurzane.com/eliminar/colegios-pausa-\$(date +%Y%m%d%H%M).json; true; } && echo envío activado" ;;
             limpiar) $SSH_EU "cd $PRIV && php enviar.php limpiar" ;;
+            depurar) printf '%s\n' "$BREVO" | $SSH_EU "cd $PRIV && php enviar.php depurar" ;;
             salud)   printf '%s\n' "$BREVO" | $SSH_EU "cd $PRIV && php enviar.php salud" ;;
             pausar)  $SSH_EU "rm -f $PRIV/activo && echo envío en pausa" ;;
             prueba)  printf '%s\n' "$BREVO" | $SSH_EU "cd $PRIV && php enviar.php prueba aurzane08@gmail.com" ;;

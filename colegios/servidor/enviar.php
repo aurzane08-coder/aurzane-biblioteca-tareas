@@ -4,6 +4,7 @@
 // Uso:  php enviar.php prueba <correo>     -> manda la versión ES y la PT a ese correo (asunto con [PRUEBA])
 //       php enviar.php lote <n>            -> manda hasta n correos a colegios que nunca recibieron nada
 //       php enviar.php estado              -> cifras (sin correos)
+//       php enviar.php depurar             -> aparta direcciones que rebotan o no pueden existir (clave de Brevo por la entrada estándar)
 // Reglas: cada colegio recibe un solo correo en toda la vida; nunca a quien pidió la baja; tope diario por debajo del
 // plan gratis de Brevo (300/día); solo corre si existe el archivo «activo» (lo pone el admin), salvo la prueba.
 $dir = __DIR__;
@@ -42,6 +43,60 @@ if ($modo === 'limpiar') {   // 20/12/2026: marca de una vez las direcciones cuy
   }
   $guardar('enviados.json', $env);
   echo "Revisados $dom_n dominios: $n direcciones sin servidor de correo apartadas (" . count(array_filter($mx, fn($v) => !$v)) . " dominios muertos).\n";
+  exit;
+}
+
+if ($modo === 'depurar') {   // 22/12/2026 (Adrián: «hacer una limpia de correos que no existen»): no envía nada
+  // 1) rebotes reales de Brevo (30 días): esas direcciones quedan marcadas y, si el dominio no existe o no recibe correo,
+  //    se apartan también las demás direcciones pendientes de ese dominio
+  $key = trim((string)fgets(STDIN));
+  $rebotes = []; $dom_malo = [];
+  foreach (['hardBounces', 'blocked', 'invalid', 'softBounces'] as $ev) {
+    for ($off = 0; $off < 10000; $off += 2500) {
+      $ch = curl_init("https://api.brevo.com/v3/smtp/statistics/events?limit=2500&offset=$off&days=30&event=$ev&tags=colegios-latam");
+      curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 30, CURLOPT_HTTPHEADER => ["api-key: $key", 'accept: application/json']]);
+      $r = json_decode((string)curl_exec($ch), true) ?: []; curl_close($ch);
+      $evs = $r['events'] ?? [];
+      foreach ($evs as $x) {
+        $m = strtolower($x['email'] ?? ''); if (!$m) continue;
+        $rebotes[$m] = $rebotes[$m] ?? ['ev' => $ev, 'razon' => substr((string)($x['reason'] ?? ''), 0, 160)];
+        if (preg_match('/domain|host|dns|no mx|unrouteable|not found|does not exist|no such/i', (string)($x['reason'] ?? '')) && preg_match('/domain|host|dns|mx|unrouteable/i', (string)($x['reason'] ?? '')))
+          $dom_malo[substr(strrchr($m, '@') ?: '', 1)] = 1;
+      }
+      if (count($evs) < 2500) break;
+    }
+  }
+  // las de rebote suave solo cuentan si se repiten como definitivas: se dejan en la lista pero no se marcan
+  $marc = 0; $porPais = []; $envPais = [];
+  foreach ($env as $m => $x) if (empty($x['error'])) $envPais[$x['pais'] ?? '?'] = ($envPais[$x['pais'] ?? '?'] ?? 0) + 1;
+  foreach ($rebotes as $m => $r) {
+    if ($r['ev'] === 'softBounces') continue;
+    if (isset($env[$m]) && empty($env[$m]['rebote'])) { $env[$m]['rebote'] = $r['ev']; $marc++; $porPais[$env[$m]['pais'] ?? '?'] = ($porPais[$env[$m]['pais'] ?? '?'] ?? 0) + 1; }
+  }
+  // 2) direcciones pendientes que no pueden existir
+  $TYPO = ['gmial.com', 'gmal.com', 'gmail.co', 'gmail.con', 'gmai.com', 'gnail.com', 'hotmial.com', 'hotmal.com', 'hotmail.co', 'hotmail.con', 'hotmil.com', 'homail.com', 'yaho.com', 'yahoo.co', 'yahoo.con', 'outlok.com', 'outlook.co', 'hotmail.es.', 'gmail.com.co', 'gmail.es'];
+  $mx = []; $apart = ['formato' => 0, 'errata' => 0, 'sin_correo' => 0, 'dominio_rebota' => 0];
+  foreach ($cat as $c) {
+    $m = strtolower(trim($c['correo'])); if (isset($env[$m]) || isset($bajas[$m])) continue;
+    $dom = substr(strrchr($m, '@') ?: '', 1); $motivo = '';
+    if (!filter_var($m, FILTER_VALIDATE_EMAIL) || preg_match('/\.\.|^\.|\.@|@.*_|\s/', $m) || !preg_match('/\.[a-z]{2,}$/', $dom)) $motivo = 'formato';
+    elseif (in_array($dom, $TYPO, true)) $motivo = 'errata';
+    elseif (isset($dom_malo[$dom])) $motivo = 'dominio_rebota';
+    else {
+      if (!isset($mx[$dom])) {
+        $r = @dns_get_record($dom, DNS_MX) ?: [];
+        $ok = false; foreach ($r as $x) if (!empty($x['target']) && $x['target'] !== '.' && $x['target'] !== 'localhost') $ok = true;
+        $mx[$dom] = $ok;
+      }
+      if (!$mx[$dom]) $motivo = 'sin_correo';
+    }
+    if ($motivo) { $env[$m] = ['fecha' => gmdate('Y-m-d H:i'), 'pais' => $c['pais'], 'error' => $motivo]; $apart[$motivo]++; }
+  }
+  $guardar('enviados.json', $env);
+  $tasa = []; foreach ($porPais as $p => $k) $tasa[$p] = "$k de " . ($envPais[$p] ?? 0);
+  echo json_encode(['rebotes_brevo_30_dias' => count(array_filter($rebotes, fn($r) => $r['ev'] !== 'softBounces')), 'rebotes_suaves' => count(array_filter($rebotes, fn($r) => $r['ev'] === 'softBounces')),
+    'enviados_marcados_como_rebote' => $marc, 'rebotes_por_pais' => $tasa, 'dominios_que_rebotan' => count($dom_malo), 'dominios_revisados' => count($mx),
+    'pendientes_apartados' => $apart], JSON_UNESCAPED_UNICODE) . "\n";
   exit;
 }
 
@@ -137,7 +192,12 @@ if ($modo === 'prueba') {
 if ($modo === 'lote') {
   if (!is_file("$dir/activo")) { echo "Envío en pausa (no existe el archivo activo). No se envía nada.\n"; exit; }
   // Freno de seguridad (límites de Brevo): más del 2 % de rebotes definitivos, 1 % de bajas o 0,2 % de quejas de spam en 7 días: se pausa solo y avisa.
-  $ch = curl_init('https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=7&tag=colegios-latam');
+  // 22/12/2026: tras reactivar (después de depurar la lista), el freno cuenta desde el día de la reactivación y no arrastra los
+  // rebotes de antes de la limpieza; pasados 7 días vuelve a la ventana normal de 7 días.
+  $desdeAct = gmdate('Y-m-d', $desde);
+  $url = (time() - $desde < 7 * 86400) ? "https://api.brevo.com/v3/smtp/statistics/aggregatedReport?startDate=$desdeAct&endDate=" . gmdate('Y-m-d') . "&tag=colegios-latam"
+                                       : 'https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=7&tag=colegios-latam';
+  $ch = curl_init($url);
   curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_HTTPHEADER => ["api-key: $key", 'accept: application/json']]);
   $st = json_decode((string)curl_exec($ch), true) ?: []; curl_close($ch);
   $req = (int)($st['requests'] ?? 0); $reb = (int)($st['hardBounces'] ?? 0); $spam = (int)($st['spamReports'] ?? 0); $bajas7 = (int)($st['unsubscribed'] ?? 0);
