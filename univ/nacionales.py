@@ -37,6 +37,28 @@ def p(*a):
     t = ' '.join(str(x) for x in a); print(t, flush=True); log.append(t)
 
 
+NAV = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+
+
+def curl(url, t):
+    """Segundo intento con curl y cabeceras de navegador (algunas webs oficiales rechazan a urllib: HESA da 403)."""
+    import subprocess
+    r = subprocess.run(['curl', '-sSL', '--compressed', '-m', str(t), '--retry', '2', '-A', NAV, '-H', 'Accept: text/html,application/json,text/csv,*/*;q=0.8',
+                        '-H', 'Accept-Language: es-ES,es;q=0.9,en;q=0.8', '-w', '\n%{http_code}', url], capture_output=True, timeout=t * 3 + 30)
+    cuerpo, _, cod = r.stdout.rpartition(b'\n')
+    if r.returncode or not cod.startswith(b'2'): raise RuntimeError(f'curl {r.returncode} HTTP {cod.decode(errors="replace")} {r.stderr.decode(errors="replace")[:200]}')
+    return cuerpo
+
+
+def diagnostico(url):
+    import subprocess
+    for v in ('-4', '-6'):
+        try:
+            r = subprocess.run(['curl', v, '-sS', '-o', '/dev/null', '-m', '40', '-A', NAV, '-w', '%{http_code} conexión %{time_connect}s ip %{remote_ip}', url], capture_output=True, timeout=60)
+            p(f'    diagnóstico {v} {url}: {r.stdout.decode()} {r.stderr.decode()[:160]}')
+        except Exception as ex: p(f'    diagnóstico {v} {url}: {ex}')
+
+
 def pedir(url, t=180, intentos=3):
     err = None
     for k in range(intentos):
@@ -44,9 +66,12 @@ def pedir(url, t=180, intentos=3):
             return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t).read()
         except Exception as ex:
             err = ex
-            if getattr(ex, 'code', None) in (400, 401, 403, 404, 410): break
-            time.sleep(4 + 8 * k)
-    raise err
+            if getattr(ex, 'code', None) in (401, 403, 404, 410): break
+            if k < intentos - 1: time.sleep(4 + 8 * k)
+    if getattr(err, 'code', None) in (404, 410): raise err
+    try: return curl(url, t)
+    except Exception as ex:
+        p(f'  {url}: urllib {err} · {ex}'); diagnostico(url); raise err
 
 
 def texto(b):
@@ -165,6 +190,7 @@ def fuente_nl():
 
 # ================================================================ Italia
 IT_CKAN = 'https://dati-ustat.mur.gov.it/api/3/action/package_show?id='
+IT_DIRECTO = 'https://dati-ustat.mur.gov.it/dataset/3dd9ca7f-9cc9-4a1a-915c-e569b181dbd5/resource/32d26e28-a0b5-45f3-9152-6072164f3e63/download/02_iscrittixateneo.csv'
 
 
 def ckan_recurso(paquete, pat):
@@ -206,7 +232,10 @@ def fuente_it():
     meta = {'nombre': 'Ministerio de Universidades e Investigación de Italia (MUR, USTAT)', 'corta': 'el Ministerio de Universidades de Italia (MUR)',
             'url': 'https://dati-ustat.mur.gov.it/', 'licencia': 'dominio público (portal de datos abiertos del MUR)',
             'est_txt': 'estudiantes de grado y máster', 'est_exp': 'Matriculados en grados, másteres y estudios de ciclo único (sin doctorado).'}
-    pk, filas, rs = it_tabla('iscritti', r'iscritti per ateneo')
+    try: pk, filas, rs = it_tabla('iscritti', r'iscritti per ateneo')
+    except Exception as ex:
+        p('  IT API CKAN:', ex, '· se prueba la descarga directa'); pk, rs = {}, {'url': IT_DIRECTO}
+        filas = filas_csv(texto(pedir(IT_DIRECTO, t=300)))
     lic = pk.get('license_title') or pk.get('license_id')
     if lic: meta['licencia'] = lic; p('  IT licencia:', lic)
     isc, a = it_sumar(filas)
