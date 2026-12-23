@@ -8,7 +8,7 @@ Usadas por AURZANE:
   pais: BAS.COUNTRY
   web: BAS.WEBSITE
   fundacion: BAS.FOUNDYEAR
-  titularidad: None
+  titularidad: BAS.LEGALSTAT
   categoria: BAS.INSTCATSTAND
   ciudad: GEO.CITY
   distancia: STUD.DISTEDUINST
@@ -16,12 +16,12 @@ Usadas por AURZANE:
   hospital: BAS.UNIHOSP
   grado_max: STUD.HIGHDEG
   estudiantes: STUD.TOTALISCED5-7
-  doctorandos: None
-  extranjeros: None
+  doctorandos: RES.STUDISCED8TOTAL
+  extranjeros: STUD.ISCED5_7FOR
   titulados: GRAD.TOTALISCED5-7
-  doctores: None
-  pdi_hc: None
-  pdi_fte: None
+  doctores: RES.GRADISCED8TOTAL
+  pdi_hc: ['PERS.ACAHCMEN', 'PERS.ACAHCWOMEN', 'PERS.ACAHCGENUNCL']
+  pdi_fte: PERS.ACAFTETOTAL
   personal_hc: PERS.TOTALHC
   personal_fte: PERS.TOTALFTE
 

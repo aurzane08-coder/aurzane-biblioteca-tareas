@@ -4,16 +4,19 @@
   prueba https://www.eter-project.com/api/4.0 {'BAS.COUNTRY.v': 'LU'}: Expecting value: line 1 column 1 (char 0)
   Zenodo: ETER - Full dataset (csv) 2023-04-27 ETER_fullDump_23062023.csv
 ETER: 28086 filas · 809 variables · origen: Volcado oficial de ETER en Zenodo (https://zenodo.org/api/records/8074821/files/ETER_fullDump_23062023.csv/content)
-Instituciones distintas en ETER: 3473 · año más reciente: 2020 · con estudiantes: 3165
-Fichas emparejadas: 2220 de 4145 fichas de los 40 países de ETER (por dominio 1846, por nombre exacto 374).
-Descartadas por dudosas: dominio_repetido 263, nombre_repetido 12, conflicto 2
-Por país: de 335, gb 207, tr 203, pl 190, fr 168, it 108, pt 97, es 78, ro 75, at 59, nl 53, cz 51, bg 44, hu 41, gr 37, se 36, be 35, fi 35, hr 33, no 32, lt 30, al 29, lv 28, sk 28, dk 27, ch 23, rs 21, ie 20, si 20, cy 17, ee 16, mk 14, xk 9, is 7, me 5, mt 4, li 2, lu 2, ad 1
-Año de referencia de las fichas: 2020: 1867, 2019: 125, 2018: 17, 2017: 20, 2016: 56, 2015: 43, 2014: 73, 2013: 7, 2012: 6, 2011: 6
+Descartadas: 1 filas con códigos imposibles (CSV desplazado) y 495 instituciones sin datos de los últimos 10 años
+Instituciones distintas en ETER: 2977 · año más reciente: 2020 · con estudiantes: 2757
+Fichas emparejadas: 2254 de 4145 fichas de los 40 países de ETER (por dominio 1770, por nombre exacto 484).
+Descartadas por dudosas: dominio_repetido 243, nombre_repetido 13, conflicto 6
+Por país: de 358, pl 230, gb 214, tr 202, it 110, pt 91, fr 81, es 78, ro 76, at 66, cz 56, nl 55, hu 44, bg 43, be 42, fi 39, gr 38, se 37, ch 36, hr 33, no 33, lt 31, sk 31, dk 30, lv 30, al 29, ie 22, rs 22, si 20, cy 17, ee 16, mk 14, xk 9, is 7, me 5, mt 4, li 2, lu 2, ad 1
+Año de referencia de las fichas: 2020: 2022, 2019: 131, 2018: 20, 2017: 21, 2016: 60
 
 Muestra de emparejamientos (ETER → ficha):
 ad · dominio · Universitat d'Andorra → University of Andorra
 at · dominio · Universität Wien → Universidad de Viena
+at · nombre · Universität Innsbruck → Universidad de Innsbruck
 at · nombre · Universität Salzburg → University of Salzburg
+at · nombre · Technische Universität Wien → Universidad Técnica de Viena
 at · dominio · Technische Universität Graz → Universidad Técnica de Graz
 at · dominio · Montanuniversität Leoben → Montanuniversität Leoben
 at · dominio · Universität für Bodenkultur Wien → BOKU University
@@ -22,6 +25,7 @@ at · dominio · Wirtschaftsuniversität Wien → Universidad de Economía de Vi
 at · dominio · Universität Linz → Johannes Kepler University of Linz
 at · nombre · Universität Klagenfurt → University of Klagenfurt
 at · dominio · Universität für Weiterbildung Krems → Universität für Weiterbildung Krems
+at · nombre · Medizinische Universität Wien → Universidad Médica de Viena
 at · dominio · Medizinische Universität Graz → Medical University of Graz
 at · dominio · Medizinische Universität Innsbruck → Innsbruck Medical University
 at · dominio · Akademie der bildenden Künste Wien → Akademie der bildenden Künste Wien
@@ -29,6 +33,7 @@ at · nombre · Universität für angewandte Kunst Wien → University of Applie
 at · dominio · Universität für Musik und darstellende Kunst Wien → University of Music and Performing Arts Vienna
 at · dominio · Universität Mozarteum Salzburg → Mozarteum University of Salzburg
 at · dominio · Universität für Musik und darstellende Kunst Graz → University of Music and Performing Arts Graz
+at · nombre · Universität für künstlerische und industrielle Gestaltung Linz → University of Arts and Industrial Design Linz
 at · dominio · Katholische Privatuniversität Linz → Catholic Theological Private University Linz
 at · dominio · Private Universität für Gesundheitswissenschaften, Medizinische Informatik und Technik → UMIT TIROL - Private University for Health Sciences and Health Technology
 at · dominio · Paracelsus Medizinische Privatuniversität Salzburg → Paracelsus Medical University
@@ -39,6 +44,8 @@ at · dominio · Musik und Kunst Privatuniversität der Stadt Wien → Music and
 at · dominio · Sigmund Freud Privatuniversität Wien → Sigmund Freud Privatuniversität Wien
 at · dominio · MODUL University Vienna → MODUL University Vienna
 at · dominio · Privatuniversität Schloss Seeburg → Seeburg Castle University
+at · nombre · Private Pädagogische Hochschule Stiftung Burgenland → Pädagogische Hochschule Burgenland
+at · nombre · Pädagogische Hochschule Kärnten → Pädagogische Hochschule Viktor Frankl Hochschule
 at · dominio · Pädagogische Hochschule Niederösterreich → Pädagogische Hochschule Niederösterreich
 at · dominio · Pädagogische Hochschule Oberösterreich → University of Education Upper Austria
 at · dominio · Private Pädagogische Hochschule der Diözese Linz → Private Pädagogische Hochschule der Diözese Linz
@@ -58,6 +65,7 @@ at · dominio · Fachhochschule des bfi Wien GmbH → University of Applied Scie
 at · dominio · MCI - Management Center Innsbruck Internationale Hochschule GmbH → Management Center Innsbruck
 at · dominio · FHS Kufstein Tirol Bildungs GmbH → University of Applied Sciences Kufstein
 at · dominio · FH OÖ Studienbetriebs GmbH → University of Applied Sciences Upper Austria
+at · nombre · Fachhochschule Campus Wien → Hochschule Campus Wien
 at · dominio · Lauder Business School → Lauder Business School
 at · nombre · FHG – Zentrum für Gesundheitsberufe Tirol GmbH → Health University of Applied Sciences Tyrol
 at · dominio · FHWien der WKW → FHWien der WKW
@@ -72,6 +80,9 @@ at · dominio · FH Gesundheitsberufe Oberösterreich → University of Applied 
 at · dominio · Karl Landsteiner Privatuniversität für Gesundheitswissenschaften → Karl Landsteiner University of Health Sciences
 at · dominio · Central European University Private University → Central European University
 be · dominio · Université de Namur → University of Namur
+be · nombre · Université Saint-Louis - Bruxelles → UCLouvain Saint-Louis Brussels
+be · nombre · Université catholique de Louvain → Universidad Católica de Lovaina
+be · nombre · Université de Liège → Universidad de Lieja
 be · dominio · Université de Mons → University of Mons
 be · dominio · Haute Ecole ICHEC - ECAM - ISFSC → Brussels Management School
 be · dominio · Haute Ecole Albert Jacquard → Haute École Albert Jacquard
@@ -87,12 +98,14 @@ be · dominio · Haute Ecole Léonard de Vinci → Haute École Léonard de Vinc
 be · dominio · Haute Ecole Libre de Bruxelles Ilya Prigogine → Haute École Libre de Bruxelles Ilya Prigogine
 be · dominio · Haute Ecole Libre Mosane → Haute École Libre Mosane
 be · dominio · Haute Ecole Louvain en Hainaut → Haute École Louvain en Hainaut
+be · nombre · Haute Ecole Lucia de Brouckère → Higher Education Institution Lucia de Brouckère
 be · dominio · Haute Ecole Provinciale du Hainaut - Condorcet → Haute École Provinciale de Hainaut Condorcet
 be · dominio · Ecole nationale supérieure des Arts visuels de La Cambre → La Cambre
 be · dominio · Ecole supérieure des Arts Saint-Luc de Liège → École Supérieure des Arts Saint-Luc de Liège
 be · nombre · Katholieke Universiteit Leuven → KU Leuven
 be · nombre · Transnationale Universiteit Limburg → Transnational University Limburg
 be · dominio · Universiteit Hasselt → Hasselt University
+be · nombre · Universiteit Antwerpen → Universidad de Amberes
 be · dominio · Universiteit Gent → Universidad de Gante
 be · nombre · Vrije Universiteit Brussel → Vrije Universiteit Brussel
 be · dominio · Erasmushogeschool Brussel → Erasmus Brussels University of Applied Sciences and Arts
@@ -101,11 +114,13 @@ be · dominio · Hogeschool Gent → HOGENT University of Applied Sciences and A
 be · dominio · Hogeschool West-Vlaanderen → University of Applied Sciences West Flanders
 be · dominio · LUCA School of Arts → LUCA School of Arts
 be · dominio · Karel de Grote-Hogeschool - Katholieke Hogeschool Antwerpen → Karel de Grote Hogeschool
+be · nombre · Katholieke Hogeschool Vives Noord → Catholic University College of Bruges–Ostend
 be · nombre · Thomas More Kempen → Thomas More Kempen
 be · dominio · Haute Ecole de Namur-Liège-Luxembourg → Haute École de Namur-Liège-Luxembourg
+be · dominio · ODISEE → Odisee, University of Applied Sciences
+be · dominio · AP Hogeschool Antwerpen → Artesis Plantijn University of Applied Sciences and Arts Antwerp
 be · dominio · Hogeschool PXL → Hogeschool PXL
 be · dominio · Institut Roger Guilbert → Centre d'Enseignement et de Recherches des Industries Alimentaires et Chimiques
-be · nombre · Haute Ecole de Bruxelles → Haute École de Bruxelles
 bg · dominio · Югозападен университет "Неофит Рилски""" → South-West University "Neofit Rilski"
 bg · nombre · Американски университет в България → American University in Bulgaria
 bg · nombre · Бургаски свободен университет → Burgas Free University
@@ -135,7 +150,6 @@ bg · dominio · Технически Университет - София → Te
 bg · dominio · Химикотехнологичен и металургичен университет → University of Chemical Technology and Metallurgy
 bg · dominio · Минно-геоложкият университет "Св. Иван Рилски""" → University of Mining and Geology "Saint Ivan Rilski"
 bg · dominio · Лесотехнически университет → University of Forestry
-bg · nombre · Медицински университет - София → Medical University of Sofia
 bg · dominio · Национална спортна академия “Васил Левски"" → National Sports Academy Vassil Levski
 bg · dominio · Национална Академия за Театрално и Филмово Изкуство "Кръстьо Сарафов""" → National Academy for Theatre and Film Arts
 bg · dominio · Национална художествена академия → National Academy of Arts
@@ -150,8 +164,17 @@ bg · nombre · Международно висше бизнес училище 
 bg · nombre · Тракийски Университет → Trakia University
 bg · dominio · Шуменски университет “Епископ Константин Преславски” → Shumen University
 bg · dominio · Висше военновъздушно училище „Георги Бенковски“ – Долна Митрополия → Georgi Benkovski Air Force Academy
+ch · nombre · Universität Basel → Universidad de Basilea (Universität Basel)
+ch · nombre · Universität Bern → Universidad de Berna (Universität Bern)
+ch · nombre · Université de Fribourg → Universidad de Friburgo (Université de Fribourg)
+ch · nombre · Université de Genève → Universidad de Ginebra (Université de Genève)
+ch · nombre · Université de Lausanne → Universidad de Lausana (Université de Lausanne)
+ch · nombre · Universität Luzern → Universidad de Lucerna (Universität Luzern)
 ch · dominio · Université de Neuchâtel → Universidad de Neuchâtel (Université de Neuchâtel)
+ch · nombre · Universität Zürich → Universidad de Zúrich (Universität Zürich, UZH)
 ch · nombre · Università della Svizzera italiana → Università della Svizzera italiana (USI)
+ch · nombre · Ecole Polytechnique Fédéral de Lausanne → École Polytechnique Fédérale de Lausanne (EPFL)
+ch · nombre · Eidgenössische Technische Hochschule Zürich → ETH Zürich (Eidgenössische Technische Hochschule Zürich)
 ch · nombre · Berner Fachhochschule → Bern University of Applied Sciences (BFH)
 ch · dominio · Haute Ecole Spécialisée de la Suisse Occidentale → HES-SO University of Applied Sciences and Arts Western Switzerland
 ch · nombre · Fachhochschule Nordwestschweiz → University of Applied Sciences and Arts Northwestern Switzerland (FHNW)
@@ -160,15 +183,19 @@ ch · dominio · Scuola Universitaria Professionale della Svizzera italiana → 
 ch · nombre · Zürcher Fachhochschule → Zürcher Fachhochschule
 ch · nombre · Kalaidos Fachhochschule → Kalaidos University of Applied Sciences
 ch · nombre · Haute école pédagogique du Canton de Vaud → Haute École Pédagogique du Canton de Vaud
+ch · nombre · Haute école pédagogique du Valais → Pädagogische Hochschule Wallis
 ch · dominio · Haute école pédagogique du Canton de Fribourg → Haute École Pédagogique Fribourg
 ch · dominio · Haute école pédagogique BEJUNE → Haute École Pédagogique BEJUNE
 ch · dominio · Pädagogische Hochschule Bern → Pädagogische Hochschule Bern
 ch · dominio · Interkantonale Hochschule für Heilpädagogik → University of Teacher Education in Special Needs
+ch · nombre · Pädagogische Hochschule St.Gallen → St.Gallen University of Teacher Education
+ch · nombre · Pädagogische Hochschule Thurgau → Thurgau University of Teacher Education
 ch · dominio · Pädagogische Hochschule Schaffhausen → Pädagogische Hochschule Schaffhausen
 ch · dominio · Pädagogische Hochschule Graubünden → Pädagogische Hochschule Graubünden
 ch · dominio · Eidgenössisches Hochschulinstitut für Berufsbildung → Swiss Federal University for Vocational Education and Training SFUVET
 ch · dominio · Pädagogische Hochschule Luzern → University of Teacher Education Lucerne
 ch · nombre · Pädagogische Hochschule Schwyz → Schwyz University of Teacher Education
+ch · nombre · Pädagogische Hochschule Zug → University of Teacher Education Zug
 ch · dominio · Institut des Hautes Etudes Internationales et du Développement → Graduate Institute of International and Development Studies
 ch · nombre · Fachhochschule Graubünden → University of Applied Sciences of the Grisons
 ch · nombre · Ostschweizer Fachhochschule → Eastern Switzerland University of Applied Sciences (OST)
@@ -184,12 +211,12 @@ cy · dominio · American College → American College
 cy · dominio · C.D.A. College → CDA College
 cy · dominio · College of Tourism and Hotel Management → College of Tourism and Hotel Management
 cy · dominio · Cyprus College → Cyprus College
+cy · nombre · Cyprus International Institute of Management → University of Limassol
 cy · nombre · KES College → KES College
 cy · nombre · The Philips College → Philips College
 cy · dominio · Πανεπιστημιο Νεαπολης → Neapolis University Pafos
 cy · dominio · University of Central Lancashire - Cyprus → University of Central Lancashire Cyprus
 cy · dominio · Intercollege → Intercollege
-cy · dominio · Larnaca College → Larnaca College
 cz · dominio · Akademie múzických umění v Praze → Academy of Performing Arts in Prague
 cz · nombre · Akademie výtvarných umění v Praze → Academy of Fine Arts Prague
 cz · dominio · Česká zemědělská univerzita v Praze → Czech University of Life Sciences Prague
@@ -207,11 +234,13 @@ cz · dominio · Univerzita Karlova → Universidad Carolina
 cz · dominio · Univerzita Palackého v Olomouci → Palacký University Olomouc
 cz · dominio · Univerzita Pardubice → University of Pardubice
 cz · dominio · Univerzita Tomáše Bati ve Zlíně → Tomas Bata University in Zlín
+cz · nombre · Veterinární a farmaceutická univerzita Brno → University of Veterinary Sciences Brno
 cz · dominio · Vysoká škola báňská - Technická univerzita Ostrava → VSB - Technical University of Ostrava
 cz · dominio · Vysoká škola ekonomická v Praze → Universidad de Economía y Empresa de Praga
 cz · dominio · Vysoká škola chemicko-technologická v Praze → University of Chemistry and Technology, Prague
 cz · dominio · Vysoká škola polytechnická Jihlava → College of Polytechnics Jihlava
 cz · nombre · Vysoká škola umělecko-průmyslová v Praze → Academy of Arts, Architecture and Design in Prague
+cz · nombre · Vysoké učení technické v Brně → Universidad Tecnológica de Brno
 cz · dominio · Západočeská univerzita v Plzni → University of West Bohemia in Pilsen
 cz · dominio · Vysoká škola hotelová v Praze 8, s.r.o. → Institute of Hospitality Management in Prague
 cz · dominio · ŠKODA AUTO VYSOKÁ ŠKOLA o.p.s. → Škoda Auto University
@@ -225,22 +254,25 @@ cz · dominio · University of New York in Prague, s.r.o. → University of New 
 cz · dominio · Vysoká škola mezinárodních a veřejných vztahů Praha, o.p.s. → University of International and Public Relations Prague
 cz · dominio · Vysoká škola evropských a regionálních studií, o.p.s. → Vysoká škola evropských a regionálních studií, z. ú.
 cz · nombre · Vysoká škola tělesné výchovy a sportu Palestra, s.r.o. → College of Physical Education and Sport Palestra
+cz · nombre · NEWTON College, a.s. → NEWTON University
 cz · dominio · Vysoká škola logistiky, o.p.s. → Vysoká Skola Logistiky
 cz · dominio · Vysoká škola zdravotnická, o.p.s. → Medical College in Prague
 cz · dominio · Soukromá vysoká škola ekonomická Znojmo, s.r.o. → Private College of Economic Studies Znojmo
 cz · dominio · Moravská vysoká škola Olomouc, o.p.s. → Moravská Vysoká Skola Olomouc
 cz · dominio · Vysoká škola obchodní a hotelová, s.r.o. → College of Business and Hotel Management
 cz · nombre · Unicorn Vysoká škola, s.r.o. → Unicorn University
+cz · nombre · Vysoká škola PRIGO → European Research University
 cz · nombre · Policejní akademie České republiky v Praze → Police Academy of the Czech Republic in Prague
 cz · dominio · Univerzita obrany v Brně → University of Defence
 cz · dominio · Vysoká škola aplikované psychologie, s.r.o. → College of Applied Psychology
+cz · nombre · Vysoká škola podnikání a práva → Pan-European University
+cz · dominio · Vysoká škola finanční a správní, a.s. → University of Finance and Administration
 cz · dominio · Ambis Vysoká škola → Ambis University
 cz · dominio · Evropský polytechnický institut, s.r.o. → Evropský Polytechnický Institut
 cz · dominio · Vysoká škola Karla Engliše v Brně, a.s. → Karel Englis College
 cz · nombre · B.I.B.S., a.s. → Brno International Business School
 cz · nombre · Vysoká škola regionálního rozvoje, s.r.o. → College of Regional Development
 cz · dominio · Bankovní institut vysoká škola, a.s. → BIVŠ Vysoká škola v Praze a v Brně
-cz · dominio · Vysoká škola podnikání, a.s. → Business School Ostrava
 de · dominio · Albert-Ludwigs-Universität Freiburg → University of Freiburg
 de · dominio · Ruprecht-Karls-Universität Heidelberg → Heidelberg University
 de · dominio · Universität Hohenheim → University of Hohenheim
@@ -256,6 +288,7 @@ de · dominio · Universität Augsburg → University of Augsburg
 de · dominio · Otto-Friedrich-Universität Bamberg → Bamberg University
 de · dominio · Universität Bayreuth → University of Bayreuth
 de · dominio · Katholische Universität Eichstätt-Ingolstadt (KU) → Catholic University in Eichstätt - Ingolstadt
+de · nombre · Ludwig-Maximilians-Universität München → Ludwig Maximilians University Munich
 de · dominio · Technische Universität München → Munich University of Technology
 de · dominio · Universität der Bundeswehr München → Bundeswehr University Munich
 de · dominio · Hochschule für Politik München → Hochschule für Politik München
@@ -263,12 +296,15 @@ de · dominio · Universität Passau → University of Passau
 de · dominio · Universität Regensburg → University of Regensburg
 de · dominio · Julius-Maximilians-Universität Würzburg → University of Würzburg
 de · dominio · Freie Universität Berlin → Free University Berlin
+de · nombre · Technische Universität Berlin → Berlin University of Technology
 de · dominio · Humboldt-Universität zu Berlin → Humboldt University Berlin
 de · dominio · European School of Management and Technology, Berlin (Priv. H) → ESMT European School of Management and Technology
 de · dominio · Hertie School of Governance Berlin (Priv. wiss. H) → Hertie School
+de · nombre · Steinbeis-Hochschule Berlin (Priv. H) → Steinbeis University
 de · dominio · Europa-Universität Viadrina Frankfurt (Oder) → European University Viadrina Frankfurt (Oder)
 de · dominio · Universität Potsdam → University of Potsdam
 de · dominio · Universität Bremen → University of Bremen
+de · nombre · Jacobs University Bremen (Priv. H) → Constructor University
 de · dominio · Universität Hamburg → University of Hamburg
 de · dominio · Technische Universität Hamburg-Harburg → Technical University of Hamburg
 de · dominio · Hafencity Universität Hamburg → HafenCity University of Hamburg
@@ -299,16 +335,19 @@ de · dominio · Universität Bielefeld → Bielefeld University
 de · dominio · Ruhr-Universität Bochum → Ruhr University Bochum
 de · dominio · Rheinische Friedrich-Wilhelms-Universität Bonn → University of Bonn
 de · dominio · Technische Universität Dortmund → TU Dortmund University
+de · nombre · Heinrich-Heine-Universität Düsseldorf → University of Düsseldorf
 de · dominio · Universität Duisburg-Essen → University of Duisburg-Essen
 de · dominio · Fernuniversität in Hagen → Hagen Correspondence University
 de · dominio · Universität zu Köln → University of Cologne
 de · dominio · Deutsche Sporthochschule Köln → Sports University of Cologne
 de · dominio · Westfälische Wilhelms-Universität Münster → University of Münster
+de · nombre · Universität Paderborn → Paderborn University
 de · dominio · Universität Siegen → University of Siegen
 de · dominio · Bergische Universität Wuppertal → University of Wuppertal
 de · dominio · Universität Witten/Herdecke → Private Universität Witten/Herdecke gGmbH
 de · nombre · Deutsche Hochschule der Polizei, Münster → German Police University
 de · nombre · Technische Universität Kaiserslautern → University of Kaiserslautern
+de · nombre · Universität Koblenz-Landau → University of Koblenz
 de · dominio · Johannes Gutenberg-Universität Mainz → Mainz University
 de · nombre · Deutsche Universität für Verwaltungswissenschaften Speyer → German University of Administrative Sciences Speyer
 de · nombre · Universität Trier → University of Trier
@@ -346,6 +385,7 @@ de · dominio · Staatliche Hochschule für Musik Karlsruhe → College of Music
 de · dominio · Staatliche Hochschule für Musik und Darstellende Kunst Mannheim → State University for Music and Performing Arts in Mannheim
 de · dominio · Staatliche Akademie der Bildenden Künste Stuttgart → Art Academy of Stuttgart
 de · dominio · Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart → College of Music and Performing Arts, Stuttgart
+de · nombre · Staatliche Hochschule für Musik Trossingen → Trossingen University of Music
 de · dominio · Akademie der Bildenden Künste München → Art Academy of Munich
 de · dominio · Hochschule für Fernsehen und Film München → University of Television and Film Munich
 de · nombre · Hochschule für Musik und Theater München → Hochschule für Musik und Theater München
@@ -372,42 +412,3 @@ de · dominio · Robert-Schumann-Hochschule Düsseldorf → Robert Schumann Univ
 de · dominio · Folkwang Universität der Künste → Folkwang University of the Arts
 de · dominio · Kunsthochschule für Medien Köln → College of Arts and Media, Cologne
 de · dominio · Hochschule für Musik und Tanz Köln → Cologne University of Music and Dance
-de · dominio · Kunstakademie Münster → Münster Art Academy University of Fine Arts
-de · dominio · Alanus Hochschule Alfter (Priv. H) → Alanus University of Arts and Social Sciences
-de · dominio · Hochschule der Bildenden Künste Saarbrücken → Saar College of Fine Arts
-de · dominio · Hochschule für Musik, Saarbrücken → Hochschule für Musik Saar
-de · dominio · Hochschule für Bildende Künste Dresden → College of Fine Arts, Dresden
-de · dominio · Hochschule für Musik Carla Maria von Weber Dresden → University of Music Carl Maria von Weber Dresden
-de · dominio · Palucca Hochschule für Tanz Dresden → Palucca University of Dance Dresden
-de · dominio · Hochschule für Graphik und Buchkunst Leipzig → College of Graphic and Book Arts, Leipzig
-de · dominio · Hochschule für Musik und Theater Leipzig → Felix Mendelssohn Bartholdy College of Music and Dramatic Art, Leipzig
-de · dominio · Burg Giebichenstein Kunsthochschule Halle → Burg Giebichenstein Halle University of Art and Design
-de · dominio · Muthesius Kunsthochschule Kiel → Muthesius University - University of Applied Art and Design Science
-de · dominio · Musikhochschule Lübeck → College of Music, Lübeck
-de · dominio · Hochschule für Musik Franz Liszt Weimar → Franz Liszt College of Music, Weimar
-de · dominio · Hochschule Aalen - Technik und Wirtschaft → University of Aalen - Engineering and Business
-de · dominio · Hochschule Albstadt-Sigmaringen (FH) → Albstadt-Sigmaringen University - University of Engineering and Economics
-de · dominio · Fachhochschule Biberach a. d. Riss → Biberach University of Applied Sciences, Architecture and Building and Construction, Business Administration and Biotechnology
-de · dominio · Hochschule Esslingen (FH) → Esslingen University of Applied Sciences
-de · dominio · Hochuschule Furtwangen (FH) → Furtwangen University - computer science, technology, economics, media, health
-de · dominio · Hochschule Heilbronn → Heilbronn University
-de · nombre · Hochschule Karsruhe - Technik und Wirtschaft → Karlsruhe University of Applied Sciences
-de · dominio · Hochschule Konstanz - Technik, Wirtschaft und Gestaltung → HTWG Konstanz University of Applied Sciences
-de · dominio · Hochschule der Bundesagentur für Arbeit → University of Applied Labour Studies of the Federal Employment Agency
-de · dominio · Hochschule Mannheim (FH) → Technische Hochschule Mannheim
-de · dominio · Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen → Business Economics and Environment University, Nürtingen-Geislingen
-de · dominio · Hochschule Pforzheim - Gestaltung, Technik, Wirtschaft und Recht → Pforzheim University of Applied Sciences - Design, Technology, Economics and Law
-de · dominio · Duale Hochschule Baden Württemberg, Stuttgart (FH) → Baden-Wuerttemberg Cooperative State University
-de · dominio · Hochschule Reutlingen → Reutlingen University of Applied Sciences for Engineering, Business, Computer Science and Design
-de · dominio · Hochschule für Forstwirtschaft Rottenburg (FH) → College of Forest Management, Rottenburg
-de · dominio · Hochschule für Gestaltung Schwäbisch Gmünd → Fachhochschule of Design, Schwäbisch Gmünd
-de · dominio · Fachhochschule Stuttgart, Hochschule der Medien → Fachhochschule of Printing, Stuttgart
-de · dominio · Hochschule für Technik Stuttgart → Stuttgart University of Applied Sciences
-de · nombre · German Graduate School of Management and Law → German Graduate School of Management and Law
-de · dominio · Karlshochschule International University, Karlsruhe (Priv. FH) → Karlshochschule International University - state-approved university of the Karlshochschule gemeinnützige GmbH Karlsruhe
-de · dominio · SRH Fernhochschule Riedlingen → SRH Fernhochschule - The Mobile University
-de · dominio · Merz Akademie Hochschule für Gestaltung, Kunst und Medien, Stuttgart (Priv. FH) → Merz Akademie University of Art, Design and Media, Stuttgart - state recognised
-de · dominio · Evang. Hochschule Freiburg (FH) → Evangelische Hochschule Freiburg, state-recognised university for the Protestant State Church of Baden
-de · dominio · Katholische Hochschule Freiburg i.Br. → Catholic University of Applied Sciences Freiburg, state-recognised university
-de · nombre · Ostbayerische Technische Hochschule Amberg-Weiden → Ostbayerische Technische Hochschule Amberg-Weiden
-de · dominio · Hochschule für angewandte Wissenschaften Ansbach → Ansbach University of Applied Sciences
