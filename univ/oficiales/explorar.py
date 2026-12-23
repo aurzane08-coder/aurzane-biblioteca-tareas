@@ -495,6 +495,13 @@ def chile_datos():
 if len(sys.argv) > 1 and sys.argv[1] == 'chile_datos':
     chile_datos(); sys.exit(0)
 
+if len(sys.argv) > 1 and sys.argv[1] == 'chile_seco':   # prueba en seco de univ/chile_cifras.py (23/12/2026)
+    import subprocess
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'pypdf'])
+    os.environ['SECO'] = '1'
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import chile_cifras; chile_cifras.main(); sys.exit(0)
+
 
 if __name__ == "__main__" and len(sys.argv) == 1:
     # Colombia: SNIES (Ministerio de Educación) en datos.gov.co
