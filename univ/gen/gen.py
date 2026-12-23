@@ -2121,6 +2121,8 @@ def ficha(u, vecinas):
     _ret = url in RETENIDAS
     if _ret and DEVOLVER and url in VALIOSAS_FUERA: FUERA_D.discard(url); RET_VUELVEN.append(url)
     elif _txt and (not _ret or DEVOLVER): FUERA_D.discard(url)
+    elif not _ret and url in FUERA_D and url in VALIOSAS_FUERA:   # las demás (p. ej. las 74 duplicadas de EE. UU.): vuelven si el informe ya las ve valiosas
+        FUERA_D.discard(url); RET_VUELVEN.append(url)
     elif (url in FLOJAS_Q or url in FUERA_D) and not IMP_Q.get(url):
         FUERA_D.add(url)
         if not fina: fina = True; FLOJAS_FUERA.append(url)
@@ -3038,7 +3040,7 @@ def _prio(x):
 _pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
 json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('fichas casi iguales fuera de Google hasta tener texto propio:', len(FUERA_D), '· con texto propio:', len(TEXTOS), '· pendientes de texto:', len(HECHOS_PEND))
-print('retenidas hasta la respuesta de AdSense (univ/data/retenidas_adsense.json):', len(RETENIDAS), '· devolver:', DEVOLVER, '· fuera ahora:', len(RET_FUERA), '· vuelven:', len(RET_VUELVEN))
+print('retenidas hasta la respuesta de AdSense (univ/data/retenidas_adsense.json):', len(RETENIDAS), '· devolver:', DEVOLVER, '· fuera ahora:', len(RET_FUERA), '· vuelven a Google por estar ya valiosas:', len(RET_VUELVEN))
 htaccess()
 _en.generar(globals())
 _intl.generar(globals())
