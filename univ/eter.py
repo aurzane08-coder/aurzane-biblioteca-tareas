@@ -2,10 +2,11 @@
 ETER es el registro de la Comisión Europea con los datos que envían las oficinas de estadística de cada país: estudiantes por nivel,
 titulados, personal, año de fundación, titularidad, tipo de institución, etc. Web: https://www.eter-project.com
 
-Condiciones de uso (https://eter-project.com/?p=719): se pueden reutilizar sin pago ni licencia escrita citando la fuente
-(«Data source: ETER project. Download date ...») y avisando de cualquier cambio en los datos. NO se puede redistribuir la base
-de datos ni partes de ella: por eso la descarga completa se queda en el ejecutor (ETER_CRUDO, fuera del repositorio) y aquí solo se
-guardan las pocas cifras que salen en cada ficha de AURZANE, con su fuente y año.
+Licencia: desde 2025 ETER se publica como «EHESO Microdata» (European Higher Education Sector Observatory, Comisión Europea) con
+licencia Creative Commons BY 4.0 (https://national-policies.eacea.ec.europa.eu/eheso/micro-data-access): se puede reutilizar sin pago
+citando la fuente (EHESO/ETER) y avisando de cualquier cambio en los datos. Las condiciones antiguas de ETER (https://eter-project.com/?p=719)
+no dejaban redistribuir la base: por prudencia la descarga completa se queda en el ejecutor (ETER_CRUDO, fuera del repositorio) y
+aquí solo se guardan las cifras que salen en cada ficha de AURZANE, con su fuente y año.
 
 Descarga (por orden; la primera que funcione):
   1. API oficial 4.0: POST https://eter-project.com/api/4.0/HEIs/query/flattened filtrando por año (BAS.REFYEAR.v). Si hay
@@ -63,27 +64,60 @@ def entrar(host):
         p('No se pudo entrar con usuario en ETER, se sigue con los datos públicos:', ex); return None
 
 
+PAISES_ETER = ['AT', 'BE', 'BG', 'CH', 'CY', 'CZ', 'DE', 'DK', 'EE', 'EL', 'ES', 'FI', 'FR', 'HR', 'HU', 'IE', 'IS', 'IT', 'LI', 'LT', 'LU', 'LV',
+               'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SE', 'SI', 'SK', 'UK', 'AL', 'BA', 'ME', 'MK', 'RS', 'TR', 'UA', 'MD', 'GE', 'XK', 'AD', 'VA']
+
+
+def consulta(host, filtro, token, t=150, intentos=2):
+    import time
+    for k in range(intentos):
+        try: return filas_de(pedir(host + '/HEIs/query/flattened', {'filter': filtro, 'fieldIds': {}, 'searchTerms': []}, token, t=t))
+        except Exception as ex:
+            err = ex
+            if getattr(ex, 'code', None) in (400, 401, 403, 404): break
+            time.sleep(5 + 10 * k)
+    raise err
+
+
 def bajar_api():
+    """Por país y año (respuestas pequeñas: pedir un año entero con todas las variables tardaba minutos y el servidor cortaba)."""
     for host in HOSTS:
         token = entrar(host)
-        anios, fallos = {}, 0
-        for a in range(HOY.year - 1, 2010, -1):
+        prueba = None
+        for filtro in ({'BAS.COUNTRY.v': 'LU', 'BAS.REFYEAR.v': HOY.year - 4}, {'BAS.COUNTRY.v': 'LU'}):
             try:
-                f = filas_de(pedir(host + '/HEIs/query/flattened', {'filter': {'BAS.REFYEAR.v': a}, 'fieldIds': {}, 'searchTerms': []}, token))
-            except Exception as ex:
-                p(f'  {host} año {a}: {ex}'); fallos += 1
-                if fallos >= 3 and not anios: break
-                continue
-            p(f'  {host} año {a}: {len(f)} instituciones')
-            if f: anios[a] = f
-            if len(anios) >= 4: break   # los 4 años más recientes con datos: cada país envía con un ritmo distinto
-        if anios: return [x for a in sorted(anios, reverse=True) for x in anios[a]], f'API oficial de ETER ({host}/HEIs/query/flattened)'
-        try:
-            f = filas_de(pedir(host + '/HEIs/full/flattened', token=token, t=900))
-            p(f'  {host} completo: {len(f)} filas')
-            if f: return f, f'API oficial de ETER ({host}/HEIs/full/flattened)'
-        except Exception as ex: p(f'  {host} completo: {ex}')
+                prueba = consulta(host, filtro, token, t=90); p(f'  prueba {host} {filtro}: {len(prueba)} filas'); break
+            except Exception as ex: p(f'  prueba {host} {filtro}: {ex}')
+        if prueba is None: continue
+        filas = []
+        for pa in PAISES_ETER:
+            con, fallos = 0, 0
+            for a in range(HOY.year - 1, 2010, -1):
+                try: f = consulta(host, {'BAS.COUNTRY.v': pa, 'BAS.REFYEAR.v': a}, token)
+                except Exception as ex:
+                    fallos += 1; p(f'  {pa} {a}: {ex}')
+                    if fallos >= 3: break
+                    continue
+                if f: filas += f; con += 1
+                if con >= 3 or (not con and a < HOY.year - 8): break   # sus 3 años más recientes con datos
+            p(f'  {pa}: {con} años, {len(filas)} filas en total')
+        if filas: return filas, f'API oficial de ETER/EHESO ({host}/HEIs/query/flattened, por país y año)'
     return [], ''
+
+
+def pistas():
+    """Si nada funciona: busca en la web de descarga de ETER las direcciones de su API, para ajustar este script."""
+    try:
+        h = pedir('https://eter-project.com/data/data-for-download-and-visualisations/database/', t=60).decode('utf-8', 'replace')
+        urls = set(re.findall(r'https?://[\w./-]*(?:api|eheso|observatory)[\w./-]*', h, re.I))
+        for src in re.findall(r'<script[^>]+src="([^"]+)"', h)[:15]:
+            try:
+                js = pedir(urllib.parse.urljoin('https://eter-project.com/', src), t=60).decode('utf-8', 'replace')
+                urls |= set(re.findall(r'https?://[\w./-]*(?:api|eheso|observatory)[\w./-]*', js, re.I))
+                urls |= {'(ruta) ' + x for x in re.findall(r'["\'](/api/[\w./-]+)["\']', js)}
+            except Exception: pass
+        p('Pistas de la web de ETER:', ' | '.join(sorted(urls))[:3000])
+    except Exception as ex: p('Pistas: no responde la web de ETER:', ex)
 
 
 def bajar_zenodo():
@@ -114,6 +148,7 @@ def descargar():
         d = json.load(gzip.open(f, 'rt', encoding='utf-8')); return d['filas'], d['origen']
     filas, origen = bajar_api()
     if not filas: filas, origen = bajar_zenodo()
+    if not filas: pistas()
     if filas: json.dump({'filas': filas, 'origen': origen}, gzip.open(f, 'wt', encoding='utf-8'))
     return filas, origen
 
@@ -317,7 +352,8 @@ def main():
     for v in out.values(): anios[v['anio']] = anios.get(v['anio'], 0) + 1
     p('Año de referencia de las fichas:', ', '.join(f'{a}: {n}' for a, n in sorted(anios.items(), reverse=True)))
     json.dump({'fuente': 'ETER, European Tertiary Education Register (Comisión Europea)', 'fuente_url': 'https://www.eter-project.com',
-               'condiciones': 'Data source: ETER project. Reutilización libre citando la fuente; prohibido redistribuir la base de datos (https://eter-project.com/?p=719). '
+               'licencia': 'CC BY 4.0 (EHESO Microdata, antes ETER): https://national-policies.eacea.ec.europa.eu/eheso/micro-data-access',
+               'condiciones': 'Data source: ETER/EHESO. Reutilización citando la fuente y avisando de los cambios (AURZANE redondea a la baja las cifras grandes). '
                               'Solo se guardan las cifras que muestra cada ficha.',
                'origen': origen, 'descarga': str(HOY), 'anio': anio_max, 'instituciones_eter': len(inst), 'universidades': out},
               open(os.path.join(D, 'eter.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
