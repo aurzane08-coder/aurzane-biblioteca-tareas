@@ -481,3 +481,16 @@ details.plegable>:last-child{margin-bottom:14px}
 /* en oscuro, los bloques con un tinte suave (con el 40 % de arena los datos quedaban grises sobre gris) */
 :root[data-tema="oscuro"] :is(.nexus-pt,.nexus-en) .ficha .card{background:color-mix(in srgb,var(--t,#A9C6F5) 9%,var(--surface,#1a2230))}
 :root[data-tema="oscuro"] :is(.nexus-pt,.nexus-en) .ficha aside .card{background:color-mix(in srgb,#E8DFC9 8%,var(--surface,#1a2230))}
+/* Cifras oficiales de ETER en las fichas europeas (23/12/2026): cajas de color, una por cifra */
+.eter{background:linear-gradient(135deg,color-mix(in srgb,var(--n3) 7%,var(--surface)) 0%,var(--surface) 60%,color-mix(in srgb,var(--cian) 9%,var(--surface)) 100%)}
+.eter-cajas{list-style:none;padding:0;margin:16px 0 4px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+@media (max-width:560px){.eter-cajas{grid-template-columns:1fr 1fr;gap:8px}.eter-cajas li{padding:12px 12px 12px 15px}.eter-cajas b{font-size:1.4rem}}
+.eter-cajas li{--c:var(--n3);position:relative;border-radius:16px;padding:14px 16px 14px 18px;background:color-mix(in srgb,var(--c) 13%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 30%,transparent);overflow:hidden}
+.eter-cajas li::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--c)}
+.eter-cajas li.c2{--c:var(--cian)} .eter-cajas li.c3{--c:var(--violeta)} .eter-cajas li.c4{--c:var(--ambar)} .eter-cajas li.c5{--c:var(--gold)} .eter-cajas li.c6{--c:var(--ok)}
+.eter-cajas .ico{font-size:1.35rem;line-height:1;display:block;margin-bottom:6px}
+.eter-cajas b{display:block;font-family:var(--serif);font-size:1.75rem;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--text)}
+.eter-cajas span:not(.ico){display:block;font-weight:600;font-size:.9rem;margin-top:2px}
+.eter-cajas small{display:block;color:var(--text-dim);font-size:.78rem;line-height:1.4;margin-top:6px}
+.eter-etq{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.eter-etq li{padding:5px 12px;border-radius:999px;font-size:.82rem;font-weight:600;background:color-mix(in srgb,var(--violeta) 14%,var(--surface));border:1px solid color-mix(in srgb,var(--violeta) 30%,transparent)}

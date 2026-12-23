@@ -43,7 +43,7 @@ Reglas obligatorias:
 - 3 párrafos, entre 170 y 260 palabras en total. Escribe con todas las tildes y la ñ.
 - Nombra la institución tal cual: «{nombre}».
 - Párrafo 1: qué es y dónde está, y lo que la distingue según los datos (tamaño, áreas fuertes, investigación, antigüedad,
-  modalidad en línea, cifras oficiales…). Párrafo 2: para qué tipo de estudiante encaja y qué conviene mirar de su oferta
+  modalidad en línea, cifras oficiales de ETER si las hay…). Párrafo 2: para qué tipo de estudiante encaja y qué conviene mirar de su oferta
   (cita 2 o 3 carreras o áreas concretas de los datos si las hay). Párrafo 3: cómo compararla con otras de su ciudad
   ({misma_ciudad} más en la misma ciudad{vec}) y qué comprobar antes de matricularse (requisitos, precios y plazos en su web oficial).
 - NO inventes nada: ni cifras, ni rankings, ni premios, ni precios, ni fechas que no estén en los datos. Si un dato no está, no lo menciones.
@@ -79,6 +79,7 @@ def datos_txt(h):
     if h.get('areas'): l.append('Áreas con más oferta: ' + ', '.join(f'{a} ({n})' for a, n in h['areas']))
     if h.get('carreras'): l.append('Algunas carreras: ' + '; '.join(h['carreras']))
     l.append(f'Otras instituciones en la misma ciudad: {h.get("misma_ciudad", 0)}' + (f' (por ejemplo: {", ".join(h["vecinas"])})' if h.get('vecinas') else ''))
+    if h.get('eter'): l.append(h['eter'] + ' (cita la fuente así: «según ETER, el registro europeo de educación superior»)')
     if h.get('datos'): l.append('Más datos de su ficha (Wikipedia, Wikidata, OpenAlex, datos oficiales): ' + h['datos'])
     return '\n'.join(l)
 
@@ -103,7 +104,7 @@ hechas = rech = 0
 for url, h in pend.items():
     if hechas >= MAX or time.time() > HASTA: break
     if url in sal: continue
-    if not (h.get('oferta') or h.get('datos') or h.get('areas')): continue   # sin datos no se puede escribir nada propio
+    if not (h.get('oferta') or h.get('datos') or h.get('areas') or h.get('eter')): continue   # sin datos no se puede escribir nada propio
     dt = datos_txt(h)
     vec = (': ' + ', '.join(h['vecinas'][:3])) if h.get('vecinas') else ''
     g = ia_json(ESCRIBE.format(nombre=h['nombre'], misma_ciudad=h.get('misma_ciudad', 0), vec=vec, datos=dt))

@@ -1286,6 +1286,78 @@ def bloque_cifras(u):
             f'<p class="sub">Fuente: {e(u.get("fuente") or "censo oficial")}.</p></section>')
 
 
+# --- Europa: cifras oficiales de ETER (European Tertiary Education Register), 23/12/2026. Las baja y empareja univ/eter.py
+# (univ-eter.yml, cada mes); aquí se muestran con su fuente y año. Condiciones de ETER: citar la fuente y avisar de los cambios
+# (AURZANE redondea a la baja las cifras grandes).
+_ETER = cargar_json('eter.json') or {}
+ETER = _ETER.get('universidades') or {}
+_ETER_PUESTO = {}
+for _cl in sorted(ETER, key=lambda k: -(ETER[k].get('estudiantes') or 0)):
+    if ETER[_cl].get('estudiantes'):
+        _ps = _cl.split('/')[0]; _ETER_PUESTO.setdefault(_ps, []).append(_cl)
+_ETER_TIT = {0: 'Pública', 1: 'Privada', 2: 'Privada con financiación pública'}
+_ETER_CAT = {1: 'Universidad', 2: 'Universidad de ciencias aplicadas (formación profesional superior)'}
+_ETER_GMAX = {3: 'Ofrece doctorado', 2: 'Estudios hasta máster', 1: 'Estudios hasta grado', 0: 'Ciclos cortos de educación superior'}
+
+
+def _eter_datos(u, clave):
+    """Las cifras de ETER ya redondeadas como se muestran: [(icono, cifra, etiqueta, explicación)], etiquetas, frase y año."""
+    d = ETER.get(clave)
+    if not d or not (d.get('estudiantes') or d.get('pdi_hc') or d.get('pdi_fte')): return None
+    est, doc = d.get('estudiantes') or 0, d.get('doctorandos') or 0
+    cajas = []
+    if est: cajas.append(('🎓', aprox(est), 'estudiantes de grado y máster', 'Matriculados en ciclos cortos, grados y másteres.'))
+    if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', 'Hacen su tesis doctoral aquí.'))
+    if d.get('extranjeros') and est >= 50:
+        pc = round(d['extranjeros'] / est * 100)
+        if pc >= 1: cajas.append(('🌍', f'{pc} %', 'estudiantes de otros países', f'{pc} de cada 100 estudiantes de grado y máster tienen otra nacionalidad.'))
+    if d.get('titulados'): cajas.append(('📜', aprox(d['titulados']), 'titulados en un año', 'Terminan un grado o un máster en el curso de referencia.'))
+    pdi, fte = (d.get('pdi_hc'), False) if d.get('pdi_hc') else (d.get('pdi_fte'), True)
+    if pdi: cajas.append(('👩‍🏫', aprox(int(pdi)), 'profesores e investigadores', 'Personal docente e investigador' + (' (en jornadas completas).' if fte else '.')))
+    base = d.get('pdi_fte') or d.get('pdi_hc')
+    if est and base:
+        r = (est + doc) / base
+        if 2 <= r <= 150: cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor o investigador', 'Contando todo el personal docente e investigador a jornada completa. Cuantos menos, más fácil es tener atención personal.'))
+    etq = [x for x in (f'Fundada en {d["fundacion"]}' if d.get('fundacion') else '', _ETER_TIT.get(d.get('titularidad')), _ETER_CAT.get(d.get('categoria')), _ETER_GMAX.get(d.get('grado_max')),
+                       'Hace investigación' if d.get('investigacion') == 1 else '', 'Tiene hospital universitario' if d.get('hospital') == 1 else '',
+                       'Casi toda la enseñanza a distancia' if d.get('distancia') == 2 else 'Mucha enseñanza a distancia' if d.get('distancia') == 1 else '') if x]
+    p = u['pais']; anio = d['anio']
+    fr = []
+    if est:
+        fr.append(f'Según los datos oficiales que {p} envía al registro europeo de educación superior (ETER), en {anio} {u["nombre"]} tenía {mas(est)} estudiantes de grado y máster'
+                  + (f' y {mas(doc)} de doctorado.' if doc else '.'))
+        lst = _ETER_PUESTO.get(clave.split('/')[0]) or []
+        if clave in lst and len(lst) >= 5:
+            k = lst.index(clave) + 1
+            fr.append(f'Por número de estudiantes es la {k}.ª de las {len(lst)} instituciones de {p} con datos de ETER en AURZANE.' if k <= 10 else
+                      f'Por número de estudiantes está en la mitad superior de las {len(lst)} instituciones de {p} con datos de ETER en AURZANE.' if k <= len(lst) / 2 else
+                      f'Es de las más pequeñas de las {len(lst)} instituciones de {p} con datos de ETER en AURZANE, lo que suele significar grupos reducidos.')
+    elif pdi:
+        fr.append(f'Según los datos oficiales que {p} envía al registro europeo de educación superior (ETER), en {anio} {u["nombre"]} contaba con {mas(int(pdi))} profesores e investigadores.')
+    return {'cajas': cajas, 'etq': etq, 'frases': fr, 'anio': anio}
+
+
+def bloque_eter(u, clave):
+    x = _eter_datos(u, clave)
+    if not x or len(x['cajas']) < 2: return ''
+    cajas = ''.join(f'<li class="c{k % 6 + 1}"><span class="ico" aria-hidden="true">{i}</span><b>{e(c)}</b><span>{e(t)}</span>{f"<small>{e(s)}</small>" if s else ""}</li>'
+                    for k, (i, c, t, s) in enumerate(x['cajas']))
+    etq = ('<ul class="eter-etq">' + ''.join(f'<li>{e(t)}</li>' for t in x['etq']) + '</ul>') if x['etq'] else ''
+    return (f'<section class="card eter" id="cifras-europa"><h2>{e(u["nombre"])} en cifras oficiales</h2><p>{e(" ".join(x["frases"]))}</p>'
+            f'<ul class="eter-cajas">{cajas}</ul>{etq}'
+            f'<p class="fuente" style="margin:12px 0 0">Fuente: <a href="https://www.eter-project.com" target="_blank" rel="noopener">ETER</a>, año {x["anio"]} '
+            '(European Tertiary Education Register, hoy EHESO, Comisión Europea; licencia CC BY 4.0, se actualiza solo cada mes). '
+            'AURZANE redondea a la baja las cifras grandes; los porcentajes y los estudiantes por profesor están calculados con esos datos.</p></section>')
+
+
+def eter_hechos(u, clave):
+    """Las mismas cifras de la ficha, en texto, para los textos propios (univ/textos_propios.py)."""
+    x = _eter_datos(u, clave)
+    if not x: return ''
+    return (f'Cifras oficiales de ETER, año {x["anio"]}: ' + '; '.join(f'{c} {t}' for _, c, t, _ in x['cajas'])
+            + ('. ' + ', '.join(x['etq']) if x['etq'] else '') + '. ' + ' '.join(x['frases']))
+
+
 def bloque_investigacion(u, rk):
     """En qué investiga (21/12/2026): áreas con su peso, líneas más fuertes y publicaciones por año, de OpenAlex (CC0).
     El texto sale de los datos de cada institución (comparada con la media de su país, su evolución en 5 años y su puesto en el país),
@@ -1336,7 +1408,7 @@ def sobre_uni(u, clave):
     if not x.get('q'): return ''
     filas = []
     if x.get('fund'): filas.append(('Fundada en', str(x['fund'])))
-    if x.get('est'): filas.append(('Estudiantes', 'más de ' + fmt(_abajo(x['est'])) if x['est'] >= 1000 else fmt(x['est'])))
+    if x.get('est') and not (ETER.get(clave) or {}).get('estudiantes'): filas.append(('Estudiantes', 'más de ' + fmt(_abajo(x['est'])) if x['est'] >= 1000 else fmt(x['est'])))
     if not (x.get('txt_es') or filas): return ''
     leer = ' · '.join(f'<a href="https://{l}.wikipedia.org/wiki/{urllib.parse.quote(x["wiki_" + l].replace(" ", "_"))}" hreflang="{l}" lang="{l}" target="_blank" rel="noopener">{n}</a>'
                       for l, n in (('es', 'Español'), ('en', 'English')) if x.get('wiki_' + l))
@@ -1529,8 +1601,9 @@ def ficha(u, vecinas):
     # hasta que tenga contenido propio (auditoría 16/11/2026: 2.395 páginas «descubiertas, sin indexar» por contenido escaso)
     bloque_sc = bloque_scorecard(u) if p == 'Estados Unidos' else ''
     _clave = f'{ps}/{u["slug"]}'; _rk = rank_de(u) or []
-    PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or ''])
-    bloque_sobre = sobre_uni(u, _clave) + bloque_cifras(u) + bloque_investigacion(u, _rk)
+    PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or '', u.get('ciudad') or '', u.get('alias') or []])   # ciudad y alias: univ/eter.py
+    bloque_et = bloque_eter(u, _clave)
+    bloque_sobre = bloque_et + sobre_uni(u, _clave) + bloque_cifras(u) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
         fina = True; FLOJAS_FUERA.append(url)
@@ -1543,7 +1616,8 @@ def ficha(u, vecinas):
         HECHOS_PEND[url] = {'nombre': u['nombre'], 'pais': p, 'lugar': lugar, 'tipo': u.get('tipo_txt') or '', 'ies': u.get('tipo_ies') or '',
                             'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
                             'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),
-                            'datos': _plano(bloque_sc + bloque_sobre, 2200),
+                            'datos': _plano(bloque_sc + bloque_sobre[len(bloque_et):], 2200),
+                            'eter': eter_hechos(u, _clave),
                             'areas': [[a, len(grupos[a])] for a in orden_g[:6]],
                             'carreras': [c.get('n') for a in orden_g[:4] for c in grupos[a][:4] if c.get('n')][:14]}
     if fina: FINAS.append(url)
