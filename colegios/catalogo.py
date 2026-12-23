@@ -23,7 +23,16 @@ CKAN = {'ar': 'https://datos.gob.ar', 'mx': 'https://www.datos.gob.mx', 'cl': 'h
 # conjuntos concretos que ya sabemos que son el directorio oficial del país
 CONOCIDOS = {'ar': ['educacion-padron-oficial-establecimientos-educativos'], 'mx': ['catalogo_centros_trabajo_sep']}
 DIRECTOS = [('pe', 'Padrón ESCALE (Minedu)', 'https://escale.minedu.gob.pe/documents/10156/0/Padron_web.zip')]
+# 23/12/2026: el enlace de ESCALE da 404 desde diciembre de 2026 y el padrón actual de Perú solo se consulta por formulario
+# (con límite de descargas); se deja por si vuelve a publicarse el archivo completo.
 SOCRATA = {'co': 'https://www.datos.gov.co'}
+# directorios oficiales de Socrata que se leen siempre, aunque la búsqueda no los devuelva
+SOCRATA_FIJOS = {'co': ['cfw5-qzt5']}   # MEN_ESTABLECIMIENTOS_EDUCATIVOS_PREESCOLAR_BÁSICA_Y_MEDIA (Ministerio de Educación Nacional)
+# 23/12/2026 (Adrian: listas oficiales actualizadas desde 2025): páginas oficiales que enlazan el archivo más reciente.
+# (país, título, página, patrón del enlace). La fecha de la fuente sale del nombre del archivo (AAAA.MM.DD o AAAA).
+PAGINAS = [('ar', 'Padrón Oficial de Establecimientos Educativos (Ministerio de Capital Humano)',
+            'https://www.argentina.gob.ar/educacion/evaluacion-e-informacion-educativa/padron-oficial-de-establecimientos-educativos',
+            r'padron[^"\']*\.xlsx')]
 # OpenStreetMap (datos abiertos ODbL): colegios con correo público en el mapa, para los países sin directorio oficial con correo
 OSM_PAISES = 'ar bo br cl co cr cu do ec sv gt hn mx ni pa py pe pr uy ve'.split()
 OSM_SECUNDARIA = re.compile(r'colegio|liceo|bachiller|secundari|preparatori|unidad educativa|instituto|escola estadual|ensino m[eé]dio|'
@@ -184,6 +193,29 @@ def leer(url, nombre, pais, fuente, todo_secundaria=False, fecha=''):
     return res
 
 
+def leer_socrata(base, i, pais, titulo, fecha):
+    """23/12/2026: datos.gov.co responde 410 (Gone) en /api/views/<id>/rows.csv; la descarga va por /resource/<id>.csv."""
+    try: return leer(f'{base}/resource/{i}.csv?$limit=2000000', 'x.csv', pais, titulo, fecha=fecha)
+    except Exception: return leer(f'{base}/api/views/{i}/rows.csv?accessType=DOWNLOAD', 'x.csv', pais, titulo, fecha=fecha)
+
+
+def ultimo_de_pagina(pais, titulo, pag, patron):
+    """Busca en la página oficial el archivo más reciente y lo lee. Devuelve (filas, título con la fecha)."""
+    h = bajar(pag, 90).decode('utf-8', 'replace')
+    enlaces = [urllib.parse.urljoin(pag, l) for l in re.findall(r'''href=["']([^"']+)["']''', h) if re.search(patron, l, re.I)]
+    def fecha(u):
+        n = urllib.parse.unquote(u.rsplit('/', 1)[-1])
+        m = re.search(r'(20\d\d)[._-](\d\d)[._-](\d\d)', n)
+        if m: return '-'.join(m.groups())
+        m = re.search(r'(20\d\d)', n)
+        return f'{m.group(1)}-04-30' if m else ''   # los padrones anuales corresponden a abril de cada año
+    enlaces = sorted(set(enlaces), key=fecha, reverse=True)
+    if not enlaces: raise RuntimeError('no se encontró el enlace al archivo en la página')
+    u, f = enlaces[0], fecha(enlaces[0])
+    print(f'  archivo más reciente: {u.rsplit("/", 1)[-1][:90]} (fecha {f or "desconocida"})', flush=True)
+    return leer(u, u, pais, titulo, fecha=f), titulo
+
+
 def recursos_ckan(base, ids=(), consultas=()):
     paquetes = []
     for i in ids:
@@ -225,9 +257,19 @@ def main(salida):
         print(f'== {pais} directo: {titulo}', flush=True)
         try: anotar(pais, leer(u, u, pais, titulo, fecha=time.strftime('%Y-%m-%d')), titulo)   # padrón vivo: se actualiza siempre
         except Exception as e: print('  sin leer', str(e)[:140], flush=True)
+    for pais, titulo, pag, patron in PAGINAS:
+        print(f'== {pais} página oficial: {titulo[:60]}', flush=True)
+        try: anotar(pais, *ultimo_de_pagina(pais, titulo, pag, patron))
+        except Exception as e: print('  sin leer', str(e)[:140], flush=True)
     for pais, base in SOCRATA.items():
         print(f'== {pais} ({base})', flush=True)
         vistos = set()
+        for i in SOCRATA_FIJOS.get(pais, []):
+            try:
+                r = js(f'{base}/api/catalog/v1?ids={i}')['results'][0]['resource']
+                vistos.add(i)
+                anotar(pais, leer_socrata(base, i, pais, r.get('name') or i, r.get('data_updated_at') or r.get('updatedAt') or ''), r.get('name') or i)
+            except Exception as e: print('  sin leer', i, str(e)[:140], flush=True)
         for q in ['establecimientos educativos', 'instituciones educativas', 'colegios']:
             try: d = js(f'{base}/api/catalog/v1?' + urllib.parse.urlencode({'q': q, 'only': 'dataset', 'limit': 40}))
             except Exception as e: print('  ', e, flush=True); continue
@@ -236,7 +278,7 @@ def main(salida):
                 if r['id'] in vistos or not any(re.search(r'mail|correo', c, re.I) for c in cols): continue
                 if not re.search(r'educa|colegi|escuel|establecim', r.get('name') or '', re.I): continue
                 vistos.add(r['id'])
-                try: anotar(pais, leer(f"{base}/api/views/{r['id']}/rows.csv?accessType=DOWNLOAD", 'x.csv', pais, r.get('name') or '', fecha=r.get('data_updated_at') or r.get('updatedAt') or ''), r.get('name') or '')
+                try: anotar(pais, leer_socrata(base, r['id'], pais, r.get('name') or '', r.get('data_updated_at') or r.get('updatedAt') or ''), r.get('name') or '')
                 except Exception as e: print('  sin leer', r.get('name'), str(e)[:120], flush=True)
 
     OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
