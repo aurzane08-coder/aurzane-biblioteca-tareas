@@ -2164,13 +2164,23 @@ def nc_analisis(k, nombre, lst, MED_G, NOM_G):
         orden = sorted(((sum(v) / len(v), c, len(v)) for c, v in ccaa.items()), reverse=True)
         fr.append(f'Se puede estudiar en {len(ccaa)} comunidades; la media más alta está en {orden[0][1]} ({fmt_nota(round(orden[0][0], 2))}) y la más baja en {orden[-1][1]} ({fmt_nota(round(orden[-1][0], 2))}).')
     elif len(ccaa) == 1: fr.append(f'Todas las plazas con nota están en {next(iter(ccaa))}.')
+    if n >= 4:
+        dif = [f for f in lst if f['nota'] >= med + 1.5]; fac = [f for f in lst if f['nota'] <= med - 1.5]
+        _l = lambda xs: ', '.join(x['universidad'] + ' (' + fmt_nota(x['nota']) + ')' for x in xs)
+        if fac: fr.append(f'Si tu nota se queda corta, {_l(fac[-3:][::-1])} ' + ('pidió' if len(fac) == 1 else 'pidieron') + ' al menos un punto y medio menos que la mediana.')
+        if dif: fr.append(f'En el otro extremo, {_l(dif[:3])} ' + ('exigió' if len(dif) == 1 else 'exigieron') + ' punto y medio más o algo más.')
+    barras_cc = ''
+    if len(ccaa) >= 2:
+        _o = sorted(((round(sum(v) / len(v), 2), c, len(v)) for c, v in ccaa.items()), reverse=True)
+        barras_cc = ('<h3 style="margin-top:18px">Nota media por comunidad</h3><ul class="inv-campos">' + ''.join(
+            f'<li><span>{e(c)} <small>({k} {"centro" if k == 1 else "centros"})</small></span><b>{fmt_nota(m_)}</b><i style="--v:{max(4, round((m_ - 5) / 9 * 100))}%"></i></li>' for m_, c, k in _o) + '</ul>')
     # carreras de su misma área con una mediana parecida
     amb = ambito({'n': nombre.replace('Doble grado: ', '')})
     cerca = sorted((abs(v - med), kk) for kk, v in MED_G.items() if kk != k and ambito({'n': NOM_G[kk].replace('Doble grado: ', '')}) == amb)[:4]
     lis = ''.join(f'<li><a href="{BASE}notas-de-corte/{kk}/">{e(doble_corto(NOM_G[kk]))}</a><small>mediana {fmt_nota(MED_G[kk])}</small></li>' for _, kk in cerca)
     cajas = [('📊', fmt_nota(med), 'mediana de sus notas'), ('↕️', fmt_nota(round(rango, 2)), 'puntos entre la más alta y la más baja'), ('🗺️', str(len(ccaa) or 1), 'comunidades con nota'), ('🏁', f'{pct} %', 'de las carreras piden menos')]
     caj = ''.join(f'<li class="c{i % 6 + 1}"><span class="ico" aria-hidden="true">{a}</span><b>{e(b)}</b><span>{e(c)}</span></li>' for i, (a, b, c) in enumerate(cajas))
-    return (f'<section class="card eter" style="margin-top:24px"><h2>Qué dicen estas notas de {e(doble_corto(nombre))}</h2><p>{e(" ".join(fr))}</p><ul class="eter-cajas">{caj}</ul>'
+    return (f'<section class="card eter investigacion" style="margin-top:24px"><h2>Qué dicen estas notas de {e(doble_corto(nombre))}</h2><p>{e(" ".join(fr))}</p><ul class="eter-cajas">{caj}</ul>{barras_cc}'
             + (f'<h3 style="margin-top:18px">Carreras de {e(amb.lower())} con una exigencia parecida</h3><ul class="cercanas">{lis}</ul>' if lis else '')
             + '<p class="sub">La mediana es la nota del centro que queda en medio de la lista: la mitad pide más y la mitad pide menos. Calculado por AURZANE con las notas oficiales de este curso.</p></section>')
 
