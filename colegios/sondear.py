@@ -28,6 +28,7 @@ def analizar(pais, url, nombre=None):
     try: ts = C.tablas(b, nombre or urllib.parse.unquote(url.split('?')[0]))
     except Exception as e: print(f'   no se lee: {str(e)[:160]}', flush=True); return
     for cab, fs in ts:
+        cab = [c for c in cab if c]
         cm = [c for c in cab if re.search(r'mail|correo', c, re.I)]
         con = sum(1 for f in fs if any(C.CORREO.search(str(f.get(c) or '')) for c in cm))
         sec = C.contactos(cab, fs, pais, 'sondeo')
@@ -52,7 +53,9 @@ def main():
             for l in ls[:40]: print('    ', l[:200], flush=True)
             enlaces += [l for l in ls if re.search(filtro, l, re.I) and l not in enlaces]
         for u in enlaces[:2] + PRUEBAS.get(pais, []):
-            print(f'  -> {u[:200]}', flush=True); analizar(pais, u)
+            print(f'  -> {u[:200]}', flush=True)
+            try: analizar(pais, u)
+            except Exception as e: print('   error:', str(e)[:160], flush=True)
     print('\n== co (datos.gov.co)', flush=True)
     vistos = set()
     for q in ['MEN establecimientos educativos', 'MEN sedes educativas', 'directorio establecimientos educativos']:

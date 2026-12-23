@@ -81,8 +81,33 @@ def dbf(b):
     return cab, filas
 
 
+VOCAB_CAB = re.compile(r'^(nombre|cue|cue ?anexo|mail|e-?mail|correo.*|domicilio|tel[eé]fono|jurisdicci[oó]n|sector|[aá]mbito|inicial|'
+                       r'primaria|secundaria|snu|localidad|departamento|c[oó]digo.*|c\. ?p\.?|rbd|amie|nivel.*|regi[oó]n|comuna)$', re.I)
+
+
+def hoja(fs):
+    """Columnas y filas de una hoja. Busca la fila de títulos y, si debajo hay más filas de títulos (cabecera en dos o tres
+    pisos, como el padrón de Argentina), las junta: «Común» + «Secundaria» -> «Común Secundaria»."""
+    txt = lambda c: str(c if c is not None else '').strip()
+    k = next((i for i, f in enumerate(fs[:40]) if sum(1 for c in f if isinstance(c, str) and c.strip()) >= 3), 0)
+    if not fs: return [], []
+    ult = max([r for r in (k + 1, k + 2) if r < len(fs) and sum(1 for c in fs[r] if VOCAB_CAB.match(txt(c))) >= 3], default=k)
+    pisos = [list(f) for f in fs[k:ult + 1]]
+    ancho = max(len(p) for p in pisos)
+    cab = []
+    for col in range(ancho):
+        partes = []
+        for n, p in enumerate(pisos):
+            v = txt(p[col]) if col < len(p) else ''
+            if not v and n < len(pisos) - 1:   # celda combinada: hereda el título de la izquierda
+                v = next((txt(p[c]) for c in range(col - 1, -1, -1) if c < len(p) and txt(p[c])), '')
+            if v and v not in partes: partes.append(v)
+        cab.append(' '.join(partes) if len(pisos) > 1 else (partes[0] if partes else ''))
+    return cab, [dict(zip(cab, [txt(c) for c in f])) for f in fs[k + len(pisos):]]
+
+
 def tablas(b, nombre):
-    """Devuelve una lista de (columnas, filas) de un CSV, XLS(X) o ZIP."""
+    """Devuelve una lista de (columnas, filas) de un CSV, XLS(X), DBF, ZIP o RAR."""
     n = (nombre or '').lower()
     if b[:2] == b'PK' and not n.endswith('.xlsx'):
         z = zipfile.ZipFile(io.BytesIO(b))
@@ -90,33 +115,36 @@ def tablas(b, nombre):
         for m in z.namelist():
             if re.search(r'\.(csv|txt|xlsx|xls|dbf)$', m, re.I): out += tablas(z.read(m), m)
         return out
+    if b[:4] == b'Rar!':   # 23/12/2026: el directorio oficial de Chile (Mineduc) viene en RAR
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, 'a.rar'); open(f, 'wb').write(b); dst = os.path.join(d, 'x'); os.mkdir(dst)
+            for orden in (['7z', 'x', '-y', '-o' + dst, f], ['unar', '-q', '-f', '-o', dst, f], ['bsdtar', '-xf', f, '-C', dst]):
+                try:
+                    if subprocess.run(orden, capture_output=True, timeout=600).returncode == 0: break
+                except Exception: pass
+            out = []
+            for raiz, _, ns in os.walk(dst):
+                for m in ns:
+                    if re.search(r'\.(csv|txt|xlsx|xls|dbf)$', m, re.I) and not re.search(r'frecuencia|diccionario|readme|l[eé]eme', m, re.I):
+                        out += tablas(open(os.path.join(raiz, m), 'rb').read(), m)
+            return out
     if n.endswith('.dbf'):   # 23/12/2026: el padrón de Perú (ESCALE) viene en DBF dentro del ZIP
         return [dbf(b)]
     if n.endswith('.xlsx') or b[:2] == b'PK':
         import openpyxl
         wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
-        out = []
-        for ws in wb.worksheets:
-            fs = list(ws.iter_rows(values_only=True))
-            k = next((i for i, f in enumerate(fs[:40]) if sum(1 for c in f if isinstance(c, str) and c.strip()) >= 3), 0)
-            cab = [str(c or '').strip() for c in fs[k]] if fs else []
-            out.append((cab, [dict(zip(cab, [str(c if c is not None else '').strip() for c in f])) for f in fs[k + 1:]]))
-        return out
+        return [hoja(list(ws.iter_rows(values_only=True))) for ws in wb.worksheets]
     if n.endswith('.xls') or b[:8] == b'\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1':
         import xlrd
         wb = xlrd.open_workbook(file_contents=b)
-        out = []
-        for ws in wb.sheets():
-            fs = [ws.row_values(i) for i in range(ws.nrows)]
-            k = next((i for i, f in enumerate(fs[:40]) if sum(1 for c in f if isinstance(c, str) and c.strip()) >= 3), 0)
-            cab = [str(c).strip() for c in fs[k]] if fs else []
-            out.append((cab, [dict(zip(cab, [str(c).strip() for c in f])) for f in fs[k + 1:]]))
-        return out
+        return [hoja([ws.row_values(i) for i in range(ws.nrows)]) for ws in wb.sheets()]
     t = b.decode('utf-8-sig', 'replace')
-    if t.count('�') > 50: t = b.decode('latin-1')
+    if t.count('\ufffd') > 50: t = b.decode('latin-1')
     sep = max([',', ';', '|', '\t'], key=lambda s: t[:5000].count(s))
-    fs = list(csv.DictReader(io.StringIO(t, newline=''), delimiter=sep))
-    return [((list(fs[0].keys()) if fs else []), fs)]
+    fs = list(csv.DictReader(io.StringIO(t, newline=''), delimiter=sep, restkey='_resto'))
+    cab = [c for c in (list(fs[0].keys()) if fs else []) if c and c != '_resto']
+    return [(cab, fs)]
 
 
 def nombre_col(cab):

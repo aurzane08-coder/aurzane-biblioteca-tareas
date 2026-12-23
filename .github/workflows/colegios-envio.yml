@@ -45,6 +45,7 @@ jobs:
         if: env.ACCION == 'catalogo'
         run: |
           pip install -q openpyxl xlrd
+          sudo apt-get install -y -qq p7zip-full unar >/dev/null 2>&1 || true   # el directorio de Chile viene en RAR
           python3 -u colegios/catalogo.py /tmp/cat.json 2>&1 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g'
           test -s /tmp/cat.json
           cat /tmp/cat.json | $SSH_EU "cat > $PRIV/catalogo.json.tmp && mv $PRIV/catalogo.json.tmp $PRIV/catalogo.json && chmod 600 $PRIV/catalogo.json"
