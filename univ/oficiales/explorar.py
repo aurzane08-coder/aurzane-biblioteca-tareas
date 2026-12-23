@@ -194,6 +194,56 @@ def latam1():
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1':
     latam1(); sys.exit(0)
 
+def latam1b():
+    """Segunda vuelta (23/12/2026): estructura de las bases de Chile y páginas de estadísticas universitarias de Argentina."""
+    import io, zipfile, subprocess, openpyxl
+    print(subprocess.run('which unrar 7z 7za unar bsdtar; python3 --version', shell=True, capture_output=True, text=True).stdout)
+    def bajar(u):
+        return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=600).read()
+    b = bajar('https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip')
+    z = zipfile.ZipFile(io.BytesIO(b)); print('\n===== CL matrícula zip', len(b), [(i.filename, i.file_size) for i in z.infolist()])
+    for i in z.infolist():
+        raw = z.read(i.filename)
+        if i.filename.lower().endswith(('.csv', '.txt')):
+            t = raw[:6000].decode('utf-8', 'replace'); print(i.filename, '\n', t[:3500])
+        elif i.filename.lower().endswith(('.xlsx', '.xlsm')):
+            wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True)
+            for ws in wb.worksheets:
+                print('hoja', ws.title, ws.max_row, ws.max_column)
+                for k, f in enumerate(ws.iter_rows(max_row=6, values_only=True)): print('  ', f)
+    for u in ('https://www.mifuturo.cl/wp-content/uploads/2026/11/PAC_web_2026_SIES_EE.xlsx',):
+        wb = openpyxl.load_workbook(io.BytesIO(bajar(u)), read_only=True)
+        for ws in wb.worksheets:
+            print('\n===== CL PAC hoja', ws.title, ws.max_row, ws.max_column)
+            for f in ws.iter_rows(max_row=8, values_only=True): print('  ', f)
+    enlaces('CL titulados', 'https://www.mifuturo.cl/bases-de-datos-titulados/', r'\.(xlsx?|csv|zip|rar)')
+    for q in ('matricula educacion superior', 'titulados educacion superior'):
+        t, _ = get('https://datos.gob.cl/api/3/action/package_search?rows=4&q=' + urllib.parse.quote(q))
+        try:
+            for pk in json.loads(t)['result']['results']: print('CL licencia', pk.get('title'), '|', pk.get('license_title'), pk.get('license_id'), '|', (pk.get('organization') or {}).get('title'))
+        except Exception as ex: print('CL ckan', ex)
+    t, _ = get('https://datosabiertos.mineduc.cl/matricula-en-educacion-superior/', 2000000)
+    for m in re.findall(r'[^<>]{0,200}(?:licen|Creative|CC BY|condiciones|reutiliz)[^<>]{0,250}', t, re.I)[:8]: print('CL dam licencia?', re.sub(r'\s+', ' ', m).strip())
+    t, _ = get('https://www.mifuturo.cl/bases-de-datos-de-matriculados/', 2000000)
+    for m in re.findall(r'[^<>]{0,200}(?:licen|Creative|CC BY|condiciones de uso|reutiliz|citar)[^<>]{0,250}', t, re.I)[:8]: print('CL mf licencia?', re.sub(r'\s+', ' ', m).strip())
+    # Argentina
+    for q in ('universidades', 'estudiantes', 'universitaria'):
+        ckan('https://datos.gob.ar', q, 15)
+    t, _ = get('https://www.argentina.gob.ar/sites/default/files/00._educ_superior_datos.csv', 4000); print('\n===== AR csv OCDE\n', t[:1500])
+    for u in ('https://www.argentina.gob.ar/node/384288', 'https://www.argentina.gob.ar/node/62491', 'https://www.argentina.gob.ar/capital-humano/educacion/universidades',
+              'https://www.argentina.gob.ar/educacion/universidades', 'https://www.argentina.gob.ar/capital-humano/educacion/universidades/estadisticas-universitarias',
+              'https://www.argentina.gob.ar/educacion/universidades/estadisticas-universitarias', 'https://www.argentina.gob.ar/educacion/universidades/informacion',
+              'https://www.argentina.gob.ar/capital-humano/educacion/universidades/informacion-y-estadisticas'):
+        t, _ = get(u, 3000000)
+        print(f'\n===== AR {u} · {(re.search(r"<title>(.*?)</title>", t, re.S) or [None, t[:120]])[1][:140]}')
+        for h, tt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+            if re.search(r'share|facebook|twitter|whatsapp|linkedin|t\.me', h): continue
+            if re.search(r'\.(xlsx?|csv|zip|ods|pdf)|estad[ií]stic|anuario|s[ií]ntesis|datos|informaci', h + tt, re.I): print('  ', re.sub(r'<[^>]+>|\s+', ' ', tt).strip()[:90], '→', h)
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1b':
+    latam1b(); sys.exit(0)
+
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
     ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
