@@ -1,15 +1,5 @@
 [
  {
-  "fecha": "2026-11-02T23:43",
-  "estado": "medio",
-  "avisos": 1,
-  "arreglos": 5,
-  "errores_24h": 0,
-  "redes_ok_24h": 22,
-  "cola": 45,
-  "publicados": 20
- },
- {
   "fecha": "2026-11-03T00:05",
   "estado": "ok",
   "avisos": 0,
@@ -4772,6 +4762,18 @@
   "arreglos": 0,
   "errores_24h": 0,
   "redes_ok_24h": 26,
+  "cola": 0,
+  "publicados": 381,
+  "pruebas_ok": 57,
+  "pruebas_total": 57
+ },
+ {
+  "fecha": "2026-12-23T11:45",
+  "estado": "ok",
+  "avisos": 0,
+  "arreglos": 1,
+  "errores_24h": 0,
+  "redes_ok_24h": 31,
   "cola": 0,
   "publicados": 381,
   "pruebas_ok": 57,

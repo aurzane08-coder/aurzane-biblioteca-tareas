@@ -1,6 +1,15 @@
 [
  {
   "fecha": "2026-12-23",
+  "id": "oa-W7225301151",
+  "tipo": "libro",
+  "titulo": "The Role of Language and Pragmatics in Conceptual Abstraction: Interactive Experiments and Emergent Communication Models Using Reference Games",
+  "url": "https://library.oapen.org/handle/20.500.12657/120339",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-23",
   "id": "pmc-PMC13889449",
   "tipo": "estudio",
   "titulo": "Epigenetic programming via thermal manipulation and in ovo supplementation as an incubation strategy for enhancing climate resilience in poultry: a systematic r",
@@ -3251,17 +3260,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-e001/10.17140_pcsoj-1-e001.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "pmc-PMC13804866",
-  "tipo": "estudio",
-  "titulo": "From Rehydration to Resilience: Mechanisms of Drought Stress Memory in Wheat",
-  "url": "https://europepmc.org/article/PMC/PMC13804866",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13803823.1/PMC13803823.1.pdf"
   ]
  }
 ]
