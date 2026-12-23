@@ -520,9 +520,12 @@ def fuente_mx():
     muestra(f'MX ciclo {ciclo}', filas)
     if not filas: return meta, []
     cab = list(filas[0])
-    def c_tot(pref): return next((k for k in cab if re.match(pref, sin_tilde(k)) and re.search(r'TOTAL', k, re.I)), None)
-    cs = {'est': c_tot(r'^MAT'), 'nue': c_tot(r'^(NI|NUE|N_I|NVO|PRI)'), 'egr': c_tot(r'^EGR'), 'tit': c_tot(r'^TIT'), 'plz': c_tot(r'^LUG'), 'sol': c_tot(r'^SOL')}
-    c_muj = next((k for k in cab if re.match(r'^MAT_?(M|MUJ|MUJERES)$', sin_tilde(k))), None)
+    # columnas de la ANUIES (prueba del 23/12/2026): MAT_TOTAL y M_M (mujeres), NI (nuevo ingreso), E (egresados), T (titulados),
+    # LO_REAL (lugares ofertados) y SNI (solicitudes de nuevo ingreso); _M y _H son mujeres y hombres
+    def c_de(*ks): return next((k for k in ks if k in cab), None)
+    cs = {'est': c_de('MAT_TOTAL', 'MAT'), 'nue': c_de('NI', 'NI_TOTAL'), 'egr': c_de('E', 'E_TOTAL', 'EGR_TOTAL'), 'tit': c_de('T', 'T_TOTAL', 'TIT_TOTAL'),
+          'plz': c_de('LO_REAL', 'LO', 'LO_TOTAL'), 'sol': c_de('SNI', 'SNI_TOTAL')}
+    c_muj = c_de('M_M', 'MAT_M')
     p('  MX columnas elegidas:', cs, '· mujeres:', c_muj)
     if not cs['est']: return meta, []
     tot = {}
@@ -555,18 +558,25 @@ def fuente_co():
             'url': CO_BASES, 'licencia': 'datos abiertos del Ministerio de Educación Nacional (reutilización citando la fuente, Ley 1712 de 2014)', 'periodo': 'año',
             'est_txt': 'estudiantes matriculados', 'est_exp': 'Pregrado y posgrado, en el segundo semestre del año.'}
     h = texto(pedir(CO_BASES, t=120))
+    base = re.search(r'<base[^>]+href="([^"]+)"', h, re.I)
+    base = urllib.parse.urljoin(CO_BASES, base.group(1)) if base else CO_BASES
+    p('  CO base de los enlaces:', base)
     an = []
     for href, tt in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', h, re.S):
         tt = re.sub(r'<[^>]+>|\s+', ' ', html.unescape(tt)).strip()
-        if re.search(r'\.xlsx?$', href, re.I): an.append((urllib.parse.urljoin(CO_BASES, html.unescape(href)), tt))
+        if re.search(r'\.xlsx?$', href, re.I) and tt: an.append((urllib.parse.urljoin(base, html.unescape(href)), tt))
     p('  CO bases:', ' | '.join(f'{t} → {u.rsplit("/", 1)[-1]}' for u, t in an))
     tot, nom, anios = {}, {}, {}
     for campo, pat, no in CO_TIPOS:
         cand = [(int(m.group(1)), u, t) for u, t in an for m in [re.search(r'(20\d\d)', t + ' ' + u)] if m and re.search(pat, sin_tilde(t), re.I) and not (no and re.search(no, t, re.I))]
         if not cand: p(f'  CO {campo}: sin base «{pat}»'); continue
         a, u, t = max(cand)
-        try: filas = leer_tabla(pedir(u, t=600), u)
-        except Exception as ex: p(f'  CO {campo} {u}:', ex); continue
+        filas = None
+        nombre = u.rsplit('/', 1)[-1]
+        for v in dict.fromkeys([u, 'https://snies.mineducacion.gov.co/1778/' + nombre, 'https://www.mineducacion.gov.co/sistemasdeinformacion/1735/' + nombre]):
+            try: filas = leer_tabla(pedir(v, t=600, intentos=2), v); u = v; break
+            except Exception as ex: p(f'  CO {campo} {v}:', ex)
+        if filas is None: continue
         muestra(f'CO {campo} «{t}» {u}', filas)
         if not filas: continue
         cab = list(filas[0])
@@ -627,11 +637,15 @@ def fuente_pe():
             nombres += j if isinstance(j, list) and j and isinstance(j[0], str) else [x.get('name') for x in (j.get('results') if isinstance(j, dict) else j) or [] if isinstance(x, dict)]
         except Exception as ex: p('  PE', u, ex)
     nombres = sorted({x for x in nombres if x})
-    sun = [x for x in nombres if re.search(r'sunedu|universit|superior', x, re.I)]
-    p(f'  PE: {len(nombres)} conjuntos en el portal; de SUNEDU o universidades: {sun}')
+    sun = [x for x in nombres if x.startswith('sunedu')]
+    p(f'  PE: {len(nombres)} conjuntos en el portal; de SUNEDU: {sun}')
+    # 23/12/2026: SUNEDU solo publica licenciamiento, programas y carnés universitarios (no matrícula ni docentes por universidad);
+    # si algún día publica esas estadísticas, este bucle las recoge. El último licenciamiento es el que tiene la fecha más reciente.
+    sun.sort(key=lambda x: (not re.search(r'20\d\d', x), x), reverse=True)
     lic, regs = {}, {}
     for pk in sun:
         if not re.search(r'licenci|matricul|docent|ingres|postul|egres|gradu|titul|estudiant', pk, re.I): continue
+        if 'licenci' in pk and lic: continue
         try: res = json.loads(pedir(PE_API + 'package_show?id=' + pk, t=120, intentos=2))['result']
         except Exception as ex: p('  PE', pk, ex); continue
         res = res[0] if isinstance(res, list) else res
@@ -675,12 +689,12 @@ def fuente_pe():
 
 
 # ---------------------------------------------------------------- Ecuador: SENESCYT / SNIESE y CACES
-EC_API = 'https://www.datosabiertos.gob.ec/api/3/action/'
+EC_API = 'https://datosabiertos.gob.ec/api/3/action/'
 
 
 def fuente_ec():
     meta = {'nombre': 'SENESCYT, Sistema Nacional de Información de la Educación Superior del Ecuador (SNIESE, datos abiertos)', 'corta': 'la SENESCYT (SNIESE)',
-            'url': 'https://www.datosabiertos.gob.ec/', 'licencia': 'datos abiertos del Gobierno del Ecuador (citando la fuente)', 'periodo': 'año',
+            'url': 'https://datosabiertos.gob.ec/', 'licencia': 'datos abiertos del Gobierno del Ecuador (citando la fuente)', 'periodo': 'año',
             'est_txt': 'estudiantes matriculados', 'est_exp': 'Grado y posgrado.'}
     pks = {}
     for q in ('matricula educacion superior', 'titulados educacion superior', 'senescyt', 'docentes educacion superior', 'caces acreditacion'):
