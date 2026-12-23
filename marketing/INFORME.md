@@ -1,16 +1,16 @@
 # Informe de marketing
 
-Actualizado: 2026-12-22. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-23. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 234 | 95 |
-| bluesky | 152 | 823 |
-| mastodon | 152 | 807 |
-| instagram | 209 | 0 |
-| facebook | 208 | 292 |
+| telegram | 235 | 95 |
+| bluesky | 153 | 830 |
+| mastodon | 153 | 812 |
+| instagram | 210 | 0 |
+| facebook | 209 | 295 |
 | threads | 0 | 0 |
-| pinterest | 101 | 2 |
+| pinterest | 102 | 2 |
 
 ## Productos con más clics
 
