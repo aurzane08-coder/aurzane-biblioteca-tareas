@@ -4,13 +4,13 @@ Actualizado: 2026-12-23. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 235 | 95 |
-| bluesky | 153 | 830 |
-| mastodon | 153 | 812 |
-| instagram | 210 | 0 |
-| facebook | 209 | 295 |
+| telegram | 238 | 95 |
+| bluesky | 155 | 836 |
+| mastodon | 155 | 818 |
+| instagram | 213 | 0 |
+| facebook | 212 | 299 |
 | threads | 0 | 0 |
-| pinterest | 102 | 2 |
+| pinterest | 103 | 2 |
 
 ## Productos con más clics
 
@@ -22,13 +22,13 @@ Actualizado: 2026-12-23. Clics de personas (sin bots ni vistas previas) que entr
 | test-sueno | 28 |
 | test-autocompasion | 27 |
 | calc-calorias | 27 |
+| test-ansiedad | 26 |
 | curso-neuro | 25 |
 | test-personalidad | 25 |
-| test-ansiedad | 25 |
 | calc-sueldo | 24 |
 | calc-reforma | 24 |
+| calc-embarazo | 23 |
 | test-satisfaccion | 23 |
-| calc-embarazo | 21 |
 | ovp | 20 |
 | calc-pau | 20 |
 | frase-8e70072e | 19 |
@@ -37,7 +37,7 @@ Actualizado: 2026-12-23. Clics de personas (sin bots ni vistas previas) que entr
 | frase-fe3fa4a3 | 18 |
 | crea-l05-02 | 17 |
 | frase-30698848 | 16 |
+| test-bienestar | 16 |
 | promo-mind | 16 |
 | frase-81d54602 | 15 |
-| test-bienestar | 15 |
 | frase-5b980a2a | 14 |
