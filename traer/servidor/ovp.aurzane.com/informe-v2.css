@@ -117,7 +117,7 @@
 /* firma manuscrita del profesional predeterminado */
 .signature-block .sig-img{display:block;width:240px;max-width:60%;height:auto;margin:0 0 6px;border-bottom:1px solid rgba(23,24,23,.25);padding-bottom:6px}
 
-/*informe-firma:inicio*/.signature-block .sig-img{margin:0 auto 6px!important}.signature-block .sig-espacio{height:78px;width:280px;max-width:70%;margin:0 auto 8px;border-bottom:1px solid rgba(23,24,23,.5)}.signature-block{display:flex;flex-direction:column;align-items:center;text-align:center}/*informe-firma:fin*/
+
 /*informe-compacto:inicio*/
 @media print{
   @page{size:A4;margin:11mm 11mm 12mm}
@@ -213,3 +213,4 @@
 .exportando-pdf .chart-box img{max-height:200px!important}
 .exportando-pdf h2.section-title{font-size:23px!important}.exportando-pdf h3.sub-title{font-size:20px!important}
 /*informe-compacto:fin*/
+/*informe-firma:inicio*/.signature-block .sig-img{margin:0 auto 6px!important}.signature-block .sig-espacio{height:78px;width:280px;max-width:70%;margin:0 auto 8px;border-bottom:1px solid rgba(23,24,23,.5)}.signature-block{display:flex;flex-direction:column;align-items:center;text-align:center}/*informe-firma:fin*/
