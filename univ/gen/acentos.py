@@ -12,7 +12,7 @@ ACENTOS.update({'y': 'y', 'en': 'en', 'de': 'de', 'del': 'del'})
 
 
 
-# vocabulario de Chile (SIES) y Colombia (SNIES), que llegan en mayúsculas sin tildes (23/11/2026)
+# vocabulario de Chile (nombres del DEMRE; antes del SIES, que ya no se usa) y Colombia (SNIES), que llegan en mayúsculas sin tildes (23/11/2026)
 for _w in """Computación Kinesiología Párvulos Concepción Valparaíso Bío Tarapacá Autónoma Ibáñez Henríquez Tomás Aysén Ñuble Región Mecánico
 Acuícola Telecomunicación Máquinas Eléctrico Energías Metalúrgica Metalurgia Geomensura Estadística Geográfica Cinematográfico Cinematográfica Actuación
 Teatral Licenciatura Magíster Castellano Inglesa Religión Lenguaje Enseñanza Farmacéutica Farmacéutico Químico Químicos Biológicas Biológica Médico Odontólogo

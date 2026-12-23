@@ -301,9 +301,95 @@ if PRIN:
 # --- datos abiertos oficiales por país (univ/oficiales/importar.py → univ/data/oficial_<iso>.json, 23/11/2026)
 # Completan las fichas que ya existen (misma dirección: se conserva el nombre y el id) con la oferta oficial vigente y añaden las que faltan.
 OFICIAL = {}
-for _f in sorted(os.listdir(DATOS)):
-    if not re.match(r'^oficial_[a-z]{2}(_[a-z]+)?\.json$', _f): continue   # oficial_gb.json (OpenAlex) + oficial_gb_cursos.json (oferta)
-    _o = cargar_json(_f)
+
+
+# Chile (23/12/2026, decisión de Adrian): nada del SIES (mifuturo.cl, licencia no comercial; la web lleva anuncios). La antigua
+# oficial_cl.json (oferta académica del SIES) está en eliminar/limpieza-20261223/ y no se lee. Las fichas se arman con:
+#   - univ/data/chile_instituciones.json: nombre, tipo y código oficial de cada institución (sin datos del SIES);
+#   - univ/data/chile_oferta.json: «Oferta definitiva de programas» del Proceso de Admisión del DEMRE (CC BY, licencia comprobada
+#     en datos.gob.cl en cada descarga; univ/chile_cifras.py): carreras, vacantes, ponderaciones y puntaje del último seleccionado.
+# Solo las universidades del Sistema de Acceso tienen oferta; las demás (IP, CFT, academias y alguna universidad fuera del
+# Sistema) quedan con su nombre, su web y lo de Wikidata, fuera de Google y del sitemap hasta que haya una fuente compatible.
+_CL_POND = (('NEM', 'NEM'), ('RANKING', 'Ranking'), ('CLEC', 'Lectora'), ('M1', 'M1'), ('M2', 'M2'))
+_CL_SANTIAGO = {'santiago', 'region metropolitana', 'providencia', 'campus providencia', 'casa central providencia', 'santiago centro', 'la florida',
+                'maipu', 'campus macul', 'campus nunoa', 'campus central', 'campus santiago', 'campus santiago san joaquin', 'campus santiago vitacura',
+                'campus serrano', 'campus condell', 'campus republica', 'campus salvador sanfuentes', 'campus el llano subercaseaux', 'campus lo canas',
+                'casona san isidro', 'campus joaquin cabezas garcia', 'santiago-lbi', 'santiago lbi'}
+_CL_SEDE = {'chillan': 'Chillán', 'copiapo': 'Copiapó', 'curico': 'Curicó', 'curico (los niches)': 'Curicó (Los Niches)', 'los angeles': 'Los Ángeles',
+            'quiilpue': 'Quilpué', 'quilpue': 'Quilpué', 'santiago-lbi': 'Santiago'}
+_CL_CIUDAD = {'campus casa central valparaiso': 'Valparaíso', 'casa central antofagasta': 'Antofagasta', 'campus isla teja - valdivia': 'Valdivia',
+              'campus miraflores - valdivia': 'Valdivia', 'campus rancagua': 'Rancagua', 'campus guayacan coquimbo': 'Coquimbo', 'sede concepcion': 'Concepción',
+              'sede puerto montt': 'Puerto Montt', 'sede vina del mar': 'Viña del Mar', 'campus san felipe': 'San Felipe'}
+_CL_CASA = {'72': 'Valparaíso', '42': 'Santiago'}   # «Casa Central» de la Universidad de Valparaíso y de la Silva Henríquez
+_CL_REGION = {'Santiago': 'Región Metropolitana', 'Melipilla': 'Región Metropolitana', 'Valparaíso': 'Valparaíso', 'Viña del Mar': 'Valparaíso',
+              'San Felipe': 'Valparaíso', 'Quilpué': 'Valparaíso', 'Quillota': 'Valparaíso', 'Concepción': 'Biobío', 'Los Ángeles': 'Biobío',
+              'Chillán': 'Ñuble', 'Talca': 'Maule', 'Curicó': 'Maule', 'Linares': 'Maule', 'Temuco': 'La Araucanía', 'Villarrica': 'La Araucanía',
+              'Victoria': 'La Araucanía', 'Valdivia': 'Los Ríos', 'Osorno': 'Los Lagos', 'Puerto Montt': 'Los Lagos', 'Castro': 'Los Lagos',
+              'Antofagasta': 'Antofagasta', 'Arica': 'Arica y Parinacota', 'Iquique': 'Tarapacá', 'Copiapó': 'Atacama', 'La Serena': 'Coquimbo',
+              'Coquimbo': 'Coquimbo', 'Ovalle': 'Coquimbo', 'Rancagua': "O'Higgins", 'Coyhaique': 'Aysén', 'Punta Arenas': 'Magallanes'}
+
+
+def _cl_ciudad(sede):
+    k = _nrm(sede)
+    if k in _CL_SANTIAGO: return 'Santiago'
+    c = _CL_CIUDAD.get(k) or _CL_SEDE.get(k) or sede
+    return c if c in _CL_REGION else ''
+
+
+def _cl_cred(c, anio):
+    """«120 vacantes (+90 en el 2.º semestre) · NEM 10 %, Ranking 20 %, Lectora 20 %, M1 30 %, Historia o Ciencias 10 % · último seleccionado 2026: 690,1»."""
+    pd, partes = c.get('pond') or {}, []
+    if c.get('v1') or c.get('v2'):
+        partes.append(f'{fmt(c.get("v1") or c.get("v2"))} vacantes' + (f' (+{fmt(c["v2"])} en el 2.º semestre)' if c.get('v1') and c.get('v2') else ' (2.º semestre)' if c.get('v2') else ''))
+    po = [f'{t} {pd[k]} %' for k, t in _CL_POND[:4] if pd.get(k)]
+    h, ci = pd.get('HSCO'), pd.get('CIEN')
+    if h and ci: po.append(f'Historia o Ciencias {h} %' if h == ci else f'Historia {h} % o Ciencias {ci} %')
+    elif h or ci: po.append(f'{"Historia" if h else "Ciencias"} {h or ci} %')
+    if pd.get('M2'): po.append(f'M2 {pd["M2"]} %')
+    if po: partes.append(', '.join(po))
+    if c.get('pond_min'): partes.append(f'ponderado mínimo {fmt(c["pond_min"])}')
+    if c.get('prom_min') and c['prom_min'] != 458: partes.append(f'promedio mínimo Lectora y M1 {fmt(c["prom_min"])}')
+    if c.get('corte'): partes.append(f'último seleccionado {anio}: {str(round(c["corte"], 1)).replace(".", ",")}')
+    return ' · '.join(partes)
+
+
+def _chile_oficial():
+    reg = (cargar_json('chile_instituciones.json') or {}).get('instituciones') or []
+    if not reg: return None
+    _of = cargar_json('chile_oferta.json') or {}
+    fo, ofi = _of.get('fuente') or {}, _of.get('instituciones') or {}
+    anio = fo.get('curso') or ''
+    nota = (f'Carreras con admisión por la PAES en el Proceso de Admisión {anio}, licencia {fo.get("licencia", "CC BY")}. Ponderación: peso de cada '
+            'prueba en el puntaje (NEM: notas de enseñanza media; Lectora: Competencia Lectora; M1 y M2: Competencia Matemática). Último '
+            'seleccionado: puntaje ponderado de la última persona admitida por la vía regular.') if fo else ''
+    lista = []
+    for r in reg:
+        o = ofi.get(str(r['cod'])) or {}
+        x = {'cod': r['cod'], 'nombre': r['nombre'], 'tipo': r.get('tipo', ''), 'tipo_ies': r.get('tipo_ies', ''), 'web': r.get('web', ''),
+             'ciudad': '', 'region': '', 'extra': {'cod': r['cod']}, 'carreras': []}
+        if o.get('carreras') and fo:
+            peso = collections.Counter()
+            for c in o['carreras']:
+                sede = _CL_SEDE.get(_nrm(c.get('sede') or ''), c.get('sede') or '')
+                x['carreras'].append({'n': c['n'], 'grupo': 'Pregrado universitario', 'sedes': [sede] if sede else [], 'cred': _cl_cred(c, anio)})
+                ciu = _cl_ciudad(c.get('sede') or '') or (_CL_CASA.get(str(r['cod'])) if _nrm(c.get('sede') or '') == 'casa central' else '')
+                if ciu: peso[ciu] += (c.get('v1') or 0) + (c.get('v2') or 0) + 1
+            if peso: x['ciudad'] = peso.most_common(1)[0][0]; x['region'] = _CL_REGION.get(x['ciudad'], '')
+            x['fuente'], x['fuente_url'], x['nota'] = fo.get('nombre', ''), fo.get('url', ''), nota
+            x['fecha'] = fo.get('descarga', '')
+            x['extra']['cl_demre'] = True
+        else:
+            x['fuente'], x['fuente_url'], x['nota'], x['fecha'] = 'Ministerio de Educación de Chile (nombre y código oficial de la institución)', '', '', ''
+        lista.append(x)
+    return {'pais': 'Chile', 'fuente': fo.get('nombre') or 'Ministerio de Educación de Chile (nombres y códigos oficiales de las instituciones)',
+            'fuente_url': fo.get('url', ''), 'fecha': fo.get('descarga', ''), 'nota': nota, 'instituciones': lista}
+
+
+_ARCH_OF = [(_f, None) for _f in sorted(os.listdir(DATOS)) if re.match(r'^oficial_[a-z]{2}(_[a-z]+)?\.json$', _f) and _f != 'oficial_cl.json']
+_CL_OF = _chile_oficial()
+if _CL_OF: _ARCH_OF.append(('oficial_cl.json', _CL_OF))   # mismo prefijo de id (ofi-cl-<código>) que antes
+for _f, _o in _ARCH_OF:   # oficial_gb.json (OpenAlex) + oficial_gb_cursos.json (oferta)
+    _o = _o or cargar_json(_f)
     if not _o or not _o.get('instituciones'): continue
     _p = _o['pais']; OFICIAL[_p] = _o
     _vie = [u for u in UNIS if u['pais'] == _p]
@@ -346,8 +432,9 @@ for _f in sorted(os.listdir(DATOS)):
             UNIS.append(u)
         if x.get('cifras'): u['cifras'] = x['cifras']   # 21/12/2026: cifras del censo (Brasil)
         u['cod_of'] = str(x.get('cod') or '')   # 23/12/2026: código oficial del país, para emparejar sus estadísticas (univ/nacionales.py)
-        u['fuente'] = _o['fuente']; u['extra']['fuente_url'] = _o.get('fuente_url', ''); u['extra']['fuente_fecha'] = _o.get('fecha', '')
-        if _o.get('nota'): u['extra']['fuente_nota'] = _o['nota']
+        u['fuente'] = x.get('fuente') or _o['fuente']; u['extra']['fuente_url'] = x.get('fuente_url', _o.get('fuente_url', ''))
+        u['extra']['fuente_fecha'] = x.get('fecha', _o.get('fecha', ''))
+        if x.get('nota', _o.get('nota')): u['extra']['fuente_nota'] = x.get('nota', _o.get('nota'))
     print(f'Oficiales {_p}: {_n_casan} fichas completadas · {_n_nuevas} nuevas · {sum(len(x["carreras"]) for x in _o["instituciones"])} carreras')
 
 # --- estado oficial (pedido de Adrián, 30/11/2026). Perú: licencia SUNEDU (extra.acreditacion). Argentina: listado SPU de diciembre de 2024
@@ -1058,7 +1145,7 @@ def portada():
 </div></section>
 
 <section class="bloque" style="max-width:800px"><h2 class="t">Preguntas frecuentes</h2>
-<details class="faq"><summary>¿De dónde salen los datos?</summary><p>España viene del Registro de Universidades, Centros y Títulos (RUCT) del Ministerio de Ciencia, Innovación y Universidades. Ecuador, del registro oficial de la SENESCYT. Estados Unidos, del College Scorecard del Departamento de Educación. Colombia, del SNIES del Ministerio de Educación Nacional. Chile, de la oferta académica del SIES (Mineduc). Perú, de SUNEDU. Brasil, del Censo da Educação Superior del INEP. El resto, de las fuentes oficiales de cada país y de las webs de cada universidad. Más detalles en <a href="{BASE}acerca/">fuentes y método</a>.</p></details>
+<details class="faq"><summary>¿De dónde salen los datos?</summary><p>España viene del Registro de Universidades, Centros y Títulos (RUCT) del Ministerio de Ciencia, Innovación y Universidades. Ecuador, del registro oficial de la SENESCYT. Estados Unidos, del College Scorecard del Departamento de Educación. Colombia, del SNIES del Ministerio de Educación Nacional. Chile, de la oferta definitiva de programas del Proceso de Admisión del DEMRE (datos abiertos del Ministerio de Educación, licencia CC BY). Perú, de SUNEDU. Brasil, del Censo da Educação Superior del INEP. El resto, de las fuentes oficiales de cada país y de las webs de cada universidad. Más detalles en <a href="{BASE}acerca/">fuentes y método</a>.</p></details>
 <details class="faq"><summary>¿Por qué algunas universidades no tienen carreras?</summary><p>En algunos países solo publicamos las universidades principales o sus áreas y facultades. En esos casos te enlazamos a su web oficial, donde está su oferta completa.</p></details>
 <details class="faq"><summary>¿Puedo comparar universidades?</summary><p>Sí. Usa el <a href="{BASE}comparar/">comparador</a> para ver hasta tres lado a lado, con las carreras que tienen en común y su nota de corte en España. También puedes pulsar ☆ para guardarlas en <a href="{BASE}mi-lista/">Mi lista</a>.</p></details>
 <details class="faq"><summary>He visto un dato que no es correcto</summary><p>Pulsa «Reportar un error» en la ficha de la universidad, o el botón ⚑ que tienes en cualquier página, y lo revisamos. Cada ficha indica su fuente.</p></details>
@@ -1187,6 +1274,10 @@ BUSC_EST = cargar_json('buscadores_estado.json') or {}
 
 def buscadores(iso):
     return [(n, u) for n, u in BUSC.get(iso, []) if not BUSC_EST or BUSC_EST.get(u) in range(200, 400) or BUSC_EST.get(u) in (401, 403, 405, 412, 429, 503)]   # 403/412/503: protección antibots, la web funciona para personas
+
+
+CL_SIN_FUENTE = ('Nombre y tipo oficiales de la institución. Esta institución no admite por el Sistema de Acceso (PAES) y todavía no hay '
+                 'una fuente oficial de sus carreras que permita reutilizarla en esta web; consulta su oferta en su web oficial.')
 
 
 def fuente_pais(p):
@@ -1484,8 +1575,7 @@ def bloque_eter(u, clave):
 # que la web) y con la regla de la web: el dato nacional reciente manda; ETER completa lo que falta, con su año aparte («e»).
 # Solo sale si la ficha web muestra el bloque (2 cifras o más). En EE. UU., las del College Scorecard.
 _PER_APP = {'curso': 'curso', 'año': 'anio', 'ciclo escolar': 'ciclo'}
-_ACR_APP = {'Acreditación institucional de alta calidad (Ministerio de Educación Nacional)': '@co',
-            'Acreditación institucional vigente (según el SIES)': '@cl'}
+_ACR_APP = {'Acreditación institucional de alta calidad (Ministerio de Educación Nacional)': '@co'}   # '@cl' (SIES) retirada el 23/12/2026
 
 
 def fuentes_app():
@@ -1813,6 +1903,8 @@ def ficha(u, vecinas):
                             'eter': eter_hechos(u, _clave), 'cifras_fuente': cifras_fuente(_clave),
                             'areas': [[a, len(grupos[a])] for a in orden_g[:6]],
                             'carreras': [c.get('n') for a in orden_g[:4] for c in grupos[a][:4] if c.get('n')][:14]}
+    if p == 'Chile' and not u['extra'].get('cl_demre') and not fina:   # Chile sin oferta del DEMRE (ver _chile_oficial): fuera de Google y del sitemap
+        fina = True
     if fina: FINAS.append(url)
     _est = u.get('estado')
     if _est in ('sin_licencia', 'cerrada', 'duplicada'):
@@ -1833,7 +1925,7 @@ def ficha(u, vecinas):
 {cred}</div></section>
 <div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_sobre}{bloque_c}{bloque_ia(url) or bloque_auto(u, orden_g, grupos)}</div>
 <aside><section class="card"><h2>Datos</h2>{datos_html}</section>{cta}{cerca}</aside></div>
-<p class="fuente">{fuente_pais(p)} </p>
+<p class="fuente">{CL_SIN_FUENTE if p == "Chile" and not u["extra"].get("cl_demre") else fuente_pais(p)} </p>
 <div class="reportar"><span>¿Algún dato no es correcto o un enlace no funciona?</span><button type="button" class="btn btn-borde" data-reportar data-tipo="dato" data-ref="{e(u["nombre"] + " (" + p + ")")}">⚑ Reportar un error</button></div>{destaca}</div>
 </main>''' + pie()
     escribir(f'{ps}/{u["slug"]}/index.html', h)
@@ -2098,7 +2190,7 @@ def acerca():
 <p><b>Colombia:</b> SNIES del Ministerio de Educación Nacional (datos abiertos en datos.gov.co): instituciones activas y programas activos. En esa base el nombre del programa no viene bien, así que cada programa se muestra con el título oficial que otorga.</p>
 <p><b>Perú:</b> SUNEDU (datos abiertos): universidades con su estado de licenciamiento y programas autorizados por sede.</p>
 <p><b>Brasil:</b> INEP, Censo da Educação Superior: instituciones y cursos de graduación en actividad, con los nombres en portugués.</p>
-<p><b>Chile:</b> base de oferta académica del SIES (Subsecretaría de Educación Superior, mifuturo.cl): carreras y programas vigentes con admisión de estudiantes nuevos, con duración, arancel anual y acreditación.</p>
+<p><b>Chile:</b> oferta definitiva de programas del Proceso de Admisión del DEMRE (Universidad de Chile) y la Subsecretaría de Educación Superior, en los datos abiertos del Ministerio de Educación (licencia CC BY): carreras de las universidades del Sistema de Acceso con sus vacantes, ponderaciones y el puntaje del último seleccionado. Los institutos profesionales y centros de formación técnica aparecen sin listado de carreras hasta que haya una fuente que permita reutilizarlo.</p>
 <p><b>Estados Unidos:</b> College Scorecard del Departamento de Educación.</p>
 <p><b>Resto de países:</b> fuentes oficiales de cada país y webs de las propias instituciones. En los países añadidos más recientemente publicamos solo sus universidades principales, con su web oficial comprobada.</p>
 <p>Actualizado el {HOY.strftime('%d/%m/%Y')}. ¿Ves un error? Escríbenos a <a href="mailto:hola@aurzane.com">hola@aurzane.com</a>.</p></section>

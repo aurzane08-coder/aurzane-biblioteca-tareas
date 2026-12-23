@@ -6,7 +6,8 @@ Cada país se guarda en univ/data/oficial_<iso>.json con el mismo formato; univ/
   Colombia  SNIES, Ministerio de Educación Nacional (datos.gov.co, CC BY-SA 4.0): instituciones (n5yy-8nav) y programas (upr9-nkiz).
             En el conjunto de programas la columna del nombre trae el departamento, así que cada programa se muestra con el
             título oficial que otorga («Abogado», «Ingeniero Ambiental») y su núcleo básico de conocimiento.
-  Chile     SIES, Subsecretaría de Educación Superior (mifuturo.cl): base de oferta académica del año, con duración, arancel y vacantes.
+  Chile     APAGADO (23/12/2026): el SIES (mifuturo.cl) tiene licencia no comercial y la web lleva anuncios. Chile sale del DEMRE
+            (CC BY) con univ/chile_cifras.py → univ/data/chile_oferta.json; la antigua oficial_cl.json está en eliminar/limpieza-20261223/.
   Perú      SUNEDU (datosabiertos.gob.pe): licenciamiento institucional y programas autorizados por local.
   Brasil    INEP, Censo da Educação Superior (microdatos): instituciones y cursos de graduación en actividad.
   Argentina Dirección Nacional de Gestión Universitaria (Ministerio de Capital Humano): base de títulos universitarios oficiales con
@@ -159,8 +160,12 @@ REG_CL = {"Lib. Gral. B. O'Higgins": "O'Higgins", 'Metropolitana': 'Región Metr
 
 
 def chile():
+    # APAGADO el 23/12/2026 (decisión de Adrian): la oferta académica del SIES (mifuturo.cl) tiene licencia no comercial (CC BY-NC)
+    # o sin licencia clara, y las webs de AURZANE llevan anuncios. No se vuelve a descargar. Chile sale ahora del DEMRE (CC BY):
+    # univ/chile_cifras.py (univ-nacionales.yml) → univ/data/chile_oferta.json, y univ/data/chile_instituciones.json.
+    log('Chile: el SIES no se usa (licencia no comercial); ver univ/chile_cifras.py')
+    return
     import openpyxl
-    log('Chile: SIES (mifuturo.cl)')
     html = get('https://www.mifuturo.cl/bases-de-datos-de-oferta-academica/')
     urls = re.findall(r'https?://(?:www\.)?mifuturo\.cl/wp-content/uploads/[^"\'\s]*Oferta_Academica_\d{4}_SIES[^"\'\s]*\.xlsx', html)
     if not urls: raise RuntimeError('No encuentro la base de oferta académica en mifuturo.cl')
@@ -696,7 +701,7 @@ from acentos import acentuar as _acentuar  # noqa: E402
 def acentuar(t): return _acentuar(t, forzar=True)   # mismo diccionario que gen.py, palabra a palabra
 
 if __name__ == '__main__':
-    paises = sys.argv[1:] or ['co', 'cl', 'pe', 'br', 'ar', 'mx', 'ec', 'fr']
+    paises = sys.argv[1:] or ['co', 'pe', 'br', 'ar', 'mx', 'ec', 'fr']   # sin 'cl': el SIES no se usa (23/12/2026)
     for iso, f in (('co', colombia), ('cl', chile), ('pe', peru), ('br', brasil), ('ar', argentina), ('mx', mexico), ('ec', ecuador), ('fr', francia)):
         if iso not in paises: continue
         try: f()

@@ -1,0 +1,725 @@
+{
+"nota": "Registro de las instituciones de educación superior de Chile con ficha en NEXUS (23/12/2026). Solo su nombre y su código oficial (el del Ministerio de Educación, el mismo que usa el DEMRE en sus bases). El tipo de institución sale del nombre; pública o privada, de la ley: universidades del Estado (Ley 21.094), CFT estatales (Ley 20.910, uno por región) e instituciones de las Fuerzas Armadas y de Orden. Sin ningún dato del SIES (licencia no comercial). La oferta de carreras de las universidades del Sistema de Acceso está en chile_oferta.json (DEMRE, CC BY).",
+"instituciones": [
+{
+"cod": "674",
+"nombre": "Academia Nacional de Estudios Politicos y Estrategicos ANEPE",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "966",
+"nombre": "Academia Politécnica Aeronáutica",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "961",
+"nombre": "Academia Superior de Estudios Policiales - PDI",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "970",
+"nombre": "Academia de Guerra Naval",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "959",
+"nombre": "CFT Academia Chilena de Yoga",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "382",
+"nombre": "CFT Alpes",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "534",
+"nombre": "CFT Asiste",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "456",
+"nombre": "CFT CEDUC - UCN",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "312",
+"nombre": "CFT CENCO",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "730",
+"nombre": "CFT Escuela Culinaria Francesa",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "241",
+"nombre": "CFT Instituto Superior Aleman de Comercio INSALCO",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "257",
+"nombre": "CFT Juan Bohon",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "427",
+"nombre": "CFT Laplace",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "450",
+"nombre": "CFT Lota-Arauco",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "701",
+"nombre": "CFT Manpower",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "319",
+"nombre": "CFT Prodata",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "629",
+"nombre": "CFT PUCV",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "367",
+"nombre": "CFT San Agustin",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "260",
+"nombre": "CFT Santo Tomás",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "218",
+"nombre": "CFT de ENAC",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "912",
+"nombre": "CFT de la Región Metropolitana de Santiago",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "908",
+"nombre": "CFT de la Región de Antofagasta",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "902",
+"nombre": "CFT de la Región de Arica y Parinacota",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "909",
+"nombre": "CFT de la Región de Atacama",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "919",
+"nombre": "CFT de la Región de Aysén del General Carlos Ibañez del Campo",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "910",
+"nombre": "CFT de la Región de Coquimbo",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "920",
+"nombre": "CFT de la Región de Magallanes y Antártica Chilena",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "906",
+"nombre": "CFT de la Región de Tarapacá",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "911",
+"nombre": "CFT de la Región de Valparaíso",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "916",
+"nombre": "CFT de la Región de la Araucania",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "918",
+"nombre": "CFT de la Región de los Lagos",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "917",
+"nombre": "CFT de la Región de los Rios",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "915",
+"nombre": "CFT de la Región del Bio Bio",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "913",
+"nombre": "CFT de la Región del Libertador General Bernardo o'Higgins",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "914",
+"nombre": "CFT de la Región del Maule",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "pública"
+},
+{
+"cod": "435",
+"nombre": "CFT del Medio Ambiente",
+"tipo_ies": "Centro de formación técnica",
+"tipo": "privada"
+},
+{
+"cod": "969",
+"nombre": "Centro de Capacitación Profesional de la Policía de Investigaciones de Chile (Cecapro)",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "728",
+"nombre": "Escuela Militar del Libertador General Bernardo o'Higgins",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "740",
+"nombre": "Escuela Naval Arturo Prat",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "675",
+"nombre": "Escuela Técnica Aeronáutica, Dirección General de Aeronáutica Civil",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "741",
+"nombre": "Escuela de Aviación Capitan Manuel Avalos Prado",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "672",
+"nombre": "Escuela de Carabineros de Chile del General Carlos Ibañez del Campo",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "671",
+"nombre": "Escuela de Especialidades Sargento Primero Adolfo Menadier Rojas",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "673",
+"nombre": "Escuela de Investigaciones Policiales",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "627",
+"nombre": "Escuela de Suboficiales Sargento Segundo Daniel Rebolledo Sepulveda",
+"tipo_ies": "Institución de las Fuerzas Armadas y de Orden",
+"tipo": "pública"
+},
+{
+"cod": "99",
+"nombre": "IP Agrario Adolfo Matthei",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "143",
+"nombre": "IP AIEP",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "108",
+"nombre": "IP Chileno Britanico de Cultura",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "951",
+"nombre": "IP Ciceron",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "120",
+"nombre": "IP Diego Portales",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "139",
+"nombre": "IP Dr. Virginio Gómez G.",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "111",
+"nombre": "IP Duoc UC",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "137",
+"nombre": "IP EATRI",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "129",
+"nombre": "IP Escuela Moderna de Música",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "171",
+"nombre": "IP Escuela de Comercio de Santiago",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "104",
+"nombre": "IP Escuela de Contadores Auditores de Santiago",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "754",
+"nombre": "IP Escuela de Marina Mercante Piloto Pardo",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "117",
+"nombre": "IP IACC",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "100",
+"nombre": "IP INACAP",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "676",
+"nombre": "IP Instituto Internacional de Artes Culinarias y Servicios",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "193",
+"nombre": "IP Instituto Nacional del Futbol",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "113",
+"nombre": "IP IPG",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "152",
+"nombre": "IP Latinoamericano de Comercio Exterior - IPLACEX",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "693",
+"nombre": "IP Projazz",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "106",
+"nombre": "IP Providencia",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "162",
+"nombre": "IP San Sebastian",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "116",
+"nombre": "IP Santo Tomás",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "123",
+"nombre": "IP de Chile",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "155",
+"nombre": "IP los Leones",
+"tipo_ies": "Instituto profesional",
+"tipo": "privada"
+},
+{
+"cod": "86",
+"nombre": "Pontificia Universidad Católica de Chile",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "89",
+"nombre": "Pontificia Universidad Católica de Valparaíso",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "11",
+"nombre": "Universidad Academia de Humanismo Cristiano",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "23",
+"nombre": "Universidad Adolfo Ibañez",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "38",
+"nombre": "Universidad Adventista de Chile",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "69",
+"nombre": "Universidad Alberto Hurtado",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "20",
+"nombre": "Universidad Andrés Bello",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "81",
+"nombre": "Universidad Arturo Prat",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "90",
+"nombre": "Universidad Austral de Chile",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "31",
+"nombre": "Universidad Autónoma de Chile",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "50",
+"nombre": "Universidad Bernardo o'Higgins",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "42",
+"nombre": "Universidad Católica Cardenal Raul Silva Henríquez",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "94",
+"nombre": "Universidad Católica de Temuco",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "93",
+"nombre": "Universidad Católica de la Santisima Concepción",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "92",
+"nombre": "Universidad Católica del Maule",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "91",
+"nombre": "Universidad Católica del Norte",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "4",
+"nombre": "Universidad Central de Chile",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "3",
+"nombre": "Universidad Diego Portales",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "2",
+"nombre": "Universidad Finis Terrae",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "1",
+"nombre": "Universidad Gabriela Mistral",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "10",
+"nombre": "Universidad Mayor",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "82",
+"nombre": "Universidad Metropolitana de Ciencias de la Educación",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "68",
+"nombre": "Universidad Miguel de Cervantes",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "39",
+"nombre": "Universidad San Sebastian",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "13",
+"nombre": "Universidad Santo Tomás",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "17",
+"nombre": "Universidad Sek",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "85",
+"nombre": "Universidad Tecnológica Metropolitana",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "88",
+"nombre": "Universidad Técnica Federico Santa Maria",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "46",
+"nombre": "Universidad de Aconcagua",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "73",
+"nombre": "Universidad de Antofagasta",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "26",
+"nombre": "Universidad de Artes, Ciencias y Comunicación - Uniacc",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "79",
+"nombre": "Universidad de Atacama",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "896",
+"nombre": "Universidad de Aysén",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "70",
+"nombre": "Universidad de Chile",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "87",
+"nombre": "Universidad de Concepción",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "77",
+"nombre": "Universidad de Magallanes",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "83",
+"nombre": "Universidad de Playa Ancha de Ciencias de la Educación",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "71",
+"nombre": "Universidad de Santiago de Chile",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "78",
+"nombre": "Universidad de Talca",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "80",
+"nombre": "Universidad de Tarapacá",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "72",
+"nombre": "Universidad de Valparaíso",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "22",
+"nombre": "Universidad de Viña del Mar",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "76",
+"nombre": "Universidad de la Frontera",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "74",
+"nombre": "Universidad de la Serena",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "19",
+"nombre": "Universidad de las Americas",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "34",
+"nombre": "Universidad de los Andes",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "84",
+"nombre": "Universidad de los Lagos",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "895",
+"nombre": "Universidad de o'Higgins",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "9",
+"nombre": "Universidad del Alba",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+},
+{
+"cod": "75",
+"nombre": "Universidad del Bio-Bio",
+"tipo_ies": "Universidad",
+"tipo": "pública"
+},
+{
+"cod": "45",
+"nombre": "Universidad del Desarrollo",
+"tipo_ies": "Universidad",
+"tipo": "privada"
+}
+]
+}

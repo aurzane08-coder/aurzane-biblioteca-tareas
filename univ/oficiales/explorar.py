@@ -50,6 +50,8 @@ def enlaces(titulo, url, pat):
 
 
 
+# 23/12/2026: las vueltas detalle, detalle2 y latam1* que miraban el SIES (mifuturo.cl) son solo historial de la exploración.
+# El SIES no se usa (licencia no comercial, ver univ/nacionales.py); no las ejecutes para importar nada de Chile.
 def detalle():
     """Segunda vuelta: columnas del Excel de Chile y reparto de estados y niveles en Colombia."""
     import io, openpyxl, collections
@@ -507,9 +509,7 @@ if __name__ == "__main__" and len(sys.argv) == 1:
     # Colombia: SNIES (Ministerio de Educación) en datos.gov.co
     socrata('www.datos.gov.co', 'upr9-nkiz')
     socrata('www.datos.gov.co', 'n5yy-8nav')
-    # Chile: SIES / Mi Futuro (Mineduc)
-    enlaces('Chile Mi Futuro bases de datos', 'https://www.mifuturo.cl/bases-de-datos-de-oferta-academica/', r'\.(xlsx?|csv|zip|rar)|oferta')
-    enlaces('Chile Mi Futuro buscador', 'https://www.mifuturo.cl/bases-de-datos/', r'\.(xlsx?|csv|zip|rar)')
+    # Chile: el SIES (mifuturo.cl) no se usa desde el 23/12/2026 (licencia no comercial); Chile sale del DEMRE (univ/chile_cifras.py)
     ckan('https://datos.gob.cl', 'oferta academica educacion superior')
     # Perú: SUNEDU / Minedu
     ckan('https://www.datosabiertos.gob.pe', 'sunedu universidades')
