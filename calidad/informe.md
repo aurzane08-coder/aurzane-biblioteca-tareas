@@ -1,63 +1,62 @@
 # Contenido de poco valor: informe del 23/12/2026
 
-40021 páginas revisadas en los 7 sitios con los datos de Google de los últimos 90 días.
+40015 páginas revisadas en los 7 sitios con los datos de Google de los últimos 90 días.
 
 | Veredicto | Páginas |
 |---|---|
-| Valiosa | 14171 |
-| Mejorable | 12485 |
-| Hecha en serie (plantilla) | 932 |
+| Valiosa | 15161 |
+| Mejorable | 11893 |
+| Hecha en serie (plantilla) | 104 |
 | Casi vacía | 34 |
-| Casi duplicada | 641 |
-| Ya fuera de Google | 11758 |
+| Casi duplicada | 1514 |
+| Ya fuera de Google | 11309 |
 
 ## Por tipo de página
 
 ### Fichas de universidades (26709 páginas)
 
-Valiosas 7924 · mejorables 8646 · en serie 9 · casi vacías 0 · duplicadas 190 · ya fuera de Google 9940. Palabras propias (mediana): 122. Google, 90 días: 92 clics y 118509 impresiones.
+Valiosas 7909 · mejorables 8357 · en serie 18 · casi vacías 0 · duplicadas 380 · ya fuera de Google 10045. Palabras propias (mediana): 123. Google, 90 días: 92 clics y 118509 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
-- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/espana/ie-universidad-madrid](https://nexus.aurzane.com/universidades/espana/ie-universidad-madrid/) (69 palabras propias), [nexus.aurzane.com/universidades/paises-bajos/hogeschool-v-pe](https://nexus.aurzane.com/universidades/paises-bajos/hogeschool-v-pedagogisch-en-sociaal-agogisch-onderwijs-groningen/) (76 palabras propias), [nexus.aurzane.com/universidades/mexico/instituto-de-ensenanz](https://nexus.aurzane.com/universidades/mexico/instituto-de-ensenanza-superior-y-de-investigacion-en-salud-iesis/) (81 palabras propias)
+- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/espana/ie-universidad-madrid](https://nexus.aurzane.com/universidades/espana/ie-universidad-madrid/) (69 palabras propias), [nexus.aurzane.com/universidades/alemania/kirchliche-hochschu](https://nexus.aurzane.com/universidades/alemania/kirchliche-hochschule-wuppertal-wuppertal-theological-university/) (76 palabras propias), [nexus.aurzane.com/universidades/peru/universidad-interameric](https://nexus.aurzane.com/universidades/peru/universidad-interamericana-para-el-desarrollo-s-a-c/) (18 palabras propias)
 - Casi duplicada: [nexus.aurzane.com/universidades/notas-de-corte/relaciones-in](https://nexus.aurzane.com/universidades/notas-de-corte/relaciones-internacionales/) (214 palabras propias), [nexus.aurzane.com/universidades/notas-de-corte/filosofia-pol](https://nexus.aurzane.com/universidades/notas-de-corte/filosofia-politica-y-economia/) (117 palabras propias), [nexus.aurzane.com/universidades/notas-de-corte/ingenieria-ae](https://nexus.aurzane.com/universidades/notas-de-corte/ingenieria-aeroespacial/) (198 palabras propias)
 - Mejorable: [nexus.aurzane.com/universidades/brasil/universidade-federal-](https://nexus.aurzane.com/universidades/brasil/universidade-federal-do-abc-ufabc/) (247 palabras propias), [nexus.aurzane.com/universidades/notas-de-corte/estudios-de-a](https://nexus.aurzane.com/universidades/notas-de-corte/estudios-de-arquitectura/) (132 palabras propias), [nexus.aurzane.com/universidades/notas-de-corte/magisterio-en](https://nexus.aurzane.com/universidades/notas-de-corte/magisterio-en-educacion-primaria/) (103 palabras propias)
 
 ### Fichas de universidades en inglés (5148 páginas)
 
-Valiosas 2937 · mejorables 983 · en serie 355 · casi vacías 0 · duplicadas 256 · ya fuera de Google 617. Palabras propias (mediana): 82. Google, 90 días: 0 clics y 0 impresiones.
+Valiosas 3716 · mejorables 602 · en serie 2 · casi vacías 0 · duplicadas 286 · ya fuera de Google 542. Palabras propias (mediana): 299. Google, 90 días: 0 clics y 0 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
-- Hecha en serie (plantilla): [nexus.aurzane.com/en/universities/united-states/maine-media-](https://nexus.aurzane.com/en/universities/united-states/maine-media-college/) (19 palabras propias), [nexus.aurzane.com/en/universities/united-states/frontier-nur](https://nexus.aurzane.com/en/universities/united-states/frontier-nursing-university/) (19 palabras propias), [nexus.aurzane.com/en/universities/united-states/lakeview-col](https://nexus.aurzane.com/en/universities/united-states/lakeview-college-of-nursing/) (21 palabras propias)
-- Casi duplicada: [nexus.aurzane.com/en/universities/united-states/morgantown-b](https://nexus.aurzane.com/en/universities/united-states/morgantown-beauty-college-inc/) (40 palabras propias), [nexus.aurzane.com/en/universities/united-states/carrington-c](https://nexus.aurzane.com/en/universities/united-states/carrington-college-boise/) (40 palabras propias), [nexus.aurzane.com/en/universities/united-states/saint-michae](https://nexus.aurzane.com/en/universities/united-states/saint-michael-college-of-allied-health/) (40 palabras propias)
-- Mejorable: [nexus.aurzane.com/en/universities/united-states/northern-mar](https://nexus.aurzane.com/en/universities/united-states/northern-marianas-college/) (15 palabras propias), [nexus.aurzane.com/en/universities/united-states/ranger-colle](https://nexus.aurzane.com/en/universities/united-states/ranger-college/) (16 palabras propias), [nexus.aurzane.com/en/universities/united-states/pacific-isla](https://nexus.aurzane.com/en/universities/united-states/pacific-islands-university/) (16 palabras propias)
+- Hecha en serie (plantilla): [nexus.aurzane.com/en/universities/united-states/pensacola-ch](https://nexus.aurzane.com/en/universities/united-states/pensacola-christian-college/) (74 palabras propias), [nexus.aurzane.com/en/universities/united-states/toyota-techn](https://nexus.aurzane.com/en/universities/united-states/toyota-technological-institute-at-chicago/) (111 palabras propias)
+- Casi duplicada: [nexus.aurzane.com/en/universities/united-states/bais-medrash](https://nexus.aurzane.com/en/universities/united-states/bais-medrash-elyon/) (42 palabras propias), [nexus.aurzane.com/en/universities/united-states/rabbinical-s](https://nexus.aurzane.com/en/universities/united-states/rabbinical-seminary-mkor-chaim/) (44 palabras propias), [nexus.aurzane.com/en/universities/united-states/oak-valley-c](https://nexus.aurzane.com/en/universities/united-states/oak-valley-college/) (46 palabras propias)
+- Mejorable: [nexus.aurzane.com/en/universities/united-kingdom/open-colleg](https://nexus.aurzane.com/en/universities/united-kingdom/open-college-of-the-arts/) (32 palabras propias), [nexus.aurzane.com/en/universities/united-states/yeshiva-bais](https://nexus.aurzane.com/en/universities/united-states/yeshiva-bais-aharon/) (32 palabras propias), [nexus.aurzane.com/en/universities/united-states/california-c](https://nexus.aurzane.com/en/universities/united-states/california-college-of-music/) (32 palabras propias)
 
-### Ciudades y países de NEXUS (2949 páginas)
+### Ciudades y países de NEXUS (2940 páginas)
 
-Valiosas 445 · mejorables 1710 · en serie 10 · casi vacías 1 · duplicadas 13 · ya fuera de Google 770. Palabras propias (mediana): 158. Google, 90 días: 47 clics y 13385 impresiones.
+Valiosas 453 · mejorables 1762 · en serie 39 · casi vacías 1 · duplicadas 684 · ya fuera de Google 1. Palabras propias (mediana): 158. Google, 90 días: 47 clics y 13385 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
 - Casi vacía: [nexus.aurzane.com/universidades/comparar/](https://nexus.aurzane.com/universidades/comparar/) (37 palabras propias)
-- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/andorra/](https://nexus.aurzane.com/universidades/andorra/) (93 palabras propias), [nexus.aurzane.com/universidades/esuatini/](https://nexus.aurzane.com/universidades/esuatini/) (96 palabras propias), [nexus.aurzane.com/universidades/surinam/](https://nexus.aurzane.com/universidades/surinam/) (97 palabras propias)
-- Casi duplicada: [nexus.aurzane.com/universidades/espana/ciudad/valencia/](https://nexus.aurzane.com/universidades/espana/ciudad/valencia/) (214 palabras propias), [nexus.aurzane.com/universidades/reino-unido/ciudad/cambridge](https://nexus.aurzane.com/universidades/reino-unido/ciudad/cambridge/) (122 palabras propias), [nexus.aurzane.com/universidades/cuba/ciudad/la-habana/](https://nexus.aurzane.com/universidades/cuba/ciudad/la-habana/) (188 palabras propias)
+- Hecha en serie (plantilla): [nexus.aurzane.com/universidades/indonesia/ciudad/gresik/](https://nexus.aurzane.com/universidades/indonesia/ciudad/gresik/) (56 palabras propias), [nexus.aurzane.com/universidades/israel/ciudad/ashqelon/](https://nexus.aurzane.com/universidades/israel/ciudad/ashqelon/) (57 palabras propias), [nexus.aurzane.com/universidades/malasia/ciudad/banting/](https://nexus.aurzane.com/universidades/malasia/ciudad/banting/) (60 palabras propias)
+- Casi duplicada: [nexus.aurzane.com/universidades/espana/ciudad/valencia/](https://nexus.aurzane.com/universidades/espana/ciudad/valencia/) (214 palabras propias), [nexus.aurzane.com/universidades/uruguay/ciudad/montevideo/](https://nexus.aurzane.com/universidades/uruguay/ciudad/montevideo/) (350 palabras propias), [nexus.aurzane.com/universidades/reino-unido/ciudad/cambridge](https://nexus.aurzane.com/universidades/reino-unido/ciudad/cambridge/) (122 palabras propias)
 - Mejorable: [nexus.aurzane.com/universidades/paises-bajos/ciudad/amsterda](https://nexus.aurzane.com/universidades/paises-bajos/ciudad/amsterdam/) (229 palabras propias), [nexus.aurzane.com/universidades/mexico/ciudad/santiago-de-qu](https://nexus.aurzane.com/universidades/mexico/ciudad/santiago-de-queretaro/) (204 palabras propias), [nexus.aurzane.com/universidades/italia/ciudad/milano/](https://nexus.aurzane.com/universidades/italia/ciudad/milano/) (131 palabras propias)
 
 ### Carreras y guías de NEXUS (2590 páginas)
 
-Valiosas 1050 · mejorables 990 · en serie 513 · casi vacías 2 · duplicadas 21 · ya fuera de Google 14. Palabras propias (mediana): 73. Google, 90 días: 1 clics y 197 impresiones.
+Valiosas 1266 · mejorables 1014 · en serie 0 · casi vacías 2 · duplicadas 4 · ya fuera de Google 304. Palabras propias (mediana): 76. Google, 90 días: 1 clics y 197 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
 - Casi vacía: [nexus.aurzane.com/articulo.html](https://nexus.aurzane.com/articulo.html) (0 palabras propias), [nexus.aurzane.com/en/cities/](https://nexus.aurzane.com/en/cities/) (86 palabras propias)
-- Hecha en serie (plantilla): [nexus.aurzane.com/pt/universidades/brasil/faculdade-aria/](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-aria/) (33 palabras propias), [nexus.aurzane.com/pt/universidades/brasil/faculdade-abranges](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-abranges/) (33 palabras propias), [nexus.aurzane.com/pt/universidades/brasil/faculdade-miriense](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-miriense/) (33 palabras propias)
-- Casi duplicada: [nexus.aurzane.com/pt/universidades/brasil/faculdade-de-filos](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-de-filosofia-ciencias-e-letras-dom-bosco/) (44 palabras propias), [nexus.aurzane.com/pt/universidades/brasil/faculdade-rodolfo-](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-rodolfo-teofilo/) (44 palabras propias), [nexus.aurzane.com/pt/universidades/brasil/faculdade-de-filos](https://nexus.aurzane.com/pt/universidades/brasil/faculdade-de-filosofia-ciencias-e-letras-de-alegre/) (51 palabras propias)
+- Casi duplicada: [nexus.aurzane.com/en/cities/pamplona/](https://nexus.aurzane.com/en/cities/pamplona/) (94 palabras propias), [nexus.aurzane.com/en/cities/malaga/](https://nexus.aurzane.com/en/cities/malaga/) (141 palabras propias), [nexus.aurzane.com/en/cities/murcia/](https://nexus.aurzane.com/en/cities/murcia/) (151 palabras propias)
 - Mejorable: [nexus.aurzane.com/nexus-biblioteca.html](https://nexus.aurzane.com/nexus-biblioteca.html) (80 palabras propias), [nexus.aurzane.com/](https://nexus.aurzane.com/) (210 palabras propias), [nexus.aurzane.com/nexus.html](https://nexus.aurzane.com/nexus.html) (99 palabras propias)
 
 ### Fichas de libros (1504 páginas)
 
-Valiosas 1241 · mejorables 90 · en serie 44 · casi vacías 8 · duplicadas 121 · ya fuera de Google 0. Palabras propias (mediana): 489. Google, 90 días: 643 clics y 31547 impresiones.
+Valiosas 1242 · mejorables 90 · en serie 44 · casi vacías 8 · duplicadas 120 · ya fuera de Google 0. Palabras propias (mediana): 489. Google, 90 días: 643 clics y 31547 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
@@ -85,13 +84,14 @@ Valiosas 125 · mejorables 33 · en serie 0 · casi vacías 9 · duplicadas 5 ·
 - Casi duplicada: [mind.aurzane.com/en/self-compassion-test-scs-sf/](https://mind.aurzane.com/en/self-compassion-test-scs-sf/) (86 palabras propias), [mind.aurzane.com/en/resilience-test-brs/](https://mind.aurzane.com/en/resilience-test-brs/) (88 palabras propias), [mind.aurzane.com/en/anxiety-test-gad-7/](https://mind.aurzane.com/en/anxiety-test-gad-7/) (94 palabras propias)
 - Mejorable: [mind.aurzane.com/en/exercises/safe-place-visualisation/](https://mind.aurzane.com/en/exercises/safe-place-visualisation/) (174 palabras propias), [aurzane.com/legal/apps/mis-datos/](https://aurzane.com/legal/apps/mis-datos/) (145 palabras propias), [aurzane.com/legal/apps/](https://aurzane.com/legal/apps/) (182 palabras propias)
 
-### Artículos (131 páginas)
+### Artículos (134 páginas)
 
-Valiosas 121 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 10 · ya fuera de Google 0. Palabras propias (mediana): 434. Google, 90 días: 3 clics y 449 impresiones.
+Valiosas 122 · mejorables 2 · en serie 0 · casi vacías 0 · duplicadas 10 · ya fuera de Google 0. Palabras propias (mediana): 434. Google, 90 días: 3 clics y 449 impresiones.
 
 **Qué hacer:** Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.
 
-- Casi duplicada: [aurzane.com/articulos/telerehabilitacion-fisioterapia/](https://aurzane.com/articulos/telerehabilitacion-fisioterapia/) (327 palabras propias), [aurzane.com/articulos/gamificacion-y-aprendizaje/](https://aurzane.com/articulos/gamificacion-y-aprendizaje/) (341 palabras propias), [aurzane.com/articulos/tutores-inteligentes-vs-humanos/](https://aurzane.com/articulos/tutores-inteligentes-vs-humanos/) (364 palabras propias)
+- Casi duplicada: [aurzane.com/articulos/telerehabilitacion-fisioterapia/](https://aurzane.com/articulos/telerehabilitacion-fisioterapia/) (319 palabras propias), [aurzane.com/articulos/gamificacion-y-aprendizaje/](https://aurzane.com/articulos/gamificacion-y-aprendizaje/) (351 palabras propias), [aurzane.com/articulos/tutores-inteligentes-vs-humanos/](https://aurzane.com/articulos/tutores-inteligentes-vs-humanos/) (364 palabras propias)
+- Mejorable: [aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/](https://aurzane.com/en/articles/aprendizaje-en-linea-vs-presencial/) (242 palabras propias), [aurzane.com/en/articles/alfabetizacion-bienestar-autoestima-](https://aurzane.com/en/articles/alfabetizacion-bienestar-autoestima-resiliencia/) (246 palabras propias)
 
 ### Guías de MIND (97 páginas; contenido central)
 
@@ -167,7 +167,7 @@ Valiosas 1 · mejorables 0 · en serie 0 · casi vacías 0 · duplicadas 0 · ya
 
 ## Lista de AdSense
 
-40019 páginas revisadas; 38777 llevan el código de AdSense.
+40013 páginas revisadas; 38771 llevan el código de AdSense.
 
 - No hay mensaje de consentimiento certificado por Google (TCF). Para el EEE, Reino Unido y Suiza hay que activar el de AdSense (Privacidad y mensajes → RGPD) o un CMP certificado; sin él no se sirven anuncios personalizados allí
 - 30+ páginas con código de AdSense y noindex
