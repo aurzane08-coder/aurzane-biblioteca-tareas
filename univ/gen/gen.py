@@ -1316,6 +1316,7 @@ _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
 NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
 _NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
+_NAC_SIGLA['br'] = 'INEP'
 _NAC_PUESTO = {}
 for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)
@@ -1377,8 +1378,14 @@ def _eter_datos(u, clave):
             if pc >= 1: cajas.append(('🎯', f'{pc} %', 'de los aspirantes fueron admitidos', f'Se inscribieron {mas(sol)} aspirantes y fueron admitidos {mas(adm)}.' + nota('sol')))
         if tit: cajas.append(('📜', aprox(tit), 'titulados en un año', (notas.get('tit') or 'Obtuvieron su título en ese año.') + ('' if notas.get('tit') else f' {P}.')))
         if egr and not tit: cajas.append(('🏁', aprox(egr), 'egresados en un año', (notas.get('egr') or 'Terminaron sus estudios en ese año.') + ('' if notas.get('egr') else f' {P}.')))
+        if nc.get('ead') and est >= 50:   # 23/12/2026 (Brasil): estudiantes a distancia
+            pc = round(nc['ead'] / est * 100)
+            if pc >= 1: cajas.append(('💻', f'{pc} %', 'estudian a distancia', f'{pc} de cada 100 estudiantes siguen sus estudios en línea, sin ir a clase cada día. {P}.'))
         if pdi_n:
             cajas.append(('👩‍🏫', aprox(pdi_n), 'profesores', 'Docentes que dan clase aquí, a tiempo completo o parcial.' + nota('pdi')))
+            if nc.get('pdi_dr'):   # 23/12/2026 (Brasil): profesores con doctorado
+                pc = round(nc['pdi_dr'] / pdi_n * 100)
+                if pc >= 1: cajas.append(('🎖️', f'{pc} %', 'de sus profesores son doctores', f'{pc} de cada 100 profesores tienen doctorado.' + nota('pdi')))
             r = est / pdi_n
             if 2 <= r <= 150 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.'))
         fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))

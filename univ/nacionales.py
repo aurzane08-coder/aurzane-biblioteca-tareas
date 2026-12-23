@@ -18,6 +18,8 @@ América Latina (23/12/2026, mismo sistema; aquí no hay ETER y las cifras salen
       graduados, docentes) y registro de IES de datos.gov.co (acreditación institucional de alta calidad, CC BY-SA 4.0).
   pe  Perú: SUNEDU en datosabiertos.gob.pe (licenciamiento y, si están publicadas, matrícula y docentes por universidad).
   ec  Ecuador: SENESCYT (SNIESE) en datosabiertos.gob.ec (matrícula y titulados por IES).
+  br  Brasil: INEP, Censo da Educação Superior (microdatos, CC BY 4.0): matriculados de grado, ingresantes, titulados, mujeres,
+      a distancia, plazas, inscripciones, docentes en ejercicio y con doctorado. Código e-MEC de la IES.
   Emparejamiento: código oficial de la institución (SNIES, SUNEDU, código IES del CES; en México, el identificador que
   univ/oficiales/importar.py saca del nombre oficial de la ANUIES), que gen.py deja en universidades_paginas.json; si no, nombre exacto.
 La red de las sesiones de trabajo bloquea esos dominios: todo se descarga en GitHub (univ-nacionales.yml, cada mes, día 12).
@@ -722,6 +724,85 @@ FUENTES = {'fr': fuente_fr, 'nl': fuente_nl, 'it': fuente_it, 'gb': fuente_gb, '
            'mx': fuente_mx, 'co': fuente_co, 'pe': fuente_pe, 'ec': fuente_ec}
 POR_DEFECTO = ['fr', 'nl']   # it, gb y es no responden desde GitHub (ver arriba)
 
+# ================================================================ Brasil (23/12/2026)
+# INEP, Censo da Educação Superior, microdatos (download.inep.gov.br). Los datos abiertos del INEP se publican bajo la licencia
+# Creative Commons Atribuição (CC BY 4.0) del Portal Brasileiro de Dados Abertos. Archivo de instituciones (docentes en ejercicio,
+# con doctorado) y de cursos de graduación (matriculados, ingresantes, titulados, mujeres, a distancia, plazas e inscripciones),
+# sumados por institución. El año del censo es el curso académico (en Brasil coincide con el año natural).
+# Identificador: código e-MEC (CO_IES), el mismo con el que univ/oficiales/importar.py crea las fichas de Brasil.
+BR_ZIP = 'https://download.inep.gov.br/microdados/microdados_censo_da_educacao_superior_{}.zip'
+
+
+def br_ca():
+    """El servidor del INEP no envía el certificado intermedio: se completa la cadena con el de GlobalSign (sin desactivar la verificación)."""
+    import subprocess
+    os.makedirs(CRUDO, exist_ok=True)
+    ca = os.path.join(CRUDO, 'ca-inep.pem')
+    if not os.path.exists(ca):
+        subprocess.run(f'curl -sS http://secure.globalsign.com/cacert/rnpicpedugr46ovtlsca2025.crt -o {CRUDO}/i.der && openssl x509 -inform DER -in {CRUDO}/i.der -out {CRUDO}/i.pem && '
+                       f'cat /etc/ssl/certs/ca-certificates.crt {CRUDO}/i.pem > {ca}', shell=True, check=True)
+    return ca
+
+
+def br_zip():
+    import subprocess
+    ca = br_ca()
+    for a in range(HOY.year - 1, HOY.year - 4, -1):
+        zp = os.path.join(CRUDO, f'inep-{a}.zip')
+        if os.path.exists(zp) and zipfile.is_zipfile(zp): return zp, a
+        for intento in range(3):
+            r = subprocess.run(['curl', '-sSfL', '--retry', '3', '--cacert', ca, '--max-time', '1500', '-o', zp, BR_ZIP.format(a)], capture_output=True, text=True)
+            if r.returncode == 0 and zipfile.is_zipfile(zp): return zp, a
+            p(f'  BR {a} intento {intento + 1}: {r.stderr.strip()[:160]}')
+            if '404' in r.stderr: break
+            time.sleep(10)
+    raise RuntimeError('INEP no responde')
+
+
+def fuente_br():
+    meta = {'nombre': 'INEP, Censo da Educação Superior (Ministerio de Educación de Brasil)', 'corta': 'el INEP, el instituto oficial de estadística educativa de Brasil',
+            'url': 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior', 'licencia': 'CC BY 4.0 (datos abiertos del Gobierno de Brasil)',
+            'est_txt': 'estudiantes de grado', 'est_exp': 'Matriculados en cursos de graduação (grado), presenciales y a distancia; el posgrado no se cuenta.',
+            'periodo': 'año'}
+    zp, a = br_zip()
+    z = zipfile.ZipFile(zp)
+    csvs = [x for x in z.namelist() if x.lower().endswith('.csv')]
+    p(f'  BR censo {a}: {csvs}')
+    def tabla(pat):
+        nm = next(x for x in csvs if re.search(pat, os.path.basename(x), re.I))
+        return nm, csv.DictReader(io.TextIOWrapper(z.open(nm), encoding='latin-1'), delimiter=';')
+    def q(x, *ks):
+        for k in ks:
+            v = (x.get(k) or '').strip()
+            if re.fullmatch(r'\d+', v): return int(v)
+        return 0
+    nm, t = tabla(r'_IES_\d{4}\.csv$')
+    regs = {}
+    for k, x in enumerate(t):
+        if not k: p(f'  BR {nm} columnas: {", ".join(c for c in x if c.startswith(("QT_DOC", "QT_TEC", "CO_", "NO_IES")))}')
+        i = (x.get('CO_IES') or '').strip()
+        if not i: continue
+        regs[i] = {'id': i, 'nombre': (x.get('NO_IES') or '').strip(), 'curso': str(a), 'est': 0, 'nue': 0, 'tit': 0, 'muj': 0, 'ead': 0, 'plz': 0, 'sol': 0,
+                   'pdi': q(x, 'QT_DOC_EXE', 'QT_DOC_TOTAL'), 'pdi_dr': q(x, 'QT_DOC_EX_DOUT')}
+    nm, t = tabla(r'CADASTRO_CURSOS')
+    for k, x in enumerate(t):
+        if not k: p(f'  BR {nm} columnas: {", ".join(c for c in x if c.startswith(("QT_MAT", "QT_ING", "QT_CONC", "TP_", "CO_IES")))[:1500]}')
+        r = regs.get((x.get('CO_IES') or '').strip())
+        if not r or (x.get('TP_SITUACAO') or '1').strip() not in ('1', ''): continue
+        m = q(x, 'QT_MAT', 'QT_MATRICULA')
+        r['est'] += m; r['nue'] += q(x, 'QT_ING', 'QT_INGRESSANTE'); r['tit'] += q(x, 'QT_CONC', 'QT_CONCLUINTE'); r['muj'] += q(x, 'QT_MAT_FEM')
+        r['plz'] += q(x, 'QT_VG_TOTAL', 'QT_VAGA_TOTAL'); r['sol'] += q(x, 'QT_INSCRITO_TOTAL')
+        if (x.get('TP_MODALIDADE_ENSINO') or '').strip() == '2': r['ead'] += m
+    meta['curso'] = str(a)
+    out = [{k: v for k, v in r.items() if v} for r in regs.values() if r['est']]
+    p(f'  BR: {len(regs)} instituciones, {len(out)} con matriculados; docentes en {sum(1 for r in out if r.get("pdi"))}')
+    return meta, out
+
+
+FUENTES['br'] = fuente_br
+POR_DEFECTO += ['br']
+LATAM_COD = {'br'}   # fichas creadas con el código oficial de la misma fuente: si la ficha lo tiene, solo se empareja por él
+
 
 # ================================================================ puente con ETER (identificador nacional)
 def natid_eter():
@@ -760,6 +841,7 @@ def emparejar(iso, regs, fichas, eter_f, natid):
         for nm in {eter.norm(f['nombre'])} | {eter.norm(a) for a in f['alias'] or []}:
             if len(nm) >= 4: por_nom.setdefault(nm, set()).add(f['clave'])
     claves_pais = {f['clave'] for f in fs}
+    con_cod = {f['clave'] for f in fs if f.get('cod')}
     eid_clave = {v['eter_id']: c for c, v in eter_f.items() if c in claves_pais}
     for c, v in eter_f.items():
         if c in claves_pais and v.get('nombre_eter'): por_eter_nom.setdefault(eter.norm(v['nombre_eter']), set()).add(c)
@@ -783,6 +865,8 @@ def emparejar(iso, regs, fichas, eter_f, natid):
         if len(nm) >= 4 and len(r_nom.get(nm, [])) == 1:
             if len(por_eter_nom.get(nm, ())) == 1: cand['nombre de ETER'] = next(iter(por_eter_nom[nm]))
             if len(por_nom.get(nm, ())) == 1: cand['nombre de la ficha'] = next(iter(por_nom[nm]))
+        if iso in LATAM_COD and 'código oficial' not in cand:   # una ficha con código oficial no se empareja por parecido de nombre
+            cand = {m: c for m, c in cand.items() if c not in con_cod}
         if not cand: continue
         if len(set(cand.values())) > 1: desc['discrepan'] += 1; continue
         asign[k] = (next(iter(cand.values())), next(iter(cand)))
@@ -798,6 +882,8 @@ def emparejar(iso, regs, fichas, eter_f, natid):
             if out[c].get(x) and out[c][x] > 3 * r['est'] + 50: out[c].pop(x)
         if r.get('doc') and r.get('est') and r['doc'] > r['est']: out[c].pop('doc')
         if r.get('int') and r['int'] > r['est']: out[c].pop('int', None)
+        if out[c].get('ead') and out[c]['ead'] > r['est']: out[c].pop('ead')
+        if out[c].get('pdi_dr') and out[c]['pdi_dr'] > (out[c].get('pdi') or 0): out[c].pop('pdi_dr')
         como[m] += 1
         muestras.append(f'{iso} · {m} · {r["nombre"]} ({fmt(r["est"])}) → {nombres[c]}')
     return out, como, desc, muestras
@@ -806,6 +892,7 @@ def emparejar(iso, regs, fichas, eter_f, natid):
 # cifras que se guardan de cada ficha: estudiantes, doctorado, internacionales, mujeres, nuevo ingreso, titulados, egresados,
 # admitidos, solicitudes o inscritos, plazas, profesorado y etiquetas oficiales (licenciamiento, acreditación)
 CAMPOS = ('est', 'doc', 'int', 'muj', 'nue', 'tit', 'egr', 'adm', 'sol', 'plz', 'pdi', 'etq')
+CAMPOS += ('pdi_dr', 'ead')   # profesores con doctorado y estudiantes a distancia (Brasil, 23/12/2026)
 
 
 def fmt(x): return f'{x:,}'.replace(',', '.')
