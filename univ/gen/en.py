@@ -785,7 +785,7 @@ def generar(G):
             return f'<section class="bloque-us"><h2>{titulo}</h2><div class="grid-u">{vista}</div>{mas}</section>'
         if resto: bloques += grupo_us('Universities and colleges', resto)
         if tec: bloques += grupo_us('Community, technical and career colleges', tec)
-        bloques += CTX.us_lugar(lista, h1.replace('Colleges and universities in ', ''))   # 23/12/2026: cada institución con sus cifras (contexto.py)
+        bloques += CTX.us_lugar(lista, h1.replace('Colleges and universities in ', ''), True, G, detalle_us)   # 23/12/2026: cada institución con sus cifras (contexto.py)
         bloques += CTX.us_programas_lugar(G, lista, h1.replace('Colleges and universities in ', ''), detalle_us)
         hf = f' style="--foto:url(\'{commons(foto, 1280)}\')"' if foto else ''
         h = (cabeza(tit, desc, canon, og=commons(foto, 1280) if foto else None).replace('og:locale" content="en_GB"', 'og:locale" content="en_US"') + topbar_us() + f'''
