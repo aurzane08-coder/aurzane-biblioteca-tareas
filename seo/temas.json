@@ -1,41 +1,5 @@
 [
  {
-  "consulta": "concordia university",
-  "titulo": "Concordia University: carreras, campus y guía de acceso para nuevos alumnos",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "carreras universitarias en guatemala",
-  "titulo": "Guía de carreras universitarias en Guatemala y cómo elegir la tuya",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "cuantas universidades publicas hay en guatemala",
-  "titulo": "Universidades públicas y privadas en Guatemala: guía completa de estudio",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-11-30"
- },
- {
-  "consulta": "ingeniería de datos nota de corte",
-  "titulo": "Ingeniería de Datos: notas de corte, salidas y plan de estudios",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-01"
- },
- {
   "consulta": "ingeniería en sevilla",
   "titulo": "Estudiar ingeniería en Sevilla: universidades y oferta académica",
   "mundo": "nexus",
@@ -1826,5 +1790,33 @@
   "pais_nombre": "El Salvador",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-22"
+ },
+ {
+  "consulta": "calcular presupuesto reforma",
+  "titulo": "Cómo calcular el presupuesto de una reforma: guía paso a paso",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-23"
+ },
+ {
+  "consulta": "presupuesto obra casa",
+  "titulo": "Presupuesto de obra en casa: claves para organizar tus finanzas",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-23"
+ },
+ {
+  "consulta": "presupuesto online reforma",
+  "titulo": "Presupuesto online para reformas: ventajas y precauciones",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-23"
+ },
+ {
+  "consulta": "presupuesto de reformas",
+  "titulo": "Cómo gestionar el presupuesto de reformas sin estrés ni ansiedad",
+  "mundo": "build",
+  "test": "estres",
+  "fecha": "2026-12-23"
  }
 ]
