@@ -1430,6 +1430,7 @@ def _pob(n):
 def vivir_en(p, c, iso):
     """Vivir en [ciudad]: datos abiertos con su fuente (24/11/2026). Sin datos, no sale nada."""
     x = (CIU.get(iso.lower()) or {}).get(_n(c)) or {}
+    if x.get('pop') is not None and (x['pop'] < 1000 or x['pop'] > 25000000): x = {}   # 23/12/2026: Milano con 20 habitantes, São Paulo con 46 millones (el estado): era otro lugar
     pre = CIU.get('_precios') or {}
     filas = []
     if x.get('pop'): filas.append(('Población', _pob(x['pop'])))
@@ -1890,6 +1891,17 @@ def ciudad_perfil(p, c, us):
             + '<p class="sub">Calculado por AURZANE con los datos de cada institución: oferta oficial, cifras oficiales de estudiantes y OpenAlex (investigación).</p></section>')
 
 
+# 23/12/2026 (Adrian): las páginas de ciudad que hoy están fuera de Google se quedan fuera aunque mejoren hasta la respuesta de AdSense
+# (antes volvían solas en cuanto el informe siguiente dejaba de medirlas). Estado en univ/data/fuera_ciudades.json; mientras el
+# interruptor esté apagado solo sale de Google una ciudad nueva si el informe la marca como casi duplicada.
+import cifras_idiomas as _CI
+import contexto as _CTX   # 23/12/2026: contexto comparado de ciudades y notas de corte
+try: FUERA_CIU = set(json.load(open(os.path.join(DATOS, 'fuera_ciudades.json'), encoding='utf-8')))
+except Exception: FUERA_CIU = set()
+try: FLOJAS_CIU = set(_inf['listas'].get('duplicada') or []) - set((_inf.get('impresiones') or {}).keys())
+except Exception: FLOJAS_CIU = set()
+
+
 def pagina_ciudad(p, c, us):
     iso = PAISES[p][0]
     PAG_CIU.append([iso.lower(), c])
@@ -1921,13 +1933,13 @@ def pagina_ciudad(p, c, us):
     fc = IMG.get('c', {}).get(iso, {}).get(_n(c))
     hf, cred = hero_foto(fc, 'Foto de ' + c)
     # 21/12/2026 (AdSense): páginas de ciudad casi iguales a otras, sin impresiones en Google: fuera de Google hasta que mejoren (se revisa cada semana)
-    floja = canon in FLOJAS_Q
-    if floja: FLOJAS_FUERA.append(canon)
+    floja = canon in FLOJAS_Q if _CI.DEVOLVER else (canon in FUERA_CIU or canon in FLOJAS_CIU)   # interruptor: univ/data/devolver_a_google.json
+    if floja: FLOJAS_FUERA.append(canon); FUERA_CIU.add(canon)
     h = cabeza(tit, desc, canon, og_img=commons(fc, 1280, local=False) if fc else None, jsonld=jsonld, robots='noindex,follow' if floja else None) + topbar('espana' if p == 'España' else 'paises') + f'''
 <main><section class="hero{' con-foto' if hf else ''}"{hf.replace(' style="', ' style="padding-bottom:40px;') if hf else ' style="padding-bottom:40px"'}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{PSLUG[p]}/"), (c, ""))}
 <h1>{bandera(iso, "g")} Universidades en <em>{e(c)}</em></h1><p class="lead">{e(lead)}</p>{cred}</div></section>
 {panel_listado(p, us, ciudad_fija=c)}
-<div class="wrap"><section class="card" style="margin-top:28px"><h2>¿Cuántas universidades hay en {e(c)}?</h2><p>{e(respuesta)}</p></section>{ciudad_perfil(p, c, us)}{vivir_en(p, c, iso)}
+<div class="wrap"><section class="card" style="margin-top:28px"><h2>¿Cuántas universidades hay en {e(c)}?</h2><p>{e(respuesta)}</p></section>{ciudad_perfil(p, c, us)}{_CTX.ciudad_es(globals(), p, c, us)}{vivir_en(p, c, iso)}
 <p class="fuente">{fuente_pais(p)}</p></div></main>''' + pie()
     escribir(f'{PSLUG[p]}/ciudad/{slug(c)}/index.html', h)
     if not floja: URLS.append((f'{SITIO}{BASE}{PSLUG[p]}/ciudad/{slug(c)}/', '0.6'))
@@ -2220,7 +2232,7 @@ def notas_de_corte():
               {'@type': 'Dataset', 'name': tit, 'description': desc, 'url': canon, 'creator': {'@type': 'Organization', 'name': 'Ministerio de Ciencia, Innovación y Universidades'}, 'temporalCoverage': NC_CURSO, 'isAccessibleForFree': True,
                # datos públicos de la Administración General del Estado: reutilización con atribución (CC BY 4.0, licencia por defecto de datos.gob.es)
                'license': 'https://creativecommons.org/licenses/by/4.0/', 'creditText': 'QEDU, Ministerio de Ciencia, Innovación y Universidades'}]}
-        analisis = nc_analisis(k, nombre, lst, MED_G, NOM_G)
+        analisis = nc_analisis(k, nombre, lst, MED_G, NOM_G) + _CTX.nc_extra(globals(), k, nombre, lst, filas, MED_G, NOM_G)   # 23/12/2026: contexto.py
         h = cabeza(tit, desc, canon, jsonld=jl) + topbar('espana') + f"""
 <main><section class="hero" style="padding-bottom:40px"><div class="wrap">{migas(("Universidades", BASE), ("España", BASE + "espana/"), ("Notas de corte", BASE + "notas-de-corte/"), (nombre, ""))}
 <h1>Nota de corte de <em>{e(nombre)}</em></h1><p class="lead">{e(resp)}</p>
@@ -2984,6 +2996,7 @@ except Exception as _ex: print('modulos:', _ex)
 sitemap()
 print('fichas casi vacías fuera de Google:', len(FINAS), '· de ellas, casi iguales sin datos propios:', len(FLOJAS_FUERA))
 json.dump(sorted(FUERA_D), open(os.path.join(DATOS, 'fuera_duplicadas.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+if not _CI.DEVOLVER: json.dump(sorted(FUERA_CIU), open(os.path.join(DATOS, 'fuera_ciudades.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 _PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezuela', 'espana', 'estados-unidos', 'brasil', 'bolivia', 'guatemala']
 def _prio(x):
     url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]

@@ -12,6 +12,7 @@ y un glosario fijo) y siempre con el nombre oficial en español, que es el que v
 Lo que aún no tiene traducción se guarda en univ/data/grados_en_pendientes.json para la siguiente pasada."""
 import os, re, json, gzip, html, collections, urllib.parse
 import cifras_idiomas as CI
+import contexto as CTX
 
 EN_BASE = '/en/'
 SITIO = 'https://nexus.aurzane.com'
@@ -632,6 +633,9 @@ def generar(G):
     FUERA_US = G.get('US_EN_FUERA') or set(); CANON_US = G.get('US_EN_CANON') or {}
     _por_ciu = collections.defaultdict(list)
     for u in us_us: _por_ciu[(estado_en(u), u['ciudad'])].append(u)
+    _por_est = collections.defaultdict(list)   # 23/12/2026: para comparar cada ficha con las demás de su estado (contexto.py)
+    for u in us_us:
+        if estado_en(u) and u['slug'] not in CANON_US: _por_est[estado_en(u)].append((u, SC[u['id']]))
     for u in us_us:
         d = SC[u['id']]; canon = url_en_us(u); est = estado_en(u)
         lugar = ', '.join(x for x in [u['ciudad'], est] if x) or 'United States'
@@ -727,7 +731,7 @@ def generar(G):
 <ul class="meta">{''.join(meta)}</ul><p class="lead" style="margin-top:14px">{E(intro)}</p>
 <div class="acc">{f'<a class="btn btn-luz" href="{E(u["web"])}" target="_blank" rel="noopener nofollow">Official website ↗</a>' if u["web"] else ''}<a class="btn btn-claro" href="#admissions">Admissions and costs</a>{'<a class="btn btn-claro" href="#programs">Programs</a>' if n else ''}<a class="btn btn-claro" href="{url_es_us(u)}" hreflang="es" lang="es">Español</a></div>
 {cred}</div></section>
-<div class="wrap"><div class="ficha"><div>{bloque_sc}{sobre_h}{bloque_c}{intl}</div>
+<div class="wrap"><div class="ficha"><div>{bloque_sc}{sobre_h}{CTX.us_comparar(u, d, est, _por_est.get(est, []), url_en_us)}{bloque_c}{intl}</div>
 <aside><section class="card"><h2>Key facts</h2>{datos_h}</section>{cta}{cerca}</aside></div>
 {fuentes([F_SC] + ([(f"https://en.wikipedia.org/wiki/{urllib.parse.quote(((G['UINFO'].get('estados-unidos/' + u['slug']) or {}).get('wiki_en') or '').replace(' ', '_'))}", "Wikipedia (CC BY-SA 4.0)")] if 'about-wiki' in sobre_h and (G['UINFO'].get('estados-unidos/' + u['slug']) or {}).get('wiki_en') else []))}
 </div></main>''' + pie())
@@ -780,6 +784,7 @@ def generar(G):
             return f'<section class="bloque-us"><h2>{titulo}</h2><div class="grid-u">{vista}</div>{mas}</section>'
         if resto: bloques += grupo_us('Universities and colleges', resto)
         if tec: bloques += grupo_us('Community, technical and career colleges', tec)
+        bloques += CTX.us_lugar(lista, h1.replace('Colleges and universities in ', ''))   # 23/12/2026: cada institución con sus cifras (contexto.py)
         hf = f' style="--foto:url(\'{commons(foto, 1280)}\')"' if foto else ''
         h = (cabeza(tit, desc, canon, og=commons(foto, 1280) if foto else None).replace('og:locale" content="en_GB"', 'og:locale" content="en_US"') + topbar_us() + f'''
 <main><section class="hero{' ficha-h con-foto' if hf else ''}"{hf}><div class="wrap">{migas(*migas_)}<h1>{E(h1)}</h1><p class="lead">{E(lead)}</p></div></section>

@@ -1,0 +1,4 @@
+{
+ "devolver": false,
+ "_nota": "Interruptor de Adrian (23/12/2026). false: las páginas de NEXUS que hoy están fuera de Google (noindex) siguen fuera aunque mejoren, hasta que haya respuesta de AdSense; solo salen páginas nuevas si el informe de calidad las marca como casi duplicadas. true: vuelven solas a Google las que ya tienen más datos que cuando salieron (fichas en inglés y portugués, univ/data/fuera_idiomas.json) y las páginas de ciudad que el informe ya no marca (univ/data/fuera_ciudades.json). Para devolverlas: cambiar false por true y publicar."
+}

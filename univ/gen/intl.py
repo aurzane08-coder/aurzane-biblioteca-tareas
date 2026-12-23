@@ -8,6 +8,7 @@ elegibles(G) se llama antes de generar las fichas españolas (para poner sus enl
 import os, re, json, html, collections, urllib.parse
 import cifras_idiomas as CI
 import perfil as PF
+import contexto as CTX
 
 E = lambda s: html.escape(str(s or ''), quote=True)
 SITIO = 'https://nexus.aurzane.com'
@@ -311,7 +312,7 @@ def generar(G):
         t = T[lg]; f = fmt[lg]
         us = [dict(u) for u in G['por_pais'].get(pais, []) if (pais, u['slug']) in ELEG]
         if lg == 'en':
-            for u in us: u['ciudad_es'] = u['ciudad']; u['ciudad'] = CIU_EN.get(u['ciudad'], u['ciudad']); u['region'] = REG_EN.get(u['region'], u['region'])
+            for u in us: u['ciudad_es'] = u['ciudad']; u['region_es'] = u['region']; u['ciudad'] = CIU_EN.get(u['ciudad'], u['ciudad']); u['region'] = REG_EN.get(u['region'], u['region'])
         por_ciudad = collections.defaultdict(list)
         for u in us: por_ciudad[u['ciudad']].append(u)
         for u in us:
@@ -354,7 +355,9 @@ def generar(G):
             desc = intro[:157] + ('…' if len(intro) > 157 else '')
             jl = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': u['nombre'], 'url': u.get('web') or canon,
                   'address': {k: v for k, v in {'@type': 'PostalAddress', 'addressLocality': u['ciudad'] or None, 'addressRegion': u['region'] or None, 'addressCountry': cc}.items() if v}}
-            cuerpo = ((oficial + top_cursos(u) if oficial else cifras_pt(u)) if lg == 'pt' else oficial + sobre) + programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
+            # 23/12/2026: contexto comparado (contexto.py): frente a las demás de su ciudad y su país, cada curso comparado y la ciudad
+            ctx = CTX.pt_contexto(G, u, ELEG) if lg == 'pt' else CTX.en_contexto(G, u, pais, nomp, ELEG, ruta, SUB_EN, lambda c_: campo(c_, 'en'))
+            cuerpo = ((oficial + top_cursos(u) if oficial else cifras_pt(u)) if lg == 'pt' else oficial + sobre) + programas(u, lg) + investigacion(u, lg, nomp) + ctx + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
             floja = ELEG[(pais, u['slug'])][2]
             h = (cabeza(lg, tit, desc, canon, None if floja else es, og=commons(fa, 1280) if fa else None, jsonld=jl, noindex=floja) + topbar(lg, pais, es) + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas([(("Universidades do Brasil" if lg == "pt" else "Universities in " + CORTO.get(nomp, nomp.replace("the ", ""))), ruta), (u["nombre"], "")])}

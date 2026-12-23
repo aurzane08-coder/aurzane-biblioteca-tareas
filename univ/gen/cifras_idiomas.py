@@ -256,12 +256,24 @@ DESDE = '2026-12-24'   # los informes anteriores midieron las fichas sin las cif
 _RAIZ = _os.path.normpath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..'))
 
 
+# 23/12/2026 (Adrian): interruptor univ/data/devolver_a_google.json. Con «devolver»: false (hasta la respuesta de AdSense) lo que hoy está
+# fuera de Google se queda fuera aunque mejore, y solo sale de Google lo que el informe marque como casi duplicado (no lo «en serie»
+# ni lo «casi vacío»). Con true vuelve la regla de siempre: vuelve a Google lo que tenga más datos que cuando salió.
+def devolver():
+    try: return bool(_json.load(open(_os.path.join(_RAIZ, 'univ', 'data', 'devolver_a_google.json'), encoding='utf-8')).get('devolver'))
+    except Exception: return False
+
+
+DEVOLVER = devolver()
+
+
 def informe_flojas():
     try:
         inf = _json.load(open(_os.path.join(_RAIZ, 'calidad', 'informe.json'), encoding='utf-8'))
         imp = inf.get('impresiones') or {}
         if (inf.get('fecha') or '') < DESDE or (inf.get('metodo_v') or 1) < 2: return set(), imp   # medidor antiguo: duplicadas falsas
         L = inf.get('listas') or {}
+        if not DEVOLVER: return set(L.get('duplicada') or []), imp
         return set(L.get('duplicada') or []) | set(L.get('plantilla') or []) | set(L.get('vacia') or []), imp
     except Exception: return set(), {}
 
@@ -282,6 +294,12 @@ def decidir(url, puntos, est, flojas, imp):
     """True = fuera de Google. est se actualiza en el sitio."""
     if imp.get(url): est.pop(url, None); return puntos < 3   # con impresiones se mejora, no se quita
     if url in flojas: est[url] = puntos; return True
+    if not DEVOLVER:   # interruptor apagado: lo que está fuera sigue fuera aunque tenga datos nuevos (y queda anotado)
+        if url in est:
+            if est[url] is None or est[url] < 0: est[url] = puntos
+            return True
+        if puntos < MIN_DATOS: est[url] = puntos; return True
+        return False
     if url in est:
         if est[url] is None or est[url] < 0: est[url] = puntos; return True   # semilla: marcada por la medición del 23/12/2026
         if puntos > est[url]: est.pop(url); return puntos < MIN_DATOS   # tiene datos nuevos: vuelve y el informe la juzga otra vez
