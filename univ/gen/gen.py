@@ -345,6 +345,7 @@ for _f in sorted(os.listdir(DATOS)):
                  'extra': dict(x.get('extra') or {}), 'alias': x.get('alias') or []}
             UNIS.append(u)
         if x.get('cifras'): u['cifras'] = x['cifras']   # 21/12/2026: cifras del censo (Brasil)
+        u['cod_of'] = str(x.get('cod') or '')   # 23/12/2026: código oficial del país, para emparejar sus estadísticas (univ/nacionales.py)
         u['fuente'] = _o['fuente']; u['extra']['fuente_url'] = _o.get('fuente_url', ''); u['extra']['fuente_fecha'] = _o.get('fecha', '')
         if _o.get('nota'): u['extra']['fuente_nota'] = _o['nota']
     print(f'Oficiales {_p}: {_n_casan} fichas completadas · {_n_nuevas} nuevas · {sum(len(x["carreras"]) for x in _o["instituciones"])} carreras')
@@ -1261,11 +1262,19 @@ def _frase_peso(v, area):
     return f'Su área con más trabajos es {area}, con un {v} %, en un reparto muy variado.'
 
 
-def bloque_cifras(u):
+def bloque_cifras(u, clave=''):
     """Cifras oficiales del censo de la institución (21/12/2026; Brasil, INEP): matriculados, ingresantes, titulados, plazas, candidatos por
     plaza y los cursos con más estudiantes. Son datos propios de cada institución: lo que más la distingue de otras parecidas."""
     c = u.get('cifras') or {}
     if not c or not c.get('matriculas'): return ''
+    if clave in NAC:   # 23/12/2026: las cifras de la institución ya salen en «en cifras oficiales»; aquí solo las carreras con más estudiantes
+        top = sorted([x for x in u.get('carreras') or [] if x.get('mat')], key=lambda x: -x['mat'])[:6]
+        if len(top) < 2: return ''
+        _top = top[0]['mat']; _tot = c['matriculas']
+        return (f'<section class="card investigacion cifras-censo"><h2>{"Los cursos" if u.get("pais") == "Brasil" else "Las carreras"} con más estudiantes</h2>'
+                + (f'<p>Su programa más grande reúne al {round(_top / _tot * 100)} % de sus estudiantes.</p>' if _tot else '') + '<ul class="inv-campos">' + ''.join(
+                    f'<li><span>{e(x["n"])}</span><b>{fmt(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / _top * 100))}%"></i></li>' for x in top) + '</ul>'
+                f'<p class="sub">Fuente: {e(u.get("fuente") or "censo oficial")}.</p></section>')
     filas = [('Estudiantes matriculados', c['matriculas']), ('Nuevos estudiantes en el último año', c.get('ingressantes')),
              ('Titulados en el último año', c.get('concluintes')), ('Plazas ofrecidas', c.get('vagas')), ('Inscripciones recibidas', c.get('inscritos'))]
     dl = ''.join(f'<div><dt>{a}</dt><dd>{fmt(b)}</dd></div>' for a, b in filas if b)
@@ -1306,7 +1315,7 @@ _ETER_GMAX = {3: 'Ofrece doctorado', 2: 'Estudios hasta máster', 1: 'Estudios h
 _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
 NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
-_NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU'}
+_NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
 _NAC_PUESTO = {}
 for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)
@@ -1314,6 +1323,14 @@ for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
 
 def _de(t):   # «de el Ministerio» → «del Ministerio»
     return 'del ' + t[3:] if t.startswith('el ') else 'de ' + t
+
+
+def _periodo(fu, cur):
+    """Cómo se nombra el periodo de cada fuente: («Curso 2024-25», «en el curso 2024-25»); México va por ciclos escolares y
+    Colombia, Perú y Ecuador por años naturales (23/12/2026)."""
+    t = (fu or {}).get('periodo') or 'curso'
+    if t == 'año': return f'Año {cur}', f'en {cur}'
+    return f'{t[:1].upper()}{t[1:]} {cur}', f'en el {t} {cur}'
 
 
 def _puesto(lst, clave, p, de):
@@ -1338,15 +1355,38 @@ def _eter_datos(u, clave):
     if nc:
         est, doc = nc['est'], nc.get('doc') or 0
         cur = nc.get('curso') or fu.get('curso') or ''
-        cajas.append(('🎓', aprox(est), fu['est_txt'], f'{fu.get("est_exp") or ""} Curso {cur}.'.strip()))
-        if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', f'Hacen su tesis doctoral aquí. Curso {cur}.'))
+        P, en_p = _periodo(fu, cur)
+        notas = fu.get('notas') or {}
+        def nota(k): return ' ' + notas[k] if notas.get(k) else f' {P}.'
+        cajas.append(('🎓', aprox(est), fu['est_txt'], f'{fu.get("est_exp") or ""} {P}.'.strip()))
+        if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', f'Hacen su tesis doctoral aquí. {P}.'))
         if nc.get('int') and est >= 50:
             pc = round(nc['int'] / est * 100)
-            if pc >= 1: cajas.append(('🌍', f'{pc} %', 'estudiantes internacionales', f'{pc} de cada 100 estudiantes llegaron de otro país para estudiar aquí. Curso {cur}.'))
+            if pc >= 1: cajas.append(('🌍', f'{pc} %', 'estudiantes internacionales', f'{pc} de cada 100 estudiantes llegaron de otro país para estudiar aquí. {P}.'))
         if nc.get('muj') and est >= 50:
             pc = round(nc['muj'] / est * 100)
-            if 1 <= pc <= 99: cajas.append(('👩‍🎓', f'{pc} %', 'mujeres entre sus estudiantes', f'{pc} de cada 100 estudiantes son mujeres. Curso {cur}.'))
-        fr.append(f'Según los datos oficiales {_de(fu["corta"])}, en el curso {cur} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
+            if 1 <= pc <= 99: cajas.append(('👩‍🎓', f'{pc} %', 'mujeres entre sus estudiantes', f'{pc} de cada 100 estudiantes son mujeres. {P}.'))
+        # 23/12/2026 (América Latina): nuevo ingreso, demanda, titulados, egresados y profesorado de la misma fuente oficial
+        nue, sol, adm, plz, tit, egr, pdi_n = (nc.get(k) or 0 for k in ('nue', 'sol', 'adm', 'plz', 'tit', 'egr', 'pdi'))
+        if nue: cajas.append(('🆕', aprox(nue), 'estudiantes de primer ingreso', 'Empezaron a estudiar aquí ese periodo.' + nota('nue')))
+        if sol and plz and sol >= 20:
+            r = sol / plz
+            if 0.2 <= r <= 60: cajas.append(('🎯', f'{str(round(r, 1)).replace(".", ",")}', 'solicitudes por cada lugar', f'Recibió {mas(sol)} solicitudes de ingreso para {mas(plz)} lugares ofertados.' + nota('sol')))
+        elif sol and adm and sol >= 20 and adm <= sol:
+            pc = round(adm / sol * 100)
+            if pc >= 1: cajas.append(('🎯', f'{pc} %', 'de los aspirantes fueron admitidos', f'Se inscribieron {mas(sol)} aspirantes y fueron admitidos {mas(adm)}.' + nota('sol')))
+        if tit: cajas.append(('📜', aprox(tit), 'titulados en un año', (notas.get('tit') or 'Obtuvieron su título en ese año.') + ('' if notas.get('tit') else f' {P}.')))
+        if egr and not tit: cajas.append(('🏁', aprox(egr), 'egresados en un año', (notas.get('egr') or 'Terminaron sus estudios en ese año.') + ('' if notas.get('egr') else f' {P}.')))
+        if pdi_n:
+            cajas.append(('👩‍🏫', aprox(pdi_n), 'profesores', 'Docentes que dan clase aquí, a tiempo completo o parcial.' + nota('pdi')))
+            r = est / pdi_n
+            if 2 <= r <= 150 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.'))
+        fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
+        if nue and tit: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y se titulan unos {fmt(_abajo(tit))}.')
+        elif nue and egr: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y terminan sus estudios unos {fmt(_abajo(egr))}.')
+        if sol and plz and sol >= 20 and 0.2 <= sol / plz <= 60:
+            r = sol / plz
+            fr.append('Hay muchas más solicitudes que lugares, así que entrar es muy competido.' if r >= 5 else 'Hay más solicitudes que lugares: una competencia media.' if r >= 1.5 else 'Suele haber lugares para casi todos los que lo solicitan.')
         x = _puesto(_NAC_PUESTO.get((clave.split('/')[0], nc['f'])) or [], clave, p, _NAC_SIGLA.get(nc['f'], 'esta fuente'))
         if x: fr.append(x)
         if not doc and d.get('doctorandos') and nc['f'] in ('it', 'es'):
@@ -1365,6 +1405,7 @@ def _eter_datos(u, clave):
     if not nc and est and base:   # con datos nacionales no se mezclan años distintos en una misma cuenta
         r = (est + doc) / base
         if 2 <= r <= 150: cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor o investigador', 'Contando todo el personal docente e investigador a jornada completa. Cuantos menos, más fácil es tener atención personal.'))
+    etq_nac = list(nc.get('etq') or []) if nc else []   # licenciamiento o acreditación oficial, con su organismo en el propio texto
     etq = [x for x in (f'Fundada en {d["fundacion"]}' if d.get('fundacion') else '', _ETER_TIT.get(d.get('titularidad')), _ETER_CAT.get(d.get('categoria')), _ETER_GMAX.get(d.get('grado_max')),
                        'Hace investigación' if d.get('investigacion') == 1 else '', 'Tiene hospital universitario' if d.get('hospital') == 1 else '',
                        'Casi toda la enseñanza a distancia' if d.get('distancia') == 2 else 'Mucha enseñanza a distancia' if d.get('distancia') == 1 else '') if x]
@@ -1378,7 +1419,7 @@ def _eter_datos(u, clave):
             fr.append(f'Según los datos oficiales que {p} envía al registro europeo de educación superior (ETER), en {anio} {u["nombre"]} contaba con {mas(int(pdi))} profesores e investigadores.')
     elif usa_eter:
         fr.append(f'El resto de cifras son las últimas que {p} envió al registro europeo de educación superior (ETER), del año {anio}.')
-    return {'cajas': cajas, 'etq': etq, 'frases': fr, 'anio': anio, 'nac': nc, 'fu': fu, 'usa_eter': usa_eter or not nc}
+    return {'cajas': cajas, 'etq': etq_nac + etq, 'etq_eter': bool(etq), 'frases': fr, 'anio': anio, 'nac': nc, 'fu': fu, 'usa_eter': usa_eter or not nc}
 
 
 _ETER_LIC = '(European Tertiary Education Register, hoy EHESO, Comisión Europea; licencia CC BY 4.0)'
@@ -1393,8 +1434,9 @@ def bloque_eter(u, clave):
     eter_f = f'<a href="https://www.eter-project.com" target="_blank" rel="noopener">ETER</a>, año {x["anio"]} {_ETER_LIC}'
     if x['nac']:
         fu, nc = x['fu'], x['nac']
-        fuente = (f'Fuente: <a href="{e(fu["url"])}" target="_blank" rel="noopener">{e(fu["nombre"])}</a>, curso {e(nc.get("curso") or fu.get("curso") or "")} '
-                  f'(licencia {e(fu["licencia"])}).' + (f' Titulados, profesorado y etiquetas: {eter_f}.' if x['usa_eter'] or x['etq'] else ''))
+        _P = _periodo(fu, nc.get("curso") or fu.get("curso") or "")[0]
+        fuente = (f'Fuente: <a href="{e(fu["url"])}" target="_blank" rel="noopener">{e(fu["nombre"])}</a>, {e(_P[:1].lower() + _P[1:])} '
+                  f'(licencia: {e(fu["licencia"])}).' + (f' Titulados, profesorado y etiquetas: {eter_f}.' if x['usa_eter'] or x['etq_eter'] else ''))
     else:
         fuente = f'Fuente: {eter_f}.'
     return (f'<section class="card eter" id="cifras-europa"><h2>{e(u["nombre"])} en cifras oficiales</h2><p>{e(" ".join(x["frases"]))}</p>'
@@ -1408,7 +1450,8 @@ def eter_hechos(u, clave):
     x = _eter_datos(u, clave)
     if not x: return ''
     if x['nac']:
-        cab = f'Cifras oficiales de {x["fu"]["nombre"]}, curso {x["nac"].get("curso") or x["fu"].get("curso")}' + (f' (titulados y profesorado: ETER, año {x["anio"]})' if x['usa_eter'] and x['anio'] else '')
+        _P = _periodo(x['fu'], x['nac'].get('curso') or x['fu'].get('curso') or '')[0]
+        cab = f'Cifras oficiales de {x["fu"]["nombre"]}, {_P[:1].lower() + _P[1:]}' + (f' (titulados y profesorado: ETER, año {x["anio"]})' if x['usa_eter'] and x['anio'] else '')
     else:
         cab = f'Cifras oficiales de ETER, año {x["anio"]}'
     return (cab + ': ' + '; '.join(f'{c} {t}' for _, c, t, _ in x['cajas'])
@@ -1665,9 +1708,10 @@ def ficha(u, vecinas):
     # hasta que tenga contenido propio (auditoría 16/11/2026: 2.395 páginas «descubiertas, sin indexar» por contenido escaso)
     bloque_sc = bloque_scorecard(u) if p == 'Estados Unidos' else ''
     _clave = f'{ps}/{u["slug"]}'; _rk = rank_de(u) or []
-    PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or '', u.get('ciudad') or '', u.get('alias') or []])   # ciudad y alias: univ/eter.py
+    PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or '', u.get('ciudad') or '', u.get('alias') or [],
+                    u.get('cod_of') or ''])   # ciudad y alias: univ/eter.py · código oficial: univ/nacionales.py
     bloque_et = bloque_eter(u, _clave)
-    bloque_sobre = bloque_et + sobre_uni(u, _clave) + bloque_cifras(u) + bloque_investigacion(u, _rk)
+    bloque_sobre = bloque_et + sobre_uni(u, _clave) + bloque_cifras(u, _clave) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
         fina = True; FLOJAS_FUERA.append(url)

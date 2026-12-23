@@ -1,13 +1,14 @@
 name: Universidades Europa (cifras nacionales)
 # Cifras oficiales más recientes que ETER, de la estadística de cada país (23/12/2026): Francia (MESRE, Licence Ouverte),
 # Países Bajos (DUO, CC0), Italia (MUR USTAT, dominio público), Reino Unido (HESA, CC BY 4.0) y España (Ministerio, SIIU).
+# América Latina (23/12/2026): México (ANUIES, formato 911), Colombia (SNIES), Perú (SUNEDU) y Ecuador (SENESCYT).
 # Las baja univ/nacionales.py, las empareja con las fichas y guarda solo las cifras que se muestran en univ/data/nacionales.json.
 # La publicación nocturna del portal (univ-publicar.yml) las recoge sola. Cada mes, el día 12.
 on:
   workflow_dispatch:
     inputs:
       paises:
-        description: 'Países (fr nl it gb es); vacío = fr nl (it, gb y es no responden desde GitHub)'
+        description: 'Países (fr nl it gb es mx co pe ec); vacío = los que responden (ver POR_DEFECTO en univ/nacionales.py)'
         required: false
         default: ''
   schedule:
@@ -24,7 +25,9 @@ jobs:
       - name: Bajar las estadísticas nacionales y emparejar con las fichas
         env:
           NAC_CRUDO: ${{ runner.temp }}/nac-crudo
-        run: python3 -u univ/nacionales.py ${{ github.event.inputs.paises }}
+        run: |
+          pip install -q openpyxl
+          python3 -u univ/nacionales.py ${{ github.event.inputs.paises }}
       - name: Guardar
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
