@@ -2127,7 +2127,7 @@ def ficha(u, vecinas):
     if _ret and not DEVOLVER:
         fina = True; RET_FUERA.append(url)
     # textos propios (IA): primero las mejorables que ya ven en Google, después las retenidas y el resto de mejorables y casi iguales
-    if not _txt and (url in DUP_TODAS or url in FUERA_D or _ret or url in MEJORABLES_Q) and not u.get('estado'):
+    if not _txt and (url in DUP_TODAS or url in FUERA_D or _ret or url in MEJORABLES_Q) and u.get('estado') in (None, '', 'licenciada'):
         HECHOS_PEND[url] = {'nombre': u['nombre'], 'pais': p, 'lugar': lugar, 'tipo': u.get('tipo_txt') or '', 'ies': u.get('tipo_ies') or '',
                             'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
                             'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),

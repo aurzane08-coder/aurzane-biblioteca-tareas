@@ -103,7 +103,7 @@ def ctx(G, pais):
     us = G['por_pais'].get(pais, [])
     ambito = G['ambito']
     oferta_ciu, oferta_reg = collections.defaultdict(list), collections.defaultdict(list)
-    carr_df = collections.Counter(); carr_ciu = collections.defaultdict(set); carr_reg = collections.defaultdict(set)
+    carr_df = collections.Counter(); carr_ciu = collections.defaultdict(set); carr_reg = collections.defaultdict(set); carr_ins = collections.defaultdict(list)
     amb_reg = collections.defaultdict(collections.Counter); mod_reg = collections.defaultdict(collections.Counter)
     sets = {}
     for u in us:
@@ -112,7 +112,7 @@ def ctx(G, pais):
         if cs:
             oferta_ciu[u.get('ciudad') or ''].append(u); oferta_reg[u.get('region') or ''].append(u)
         for k in cs:
-            carr_df[k] += 1; carr_ciu[(u.get('ciudad') or '', k)].add(id(u)); carr_reg[(u.get('region') or '', k)].add(id(u))
+            carr_df[k] += 1; carr_ciu[(u.get('ciudad') or '', k)].add(id(u)); carr_reg[(u.get('region') or '', k)].add(id(u)); carr_ins[k].append(u)
         for c in u.get('carreras') or []:
             amb_reg[u.get('region') or ''][ambito(c)] += 1
             for m in c.get('mod') or []: mod_reg[u.get('region') or ''][m] += 1
@@ -153,7 +153,7 @@ def ctx(G, pais):
     funds.sort(key=lambda z: z[0])
     fund_ciu = collections.defaultdict(list)
     for f, u in funds: fund_ciu[u.get('ciudad') or ''].append((f, u))
-    _C[pais] = dict(us=us, sets=sets, oferta_ciu=oferta_ciu, oferta_reg=oferta_reg, carr_df=carr_df, carr_ciu=carr_ciu, carr_reg=carr_reg,
+    _C[pais] = dict(us=us, sets=sets, carr_ins=carr_ins, oferta_ciu=oferta_ciu, oferta_reg=oferta_reg, carr_df=carr_df, carr_ciu=carr_ciu, carr_reg=carr_reg,
                     amb_reg=amb_reg, mod_reg=mod_reg, inv=inv, res=res, inv_ciu=inv_ciu, inv_reg=inv_reg, lin_df=lin_df, hs=hs,
                     cambio_med=statistics.median(cambios) if len(cambios) >= 8 else None, por_iid=por_iid, por_area=por_area,
                     funds=funds, fund_ciu=fund_ciu, n_ofer=sum(1 for u in us if sets[id(u)]))
@@ -300,13 +300,13 @@ def frases_inv(G, u, C):
         fr.append(f'Dentro de {reg} es la {ordn(k)} de {len(lr)} instituciones por volumen de publicaciones' + (f'; la primera es {lr[0]["u"]["nombre"]}.' if k > 1 else ', la que más publica del territorio.'))
         cajas.append(('🗺️', f'{ordn(k)} de {len(lr)}', f'por publicaciones en {reg}'))
     # 3. su línea principal: ¿la trabaja mucha gente en el país?
-    if z['lineas'] and len(C['res']) >= 10:
+    if z['lineas'] and len(C['res']) >= 4:
         l0 = z['lineas'][0]; df = C['lin_df'][l0]
         if df <= 1: fr.append(f'{l0}, su línea más fuerte, no aparece entre las cinco principales de ninguna otra institución de {p} con datos.')
         elif df <= max(5, len(C['res']) // 20): fr.append(f'{l0}, su línea más fuerte, solo está entre las principales de otras {df - 1} instituciones de {p}.')
         else: fr.append(f'{l0}, su línea más fuerte, es habitual en {p}: aparece entre las principales de {df} instituciones.')
     # 4. índice h frente al país
-    if z['h'] and len(C['hs']) >= 10:
+    if z['h'] and len(C['hs']) >= 4:
         k = 1 + sum(1 for v in C['hs'] if v > z['h'])
         fr.append(f'Su índice h en OpenAlex es {z["h"]}: {"el más alto" if k == 1 else "el " + str(k) + ".º más alto"} de las {len(C["hs"])} instituciones de {p} con ese dato.')
         cajas.append(('📈', str(z['h']), 'índice h (OpenAlex)'))
@@ -356,20 +356,29 @@ def tabla_ciudad(G, u, C, amplio=False):
 def tabla_alternativas(G, u, C, amplio=False):
     """Fichas con pocos programas: dónde más se puede estudiar cada uno en su región (primero en su ciudad)."""
     e = G['e']; cs = C['sets'][id(u)]; ciu, reg = u.get('ciudad') or '', u.get('region') or ''
-    if not cs or len(cs) > (8 if amplio else 4) or not reg: return ''
+    if not cs or len(cs) > (8 if amplio else 4): return ''
     nom_c = {}
     for c in u.get('carreras') or []: nom_c.setdefault(_n(_nombre_c(c)), _nombre_c(c))
     lr = C['oferta_reg'].get(reg) or []
     filas = []
     for k in sorted(cs, key=lambda k: C['carr_df'][k]):
         ids = C['carr_reg'].get((reg, k)) or set()
-        otras = sorted((v for v in lr if id(v) in ids and v is not u), key=lambda v: (v.get('ciudad') != ciu, -len(C['sets'][id(v)]), v['nombre']))[:15 if amplio else 8]
+        tope = 15 if amplio else 8
+        otras = sorted((v for v in lr if id(v) in ids and v is not u), key=lambda v: (v.get('ciudad') != ciu, -len(C['sets'][id(v)]), v['nombre']))[:tope] if reg else []
+        if len(otras) < 3:   # pocas o ninguna en su región: las del resto del país con más oferta
+            fuera_r = sorted((v for v in C['carr_ins'].get(k, []) if v is not u and v not in otras), key=lambda v: (-len(C['sets'][id(v)]), v['nombre']))
+            otras += fuera_r[:max(0, min(tope, 6) - len(otras))]
         filas += [(nom_c[k], v) for v in otras]
     if not filas: return ''
-    fil = ''.join(f'<tr><td>{e(n)}</td><td>{e(v["nombre"])}</td><td>{e(v.get("ciudad") or "-")}</td><td>{e(v.get("tipo") or "-")}</td></tr>' for n, v in filas[:30 if amplio else 16])
-    return (f'<details class="plegable"><summary>Dónde más estudiar lo mismo en {e(reg)}</summary><table class="inv-anos"><thead><tr><th>Programa</th><th>Institución</th>'
-            f'<th>Ciudad</th><th>Tipo</th></tr></thead><tbody>{fil}</tbody></table>'
-            f'<p class="sub">Otras instituciones de {e(reg)} con un programa del mismo nombre en el catálogo de AURZANE; primero, las de {e(ciu or reg)}.</p></details>')
+    sale = any((v.get('region') or '') != reg for _, v in filas) or not reg
+    fil = ''.join(f'<tr><td>{e(n)}</td><td>{e(v["nombre"])}</td><td>{e(v.get("ciudad") or "-")}</td>' + (f'<td>{e(v.get("region") or "-")}</td>' if sale else '')
+                  + f'<td>{e(v.get("tipo") or "-")}</td></tr>' for n, v in filas[:30 if amplio else 16])
+    donde = reg if reg and not sale else u['pais']
+    return (f'<details class="plegable"><summary>Dónde más estudiar lo mismo en {e(donde)}</summary><table class="inv-anos"><thead><tr><th>Programa</th><th>Institución</th>'
+            f'<th>Ciudad</th>' + ('<th>Región</th>' if sale else '') + f'<th>Tipo</th></tr></thead><tbody>{fil}</tbody></table>'
+            + (f'<p class="sub">Otras instituciones de {e(reg)} con un programa del mismo nombre en el catálogo de AURZANE; primero, las de {e(ciu or reg)}.</p></details>' if not sale else
+               (f'<p class="sub">Instituciones con un programa del mismo nombre en el catálogo de AURZANE: primero las de {e(reg or ciu)} y, como allí hay pocas, las de más oferta del resto de {e(u["pais"])}.</p></details>' if reg or ciu else
+                f'<p class="sub">Instituciones de {e(u["pais"])} con un programa del mismo nombre en el catálogo de AURZANE; primero, las de más oferta.</p></details>')))
 
 
 def frases_ciudad(G, u, C, vecinas):
@@ -401,6 +410,16 @@ def frases_ciudad(G, u, C, vecinas):
         n = len(vecinas) + 1
         fr.append(f'Según Wikidata, {ciu} tiene unos {fmt(_abajo(x["pop"]))} habitantes' + (f': una institución de educación superior por cada {fmt(_abajo(x["pop"] // n))}.' if n >= 2 else '.'))
     return fr
+
+
+def tabla_lineas(G, u, C):
+    """Sus cinco líneas de investigación más fuertes y cuántas instituciones del país las tienen también entre las suyas."""
+    e = G['e']; rk = G['rank_de'](u); iid = rk[5] if rk and len(rk) > 5 else None
+    z = C['por_iid'].get(iid) if iid else None
+    if not z or not z['lineas'] or len(C['res']) < 5: return ''
+    fil = ''.join(f'<tr><td>{e(l)}</td><td>{"ninguna" if C["lin_df"][l] <= 1 else fmt(C["lin_df"][l] - 1)}</td></tr>' for l in z['lineas'][:5])
+    return (f'<details class="plegable"><summary>Sus líneas de investigación frente a {e(u["pais"])}</summary><table class="inv-anos"><thead><tr><th>Línea</th>'
+            f'<th>Otras instituciones de {e(u["pais"])} con esa línea entre sus cinco principales</th></tr></thead><tbody>{fil}</tbody></table></details>')
 
 
 def filas_areas(G, u, C):
@@ -467,19 +486,30 @@ def frases_ruct(G, u):
 
 
 def hermana_es(G, u):
-    """España: universidad sin grados inscritos cuyo nombre amplía el de otra que sí los tiene (IE Universidad Madrid ↔ IE Universidad)."""
+    """España: universidad sin grados inscritos cuyo nombre amplía el de otra que sí los tiene (IE Universidad Madrid ↔ IE Universidad):
+    se enseña la oferta oficial de la otra (RUCT) y en qué sedes se imparte, sin atribuírsela."""
     if u['pais'] != 'España' or u.get('carreras'): return ''
     e = G['e']; nu = _n(u['nombre'])
     for v in G['por_pais'].get('España', []):
         nv = _n(v['nombre'])
         if v is u or not v.get('carreras') or not nu.startswith(nv + ' '): continue
         ciu = u.get('ciudad') or ''
-        aqui = [c for c in v['carreras'] if ciu and any(_n(s) == _n(ciu) for s in c.get('sedes') or [])]
-        gr = [c for c in v['carreras'] if not ES_POS.search(c.get('grupo') or '')]
+        en_ciu = lambda c: ciu and any(_n(x) == _n(ciu) for x in c.get('sedes') or [])
+        gr = sorted((c for c in v['carreras'] if not ES_POS.search(c.get('grupo') or '')), key=lambda c: (not en_ciu(c), c['n']))
+        pos = sorted(c['n'] for c in v['carreras'] if ES_POS.search(c.get('grupo') or ''))
+        aqui = [c for c in gr if en_ciu(c)]
+        ramas = collections.Counter(c.get('grupo') or c.get('area') or '' for c in gr)
         s = (f'<p>Todavía no tiene grados propios inscritos en el RUCT. <a href="{G["BASE"]}espana/{v["slug"]}/">{e(v["nombre"])}</a>, con sede en {e(v.get("ciudad") or "")}, '
-             f'tiene {len(gr)} grados oficiales' + (f', {len(aqui)} de ellos impartidos en {e(ciu)} según el RUCT' if aqui else '') + '.</p>')
-        if aqui:
-            s += '<ul class="eter-lista">' + ''.join(f'<li>{e(c["n"])}</li>' for c in sorted(aqui, key=lambda c: c['n'])[:12]) + '</ul>'
+             f'tiene {len(gr)} grados oficiales' + (f', {len(aqui)} de ellos impartidos en {e(ciu)} según el RUCT' if aqui else '')
+             + (f', y {len(pos)} másteres y doctorados oficiales' if pos else '') + '. '
+             + (f'Por ramas: {e(lista([f"{n} de {r}" for r, n in ramas.most_common() if r]))}.' if len(ramas) > 1 else '') + '</p>')
+        s += ('<details class="plegable" open><summary>Grados oficiales de ' + e(v['nombre']) + ' y dónde se imparten</summary><table class="inv-anos"><thead><tr><th>Grado</th>'
+              '<th>Rama</th><th>Créditos</th><th>Sedes</th></tr></thead><tbody>'
+              + ''.join(f'<tr><td>{e(c["n"])}</td><td>{e(c.get("grupo") or "-")}</td><td>{e(c.get("cred") or "-")}</td><td>{e(", ".join(c.get("sedes") or []) or "-")}</td></tr>' for c in gr)
+              + '</tbody></table></details>')
+        if pos:
+            s += (f'<details class="plegable"><summary>Másteres y doctorados oficiales de {e(v["nombre"])}</summary><ul class="eter-lista">'
+                  + ''.join(f'<li>{e(x)}</li>' for x in pos[:30]) + '</ul><p class="sub">El RUCT no indica la sede de estos estudios.</p></details>')
         return s
     return ''
 
@@ -523,7 +553,7 @@ def parecidas(G, u, C):
 def bloque(G, u, vecinas, amplio=False):
     """amplio=True: tablas más largas (gen.py lo pide cuando la ficha se queda entre 8 y 19 datos propios)."""
     e, p = G['e'], u['pais']
-    if u.get('estado'): return ''
+    if u.get('estado') in ('sin_licencia', 'cerrada', 'duplicada'): return ''   # «licenciada» (Perú) sí lleva análisis
     C = ctx(G, p)
     nom = u['nombre']
     fo, co, filas = frases_oferta(G, u, C, vecinas, amplio)
@@ -555,7 +585,7 @@ def bloque(G, u, vecinas, amplio=False):
         cuerpo += ('<details class="plegable"><summary>Sus áreas de investigación frente a ' + e(p) + '</summary><table class="inv-anos"><thead><tr><th>Área</th><th>Su peso</th>'
                    f'<th>Media en {e(p)}</th><th>Puesto en el país</th></tr></thead><tbody>'
                    + ''.join(f'<tr><td>{e(c)}</td><td>{v} %</td><td>{pct_txt(m)}</td><td>{ordn(k)} de {fmt(len(C["res"]))}</td></tr>' for c, v, m, k in fa) + '</tbody></table></details>')
-    cuerpo += tabla_alternativas(G, u, C, amplio) + tabla_ciudad(G, u, C, amplio)
+    cuerpo += tabla_alternativas(G, u, C, amplio) + tabla_ciudad(G, u, C, amplio) + tabla_lineas(G, u, C)
     if par:
         ps = G['PSLUG'][p]
         cuerpo += (f'<details class="plegable"><summary>Instituciones parecidas en {e(p)}</summary><ul class="cercanas">'
