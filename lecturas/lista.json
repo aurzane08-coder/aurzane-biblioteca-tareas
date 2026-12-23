@@ -553,7 +553,8 @@
    "analisis misericordia benito perez galdos"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "saltar_hasta": "2026-12-26"
  },
  "la-regenta": {
   "t": "La Regenta",
@@ -682,7 +683,8 @@
    "niebla resumen por capítulos"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "t_en": "Mist"
  },
  "san-manuel-bueno-martir": {
   "t": "San Manuel Bueno, mártir",
@@ -1374,9 +1376,18 @@
    "el tragaluz analisis",
    "el tragaluz buero vallejo analisis"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-23",
   "wd": "Q5826908",
-  "t_en": "El tragaluz"
+  "t_en": "El tragaluz",
+  "dem_en": 6,
+  "busquedas_en": [
+   "el tragaluz summary",
+   "el tragaluz resumen",
+   "el tragaluz resumen por actos",
+   "el tragaluz resumen por capitulos",
+   "el tragaluz resumen y análisis",
+   "el tragaluz resumen por capítulos"
+  ]
  },
  "la-fundacion": {
   "t": "La fundación",
@@ -3220,7 +3231,8 @@
    "orgullo y prejuicio personajes secundarios"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "t_en": "Pride and Prejudice"
  },
  "mujercitas": {
   "t": "Mujercitas",
@@ -3801,7 +3813,8 @@
    "minky momo personajes"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "t_en": "Momo"
  },
  "la-historia-interminable": {
   "t": "La historia interminable",
@@ -5053,8 +5066,8 @@
    "resumen de maría",
    "resumen de maría montessori",
    "resumen de maría magdalena",
-   "resumen de maría parado de bellido",
    "resumen de maría antonieta",
+   "resumen de maría parado de bellido",
    "resumen de maría curie",
    "resumen de maría teresa de la parra",
    "resumen de maría reiche",
@@ -5070,9 +5083,32 @@
    "personajes maria elena walsh",
    "personajes maria isabel novela elenco"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-23",
   "wd_no": "2026-12-21",
-  "t_en": "Maria"
+  "t_en": "Maria",
+  "dem_en": 25,
+  "busquedas_en": [
+   "maria summary",
+   "summary maria sharapova class 9",
+   "summary maria sharapova",
+   "summary maria clara at ibarra",
+   "summary maria makiling",
+   "maria chapdelaine summary",
+   "maria sharapova summary in hindi",
+   "maria clara summary",
+   "maria colwell summary",
+   "maria makiling summary story",
+   "maria characters",
+   "maria characters names",
+   "characters maria clara at ibarra",
+   "maria naganawa characters",
+   "maria clara characters",
+   "maria makiling characters",
+   "maria holic characters",
+   "maria bamford characters",
+   "maria elizabeth characters",
+   "maria sinukuan characters"
+  ]
  },
  "la-voragine": {
   "t": "La vorágine",
@@ -5464,7 +5500,8 @@
    "el pozo subterra personajes"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "t_en": "Subterra"
  },
  "papelucho": {
   "t": "Papelucho",
