@@ -1,5 +1,43 @@
 [
  {
+  "id": "cur-84e7413c9a",
+  "tipo": "curiosidad",
+  "titulo": "¿Duele menos un pinchazo si usas esto?",
+  "dato": "El ShotBlocker es un dispositivo que usa presión y tacto para reducir el dolor en inyecciones.",
+  "resumen": "El ShotBlocker es un dispositivo que usa presión y tacto para reducir el dolor en inyecciones. Este aparato de distracción táctil se coloca sobre la piel antes del pinchazo. Un metaanálisis reciente analiza cómo esta estimulación ayuda a modular la percepción del dolor en menores.",
+  "fuente": "Journal of Pain Research",
+  "hashtags": [
+   "psicologia",
+   "ciencia",
+   "curiosidades",
+   "dolor"
+  ],
+  "fuente_id": "pmc-PMC13876262",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13876262/",
+  "fecha": "2026-12-23",
+  "auto": true,
+  "verificacion": "El dato es riguroso, está respaldado por evidencia científica en pediatría y el tono es moderado sin exageraciones."
+ },
+ {
+  "id": "cur-0ab9f86e27",
+  "tipo": "curiosidad",
+  "titulo": "¿El mindfulness realmente ayuda a recuperar a los deportistas?",
+  "dato": "Una revisión científica revela que, aunque se promueve mucho el mindfulness en el deporte, rara vez se mide bien la recuperación mental.",
+  "resumen": "Una revisión científica revela que, aunque se promueve mucho el mindfulness en el deporte, rara vez se mide bien la recuperación mental. Al analizar veinticinco estudios sobre atletas, la investigación muestra que el descanso psicológico suele asumirse como un efecto directo, pero casi nunca se evalúa como una variable independiente y medible. Esto significa que necesitamos investigar mejor cómo funciona esta técnica en el deporte.",
+  "fuente": "PeerJ",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "deporte",
+   "mindfulness"
+  ],
+  "fuente_id": "pmc-PMC13885091",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13885091/",
+  "fecha": "2026-12-23",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por la literatura científica reciente y evita exageraciones sobre los efectos del mindfulness."
+ },
+ {
   "id": "cur-c033d98a81",
   "tipo": "curiosidad",
   "titulo": "¿Repasas lo que estudias antes de dormir?",

@@ -44,38 +44,10 @@
   "fw-4b9ee0318a",
   "fw-4672380bd4",
   "cita-36357ac7e4",
-  "fw-1f88664e86"
+  "fw-1f88664e86",
+  "fw-e14fd9d52a"
  ],
  "dias": {
-  "2026-11-22": {
-   "fecha": "2026-11-22",
-   "frase": {
-    "texto": "Ten calma, soporta el hecho, y búscale solución de la manera más práctica.",
-    "autor": "Benito Pérez Galdós",
-    "obra": "Realidad",
-    "url": "https://aurzane.com/biblioteca/libro/realidad-galdos.html",
-    "fuente": ""
-   },
-   "curiosidad": {
-    "titulo": "¿Por qué tu ansiedad te engaña en el peor momento?",
-    "texto": "Tu cerebro confunde estrés con peligro real por un sesgo evolutivo. Según la Asociación Americana de Psicología, la amígdala activa la respuesta de lucha o huida ante amenazas abstractas igual que ante depredadores físicos. Esto genera síntomas intensos aunque no corras peligro real.",
-    "fuente": "APA, 2020",
-    "url": "https://mind.aurzane.com/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
-   },
-   "test": {
-    "titulo": "Test de soledad gratis",
-    "url": "https://mind.aurzane.com/test-de-soledad/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/875005.mp3",
-    "credito": "«look up», This Public Life (Jamendo), CC BY-SA"
-   }
-  },
   "2026-11-23": {
    "fecha": "2026-11-23",
    "frase": {
@@ -944,6 +916,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1015364.mp3",
     "credito": "«I want you », Lollita (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-23": {
+   "fecha": "2026-12-23",
+   "frase": {
+    "texto": "La primera ley que me indica la naturaleza es deleitarme a costa de quien sea.",
+    "autor": "Marqués de Sade",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-e14fd9d52a",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Los entrenadores de élite sufren daño moral?",
+    "texto": "El burnout en entrenadores de alto rendimiento se vincula al daño moral por dilemas éticos y quiebres de confianza en su trabajo. En el deporte de alto rendimiento, asumir responsabilidades extremas desgasta a los entrenadores. Sentir que se traspasan límites éticos genera un daño moral que contribuye al agotamiento profesional. El estudio analiza la importancia de la confianza en este trabajo.",
+    "fuente": "Frontiers in Sports and Active Living",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13825992/"
+   },
+   "ejercicio": {
+    "titulo": "Escaneo corporal (body scan) guiado de 7 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/escaneo-corporal/"
+   },
+   "test": {
+    "titulo": "Test de soledad gratis",
+    "url": "https://mind.aurzane.com/test-de-soledad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/962283.mp3",
+    "credito": "«Variatio 16 a 1 Clav. Ouverture - Goldberg Variations BWV 988», Kimiko Ishizaka (Jamendo), CC BY"
    }
   }
  }

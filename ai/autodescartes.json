@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-23",
+  "id": "pmc-PMC13889449",
+  "tipo": "estudio",
+  "titulo": "Epigenetic programming via thermal manipulation and in ovo supplementation as an incubation strategy for enhancing climate resilience in poultry: a systematic r",
+  "url": "https://europepmc.org/article/PMC/PMC13889449",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13885091.1/PMC13885091.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-22",
   "id": "pmc-PMC13893444",
   "tipo": "estudio",
@@ -3251,17 +3262,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13803823.1/PMC13803823.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "pmc-PMC13807913",
-  "tipo": "estudio",
-  "titulo": "Endophytes as Next-Generation Plant Biostimulants: From Root-Associated Microbial Colonisation and Molecular Signalling to Stress Resilience and Field Applicati",
-  "url": "https://europepmc.org/article/PMC/PMC13807913",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13799534.1/PMC13799534.1.pdf"
   ]
  }
 ]
