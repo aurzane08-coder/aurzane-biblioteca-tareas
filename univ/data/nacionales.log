@@ -1,0 +1,176 @@
+Puente ETER: se baja el volcado oficial (Zenodo) para leer los identificadores nacionales (BAS.NATID)
+Puente ETER: 769 identificadores nacionales
+
+== fr ==
+  FR licencia según la API: Licence Ouverte v2.0 (Etalab) · modificado: 2025-11-07T16:30:00+00:00
+  FR: 2854 filas · columnas: annee, annee_universitaire, attention, attrac_interne, attrac_nat_dep_bac1, attrac_nat_dep_bac2, attrac_nat_dep_bac3, attrac_nat_dep_bac4, attrac_nat_dep_bac5, attrac_nat_dep_bac9, bac4, bac5, bac6, bac7, bac9, bac_agea_l_heure, bac_ageavance, bac_ageretard, bac_ageso, baca, cursus_lmdd, cursus_lmdl, cursus_lmdm, degetu0, degetu1, degetu2, degetu3, degetu4, degetu5, degetu6, degetu9, diplomebachelor, diplomebut, diplomecapa, diplomeconcoursens, diplomecpgeint, diplomedaeu, diplomedipconfgradel, diplomedipconfgradem, diplomediplcomptable_dcg, diplomediplcomptable_decf, diplomediplcomptable_descf, diplomediplcomptable_dpecf, diplomediplcomptable_dscg, diplomediplens, diplomediplnatgradel, diplomediplnatgradem, diplomedipvise_dipvisbac_5, diplomedipvisemana_manadipl, diplomedipvisemana_managradem, diplomediu, diplomedoct, diplomedut, diplomegdetblic, diplomegdetblim, diplomehdr, diplomeiep, diplomeing, diplomeiup_deugiup, diplomeiup_drt
+fr: 174 instituciones en la fuente (curso 2024-25) · 94 fichas de 247 · wikidata 13, id nacional (ETER) 61, nombre de ETER 6, nombre de la ficha 14 · descartadas: discrepan 0, repetido 2
+
+== nl ==
+  NL https://duo.nl/open_onderwijsdata/hoger-onderwijs/aantal-studenten/studenten-wo.jsp → https://duo.nl/open_onderwijsdata/images/01a.-ingeschrevenen-wo-2025.csv | https://duo.nl/open_onderwijsdata/images/01b.-ingeschrevenen-wo-domein-wo-2025.csv
+  NL https://duo.nl/open_onderwijsdata/images/01a.-ingeschrevenen-wo-2025.csv: 3126 filas · columnas: ['PROVINCIE', 'GEMEENTENUMMER', 'GEMEENTENAAM', 'SOORT INSTELLING', 'TYPE HOGER ONDERWIJS', 'INSTELLINGSCODE ACTUEEL', 'INSTELLINGSNAAM ACTUEEL', 'ONDERDEEL', 'SUBONDERDEEL', 'OPLEIDINGSCODE ACTUEEL', 'OPLEIDINGSNAAM ACTUEEL', 'OPLEIDINGSVORM', 'GESLACHT', '2021', '2022', '2023', '2024', '2025']
+  NL https://duo.nl/open_onderwijsdata/hoger-onderwijs/aantal-studenten/studenten-hbo.jsp → https://duo.nl/open_onderwijsdata/images/01a.-ingeschrevenen-hbo-2025.csv | https://duo.nl/open_onderwijsdata/images/01b.-ingeschrevenen-hbo-domein-hbo-2025.csv
+  NL https://duo.nl/open_onderwijsdata/images/01a.-ingeschrevenen-hbo-2025.csv: 4453 filas · columnas: ['PROVINCIE', 'GEMEENTENUMMER', 'GEMEENTENAAM', 'SOORT INSTELLING', 'TYPE HOGER ONDERWIJS', 'INSTELLINGSCODE ACTUEEL', 'INSTELLINGSNAAM ACTUEEL', 'ONDERDEEL', 'SUBONDERDEEL', 'OPLEIDINGSCODE ACTUEEL', 'OPLEIDINGSNAAM ACTUEEL', 'OPLEIDINGSVORM', 'GESLACHT', '2021', '2022', '2023', '2024', '2025']
+nl: 54 instituciones en la fuente (curso 2025-26) · 52 fichas de 241 · wikidata 0, id nacional (ETER) 0, nombre de ETER 37, nombre de la ficha 15 · descartadas: discrepan 0, repetido 0
+
+== it ==
+::warning::it: la fuente no responde o cambió (<urlopen error timed out>); se conservan los datos anteriores
+
+== gb ==
+::warning::gb: la fuente no responde o cambió (HTTP Error 403: Forbidden); se conservan los datos anteriores
+
+== es ==
+  ES https://www.ciencia.gob.es/Ministerio/Estadisticas/SIIU/Estudiantes.html <urlopen error timed out>
+  ES https://estadisticas.universidades.gob.es/dynPx/inebase/index.htm?type=pcaxis&path=/Universitaria/Alumnado/&file=pcaxis <urlopen error timed out>
+  ES https://estadisticas.universidades.gob.es/jaxiPx/menu.do?type=pcaxis&path=/Universitaria/Alumnado&file=pcaxis <urlopen error timed out>
+  ES: 3 páginas recorridas, 0 tablas
+  ES tablas elegidas: {}
+::warning::es: sin registros; se conservan los datos anteriores
+
+Emparejamientos (fuente → ficha):
+fr · nombre de ETER · Centrale Lille Institut (2.324) → Centrale Lille Institut
+fr · id nacional (ETER) · École nationale supérieure des sciences de l'information et des bibliothèques (239) → École nationale supérieure des sciences de l'information et des bibliothèques
+fr · id nacional (ETER) · Université Bretagne Sud (10.971) → Université Bretagne-Sud
+fr · id nacional (ETER) · Institut national des sciences appliquées de Lyon (6.100) → Institut national des sciences appliquées de Lyon
+fr · wikidata · Université de technologie de Troyes (2.428) → Université de technologie de Troyes
+fr · id nacional (ETER) · Université de Toulon (10.496) → Université de Toulon
+fr · id nacional (ETER) · Institut national des langues et civilisations orientales (5.516) → Institut national des langues et civilisations orientales
+fr · id nacional (ETER) · Université de Rouen Normandie (32.318) → Université de Rouen
+fr · id nacional (ETER) · Université d'Orléans (18.273) → Université d'Orléans
+fr · id nacional (ETER) · Université d'Angers (27.470) → Université d'Angers
+fr · id nacional (ETER) · ISAE-Supméca (613) → Institut supérieur de mécanique de Paris
+fr · nombre de la ficha · Université Évry Paris-Saclay (10.385) → Université Évry Paris-Saclay
+fr · id nacional (ETER) · Université Paris 8 (21.645) → Université Paris-VIII
+fr · id nacional (ETER) · Muséum national d'histoire naturelle (440) → Muséum national d'histoire naturelle
+fr · id nacional (ETER) · Institut national des sciences appliquées de Strasbourg (1.897) → Institut national des sciences appliquées de Strasbourg
+fr · id nacional (ETER) · Institut national des sciences appliquées de Toulouse (3.150) → Institut national des sciences appliquées de Toulouse
+fr · id nacional (ETER) · Centrale Lyon (3.094) → École centrale de Lyon
+fr · wikidata · Arts et Métiers Sciences et Technologies (6.301) → École nationale supérieure d'arts et métiers
+fr · id nacional (ETER) · Toulouse INP (4.027) → Institut national polytechnique de Toulouse
+fr · id nacional (ETER) · Université Jean Monnet (17.429) → Université Jean Monnet
+fr · id nacional (ETER) · Sciences Po (12.514) → Institut d'études politiques de Paris
+fr · id nacional (ETER) · Université Paris-Est Créteil (39.426) → Université de Paris XII
+fr · id nacional (ETER) · Avignon Université (6.270) → Université d'Avignon
+fr · wikidata · IAE Paris - Sorbonne Business School (2.368) → Institut d'administration des entreprises de Paris
+fr · id nacional (ETER) · Institut national universitaire Jean-François Champollion (4.170) → Institut national universitaire Jean-François Champollion
+fr · id nacional (ETER) · Institut national des sciences appliquées de Rouen Normandie (2.042) → Institut national des sciences appliquées de Rouen
+fr · id nacional (ETER) · Université de Versailles Saint-Quentin-en-Yvelines (13.547) → Université de Versailles-Saint-Quentin-en-Yvelines
+fr · id nacional (ETER) · Université Savoie Mont Blanc (14.162) → Université de Chambéry
+fr · id nacional (ETER) · Université Paris 1 - Panthéon Sorbonne (43.383) → Université Paris-I
+fr · id nacional (ETER) · Université de Picardie Jules Verne (28.380) → Université d'Amiens
+fr · id nacional (ETER) · Université de la Nouvelle-Calédonie (2.875) → Université de la Nouvelle-Calédonie
+fr · id nacional (ETER) · Université de Perpignan Via Domitia (8.296) → Université de Perpignan
+fr · wikidata · Université Toulouse - Jean Jaurès (30.588) → Université Toulouse-II
+fr · id nacional (ETER) · Université de Tours (26.069) → Université de Tours
+fr · id nacional (ETER) · Lyon-I Université Claude Bernard (43.970) → Université Lyon-I
+fr · id nacional (ETER) · École des hautes études en sciences sociales (2.584) → École des hautes études en sciences sociales
+fr · id nacional (ETER) · Centrale Méditerranée (1.325) → École centrale de Marseille
+fr · id nacional (ETER) · Université Lumière - Lyon 2 (27.079) → Université Lyon-II
+fr · id nacional (ETER) · La Rochelle Université (7.553) → Université de La Rochelle
+fr · id nacional (ETER) · Université de La Réunion (17.116) → Université de La Réunion
+fr · id nacional (ETER) · Université de Limoges (17.088) → Université de Limoges
+fr · id nacional (ETER) · École nationale supérieure de l'électronique et de ses applications de Cergy (782) → École nationale supérieure de l'électronique et de ses applications de Cergy
+fr · id nacional (ETER) · Université de Bordeaux (47.894) → Université de Bordeaux
+fr · id nacional (ETER) · Bordeaux INP (2.680) → Institut polytechnique de Bordeaux
+fr · id nacional (ETER) · Sciences Po Lyon (1.995) → Institut d'études politiques de Lyon
+fr · id nacional (ETER) · Université de Poitiers (27.477) → Université de Poitiers
+fr · id nacional (ETER) · Université de Caen Normandie (32.364) → Université de Caen
+fr · id nacional (ETER) · Université de Strasbourg (53.758) → Université de Strasbourg
+fr · id nacional (ETER) · Institut national des sciences appliquées Centre Val de Loire (1.685) → Institut national des sciences appliquées Centre Val de Loire
+fr · wikidata · Université de Lorraine (57.462) → Université de Lorraine
+fr · wikidata · Aix-Marseille Université (69.540) → Aix-Marseille Université
+fr · wikidata · Université des Antilles (11.709) → Université des Antilles
+fr · id nacional (ETER) · Université de Reims Champagne-Ardenne (25.132) → Université de Reims
+fr · id nacional (ETER) · Université de la Polynésie Française (2.700) → Université de la Polynésie Française
+fr · id nacional (ETER) · Université Jean Moulin - Lyon 3 (26.941) → Université Lyon-III
+fr · id nacional (ETER) · Université d'Artois (12.011) → Université d'Artois
+fr · id nacional (ETER) · Université de Guyane (3.311) → Université de Guyane
+fr · wikidata · École nationale supérieure d'ingénieurs de Caen (869) → École nationale supérieure d'ingénieurs de Caen
+fr · id nacional (ETER) · École nationale supérieure de mécanique et d'aérotechnique de Poitiers (794) → École nationale supérieure de mécanique et d'aérotechnique de Poitiers
+fr · wikidata · Sorbonne Université (59.576) → Sorbonne Université
+fr · wikidata · École nationale supérieure des arts et techniques du théâtre (203) → École nationale supérieure des arts et techniques du théâtre
+fr · id nacional (ETER) · École normale supérieure de Lyon (2.338) → École normale supérieure de Lyon
+fr · id nacional (ETER) · Université Rennes 2 (21.198) → Université Rennes-II
+fr · nombre de la ficha · École nationale supérieure Louis Lumière (147) → École nationale supérieure Louis Lumière
+fr · id nacional (ETER) · Université Paris Cité (60.288) → Université Paris Cité
+fr · id nacional (ETER) · Université du Littoral Côte d'Opale (8.714) → Université du Littoral
+fr · nombre de la ficha · École nationale des ponts et chaussées (983) → École nationale des ponts et chaussées
+fr · nombre de ETER · Université Polytechnique Hauts-de-France (12.403) → Université Polytechnique Hauts-de-France
+fr · id nacional (ETER) · Université Gustave Eiffel (15.266) → Université Gustave Eiffel
+fr · nombre de la ficha · Université de Rennes (36.287) → Université de Rennes
+fr · wikidata · Université Paris-Saclay (47.538) → Université Paris-Saclay
+fr · nombre de la ficha · Université Paris-Panthéon-Assas (23.514) → Université Paris-Panthéon-Assas
+fr · nombre de la ficha · Nantes Université (42.828) → Nantes Université
+fr · id nacional (ETER) · Université de technologie de Compiègne (4.242) → Université de technologie de Compiègne
+fr · id nacional (ETER) · Conservatoire national des arts et métiers (2.618) → Conservatoire national des arts et métiers
+fr · nombre de la ficha · Université de Mayotte (1.235) → Université de Mayotte
+fr · id nacional (ETER) · Université Côte d'Azur (31.464) → Université Côte d'Azur
+fr · nombre de la ficha · École nationale supérieure d'architecture de Clermont-Ferrand (605) → École nationale supérieure d'architecture de Clermont-Ferrand
+fr · nombre de ETER · Université de Montpellier (48.330) → Université de Montpellier
+fr · id nacional (ETER) · Université Paris Nanterre (33.015) → Université Paris Nanterre
+fr · wikidata · Université Toulouse Capitole (22.965) → Université Toulouse Capitole
+fr · nombre de la ficha · Université Bourgogne Europe (30.377) → Université Bourgogne Europe
+fr · id nacional (ETER) · École nationale supérieure d'informatique pour l'industrie et l'entreprise (523) → École nationale supérieure d'informatique pour l'industrie et l'entreprise
+fr · nombre de la ficha · Institut national supérieur de formation et de recherche pour l'éducation inclusive (441) → Institut national supérieur de formation et de recherche pour l'éducation inclusive
+fr · id nacional (ETER) · Université Paris sciences et lettres (19.690) → Université Paris sciences et lettres
+fr · nombre de ETER · Université Grenoble Alpes (55.241) → Université Grenoble Alpes
+fr · nombre de ETER · Université Clermont Auvergne (35.880) → Université Clermont Auvergne
+fr · nombre de la ficha · Nîmes université (5.855) → Nîmes université
+fr · id nacional (ETER) · CY Cergy Paris Université (26.023) → CY Cergy Paris Université
+fr · nombre de ETER · Université de Lille (77.097) → Université de Lille
+fr · nombre de la ficha · École nationale supérieure d'architecture de Paris-Malaquais (843) → École nationale supérieure d'architecture de Paris-Malaquais
+fr · nombre de la ficha · Université Marie et Louis Pasteur (25.495) → Université Marie et Louis Pasteur
+fr · wikidata · Université de technologie Tarbes Occitanie Pyrénées (2.792) → Université de technologie Tarbes Occitanie Pyrénées
+fr · nombre de la ficha · Université de Montpellier Paul-Valéry (21.874) → Université de Montpellier Paul-Valéry
+nl · nombre de ETER · Rijksuniversiteit Groningen (32.341) → Rijksuniversiteit Groningen (RUG)
+nl · nombre de ETER · Universiteit Twente (11.140) → Universiteit Twente
+nl · nombre de la ficha · Wageningen University (11.834) → Wageningen University & Research (WUR)
+nl · nombre de ETER · Theologische Universiteit Apeldoorn (157) → Theologische Universiteit Apeldoorn
+nl · nombre de ETER · Radboud Universiteit Nijmegen (23.051) → Radboud Universiteit
+nl · nombre de ETER · Hanzehogeschool Groningen (26.428) → Hanze University of Applied Sciences
+nl · nombre de ETER · Protestantse Theologische Universiteit (118) → Protestantse Theologische Universiteit (PThU)
+nl · nombre de ETER · Universiteit Maastricht (21.679) → Universiteit Maastricht
+nl · nombre de ETER · transnationale Universiteit Limburg (635) → Transnational University Limburg
+nl · nombre de ETER · Breda University of Applied Sciences (6.698) → Breda University of Applied Sciences
+nl · nombre de ETER · Technische Universiteit Eindhoven (13.793) → Technische Universiteit Eindhoven (TU/e)
+nl · nombre de la ficha · Tilburg University (18.398) → Tilburg University
+nl · nombre de ETER · Universiteit van Amsterdam (43.115) → Universiteit van Amsterdam (UvA)
+nl · nombre de ETER · Vrije Universiteit Amsterdam (30.672) → Vrije Universiteit Amsterdam (VU)
+nl · nombre de ETER · Hogeschool van Amsterdam (41.916) → Amsterdam University of Applied Sciences
+nl · nombre de ETER · Universiteit Utrecht (37.030) → Universiteit Utrecht
+nl · nombre de ETER · Universiteit voor Humanistiek (445) → Universiteit voor Humanistiek (UvH)
+nl · nombre de la ficha · Theologische Universiteit Utrecht (142) → Theological University Utrecht
+nl · nombre de ETER · Technische Universiteit Delft (25.969) → Technische Universiteit Delft (TU Delft)
+nl · nombre de ETER · Erasmus Universiteit Rotterdam (29.326) → Erasmus Universiteit Rotterdam
+nl · nombre de ETER · NHL Stenden Hogeschool (21.584) → NHL Stenden Hogeschool
+nl · nombre de ETER · Christelijke Hogeschool Windesheim (24.883) → Christelijke Hogeschool Windesheim
+nl · nombre de ETER · Aeres Hogeschool (3.323) → Aeres University of Applied Sciences
+nl · nombre de ETER · Hogeschool Van Hall Larenstein (4.413) → Van Hall Larenstein University of Applied Sciences
+nl · nombre de la ficha · Saxion Hogeschool (24.763) → Saxion Hogeschool
+nl · nombre de ETER · Hogeschool van Arnhem en Nijmegen (33.082) → HAN University of Applied Sciences
+nl · nombre de la ficha · ArtEZ (3.199) → ArtEZ
+nl · nombre de ETER · Iselinge Hogeschool (597) → Iselinge Hogeschool
+nl · nombre de ETER · Christelijke Hogeschool Ede (4.655) → Christelijke Hogeschool Ede (CHE)
+nl · nombre de la ficha · Fontys Hogeschool (38.070) → Fontys University of Applied Sciences
+nl · nombre de ETER · Hogeschool Inholland (23.706) → Hogeschool Inholland
+nl · nombre de ETER · Zuyd Hogeschool (13.264) → Zuyd Hogeschool
+nl · nombre de la ficha · HAS green academy (2.879) → HAS green academy
+nl · nombre de ETER · Avans Hogeschool (29.116) → Avans Hogeschool
+nl · nombre de ETER · Design Academy Eindhoven (784) → Design Academy Eindhoven
+nl · nombre de la ficha · Pedagogische Hogeschool De Kempel (1.227) → Pedagogische Hogeschool De Kempel
+nl · nombre de la ficha · HZ University of Applied Sciences (4.722) → HZ University of Applied Sciences
+nl · nombre de ETER · Amsterdamse Hogeschool voor de Kunsten (3.261) → Amsterdamse Hogeschool voor de Kunsten (AHK)
+nl · nombre de ETER · Gerrit Rietveld Academie (875) → Gerrit Rietveld Academie
+nl · nombre de la ficha · Hotelschool The Hague (2.438) → Hotelschool The Hague
+nl · nombre de ETER · Hogeschool Utrecht (35.019) → Hogeschool Utrecht (HU)
+nl · nombre de la ficha · Hogeschool KPZ (771) → Hogeschool KPZ
+nl · nombre de la ficha · Hogeschool Viaa (2.028) → Hogeschool Viaa
+nl · nombre de ETER · Hogeschool voor de Kunsten Utrecht (4.120) → HKU University of the Arts Utrecht
+nl · nombre de ETER · Marnix Academie (1.336) → Marnix Academie
+nl · nombre de ETER · De Haagse Hogeschool (23.689) → The Hague University of Applied Sciences
+nl · nombre de la ficha · Driestar educatief (1.507) → Driestar educatief
+nl · nombre de la ficha · Hogeschool der Kunsten Den Haag (1.688) → Hogeschool der Kunsten Den Haag (Koninklijke Academie van Beeldende Kunsten / Koninklijk Conservatorium)
+nl · nombre de ETER · Hogeschool Leiden (12.001) → Hogeschool Leiden
+nl · nombre de ETER · Hogeschool Rotterdam (37.177) → Hogeschool Rotterdam
+nl · nombre de ETER · Codarts, Hogeschool voor de Kunsten (959) → Codarts, Hogeschool voor de Kunsten
+nl · nombre de la ficha · Hogeschool Thomas More (1.183) → Hogeschool Thomas More
