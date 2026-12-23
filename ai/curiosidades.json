@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-c5f20603d9",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que tu cerebro se distrae cada pocos minutos?",
+  "dato": "Según un estudio de la Universidad de California en Irvine de 2004, tardamos una media de 23 minutos en recuperar la concentración tras una interrupción.",
+  "resumen": "Según un estudio de la Universidad de California en Irvine de 2004, tardamos una media de 23 minutos en recuperar la concentración tras una interrupción. Cada vez que cambiamos de tarea o miramos el móvil, el cerebro sufre un coste de cambio. Este esfuerzo constante agota nuestros recursos cognitivos y reduce la productividad.",
+  "fuente": "Gloria Mark et al., Universidad de California, 2004",
+  "hashtags": [
+   "psicologia",
+   "atencion",
+   "concentracion",
+   "aurzane"
+  ],
+  "fuente_id": "tema-357-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Gloria Mark et al., Universidad de California, 2004",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-23",
+  "fecha": "2026-12-23",
+  "auto": true,
+  "verificacion": "El dato del estudio de Gloria Mark sobre los 23 minutos es exacto, verificable y la explicación es rigurosa sin exageraciones."
+ },
+ {
   "id": "cur-84e7413c9a",
   "tipo": "curiosidad",
   "titulo": "¿Duele menos un pinchazo si usas esto?",
