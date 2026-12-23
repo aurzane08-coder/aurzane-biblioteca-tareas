@@ -3,6 +3,8 @@ name: Colegios - sondeo de fuentes oficiales (solo cifras)
 # No guarda nada y nunca muestra correos (el registro es público).
 on:
   workflow_dispatch:
+    inputs:
+      ronda: {description: 'vacío = ronda principal; ronda2 = Perú, Ecuador y MEN de Colombia', default: ''}
 permissions: { contents: read }
 jobs:
   sondeo:
@@ -14,6 +16,7 @@ jobs:
       SG_USER: ${{ secrets.SG_USER }}
       SG_HOST: ${{ secrets.SG_HOST }}
       SG_PORT: ${{ secrets.SG_PORT }}
+      RONDA: ${{ github.event.inputs.ronda }}
     steps:
       - uses: actions/checkout@v4
       - name: Conexión con el servidor (por si un portal bloquea a GitHub)
@@ -24,4 +27,4 @@ jobs:
       - run: |
           pip install -q openpyxl xlrd
           which 7z unar bsdtar || true; sudo apt-get install -y -qq p7zip-full unar >/dev/null 2>&1 || true
-          python3 -u colegios/sondear.py 2>&1 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g; s/\b[0-9]{1,3}(\.[0-9]{1,3}){3}\b/[ip]/g'
+          python3 -u colegios/sondear.py "$RONDA" 2>&1 | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g; s/\b[0-9]{1,3}(\.[0-9]{1,3}){3}\b/[ip]/g'

@@ -41,6 +41,44 @@ def analizar(pais, url, nombre=None):
                 if vals: print(f'   {c}: de {vals[0]} a {vals[-1]}', flush=True)
 
 
+def ronda2():
+    """Segunda ronda (23/12/2026): Perú (la página de ESCALE se arma con JavaScript), Ecuador (CKAN) y el MEN de Colombia."""
+    print('\n== pe: enlaces y scripts de ESCALE', flush=True)
+    for p in ['https://escale.minedu.gob.pe/web/inicio/padron-de-iiee', 'https://escale.minedu.gob.pe/padron-de-iiee']:
+        try: h = C.bajar(p, 90).decode('utf-8', 'replace')
+        except Exception as e: print('  ', p, str(e)[:120], flush=True); continue
+        hrefs = sorted(set(re.findall(r'''(?:href|src)=["']([^"'#]+)["']''', h)))
+        print(f'  {p}: {len(hrefs)} enlaces', flush=True)
+        for l in hrefs[:120]: print('    ', l[:180], flush=True)
+        for m in sorted(set(re.findall(r'''["'](https?://[^"'\s]*(?:api|ws|padron|Padron|descarg|zip|rar)[^"'\s]*)["']''', h)))[:40]: print('    url en página:', m[:180])
+        for js_ in [urllib.parse.urljoin(p, l) for l in hrefs if l.endswith('.js') or '.js?' in l][:12]:
+            try: t = C.bajar(js_, 60).decode('utf-8', 'replace')
+            except Exception: continue
+            ms = sorted(set(re.findall(r'''["'`]([^"'`\s]{0,120}(?:[Pp]adr[oó]n|\.zip|\.rar|\.dbf|[Bb]ases de datos|/api/|-ws/)[^"'`\s]{0,120})["'`]''', t)))
+            if ms: print(f'   {js_[:120]}: ' + ' | '.join(m[:160] for m in ms[:40]), flush=True)
+    print('\n== ec: CKAN del Ministerio de Educación', flush=True)
+    base = 'https://www.datosabiertos.gob.ec'
+    for q in ['organization:ministerio-de-educacion', 'mineduc instituciones', 'registro administrativo mineduc']:
+        try: d = C.js(f'{base}/api/3/action/package_search?' + urllib.parse.urlencode({'q': q, 'rows': 30}))['result']['results']
+        except Exception as e: print('  ', q, str(e)[:140], flush=True); continue
+        for p in d:
+            print(f"  {p.get('name')} | {p.get('title', '')[:70]} | mod {str(p.get('metadata_modified'))[:10]}", flush=True)
+            for r in p.get('resources', [])[-3:]:
+                print(f"     {r.get('name', '')[:70]} | {r.get('format')} | {str(r.get('last_modified') or r.get('created'))[:10]} | {str(r.get('url'))[:150]}", flush=True)
+        break
+    for u in ['https://educacion.gob.ec/datos-abiertos/', 'https://educacion.gob.ec/amie/']:
+        try: print('  ', u, len(C.bajar(u, 60)), 'bytes', flush=True)
+        except Exception as e: print('  ', u, str(e)[:100], flush=True)
+    print('\n== co: conjuntos del MEN', flush=True)
+    for q in ['MEN_ESTABLECIMIENTOS_EDUCATIVOS', 'establecimientos educativos preescolar básica media']:
+        try: d = C.js('https://www.datos.gov.co/api/catalog/v1?' + urllib.parse.urlencode({'q': q, 'only': 'dataset', 'limit': 20}))
+        except Exception as e: print('  ', str(e)[:140]); continue
+        for x in d.get('results', []):
+            r = x['resource']
+            cm = [c for c in r.get('columns_name') or [] if re.search(r'mail|correo', c, re.I)]
+            print(f"  {r['id']} | {r.get('name', '')[:80]} | datos {str(r.get('data_updated_at'))[:10]} | correo {cm} | {str(r.get('attribution'))[:50]}", flush=True)
+
+
 def main():
     for pais, (pags, filtro) in PAGINAS.items():
         print(f'\n== {pais}', flush=True)
@@ -76,4 +114,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    ronda2() if 'ronda2' in sys.argv else main()
