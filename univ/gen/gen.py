@@ -1359,7 +1359,8 @@ def _eter_datos(u, clave):
         P, en_p = _periodo(fu, cur)
         notas = fu.get('notas') or {}
         def nota(k): return ' ' + notas[k] if notas.get(k) else f' {P}.'
-        cajas.append(('🎓', aprox(est), fu['est_txt'], f'{fu.get("est_exp") or ""} {P}.'.strip()))
+        _ex = fu.get('est_exp') or ''
+        cajas.append(('🎓', aprox(est), fu['est_txt'], (_ex if cur and cur in _ex else f'{_ex} {P}.').strip()))
         if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', f'Hacen su tesis doctoral aquí. {P}.'))
         if nc.get('int') and est >= 50:
             pc = round(nc['int'] / est * 100)
@@ -1369,15 +1370,15 @@ def _eter_datos(u, clave):
             if 1 <= pc <= 99: cajas.append(('👩‍🎓', f'{pc} %', 'mujeres entre sus estudiantes', f'{pc} de cada 100 estudiantes son mujeres. {P}.'))
         # 23/12/2026 (América Latina): nuevo ingreso, demanda, titulados, egresados y profesorado de la misma fuente oficial
         nue, sol, adm, plz, tit, egr, pdi_n = (nc.get(k) or 0 for k in ('nue', 'sol', 'adm', 'plz', 'tit', 'egr', 'pdi'))
-        if nue: cajas.append(('🆕', aprox(nue), 'estudiantes de primer ingreso', 'Empezaron a estudiar aquí ese periodo.' + nota('nue')))
+        if nue: cajas.append(('🆕', aprox(nue), 'estudiantes de primer ingreso', notas.get('nue') or f'Empezaron a estudiar aquí {en_p}.'))
         if sol and plz and sol >= 20:
             r = sol / plz
-            if 0.2 <= r <= 60: cajas.append(('🎯', f'{str(round(r, 1)).replace(".", ",")}', 'solicitudes por cada lugar', f'Recibió {mas(sol)} solicitudes de ingreso para {mas(plz)} lugares ofertados.' + nota('sol')))
+            if 0.2 <= r <= 60: cajas.append(('🎯', str(round(r, 2) if r < 1 else round(r, 1)).replace('.', ','), 'solicitudes por cada lugar', f'Recibió {mas(sol)} solicitudes de ingreso para {mas(plz)} lugares ofertados.' + nota('sol')))
         elif sol and adm and sol >= 20 and adm <= sol:
             pc = round(adm / sol * 100)
             if pc >= 1: cajas.append(('🎯', f'{pc} %', 'de los aspirantes fueron admitidos', f'Se inscribieron {mas(sol)} aspirantes y fueron admitidos {mas(adm)}.' + nota('sol')))
-        if tit: cajas.append(('📜', aprox(tit), 'titulados en un año', (notas.get('tit') or 'Obtuvieron su título en ese año.') + ('' if notas.get('tit') else f' {P}.')))
-        if egr and not tit: cajas.append(('🏁', aprox(egr), 'egresados en un año', (notas.get('egr') or 'Terminaron sus estudios en ese año.') + ('' if notas.get('egr') else f' {P}.')))
+        if tit: cajas.append(('📜', aprox(tit), 'titulados en un año', notas.get('tit') or f'Obtuvieron su título {en_p}.'))
+        if egr and not tit: cajas.append(('🏁', aprox(egr), 'egresados en un año', notas.get('egr') or f'Terminaron sus estudios {en_p}.'))
         if nc.get('ead') and est >= 50:   # 23/12/2026 (Brasil): estudiantes a distancia
             pc = round(nc['ead'] / est * 100)
             if pc >= 1: cajas.append(('💻', f'{pc} %', 'estudian a distancia', f'{pc} de cada 100 estudiantes siguen sus estudios en línea, sin ir a clase cada día. {P}.'))
@@ -1389,8 +1390,8 @@ def _eter_datos(u, clave):
             r = est / pdi_n
             if 2 <= r <= 150 and est >= 50 and pdi_n >= 5 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.'))
         fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
-        if nue and tit: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y se titulan unos {fmt(_abajo(tit))}.')
-        elif nue and egr: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y terminan sus estudios unos {fmt(_abajo(egr))}.')
+        if nue >= 20 and tit >= 20: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y se titulan unos {fmt(_abajo(tit))}.')
+        elif nue >= 20 and egr >= 20: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y terminan sus estudios unos {fmt(_abajo(egr))}.')
         if sol and plz and sol >= 20 and 0.2 <= sol / plz <= 60:
             r = sol / plz
             fr.append('Hay muchas más solicitudes que lugares, así que entrar es muy competido.' if r >= 5 else 'Hay más solicitudes que lugares: una competencia media.' if r >= 1.5 else 'Suele haber lugares para casi todos los que lo solicitan.')

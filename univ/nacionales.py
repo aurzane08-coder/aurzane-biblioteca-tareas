@@ -555,7 +555,7 @@ CO_TIPOS = [('est', r'matriculad', r'primer'), ('nue', r'primer curso', None), (
 
 def fuente_co():
     meta = {'nombre': 'SNIES, Ministerio de Educación Nacional de Colombia (bases consolidadas)', 'corta': 'el SNIES del Ministerio de Educación Nacional de Colombia',
-            'url': CO_BASES, 'licencia': 'datos abiertos del Ministerio de Educación Nacional (reutilización citando la fuente, Ley 1712 de 2014)', 'periodo': 'año',
+            'url': CO_BASES, 'licencia': 'datos abiertos del Ministerio de Educación Nacional, reutilizables citando la fuente según la Ley 1712 de 2014', 'periodo': 'año',
             'est_txt': 'estudiantes matriculados', 'est_exp': 'Pregrado y posgrado, en el segundo semestre del año.'}
     h = texto(pedir(CO_BASES, t=120))
     base = re.search(r'<base[^>]+href="([^"]+)"', h, re.I)
@@ -736,7 +736,11 @@ def fuente_ec():
 
 FUENTES = {'fr': fuente_fr, 'nl': fuente_nl, 'it': fuente_it, 'gb': fuente_gb, 'es': fuente_es,
            'mx': fuente_mx, 'co': fuente_co, 'pe': fuente_pe, 'ec': fuente_ec}
-POR_DEFECTO = ['fr', 'nl']   # it, gb y es no responden desde GitHub (ver arriba)
+POR_DEFECTO = ['fr', 'nl', 'mx', 'co']   # it, gb y es no responden desde GitHub; pe y ec, apagados (ver abajo)
+# Prueba del 23/12/2026 desde GitHub: México (ANUIES) y Colombia (SNIES) se bajan bien. Perú: SUNEDU solo publica en
+# datosabiertos.gob.pe licenciamiento, programas y carnés universitarios, no matrícula ni docentes por universidad (sus
+# estadísticas del SIBE no son datos abiertos descargables): queda listo por si los publica. Ecuador: datosabiertos.gob.ec
+# responde 403 a GitHub (cortafuegos de CloudFront, también con curl) y el SNIESE solo ofrece visores interactivos: listo y apagado.
 
 # ================================================================ Brasil (23/12/2026)
 # INEP, Censo da Educação Superior, microdatos (download.inep.gov.br). Los datos abiertos del INEP se publican bajo la licencia
