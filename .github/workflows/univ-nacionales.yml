@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       paises:
-        description: 'Países (fr nl it gb es); vacío = todos'
+        description: 'Países (fr nl it gb es); vacío = fr nl (it, gb y es no responden desde GitHub)'
         required: false
         default: ''
   schedule:

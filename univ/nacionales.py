@@ -12,6 +12,10 @@ sobre ETER (cuyo último año completo es 2020; univ/eter.py). Cada fuente es la
       PC-Axis), matriculados por universidad. Reutilización autorizada citando la fuente (Ley 37/2007 y aviso legal del Ministerio).
 
 La red de las sesiones de trabajo bloquea esos dominios: todo se descarga en GitHub (univ-nacionales.yml, cada mes, día 12).
+Prueba del 23/12/2026 desde GitHub: Francia y Países Bajos se bajan bien. Italia (dati-ustat.mur.gov.it) y España
+(ciencia.gob.es, estadisticas.universidades.gob.es) no aceptan conexiones desde GitHub (la conexión TCP no llega a abrirse) y
+HESA responde 403 (protección anti-robots de Cloudflare, también con curl): por eso por defecto solo se piden fr y nl (POR_DEFECTO).
+El código de it, gb y es se queda listo: si algún día responden, basta con lanzar el workflow con «it gb es».
 Emparejamiento estricto con las fichas (nada de parecidos; si dos métodos discrepan o dos registros dan la misma ficha, fuera):
   1. Wikidata (Francia trae el identificador Wikidata de cada centro; la ficha lo tiene por OpenAlex), único en los dos lados.
   2. Identificador nacional (UAI, BRIN, código MUR, UKPRN, código de universidad) → institución de ETER (BAS.NATID del volcado
@@ -405,6 +409,7 @@ def fuente_es():
 
 
 FUENTES = {'fr': fuente_fr, 'nl': fuente_nl, 'it': fuente_it, 'gb': fuente_gb, 'es': fuente_es}
+POR_DEFECTO = ['fr', 'nl']   # it, gb y es no responden desde GitHub (ver arriba)
 
 
 # ================================================================ puente con ETER (identificador nacional)
@@ -485,7 +490,7 @@ def fmt(x): return f'{x:,}'.replace(',', '.')
 
 
 def main():
-    paises = [a for a in sys.argv[1:] if a in FUENTES] or list(FUENTES)
+    paises = [a for a in sys.argv[1:] if a in FUENTES] or POR_DEFECTO
     pags = json.load(open(os.path.join(D, 'universidades_paginas.json'), encoding='utf-8'))
     fichas = {}
     for x in pags:
