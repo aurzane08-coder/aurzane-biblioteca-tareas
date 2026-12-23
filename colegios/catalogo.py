@@ -59,6 +59,28 @@ def bajar(url, t=120):
 def js(url, t=60): return json.loads(bajar(url, t))
 
 
+def dbf(b):
+    """Lector mínimo de DBF (dBase III): devuelve (columnas, filas) como texto."""
+    import struct
+    nfil, lcab, lreg = struct.unpack('<IHH', b[4:12])
+    campos, p = [], 32
+    while p < lcab - 1 and b[p] != 0x0D:
+        campos.append((b[p:p + 11].split(b'\0')[0].decode('latin-1').strip(), b[p + 16])); p += 32
+    cab = [c for c, _ in campos]
+    cod = 'utf-8'
+    try: b[lcab:lcab + min(len(b) - lcab, 2_000_000)].decode('utf-8')
+    except UnicodeDecodeError: cod = 'latin-1'
+    filas = []
+    for i in range(nfil):
+        r = b[lcab + i * lreg: lcab + (i + 1) * lreg]
+        if len(r) < lreg or r[:1] == b'*': continue
+        q, f = 1, {}
+        for c, ln in campos:
+            f[c] = r[q:q + ln].decode(cod, 'replace').strip(); q += ln
+        filas.append(f)
+    return cab, filas
+
+
 def tablas(b, nombre):
     """Devuelve una lista de (columnas, filas) de un CSV, XLS(X) o ZIP."""
     n = (nombre or '').lower()
@@ -68,6 +90,8 @@ def tablas(b, nombre):
         for m in z.namelist():
             if re.search(r'\.(csv|txt|xlsx|xls|dbf)$', m, re.I): out += tablas(z.read(m), m)
         return out
+    if n.endswith('.dbf'):   # 23/12/2026: el padrón de Perú (ESCALE) viene en DBF dentro del ZIP
+        return [dbf(b)]
     if n.endswith('.xlsx') or b[:2] == b'PK':
         import openpyxl
         wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
