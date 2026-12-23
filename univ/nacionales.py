@@ -1083,7 +1083,7 @@ def fuente_de():
     url = de_xlsx()
     meta = {'nombre': 'Statistisches Bundesamt (Destatis), Statistik der Studierenden', 'corta': 'la Oficina Federal de Estadística de Alemania (Destatis)',
             'url': DE_PAG, 'licencia': 'reutilización libre, también comercial, citando la fuente (Statistisches Bundesamt, Destatis)',
-            'est_txt': 'estudiantes matriculados', 'est_exp': 'Todos los niveles, incluido el doctorado si se matricula. Semestre de invierno.',
+            'est_txt': 'estudiantes matriculados', 'est_exp': 'Todos los niveles, también el doctorado si el doctorando se matricula.',
             'int_txt': 'estudiantes con nacionalidad extranjera', 'int_exp': 'tienen nacionalidad extranjera (también quienes hicieron el bachillerato en Alemania)',
             'notas': {'nue': 'Empezaron sus estudios universitarios aquí, en su primer semestre, en el semestre de invierno.'}}
     wb = openpyxl.load_workbook(io.BytesIO(pedir(url, t=300)), read_only=True, data_only=True)
@@ -1174,6 +1174,20 @@ def fuente_ca():
 
 
 FUENTES['ca'] = fuente_ca
+
+# Prueba del 23/12/2026 desde GitHub: Alemania (252 fichas, semestre de invierno 2025-26), Canadá (171 fichas, curso 2024-25) y el
+# licenciamiento de Perú (corte del 25/11/2026, 105 universidades licenciadas) se bajan bien: entran en la descarga mensual.
+POR_DEFECTO += ['de', 'ca', 'pe']
+# Descartados el 23/12/2026 (ver también el informe de esa fecha):
+#  · Portugal: la DGEEC publica los inscritos por centro en dados.gov.pt (dominio público), pero el conjunto se quedó en 2017/18 y
+#    su servidor (w3.dgeec.mec.pt) no responde desde GitHub; las cifras más recientes solo están en informes PDF o en el portal nuevo.
+#  · Turquía: YÖK (istatistik.yok.gov.tr) no publica ninguna licencia ni condiciones de reutilización: no se usa.
+#  · India: AISHE solo publica en abierto (Open Government License India) el directorio de instituciones, sin matrícula por centro.
+#  · Australia: education.gov.au no responde desde GitHub (la conexión se corta); su licencia sería CC BY 4.0.
+#  · Reino Unido por otra vía: la Office for Students publica las cifras por centro con la Open Government Licence v3 (solo
+#    Inglaterra), pero solo con el UKPRN, sin nombre, y el puente de ETER usa el código de HESA: haría falta una tabla UKPRN → ficha.
+#  · España: datos.gob.es solo tiene matrícula por universidad de algunas comunidades (Canarias, Comunidad de Madrid) y la web del
+#    Ministerio (EDUCAbase, QEDU) no acepta conexiones desde GitHub: sigue apagada.
 
 
 # ================================================================ puente con ETER (identificador nacional)
