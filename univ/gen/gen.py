@@ -1319,10 +1319,17 @@ _ETER_GMAX = {3: 'Ofrece doctorado', 2: 'Estudios hasta máster', 1: 'Estudios h
 _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
 NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
+# Chile (23/12/2026): sin el SIES (licencia CC BY-NC, no comercial; ver univ/nacionales.py). Solo cifras de admisión del DEMRE
+# (CC BY): vacantes, postulaciones en primera preferencia y matriculados por el Sistema de Acceso (univ/chile_cifras.py).
+# No traen el total de estudiantes: el bloque sale con esas cifras y sin la de estudiantes.
+_CLC = cargar_json('chile_cifras.json') or {}
+if (_CLC.get('fuente') or {}).get('nombre') and _CLC.get('universidades'):
+    NAC_F['cl'] = _CLC['fuente']
+    NAC.update({c: v for c, v in _CLC['universidades'].items() if c not in NAC and v.get('f') == 'cl' and (v.get('nue') or v.get('sol'))})
 _NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
-_NAC_SIGLA.update({'br': 'el INEP', 'ar': 'la SPU', 'cl': 'el SIES'})
+_NAC_SIGLA.update({'br': 'el INEP', 'ar': 'la SPU', 'cl': 'el DEMRE'})
 _NAC_PUESTO = {}
-for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
+for _cl in sorted((k for k in NAC if NAC[k].get('est')), key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)
 
 
@@ -1359,13 +1366,13 @@ def _eter_datos(u, clave):
     usa_eter = False
     A, AE = {}, {}   # 23/12/2026: las mismas cifras sin redondear, para la app (cifras_app); AE = las que vienen de ETER junto a las nacionales
     if nc:
-        est, doc = nc['est'], nc.get('doc') or 0
+        est, doc = nc.get('est') or 0, nc.get('doc') or 0   # Chile (DEMRE) no trae el total de estudiantes
         cur = nc.get('curso') or fu.get('curso') or ''
         P, en_p = _periodo(fu, cur)
         notas = fu.get('notas') or {}
         def nota(k): return ' ' + notas[k] if notas.get(k) else f' {P}.'
         _ex = fu.get('est_exp') or ''
-        cajas.append(('🎓', aprox(est), fu['est_txt'], (_ex if cur and cur in _ex else f'{_ex} {P}.').strip())); A['est'] = est
+        if est: cajas.append(('🎓', aprox(est), fu['est_txt'], (_ex if cur and cur in _ex else f'{_ex} {P}.').strip())); A['est'] = est
         if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', f'Hacen su tesis doctoral aquí. {P}.')); A['doc'] = doc
         if nc.get('int') and est >= 50:
             pc = round(nc['int'] / est * 100)
@@ -1375,6 +1382,8 @@ def _eter_datos(u, clave):
             if 1 <= pc <= 99: cajas.append(('👩‍🎓', f'{pc} %', 'mujeres entre sus estudiantes', f'{pc} de cada 100 estudiantes son mujeres. {P}.')); A['muj'] = pc
         # 23/12/2026 (América Latina): nuevo ingreso, demanda, titulados, egresados y profesorado de la misma fuente oficial
         nue, sol, adm, plz, tit, egr, pdi_n = (nc.get(k) or 0 for k in ('nue', 'sol', 'adm', 'plz', 'tit', 'egr', 'pdi'))
+        if plz and fu.get('plz_caja'):   # 23/12/2026 (Chile): las vacantes de primer año, en su propia caja
+            cajas.append(('🪑', aprox(plz), 'plazas para primer año', notas.get('plz') or f'Lugares ofertados {en_p}.')); A['plz'] = plz
         if nue: cajas.append(('🆕', aprox(nue), 'estudiantes de primer ingreso', notas.get('nue') or f'Empezaron a estudiar aquí {en_p}.')); A['nue'] = nue
         if sol and plz and sol >= 20:
             r = sol / plz
@@ -1394,7 +1403,11 @@ def _eter_datos(u, clave):
                 if pc >= 1: cajas.append(('🎖️', f'{pc} %', 'de sus profesores son doctores', f'{pc} de cada 100 profesores tienen doctorado.' + nota('pdi'))); A['pdr'] = pc
             r = est / pdi_n
             if 2 <= r <= 150 and est >= 50 and pdi_n >= 5 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.')); A['rat'] = round(r)
-        fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
+        if est: fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
+        else:   # 23/12/2026 (Chile): solo cifras de admisión
+            _pa = [x for x in ((f'ofreció {mas(plz)} plazas de primer año' if plz else ''), (f'recibió {mas(sol)} postulaciones válidas en primera preferencia' if sol else ''),
+                               (f'matriculó a {mas(nue)} estudiantes nuevos en ese proceso' if nue else '')) if x]
+            if _pa: fr.append(f'Según los datos oficiales {_de(fu["corta"])}, en el Proceso de Admisión {cur}, {u["nombre"]} ' + (', '.join(_pa[:-1]) + ' y ' + _pa[-1] if len(_pa) > 1 else _pa[0]) + '.')
         if nue >= 20 and tit >= 20: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y se titulan unos {fmt(_abajo(tit))}.')
         elif nue >= 20 and egr >= 20: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y terminan sus estudios unos {fmt(_abajo(egr))}.')
         if sol and plz and sol >= 20 and 0.2 <= sol / plz <= 60:

@@ -3,12 +3,14 @@ name: Universidades Europa (cifras nacionales)
 # Países Bajos (DUO, CC0), Italia (MUR USTAT, dominio público), Reino Unido (HESA, CC BY 4.0) y España (Ministerio, SIIU).
 # América Latina (23/12/2026): México (ANUIES, formato 911), Colombia (SNIES), Perú (SUNEDU) y Ecuador (SENESCYT).
 # Las baja univ/nacionales.py, las empareja con las fichas y guarda solo las cifras que se muestran en univ/data/nacionales.json.
+# Chile (23/12/2026): sin el SIES (licencia CC BY-NC, no comercial); solo cifras de admisión del DEMRE (CC BY), univ/chile_cifras.py.
+#   Con paises = «cl» solo se rehace Chile.
 # La publicación nocturna del portal (univ-publicar.yml) las recoge sola. Cada mes, el día 12.
 on:
   workflow_dispatch:
     inputs:
       paises:
-        description: 'Países (fr nl it gb es mx co pe ec); vacío = los que responden (ver POR_DEFECTO en univ/nacionales.py)'
+        description: 'Países (fr nl it gb es mx co pe ec br ar; cl = solo Chile); vacío = los que responden (ver POR_DEFECTO en univ/nacionales.py) y Chile'
         required: false
         default: ''
   schedule:
@@ -29,19 +31,30 @@ jobs:
           NAC_CRUDO: ${{ runner.temp }}/nac-crudo
         run: |
           pip install -q openpyxl
-          python3 -u univ/nacionales.py ${{ github.event.inputs.paises }}
+          P="${{ github.event.inputs.paises }}"
+          if [ "$P" != "cl" ]; then python3 -u univ/nacionales.py $P && touch "$RUNNER_TEMP/nac.hecho"; fi
+      - name: Chile, cifras de admisión del DEMRE (CC BY)
+        if: github.event.inputs.paises == '' || contains(github.event.inputs.paises, 'cl')
+        env:
+          CL_CRUDO: ${{ runner.temp }}/cl-crudo
+        run: |
+          pip install -q pypdf || true
+          python3 -u univ/chile_cifras.py && cp univ/data/chile_cifras.json univ/data/chile_cifras.log "$RUNNER_TEMP/" 2>/dev/null || true
       - name: Guardar
         run: |
           git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
           # se vuelve a la versión más reciente de main y solo se cambian los países de esta ejecución (nacionales.py --fusionar)
-          cp univ/data/nacionales.json "$RUNNER_TEMP/nac.json"; cp univ/data/nacionales.log "$RUNNER_TEMP/nac.log"
+          if [ -f "$RUNNER_TEMP/nac.hecho" ]; then cp univ/data/nacionales.json "$RUNNER_TEMP/nac.json"; cp univ/data/nacionales.log "$RUNNER_TEMP/nac.log"; fi
           cp univ/data/eter_natid.json "$RUNNER_TEMP/natid.json" 2>/dev/null || true
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 univ/nacionales.py --fusionar "$RUNNER_TEMP/nac.json"
-            cp "$RUNNER_TEMP/nac.log" univ/data/nacionales.log
+            if [ -f "$RUNNER_TEMP/nac.hecho" ]; then
+              python3 univ/nacionales.py --fusionar "$RUNNER_TEMP/nac.json"
+              cp "$RUNNER_TEMP/nac.log" univ/data/nacionales.log
+            fi
+            if [ -f "$RUNNER_TEMP/chile_cifras.json" ]; then cp "$RUNNER_TEMP/chile_cifras.json" "$RUNNER_TEMP/chile_cifras.log" univ/data/; fi
             if [ -f "$RUNNER_TEMP/natid.json" ]; then cp "$RUNNER_TEMP/natid.json" univ/data/eter_natid.json; fi
-            git add univ/data/nacionales.json univ/data/nacionales.log univ/data/eter_natid.json 2>/dev/null || true
+            git add univ/data/nacionales.json univ/data/nacionales.log univ/data/eter_natid.json univ/data/chile_cifras.json univ/data/chile_cifras.log 2>/dev/null || true
             if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
             git commit -qm "univ: cifras oficiales nacionales"
             git push -q && break; sleep 7

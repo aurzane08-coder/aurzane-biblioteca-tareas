@@ -9,7 +9,8 @@ la fuente. El script lo comprueba en cada ejecución: si la licencia deja de per
 De sus tres bases (oferta definitiva de programas, postulaciones y matrícula) salen, por universidad del Sistema de Acceso:
   plz  vacantes regulares de primer año (1.º y 2.º semestre) de todas sus carreras;
   sol  postulaciones válidas en primera preferencia (vía regular);
-  nue  estudiantes que se matricularon en primer año a través del Sistema de Acceso (todas las vías del sistema).
+  nue  estudiantes nuevos de primer año de la base de matrícula del proceso (todas sus vías de ingreso; el diccionario del DEMRE
+       no explica los códigos de VIA_INGRESO, así que no se separan). Puede no incluir a quien entró por vías propias de la universidad.
 Solo entran las universidades del Sistema de Acceso (unas 47): IP, CFT y academias no admiten por la PAES.
 Emparejamiento: código de la institución en el código de carrera de la oferta (I<código>S...), el mismo código oficial que tienen
 las fichas (universidades_paginas.json, 8.º campo); nada por parecido de nombre.
@@ -175,7 +176,7 @@ def main():
               'corta': 'el DEMRE y el Ministerio de Educación de Chile', 'url': PAG,
               'licencia': f'{"CC BY" if lid.startswith("cc-by") else ltit}, según el catálogo oficial datos.gob.cl', 'periodo': 'año', 'curso': str(anio),
               'est_txt': 'estudiantes', 'est_exp': '', 'plz_caja': True, 'registros': len(regs), 'fichas': len(out), 'descarga': str(HOY),
-              'notas': {'nue': f'Se matricularon en primer año en {anio} a través del Sistema de Acceso (PAES). No incluye otras vías de admisión propias de la universidad.',
+              'notas': {'nue': f'Estudiantes nuevos de primer año en la base de matrícula del Proceso de Admisión {anio} (PAES). Puede no incluir a quien entró por vías propias de la universidad.',
                         'sol': f'Cuenta las postulaciones válidas en primera preferencia del Proceso de Admisión {anio}.',
                         'plz': f'Vacantes regulares de primer año de todas sus carreras en el Proceso de Admisión {anio}.'}}
     if not out: p('::warning::Chile: ninguna ficha emparejada; se conservan los datos anteriores'); return guardar_log()
