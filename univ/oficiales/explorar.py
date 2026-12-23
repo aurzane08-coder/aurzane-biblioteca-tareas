@@ -283,6 +283,41 @@ def latam1c():
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1c':
     latam1c(); sys.exit(0)
 
+def latam1d():
+    """Cuarta vuelta (23/12/2026): contenido de los anuarios de estadísticas universitarias de Argentina (SPU) y su licencia."""
+    import io, zipfile, openpyxl
+    t, _ = get('https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones/anuarios', 3000000)
+    for m in re.findall(r'[^<>]{0,250}(?:licen|Creative|Reconocimiento|CC BY)[^<>]{0,250}', t, re.I)[:6]: print('AR licencia?', re.sub(r'\s+', ' ', m).strip())
+    for h in re.findall(r'href="([^"]*creativecommons[^"]*)"', t): print('AR cc', h)
+    for u in ('https://www.argentina.gob.ar/sites/default/files/2020/04/adelanto_anuario_24_14-08.zip', 'https://www.argentina.gob.ar/sites/default/files/rv_anuario_finales_todos.zip',
+              'https://www.argentina.gob.ar/sites/default/files/2020/04/anuario_csv_2022.zip'):
+        try: b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=600).read()
+        except Exception as ex: print('\n===== AR', u, ex); continue
+        z = zipfile.ZipFile(io.BytesIO(b))
+        print(f'\n===== AR {u} ({len(b)} bytes): {len(z.namelist())} archivos')
+        for i in z.infolist(): print('   ', i.filename, i.file_size)
+        vistos = 0
+        for i in z.infolist():
+            fn = i.filename
+            if not re.search(r'instituc|univers|estudiant|egres|inscript|ingres|docent|cargo', fn, re.I) or vistos >= 14: continue
+            raw = z.read(fn); vistos += 1
+            if fn.lower().endswith(('.csv', '.txt')):
+                print(f'\n----- {fn}\n' + raw[:1800].decode('utf-8', 'replace'))
+            elif fn.lower().endswith(('.xlsx', '.xlsm')):
+                try:
+                    wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
+                    for ws in wb.worksheets[:3]:
+                        print(f'\n----- {fn} hoja {ws.title} {ws.max_row}x{ws.max_column}')
+                        for f in ws.iter_rows(max_row=14, values_only=True):
+                            if any(x is not None for x in f): print('  ', [x for x in f][:16])
+                except Exception as ex: print(fn, ex)
+            elif fn.lower().endswith('.zip'):
+                z2 = zipfile.ZipFile(io.BytesIO(raw)); print(f'\n----- {fn} (zip):', [(x.filename, x.file_size) for x in z2.infolist()][:40])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1d':
+    latam1d(); sys.exit(0)
+
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
     ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
