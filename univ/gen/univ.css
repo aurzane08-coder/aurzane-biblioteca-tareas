@@ -214,6 +214,7 @@ section.bloque{padding:52px 0 0}
 .cta{border-radius:var(--radio);padding:20px;color:#fff;background:radial-gradient(120% 140% at 100% 0%,var(--n3),var(--n1))}
 .cta b{display:block;font-size:1.1rem;margin-bottom:4px} .cta p{margin:0 0 12px;color:#d3daf7;font-size:.92rem}
 .fuente{font-size:.82rem;color:var(--text-dim);margin-top:24px;border-top:1px solid var(--border);padding-top:14px}
+.fuentes-l{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 8px}.fuentes-l li{background:color-mix(in srgb,var(--accent-text,#2b3fb8) 8%,transparent);border-radius:999px;padding:3px 11px}.fuentes-l a{text-decoration:none;font-weight:600}
 
 /* mi lista */
 .comp{overflow-x:auto;background:var(--surface);border:1px solid var(--border);border-radius:var(--radio)}

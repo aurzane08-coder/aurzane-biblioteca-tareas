@@ -45,8 +45,9 @@ FUENTES = {
     'nl': {'en': ('DUO, Dutch Ministry of Education (Open Onderwijsdata)', 'CC0', 'students', 'Enrolled students.')},
     'it': {'en': ('USTAT, Italian Ministry of University and Research', 'IODL 2.0', 'students', 'Enrolled students.')},
 }
-SIGLA = {'br': 'INEP', 'gb': 'HESA', 'es': 'SIIU', 'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'mx': 'ANUIES', 'co': 'SNIES', 'cl': 'DEMRE'}
-PAIS_EN = {'Brasil': 'Brazil', 'España': 'Spain', 'Reino Unido': 'the UK', 'Irlanda': 'Ireland', 'Francia': 'France', 'Italia': 'Italy', 'Países Bajos': 'the Netherlands'}
+SIGLA = {'br': 'INEP', 'gb': 'HESA', 'es': 'SIIU', 'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'mx': 'ANUIES', 'co': 'SNIES', 'cl': 'DEMRE', 'ca': 'Statistics Canada', 'de': 'Destatis', 'au': 'the Department of Education'}
+PAIS_EN = {'Brasil': 'Brazil', 'España': 'Spain', 'Reino Unido': 'the UK', 'Irlanda': 'Ireland', 'Francia': 'France', 'Italia': 'Italy', 'Países Bajos': 'the Netherlands',
+           'Canadá': 'Canada', 'Australia': 'Australia', 'Nueva Zelanda': 'New Zealand', 'Alemania': 'Germany', 'Estados Unidos': 'the US'}
 ETER_LIC = {'en': 'European Tertiary Education Register, now EHESO, European Commission; licence CC BY 4.0',
             'pt': 'European Tertiary Education Register, hoje EHESO, Comissão Europeia; licença CC BY 4.0'}
 # rasgos de ETER (códigos en bruto de _eter_datos(...)['app']['et'])
@@ -130,34 +131,45 @@ def datos_oficiales(G, u, clave, lg):
                                    'Counting all teaching staff. The fewer, the easier it is to get personal attention.' if en else 'Contando todo o corpo docente. Quanto menos, mais fácil ter atenção individual.'))
     if len(cajas) < 2: return None
     nom = u['nombre']
+    # 23/12/2026: frases cortas con las cifras propias y la comparación con su país y su ciudad (perfil.py); antes, frases largas
+    # iguales en todas las fichas («According to the official data that the UK reports to the European Tertiary...»)
+    pslug = clave.split('/')[0]
     if nc:
-        nm = ft[0] if ft else fu.get('nombre', '')
+        sig = SIGLA.get(nc['f'], ft[0] if ft else fu.get('nombre', ''))
         if est:
-            fr.append((f'According to official data from {SIGLA.get(nc["f"], nm)}, {en_p} {nom} had {mas(est, lg)} {est_txt}' + (f' and {mas(doc, lg)} doctoral students.' if A.get('doc') else '.')) if en else
-                      (f'Segundo os dados oficiais do {SIGLA.get(nc["f"], nm)}, {en_p} {nom} tinha {mas(est, lg)} {est_txt}' + (f' e {mas(doc, lg)} doutorandos.' if A.get('doc') else '.')))
+            fr.append((f'{sig} counted {mas(est, lg)} {est_txt} at {nom} {en_p}' + (f', plus {mas(doc, lg)} doctoral students.' if A.get('doc') else '.')) if en else
+                      (f'O {sig} contou {mas(est, lg)} {est_txt} em {nom} {en_p}' + (f', além de {mas(doc, lg)} doutorandos.' if A.get('doc') else '.')))
         nue, tt = nc.get('nue') or 0, nc.get('tit') or 0
         if nue >= 20 and tt >= 20:
-            fr.append(f'Every year about {num(_abajo(nue), lg)} new students start and about {num(_abajo(tt), lg)} graduate.' if en else
-                      f'Todo ano começam cerca de {num(_abajo(nue), lg)} novos estudantes e se formam cerca de {num(_abajo(tt), lg)}.')
+            r = round(tt / nue * 100)
+            fr.append((f'About {num(_abajo(nue), lg)} new students start each year and {num(_abajo(tt), lg)} graduate'
+                       + (f', roughly {r} graduates for every 100 newcomers.' if 20 <= r <= 150 else '.')) if en else
+                      (f'Cerca de {num(_abajo(nue), lg)} novos estudantes entram por ano e {num(_abajo(tt), lg)} se formam'
+                       + (f', uns {r} formados para cada 100 ingressantes.' if 20 <= r <= 150 else '.')))
         sol, plz = nc.get('sol') or 0, nc.get('plz') or 0
         if sol and plz and sol >= 20 and 0.2 <= sol / plz <= 60:
             r = sol / plz
-            fr.append(('There are many more applications than places, so getting in is very competitive.' if r >= 5 else 'There are more applications than places: moderate competition.' if r >= 1.5
-                       else 'There is usually a place for almost everyone who applies.') if en else
-                      ('Há muito mais inscrições do que vagas, então a disputa é alta.' if r >= 5 else 'Há mais inscrições do que vagas: uma concorrência média.' if r >= 1.5
-                       else 'Costuma haver vaga para quase todos os que se inscrevem.'))
+            fr.append((f'With {dec(round(r, 1), lg)} applications per place, getting in is very competitive.' if r >= 5 else f'With {dec(round(r, 1), lg)} applications per place, competition is moderate.' if r >= 1.5
+                       else f'With {dec(round(r, 2), lg)} applications per place, there is usually room for almost everyone who applies.') if en else
+                      (f'Com {dec(round(r, 1), lg)} inscrições por vaga, a disputa é alta.' if r >= 5 else f'Com {dec(round(r, 1), lg)} inscrições por vaga, a concorrência é média.' if r >= 1.5
+                       else f'Com {dec(round(r, 2), lg)} inscrições por vaga, costuma haver lugar para quase todos.'))
         if A.get('ead') and A['ead'] >= 50:
-            fr.append('Most of its students study online.' if en else 'A maioria dos seus estudantes estuda a distância.')
-        if A.get('pdr') is not None and pdi >= 10:
-            fr.append((f'{A["pdr"]}% of its teachers have a doctorate.' if en else f'{A["pdr"]}% dos seus professores têm doutorado.'))
-    elif est:
-        fr.append(f'According to the official data that {PAIS_EN.get(u["pais"], u["pais"])} reports to the European Tertiary Education Register (ETER), in {anio} {nom} had {mas(est, lg)} bachelor\'s and master\'s students'
-                  + (f' and {mas(doc, lg)} doctoral students.' if doc else '.'))
-    elif pdi:
-        fr.append(f'According to the official data that {PAIS_EN.get(u["pais"], u["pais"])} reports to the European Tertiary Education Register (ETER), in {anio} {nom} had {mas(pdi, lg)} academic staff.')
-    p_ = _puesto(G, u, clave, x, lg)
-    if p_: fr.append(p_)
-    if nc and x['usa_eter'] and en: fr.append(f'The other figures are the latest that {PAIS_EN.get(u["pais"], u["pais"])} sent to the European Tertiary Education Register (ETER), for {anio}.')
+            fr.append(f'Most of its students ({A["ead"]}%) study online.' if en else f'A maioria dos seus estudantes ({A["ead"]}%) estuda a distância.')
+        f_ = nc['f']
+        est_de = lambda v: (G['NAC'].get(f'{pslug}/{v["slug"]}') or {}).get('est') if (G['NAC'].get(f'{pslug}/{v["slug"]}') or {}).get('f') == f_ else 0
+        fuente_t = SIGLA.get(f_, 'official')
+    else:
+        if est:
+            fr.append(f'{nom} reported {mas(est, lg)} bachelor\'s and master\'s students' + (f' and {mas(doc, lg)} doctoral students' if doc else '') + f' to ETER for {anio}.')
+        elif pdi:
+            fr.append(f'{nom} reported {mas(pdi, lg)} academic staff to ETER for {anio}.')
+        est_de = lambda v: (G['ETER'].get(f'{pslug}/{v["slug"]}') or {}).get('estudiantes') or 0
+        fuente_t = 'ETER'
+    if est:
+        import perfil as _PF
+        p_ = _PF.frase_tamano(G, u, est, lg, PAIS_EN.get(u['pais'], u['pais']) if en else 'Brasil', u.get('ciudad') or '', est_de, fuente_t)
+        if p_: fr.append(p_)
+    if nc and x['usa_eter'] and en: fr.append(f'Graduates and staff: ETER, {anio}.')
     et = x['app']['et']; T = ET_TXT.get(lg) or {}
     etq = []
     if T:

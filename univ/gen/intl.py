@@ -7,6 +7,7 @@ publicar en otro idioma páginas casi vacías o casi iguales (AdSense). Cada una
 elegibles(G) se llama antes de generar las fichas españolas (para poner sus enlaces de idioma); generar(G) al final."""
 import os, re, json, html, collections, urllib.parse
 import cifras_idiomas as CI
+import perfil as PF
 
 E = lambda s: html.escape(str(s or ''), quote=True)
 SITIO = 'https://nexus.aurzane.com'
@@ -198,24 +199,8 @@ def generar(G):
         f = fmt[lg]; t = T[lg]; nom = E(u['nombre'])
         campos = [(campo(c, lg), v, c) for c, v in x['campos']]
         principal, peso, _ = campos[0]
-        frases = []
-        if lg == 'en':
-            frases.append(f'{peso}% of its research output is in {E(principal.lower())}.' if peso < 45 else f'Most of its research ({peso}%) is in {E(principal.lower())}.')
-        else:
-            frases.append(f'{peso}% da sua produção científica é em {E(principal.lower())}.' if peso < 45 else f'A maior parte da sua pesquisa ({peso}%) é em {E(principal.lower())}.')
-        n, media, puesto = _inv_pais(u['pais'])
-        if n >= 3 and media:
-            difs = sorted(((v - media.get(ces, 0), c, v, ces) for c, v, ces in campos), reverse=True)
-            d0, c0, v0, ces0 = difs[0]; m0 = round(media.get(ces0, 0))
-            if d0 >= 5:
-                frases.append(f'That is well above the average of the {f(n)} institutions in {E(nomp)} with data, which is {m0}% in {E(c0.lower())}.' if lg == 'en' and c0 == principal else
-                              f'Compared with the other {f(n - 1)} institutions in {E(nomp)} with data, it stands out in {E(c0.lower())}: {v0}% of its work, against an average of {m0}%.' if lg == 'en' else
-                              f'É bem mais do que a média das {f(n)} instituições do Brasil com dados, que é de {m0}% em {E(c0.lower())}.' if c0 == principal else
-                              f'Em comparação com as outras {f(n - 1)} instituições do Brasil com dados, destaca-se em {E(c0.lower())}: {v0}% do seu trabalho, contra uma média de {m0}%.')
-            pp = puesto.get(iid)
-            ordn = lambda k: f'{k}{"th" if 10 <= k % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(k % 10, "th")}'
-            if pp: frases.append(f'By number of publications in the last five years it ranks {ordn(pp)} in {E(nomp)} on that list.' if lg == 'en'
-                                 else f'Pelo número de publicações dos últimos cinco anos, ocupa a {f(pp)}ª posição do Brasil nessa lista.')
+        # 23/12/2026: frases propias de esta institución frente a su país y su ciudad (perfil.py); antes, una misma frase con otra cifra
+        frases = PF.frases_investigacion(G, u, campos, lg, nomp if lg == 'en' else 'Brasil', u.get('ciudad_txt') or u.get('ciudad') or '')
         anos = sorted(x.get('anos') or [])
         if len(anos) >= 3 and anos[0][1] > 0:
             a0, a1 = anos[0], anos[-1]; cambio = round((a1[1] - a0[1]) / a0[1] * 100)
@@ -231,7 +216,9 @@ def generar(G):
         lin = ''
         if lg == 'en':
             ls = [SUB_EN.get(l, l) for l in x.get('lineas') or []]
-            if len(ls) > 1: lin = f'<p>Its strongest research lines are {E(", ".join(ls[:-1]))} and {E(ls[-1])}.</p>'
+            if len(ls) > 1:
+                lead = ('Its strongest research lines are', 'The topics it publishes on most are', 'Its most active research topics are')[PF._h(u['slug'], 3)]
+                lin = f'<p>{lead} {E(", ".join(ls[:-1]))} and {E(ls[-1])}.</p>'
         tabla = ('<details><summary>' + t['anos'] + f'</summary><table class="inv-anos"><thead><tr><th>{t["ano"]}</th><th>{t["pubs"]}</th><th>{t["citas"]}</th></tr></thead><tbody>'
                  + ''.join(f'<tr><td>{a}</td><td>{f(p_)}</td><td>{f(c_)}</td></tr>' for a, p_, c_ in reversed(anos)) + '</tbody></table></details>') if anos else ''
         return (f'<section class="card investigacion"><h2>{t["inv_t"].format(n=nom)}</h2><p>{" ".join(frases)}</p><ul class="inv-campos">{barras}</ul>{lin}{tabla}'
@@ -297,12 +284,34 @@ def generar(G):
             f'<details class="grupo-des"{" open" if i == 0 and len(l) <= 25 else ""}><summary>{E(g)} <small>{len(l)}</small></summary><ul class="carreras">'
             + ''.join(f'<li><span>{E(c["n"])}</span>{extra(c)}</li>' for c in l) + '</ul></details>' for i, (g, l) in enumerate(grupos.items())) + '</section>')
 
+    def intro_en(u, tipo, lugar, n, info, nomp):
+        """23/12/2026: entrada propia de cada ficha (antes, «X is a higher education institution in Y, with N programmes listed in
+        official data» en todas): qué tipo de centro es, desde cuándo, cuánta oferta tiene frente a su país y en qué se centra."""
+        nom = u['nombre']
+        clase = 'university' if re.search(r'universit', nom, re.I) else 'college' if re.search(r'college', nom, re.I) else 'institute' if re.search(r'institut', nom, re.I) else 'higher education institution'
+        art = 'an' if (tipo.lower() or clase)[:1] in 'aeiou' else 'a'
+        s = f'{nom} is {art} {tipo.lower() + " " if tipo else ""}{clase} in {lugar}' + (f', founded in {info["fund"]}.' if info.get('fund') else '.')
+        cs = u.get('carreras') or []
+        if n:
+            pg = sum(1 for c in cs if re.search(r'M[áa]ster|Master|Posgrado|Postgrad|Doctor|PhD', c.get('grupo') or '', re.I))
+            ug = sum(1 for c in cs if re.search(r'Grado|Bachelor|Licenciatura|^BA|^BSc', c.get('grupo') or '', re.I) and not re.search(r'M[áa]ster|Master|Posgrado|Postgrad|Doctor|PhD', c.get('grupo') or '', re.I))
+            q = PF.frase_oferta(G, u, 'en', nomp)
+            reparto = f' ({f(ug)} undergraduate and {f(pg)} postgraduate)' if ug and pg else ''
+            s += f' It offers {f(n)} programme{"s" if n != 1 else ""}{reparto}' + (f', {q}.' if q else '.')
+        else:
+            r = rank_de(u); iid = r[5] if r and len(r) > 5 else None
+            x = INVEST.get(iid) if iid else None
+            if x and x.get('campos'):
+                c0, v0 = x['campos'][0]
+                s += f' Its research centres on {campo(c0, "en").lower()} ({v0}% of its papers).'
+        return s
+
     hechas = collections.defaultdict(list)
     for pais, (lg, ruta, nomp, cc) in PAISES.items():
         t = T[lg]; f = fmt[lg]
         us = [dict(u) for u in G['por_pais'].get(pais, []) if (pais, u['slug']) in ELEG]
         if lg == 'en':
-            for u in us: u['ciudad'] = CIU_EN.get(u['ciudad'], u['ciudad']); u['region'] = REG_EN.get(u['region'], u['region'])
+            for u in us: u['ciudad_es'] = u['ciudad']; u['ciudad'] = CIU_EN.get(u['ciudad'], u['ciudad']); u['region'] = REG_EN.get(u['region'], u['region'])
         por_ciudad = collections.defaultdict(list)
         for u in us: por_ciudad[u['ciudad']].append(u)
         for u in us:
@@ -319,8 +328,7 @@ def generar(G):
                 intro = f'{u["nombre"]} é uma instituição de ensino superior {("pública " if tipo == "Pública" else "privada ") if tipo else ""}em {lugar}' + (',' if n_gr else '')
                 intro += (f' com {f(n_gr)} curso{"s" if n_gr != 1 else ""} de graduação registrado{"s" if n_gr != 1 else ""} nos dados oficiais do Ministério da Educação.') if n_gr else '.'
             else:
-                intro = f'{u["nombre"]} is a {tipo.lower() + " " if tipo else ""}higher education institution in {lugar}' + (',' if n else '')
-                intro += f' with {f(n)} programmes listed in official data.' if n else '.'
+                intro = intro_en(u, tipo, lugar, n, info, nomp)
             datos = [(t['pais'], 'Brasil' if lg == 'pt' else nomp.replace('the ', '')), (t['ciudad'], u['ciudad']), (t['region'], u['region']), (t['tipo'], tipo)]
             if info.get('fund'): datos.append((t['fund'], str(info['fund'])))
             if info.get('est') and not ((u.get('cifras') or {}).get('matriculas') or f'{PSLUG[pais]}/{u["slug"]}' in G['NAC'] or (G['ETER'].get(f'{PSLUG[pais]}/{u["slug"]}') or {}).get('estudiantes')):
@@ -356,10 +364,19 @@ def generar(G):
 {cred}</div></section>
 <div class="wrap"><div class="ficha"><div>{cuerpo}</div>
 <aside><section class="card"><h2>{t["key"]}</h2><dl class="datos">{dl}</dl></section>{cerca}</aside></div>
-<p class="fuente">{t["fuente"]}: {"; ".join(f'<a href="{E(a)}" target="_blank" rel="noopener">{E(b)}</a>' for a, b in fuentes)}.</p>
+<div class="fuente"><p style="margin:0 0 6px">{t["fuente"]}:</p><ul class="fuentes-l">{"".join(f'<li><a href="{E(a)}" target="_blank" rel="noopener">{E(b)}</a></li>' for a, b in fuentes)}</ul></div>
 </div></main>''' + pie(lg))
             esc(ruta + u['slug'] + '/index.html', h); hechas[pais].append(u)
             if not floja: URLS.append(canon)
+        # 23/12/2026: la misma institución estaba dos veces (gen.py, DUP_PARES): la ficha que sobra apunta con canónica a la buena
+        for b, o, _ in G.get('DUP_PARES') or []:
+            if o['pais'] != pais or (pais, b['slug']) not in ELEG or o['slug'] == b['slug']: continue
+            destino = SITIO + ruta + b['slug'] + '/'
+            txt = (f'Esta instituição aparecia duas vezes na AURZANE. Juntamos os seus dados numa só página: <a href="{ruta}{b["slug"]}/">{E(b["nombre"])}</a>.' if lg == 'pt' else
+                   f'This institution was listed twice on AURZANE. We have merged its data into one page: <a href="{ruta}{b["slug"]}/">{E(b["nombre"])}</a>.')
+            esc(ruta + o['slug'] + '/index.html', cabeza(lg, o['nombre'], txt.split('<a')[0].strip(), destino, None) + topbar(lg, pais, url_es(b))
+                + f'<main><section class="hero"><div class="wrap"><h1>{E(o["nombre"])}</h1></div></section><div class="wrap" style="padding-top:28px">'
+                  f'<section class="card aviso-estado"><p class="aviso">{txt}</p></section></div></main>' + pie(lg))
         # portada del país, por regiones
         if hechas[pais]:
             por_r = collections.defaultdict(list)

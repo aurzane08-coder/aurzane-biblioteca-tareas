@@ -164,7 +164,11 @@ for t, ps in (grupos.items() if MODO == '--medir' else []):
         p['unico'] = ' '.join(x.lower() for _, x in unicas); p['frases'] = None
 
 # ---------------------------------------------------------------- 3. casi duplicadas (minhash del texto único: rápido)
-SEM = [0x9E3779B1, 0x85EBCA77, 0xC2B2AE3D, 0x27D4EB2F, 0x165667B1, 0xD3A2646C, 0x7FEB352D, 0x846CA68B, 0x5BD1E995, 0x1B873593, 0xCC9E2D51, 0xE6546B64]
+# 23/12/2026: semillas de 64 bits. Con las de 32 bits, «h ^ k» solo cambiaba la mitad baja de una huella de 64 bits y el mínimo
+# era siempre la misma frase en los 12 valores: bastaba con compartir UNA frase de cinco palabras para salir «casi duplicada»
+# (fichas con un 6 % de texto en común salían en el mismo grupo). Ahora cada semilla elige de verdad una frase distinta.
+SEM = [0x9E3779B97F4A7C15, 0xBF58476D1CE4E5B9, 0x94D049BB133111EB, 0xD6E8FEB86659FD93, 0xA0761D6478BD642F, 0xE7037ED1A0B428DB,
+       0x8EBC6AF09C88C6E3, 0x589965CC75374CC3, 0x1D8E4E27C47D124F, 0xC2B2AE3D27D4EB4F, 0x165667B19E3779F9, 0x27D4EB2F165667C5]
 for p in (paginas if MODO == '--medir' else []):
     w = p['unico'].split()
     if p['fuera'] or len(w) < 40: p['mh'] = None; continue

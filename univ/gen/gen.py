@@ -522,6 +522,80 @@ if _USP:
         u['nivel'] = 'programas'; _n_us += 1
     print('EE. UU. con programas del Scorecard:', _n_us)
 
+# --- la misma institución dos veces (23/12/2026, informe de calidad): «Universidade Federal do ABC (UFABC)» (Supabase) y
+# «Fundação Universidade Federal do Abc» (Censo del INEP) eran dos fichas. Se reconocen por la misma web, el mismo código oficial o
+# las mismas siglas, con el mismo nombre (quitando ciudad, región, «Fundação», «Pty Ltd»...) y la misma ciudad; dos campus de una
+# misma cadena (Concorde Memphis y Concorde Tampa) o dos instituciones con su propio código oficial NO se unen. Los datos se unen
+# en la ficha buena (la que tiene visitas en Google, si no, la de más carreras) y la otra queda con canónica a la buena, fuera de
+# listados, buscador y sitemap, con un aviso que lleva a la buena. Nada se borra.
+import unicodedata as _ud
+_DUP_GEN = {'campus', 'sede', 'main', 'pty', 'ltd', 'inc', 'limited', 'fundacao', 'fundacion', 'foundation'}
+_DUP_EQ = {'university': 'univ', 'universitat': 'univ', 'universite': 'univ', 'universidad': 'univ', 'universidade': 'univ', 'universita': 'univ', 'universiteit': 'univ'}
+_DUP_VAC = {'of', 'de', 'do', 'da', 'dos', 'das', 'the', 'd', 'del', 'di', 'and', 'y', 'e', 'la', 'le', 'for', 'und', 'fur', 'at', 'en', 'el', 'a'}
+
+
+def _dup_t(s):
+    s = _ud.normalize('NFD', (s or '').lower()); s = ''.join(c for c in s if _ud.category(c) != 'Mn')
+    return [_DUP_EQ.get(t, t) for t in re.findall(r'[a-z0-9]+', s) if t not in _DUP_VAC]
+
+
+def _dup_acr(u):
+    m = re.search(r'\(([A-Z][A-Za-z]{1,9})\)\s*$', u['nombre'] or '')
+    return ((u.get('extra') or {}).get('acronimo') or (m.group(1) if m else '') or '').upper()
+
+
+def _dup_dom(w):
+    return re.sub(r'^www\d?\.', '', re.sub(r'^https?://', '', (w or '').lower()).split('/')[0])
+
+
+def _duplicadas(unis):
+    try: _imp = (json.load(open(os.path.join(os.path.dirname(AQUI), '..', 'calidad', 'informe.json'), encoding='utf-8')).get('impresiones') or {})
+    except Exception: _imp = {}
+    grupos = collections.defaultdict(list)
+    for u in unis:
+        if u.get('estado'): continue
+        d = _dup_dom(u.get('web')); a = _dup_acr(u); c = u.get('cod_of') or ''
+        if d: grupos[(u['pais'], 'w', d)].append(u)
+        if a and len(a) >= 3: grupos[(u['pais'], 'a', a)].append(u)
+        if c: grupos[(u['pais'], 'c', c)].append(u)
+    pares, vistos = [], set()
+    for (p, k, _), us in grupos.items():
+        if not 2 <= len(us) <= 12: continue
+        for i in range(len(us)):
+            for j in range(i + 1, len(us)):
+                a, b = us[i], us[j]
+                if (id(a), id(b)) in vistos or a.get('dup_de') or b.get('dup_de'): continue
+                dos_of = str(a.get('id', '')).startswith('ofi-') and str(b.get('id', '')).startswith('ofi-')
+                if dos_of and k != 'c' and a.get('cod_of') != b.get('cod_of'): continue   # dos registros oficiales con su propio código: dos instituciones
+                ca, cb = ' '.join(_dup_t(a.get('ciudad'))), ' '.join(_dup_t(b.get('ciudad')))
+                if ca and cb and ca != cb: continue
+                loc = set(_dup_t(a.get('ciudad'))) | set(_dup_t(b.get('ciudad'))) | set(_dup_t(a.get('region'))) | set(_dup_t(b.get('region'))) | _DUP_GEN
+                ta = set(_dup_t(re.sub(r'\(.*?\)', '', a['nombre']))) - loc; tb = set(_dup_t(re.sub(r'\(.*?\)', '', b['nombre']))) - loc
+                if not ta or not tb: continue
+                if not (ta == tb if k in ('w', 'c') else ((ta <= tb or tb <= ta) and min(len(ta), len(tb)) >= 2)): continue
+                vistos.add((id(a), id(b)))
+                url = lambda u: f'{SITIO}{BASE}{slug(u["pais"])}/{slug(u["nombre"])}/'
+                buena, otra = sorted((a, b), key=lambda u: (-(_imp.get(url(u)) or 0), -len(u['carreras'] or []), not u.get('web'), len(u['nombre'])))
+                # unir: la oferta más completa, las cifras oficiales y el código, y lo que le falte a la buena
+                if len(otra['carreras'] or []) > len(buena['carreras'] or []):
+                    buena['carreras'], buena['nivel'] = otra['carreras'], otra.get('nivel') or buena.get('nivel')
+                    for k2 in ('fuente',): 
+                        if otra.get(k2): buena[k2] = otra[k2]
+                    for k2 in ('fuente_url', 'fuente_fecha', 'fuente_nota'):
+                        if otra['extra'].get(k2): buena['extra'][k2] = otra['extra'][k2]
+                for k2 in ('cifras', 'cod_of', 'web', 'ciudad', 'region', 'descripcion', 'logo'):
+                    if otra.get(k2) and not buena.get(k2): buena[k2] = otra[k2]
+                for k2, v2 in (otra.get('extra') or {}).items():
+                    if v2 and not buena['extra'].get(k2): buena['extra'][k2] = v2
+                buena['alias'] = sorted(set(buena.get('alias') or []) | set(otra.get('alias') or []) | {otra['nombre']})
+                otra['estado'], otra['estado_fuente'], otra['duplicada_de'], otra['dup_de'] = 'duplicada', 'AURZANE', buena['nombre'], buena
+                pares.append((buena, otra, k))
+    return pares
+
+
+DUP_PARES = _duplicadas(UNIS)
+print('Misma institución en dos fichas (unidas, la otra con canónica):', len(DUP_PARES), '·', ', '.join(f'{o["nombre"]} → {b["nombre"]}' for b, o, _ in DUP_PARES[:6]))
+
 # --- slugs únicos por país
 por_pais = collections.defaultdict(list)
 for u in UNIS:
@@ -662,12 +736,46 @@ if _PEF.get('lic') and _PEF.get('lic_corte'):
 EXCLUIDAS = [u for u in UNIS if u.get('estado') in ('sin_licencia', 'cerrada', 'duplicada')]
 _NOM_SLUG = {(u['pais'], _nrm(u['nombre'])): u['slug'] for u in UNIS}
 for u in EXCLUIDAS:
-    if u.get('duplicada_de'): u['dup_slug'] = _NOM_SLUG.get((u['pais'], _nrm(u['duplicada_de'])), '')
+    if u.get('dup_de'): u['dup_slug'] = u['dup_de']['slug']
+    elif u.get('duplicada_de'): u['dup_slug'] = _NOM_SLUG.get((u['pais'], _nrm(u['duplicada_de'])), '')
+# las cifras guardadas con la clave de la ficha duplicada pasan a la buena (nacionales.json, eter.json, Wikidata)
+_DUP_CLAVES = {f'{slug(o["pais"])}/{o["slug"]}': f'{slug(o["pais"])}/{b["slug"]}' for b, o, _ in DUP_PARES}
+
+
+def _unir_claves(d):
+    for vieja, nueva in _DUP_CLAVES.items():
+        if vieja in d:
+            if nueva not in d: d[nueva] = d[vieja]
+            del d[vieja]
+    return d
+
+
+_unir_claves(UINFO)
 UNIS = [u for u in UNIS if u not in EXCLUIDAS]
 for _u in UNIS: _u['nombre'] = re.sub(r'\s+[—–]\s+', ', ', _u['nombre'])   # 21/12/2026: sin rayas largas en los nombres que vienen así de la fuente
 for p in list(por_pais):
     por_pais[p] = [u for u in por_pais[p] if u.get('estado') not in ('sin_licencia', 'cerrada', 'duplicada')]
 print('Fichas con aviso, fuera de listados:', len(EXCLUIDAS))
+# 23/12/2026 (informe de calidad): varios centros de una misma universidad comparten su web (griffith.edu.au: Griffith University,
+# Griffith Asia Institute, Menzies Health Institute...) y el emparejamiento por dominio les daba a TODOS la investigación y el puesto de
+# la universidad entera: datos que no son suyos y el mismo texto en varias fichas. Ahora esos datos solo salen en una ficha por
+# institución de OpenAlex: la que más se parece a una universidad (sin «centre», «institute», «school of»... en el nombre y con
+# «university» o «universidad»), con más carreras y el nombre más corto. Las demás se quedan sin esa sección hasta tener datos propios.
+_rank_bruto = rank_de
+_RK_DUENO = {}
+_RX_SUB = re.compile(r'(?i)\b(centre|center|centro|institut|instituto|institute|research|school of|faculty|facultad|department|departamento|laborator|unit|clinic|hospital|museum|library|press|imprensa|arquivo|campus|sede)\b')
+for _u in sorted(UNIS, key=lambda v: (bool(_RX_SUB.search(v['nombre'])), not re.search(r'(?i)univ', v['nombre']), -len(v['carreras'] or []), len(v['nombre']))):
+    _r = _rank_bruto(_u)
+    if _r: _RK_DUENO.setdefault((_u['pais'], _r[5] if len(_r) > 5 else id(_r)), (_u['nombre'], _u.get('web') or ''))
+
+
+def rank_de(u):
+    r = _rank_bruto(u)
+    if not r: return r
+    d = _RK_DUENO.get((u['pais'], r[5] if len(r) > 5 else id(r)))
+    return r if d is None or d == (u['nombre'], u.get('web') or '') else None   # por nombre y web: las fichas en otros idiomas usan copias
+
+
 PSLUG = {p: slug(p) for p in PAISES}
 ORDEN_P = sorted(por_pais, key=lambda p: (-len(por_pais[p]), p))
 TOTAL_U = len(UNIS)
@@ -1417,7 +1525,7 @@ def bloque_cifras(u, clave=''):
 # (univ-eter.yml, cada mes); aquí se muestran con su fuente y año. Condiciones de ETER: citar la fuente y avisar de los cambios
 # (AURZANE redondea a la baja las cifras grandes).
 _ETER = cargar_json('eter.json') or {}
-ETER = _ETER.get('universidades') or {}
+ETER = _unir_claves(_ETER.get('universidades') or {})
 _ETER_PUESTO = {}
 for _cl in sorted(ETER, key=lambda k: -(ETER[k].get('estudiantes') or 0)):
     if ETER[_cl].get('estudiantes'):
@@ -1432,7 +1540,7 @@ _ETER_GMAX = {3: 'Ofrece doctorado', 2: 'Estudios hasta máster', 1: 'Estudios h
 # nacional no trae (titulados, profesorado...), siempre con su propio año a la vista.
 _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
-NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
+NAC = _unir_claves({c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F})
 # Chile (23/12/2026): sin el SIES (licencia CC BY-NC, no comercial; ver univ/nacionales.py). Solo cifras de admisión del DEMRE
 # (CC BY): vacantes, postulaciones en primera preferencia y matriculados por el Sistema de Acceso (univ/chile_cifras.py).
 # No traen el total de estudiantes: el bloque sale con esas cifras y sin la de estudiantes.
@@ -1943,9 +2051,10 @@ def ficha(u, vecinas):
             _av = '<b>Esta institución está cerrada o dejó de funcionar</b>, según el listado oficial de la Subsecretaría de Políticas Universitarias de Argentina (diciembre de 2024).'
         else:
             _bn = f'<a href="{BASE}{ps}/{u["dup_slug"]}/">{e(u["duplicada_de"])}</a>' if u.get('dup_slug') else e(u['duplicada_de'])
-            _av = f'<b>Esta ficha es una copia antigua.</b> La información actualizada está en {_bn}.'
+            _av = (f'<b>Esta institución aparecía dos veces en NEXUS.</b> Hemos unido sus datos (oferta, cifras oficiales y web) en una sola ficha: {_bn}.' if u.get('dup_de') else
+                   f'<b>Esta ficha es una copia antigua.</b> La información actualizada está en {_bn}.')
         bloque_c = f'<section class="card aviso-estado" id="estado"><h2>Estado oficial</h2><p class="aviso">{_av}</p></section>' + (bloque_c if _est == 'cerrada' or (_est == 'sin_licencia' and n) else '')
-    h = cabeza(tit, desc_meta, url, og_img=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 1280, local=False) if (u.get('foto_archivo') or u.get('foto_ciudad')) else None, jsonld=jl, robots='noindex,follow' if fina else None, precarga=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 960) or None) + topbar('espana' if es_es else 'paises') + f'''
+    h = cabeza(tit, desc_meta, f'{SITIO}{BASE}{ps}/{u["dup_slug"]}/' if u.get('dup_de') and u.get('dup_slug') else url, og_img=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 1280, local=False) if (u.get('foto_archivo') or u.get('foto_ciudad')) else None, jsonld=jl, robots='noindex,follow' if fina and not (u.get('dup_de') and u.get('dup_slug')) else None, precarga=commons(u.get('foto_archivo') or u.get('foto_ciudad'), 960) or None) + topbar('espana' if es_es else 'paises') + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{ps}/"), *([(u["ciudad"], f"{BASE}{ps}/ciudad/{slug(u['ciudad'])}/")] if u["ciudad"] and vecinas and p != "Estados Unidos" else []), (u["nombre"], ""))}
 <div class="fila" style="margin-top:16px"><span class="mono" aria-hidden="true">{e(u["extra"].get("acronimo") or iniciales(u["nombre"]))[:5]}</span><div><h1 style="margin:0">{e(u["nombre"])}</h1></div></div>
 <ul class="meta">{''.join(meta)}</ul>{f'<p class="lead" style="margin-top:14px">{e(u["descripcion"])}</p>' if u["descripcion"] else ''}
