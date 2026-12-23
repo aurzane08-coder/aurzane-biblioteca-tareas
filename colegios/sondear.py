@@ -113,5 +113,14 @@ def main():
                     print(f'  -> {u}', flush=True); analizar('co', u, 'x.csv')
 
 
+def ver(url):
+    """Muestra el texto de una página o script público (para ver cómo descarga sus datos), recortado."""
+    try: t = C.bajar(url, 90).decode('utf-8', 'replace')
+    except Exception as e: print('no baja:', str(e)[:160]); return
+    print(f'{len(t)} caracteres'); print(t[:12000])
+
+
 if __name__ == '__main__':
-    ronda2() if 'ronda2' in sys.argv else main()
+    if len(sys.argv) > 1 and sys.argv[1].startswith('http'): ver(sys.argv[1])
+    elif 'ronda2' in sys.argv: ronda2()
+    else: main()

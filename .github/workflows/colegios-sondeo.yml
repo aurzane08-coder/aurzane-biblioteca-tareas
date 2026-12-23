@@ -4,7 +4,7 @@ name: Colegios - sondeo de fuentes oficiales (solo cifras)
 on:
   workflow_dispatch:
     inputs:
-      ronda: {description: 'vacío = ronda principal; ronda2 = Perú, Ecuador y MEN de Colombia', default: ''}
+      ronda: {description: 'vacío = ronda principal; ronda2 = Perú, Ecuador y MEN de Colombia; una URL = ver su texto', default: ''}
 permissions: { contents: read }
 jobs:
   sondeo:
