@@ -2146,6 +2146,43 @@ def futuro_app():
     return len(o)
 
 
+def notas_app():
+    """«¿Me alcanza la nota?» en la app (23/12/2026): notas de corte oficiales de grados en España (QEDU), una fila por
+    titulación, universidad y lugar, con el nombre que tiene esa carrera en el catálogo de la app (para cruzarla con las
+    fichas de carrera y de universidad). Mismo formato compacto que el buscador web «¿Qué puedo estudiar?». Sale en
+    datos/app/notas.json."""
+    filas = [f for f in NC['filas'] if f.get('nota')]
+    if not filas: return 0
+    u_cod = {u['extra'].get('cod'): u for u in por_pais.get('España', []) if u['extra'].get('cod')}
+    en_app = {}  # (código de universidad, código de título) -> nombre de la carrera en el catálogo de la app
+    for u in por_pais.get('España', []):
+        cu = u['extra'].get('cod', '')
+        for c in u['carreras']:
+            for cd in c.get('cods', []): en_app.setdefault((cu, cd), c['n'])
+    listas = {'t': [], 'u': [], 'c': [], 'l': [], 'a': []}; ix = {}
+    def idx(k, v):
+        if (k, v) not in ix: ix[(k, v)] = len(listas[k]); listas[k].append(v)
+        return ix[(k, v)]
+    # comunidades con el nombre de uso corriente: «Madrid (Comunidad de)» → «Comunidad de Madrid», «Rioja (La)» → «La Rioja»
+    us, datos, vistos = [], [], set()
+    for f in filas:
+        nombre = limpiar_titulo(f['titulo'])
+        if f.get('nivel') == 'GRADOD': nombre = 'Doble grado: ' + nombre
+        lugar = ' · '.join(x for x in ((f.get('centro') or '') + (' (adscrito)' if f.get('tipo_centro') == 'Adscrito' else ''), f.get('provincia') or '') if x)
+        app = en_app.get((f.get('cod_univ') or '', f.get('cod_titulo') or ''), '')
+        clave = (nombre, f['universidad'], lugar, round(f['nota'], 3), app)
+        if clave in vistos: continue
+        vistos.add(clave)
+        ui = idx('u', f['universidad'])
+        if ui == len(us): us.append((u_cod.get(f.get('cod_univ')) or {}).get('slug', ''))
+        datos.append([idx('t', doble_corto(nombre)), ui, idx('c', re.sub(r'^(.+) \((.+)\)$', r'\2 \1', f.get('ccaa') or '')), round(f['nota'], 3), idx('l', lugar), idx('a', app) if app else -1])
+    datos.sort(key=lambda x: (-x[3], listas['t'][x[0]]))
+    d = {'curso': NC_CURSO, 'fuente': NC.get('fuente') or 'QEDU, Ministerio de Ciencia, Innovación y Universidades', 'url': NC.get('url') or 'https://www.ciencia.gob.es/qedu.html',
+         'max': 14, **listas, 'us': us, 'd': datos}
+    escribir('datos/app/notas.json', json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+    return len(datos)
+
+
 def pagina_competencias():
     """Lo que necesitas: las competencias esenciales de cada profesión (ESCO, en español), agrupadas por tipo de trabajo (CIUO-08)."""
     E = _sec('esco.json'); S = _sec('salarios.json') or {}
@@ -2314,6 +2351,7 @@ anunciate()
 acerca()
 print("Preparar el acceso:", acceso_pagina(), "países")
 print('Futuro de las carreras para la app:', futuro_app(), 'profesiones')
+print('Notas de corte para la app:', notas_app(), 'filas')
 print('Secciones: salarios', pagina_salarios(), '· demanda', pagina_demanda(), '· IA', pagina_ia(), '· competencias', pagina_competencias())
 print('Guías: emergentes', pagina_guia('emergentes'), '· idiomas', pagina_guia('idiomas'), '· digitales', pagina_guia('digitales'), '· certificaciones', pagina_guia('certificaciones'), '· crecimiento', pagina_crecimiento())
 # una sección de la app con «requiere» solo se activa si su página se ha generado (sin datos sigue «Pronto»)
