@@ -196,7 +196,24 @@ def elegir(claves, buenas, malas=None, todas=None):
     return min(c, key=lambda k: (len(k), k)) if c else None
 
 
+CONOCIDAS = {   # nombres reales del volcado oficial (junio de 2023); si ETER los cambia, se buscan por parecido (detectar)
+    'id': 'BAS.ETERID', 'anio': 'BAS.REFYEAR', 'nombre': 'BAS.INSTNAME', 'nombre_en': 'BAS.INSTNAMEENGL', 'pais': 'BAS.COUNTRY',
+    'web': 'BAS.WEBSITE', 'fundacion': 'BAS.FOUNDYEAR', 'titularidad': 'BAS.LEGALSTAT', 'categoria': 'BAS.INSTCATSTAND', 'ciudad': 'GEO.CITY',
+    'distancia': 'STUD.DISTEDUINST', 'investigacion': 'RES.RESACTIVE', 'hospital': 'BAS.UNIHOSP', 'grado_max': 'STUD.HIGHDEG',
+    'estudiantes': 'STUD.TOTALISCED5-7', 'doctorandos': 'RES.STUDISCED8TOTAL', 'extranjeros': 'STUD.ISCED5_7FOR',
+    'titulados': 'GRAD.TOTALISCED5-7', 'doctores': 'RES.GRADISCED8TOTAL', 'pdi_fte': 'PERS.ACAFTETOTAL',
+    'pdi_hc': ['PERS.ACAHCMEN', 'PERS.ACAHCWOMEN', 'PERS.ACAHCGENUNCL'], 'personal_hc': 'PERS.TOTALHC', 'personal_fte': 'PERS.TOTALFTE',
+}
+
+
 def detectar(claves):
+    m = detectar_parecido(claves)
+    for k, v in CONOCIDAS.items():
+        if all(x in claves for x in (v if isinstance(v, list) else [v])): m[k] = v
+    return m
+
+
+def detectar_parecido(claves):
     K = sorted(claves)
     m = {
         'id': elegir(K, [r'ETERID$'], r'YEAR') or elegir(K, [r'ETER.?ID'], r'YEAR'),
@@ -269,6 +286,7 @@ def main():
         if not c: return None
         if isinstance(c, list):
             vs = [num(x.get(z)) for z in c]
+            if k == 'pdi_hc': return sum(v or 0 for v in vs) if vs[0] is not None and vs[1] is not None else None   # hombres + mujeres (+ sin dato de sexo)
             return sum(vs) if all(v is not None for v in vs) else None
         return f(x.get(c))
 
@@ -278,7 +296,7 @@ def main():
         i, a = txt(x.get(m['id'])), num(x.get(m['anio']))
         if not i or not a: continue
         por_id.setdefault(i, []).append((a, x))
-    inst = []
+    inst, raras, viejas = [], 0, 0
     for i, l in por_id.items():
         l.sort(key=lambda t: -t[0])
         a, x = next((t for t in l if val(t[1], 'estudiantes')), l[0])
@@ -289,9 +307,18 @@ def main():
             v = val(x, k)
             if v is not None: r[k] = round(v) if k not in ('pdi_fte', 'personal_fte') else round(v, 1)
         if r.get('fundacion') and not (800 <= r['fundacion'] <= HOY.year): r.pop('fundacion')
+        if m.get('titularidad') and r.get('titularidad') is None:
+            t = txt(x.get(m['titularidad'])).lower()
+            r_t = 2 if 'depend' in t or 'government' in t else 0 if 'public' in t else 1 if 'private' in t else None
+            if r_t is not None: r['titularidad'] = r_t
+        rangos = {'titularidad': 2, 'categoria': 2, 'distancia': 2, 'investigacion': 1, 'hospital': 1, 'grado_max': 3}
+        if any(r.get(k) is not None and not (0 <= r[k] <= mx) for k, mx in rangos.items()):
+            raras += 1; continue   # códigos fuera de rango: fila desplazada en el CSV, mejor no usarla
+        if r['anio'] < HOY.year - 10: viejas += 1; continue   # datos de hace más de 10 años: ya no describen la institución
         if r.get('extranjeros') and r.get('estudiantes') and r['extranjeros'] > r['estudiantes']: r.pop('extranjeros')
         inst.append(r)
     anio_max = max(r['anio'] for r in inst)
+    p(f'Descartadas: {raras} filas con códigos imposibles (CSV desplazado) y {viejas} instituciones sin datos de los últimos 10 años')
     p(f'Instituciones distintas en ETER: {len(inst)} · año más reciente: {anio_max} · con estudiantes: {sum(1 for r in inst if r.get("estudiantes"))}')
 
     # ------------------------------------------------ emparejar con las fichas
