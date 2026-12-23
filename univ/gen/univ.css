@@ -509,3 +509,13 @@ table.ctx-t td{white-space:normal}
 .ctx-foto img{display:block;width:100%;height:260px;object-fit:cover}
 .ctx-foto figcaption{position:absolute;right:10px;bottom:8px;font-size:.72rem;background:rgba(0,0,0,.55);padding:2px 8px;border-radius:999px}
 .ctx-foto figcaption a{color:#fff;text-decoration:none}
+/* 23/12/2026: análisis propio de cada ficha en español (univ/gen/ficha_es.py) */
+.analisis-es h3{font-size:1.02rem;margin:20px 0 6px;padding-left:10px;border-left:4px solid var(--cian)}
+.analisis-es h3:nth-of-type(2n){border-left-color:var(--violeta)}
+.analisis-es h3:nth-of-type(3n){border-left-color:var(--ambar)}
+.analisis-es details{overflow-x:auto}
+.analisis-es .inv-anos td{padding:7px 10px;border-bottom:1px solid var(--border,rgba(127,127,127,.25));text-align:left;vertical-align:top}
+.analisis-es .inv-anos th{background:color-mix(in srgb,var(--cian) 12%,var(--surface))}
+.analisis-es .inv-anos tr.yo td{background:color-mix(in srgb,var(--gold) 16%,var(--surface));font-weight:600}
+.analisis-es .eter-lista{columns:2 260px;margin:8px 0 0;padding-left:18px;line-height:1.55}
+.analisis-es .cercanas a,.analisis-es a{text-decoration:none}

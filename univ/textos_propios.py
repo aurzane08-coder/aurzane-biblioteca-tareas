@@ -9,10 +9,12 @@ que tengan un texto propio. Este script lo escribe:
     estar en los datos;
   - una segunda pasada de la IA la revisa contra los datos y le pone nota; solo se guarda con nota 8 o más.
 Salida: univ/data/textos_propios.json {url: {titulo, parrafos, faq, nota, fecha}}. La ficha vuelve a Google en la siguiente
-publicación (univ-publicar.yml). Uso: MAX=120 python3 univ/textos_propios.py"""
+publicación (univ-publicar.yml), salvo las retenidas hasta la respuesta de AdSense (univ/data/retenidas_adsense.json), que se
+mejoran pero siguen fuera hasta que Adrian ponga "devolver": true. Orden de la cola (gen.py): mejorables con impresiones en Google,
+después retenidas y el resto. Uso: MAX=120 python3 univ/textos_propios.py"""
 import json, os, re, sys, time, datetime
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(RAIZ, 'ai')); from ia_respaldo import generar
+sys.path.insert(0, os.path.join(RAIZ, 'ai')); import ia_respaldo; from ia_respaldo import generar
 D = os.path.join(RAIZ, 'univ', 'data')
 PEND, SAL = os.path.join(D, 'fichas_hechos_pend.json'), os.path.join(D, 'textos_propios.json')
 MAX = int(os.environ.get('MAX') or 120)
@@ -46,6 +48,8 @@ Reglas obligatorias:
   modalidad en línea, cifras oficiales si las hay…). Párrafo 2: para qué tipo de estudiante encaja y qué conviene mirar de su oferta
   (cita 2 o 3 carreras o áreas concretas de los datos si las hay). Párrafo 3: cómo compararla con otras de su ciudad
   ({misma_ciudad} más en la misma ciudad{vec}) y qué comprobar antes de matricularse (requisitos, precios y plazos en su web oficial).
+- Si los datos traen cifras oficiales (estudiantes, titulados, profesorado, oferta oficial, admisión, costes) cita al menos una con su
+  fuente tal como aparece en los datos («según …»). Usa también la comparación con su ciudad, su región y su país si está en los datos.
 - NO inventes nada: ni cifras, ni rankings, ni premios, ni precios, ni fechas que no estén en los datos. Si un dato no está, no lo menciones.
 - No uses rayas largas (—), ni frases de relleno («en conclusión», «sin duda», «en el mundo actual»), ni mayúsculas para destacar.
 - Añade 2 preguntas frecuentes útiles y específicas de esta institución, con respuestas breves basadas en los datos.
@@ -81,6 +85,7 @@ def datos_txt(h):
     l.append(f'Otras instituciones en la misma ciudad: {h.get("misma_ciudad", 0)}' + (f' (por ejemplo: {", ".join(h["vecinas"])})' if h.get('vecinas') else ''))
     if h.get('eter'): l.append(h['eter'] + f' (cita la fuente así: «{h.get("cifras_fuente") or "según ETER, el registro europeo de educación superior"}»)')
     if h.get('datos'): l.append('Más datos de su ficha (Wikipedia, Wikidata, OpenAlex, datos oficiales): ' + h['datos'])
+    if h.get('analisis'): l.append('Comparación con su ciudad, su región y su país (calculada por AURZANE con la oferta oficial, OpenAlex y Wikidata): ' + h['analisis'])
     return '\n'.join(l)
 
 
@@ -101,20 +106,32 @@ def valida(g, h, dt):
 pend = leer(PEND, {})
 sal = leer(SAL, {})
 hechas = rech = 0
+
+
+def sin_cupo():
+    """23/12/2026: el cupo de Gemini es de todo el repositorio (unos 20 workflows). Cuando todos los modelos han dado «sin cupo» (429)
+    se para: antes la pasada seguía y daba por «descartadas» las 1.400 fichas restantes en segundos, sin escribir nada."""
+    return all(m in ia_respaldo._FUERA for m in ia_respaldo.MODELOS)
+
+
 for url, h in pend.items():
     if hechas >= MAX or time.time() > HASTA: break
+    if sin_cupo(): print('Sin cupo de IA en todos los modelos: se sigue en la próxima pasada'); break
     if url in sal: continue
-    if not (h.get('oferta') or h.get('datos') or h.get('areas') or h.get('eter')): continue   # sin datos no se puede escribir nada propio
+    if not (h.get('oferta') or h.get('datos') or h.get('areas') or h.get('eter') or h.get('analisis')): continue   # sin datos no se puede escribir nada propio
     dt = datos_txt(h)
     vec = (': ' + ', '.join(h['vecinas'][:3])) if h.get('vecinas') else ''
     g = ia_json(ESCRIBE.format(nombre=h['nombre'], misma_ciudad=h.get('misma_ciudad', 0), vec=vec, datos=dt))
     mal = valida(g, h, dt)
-    if mal:
+    if g is None and sin_cupo(): break
+    if mal and g is not None:   # sin respuesta (saturado) no se repite: ahorra cupo
         g = ia_json(ESCRIBE.format(nombre=h['nombre'], misma_ciudad=h.get('misma_ciudad', 0), vec=vec, datos=dt) + f'\n\nUn intento anterior falló por: {mal}. Corrígelo.', 0.3)
         mal = valida(g, h, dt)
     if mal: print('descartada', url, mal); rech += 1; continue
     guia = g['titulo'] + '\n' + '\n'.join(g['parrafos']) + '\n' + '\n'.join(f'{f.get("p")} {f.get("r")}' for f in g.get('faq') or [])
-    r = ia_json(REVISA.format(datos=dt, guia=guia), 0.1) or {}
+    r = ia_json(REVISA.format(datos=dt, guia=guia), 0.1)
+    if r is None and sin_cupo(): print('Sin cupo para revisar: se reintenta en la próxima pasada'); break   # no se descarta un texto sin revisar
+    r = r or {}
     try: nota = float(r.get('nota') or 0)
     except Exception: nota = 0
     if nota < 8: print('nota baja', nota, url, '; '.join(r.get('problemas') or [])[:160]); rech += 1; continue

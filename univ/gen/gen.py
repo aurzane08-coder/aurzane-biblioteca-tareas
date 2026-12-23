@@ -393,7 +393,12 @@ for _f, _o in _ARCH_OF:   # oficial_gb.json (OpenAlex) + oficial_gb_cursos.json 
     if not _o or not _o.get('instituciones'): continue
     _p = _o['pais']; OFICIAL[_p] = _o
     _vie = [u for u in UNIS if u['pais'] == _p]
-    _por_dom = {_dom(u['web']): u for u in _vie if u['web'] and _dom(u['web'])}
+    # 23/12/2026: si varias fichas comparten dominio (University of Exeter y el «MRC Centre for Medical Mycology», con web en
+    # exeter.ac.uk/research/...), el dominio es de la que tiene la web en la raíz, no de la última leída: antes los 220 grados de
+    # Exeter (Discover Uni) acababan en la ficha del centro de investigación.
+    _por_dom = {}
+    for u in sorted((u for u in _vie if u['web'] and _dom(u['web'])), key=lambda u: len(urllib.parse.urlparse(u['web'] if '//' in u['web'] else 'http://' + u['web']).path.strip('/')) > 0):
+        _por_dom.setdefault(_dom(u['web']), u)
     _por_nom = {_nrm(re.sub(r'\(.*?\)', '', u['nombre'])): u for u in _vie}
     for u in _vie:   # nombres en otros idiomas (univ/mundo.py): «Universiteit van Amsterdam» = «Universidad de Ámsterdam»
         for _a in u.get('alias') or []: _por_nom.setdefault(_nrm(re.sub(r'\(.*?\)', '', _a)), u)
@@ -777,6 +782,8 @@ def rank_de(u):
 
 
 PSLUG = {p: slug(p) for p in PAISES}
+import ficha_es as _FES  # noqa: E402
+_FES.limpiar_uinfo(globals())   # 23/12/2026: Wikidata/Wikipedia de una universidad repetida en sus centros (MRC Centre ↔ University of Exeter)
 ORDEN_P = sorted(por_pais, key=lambda p: (-len(por_pais[p]), p))
 TOTAL_U = len(UNIS)
 TOTAL_C = sum(u['n'] for u in UNIS)   # opciones de estudio: cada carrera o posgrado en cada universidad cuenta una vez
@@ -1972,6 +1979,19 @@ try:
     DUP_TODAS = set(_inf['listas'].get('duplicada') or []) | set(_inf['listas'].get('plantilla') or [])
     IMP_Q = _inf.get('impresiones') or {}
 except Exception: DUP_TODAS, IMP_Q = set(), {}
+# 23/12/2026 (Adrian): las fichas en español que salieron de Google por las duplicadas falsas del medidor antiguo NO vuelven a Google hasta
+# que AdSense responda, aunque ya tengan texto propio o salgan valiosas: se mejoran, pero siguen con noindex,follow y fuera del sitemap.
+# Interruptor: univ/data/retenidas_adsense.json, "devolver": true. Entonces vuelven las que el último informe de calidad ve valiosas si
+# volvieran (calidad/informe.json, listas.fuera_valiosa) o que ya tienen su texto propio; las demás siguen fuera hasta mejorar.
+try: _RET = json.load(open(os.path.join(DATOS, 'retenidas_adsense.json'), encoding='utf-8'))
+except Exception: _RET = {}
+RETENIDAS = set(_RET.get('urls') or [])
+DEVOLVER = bool(_RET.get('devolver'))
+try: VALIOSAS_FUERA = set(_inf['listas'].get('fuera_valiosa') or [])
+except Exception: VALIOSAS_FUERA = set()
+RET_FUERA, RET_VUELVEN = [], []
+try: MEJORABLES_Q = set(_inf['listas'].get('mejorable_fichas') or [])
+except Exception: MEJORABLES_Q = set()
 HECHOS_PEND = {}
 def _plano(h, m=1800):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<(script|style)[^>]*>.*?</\1>|<[^>]+>', ' ', h or '', flags=re.S))).strip()[:m]
@@ -2092,20 +2112,27 @@ def ficha(u, vecinas):
     PAG_UNI.append([_clave, u['nombre'], iso.lower(), (_rk[6] if len(_rk) > 6 else '') or '', u.get('web') or '', u.get('ciudad') or '', u.get('alias') or [],
                     u.get('cod_of') or ''])   # ciudad y alias: univ/eter.py · código oficial: univ/nacionales.py
     bloque_et = bloque_eter(u, _clave)
+    bloque_an = _FES.bloque(globals(), u, vecinas)   # 23/12/2026: análisis propio frente a su ciudad, región y país (univ/gen/ficha_es.py)
     bloque_sobre = bloque_et + sobre_uni(u, _clave) + bloque_cifras(u, _clave) + bloque_investigacion(u, _rk)
     fina = not n and not u.get('descripcion') and not (u.get('foto_archivo') or u.get('foto_ciudad')) and not bloque_sc and not bloque_sobre
     if not fina and url in FLOJAS_Q and n < 10 and 'card investigacion' not in bloque_sobre and not bloque_sc:
         fina = True; FLOJAS_FUERA.append(url)
     _txt = TEXTOS.get(url)
-    if _txt: FUERA_D.discard(url)
+    _ret = url in RETENIDAS
+    if _ret and DEVOLVER and url in VALIOSAS_FUERA: FUERA_D.discard(url); RET_VUELVEN.append(url)
+    elif _txt and (not _ret or DEVOLVER): FUERA_D.discard(url)
     elif (url in FLOJAS_Q or url in FUERA_D) and not IMP_Q.get(url):
         FUERA_D.add(url)
         if not fina: fina = True; FLOJAS_FUERA.append(url)
-    if not _txt and (url in DUP_TODAS or url in FUERA_D) and not u.get('estado'):
+    if _ret and not DEVOLVER:
+        fina = True; RET_FUERA.append(url)
+    # textos propios (IA): primero las mejorables que ya ven en Google, después las retenidas y el resto de mejorables y casi iguales
+    if not _txt and (url in DUP_TODAS or url in FUERA_D or _ret or url in MEJORABLES_Q) and not u.get('estado'):
         HECHOS_PEND[url] = {'nombre': u['nombre'], 'pais': p, 'lugar': lugar, 'tipo': u.get('tipo_txt') or '', 'ies': u.get('tipo_ies') or '',
                             'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
                             'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),
-                            'datos': _plano(bloque_sc + bloque_sobre[len(bloque_et):], 2200),
+                            'datos': _plano(bloque_sc + bloque_sobre[len(bloque_et):], 2200), 'retenida': _ret, 'mejorable': url in MEJORABLES_Q,
+                            'analisis': _plano(re.sub(r'<(table|details)\b.*?</\1>', ' ', bloque_an, flags=re.S), 1500),
                             'eter': eter_hechos(u, _clave), 'cifras_fuente': cifras_fuente(_clave),
                             'areas': [[a, len(grupos[a])] for a in orden_g[:6]],
                             'carreras': [c.get('n') for a in orden_g[:4] for c in grupos[a][:4] if c.get('n')][:14]}
@@ -2130,11 +2157,14 @@ def ficha(u, vecinas):
 <ul class="meta">{''.join(meta)}</ul>{f'<p class="lead" style="margin-top:14px">{e(u["descripcion"])}</p>' if u["descripcion"] else ''}
 <div class="acc">{f'<a class="btn btn-luz" href="{e(u["web"])}" target="_blank" rel="noopener nofollow">Web oficial ↗</a>' if u["web"] else ''}<button type="button" class="btn btn-claro" data-guardar data-id="{ps}/{u["slug"]}" data-n="{e(u["nombre"])}" data-url="{BASE}{ps}/{u["slug"]}/" aria-pressed="false">☆ Guardar</button>{'<a class="btn btn-claro" href="#carreras">Ver ' + palabra + '</a>' if n else ''}<a class="btn btn-claro" href="{BASE}comparar/?u={ps}/{u["slug"]}">Comparar con otra</a>{f'<a class="btn btn-claro" href="/en/universities/{u["slug"]}/" hreflang="en" lang="en">English</a>' if es_es and u["slug"] in ES_CON_EN else ''}</div>
 {cred}</div></section>
-<div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_sobre}{bloque_c}{bloque_ia(url) or bloque_auto(u, orden_g, grupos)}</div>
+<div class="wrap"><div class="ficha"><div>{bloque_sc}{bloque_sobre}{bloque_c}{bloque_an}{bloque_ia(url) or bloque_auto(u, orden_g, grupos)}</div>
 <aside><section class="card"><h2>Datos</h2>{datos_html}</section>{cta}{cerca}</aside></div>
 <p class="fuente">{CL_SIN_FUENTE if p == "Chile" and not u["extra"].get("cl_demre") else fuente_pais(p)} </p>
 <div class="reportar"><span>¿Algún dato no es correcto o un enlace no funciona?</span><button type="button" class="btn btn-borde" data-reportar data-tipo="dato" data-ref="{e(u["nombre"] + " (" + p + ")")}">⚑ Reportar un error</button></div>{destaca}</div>
 </main>''' + pie()
+    if bloque_an and 8 <= _FES.datos_de(h) < 20:   # entre 8 y 19 datos el medidor la ve «mejorable»: tablas completas si hay más filas reales
+        _b2 = _FES.bloque(globals(), u, vecinas, amplio=True)
+        if _b2 != bloque_an: h = h.replace(bloque_an, _b2, 1)
     escribir(f'{ps}/{u["slug"]}/index.html', h)
     if not fina: URLS.append((url, '0.7' if n else '0.5'))
 
@@ -3000,11 +3030,13 @@ json.dump(sorted(FUERA_D), open(os.path.join(DATOS, 'fuera_duplicadas.json'), 'w
 if not _CI.DEVOLVER: json.dump(sorted(FUERA_CIU), open(os.path.join(DATOS, 'fuera_ciudades.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 _PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezuela', 'espana', 'estados-unidos', 'brasil', 'bolivia', 'guatemala']
 def _prio(x):
+    # 23/12/2026: primero las mejorables que ya salen en Google (más impresiones antes), después las retenidas y luego el resto
     url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]
-    return (-h['imp'], _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or ''))
+    return (-h['imp'], 0 if h.get('mejorable') and h['imp'] else 1 if h.get('retenida') else 2, _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or '') - len(h.get('analisis') or ''))
 _pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
 json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('fichas casi iguales fuera de Google hasta tener texto propio:', len(FUERA_D), '· con texto propio:', len(TEXTOS), '· pendientes de texto:', len(HECHOS_PEND))
+print('retenidas hasta la respuesta de AdSense (univ/data/retenidas_adsense.json):', len(RETENIDAS), '· devolver:', DEVOLVER, '· fuera ahora:', len(RET_FUERA), '· vuelven:', len(RET_VUELVEN))
 htaccess()
 _en.generar(globals())
 _intl.generar(globals())

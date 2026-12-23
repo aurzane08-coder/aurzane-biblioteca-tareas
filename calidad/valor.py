@@ -170,9 +170,11 @@ for t, ps in (grupos.items() if MODO == '--medir' else []):
 # El informe lleva metodo_v = 2: los generadores no usan las listas de informes anteriores (con duplicadas falsas).
 SEM = [0x9E3779B97F4A7C15, 0xBF58476D1CE4E5B9, 0x94D049BB133111EB, 0xD6E8FEB86659FD93, 0xA0761D6478BD642F, 0xE7037ED1A0B428DB,
        0x8EBC6AF09C88C6E3, 0x589965CC75374CC3, 0x1D8E4E27C47D124F, 0xC2B2AE3D27D4EB4F, 0x165667B19E3779F9, 0x27D4EB2F165667C5]
+# 23/12/2026: también las páginas fuera de Google, para saber cuáles estarían listas para volver (veredicto «si volviera»). Las de
+# Google solo cuentan como duplicadas entre ellas (una copia fuera de Google no las perjudica); las de fuera, frente a todas.
 for p in (paginas if MODO == '--medir' else []):
     w = p['unico'].split()
-    if p['fuera'] or len(w) < 40: p['mh'] = None; continue
+    if len(w) < 40: p['mh'] = None; continue
     hs = {int.from_bytes(hashlib.blake2b(' '.join(w[i:i + 5]).encode(), digest_size=8).digest(), 'big') for i in range(len(w) - 4)}
     p['mh'] = [min(h ^ k for h in hs) for k in SEM]
 cubos = collections.defaultdict(list)
@@ -192,7 +194,10 @@ for i, p in enumerate(paginas):
     if p.get('mh'): clus[raiz(i)].append(i)
 for c in clus.values():
     if len(c) > 1:
-        for i in c: paginas[i]['dup'] = len(c)
+        dentro = [i for i in c if not paginas[i]['fuera']]
+        for i in c:
+            if paginas[i]['fuera']: paginas[i]['dup_si_vuelve'] = len(dentro) + 1
+            elif len(dentro) > 1: paginas[i]['dup'] = len(dentro)
 
 # ---------------------------------------------------------------- 4. enlaces internos
 entran = collections.Counter()
@@ -204,7 +209,8 @@ for p in (paginas if MODO == '--medir' else []):
 
 if MODO == '--medir':
     CAMPOS = ('url', 'tipo', 'prot', 'fuera', 'js', 'titulo', 'palabras', 'propias', 'plantilla', 'kb', 'datos')
-    json.dump([dict({k: p[k] for k in CAMPOS}, dup=p.get('dup', 0), entran=entran.get(p['url'], 0)) for p in paginas], sys.stdout, ensure_ascii=False)
+    json.dump([dict({k: p[k] for k in CAMPOS}, dup=p.get('dup', 0), entran=entran.get(p['url'], 0), **({'dsv': p['dup_si_vuelve']} if p.get('dup_si_vuelve') else {}))
+               for p in paginas], sys.stdout, ensure_ascii=False)
     raise SystemExit(0)
 
 # ---------------------------------------------------------------- 5. datos de Google (Search Console, 90 días)
@@ -235,18 +241,21 @@ except Exception as e: print('Search Console:', str(e)[:150])
 
 # ---------------------------------------------------------------- 6. veredicto
 VERED = {'valiosa': 'Valiosa', 'mejorable': 'Mejorable', 'plantilla': 'Hecha en serie (plantilla)', 'vacia': 'Casi vacía', 'duplicada': 'Casi duplicada', 'fuera': 'Ya fuera de Google'}
+def juzgar(p, c, dup):
+    if c >= 5 or p['propias'] >= 400 or p.get('datos', 0) >= 20: return 'valiosa'   # 20+ datos propios (carreras, filas): catálogo útil
+    if p['palabras'] < 120: return 'vacia'   # incluye las que se rellenan con JavaScript (p['js']): Google suele verlas vacías o duplicadas
+    if dup > 1: return 'duplicada'
+    if p.get('datos', 0) >= 8: return 'mejorable'
+    if p['propias'] < 120 and p['plantilla'] >= 0.6: return 'plantilla'
+    if p['propias'] < 250: return 'mejorable'
+    return 'valiosa'
+
+
 for p in paginas:
     c, i = gsc.get(p['url'], [0, 0])
     p['clics'], p['impresiones'] = c, i; p.setdefault('entran', 0)
-    if p['fuera']: v = 'fuera'
-    elif c >= 5 or p['propias'] >= 400 or p.get('datos', 0) >= 20: v = 'valiosa'   # 20+ datos propios (carreras, filas): catálogo útil
-    elif p['palabras'] < 120: v = 'vacia'   # incluye las que se rellenan con JavaScript (p['js']): Google suele verlas vacías o duplicadas
-    elif p.get('dup', 0) > 1: v = 'duplicada'
-    elif p.get('datos', 0) >= 8: v = 'mejorable'
-    elif p['propias'] < 120 and p['plantilla'] >= 0.6: v = 'plantilla'
-    elif p['propias'] < 250: v = 'mejorable'
-    else: v = 'valiosa'
-    p['veredicto'] = v
+    p['veredicto'] = 'fuera' if p['fuera'] else juzgar(p, c, p.get('dup', 0))
+    if p['fuera']: p['si_vuelve'] = juzgar(p, c, p.get('dsv', 0))   # 23/12/2026: qué sería si volviera a Google
 
 
 def recomendacion(t, prot, cuenta, n):
@@ -275,6 +284,12 @@ tot = collections.Counter(p['veredicto'] for p in paginas)
 res['total'] = {VERED[k]: tot.get(k, 0) for k in VERED}
 # listas completas (para aplicar después lo que Adrián decida): solo direcciones públicas y cifras
 res['listas'] = {k: sorted('https://' + p['url'] for p in paginas if p['veredicto'] == k) for k in ('vacia', 'plantilla', 'duplicada')}
+# 23/12/2026: fichas de universidades «mejorables» (para priorizar sus textos propios) y fichas fuera de Google que ya serían valiosas
+# si volvieran (univ/data/retenidas_adsense.json las devuelve cuando Adrián lo decida).
+_fichas = lambda p: p['tipo'].startswith('Fichas de universidades')
+res['listas']['mejorable_fichas'] = sorted('https://' + p['url'] for p in paginas if _fichas(p) and p['veredicto'] == 'mejorable')
+res['listas']['fuera_valiosa'] = sorted('https://' + p['url'] for p in paginas if _fichas(p) and p.get('si_vuelve') == 'valiosa')
+res['fuera_si_vuelve'] = dict(collections.Counter(VERED[p['si_vuelve']] for p in paginas if _fichas(p) and p.get('si_vuelve')))
 # 21/12/2026: páginas con impresiones en Google (90 días): las que se ven en Google no se sacan de él aunque salgan flojas; se mejoran
 res['impresiones'] = {'https://' + p['url']: p['impresiones'] for p in paginas if p.get('impresiones', 0) >= 20}
 os.makedirs(D, exist_ok=True)
@@ -283,7 +298,9 @@ json.dump(res, open(os.path.join(D, 'informe.json'), 'w', encoding='utf-8'), ens
 # informe legible
 L = [f'# Contenido de poco valor: informe del {HOY.strftime("%d/%m/%Y")}', '',
      f'{len(paginas)} páginas revisadas en los 7 sitios' + (' con los datos de Google de los últimos 90 días.' if gsc else ' (sin datos de Google esta vez).'), '',
-     '| Veredicto | Páginas |', '|---|---|'] + [f'| {k} | {v} |' for k, v in res['total'].items()] + ['', '## Por tipo de página', '']
+     '| Veredicto | Páginas |', '|---|---|'] + [f'| {k} | {v} |' for k, v in res['total'].items()] + [''] + (
+     ['Fichas de universidades fuera de Google, juzgadas como si volvieran: ' + ', '.join(f'{k.lower()} {v}' for k, v in sorted(res['fuera_si_vuelve'].items(), key=lambda kv: -kv[1])) + '.', '']
+     if res.get('fuera_si_vuelve') else []) + ['## Por tipo de página', '']
 for t in res['tipos']:
     v = t['veredictos']
     L += [f'### {t["tipo"]} ({t["paginas"]} páginas{"; contenido central" if t["protegido"] else ""})', '',
