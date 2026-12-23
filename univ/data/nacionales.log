@@ -5,8 +5,8 @@
   AR C2.2.5a: «Cuadro 2.2.5 a - Estudiantes, nuevos inscriptos, reinscriptos y egresados de títulos de pregrado y grado por género (1) según institución. Instituciones de gest» · 57 instituciones · columnas [('', ''), ('', ''), ('ESTUDIANTES', 'TOTAL'), ('ESTUDIANTES', 'VARONES'), ('ESTUDIANTES', 'MUJERES'), ('NUEVOS INSCRIPTOS', 'TOTAL'), ('NUEVOS INSCRIPTOS', 'VARONES'), ('NUEVOS INSCRIPTOS', 'MUJERES'), ('REINSCRIPTOS', 'TOTAL'), ('REINSCRIPTOS', 'VARONES'), ('REINSCRIPTOS', 'MUJERES'), ('EGRESADOS', 'TOTAL'), ('EGRESADOS', 'VARONES'), ('EGRESADOS', 'MUJERES')]
   AR C3.1.4: doctorado en 41 instituciones
   AR C 3.2.4.a.b: doctorado en 28 instituciones
-  AR sin ficha segura (16): nac «Centro de la PBA» · nac «Defensa» · nac «Gral. Sarmiento» · nac «Noroeste de la PBA» · nac «Patagonia S. J. Bosco» · nac «Pedagógica» · nac «San Martín» · nac «Scalabrini Ortiz» · nac «Tierra del Fuego» · inst «Gendarmería» · priv «Cs de la Salud de la Fundación Barceló» · priv «Escuela Universitaria de Teología» · priv «Escuela de Medicina del Hospital Italiano» · priv «ITBA» · priv «IUDPT» · priv «River»
-ar: 109 instituciones en la fuente (curso 2024) · 109 fichas de 164 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 109 · descartadas: discrepan 0, repetido 0
+  AR sin ficha segura (3): priv «Cs de la Salud de la Fundación Barceló» · priv «Escuela de Medicina del Hospital Italiano» · priv «IUDPT»
+ar: 122 instituciones en la fuente (curso 2024) · 122 fichas de 164 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 122 · descartadas: discrepan 0, repetido 0
 
 Emparejamientos (fuente → ficha):
 ar · nombre de la ficha · Universidad Nacional del Alto Uruguay (1.349) → Universidad Nacional del Alto Uruguay
@@ -15,14 +15,17 @@ ar · nombre de la ficha · Universidad Nacional Arturo Jauretche (35.231) → U
 ar · nombre de la ficha · Universidad Nacional de Avellaneda (19.766) → Universidad Nacional de Avellaneda
 ar · nombre de la ficha · Universidad de Buenos Aires (304.567) → Universidad de Buenos Aires
 ar · nombre de la ficha · Universidad Nacional de Catamarca (16.452) → Universidad Nacional de Catamarca
+ar · nombre de la ficha · Universidad Nacional del Centro de la Provincia de Buenos Aires (19.269) → Universidad Nacional del Centro de la Provincia de Buenos Aires
 ar · nombre de la ficha · Universidad Nacional del Chaco Austral (17.458) → Universidad Nacional del Chaco Austral
 ar · nombre de la ficha · Universidad Nacional de Chilecito (3.680) → Universidad Nacional de Chilecito
 ar · nombre de la ficha · Universidad Nacional del Comahue (33.565) → Universidad Nacional del Comahue
 ar · nombre de la ficha · Universidad Nacional de los Comechingones (1.816) → Universidad Nacional de los Comechingones
 ar · nombre de la ficha · Universidad Nacional de Córdoba (159.928) → Universidad Nacional de Córdoba
 ar · nombre de la ficha · Universidad Nacional de Cuyo (34.098) → Universidad Nacional de Cuyo
+ar · nombre de la ficha · Universidad de la Defensa Nacional (8.492) → Universidad de la Defensa Nacional
 ar · nombre de la ficha · Universidad Nacional de Entre Ríos (25.664) → Universidad Nacional de Entre Ríos
 ar · nombre de la ficha · Universidad Nacional de Formosa (9.064) → Universidad Nacional de Formosa
+ar · nombre de la ficha · Universidad Nacional de General Sarmiento (23.325) → Universidad Nacional de General Sarmiento
 ar · nombre de la ficha · Universidad Nacional Guillermo Brown (4.830) → Universidad Nacional Guillermo Brown
 ar · nombre de la ficha · Universidad Nacional de Hurlingham (40.219) → Universidad Nacional de Hurlingham
 ar · nombre de la ficha · Universidad Nacional de José C. Paz (29.941) → Universidad Nacional de José C. Paz
@@ -40,8 +43,11 @@ ar · nombre de la ficha · Universidad Nacional de Mar del Plata (46.845) → U
 ar · nombre de la ficha · Universidad Nacional de Misiones (28.048) → Universidad Nacional de Misiones
 ar · nombre de la ficha · Universidad Nacional de Moreno (13.476) → Universidad Nacional de Moreno
 ar · nombre de la ficha · Universidad Nacional del Nordeste (64.187) → Universidad Nacional del Nordeste
+ar · nombre de la ficha · Universidad Nacional del Noroeste de la Provincia de Buenos Aires (8.767) → Universidad Nacional del Noroeste de la Provincia de Buenos Aires
 ar · nombre de la ficha · Universidad Nacional del Oeste (16.112) → Universidad Nacional del Oeste
 ar · nombre de la ficha · Universidad Nacional de la Patagonia Austral (11.910) → Universidad Nacional de la Patagonia Austral
+ar · nombre de la ficha · Universidad Nacional de la Patagonia San Juan Bosco (27.456) → Universidad Nacional de la Patagonia San Juan Bosco
+ar · nombre de la ficha · Universidad Pedagógica Nacional (3.724) → Universidad Pedagógica Nacional
 ar · nombre de la ficha · Universidad Nacional de Quilmes (32.975) → Universidad Nacional de Quilmes
 ar · nombre de la ficha · Universidad Nacional de Rafaela (3.263) → Universidad Nacional de Rafaela
 ar · nombre de la ficha · Universidad Nacional de Río Cuarto (16.868) → Universidad Nacional de Río Cuarto
@@ -51,13 +57,17 @@ ar · nombre de la ficha · Universidad Nacional de Salta (38.191) → Universid
 ar · nombre de la ficha · Universidad Nacional de San Antonio de Areco (2.522) → Universidad Nacional de San Antonio de Areco
 ar · nombre de la ficha · Universidad Nacional de San Juan (28.315) → Universidad Nacional de San Juan
 ar · nombre de la ficha · Universidad Nacional de San Luis (19.602) → Universidad Nacional de San Luis
+ar · nombre de la ficha · Universidad Nacional de General San Martín (25.340) → Universidad Nacional de General San Martín
 ar · nombre de la ficha · Universidad Nacional de Santiago del Estero (21.102) → Universidad Nacional de Santiago del Estero
+ar · nombre de la ficha · Universidad Nacional Raúl Scalabrini Ortiz (3.554) → Universidad Nacional Raúl Scalabrini Ortiz
 ar · nombre de la ficha · Universidad Nacional del Sur (27.426) → Universidad Nacional del Sur
 ar · nombre de la ficha · Universidad Tecnológica Nacional (115.196) → Universidad Tecnológica Nacional
+ar · nombre de la ficha · Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur (4.699) → Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur
 ar · nombre de la ficha · Universidad Nacional de Tres de Febrero (18.411) → Universidad Nacional de Tres de Febrero
 ar · nombre de la ficha · Universidad Nacional de Tucumán (79.953) → Universidad Nacional de Tucumán
 ar · nombre de la ficha · Universidad Nacional de Villa María (9.469) → Universidad Nacional de Villa María
 ar · nombre de la ficha · Universidad Nacional de Villa Mercedes (3.902) → Universidad Nacional de Villa Mercedes
+ar · nombre de la ficha · Instituto Universitario de Gendarmería Nacional (3.212) → Instituto Universitario de Gendarmería Nacional
 ar · nombre de la ficha · Instituto Universitario de la Policía Federal Argentina (6.922) → Instituto Universitario de la Policía Federal Argentina
 ar · nombre de la ficha · Instituto Universitario de Seguridad Marítima (1.652) → Instituto Universitario de Seguridad Marítima
 ar · nombre de la ficha · Universidad Autónoma de Entre Ríos (32.918) → Universidad Autónoma de Entre Ríos
@@ -117,4 +127,7 @@ ar · nombre de la ficha · Instituto Universitario CEMIC (718) → Instituto Un
 ar · nombre de la ficha · Instituto Universitario de Ciencias Biomédicas de Córdoba (474) → Instituto Universitario de Ciencias Biomédicas de Córdoba
 ar · nombre de la ficha · Instituto Universitario ESEADE (236) → Instituto Universitario ESEADE
 ar · nombre de la ficha · Universidad Escuela Argentina de Negocios (2.107) → Universidad Escuela Argentina de Negocios
+ar · nombre de la ficha · Escuela Universitaria de Teología (52) → Escuela Universitaria de Teología
+ar · nombre de la ficha · Instituto Tecnológico de Buenos Aires (588) → Instituto Tecnológico de Buenos Aires
 ar · nombre de la ficha · Instituto Universitario Italiano de Rosario (2.536) → Instituto Universitario Italiano de Rosario
+ar · nombre de la ficha · Instituto Universitario River Plate (895) → Instituto Universitario River Plate
