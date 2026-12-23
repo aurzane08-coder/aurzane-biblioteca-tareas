@@ -172,6 +172,14 @@ def contactos(cab, fs, pais, fuente, todo_secundaria=False, fecha=''):
     # columnas que dicen el nivel u oferta; si el directorio no tiene ninguna, no se puede filtrar y se toma todo
     cniv = [c for c in cab if re.search(r'nivel|oferta|modalidad|secundari|media|bachiller|tipo|servicio|ciclo|educaci', c, re.I)]
     cciu = next((c for c in cab if re.search(r'localidad|municipio|ciudad|comuna|distrito|cant[oó]n', c, re.I)), None)
+    # 23/12/2026: directorios con varios años en la misma tabla (MEN de Colombia, 2011 en adelante): solo el año más reciente,
+    # porque los correos de años viejos rebotan y la fecha de la fuente es la de la última actualización
+    cano = next((c for c in cab if re.fullmatch(r'a[_ñn]?o|anio|agno|year|a[ñn]o_?(lectivo|escolar)?|vigencia', c.strip(), re.I)), None)
+    if cano:
+        anos = [int(m.group()) for m in (re.search(r'(19|20)\d\d', str(f.get(cano) or '')) for f in fs) if m]
+        if anos:
+            ult = str(max(anos)); fs = [f for f in fs if ult in str(f.get(cano) or '')]
+            print(f'    {cano}: solo el año {ult} ({len(fs)} filas)', flush=True)
     out = []
     for f in fs:
         txt = ' '.join(f'{k} {v}' for k, v in f.items() if k in cniv and v and str(v).strip() not in ('0', '0.0', 'NO', 'No', 'no', 'N', '-'))
