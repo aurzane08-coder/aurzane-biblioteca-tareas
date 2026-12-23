@@ -1316,7 +1316,7 @@ _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
 NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
 _NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
-_NAC_SIGLA['br'] = 'INEP'
+_NAC_SIGLA.update({'br': 'INEP', 'ar': 'la SPU', 'cl': 'el SIES'})
 _NAC_PUESTO = {}
 for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)

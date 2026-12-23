@@ -914,6 +914,165 @@ def fuente_cl():
 FUENTES['cl'] = fuente_cl   # no está en POR_DEFECTO: ver la nota de la licencia arriba
 LATAM_COD |= {'cl'}
 
+# ================================================================ Argentina (23/12/2026)
+# Subsecretaría de Políticas Universitarias (Ministerio de Capital Humano), Departamento de Información Universitaria: Anuario de
+# Estadísticas Universitarias (el más reciente, también su «adelanto»), en argentina.gob.ar, cuyos contenidos se publican con licencia
+# Creative Commons Atribución 4.0. Cuadros por institución: estudiantes, nuevos inscriptos y egresados de pregrado y grado por género
+# (2.1.5a estatal, 2.2.5a privada), por modalidad (a distancia) y estudiantes de posgrado por tipo de título (doctorado).
+# El anuario nombra cada institución en corto («Buenos Aires», «Artes», «Abierta Interamericana»): se empareja solo si ese nombre
+# corto, con el prefijo propio del tipo de institución del cuadro («Universidad Nacional de», «Universidad», «Instituto
+# Universitario»...), da una única ficha; si no, se descarta (lista en el registro, para revisarla a mano).
+AR_PAG = 'https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones/anuarios'
+AR_PREF = {   # por tipo de institución del cuadro, en orden: el primero que da una única ficha gana; si uno da varias, se descarta
+    'nac': [r'universidad nacional', r'universidad', r'instituto universitario nacional', r'instituto universitario'],
+    'prov': [r'universidad provincial', r'universidad', r'instituto universitario provincial', r'instituto universitario'],
+    'inst': [r'instituto universitario nacional', r'instituto universitario', r'universidad'],
+    'priv': [r'universidad', r'pontificia universidad', r'instituto universitario', r'instituto', r'escuela universitaria', r'facultad'],
+}
+
+
+def ar_resto(nombre, pref):
+    """«Universidad Nacional de La Plata» con «universidad nacional» → «plata» (eter.norm quita de, del, la...)."""
+    t = eter.norm(re.sub(r'["“”«»]', ' ', nombre))
+    m = re.match(pref + r'\b\s*(.*)$', t)
+    return re.sub(r'^(las|los)\s+', '', m.group(1).strip()) if m else None
+
+
+def ar_corto(t):
+    return re.sub(r'^(las|los)\s+', '', eter.norm(re.sub(r'\(\d+\)|\*', ' ', str(t or ''))))
+
+
+def ar_tipo(etq, tipo):
+    t = sin_tilde(etq)
+    if 'PROVINCIAL' in t: return 'prov'
+    if 'INSTITUTO' in t: return 'inst' if tipo == 'nac' else 'priv'
+    if 'NACIONAL' in t or 'ESTATAL' in t: return 'nac'
+    if 'PRIVAD' in t or 'EXTRANJER' in t or 'INTERNACIONAL' in t: return 'priv'
+    return tipo
+
+
+def ar_hoja(wb, pat_tit, no=None):
+    for ws in wb.worksheets:
+        filas = list(ws.iter_rows(max_row=6, values_only=True))
+        tit = ' '.join(str(x) for f in filas for x in f if x)
+        if re.search(pat_tit, sin_tilde(tit), re.I) and not (no and re.search(no, sin_tilde(tit), re.I)): return ws, tit
+    return None, ''
+
+
+def ar_filas(ws, tipo0):
+    """(tipo de institución, nombre corto, [valores]) de un cuadro «según institución»; la columna del nombre es la de «Institución»."""
+    filas = [list(f) for f in ws.iter_rows(values_only=True)]
+    h = next((k for k, f in enumerate(filas[:12]) if any(re.match(r'^\s*Instituci', str(x or '')) for x in f)), None)
+    if h is None: return [], []
+    ci = next(k for k, x in enumerate(filas[h]) if re.match(r'^\s*Instituci', str(x or '')))
+    cab = [' '.join(str(filas[j][k] or '') for j in range(h, min(h + 3, len(filas))) if k < len(filas[j])).strip() for k in range(len(filas[h]))]
+    # cabecera de dos filas: grupo («Estudiantes», «Nuevos Inscriptos»...) arriba y subcolumna («Total», «Mujeres»...) debajo
+    grupo, gs = '', []
+    for k in range(len(filas[h])):
+        if filas[h][k] not in (None, '') and k != ci: grupo = str(filas[h][k]).strip()
+        sub = str(filas[h + 1][k] or '').strip() if h + 1 < len(filas) and k < len(filas[h + 1]) else ''
+        gs.append((sin_tilde(grupo), sin_tilde(sub)))
+    out, tipo = [], tipo0
+    for f in filas[h + 1:]:
+        et = str(f[ci] or '').strip() if ci < len(f) else ''
+        if not et or re.match(r'^(FUENTE|NOTA|\(\d|\*)', sin_tilde(et)): continue
+        if re.match(r'^TOTAL', sin_tilde(et)): tipo = ar_tipo(et, tipo); continue
+        if not any(isinstance(x, (int, float)) for x in f): continue
+        out.append((tipo, et, f))
+    return out, gs
+
+
+def ar_valor(f, gs, grupo, sub):
+    k = next((k for k, (g, s) in enumerate(gs) if re.search(grupo, g) and re.search(sub, s)), None)
+    v = f[k] if k is not None and k < len(f) else None
+    return int(v) if isinstance(v, (int, float)) and v >= 0 else 0
+
+
+def ar_emparejar(regs, fichas_ar):
+    """Nombre corto del anuario → nombre exacto de la ficha (el que luego empareja emparejar() por «nombre de la ficha»)."""
+    usados, malos = {}, []
+    for r in regs:
+        elegido = None
+        for pref in AR_PREF.get(r['tipo'], AR_PREF['priv']):
+            cs = {f for f in fichas_ar if ar_resto(f, pref) == r['corto']}
+            if len(cs) == 1: elegido = next(iter(cs)); break
+            if len(cs) > 1: break
+        if elegido: usados.setdefault(elegido, []).append(r)
+        else: malos.append(f'{r["tipo"]} «{r["corto_txt"]}»')
+    for nom, rs in usados.items():
+        if len(rs) == 1: rs[0]['nombre'] = nom
+        else: malos += [f'{x["tipo"]} «{x["corto_txt"]}» (varias filas → {nom})' for x in rs]
+    p(f'  AR sin ficha segura ({len(malos)}): ' + ' · '.join(malos))
+    return [r for r in regs if r.get('nombre')]
+
+
+def fuente_ar():
+    import openpyxl
+    meta = {'nombre': 'Subsecretaría de Políticas Universitarias de Argentina, Anuario de Estadísticas Universitarias', 'corta': 'el Anuario de Estadísticas Universitarias del Gobierno argentino',
+            'url': AR_PAG, 'licencia': 'CC BY 4.0 (contenidos de argentina.gob.ar)', 'periodo': 'año',
+            'est_txt': 'estudiantes de pregrado y grado', 'est_exp': 'Carreras de pregrado y grado (sin posgrado).'}
+    h = texto(pedir(AR_PAG, t=120))
+    zs = []
+    for href, tt in re.findall(r'<a[^>]+href="([^"]+\.zip)"[^>]*>(.*?)</a>', h, re.S | re.I):
+        tt = re.sub(r'<[^>]+>|\s+', ' ', html.unescape(tt)).strip()
+        m = re.search(r'(20\d\d)', tt)
+        if m and 'csv' not in href.lower(): zs.append((int(m.group(1)), urllib.parse.urljoin(AR_PAG, html.unescape(href)), tt))
+    if not zs: raise RuntimeError('sin anuarios en ' + AR_PAG)
+    a, u, tt = max(zs)
+    p(f'  AR anuario elegido: «{tt}» {u}')
+    if re.search(r'adelanto', tt, re.I): meta['nombre'] += f' {a} (adelanto)'
+    else: meta['nombre'] += f' {a}'
+    z = zipfile.ZipFile(io.BytesIO(pedir(u, t=900)))
+    def libro(pat):
+        n_ = next((x for x in z.namelist() if re.search(pat, os.path.basename(x), re.I) and x.lower().endswith(('.xlsx', '.xlsm'))), None)
+        return openpyxl.load_workbook(io.BytesIO(z.read(n_)), read_only=True, data_only=True) if n_ else None
+    regs = {}
+    for pat, tipo in ((r'^\W*Z?\s*2\.1\b.*Pregrado', 'nac'), (r'^\W*Z?\s*2\.2\b.*Pregrado', 'priv')):
+        wb = libro(pat)
+        if not wb: p('  AR: falta el libro', pat); continue
+        ws, tit = ar_hoja(wb, r'ESTUDIANTES, NUEVOS INSCRIPTOS, REINSCRIPTOS Y EGRESADOS .*GENERO.*SEGUN INSTITUCION', r'PORCENTAJE')
+        if not ws: p('  AR: sin cuadro por género en', pat); continue
+        filas, gs = ar_filas(ws, tipo)
+        p(f'  AR {ws.title}: «{tit[:160]}» · {len(filas)} instituciones · columnas {gs[:14]}')
+        for t_, et, f in filas:
+            k = (t_, ar_corto(et))
+            regs[k] = {'id': f'{t_}:{ar_corto(et)}', 'tipo': t_, 'corto': ar_corto(et), 'corto_txt': et, 'curso': str(a),
+                       'est': ar_valor(f, gs, r'^ESTUDIANTES', r'^TOTAL'), 'muj': ar_valor(f, gs, r'^ESTUDIANTES', r'^MUJER'),
+                       'nue': ar_valor(f, gs, r'^NUEVOS', r'^TOTAL'), 'egr': ar_valor(f, gs, r'^EGRESADOS', r'^TOTAL')}
+        ws, tit = ar_hoja(wb, r'PREGRADO Y GRADO POR MODALIDAD DE ESTUDIO')
+        if ws:
+            filas, gs = ar_filas(ws, tipo)
+            for t_, et, f in filas:
+                r = regs.get((t_, ar_corto(et)))
+                if r: r['ead'] = ar_valor(f, gs, r'^ESTUDIANTES', r'DISTANCIA')
+    for pat, tipo in ((r'^\W*Z?\s*3\.1\b.*Posgrado', 'nac'), (r'^\W*Z?\s*3\.2\b.*Posgrado', 'priv')):
+        wb = libro(pat)
+        ws, tit = ar_hoja(wb, r'ESTUDIANTES DE TITULOS DE POSGRADOS? POR TIPO DE TITULO') if wb else (None, '')
+        if not ws: p('  AR: sin cuadro de posgrado en', pat); continue
+        filas = [list(f) for f in ws.iter_rows(values_only=True)]
+        hh = next((k for k, f in enumerate(filas[:12]) if any(sin_tilde(x).strip() == 'DOCTORADO' for x in f if x)), None)
+        if hh is None: continue
+        cd = next(k for k, x in enumerate(filas[hh]) if x and sin_tilde(x).strip() == 'DOCTORADO')
+        ci = next((k for f in filas[:hh + 1] for k, x in enumerate(f) if re.match(r'^\s*Instituci', str(x or ''))), 1)
+        t_, n_doc = tipo, 0
+        for f in filas[hh + 1:]:
+            et = str(f[ci] or '').strip() if ci < len(f) else ''
+            if not et or re.match(r'^(FUENTE|NOTA|\(\d|\*)', sin_tilde(et)): continue
+            if re.match(r'^TOTAL', sin_tilde(et)): t_ = ar_tipo(et, t_); continue
+            r = regs.get((t_, ar_corto(et)))
+            v = f[cd] if cd < len(f) else None
+            if r and isinstance(v, (int, float)) and v > 0: r['doc'] = int(v); n_doc += 1
+        p(f'  AR {ws.title}: doctorado en {n_doc} instituciones')
+    meta['curso'] = str(a)
+    meta['notas'] = {'egr': f'Terminaron sus estudios de pregrado o grado en {a}.'}
+    fichas_ar = [x[1] for x in json.load(open(os.path.join(D, 'universidades_paginas.json'), encoding='utf-8')) if x[2] == 'ar']
+    out = ar_emparejar([r for r in regs.values() if r['est']], fichas_ar)
+    return meta, [{k: v for k, v in r.items() if v and k not in ('tipo', 'corto', 'corto_txt')} for r in out]
+
+
+FUENTES['ar'] = fuente_ar
+POR_DEFECTO += ['ar']
+
 
 # ================================================================ puente con ETER (identificador nacional)
 def natid_eter():
