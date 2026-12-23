@@ -924,11 +924,19 @@ LATAM_COD |= {'cl'}
 # Universitario»...), da una única ficha; si no, se descarta (lista en el registro, para revisarla a mano).
 AR_PAG = 'https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones/anuarios'
 AR_PREF = {   # por tipo de institución del cuadro, en orden: el primero que da una única ficha gana; si uno da varias, se descarta
-    'nac': [r'universidad nacional', r'universidad', r'instituto universitario nacional', r'instituto universitario'],
-    'prov': [r'universidad provincial', r'universidad', r'instituto universitario provincial', r'instituto universitario'],
-    'inst': [r'instituto universitario nacional', r'instituto universitario', r'universidad'],
-    'priv': [r'universidad', r'pontificia universidad', r'instituto universitario', r'instituto', r'escuela universitaria', r'facultad'],
+    'nac': [r'universidad nacional', r'universidad', r'instituto universitario nacional', r'instituto universitario', r''],
+    'prov': [r'universidad provincial', r'universidad', r'instituto universitario provincial', r'instituto universitario', r''],
+    'inst': [r'instituto universitario nacional', r'instituto universitario', r'universidad', r''],
+    'priv': [r'universidad', r'pontificia universidad', r'instituto universitario', r'instituto', r'escuela universitaria', r'facultad', r''],
 }
+
+
+# Abreviaturas del anuario con su forma completa (la misma institución, según el listado oficial de la SPU): se desarrollan antes
+# de buscar la ficha y siguen pasando por la regla de una única ficha.
+AR_ABREV = {'gral sarmiento': 'general sarmiento', 'san martin': 'general san martin', 'patagonia s j bosco': 'patagonia san juan bosco',
+            'centro pba': 'centro provincia buenos aires', 'noroeste pba': 'noroeste provincia buenos aires', 'scalabrini ortiz': 'raul scalabrini ortiz',
+            'tierra fuego': 'tierra fuego antartida islas atlantico sur', 'defensa': 'defensa nacional', 'pedagogica': 'pedagogica nacional',
+            'gendarmeria': 'gendarmeria nacional', 'river': 'river plate', 'itba': 'instituto tecnologico buenos aires'}
 
 
 def ar_resto(nombre, pref):
@@ -939,7 +947,8 @@ def ar_resto(nombre, pref):
 
 
 def ar_corto(t):
-    return re.sub(r'^(las|los)\s+', '', eter.norm(re.sub(r'\(\d+\)|\*', ' ', str(t or ''))))
+    c = re.sub(r'^(las|los)\s+', '', eter.norm(re.sub(r'\(\d+\)|\*', ' ', str(t or ''))))
+    return AR_ABREV.get(c, c)
 
 
 def ar_tipo(etq, tipo):
