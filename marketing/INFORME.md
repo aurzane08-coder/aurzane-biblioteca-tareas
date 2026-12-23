@@ -5,10 +5,10 @@ Actualizado: 2026-12-23. Clics de personas (sin bots ni vistas previas) que entr
 | Red | Publicaciones | Clics |
 |---|---|---|
 | telegram | 238 | 95 |
-| bluesky | 155 | 836 |
-| mastodon | 155 | 818 |
+| bluesky | 155 | 838 |
+| mastodon | 155 | 824 |
 | instagram | 213 | 0 |
-| facebook | 212 | 299 |
+| facebook | 212 | 302 |
 | threads | 0 | 0 |
 | pinterest | 103 | 2 |
 
