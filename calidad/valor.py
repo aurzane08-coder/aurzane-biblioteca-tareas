@@ -167,6 +167,7 @@ for t, ps in (grupos.items() if MODO == '--medir' else []):
 # 23/12/2026: semillas de 64 bits. Con las de 32 bits, «h ^ k» solo cambiaba la mitad baja de una huella de 64 bits y el mínimo
 # era siempre la misma frase en los 12 valores: bastaba con compartir UNA frase de cinco palabras para salir «casi duplicada»
 # (fichas con un 6 % de texto en común salían en el mismo grupo). Ahora cada semilla elige de verdad una frase distinta.
+# El informe lleva metodo_v = 2: los generadores no usan las listas de informes anteriores (con duplicadas falsas).
 SEM = [0x9E3779B97F4A7C15, 0xBF58476D1CE4E5B9, 0x94D049BB133111EB, 0xD6E8FEB86659FD93, 0xA0761D6478BD642F, 0xE7037ED1A0B428DB,
        0x8EBC6AF09C88C6E3, 0x589965CC75374CC3, 0x1D8E4E27C47D124F, 0xC2B2AE3D27D4EB4F, 0x165667B19E3779F9, 0x27D4EB2F165667C5]
 for p in (paginas if MODO == '--medir' else []):
@@ -260,7 +261,7 @@ def recomendacion(t, prot, cuenta, n):
     return 'Sacar de Google solo las páginas señaladas como casi vacías o duplicadas, y enriquecer las «mejorables» con más visitas.'
 
 
-res = {'fecha': HOY.isoformat(), 'paginas': len(paginas), 'con_datos_google': bool(gsc), 'tipos': [], 'metodo': __doc__.split('Método')[1].split('Entradas:')[0].strip()}
+res = {'metodo_v': 2, 'fecha': HOY.isoformat(), 'paginas': len(paginas), 'con_datos_google': bool(gsc), 'tipos': [], 'metodo': __doc__.split('Método')[1].split('Entradas:')[0].strip()}
 for t, ps in sorted(grupos.items(), key=lambda z: -len(z[1])):
     cuenta = collections.Counter(p['veredicto'] for p in ps); prot = ps[0]['prot']
     ejemplo = lambda v, k=6: [{'url': 'https://' + p['url'], 'palabras_propias': p['propias'], 'datos_propios': p.get('datos', 0), 'con_javascript': p['js'], 'plantilla': p['plantilla'], 'clics': p['clics'], 'impresiones': p['impresiones'], 'enlaces_que_recibe': p['entran']}

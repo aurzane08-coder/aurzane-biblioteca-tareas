@@ -260,7 +260,7 @@ def informe_flojas():
     try:
         inf = _json.load(open(_os.path.join(_RAIZ, 'calidad', 'informe.json'), encoding='utf-8'))
         imp = inf.get('impresiones') or {}
-        if (inf.get('fecha') or '') < DESDE: return set(), imp
+        if (inf.get('fecha') or '') < DESDE or (inf.get('metodo_v') or 1) < 2: return set(), imp   # medidor antiguo: duplicadas falsas
         L = inf.get('listas') or {}
         return set(L.get('duplicada') or []) | set(L.get('plantilla') or []) | set(L.get('vacia') or []), imp
     except Exception: return set(), {}

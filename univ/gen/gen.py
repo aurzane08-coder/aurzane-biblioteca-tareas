@@ -1783,19 +1783,9 @@ def bloque_investigacion(u, rk):
     campos = x['campos']; principal, peso = campos[0]
     barras = ''.join(f'<li><span>{e(c)}</span><b>{v} %</b><i style="--v:{max(4, v)}%"></i></li>' for c, v in campos)
     frases = [_frase_peso(peso, e(principal.lower()))]
-    n, media, puesto = _inv_pais(pais)
-    if n >= 3 and media:
-        difs = sorted(((v - media.get(c, 0), c, v) for c, v in campos), reverse=True)
-        mas = difs[0]
-        if mas[0] >= 5 and mas[1] == principal:
-            frases.append(f'Es mucho más de lo habitual en {e(pais)}: entre sus {fmt(n)} instituciones con datos, la media en esa área es del {round(media.get(mas[1], 0))} %.')
-        elif mas[0] >= 5:
-            frases.append(f'Frente a las otras {fmt(n - 1)} instituciones de {e(pais)} con datos, destaca en {e(mas[1].lower())}: '
-                          f'le dedica un {mas[2]} % de su trabajo, cuando la media allí es del {round(media.get(mas[1], 0))} %.')
-        else:
-            frases.append(f'Su reparto por áreas se parece al de la media de las {fmt(n)} instituciones de {e(pais)} con datos.')
-        pp = puesto.get(iid)
-        if pp: frases.append(f'Por número de publicaciones en los últimos cinco años es la {fmt(pp)}.ª de {e(pais)} de esa lista.')
+    # 23/12/2026: comparación propia con su país y su ciudad (perfil.py), en vez de una frase igual en todas las fichas
+    import perfil as _PF
+    frases += [e(z) for z in _PF.frases_investigacion_es(globals(), u)]
     anos = sorted(x.get('anos') or [])
     if len(anos) >= 3 and anos[0][1] > 0:
         a0, a1 = anos[0], anos[-1]; cambio = round((a1[1] - a0[1]) / a0[1] * 100)
@@ -1831,6 +1821,73 @@ def sobre_uni(u, clave):
                                                ('traducción del resumen de Wikipedia en inglés (texto con licencia CC BY-SA 4.0)' if x.get('txt_es_trad') else 'Wikipedia (texto con licencia CC BY-SA 4.0)') if x.get('txt_es') else '') if z) + '.'
     return (f'<section class="card sobre-uni"><h2>Sobre {e(u["nombre"])}</h2>' + (f'<p>{e(x["txt_es"])}</p>' if x.get('txt_es') else '') + datos_h
             + (f'<p class="sub">Leer más: {leer}</p>' if leer else '') + f'<p class="sub">{fuente}</p></section>')
+
+
+_CIU_PAIS = {}
+
+
+def _ciu_pais(p):
+    """Datos del país para comparar sus ciudades (23/12/2026)."""
+    if p in _CIU_PAIS: return _CIU_PAIS[p]
+    us = por_pais.get(p, [])
+    amb = collections.Counter(ambito(c) for u in us for c in u['carreras'] or [])
+    ciu = collections.Counter(u['ciudad'] for u in us if u['ciudad'])
+    _CIU_PAIS[p] = {'N': len(us), 'pub': sum(1 for u in us if u['tipo'] == 'Pública'), 'oferta': sum(u['n'] or 0 for u in us), 'amb': amb,
+                    'rank': {c: k + 1 for k, (c, _) in enumerate(ciu.most_common())}, 'nciu': len(ciu)}
+    return _CIU_PAIS[p]
+
+
+def ciudad_perfil(p, c, us):
+    """23/12/2026 (informe de calidad: páginas de ciudad casi iguales o mejorables): qué tiene ESTA ciudad frente a su país, con los
+    datos de sus propias instituciones (oferta por áreas, públicas y privadas, investigación de OpenAlex, estudiantes oficiales)."""
+    P = _ciu_pais(p); N = len(us)
+    if not P['N'] or N < 1: return ''
+    fr, cajas = [], []
+    k = P['rank'].get(c)
+    if k and P['nciu'] >= 5:
+        fr.append(f'Con {N} {"institución" if N == 1 else "instituciones"}, es la {k}.ª de las {fmt(P["nciu"])} ciudades de {p} en NEXUS y reúne el {max(1, round(N / P["N"] * 100))} % de las instituciones del país.' if k <= 20 else
+                  f'Tiene {N} de las {fmt(P["N"])} instituciones de {p} en NEXUS.')
+    npub = sum(1 for u in us if u['tipo'] == 'Pública')
+    if N >= 3 and P['N'] >= 10:
+        pc, pp = round(npub / N * 100), round(P['pub'] / P['N'] * 100)
+        if abs(pc - pp) >= 10: fr.append(f'El {pc} % son públicas, {"más" if pc > pp else "menos"} que en el conjunto del país ({pp} %).')
+        else: fr.append(f'El {pc} % son públicas, una proporción parecida a la del país ({pp} %).')
+    amb = collections.Counter(ambito(x) for u in us for x in u['carreras'] or [])
+    tot = sum(amb.values()); totp = sum(P['amb'].values())
+    if tot >= 20 and totp:
+        difs = sorted(((v / tot - P['amb'].get(a, 0) / totp, a, v) for a, v in amb.items() if a != 'Otras áreas'), reverse=True)
+        d, a, v = difs[0]
+        if d >= 0.03: fr.append(f'Su oferta se inclina hacia {a.lower()}: {round(v / tot * 100)} % de sus {fmt(tot)} programas, frente al {round(P["amb"].get(a, 0) / totp * 100)} % en todo {p}.')
+        a0, v0 = amb.most_common(1)[0]
+        if a0 != a: fr.append(f'El área con más programas es {a0.lower()} ({fmt(v0)}).')
+        cajas.append(('📚', aprox(tot), 'programas en la ciudad'))
+    inv = []
+    for u in us:
+        r = rank_de(u); x = INVEST.get(r[5]) if r and len(r) > 5 else None
+        if x and x.get('campos'): inv.append((sum(a[1] for a in x.get('anos') or []), u, x['campos'][0]))
+    inv.sort(key=lambda z: -z[0])
+    if inv and inv[0][0]:
+        t, u0, (c0, v0) = inv[0]
+        fr.append((f'{len(inv)} de sus instituciones tienen datos de investigación; la que más publica es {u0["nombre"]} ({fmt(_abajo(t))}{"+" if _abajo(t) != t else ""} trabajos en cinco años, sobre todo de {c0.lower()}).' if len(inv) > 1 else
+                   f'La única con datos de investigación es {u0["nombre"]}: {fmt(_abajo(t))}{"+" if _abajo(t) != t else ""} trabajos en cinco años, sobre todo de {c0.lower()}.'))
+        cajas.append(('🔬', aprox(sum(z[0] for z in inv)), 'publicaciones en cinco años'))
+    est = []
+    for u in us:
+        cl = f'{PSLUG[p]}/{u["slug"]}'
+        v = (NAC.get(cl) or {}).get('est') or (ETER.get(cl) or {}).get('estudiantes') or (u.get('cifras') or {}).get('matriculas') or 0
+        if v: est.append((v, u))
+    est.sort(key=lambda z: -z[0])
+    if len(est) >= 2:
+        fr.append(f'Por estudiantes, la más grande es {est[0][1]["nombre"]} ({mas(est[0][0])}); entre las {len(est)} con cifras oficiales suman {mas(sum(z[0] for z in est))}.')
+        cajas.append(('🎓', aprox(sum(z[0] for z in est)), 'estudiantes con cifras oficiales'))
+    elif len(est) == 1:
+        fr.append(f'{est[0][1]["nombre"]} tiene {mas(est[0][0])} estudiantes según las cifras oficiales.')
+    if npub and N - npub: cajas.append(('🏛️', f'{npub} / {N - npub}', 'públicas / privadas'))
+    if len(fr) < 2: return ''
+    caj = ''.join(f'<li class="c{i % 6 + 1}"><span class="ico" aria-hidden="true">{a}</span><b>{e(b)}</b><span>{e(t)}</span></li>' for i, (a, b, t) in enumerate(cajas))
+    return (f'<section class="card eter" style="margin-top:28px"><h2>{e(c)} frente al resto de {e(p)}</h2><p>{e(" ".join(fr))}</p>'
+            + (f'<ul class="eter-cajas">{caj}</ul>' if caj else '')
+            + '<p class="sub">Calculado por AURZANE con los datos de cada institución: oferta oficial, cifras oficiales de estudiantes y OpenAlex (investigación).</p></section>')
 
 
 def pagina_ciudad(p, c, us):
@@ -1870,7 +1927,7 @@ def pagina_ciudad(p, c, us):
 <main><section class="hero{' con-foto' if hf else ''}"{hf.replace(' style="', ' style="padding-bottom:40px;') if hf else ' style="padding-bottom:40px"'}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{PSLUG[p]}/"), (c, ""))}
 <h1>{bandera(iso, "g")} Universidades en <em>{e(c)}</em></h1><p class="lead">{e(lead)}</p>{cred}</div></section>
 {panel_listado(p, us, ciudad_fija=c)}
-<div class="wrap"><section class="card" style="margin-top:28px"><h2>¿Cuántas universidades hay en {e(c)}?</h2><p>{e(respuesta)}</p></section>{vivir_en(p, c, iso)}
+<div class="wrap"><section class="card" style="margin-top:28px"><h2>¿Cuántas universidades hay en {e(c)}?</h2><p>{e(respuesta)}</p></section>{ciudad_perfil(p, c, us)}{vivir_en(p, c, iso)}
 <p class="fuente">{fuente_pais(p)}</p></div></main>''' + pie()
     escribir(f'{PSLUG[p]}/ciudad/{slug(c)}/index.html', h)
     if not floja: URLS.append((f'{SITIO}{BASE}{PSLUG[p]}/ciudad/{slug(c)}/', '0.6'))
@@ -1887,6 +1944,7 @@ FINAS = []
 # Se revisa sola cada semana con el informe nuevo (calidad/informe.json): si la ficha mejora y deja de salir floja, vuelve a Google.
 try:
     _inf = json.load(open(os.path.join(AQUI, '..', '..', 'calidad', 'informe.json'), encoding='utf-8'))
+    if (_inf.get('metodo_v') or 1) < 2: _inf['listas'] = {}   # 23/12/2026: informes con el medidor antiguo (duplicadas falsas): sus listas no cuentan
     FLOJAS_Q = (set(_inf['listas'].get('duplicada') or []) | set(_inf['listas'].get('plantilla') or [])) - set((_inf.get('impresiones') or {}).keys())
 except Exception: FLOJAS_Q = set()
 FLOJAS_FUERA = []
@@ -2078,6 +2136,45 @@ def limpiar_titulo(t):
     return t[:1].upper() + t[1:]
 
 
+def nc_analisis(k, nombre, lst, MED_G, NOM_G):
+    """23/12/2026: lo que dicen las notas de corte de ESTA carrera (mediana, dispersión, comunidades, plazas libres) frente a todas
+    las demás carreras con nota en España, y las carreras con una exigencia parecida de su misma área. Cada página dice cosas
+    distintas porque salen de sus propias notas."""
+    notas = [f['nota'] for f in lst]; n = len(notas)
+    srt = sorted(notas); med = MED_G[k]
+    todas = sorted(MED_G.values())
+    pct = round(sum(1 for v in todas if v < med) / len(todas) * 100)
+    fr = []
+    if pct >= 90: fr.append(f'Con una mediana de {fmt_nota(med)}, es de las carreras más exigentes de España: su nota típica supera a la del {pct} % de los {fmt(len(todas))} grados con nota de corte.')
+    elif pct >= 60: fr.append(f'Su nota típica (la mediana de sus {n} universidades) es {fmt_nota(med)}, por encima del {pct} % de los {fmt(len(todas))} grados con nota de corte en España.')
+    elif pct >= 30: fr.append(f'La mediana de sus {n} notas de corte es {fmt_nota(med)}, en la zona media: más alta que en el {pct} % de los {fmt(len(todas))} grados con nota en España.')
+    else: fr.append(f'Es una carrera accesible: la mediana de sus {n} notas de corte es {fmt_nota(med)}, por debajo de la del {100 - pct} % de los {fmt(len(todas))} grados con nota en España.')
+    rango = srt[-1] - srt[0]
+    if rango >= 4: fr.append(f'Entre la universidad más exigente y la más accesible hay {fmt_nota(round(rango, 2))} puntos: elegir bien dónde solicitar plaza cambia mucho las opciones.')
+    elif rango <= 1.2 and n >= 3: fr.append(f'Las notas están muy juntas (solo {fmt_nota(round(rango, 2))} puntos entre la más alta y la más baja): entrar cuesta casi lo mismo en todas.')
+    else: fr.append(f'La diferencia entre la nota más alta y la más baja es de {fmt_nota(round(rango, 2))} puntos.')
+    libres = [f for f in lst if f['nota'] <= 5.0]
+    if libres: fr.append(f'En {len(libres)} {"centro" if len(libres) == 1 else "centros"} ({", ".join(sorted({f["universidad"] for f in libres})[:3])}) la nota fue 5: quedaron plazas libres y entró cualquiera que aprobara el acceso.')
+    altos = sum(1 for v in notas if v >= 12)
+    if altos: fr.append(f'{altos} de sus {n} notas de corte {"pasa" if altos == 1 else "pasan"} de 12, algo que solo se alcanza con muy buena nota en la fase específica.')
+    ccaa = collections.defaultdict(list)
+    for f in lst: ccaa[f.get('ccaa') or ''].append(f['nota'])
+    ccaa.pop('', None)
+    if len(ccaa) >= 3:
+        orden = sorted(((sum(v) / len(v), c, len(v)) for c, v in ccaa.items()), reverse=True)
+        fr.append(f'Se puede estudiar en {len(ccaa)} comunidades; la media más alta está en {orden[0][1]} ({fmt_nota(round(orden[0][0], 2))}) y la más baja en {orden[-1][1]} ({fmt_nota(round(orden[-1][0], 2))}).')
+    elif len(ccaa) == 1: fr.append(f'Todas las plazas con nota están en {next(iter(ccaa))}.')
+    # carreras de su misma área con una mediana parecida
+    amb = ambito({'n': nombre.replace('Doble grado: ', '')})
+    cerca = sorted((abs(v - med), kk) for kk, v in MED_G.items() if kk != k and ambito({'n': NOM_G[kk].replace('Doble grado: ', '')}) == amb)[:4]
+    lis = ''.join(f'<li><a href="{BASE}notas-de-corte/{kk}/">{e(doble_corto(NOM_G[kk]))}</a><small>mediana {fmt_nota(MED_G[kk])}</small></li>' for _, kk in cerca)
+    cajas = [('📊', fmt_nota(med), 'mediana de sus notas'), ('↕️', fmt_nota(round(rango, 2)), 'puntos entre la más alta y la más baja'), ('🗺️', str(len(ccaa) or 1), 'comunidades con nota'), ('🏁', f'{pct} %', 'de las carreras piden menos')]
+    caj = ''.join(f'<li class="c{i % 6 + 1}"><span class="ico" aria-hidden="true">{a}</span><b>{e(b)}</b><span>{e(c)}</span></li>' for i, (a, b, c) in enumerate(cajas))
+    return (f'<section class="card eter" style="margin-top:24px"><h2>Qué dicen estas notas de {e(doble_corto(nombre))}</h2><p>{e(" ".join(fr))}</p><ul class="eter-cajas">{caj}</ul>'
+            + (f'<h3 style="margin-top:18px">Carreras de {e(amb.lower())} con una exigencia parecida</h3><ul class="cercanas">{lis}</ul>' if lis else '')
+            + '<p class="sub">La mediana es la nota del centro que queda en medio de la lista: la mitad pide más y la mitad pide menos. Calculado por AURZANE con las notas oficiales de este curso.</p></section>')
+
+
 def notas_de_corte():
     filas = [f for f in NC['filas'] if f.get('nota')]
     if not filas: return
@@ -2089,6 +2186,10 @@ def notas_de_corte():
             nombre = 'Doble grado: ' + nombre
         grupos[slug(nombre)].append((nombre, f))
     idx = []
+    # 23/12/2026 (informe de calidad: páginas de notas de corte casi iguales): cada carrera se compara con todas las demás
+    _med = lambda xs: (sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2)
+    MED_G = {k: round(_med([f['nota'] for _, f in lst]), 2) for k, lst in grupos.items() if len(lst) >= 2}
+    NOM_G = {k: collections.Counter(n for n, _ in lst).most_common(1)[0][0] for k, lst in grupos.items() if len(lst) >= 2}
     for k, lst in grupos.items():
         if len(lst) < 2: continue
         nombre = collections.Counter(n for n, _ in lst).most_common(1)[0][0]
@@ -2109,6 +2210,7 @@ def notas_de_corte():
               {'@type': 'Dataset', 'name': tit, 'description': desc, 'url': canon, 'creator': {'@type': 'Organization', 'name': 'Ministerio de Ciencia, Innovación y Universidades'}, 'temporalCoverage': NC_CURSO, 'isAccessibleForFree': True,
                # datos públicos de la Administración General del Estado: reutilización con atribución (CC BY 4.0, licencia por defecto de datos.gob.es)
                'license': 'https://creativecommons.org/licenses/by/4.0/', 'creditText': 'QEDU, Ministerio de Ciencia, Innovación y Universidades'}]}
+        analisis = nc_analisis(k, nombre, lst, MED_G, NOM_G)
         h = cabeza(tit, desc, canon, jsonld=jl) + topbar('espana') + f"""
 <main><section class="hero" style="padding-bottom:40px"><div class="wrap">{migas(("Universidades", BASE), ("España", BASE + "espana/"), ("Notas de corte", BASE + "notas-de-corte/"), (nombre, ""))}
 <h1>Nota de corte de <em>{e(nombre)}</em></h1><p class="lead">{e(resp)}</p>
@@ -2116,6 +2218,7 @@ def notas_de_corte():
 <div class="wrap"><section class="card" style="margin-top:24px"><h2>{len(lst)} universidades ordenadas por nota</h2>
 <div class="scroll"><table class="tnc"><thead><tr><th>#</th><th>Universidad y centro</th><th>Provincia</th><th>Nota</th></tr></thead><tbody>{filas_html}</tbody></table></div>
 <p class="aviso" style="margin-top:14px">Nota de corte final del curso {NC_CURSO} en la convocatoria ordinaria y el cupo general: la nota de admisión del último estudiante que entró. Cambia cada año según plazas y solicitudes. Las universidades privadas no publican nota de corte.</p></section>
+{analisis}
 <p class="fuente">Fuente: QEDU, Ministerio de Ciencia, Innovación y Universidades. Se actualiza automáticamente cada semana.</p></div></main>""" + pie()
         escribir(f'notas-de-corte/{k}/index.html', h)
         URLS.append((canon, '0.8'))

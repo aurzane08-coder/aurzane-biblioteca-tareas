@@ -218,3 +218,48 @@ def frase_oferta(G, u, lg, nomp):
     elif r >= 0.8: q = (f'close to the typical {num(round(med), lg)} in {nomp}') if en else f'perto dos {num(round(med), lg)} habituais no país'
     else: q = (f'fewer than the typical {num(round(med), lg)} in {nomp}, so a more specialised offer') if en else f'menos do que os {num(round(med), lg)} habituais no país: uma oferta mais especializada'
     return q
+
+
+def frases_investigacion_es(G, u):
+    """La misma comparación para la ficha en español (bloque_investigacion de gen.py): puesto en su área, otra área fuerte, área
+    grande del país que no trabaja, puesto por volumen en el país y en su ciudad, y citas por trabajo frente a la mediana."""
+    iid = _iid(G, u); ctx = contexto(G, u['pais'])
+    x = G['INVEST'].get(iid) or {}
+    campos = x.get('campos') or []
+    if not campos: return []
+    n = ctx['n']; fr = []; p = u['pais']; c_ = u.get('ciudad') or ''
+    if n >= 5:
+        ces, peso = campos[0]
+        lst = ctx['por_area'].get(ces) or []
+        k = 1 + sum(1 for v in lst if v > peso); m = round(ctx['media'].get(ces, 0))
+        mas_que = round(sum(1 for v in lst if v < peso) / max(1, n) * 100)
+        if k == 1 and peso >= m + 5: fr.append(f'Ninguna de las {num(n, "es")} instituciones de {p} con datos de investigación dedica tanto a {ces.lower()}; la media del país es del {m} %.')
+        elif k <= 10 and peso >= m + 5: fr.append(f'Solo {k - 1} de las {num(n, "es")} instituciones de {p} con datos dedican más peso a {ces.lower()}, cuando la media del país es del {m} %.')
+        elif peso >= m + 5: fr.append(f'En {ces.lower()} está más especializada que el {mas_que} % de las instituciones de {p}, donde la media es del {m} %.')
+        elif peso <= m - 5: fr.append(f'Aun así, ese {peso} % queda por debajo de la media de {p} en esa área ({m} %): reparte su trabajo entre muchas áreas.')
+        else: fr.append(f'Es un peso parecido al habitual en {p} ({m} %).')
+        otras = sorted(((v - ctx['media'].get(c, 0), c, v) for c, v in campos[1:]), reverse=True)
+        if otras and otras[0][0] >= 4:
+            d, c, v = otras[0]; mm = round(ctx['media'].get(c, 0))
+            fr.append(f'También destaca en {c.lower()}: {v} % de sus trabajos, frente al {mm} % del país.' if _h(u['slug'], 2) else f'{c} es otro de sus puntos fuertes, con un {v} % frente al {mm} % de media en {p}.')
+        tiene = {c for c, _ in campos}
+        grandes = sorted(((v, c) for c, v in ctx['media'].items() if c not in tiene), reverse=True)
+        if grandes and grandes[0][0] >= 12:
+            fr.append(f'En cambio, {grandes[0][1].lower()}, el área con más peso en {p} ({round(grandes[0][0])} % de media), no está entre las suyas.')
+    pubs = sum(a[1] for a in x.get('anos') or [])
+    pp = ctx['pub_rank'].get(iid)
+    if pp and pubs:
+        cl = ctx['ciu'].get(c_) or []
+        kc = cl.index(iid) + 1 if iid in cl else 0
+        s = f'Con {num(pubs, "es")} trabajos en cinco años es la {ordn(pp, "es")} de {num(n, "es")} en {p} por volumen'
+        if len(cl) >= 3: s += (f' y la {ordn(kc, "es")} de las {len(cl)} de {c_} con datos.' if kc > 1 else f' y la primera de {c_}, por delante de las otras {len(cl) - 1} con datos.')
+        elif len(cl) == 2: s += f'; en {c_} hay otra institución con datos y esta es la ' + ('que más publica.' if kc == 1 else 'que menos publica.')
+        elif c_: s += f', y la única de {c_} con datos de investigación en AURZANE.'
+        else: s += '.'
+        fr.append(s)
+    cit = sum(a[2] for a in x.get('anos') or [] if len(a) > 2)
+    if pubs >= 20 and ctx['cpp_med']:
+        c = cit / pubs; med = ctx['cpp_med']
+        q = 'muy por encima de' if c >= med * 1.5 else 'por encima de' if c >= med * 1.1 else 'muy por debajo de' if c <= med * 0.67 else 'por debajo de' if c <= med * 0.9 else 'cerca de'
+        fr.append(f'En esos años recibió {num(_abajo(cit), "es")}{"+" if _abajo(cit) != cit else ""} citas, {dec(c, "es")} por trabajo publicado, {q} la mediana de {p} ({dec(med, "es")}).')
+    return fr
