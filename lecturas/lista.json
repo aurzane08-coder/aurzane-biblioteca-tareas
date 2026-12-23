@@ -211,7 +211,8 @@
   "t_en": "Exemplary Novels",
   "anio": "1613",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "la-vida-es-sueno": {
   "t": "La vida es sueño",
@@ -711,7 +712,8 @@
    "analisis literario de san manuel bueno martir"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "saltar_hasta": "2026-12-26"
  },
  "luces-de-bohemia": {
   "t": "Luces de bohemia",
@@ -784,7 +786,8 @@
   "t_en": "Campos de Castilla",
   "anio": "1912",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "platero-y-yo": {
   "t": "Platero y yo",
@@ -1372,7 +1375,8 @@
    "el tragaluz buero vallejo analisis"
   ],
   "dem_fecha": "2026-12-21",
-  "wd": "Q5826908"
+  "wd": "Q5826908",
+  "t_en": "El tragaluz"
  },
  "la-fundacion": {
   "t": "La fundación",
@@ -1508,7 +1512,8 @@
    "carmen martin gaite el cuarto de atras analisis"
   ],
   "dem_fecha": "2026-12-21",
-  "wd": "Q5824548"
+  "wd": "Q5824548",
+  "saltar_hasta": "2026-12-26"
  },
  "los-girasoles-ciegos": {
   "t": "Los girasoles ciegos",
@@ -1543,7 +1548,8 @@
   "t_en": "The Blind Sunflowers",
   "anio": "2004",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "la-sombra-del-viento": {
   "t": "La sombra del viento",
@@ -1734,7 +1740,8 @@
    "el curioso incidente del perro a medianoche analisis"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "saltar_hasta": "2026-12-26"
  },
  "la-ciudad-de-las-bestias": {
   "t": "La ciudad de las bestias",
@@ -4132,7 +4139,8 @@
   "dem_en": 1,
   "busquedas_en": [
    "the nine guardians summary"
-  ]
+  ],
+  "saltar_hasta": "2026-12-26"
  },
  "como-agua-para-chocolate": {
   "t": "Como agua para chocolate",
@@ -4369,7 +4377,8 @@
   "t_en": "Arráncame la vida",
   "anio": "1985",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "los-rios-profundos": {
   "t": "Los ríos profundos",
@@ -4798,7 +4807,8 @@
   "t_en": "Broad and Alien is the World",
   "anio": "1941",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "huasipungo": {
   "t": "Huasipungo",
@@ -4978,7 +4988,8 @@
    "los que se van resumen",
    "los que se van de omelas resumen",
    "los que se van libro resumen"
-  ]
+  ],
+  "saltar_hasta": "2027-01-06"
  },
  "juyungo": {
   "t": "Juyungo",
@@ -5022,7 +5033,8 @@
    "polvo y ceniza resumen por capítulos"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "saltar_hasta": "2026-12-26"
  },
  "maria": {
   "t": "María",
@@ -5059,7 +5071,8 @@
    "personajes maria isabel novela elenco"
   ],
   "dem_fecha": "2026-12-21",
-  "wd_no": "2026-12-21"
+  "wd_no": "2026-12-21",
+  "t_en": "Maria"
  },
  "la-voragine": {
   "t": "La vorágine",
@@ -5381,7 +5394,8 @@
   "t_en": "Tales of Love Madness and Death",
   "anio": "1917",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_en": "2027-01-06"
  },
  "don-segundo-sombra": {
   "t": "Don Segundo Sombra",
@@ -5661,7 +5675,8 @@
   "wd": "Q3050361",
   "t_en": "Mister President",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "la-tregua": {
   "t": "La tregua",
@@ -5813,7 +5828,8 @@
   "t_en": "Bestiario",
   "anio": "1951",
   "dem_en": 0,
-  "busquedas_en": []
+  "busquedas_en": [],
+  "saltar_hasta": "2026-12-26"
  },
  "ensayo-sobre-la-ceguera": {
   "t": "Ensayo sobre la ceguera",

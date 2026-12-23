@@ -1,0 +1,137 @@
+{
+ "anio": "1871",
+ "genero": "Poesía y narrativa",
+ "movimiento": "Romanticismo tardío",
+ "breve": "Esta obra fundamental reúne la producción poética y los relatos en prosa de uno de los autores más destacados de las letras hispanas. Las composiciones líricas exploran la esencia de la creación artística, la pasión amorosa, el desengaño y el misterio de la muerte con un tono íntimo y musical. Por su parte, los relatos breves trasladan al lector a escenarios medievales y legendarios donde lo sobrenatural, los fantasmas, los maleficios y las apariciones se cruzan con la realidad cotidiana. A lo largo de las páginas, los protagonistas se enfrentan a anhelos imposibles y fuerzas que escapan a su control racional. El recorrido finaliza con la constatación de que aquello que más deseamos, ya sea un amor idealizado o un secreto prohibido, suele desvanecerse entre las manos, dejando una profunda melancolía que impregna toda la creación literaria del autor.",
+ "partes": [
+  {
+   "titulo": "Rimas",
+   "texto": "Este bloque agrupa las composiciones poéticas breves del autor, organizadas de forma póstuma. Los textos abordan cuatro grandes ejes temáticos: la propia poesía y la inspiración creadora, el amor esperanzador e idealizado, la desilusión ante la amada y el dolor, y finalmente la soledad y la cercanía de la muerte. Destacan por su aparente sencillez formal, huyendo de la retórica recargada y buscando la emoción directa a través de símbolos extraídos de la naturaleza."
+  },
+  {
+   "titulo": "Leyendas de misterio y terror",
+   "texto": "Un conjunto de narraciones en prosa donde predominan los elementos fantásticos, las tradiciones populares y los escenarios lúgubres como conventos ruinosos, bosques oscuros o tumbas olvidadas. Relatos como El monte de las ánimas o Maese Pérez el organista sumergen al lector en atmósferas opresivas donde la curiosidad humana o la ambición desmedida conducen inexorablemente a la tragedia, mostrando que existen misterios que la razón no puede ni debe explicar."
+  },
+  {
+   "titulo": "Leyendas de amor y tragedia",
+   "texto": "Historias donde la pasión amorosa se convierte en una fuerza destructiva o en una búsqueda obsesiva de lo inalcanzable. Narraciones como Los ojos verdes o El rayo de sol presentan a personajes masculinos idealistas que se adentran en mundos prohibidos por culpa de una obsesión romántica. El desenlace suele ser fatal, simbolizando la imposibilidad de alcanzar la perfección absoluta en el plano terrenal y el castigo por desafiar los límites establecidos."
+  },
+  {
+   "titulo": "Leyendas de arte y creación",
+   "texto": "Cuentos que reflexionan sobre el oficio del artista, la inspiración y la frustración ante la obra inacabada. Obras como El miserere exploran la obsesión por plasmar una belleza sobrenatural que supere las capacidades humanas. En estas páginas, la música y la pintura se convierten en vías de acceso a dimensiones espirituales, exigiendo al creador un sacrificio personal que a menudo le cuesta la cordura o la propia vida."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "El poeta romántico",
+   "texto": "Presente tanto en la lírica como trasfondo en la prosa, es un alma sensible, solitaria y atormentada por ideales imposibles. Busca desesperadamente la belleza y el amor absoluto. Este personaje sufre una evolución marcada por la desilusión progresiva, pasando de la esperanza juvenil al desencanto y la aceptación melancólica de la soledad."
+  },
+  {
+   "nombre": "Alonso en El monte de las ánimas",
+   "texto": "Joven noble, valiente y profundamente enamorado de su prima Beatriz. Decide arriesgar su vida en una noche maldita para recuperar una prenda perdida. Su evolución muestra cómo el orgullo y el deseo de complacer a una mujer caprichosa le conducen a una muerte trágica y a una condena eterna."
+  },
+  {
+   "nombre": "Beatriz en El monte de las ánimas",
+   "texto": "Joven aristócrata fría, calculadora y vanidosa. Disfruta poniendo a prueba el amor de Alonso mediante caprichos peligrosos. Su evolución psicológica es aterradora, pues pasa del orgullo altivo al pánico paralizante cuando comprende la maldición que ha desatado, culminando en su propia destrucción."
+  },
+  {
+   "nombre": "Fernando de Argensola en Los ojos verdes",
+   "texto": "Noble cazador idealista y soñador que queda fascinado por una aparición sobrenatural en una fuente prohibida. Es un personaje incapaz de conformarse con la realidad cotidiana. Su evolución refleja la pérdida gradual del juicio impulsada por una pasión obsesiva que lo arrastra hacia un final fatal."
+  },
+  {
+   "nombre": "Maese Pérez",
+   "texto": "Organista ciego, anciano y dotado de un talento musical divino que trasciende lo humano. Es un artista entregado por completo a su arte. A lo largo de su relato, su figura se convierte en leyenda, simbolizando la pervivencia del espíritu creador incluso después de la muerte física del músico."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El amor idealizado y el desengaño",
+   "texto": "El amor se presenta como una fuerza sublime, pura e inalcanzable que contrasta dolorosamente con la realidad imperfecta. Cuando la relación fracasa o la amada se muestra indiferente, surge el desengaño, el resentimiento y una profunda melancolía que el autor canaliza a través de la escritura."
+  },
+  {
+   "tema": "Lo sobrenatural y el misterio",
+   "texto": "Los relatos exploran los límites entre el mundo tangible y el más allá. Fantasmas, apariciones, maldiciones y leyendas populares cobran vida en escenarios nocturnos y solitarios, cuestionando el racionalismo científico y recordando al lector la existencia de fuerzas ocultas."
+  },
+  {
+   "tema": "La creación artística y la belleza",
+   "texto": "Existe una profunda reflexión sobre qué es la poesía, la música y el arte. Se plantea la frustración del creador ante la imposibilidad de expresar con palabras o notas la belleza absoluta que habita en su mente, convirtiendo el acto artístico en un doloroso sacrificio."
+  },
+  {
+   "tema": "La soledad y la muerte",
+   "texto": "La muerte no se contempla solo con terror físico, sino como un destino inevitable y silencioso que iguala a todos los seres. La soledad existencial acompaña al protagonista romántico, quien se siente un extraño en una sociedad insensible y materialista."
+  }
+ ],
+ "contexto": "Gustavo Adolfo Bécquer vivió en la España del siglo XIX, una época convulsa marcada por tensiones políticas y el avance del realismo. Frente al auge de lo material y lo burgués, el autor rescató el espíritu del Romanticismo europeo con retraso, adaptándolo a un tono más íntimo, sugerente y melancólico. Su obra importa porque representa la cumbre de la lírica española moderna, alejándose del exceso retórico anterior para buscar la sencillez emocional. Comprender su contexto ayuda a valorar su sensibilidad incomprendida en vida y su enorme influencia en generaciones posteriores de poetas.",
+ "estilo": "La obra destaca por un estilo depurado, musical y aparentemente sencillo que esconde una gran elaboración técnica. El narrador en prosa suele adoptar la fórmula de la leyenda escuchada a los lugareños, aportando verosimilitud. Se emplean abundantes recursos sensoriales, descripciones sugerentes que crean atmósfera, símbolos extraídos de la naturaleza y un lenguaje directo que busca la empatía afectiva del lector sin caer en barroquismos.",
+ "psico": "Desde la psicología basada en la evidencia, la obra permite analizar fenómenos como la idealización afectiva, la disonancia cognitiva y las consecuencias de la rumiación obsesiva. Los personajes de Bécquer a menudo sufren sesgos de confirmación, buscando señales donde no las hay y proyectando sus propios deseos inalcanzables sobre la pareja o el entorno. Estudiar estas conductas ayuda a comprender cómo la falta de regulación emocional y el apego ansioso pueden conducir al sufrimiento psicológico y a la pérdida de contacto con la realidad.",
+ "examen": [
+  [
+   "¿Qué temas principales abordan las Rimas de Bécquer?",
+   "Las Rimas abordan cuatro temas esenciales: la naturaleza de la poesía y la inspiración creadora, el amor esperanzador e idealizado, el desengaño amoroso y el dolor, y finalmente la soledad unida a la conciencia de la muerte."
+  ],
+  [
+   "¿Cómo se caracteriza el protagonista típico de las leyendas?",
+   "Suele ser un personaje idealista, solitario y apasionado, a menudo artista o noble, que se siente insatisfecho con la realidad y es arrastrado por su curiosidad o su obsesión hacia un destino fatal."
+  ],
+  [
+   "¿Qué función cumple el elemento sobrenatural en los relatos?",
+   "Lo sobrenatural actúa como reflejo de los miedos, deseos reprimidos y culpas de los personajes, cuestionando el racionalismo de la época y creando una atmósfera de misterio y fatalidad."
+  ],
+  [
+   "¿Por qué se considera a Bécquer un autor romántico tardío?",
+   "Porque publica y escribe cuando en Europa y España ya comenzaba a triunfar el Realismo, manteniendo vivo el subjetivismo, la pasión, el gusto por lo medieval y el culto al yo característicos del Romanticismo."
+  ],
+  [
+   "Explica brevemente el conflicto principal en El monte de las ánimas.",
+   "El conflicto surge del orgullo y los caprichos de Beatriz, quien reta a su primo Alonso a recuperar una prenda en un monte maldito la noche de los difuntos, desencadenando una tragedia sobrenatural."
+  ],
+  [
+   "¿Qué relación existe entre arte y sufrimiento en la obra?",
+   "El arte se presenta como una búsqueda dolorosa de la belleza absoluta. El creador sufre porque sus capacidades humanas son insuficientes para plasmar lo que imagina, lo que a menudo le conduce a la ruina o la locura."
+  ]
+ ],
+ "actividades": [
+  "Escribe un poema breve imitando el estilo sencillo y musical de las Rimas, centrándote en el tema del recuerdo.",
+  "Inventa un final alternativo para una de las leyendas leídas donde el protagonista logre escapar de su destino trágico.",
+  "Analiza qué elementos del entorno natural utiliza el autor para crear una atmósfera de miedo en sus relatos.",
+  "Debate en clase si la actitud de los protagonistas masculinos ante sus obsesiones amorosas resulta realista o exagerada."
+ ],
+ "hoja": [
+  "¿Crees que el idealismo amoroso de los personajes es una fuente de felicidad o de sufrimiento? Justifica tu respuesta.",
+  "Compara cómo se trata el miedo a lo desconocido en las leyendas de Bécquer frente al terror en las películas actuales.",
+  "¿De qué manera refleja el autor su propia personalidad melancólica a través de la figura del poeta en sus rimas?",
+  "Analiza el papel de la mujer en los relatos: ¿aparece siempre como un ideal inalcanzable o también como una fuerza peligrosa?",
+  "¿Qué enseñanza se puede extraer hoy en día de la obsesión de los artistas por alcanzar la perfección?",
+  "Valora la importancia de los escenarios medievales y ruinosos para transmitir la sensación de misterio y soledad."
+ ],
+ "faq": [
+  [
+   "Resumen de rimas y leyendas de Bécquer",
+   "La obra combina poemas breves sobre el amor y la poesía con relatos en prosa de carácter fantástico y misterioso. Los textos exploran pasiones desmedidas, apariciones sobrenaturales y la melancolía ante lo inalcanzable."
+  ],
+  [
+   "Análisis literario de rimas y leyendas",
+   "El análisis revela una estética postromántica basada en la sencillez formal, la musicalidad, el simbolismo natural y la exploración de la psicología atormentada del artista frente al misterio y la muerte."
+  ],
+  [
+   "Personajes principales de rimas y leyendas",
+   "Destacan el poeta idealista, jóvenes nobles arrastrados por la pasión como Alonso y Beatriz, y artistas obsesionados con la belleza como Maese Pérez, todos marcados por la fatalidad."
+  ],
+  [
+   "Resumen por capítulos de rimas y leyendas",
+   "La obra no sigue una trama lineal de capítulos, sino que se divide en rimas líricas agrupadas por temas y leyendas independientes autoconclusivas que giran en torno al terror, el amor y el arte."
+  ]
+ ],
+ "t": "Rimas y leyendas",
+ "t_en": "Rimas y leyendas",
+ "a": "Gustavo Adolfo Bécquer",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "ESO"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-23"
+}
