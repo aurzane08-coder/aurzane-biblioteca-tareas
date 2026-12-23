@@ -159,6 +159,41 @@ if len(sys.argv) > 1 and sys.argv[1] == 'detalle3':
 if len(sys.argv) > 1 and sys.argv[1] == 'detalle2':
     detalle2(); sys.exit(0)
 
+def latam1():
+    """Cifras por institución (23/12/2026): Argentina (SPU, estadísticas universitarias) y Chile (SIES: matrícula, titulados, personal académico)."""
+    for q in ('estadisticas universitarias', 'estudiantes universitarios', 'egresados universitarios', 'nuevos inscriptos', 'sistema universitario'):
+        ckan('https://datos.gob.ar', q, 10)
+    t, _ = get('https://datos.gob.ar/api/3/action/package_search?rows=60&fq=organization:spu', 3000000)
+    try:
+        for pk in json.loads(t)['result']['results']:
+            print('- SPU', pk.get('name'), '|', pk.get('title'), '|', pk.get('license_title'), '|', pk.get('metadata_modified'))
+            for r in pk.get('resources', [])[:12]: print('     ·', r.get('format'), r.get('name'), r.get('url'))
+    except Exception as e: print('SPU', e, t[:300])
+    for u in ('https://datos.gob.ar/dataset/educacion-superior', 'https://www.argentina.gob.ar/capital-humano/educacion/universidades/informacion-universitaria',
+              'https://www.argentina.gob.ar/educacion/universidades/sintesis-de-informacion-estadisticas-universitarias',
+              'https://www.argentina.gob.ar/capital-humano/educacion/universidades/estadisticas', 'https://www.argentina.gob.ar/educacion/universidades/estadisticas',
+              'https://www.argentina.gob.ar/node/139510', 'https://www.argentina.gob.ar/node/253411', 'https://www.argentina.gob.ar/node/370441',
+              'https://www.argentina.gob.ar/node/483556', 'https://www.argentina.gob.ar/node/140763'):
+        t, _ = get(u, 3000000)
+        print(f'\n===== AR {u} · {re.sub(r"\s+", " ", (re.search(r"<title>(.*?)</title>", t, re.S) or [None, t[:120]])[1])[:140]}')
+        for h, tt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+            if re.search(r'\.(xlsx?|csv|zip|ods|pdf)|estad[ií]stic|anuario|s[ií]ntesis|datos', h + tt, re.I): print('  ', re.sub(r'<[^>]+>|\s+', ' ', tt).strip()[:90], '→', h)
+    for u in ('https://www.mifuturo.cl/bases-de-datos-de-matriculados/', 'https://www.mifuturo.cl/bases-de-datos-de-titulados/', 'https://www.mifuturo.cl/bases-de-datos-personal-academico/',
+              'https://www.mifuturo.cl/bases-de-datos-de-personal-academico/', 'https://www.mifuturo.cl/bases-de-datos/', 'https://www.mifuturo.cl/informes-sies/',
+              'https://datosabiertos.mineduc.cl/', 'https://datosabiertos.mineduc.cl/matricula-en-educacion-superior/', 'https://datosabiertos.mineduc.cl/titulados-en-educacion-superior/',
+              'https://datosabiertos.mineduc.cl/terminos-de-uso/', 'https://www.mifuturo.cl/terminos-y-condiciones/'):
+        t, _ = get(u, 3000000)
+        print(f'\n===== CL {u} · {re.sub(r"\s+", " ", (re.search(r"<title>(.*?)</title>", t, re.S) or [None, t[:120]])[1])[:140]}')
+        for h, tt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+            if re.search(r'\.(xlsx?|csv|zip|rar|7z)|matr[ií]cul|titulad|acad[eé]mic|licen|t[eé]rmino|creative', h + tt, re.I): print('  ', re.sub(r'<[^>]+>|\s+', ' ', tt).strip()[:90], '→', h)
+        for m in re.findall(r'[^.<>]{0,160}(?:licencia|Creative Commons|CC BY|reutiliz)[^.<>]{0,200}', t, re.I)[:6]: print('   licencia?', re.sub(r'\s+', ' ', m).strip())
+    ckan('https://datos.gob.cl', 'matricula educacion superior', 10)
+    ckan('https://datos.gob.cl', 'titulados educacion superior', 6)
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1':
+    latam1(); sys.exit(0)
+
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
     ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
