@@ -775,7 +775,7 @@ def br_zip():
 
 def fuente_br():
     meta = {'nombre': 'INEP, Censo da Educação Superior (Ministerio de Educación de Brasil)', 'corta': 'el INEP, el instituto oficial de estadística educativa de Brasil',
-            'url': 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior', 'licencia': 'CC BY 4.0 (datos abiertos del Gobierno de Brasil)',
+            'url': 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior', 'licencia': 'CC BY 4.0, datos abiertos del Gobierno de Brasil',
             'est_txt': 'estudiantes de grado', 'est_exp': 'Matriculados en cursos de graduação (grado), presenciales y a distancia; el posgrado no se cuenta.',
             'periodo': 'año'}
     zp, a = br_zip()
@@ -855,7 +855,7 @@ def cl_xlsx(u, pat_cab):
 
 def fuente_cl():
     meta = {'nombre': 'SIES, Subsecretaría de Educación Superior de Chile (Mineduc, mifuturo.cl)', 'corta': 'el SIES de la Subsecretaría de Educación Superior de Chile',
-            'url': CL_PAGS['mat'], 'licencia': 'datos del Mineduc, citando el portal mifuturo.cl (datos.gob.cl: CC BY-NC 2.0)', 'periodo': 'año',
+            'url': CL_PAGS['mat'], 'licencia': 'datos del Mineduc citando el portal mifuturo.cl; en datos.gob.cl, CC BY-NC 2.0', 'periodo': 'año',
             'est_txt': 'estudiantes matriculados', 'est_exp': 'Pregrado, posgrado y postítulo, con la matrícula oficial de cada año.'}
     u, filas = cl_matricula()
     cab = list(filas[0]) if filas else []
@@ -1009,7 +1009,7 @@ def ar_emparejar(regs, fichas_ar):
 def fuente_ar():
     import openpyxl
     meta = {'nombre': 'Subsecretaría de Políticas Universitarias de Argentina, Anuario de Estadísticas Universitarias', 'corta': 'el Anuario de Estadísticas Universitarias del Gobierno argentino',
-            'url': AR_PAG, 'licencia': 'CC BY 4.0 (contenidos de argentina.gob.ar)', 'periodo': 'año',
+            'url': AR_PAG, 'licencia': 'CC BY 4.0, contenidos de argentina.gob.ar', 'periodo': 'año',
             'est_txt': 'estudiantes de pregrado y grado', 'est_exp': 'Carreras de pregrado y grado (sin posgrado).'}
     h = texto(pedir(AR_PAG, t=120))
     zs = []

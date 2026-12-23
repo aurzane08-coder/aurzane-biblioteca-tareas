@@ -1316,7 +1316,7 @@ _NAC = cargar_json('nacionales.json') or {}
 NAC_F = _NAC.get('fuentes') or {}
 NAC = {c: v for c, v in (_NAC.get('universidades') or {}).items() if v.get('est') and v.get('f') in NAC_F}
 _NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
-_NAC_SIGLA.update({'br': 'INEP', 'ar': 'la SPU', 'cl': 'el SIES'})
+_NAC_SIGLA.update({'br': 'el INEP', 'ar': 'la SPU', 'cl': 'el SIES'})
 _NAC_PUESTO = {}
 for _cl in sorted(NAC, key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)
@@ -1337,9 +1337,9 @@ def _periodo(fu, cur):
 def _puesto(lst, clave, p, de):
     if clave not in lst or len(lst) < 5: return ''
     k = lst.index(clave) + 1
-    return (f'Por número de estudiantes es la {k}.ª de las {len(lst)} instituciones de {p} con datos de {de} en AURZANE.' if k <= 10 else
-            f'Por número de estudiantes está en la mitad superior de las {len(lst)} instituciones de {p} con datos de {de} en AURZANE.' if k <= len(lst) / 2 else
-            f'Es de las más pequeñas de las {len(lst)} instituciones de {p} con datos de {de} en AURZANE, lo que suele significar grupos reducidos.')
+    return (f'Por número de estudiantes es la {k}.ª de las {fmt(len(lst))} instituciones de {p} con datos {_de(de)} en AURZANE.' if k <= 10 else
+            f'Por número de estudiantes está en la mitad superior de las {fmt(len(lst))} instituciones de {p} con datos {_de(de)} en AURZANE.' if k <= len(lst) / 2 else
+            f'Es de las más pequeñas de las {fmt(len(lst))} instituciones de {p} con datos {_de(de)} en AURZANE, lo que suele significar grupos reducidos.')
 
 
 def _eter_datos(u, clave):
@@ -1383,11 +1383,11 @@ def _eter_datos(u, clave):
             if pc >= 1: cajas.append(('💻', f'{pc} %', 'estudian a distancia', f'{pc} de cada 100 estudiantes siguen sus estudios en línea, sin ir a clase cada día. {P}.'))
         if pdi_n:
             cajas.append(('👩‍🏫', aprox(pdi_n), 'profesores', 'Docentes que dan clase aquí, a tiempo completo o parcial.' + nota('pdi')))
-            if nc.get('pdi_dr'):   # 23/12/2026 (Brasil): profesores con doctorado
+            if nc.get('pdi_dr') and pdi_n >= 10:   # 23/12/2026 (Brasil): profesores con doctorado
                 pc = round(nc['pdi_dr'] / pdi_n * 100)
                 if pc >= 1: cajas.append(('🎖️', f'{pc} %', 'de sus profesores son doctores', f'{pc} de cada 100 profesores tienen doctorado.' + nota('pdi')))
             r = est / pdi_n
-            if 2 <= r <= 150 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.'))
+            if 2 <= r <= 150 and est >= 50 and pdi_n >= 5 and not notas.get('pdi'): cajas.append(('🧑‍🤝‍🧑', f'unos {round(r)}', 'estudiantes por profesor', 'Contando a todo el profesorado, también a tiempo parcial. Cuantos menos, más fácil es tener atención personal.'))
         fr.append(f'Según los datos oficiales {_de(fu["corta"])}, {en_p} {u["nombre"]} tenía {mas(est)} {fu["est_txt"]}' + (f' y {mas(doc)} de doctorado.' if doc else '.'))
         if nue and tit: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y se titulan unos {fmt(_abajo(tit))}.')
         elif nue and egr: fr.append(f'Cada año empiezan unos {fmt(_abajo(nue))} estudiantes nuevos y terminan sus estudios unos {fmt(_abajo(egr))}.')
