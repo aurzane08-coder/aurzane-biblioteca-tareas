@@ -2,13 +2,8 @@
 == de ==
   DE informes: ['https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410257005.xlsx?__blob=publicationFile&v=3', 'https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3']
   DE https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3: 892 filas · 21311-12: Studierende und Studienanfänger/-innen im Wintersemester 2025/2026 nach Hochschularten, Ländern und Hochschulen
-  DE: 288 Hochschulen · ejemplos: [('U Heidelberg in Heidelberg', ['Universität Heidelberg in Heidelberg'], 28666), ('U Heidelberg in Mannheim', ['Universität Heidelberg in Mannheim'], 2751), ('U Bayreuth in Bayreuth', ['Universität Bayreuth in Bayreuth'], 10642), ('U Bayreuth in Kulmbach', ['Universität Bayreuth in Kulmbach'], 415), ('Kath. U Eichstätt-Ingolstadt in Eichstätt (Kirchl. U)', ['Katholische Universität Eichstätt-Ingolstadt in Eichstätt'], 3833), ('Kath. U Eichstätt-Ingolstadt in Ingolstadt (Kirchl. U)', ['Katholische Universität Eichstätt-Ingolstadt in Ingolstadt'], 926)]
-de: 288 instituciones en la fuente (curso 2025-26) · 4 fichas de 599 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 2, nombre de la ficha 2 · descartadas: discrepan 0, repetido 0
-
-== ca ==
-  CA valores: {'International Standard Classification of Education (ISCED)': ["Bachelor's or equivalent", 'Doctoral or equivalent', "Master's or equivalent", 'Not in International Standard Classification of Education (ISCED)', 'Post-secondary non-tertiary education', 'Short-cycle tertiary education', 'Total, International Standard Classification of Education (ISCED)', 'Upper secondary education'], 'st': ['Canadian students', 'International students', 'Not reported, status of student in Canada', 'Total, status of student in Canada'], 'g': ['Gender unknown', 'Man', 'Total, gender', 'Woman']}
-  CA: cursos ['2021/2022', '2022/2023', '2023/2024', '2024/2025'] · último 2024/2025: 235 instituciones
-ca: 234 instituciones en la fuente (curso 2024-25) · 171 fichas de 363 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 171 · descartadas: discrepan 0, repetido 0
+  DE: 499 Hochschulen · ejemplos: [('U Freiburg i.Br.', ['Universität Freiburg im Breisgau', 'Universität Freiburg'], 24212), ('U Heidelberg', ['Universität Heidelberg'], 31417), ('U Hohenheim', ['Universität Hohenheim'], 8505), ('Karlsruher Institut für Technologie (KIT) - Bereich Hochschule (U)', ['Karlsruher Institut für Technologie (KIT) - Bereich Hochschule (U)'], 22404), ('U Konstanz', ['Universität Konstanz'], 9688), ('U Mannheim', ['Universität Mannheim'], 11463)]
+de: 499 instituciones en la fuente (curso 2025-26) · 252 fichas de 599 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 215, nombre de la ficha 37 · descartadas: discrepan 5, repetido 0
 
 == pe ==
   PE https://www.datosabiertos.gob.pe/api/3/action/package_search?rows=200&q=sunedu HTTP Error 404: Not Found
@@ -17,331 +12,368 @@ ca: 234 instituciones en la fuente (curso 2024-25) · 171 fichas de 363 · wikid
   PE sunedu-licenciamiento-institucional «Licenciamiento Institucional»: 143 filas · columnas: ['CODIGO_ENTIDAD', 'NOMBRE', 'TIPO_GESTION', 'ESTADO_LICENCIAMIENTO', 'FECHA_INICIO_LICENCIAMIENTO', 'FECHA_FIN_LICENCIAMIENTO', 'PERIODO_LICENCIAMIENTO', 'DEPARTAMENTO', 'PROVINCIA', 'DISTRITO', 'UBIGEO', 'LATITUD', 'LONGITUD', 'FECHA_CORTE']
     ejemplo: {"CODIGO_ENTIDAD": "001", "NOMBRE": "UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS", "TIPO_GESTION": "PÚBLICO", "ESTADO_LICENCIAMIENTO": "LICENCIA OTORGADA", "FECHA_INICIO_LICENCIAMIENTO": "20180410", "FECHA_FIN_LICENCIAMIENTO": "20280410", "PERIODO_LICENCIAMIENTO": "10", "DEPARTAMENTO": "LIMA", "PROVINCIA": "LIMA", "DISTRITO": "LIMA", "UBIGEO": "140101", "LATITUD": "-12.0560257", "LONGITUD": "-77.0844226", "FECHA_CORTE": "20240828"}
     ejemplo: {"CODIGO_ENTIDAD": "002", "NOMBRE": "UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA", "TIPO_GESTION": "PÚBLICO", "ESTADO_LICENCIAMIENTO": "LICENCIA OTORGADA", "FECHA_INICIO_LICENCIAMIENTO": "20180601", "FECHA_FIN_LICENCIAMIENTO": "20240601", "PERIODO_LICENCIAMIENTO": "6", "DEPARTAMENTO": "AYACUCHO", "PROVINCIA": "HUAMANGA", "DISTRITO": "AYACUCHO", "UBIGEO": "050101", "LATITUD": "-13.1612654", "LONGITUD": "-74.2257339", "FECHA_CORTE": "20240828"}
+  PE sunedu-licenciamiento-institucional: estados {'LICENCIA OTORGADA': 96, 'NO PRESENTADO': 2, 'LICENCIA DENEGADA': 45}
   PE sunedu-licenciamiento-institucional: 143 universidades · corte 20240828
   PE sunedu-licenciamiento-institucional-noviembre-2026: licencia http://opendefinition.org/licenses/odc-by/ ·  · modificado Lun, 11/30/2026 - 17:33 · recursos: [('Licenciamiento Institucional', 'csv', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional_2026.csv'), ('Licenciamiento Institucional - Diccionario', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Diccionario_2.pdf'), ('Licenciamiento Institucional - Metadatos', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Metadatos_0.pdf')]
   PE sunedu-licenciamiento-institucional-noviembre-2026 «Licenciamiento Institucional»: 105 filas · columnas: ['CODIGO_ENTIDAD', 'NOMBRE', 'TIPO_ENTIDAD', 'TIPO_GESTION', 'TIPO_CONSTITUCION', 'ESTADO_LICENCIAMIENTO', 'FECHA_INICIO_LICENCIAMIENTO', 'DEPARTAMENTO_PRINCIPAL', 'PROVINCIA_PRINCIPAL', 'DISTRITO_PRINCIPAL', 'UBIGEO', 'LATITUD', 'LONGITUD', 'FECHA_CONSULTA']
     ejemplo: {"CODIGO_ENTIDAD": "001", "NOMBRE": "UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS", "TIPO_ENTIDAD": "UNIVERSIDAD", "TIPO_GESTION": "PÚBLICO", "TIPO_CONSTITUCION": "PÚBLICA", "ESTADO_LICENCIAMIENTO": "LICENCIADA", "FECHA_INICIO_LICENCIAMIENTO": "2018-04-10", "DEPARTAMENTO_PRINCIPAL": "LIMA", "PROVINCIA_PRINCIPAL": "LIMA", "DISTRITO_PRINCIPAL": "LIMA", "UBIGEO": "150101", "LATITUD": "-12,0560257", "LONGITUD": "-77,0844226", "FECHA_CONSULTA": "2026-11-25"}
     ejemplo: {"CODIGO_ENTIDAD": "002", "NOMBRE": "UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA", "TIPO_ENTIDAD": "UNIVERSIDAD", "TIPO_GESTION": "PÚBLICO", "TIPO_CONSTITUCION": "PÚBLICA", "ESTADO_LICENCIAMIENTO": "LICENCIADA", "FECHA_INICIO_LICENCIAMIENTO": "2018-06-01", "DEPARTAMENTO_PRINCIPAL": "AYACUCHO", "PROVINCIA_PRINCIPAL": "HUAMANGA", "DISTRITO_PRINCIPAL": "AYACUCHO", "UBIGEO": "050101", "LATITUD": "-13,1612654", "LONGITUD": "-74,2257339", "FECHA_CONSULTA": "2026-11-25"}
-  PE sunedu-licenciamiento-institucional-noviembre-2026: 105 universidades · corte 
-  PE: licenciamiento de sunedu-licenciamiento-institucional, corte 2024-08-28, 143 universidades, licencia http://opendefinition.org/licenses/odc-by/
-pe: 143 instituciones en la fuente (curso None) · 143 fichas de 143 · wikidata 0, código oficial 143, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 0 · descartadas: discrepan 0, repetido 0
+  PE sunedu-licenciamiento-institucional-noviembre-2026: estados {'LICENCIADA': 105}
+  PE sunedu-licenciamiento-institucional-noviembre-2026: 105 universidades · corte 20261125
+  PE: licenciamiento de sunedu-licenciamiento-institucional-noviembre-2026, corte 2026-11-25, 105 universidades, licencia http://opendefinition.org/licenses/odc-by/
+pe: 105 instituciones en la fuente (curso None) · 101 fichas de 143 · wikidata 0, código oficial 101, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 0 · descartadas: discrepan 0, repetido 0
 
 Emparejamientos (fuente → ficha):
-de · nombre de la ficha · Duale Hochschule Baden-Württemberg Mannheim (5.627) → Duale Hochschule Baden Württemberg Mannheim
-de · nombre de la ficha · Duale Hochschule Baden-Württemberg Ravensburg (2.106) → Ravensburg University of Cooperative Education
-de · nombre de ETER · Duale Hochschule Baden-Württemberg Stuttgart (7.300) → Baden-Wuerttemberg Cooperative State University
-de · nombre de ETER · FH des Mittelstandes (FHM) in Bielefeld (Priv. FH) (3.931) → University of Applied Sciences for Medium-Sized Companies (FHM)
-ca · nombre de la ficha · College of the North Atlantic (7.662) → College of the North Atlantic
-ca · nombre de la ficha · University of Prince Edward Island (5.574) → University of Prince Edward Island
-ca · nombre de la ficha · Holland College (3.894) → Holland College
-ca · nombre de la ficha · Acadia University (4.359) → Acadia University
-ca · nombre de la ficha · Atlantic School of Theology (78) → Atlantic School of Theology
-ca · nombre de la ficha · Cape Breton University (7.914) → Cape Breton University
-ca · nombre de la ficha · Dalhousie University (19.983) → Dalhousie University
-ca · nombre de la ficha · University of King's College (990) → University of King's College
-ca · nombre de la ficha · Mount Saint Vincent University (3.873) → Mount Saint Vincent University
-ca · nombre de la ficha · NSCAD University (753) → NSCAD University
-ca · nombre de la ficha · Université Sainte-Anne (525) → Université Sainte-Anne
-ca · nombre de la ficha · St. Francis Xavier University (4.923) → St. Francis Xavier University
-ca · nombre de la ficha · Saint Mary's University (5.847) → Saint Mary's University
-ca · nombre de la ficha · Nova Scotia Community College (NSCC) (12.444) → Nova Scotia Community College
-ca · nombre de la ficha · Mount Allison University (2.445) → Mount Allison University
-ca · nombre de la ficha · University of New Brunswick (10.899) → University of New Brunswick
-ca · nombre de la ficha · Université de Moncton (6.000) → Université de Moncton
-ca · nombre de la ficha · St. Thomas University (1.653) → St. Thomas University
-ca · nombre de la ficha · New Brunswick Community College (6.609) → New Brunswick Community College
-ca · nombre de la ficha · Collège Communautaire du Nouveau-Brunswick (4.146) → Collège Communautaire du Nouveau-Brunswick
-ca · nombre de la ficha · Bishop's University (2.829) → Bishop's University
-ca · nombre de la ficha · McGill University (39.141) → McGill University
-ca · nombre de la ficha · Université de Montréal (70.857) → Université de Montréal
-ca · nombre de la ficha · Université Laval (48.024) → Université Laval
-ca · nombre de la ficha · Université de Sherbrooke (26.571) → Université de Sherbrooke
-ca · nombre de la ficha · Concordia University (37.332) → Concordia University
-ca · nombre de la ficha · Université du Québec à Chicoutimi (8.265) → Université du Québec à Chicoutimi (UQAC)
-ca · nombre de la ficha · Université du Québec à Montréal (33.891) → Université du Québec à Montréal (UQAM)
-ca · nombre de la ficha · Université du Québec en Abitibi-Témiscamingue (5.178) → Université du Québec en Abitibi-Témiscamingue (UQAT)
-ca · nombre de la ficha · Université du Québec à Trois-Rivières (15.321) → Université du Québec à Trois-Rivières (UQTR)
-ca · nombre de la ficha · Université du Québec en Outaouais (6.867) → Université du Québec en Outaouais
-ca · nombre de la ficha · École nationale d'administration publique (2.145) → École nationale d'administration publique
-ca · nombre de la ficha · Institut national de la recherche scientifique (747) → Institut national de la recherche scientifique
-ca · nombre de la ficha · Université du Québec à Rimouski (6.846) → Université du Québec à Rimouski (UQAR)
-ca · nombre de la ficha · École de technologie supérieure (9.036) → École de technologie supérieure
-ca · nombre de la ficha · Télé-université (Téluq) (9.858) → Université TÉLUQ
-ca · nombre de la ficha · Cégep de l'Abitibi-Témiscamingue (2.439) → Cégep de l'Abitibi Témiscamingue
-ca · nombre de la ficha · Cégep André-Laurendeau (3.972) → Cégep André Laurendeau
-ca · nombre de la ficha · Cégep de Chicoutimi (2.586) → Cégep de Chicoutimi
-ca · nombre de la ficha · Cégep de Drummondville (3.489) → Cégep de Drummondville
-ca · nombre de la ficha · Cégep Édouard-Montpetit (8.403) → Cegep Edouard Montpetit
-ca · nombre de la ficha · Cégep de la Gaspésie et des Îles (1.719) → Cégep de la Gaspésie et des Îles
-ca · nombre de la ficha · Cégep de Granby (2.871) → Cégep de Granby
-ca · nombre de la ficha · Cégep de Lanaudière à Joliette (2.607) → Cégep régional de Lanaudière à Joliette
-ca · nombre de la ficha · Cégep de Jonquière (3.633) → Cégep de Jonquière
-ca · nombre de la ficha · Cégep de La Pocatière (1.614) → Cegep de La Pocatiere
-ca · nombre de la ficha · Cégep de Lévis-Lauzon (3.444) → Cégep de Lévis
-ca · nombre de la ficha · Cégep de Limoilou (5.595) → Cégep Limoilou
-ca · nombre de la ficha · Cégep de Maisonneuve (8.088) → Collège de Maisonneuve
-ca · nombre de la ficha · Cégep de l'Outaouais (5.706) → Cégep de l'Outaouais
-ca · nombre de la ficha · Cégep de Thetford (1.605) → Cégep de Thetford
-ca · nombre de la ficha · Cégep de Rimouski (2.886) → Cégep de Rimouski
-ca · nombre de la ficha · Cégep de Rivière-du-Loup (1.359) → Cégep de Rivière-du-Loup
-ca · nombre de la ficha · Cégep de Sainte-Foy (8.514) → Cegep de Sainte Foy
-ca · nombre de la ficha · Cégep de Saint-Hyacinthe (5.523) → Cegep de Saint Hyacinthe
-ca · nombre de la ficha · Cégep Saint-Jean-sur-Richelieu (4.248) → Cégep Saint-Jean-sur-Richelieu
-ca · nombre de la ficha · Cégep de Saint-Jérôme (5.502) → Cegep de Saint Jerome
-ca · nombre de la ficha · Cégep de Saint-Laurent (4.350) → Cégep de Saint-Laurent
-ca · nombre de la ficha · Cégep de Sept-Îles (822) → Cegep de Sept Iles
-ca · nombre de la ficha · Cégep de Shawinigan (1.725) → Cégep de Shawinigan
-ca · nombre de la ficha · Cégep de Sherbrooke (6.288) → Cégep de Sherbrooke
-ca · nombre de la ficha · Cégep de Trois-Rivières (4.710) → Cegep de Trois-Rivieres
-ca · nombre de la ficha · Cégep de Valleyfield (3.045) → Cégep de Valleyfield
-ca · nombre de la ficha · Cégep de Victoriaville (2.409) → Cegep de Victoriaville
-ca · nombre de la ficha · Cégep du Vieux Montréal (7.074) → Cégep du Vieux Montréal
-ca · nombre de la ficha · Cégep Marie-Victorin (5.745) → Cégep Marie-Victorin
-ca · nombre de la ficha · Collège Jean-de-Brébeuf (1.707) → Collège Jean-de-Brébeuf
-ca · nombre de la ficha · Collège Laflèche (1.254) → Collège Laflèche
-ca · nombre de la ficha · Marianopolis College (1.971) → Marianopolis College
-ca · nombre de la ficha · Collège Mérici (630) → Collège Mérici
-ca · nombre de la ficha · Institut de tourisme et d'hôtellerie du Québec (423) → Institut de tourisme et d'hôtellerie du Québec
-ca · nombre de la ficha · Collège d'Alma (1.455) → Collège d'Alma
-ca · nombre de la ficha · École nationale de Cirque (84) → National Circus School
-ca · nombre de la ficha · Brock University (18.909) → Brock University
-ca · nombre de la ficha · Carleton University (30.696) → Carleton University
-ca · nombre de la ficha · University of Guelph (34.110) → University of Guelph
-ca · nombre de la ficha · Lakehead University (9.309) → Lakehead University
-ca · nombre de la ficha · Laurentian University (8.232) → Laurentian University
-ca · nombre de la ficha · McMaster University (38.178) → McMaster University
-ca · nombre de la ficha · Nipissing University (5.595) → Nipissing University
-ca · nombre de la ficha · Queen's University (35.613) → Queen's University
-ca · nombre de la ficha · Toronto Metropolitan University (48.447) → Toronto Metropolitan University
-ca · nombre de la ficha · University of Toronto (102.165) → University of Toronto
-ca · nombre de la ficha · Trent University (13.767) → Trent University
-ca · nombre de la ficha · University of Waterloo (41.445) → University of Waterloo
-ca · nombre de la ficha · Western University (45.165) → Western University
-ca · nombre de la ficha · Wilfrid Laurier University (23.214) → Wilfrid Laurier University
-ca · nombre de la ficha · University of Windsor (16.974) → University of Windsor
-ca · nombre de la ficha · York University (53.127) → York University
-ca · nombre de la ficha · OCAD University (5.058) → OCAD University
-ca · nombre de la ficha · Ontario Tech University (12.453) → Ontario Tech University
-ca · nombre de la ficha · Algoma University (6.243) → Algoma University
-ca · nombre de la ficha · Université de l'Ontario français (354) → Université de l'Ontario français
-ca · nombre de la ficha · Université de Hearst (327) → Université de Hearst
-ca · nombre de la ficha · Algonquin College of Applied Arts and Technology (24.666) → Algonquin College
-ca · nombre de la ficha · Cambrian College (11.541) → Cambrian College
-ca · nombre de la ficha · Centennial College of Applied Arts and Technology (22.227) → Centennial College
-ca · nombre de la ficha · Conestoga College Institute of Technology and Advanced Learning (35.499) → Conestoga College
-ca · nombre de la ficha · Durham College of Applied Arts and Technology (16.863) → Durham College
-ca · nombre de la ficha · George Brown College of Applied Arts and Technology (30.321) → George Brown College
-ca · nombre de la ficha · Loyalist College of Applied Arts and Technology (8.277) → Loyalist College
-ca · nombre de la ficha · Mohawk College of Applied Arts and Technology (20.511) → Mohawk College
-ca · nombre de la ficha · Niagara College of Applied Arts and Technology (15.537) → Niagara College
-ca · nombre de la ficha · Humber College Institute of Technology and Advanced Learning (27.876) → Humber Polytechnic
-ca · nombre de la ficha · St. Clair College of Applied Arts and Technology (15.519) → St. Clair College
-ca · nombre de la ficha · Sault College of Applied Arts and Technology (4.380) → Sault College
-ca · nombre de la ficha · Seneca College of Applied Arts and Technology (31.911) → Seneca Polytechnic
-ca · nombre de la ficha · Sheridan College Institute of Technology and Advanced Learning (26.907) → Sheridan College
-ca · nombre de la ficha · Northern Ontario School of Medicine University (525) → NOSM University
-ca · nombre de la ficha · Brandon University (3.534) → Brandon University
-ca · nombre de la ficha · Canadian Mennonite University (561) → Canadian Mennonite University
-ca · nombre de la ficha · Booth University College (408) → Booth University College
-ca · nombre de la ficha · University of Manitoba (31.965) → University of Manitoba
-ca · nombre de la ficha · University of Winnipeg (10.101) → University of Winnipeg (The)
-ca · nombre de la ficha · Providence University College and Theological Seminary (450) → Providence University College and Theological Seminary
-ca · nombre de la ficha · Assiniboine Community College (3.435) → Assiniboine Community College
-ca · nombre de la ficha · University College of the North (1.176) → University College of the North
-ca · nombre de la ficha · University of Regina (16.989) → University of Regina
-ca · nombre de la ficha · University of Saskatchewan (23.283) → University of Saskatchewan
-ca · nombre de la ficha · Saskatchewan Polytechnic (16.716) → Saskatchewan Polytechnic
-ca · nombre de la ficha · University of Alberta (46.623) → University of Alberta
-ca · nombre de la ficha · Athabasca University (16.023) → Athabasca University
-ca · nombre de la ficha · University of Calgary (39.360) → University of Calgary
-ca · nombre de la ficha · Burman University (354) → Burman University
-ca · nombre de la ficha · Concordia University of Edmonton (2.574) → Concordia University of Edmonton
-ca · nombre de la ficha · University of Lethbridge (8.763) → University of Lethbridge
-ca · nombre de la ficha · The King's University (825) → The King's University
-ca · nombre de la ficha · St. Mary's University (975) → St. Mary's University
-ca · nombre de la ficha · Ambrose University (570) → Ambrose University
-ca · nombre de la ficha · Grant MacEwan University (16.974) → MacEwan University
-ca · nombre de la ficha · Mount Royal University (14.763) → Mount Royal University
-ca · nombre de la ficha · Alberta University of the Arts (1.236) → Alberta University of the Arts
-ca · nombre de la ficha · Bow Valley College (8.970) → Bow Valley College
-ca · nombre de la ficha · Olds College (2.415) → Olds College
-ca · nombre de la ficha · Lakeland College (2.706) → Lakeland College
-ca · nombre de la ficha · Northwestern Polytechnic (2.070) → Northwestern Polytechnic
-ca · nombre de la ficha · Lethbridge Polytechnic (5.232) → Lethbridge Polytechnic
-ca · nombre de la ficha · Medicine Hat College (2.412) → Medicine Hat College
-ca · nombre de la ficha · Keyano College (2.622) → Keyano College
-ca · nombre de la ficha · Red Deer Polytechnic (4.752) → Red Deer Polytechnic
-ca · nombre de la ficha · Northern Alberta Institute of Technology (15.342) → Northern Alberta Institute of Technology
-ca · nombre de la ficha · Southern Alberta Institute of Technology (16.089) → SAIT Polytechnic
-ca · nombre de la ficha · NorQuest College (10.872) → NorQuest College
-ca · nombre de la ficha · University of British Columbia (61.041) → University of British Columbia (The)
-ca · nombre de la ficha · University of Northern British Columbia (3.312) → University of Northern British Columbia
-ca · nombre de la ficha · Royal Roads University (2.271) → Royal Roads University
-ca · nombre de la ficha · Simon Fraser University (30.915) → Simon Fraser University
-ca · nombre de la ficha · University of Victoria (21.687) → University of Victoria
-ca · nombre de la ficha · Justice Institute of British Columbia (7.053) → Justice Institute of British Columbia
-ca · nombre de la ficha · British Columbia Institute of Technology (22.893) → British Columbia Institute of Technology
-ca · nombre de la ficha · College of New Caledonia (3.999) → College of New Caledonia
-ca · nombre de la ficha · Douglas College (16.290) → Douglas College
-ca · nombre de la ficha · Selkirk College (3.234) → Selkirk College
-ca · nombre de la ficha · Vancouver Community College (8.469) → Vancouver Community College
-ca · nombre de la ficha · Northern Lights College (1.764) → Northern Lights College
-ca · nombre de la ficha · Camosun College (8.859) → Camosun College
-ca · nombre de la ficha · North Island College (2.976) → North Island College
-ca · nombre de la ficha · Coast Mountain College (1.269) → Coast Mountain College
-ca · nombre de la ficha · College of the Rockies (3.492) → College of the Rockies
-ca · nombre de la ficha · Nicola Valley Institute of Technology (669) → Nicola Valley Institute of Technology
-ca · nombre de la ficha · Langara College (13.350) → Langara College
-ca · nombre de la ficha · Thompson Rivers University (21.834) → Thompson Rivers University
-ca · nombre de la ficha · Capilano University (9.042) → Capilano University
-ca · nombre de la ficha · Okanagan College (10.251) → Okanagan College
-ca · nombre de la ficha · Vancouver Island University (8.796) → Vancouver Island University
-ca · nombre de la ficha · Emily Carr University of Art and Design (2.850) → Emily Carr University of Art + Design
-ca · nombre de la ficha · Kwantlen Polytechnic University (13.587) → Kwantlen Polytechnic University
-ca · nombre de la ficha · University of the Fraser Valley (12.024) → University of the Fraser Valley
-ca · nombre de la ficha · Yukon University (831) → Yukon University
-ca · nombre de la ficha · Aurora College (324) → Aurora College
-ca · nombre de la ficha · Nunavut Arctic College (393) → Nunavut Arctic College
-pe · código oficial · UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS (Licenciada por SUNEDU (10 años, hasta 10/4/2028)) → Universidad Nacional Mayor de San Marcos
-pe · código oficial · UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA (Licenciada por SUNEDU (6 años, hasta 1/6/2024)) → Universidad Nacional de San Cristóbal de Huamanga
-pe · código oficial · UNIVERSIDAD NACIONAL DE TRUJILLO (Licenciada por SUNEDU (8 años, hasta 21/9/2026)) → Universidad Nacional de Trujillo
-pe · código oficial · UNIVERSIDAD NACIONAL DE SAN AGUSTÍN DE AREQUIPA (Licenciada por SUNEDU (10 años, hasta 27/8/2028)) → Universidad Nacional de San Agustín de Arequipa
-pe · código oficial · UNIVERSIDAD NACIONAL DE INGENIERÍA (Licenciada por SUNEDU (10 años, hasta 28/11/2027)) → Universidad Nacional de Ingeniería
-pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA LA MOLINA (Licenciada por SUNEDU (8 años, hasta 20/3/2025)) → Universidad Nacional Agraria La Molina
-pe · código oficial · PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ (Licenciada por SUNEDU (10 años, hasta 5/7/2026)) → Pontificia Universidad Católica del Perú
-pe · código oficial · UNIVERSIDAD NACIONAL DE LA AMAZONÍA PERUANA (Licenciada por SUNEDU (8 años, hasta 7/2/2027)) → Universidad Nacional de la Amazonía Peruana
-pe · código oficial · UNIVERSIDAD NACIONAL DEL ALTIPLANO (Licenciada por SUNEDU (6 años, hasta 5/1/2024)) → Universidad Nacional del Altiplano
-pe · código oficial · UNIVERSIDAD PERUANA CAYETANO HEREDIA (Licenciada por SUNEDU (10 años, hasta 26/7/2026)) → Universidad Peruana Cayetano Heredia
-pe · código oficial · UNIVERSIDAD CATÓLICA DE SANTA MARÍA (Licenciada por SUNEDU (6 años, hasta 4/1/2024)) → Universidad Católica de Santa María
-pe · código oficial · UNIVERSIDAD NACIONAL DE CAJAMARCA (Licenciada por SUNEDU (6 años, hasta 23/7/2024)) → Universidad Nacional de Cajamarca
-pe · código oficial · UNIVERSIDAD DEL PACÍFICO (Licenciada por SUNEDU (8 años, hasta 26/7/2024)) → Universidad del Pacífico
-pe · código oficial · UNIVERSIDAD DE LIMA (Licenciada por SUNEDU (6 años, hasta 11/7/2022)) → Universidad de Lima
-pe · código oficial · UNIVERSIDAD DE SAN MARTÍN DE PORRES (Licenciada por SUNEDU (6 años, hasta 10/8/2023)) → Universidad de San Martín de Porres
-pe · código oficial · UNIVERSIDAD FEMENINA DEL SAGRADO CORAZÓN (Licenciada por SUNEDU (6 años, hasta 15/12/2022)) → Universidad Femenina del Sagrado Corazón
-pe · código oficial · UNIVERSIDAD DE PIURA (Licenciada por SUNEDU (8 años, hasta 26/1/2025)) → Universidad de Piura
-pe · código oficial · UNIVERSIDAD RICARDO PALMA (Licenciada por SUNEDU (6 años, hasta 30/12/2022)) → Universidad Ricardo Palma
-pe · código oficial · UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN (Licenciada por SUNEDU (6 años, hasta 18/6/2024)) → Universidad Nacional Jorge Basadre Grohmann
-pe · código oficial · UNIVERSIDAD NACIONAL SANTIAGO ANTÚNEZ DE MAYOLO (Licenciada por SUNEDU (6 años, hasta 3/1/2025)) → Universidad Nacional Santiago Antúnez de Mayolo
-pe · código oficial · UNIVERSIDAD NACIONAL DE UCAYALI (Licenciada por SUNEDU (6 años, hasta 19/11/2024)) → Universidad Nacional de Ucayali
-pe · código oficial · UNIVERSIDAD PERUANA UNIÓN (Licenciada por SUNEDU (6 años, hasta 11/6/2024)) → Universidad Peruana Unión
-pe · código oficial · UNIVERSIDAD ANDINA DEL CUSCO (Licenciada por SUNEDU (6 años, hasta 28/12/2023)) → Universidad Andina del Cusco
-pe · código oficial · UNIVERSIDAD PRIVADA DE TACNA (Licenciada por SUNEDU (6 años, hasta 30/11/2023)) → Universidad Privada de Tacna
-pe · código oficial · UNIVERSIDAD PRIVADA ANTENOR ORREGO (Licenciada por SUNEDU (6 años, hasta 3/4/2024)) → Universidad Privada Antenor Orrego
-pe · código oficial · UNIVERSIDAD MARCELINO CHAMPAGNAT (Licenciada por SUNEDU (6 años, hasta 11/10/2023)) → Universidad Marcelino Champagnat
-pe · código oficial · UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S.A.C. (Licenciada por SUNEDU (6 años, hasta 5/10/2023)) → Universidad Peruana de Ciencias Aplicadas
-pe · código oficial · UNIVERSIDAD PRIVADA DEL NORTE S.A.C. (Licenciada por SUNEDU (6 años, hasta 13/11/2023)) → Universidad Privada del Norte S.A.C.
-pe · código oficial · UNIVERSIDAD CATÓLICA SAN PABLO (Licenciada por SUNEDU (6 años, hasta 21/10/2023)) → Universidad Católica San Pablo
-pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL SUR S.A.C. (Licenciada por SUNEDU (6 años, hasta 8/5/2024)) → Universidad Científica del Sur S.A.C.
-pe · código oficial · UNIVERSIDAD CATÓLICA SANTO TORIBIO DE MOGROVEJO (Licenciada por SUNEDU (6 años, hasta 23/3/2024)) → Universidad Católica Santo Toribio de Mogrovejo
-pe · código oficial · UNIVERSIDAD CATÓLICA SEDES SAPIENTIAE (Licenciada por SUNEDU (6 años, hasta 13/9/2024)) → Universidad Católica Sedes Sapientiae
-pe · código oficial · UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS (Licenciada por SUNEDU (6 años, hasta 27/9/2023)) → Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas
-pe · código oficial · UNIVERSIDAD ESAN (Licenciada por SUNEDU (6 años, hasta 9/4/2024)) → Universidad Esan
-pe · código oficial · UNIVERSIDAD ANTONIO RUIZ DE MONTOYA (Licenciada por SUNEDU (6 años, hasta 2/6/2023)) → Universidad Antonio Ruiz de Montoya
-pe · código oficial · UNIVERSIDAD PARA EL DESARROLLO ANDINO (Licenciada por SUNEDU (6 años, hasta 27/9/2022)) → Universidad para el Desarrollo Andino
-pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONÍA (Licenciada por SUNEDU (6 años, hasta 1/10/2024)) → Universidad Nacional Intercultural de la Amazonía
-pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS (Licenciada por SUNEDU (6 años, hasta 3/10/2023)) → Universidad Nacional José María Arguedas
-pe · código oficial · UNIVERSIDAD NACIONAL DE MOQUEGUA (Licenciada por SUNEDU (6 años, hasta 9/1/2024)) → Universidad Nacional de Moquegua
-pe · código oficial · UNIVERSIDAD AUTÓNOMA DEL PERÚ S.A.C. (Licenciada por SUNEDU (6 años, hasta 30/7/2024)) → Universidad Autónoma del Perú S.A.C.
-pe · código oficial · ASOCIACIÓN CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES (Licenciada por SUNEDU (6 años, hasta 20/11/2023)) → Asociación Civil Universidad de Ciencias y Humanidades
-pe · código oficial · UNIVERSIDAD NACIONAL DE JULIACA (Licenciada por SUNEDU (6 años, hasta 3/9/2024)) → Universidad Nacional de Juliaca
-pe · código oficial · UNIVERSIDAD JAIME BAUSATE Y MEZA (Licenciada por SUNEDU (6 años, hasta 19/6/2024)) → Universidad Jaime Bausate y Meza
-pe · código oficial · UNIVERSIDAD NACIONAL DE JAÉN (Licenciada por SUNEDU (6 años, hasta 19/1/2024)) → Universidad Nacional de Jaén
-pe · código oficial · UNIVERSIDAD LE CORDON BLEU S.A.C. (Licenciada por SUNEDU (6 años, hasta 19/11/2024)) → Universidad Le Cordon Bleu S.A.C.
-pe · código oficial · UNIVERSIDAD DE CIENCIAS Y ARTES DE AMÉRICA LATINA S.A.C. (Licenciada por SUNEDU (6 años, hasta 11/10/2022)) → Universidad de Ciencias y Artes de América Latina S.A.C.
-pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE CHOTA (Licenciada por SUNEDU (6 años, hasta 12/12/2024)) → Universidad Nacional Autónoma de Chota
-pe · código oficial · UNIVERSIDAD NACIONAL DE BARRANCA (Licenciada por SUNEDU (6 años, hasta 30/5/2024)) → Universidad Nacional de Barranca
-pe · código oficial · UNIVERSIDAD NACIONAL DE CAÑETE (Licenciada por SUNEDU (6 años, hasta 13/9/2024)) → Universidad Nacional de Cañete
-pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUÍA DE BAGUA (Licenciada por SUNEDU (6 años, hasta 21/8/2024)) → Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua
-pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA (Licenciada por SUNEDU (6 años, hasta 26/3/2024)) → Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa
-pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE ALTO AMAZONAS (Licenciada por SUNEDU (6 años, hasta 5/7/2024)) → Universidad Nacional Autónoma de Alto Amazonas
-pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA ALTOANDINA DE TARMA (Licenciada por SUNEDU (6 años, hasta 22/10/2024)) → Universidad Nacional Autónoma Altoandina de Tarma
-pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE HUANTA (Licenciada por SUNEDU (6 años, hasta 21/4/2023)) → Universidad Nacional Autónoma de Huanta
-pe · código oficial · UNIVERSIDAD DE INGENIERÍA Y TECNOLOGÍA (Licenciada por SUNEDU (6 años, hasta 23/3/2022)) → Universidad de Ingeniería y Tecnología
-pe · código oficial · UNIVERSIDAD LA SALLE (Licenciada por SUNEDU (6 años, hasta 23/1/2024)) → Universidad la Salle
-pe · código oficial · UNIVERSIDAD MARÍA AUXILIADORA S.A.C. (Licenciada por SUNEDU (6 años, hasta 22/10/2024)) → Universidad María Auxiliadora S.A.C.
-pe · código oficial · UNIVERSIDAD CONTINENTAL S.A.C. (Licenciada por SUNEDU (6 años, hasta 14/8/2024)) → Universidad Continental S.A.C.
-pe · código oficial · UNIVERSIDAD NACIONAL TECNOLÓGICA DE LIMA SUR (Licenciada por SUNEDU (6 años, hasta 25/6/2024)) → Universidad Nacional Tecnológica de Lima Sur
-pe · código oficial · UNIVERSIDAD NACIONAL TECNOLÓGICA DE SAN JUAN DE LURIGANCHO (Sin licencia de SUNEDU) → Universidad Nacional Tecnológica de San Juan de Lurigancho
-pe · código oficial · UNIVERSIDAD AUTÓNOMA MUNICIPAL DE LOS OLIVOS (Sin licencia de SUNEDU) → Universidad Autónoma Municipal de los Olivos
-pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE TAYACAJA DANIEL HERNÁNDEZ MORILLO (Licenciada por SUNEDU (6 años, hasta 19/2/2025)) → Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo
-pe · código oficial · UNIVERSIDAD NACIONAL CIRO ALEGRÍA (Licenciada por SUNEDU (6 años, hasta 5/10/2029)) → Universidad Nacional Ciro Alegría
-pe · código oficial · UNIVERSIDAD SEMINARIO EVANGÉLICO DE LIMA (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Seminario Evangélico de Lima
-pe · código oficial · UNIVERSIDAD SEMINARIO BÍBLICO ANDINO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Seminario Bíblico Andino
-pe · código oficial · UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO (Licenciada por SUNEDU (8 años, hasta 7/5/2027)) → Universidad Nacional de San Antonio Abad del Cusco
-pe · código oficial · UNIVERSIDAD NACIONAL SAN LUIS GONZAGA (Licenciada por SUNEDU (6 años, hasta 14/1/2028)) → Universidad Nacional San Luis Gonzaga
-pe · código oficial · UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ (Licenciada por SUNEDU (6 años, hasta 4/3/2025)) → Universidad Nacional del Centro del Perú
-pe · código oficial · UNIVERSIDAD NACIONAL DE PIURA (Licenciada por SUNEDU (6 años, hasta 8/5/2025)) → Universidad Nacional de Piura
-pe · código oficial · UNIVERSIDAD NACIONAL FEDERICO VILLARREAL (Licenciada por SUNEDU (6 años, hasta 11/3/2026)) → Universidad Nacional Federico Villarreal
-pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA (Licenciada por SUNEDU (6 años, hasta 2/9/2025)) → Universidad Nacional Agraria de la Selva
-pe · código oficial · UNIVERSIDAD NACIONAL HERMILIO VALDIZÁN DE HUÁNUCO (Licenciada por SUNEDU (6 años, hasta 31/7/2025)) → Universidad Nacional Hermilio Valdizán de Huánuco
-pe · código oficial · UNIVERSIDAD INCA GARCILASO DE LA VEGA ASOCIACIÓN CIVIL (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Inca Garcilaso de la Vega Asociación Civil
-pe · código oficial · UNIVERSIDAD NACIONAL DE EDUCACIÓN ENRIQUE GUZMÁN Y VALLE (Licenciada por SUNEDU (6 años, hasta 13/12/2025)) → Universidad Nacional de Educación Enrique Guzmán y Valle
-pe · código oficial · UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRIÓN (Licenciada por SUNEDU (6 años, hasta 22/8/2025)) → Universidad Nacional Daniel Alcides Carrión
-pe · código oficial · UNIVERSIDAD NACIONAL DEL CALLAO (Licenciada por SUNEDU (6 años, hasta 24/12/2025)) → Universidad Nacional del Callao
-pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ FAUSTINO SÁNCHEZ CARRIÓN (Licenciada por SUNEDU (6 años, hasta 28/1/2026)) → Universidad Nacional José Faustino Sánchez Carrión
-pe · código oficial · UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO (Licenciada por SUNEDU (6 años, hasta 8/6/2029)) → Universidad Nacional Pedro Ruiz Gallo
-pe · código oficial · UNIVERSIDAD NACIONAL DE SAN MARTÍN (Licenciada por SUNEDU (6 años, hasta 6/5/2025)) → Universidad Nacional de San Martín
-pe · código oficial · UNIVERSIDAD ANDINA NÉSTOR CÁCERES VELÁSQUEZ (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Andina Néstor Cáceres Velásquez
-pe · código oficial · UNIVERSIDAD PERUANA LOS ANDES (Licenciada por SUNEDU (6 años, hasta 18/2/2026)) → Universidad Peruana los Andes
-pe · código oficial · UNIVERSIDAD TECNOLÓGICA DE LOS ANDES (Licenciada por SUNEDU (6 años, hasta 1/3/2026)) → Universidad Tecnológica de los Andes
-pe · código oficial · UNIVERSIDAD NACIONAL DE TUMBES (Licenciada por SUNEDU (6 años, hasta 3/12/2025)) → Universidad Nacional de Tumbes
-pe · código oficial · UNIVERSIDAD NACIONAL DEL SANTA (Licenciada por SUNEDU (6 años, hasta 14/3/2025)) → Universidad Nacional del Santa
-pe · código oficial · UNIVERSIDAD PARTICULAR DE CHICLAYO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Particular de Chiclayo
-pe · código oficial · UNIVERSIDAD DE HUÁNUCO (Licenciada por SUNEDU (6 años, hasta 7/6/2025)) → Universidad de Huánuco
-pe · código oficial · UNIVERSIDAD NACIONAL DE HUANCAVELICA (Licenciada por SUNEDU (6 años, hasta 3/7/2025)) → Universidad Nacional de Huancavelica
-pe · código oficial · UNIVERSIDAD CÉSAR VALLEJO S.A.C. (Licenciada por SUNEDU (6 años, hasta 11/6/2025)) → Universidad César Vallejo S.A.C.
-pe · código oficial · UNIVERSIDAD ALAS PERUANAS S.A. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Alas Peruanas S.A.
-pe · código oficial · UNIVERSIDAD PRIVADA NORBERT WIENER S.A. (Licenciada por SUNEDU (6 años, hasta 11/12/2025)) → Universidad Privada Norbert Wiener S.A.
-pe · código oficial · UNIVERSIDAD TECNOLÓGICA DEL PERÚ S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2025)) → Universidad Tecnológica del Perú S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Antonio Guillermo Urrelo S.A.C.
-pe · código oficial · UNIVERSIDAD SEÑOR DE SIPÁN S.A.C. (Licenciada por SUNEDU (6 años, hasta 3/1/2026)) → Universidad Señor de Sipán S.A.C.
-pe · código oficial · UNIVERSIDAD NACIONAL AMAZÓNICA DE MADRE DE DIOS (Licenciada por SUNEDU (6 años, hasta 14/10/2025)) → Universidad Nacional Amazónica de Madre de Dios
-pe · código oficial · UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURÍMAC (Licenciada por SUNEDU (6 años, hasta 5/2/2026)) → Universidad Nacional Micaela Bastidas de Apurímac
-pe · código oficial · UNIVERSIDAD PERUANA DE LAS AMÉRICAS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de las Américas S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DE CIENCIAS E INFORMÁTICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Ciencias e Informática S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA TELESUP S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Telesup S.A.C.
-pe · código oficial · UNIVERSIDAD SAN PEDRO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad San Pedro
-pe · código oficial · UNIVERSIDAD JOSÉ CARLOS MARIÁTEGUI (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad José Carlos Mariátegui
-pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL PERÚ (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Científica del Perú
-pe · código oficial · UNIVERSIDAD CATÓLICA LOS ÁNGELES DE CHIMBOTE (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Católica los Ángeles de Chimbote
-pe · código oficial · UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S.A.C. (Licenciada por SUNEDU (6 años, hasta 7/11/2025)) → Universidad Privada San Juan Bautista S.A.C.
-pe · código oficial · UNIVERSIDAD CATÓLICA DE TRUJILLO BENEDICTO XVI (Licenciada por SUNEDU (6 años, hasta 25/2/2025)) → Universidad Católica de Trujillo Benedicto XVI
-pe · código oficial · UNIVERSIDAD PRIVADA SERGIO BERNALES S.A. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Sergio Bernales S.A.
-pe · código oficial · UNIVERSIDAD PRIVADA DE PUCALLPA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de Pucallpa S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA DE TRUJILLO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de Trujillo
-pe · código oficial · UNIVERSIDAD PRIVADA SAN CARLOS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada San Carlos S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA SIMÓN BOLÍVAR S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Simón Bolívar S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DEL ORIENTE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana del Oriente S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA JUAN MEJÍA BACA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Juan Mejía Baca S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DEL CENTRO (Licenciada por SUNEDU (6 años, hasta 18/7/2030)) → Universidad Peruana del Centro
-pe · código oficial · UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Arzobispo Loayza S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2025)) → Universidad Privada de Huancayo Franklin Roosevelt S.A.C.
-pe · código oficial · UNIVERSIDAD NACIONAL DE FRONTERA (Licenciada por SUNEDU (6 años, hasta 10/4/2025)) → Universidad Nacional de Frontera
-pe · código oficial · UNIVERSIDAD CIENCIAS DE LA SALUD S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Ciencias de la Salud S.A.C.
-pe · código oficial · UNIVERSIDAD DE AYACUCHO FEDERICO FROEBEL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad de Ayacucho Federico Froebel S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA AUSTRAL DEL CUSCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Austral del Cusco S.A.C.
-pe · código oficial · UNIVERSIDAD AUTÓNOMA SAN FRANCISCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Autónoma San Francisco S.A.C.
-pe · código oficial · UNIVERSIDAD SAN ANDRÉS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad San Andrés S.A.C.
-pe · código oficial · UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Interamericana para el Desarrollo S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA JUAN PABLO II S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Juan Pablo II S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA LEONARDO DA VINCI S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Leonardo da Vinci S.A.C.
-pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA (Licenciada por SUNEDU (6 años, hasta 3/7/2025)) → Universidad Nacional Intercultural de Quillabamba
-pe · código oficial · UNIVERSIDAD LATINOAMERICANA CIMA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Latinoamericana Cima S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA AUTÓNOMA DEL SUR S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Autónoma del Sur S.A.C.
-pe · código oficial · UNIVERSIDAD SANTO DOMINGO DE GUZMÁN S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Santo Domingo de Guzmán S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA LÍDER PERUANA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Líder Peruana S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA PERUANO ALEMANA S.A.C. (Licenciada por SUNEDU (6 años, hasta 5/8/2025)) → Universidad Privada Peruano Alemana S.A.C.
-pe · código oficial · UNIVERSIDAD GLOBAL DEL CUSCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Global del Cusco S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA SANTO TOMÁS DE AQUINO DE CIENCIA E INTEGRACIÓN S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Santo Tomás de Aquino de Ciencia e Integración S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA SISE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Sise S.A.C.
-pe · código oficial · GRUPO EDUCATIVO UNIVERSIDAD PRIVADA DE ICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Grupo Educativo Universidad Privada de Ica S.A.C.
-pe · código oficial · UNIVERSIDAD AUTÓNOMA DE ICA S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2026)) → Universidad Autónoma de Ica S.A.C.
-pe · código oficial · UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de la Selva Peruana S.A.C.
-pe · código oficial · UNIVERSIDAD POLITÉCNICA AMAZÓNICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Politécnica Amazónica S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DE INTEGRACIÓN GLOBAL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Integración Global S.A.C.
-pe · código oficial · UNIVERSIDAD DE LAMBAYEQUE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad de Lambayeque S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DE ARTE ORVAL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Arte Orval S.A.C.
-pe · código oficial · UNIVERSIDAD PERUANA DE INVESTIGACIÓN Y NEGOCIOS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Investigación y Negocios S.A.C.
-pe · código oficial · UNIVERSIDAD MARÍTIMA DEL PERÚ S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Marítima del Perú S.A.C.
-pe · código oficial · FACULTAD DE TEOLOGÍA PONTIFICIA Y CIVIL DE LIMA (Licenciada por SUNEDU (6 años, hasta 14/3/2026)) → Facultad de Teología Pontificia y Civil de Lima
-pe · código oficial · UNIVERSIDAD SAN IGNACIO DE LOYOLA S.R.L. (Licenciada por SUNEDU (6 años, hasta 9/10/2023)) → Universidad San Ignacio de Loyola S.R.L.
+de · nombre de ETER · U Freiburg i.Br. (24.212) → University of Freiburg
+de · nombre de ETER · U Heidelberg (31.417) → Heidelberg University
+de · nombre de ETER · U Hohenheim (8.505) → University of Hohenheim
+de · nombre de ETER · Karlsruher Institut für Technologie (KIT) - Bereich Hochschule (U) (22.404) → Karlsruhe Institute of Technology (KIT)
+de · nombre de ETER · U Konstanz (9.688) → University of Konstanz
+de · nombre de ETER · U Mannheim (11.463) → University of Mannheim
+de · nombre de ETER · U Stuttgart (20.309) → University of Stuttgart
+de · nombre de ETER · U Tübingen (27.750) → Eberhard Karls University Tübingen
+de · nombre de ETER · U Ulm (9.832) → University of Ulm
+de · nombre de ETER · H für jüdische Studien Heidelberg (Kirchl. U) (144) → College of Jewish Studies, Heidelberg
+de · nombre de ETER · U Augsburg (17.591) → University of Augsburg
+de · nombre de ETER · U Bamberg (9.500) → Bamberg University
+de · nombre de ETER · U Bayreuth (11.057) → University of Bayreuth
+de · nombre de ETER · Kath. U Eichstätt-Ingolstadt (Kirchl. U) (4.759) → Catholic University in Eichstätt - Ingolstadt
+de · nombre de la ficha · Technische Universität Nürnberg (143) → University of Technology Nuremberg
+de · nombre de ETER · U München (51.737) → Ludwig Maximilians University Munich
+de · nombre de ETER · U der Bundeswehr München (3.137) → Bundeswehr University Munich
+de · nombre de ETER · H für Politik München (U) (582) → Hochschule für Politik München
+de · nombre de ETER · U Passau (10.569) → University of Passau
+de · nombre de ETER · U Regensburg (19.062) → University of Regensburg
+de · nombre de ETER · U Würzburg (25.281) → University of Würzburg
+de · nombre de ETER · FU Berlin (38.748) → Free University Berlin
+de · nombre de ETER · TU Berlin (34.475) → Berlin University of Technology
+de · nombre de ETER · Humboldt-Universität Berlin (35.526) → Humboldt University Berlin
+de · nombre de ETER · Hertie School of Governance Berlin (Priv. U) (857) → Hertie School
+de · nombre de ETER · International Psychoanalytic University Berlin (Priv. U) (719) → International Psychoanalytic University Berlin
+de · nombre de ETER · Psychologische Hochschule Berlin (Priv. U) (772) → Berlin Psychological University (PHB)
+de · nombre de la ficha · Bard College Berlin, A Liberal Arts University (Priv. U) (281) → Bard College Berlin, A Liberal Arts University
+de · nombre de ETER · Brandenburgische TU Cottbus-Senftenberg (7.559) → Brandenburgische Technische Universität Cottbus-Senftenberg
+de · nombre de ETER · U Potsdam (19.652) → University of Potsdam
+de · nombre de ETER · Medizinische Hochschule Brandenburg in Neuruppin (Priv. U) (1.187) → Medizinische Hochschule Brandenburg Theodor Fontane
+de · nombre de la ficha · Filmuniversität Babelsberg (965) → Filmuniversität Babelsberg Konrad Wolf
+de · nombre de ETER · U Bremen (18.200) → University of Bremen
+de · nombre de la ficha · Technische Universität Hamburg (8.704) → Technical University of Hamburg
+de · nombre de ETER · HafenCity Universität Hamburg (2.513) → HafenCity University of Hamburg
+de · nombre de ETER · Helmut-Schmidt-Universität Hamburg (2.371) → Hamburg University of the Federal Armed Forces
+de · nombre de ETER · Bucerius Law School Hamburg (Priv. U) (855) → Bucerius Law School
+de · nombre de ETER · TU Darmstadt (24.465) → Technical University of Darmstadt
+de · nombre de ETER · U Frankfurt a.M. (40.749) → Frankfurt University
+de · nombre de ETER · U Gießen (24.540) → University of Giessen
+de · nombre de ETER · U Kassel (21.037) → University of Kassel
+de · nombre de ETER · U Marburg (20.278) → University of Marburg
+de · nombre de ETER · Frankfurt School of Finance & Management-HfB (Priv. U) (4.335) → Frankfurt School of Finance & Management
+de · nombre de ETER · EBS U für Wirtschaft und Recht (Priv. U) (1.891) → EBS University of Business and Law
+de · nombre de ETER · U Greifswald (9.728) → University of Greifswald
+de · nombre de ETER · U Rostock (12.775) → University of Rostock
+de · nombre de la ficha · TU Braunschweig (15.051) → Technical University Braunschweig
+de · nombre de ETER · TU Clausthal (2.802) → Clausthal University of Technology
+de · nombre de ETER · U Göttingen (26.855) → University of Göttingen
+de · nombre de ETER · Tierärztliche H Hannover (U) (2.306) → University of Veterinary Medicine Hannover
+de · nombre de la ficha · U Hildesheim (7.342) → University of Hildesheim
+de · nombre de ETER · U Osnabrück (13.271) → University of Osnabrück
+de · nombre de ETER · Universität Vechta (3.464) → University of Vechta
+de · nombre de ETER · U Bielefeld (23.582) → Bielefeld University
+de · nombre de ETER · U Bochum (37.716) → Ruhr University Bochum
+de · nombre de ETER · U Bonn (34.652) → University of Bonn
+de · nombre de ETER · TU Dortmund (29.227) → TU Dortmund University
+de · nombre de ETER · U Düsseldorf (28.201) → University of Düsseldorf
+de · nombre de ETER · U Duisburg-Essen (37.276) → University of Duisburg-Essen
+de · nombre de ETER · Fernuniversität Hagen (68.447) → Hagen Correspondence University
+de · nombre de ETER · U Köln (47.024) → University of Cologne
+de · nombre de ETER · Deutsche Sporthochschule Köln (U) (6.170) → Sports University of Cologne
+de · nombre de ETER · U Münster (41.306) → University of Münster
+de · nombre de ETER · U Paderborn (17.047) → Paderborn University
+de · nombre de ETER · U Siegen (13.841) → University of Siegen
+de · nombre de ETER · U Wuppertal (20.422) → University of Wuppertal
+de · nombre de ETER · Universität Witten-Herdecke (Priv. U) (3.332) → Private Universität Witten/Herdecke gGmbH
+de · nombre de ETER · Deutsche Hochschule der Polizei, Münster (U) (456) → German Police University
+de · nombre de la ficha · Universität Koblenz (9.755) → Universität Koblenz
+de · nombre de ETER · U Mainz (29.454) → Mainz University
+de · nombre de ETER · Deutsche Universität für Verwaltungswissenschaften Speyer (243) → German University of Administrative Sciences Speyer
+de · nombre de ETER · U Trier (10.311) → University of Trier
+de · nombre de ETER · U des Saarlandes Saarbrücken (15.644) → Saarland University
+de · nombre de ETER · TU Chemnitz (8.447) → Chemnitz University of Technology
+de · nombre de ETER · TU Dresden (27.531) → Technische Universität Dresden
+de · nombre de ETER · TU Bergakademie Freiberg (4.179) → Freiberg University of Mining and Technology
+de · nombre de ETER · U Leipzig (30.337) → University of Leipzig
+de · nombre de ETER · HHL Leipzig Graduate School of Management (Priv. U) (781) → HHL Leipzig Graduate School of Management
+de · nombre de ETER · U Magdeburg (13.121) → University of Magdeburg
+de · nombre de la ficha · U Lübeck (6.160) → Lübeck University
+de · nombre de ETER · U Erfurt (5.363) → University of Erfurt
+de · nombre de ETER · TU Ilmenau (3.968) → Technische Universität Ilmenau
+de · nombre de ETER · U Jena (16.106) → University of Jena
+de · nombre de la ficha · PH Freiburg i.Br. (5.170) → Universities of Education, Freiburg
+de · nombre de ETER · PH Heidelberg (4.626) → University of Education, Heidelberg
+de · nombre de ETER · PH Karlsruhe (3.307) → University of Education, Karlsruhe
+de · nombre de ETER · PH Ludwigsburg (5.717) → University of Education, Ludwigsburg
+de · nombre de ETER · PH Schwäbisch Gmünd (2.293) → University of Education, Schwäbisch Gmünd
+de · nombre de ETER · PH Weingarten (3.015) → University of Education, Weingarten
+de · nombre de ETER · H für Philosophie München (Kirchl.-Theol. H) (378) → University of Philosophy
+de · nombre de ETER · Theol. Fakultät Fulda (Kirchl.-Theol. H) (11) → Faculty of Theology, Fulda
+de · nombre de la ficha · Freie Theologische H (FTH) Gießen (Priv.-Theol. H) (223) → Giessen School of Theology
+de · nombre de la ficha · Evangelische Hochschule Tabor in Marburg (Priv.-Theol. H) (160) → Tabor Protestant University
+de · nombre de la ficha · Phil.-Theol. H Münster (Kirchl.-Theol. H) (7) → Philosophisch-Theologische Hochschule Münster
+de · nombre de ETER · Theol. Fakultät Paderborn (Kirchl.-Theol. H) (60) → Faculty of Theology, Paderborn
+de · nombre de la ficha · Kirchliche Hochschule Wuppertal (Kirchl.-Theol. H) (136) → Kirchliche Hochschule Wuppertal (Wuppertal Theological University)
+de · nombre de la ficha · Theol. Fakultät Trier (Kirchl.-Theol. H) (140) → Theologische Fakultät Trier
+de · nombre de la ficha · Theol. H Friedensau (Kirchl.-Theol. H) (216) → Friedensau Adventist University
+de · nombre de ETER · Akademie der Bildenden Künste München (Kunst-H) (687) → Art Academy of Munich
+de · nombre de ETER · H für Fernsehen und Film München (Kunst-H) (422) → University of Television and Film Munich
+de · nombre de ETER · H für Musik und Theater München (Kunst-H) (1.235) → Hochschule für Musik und Theater München
+de · nombre de ETER · Akademie der Bildenden Künste Nürnberg (Kunst-H) (303) → Art Academy of Nuremberg
+de · nombre de ETER · H für Musik Nürnberg (Kunst-H) (457) → College of Music, Nürnberg/Augsburg
+de · nombre de ETER · H für Musik Würzburg (Kunst-H) (561) → College of Music, Würzburg
+de · nombre de ETER · U der Künste Berlin (Kunst-H) (4.446) → Berlin University of the Arts
+de · nombre de ETER · Weißensee Kunsthochschule Berlin (Kunst-H) (844) → Weißensee Kunsthochschule Berlin
+de · nombre de ETER · H für Künste Bremen (Kunst-H) (1.090) → College of Arts, Bremen
+de · nombre de ETER · H für Bildende Künste Hamburg (Kunst-H) (986) → College of Fine Arts, Hamburg
+de · nombre de ETER · H für Musik und Theater Hamburg (Kunst-H) (1.445) → College of Music and Dramatic Art, Hamburg
+de · nombre de la ficha · H für Musik und Darstellende Kunst Frankfurt a.M. (Kunst-H) (938) → Frankfurt University of Music and Performing Arts
+de · nombre de ETER · H für Gestaltung Offenbach (Kunst-H) (767) → College of Design, Offenbach
+de · nombre de ETER · H für Musik und Theater Rostock (Kunst-H) (568) → College of Music and Dramatic Art, Rostock
+de · nombre de ETER · H für Bildende Künste Braunschweig (Kunst-H) (873) → Braunschweig University of Fine Arts
+de · nombre de ETER · Hochschule für Musik, Theater und Medien Hannover (Kunst-H) (1.345) → Hanover University of Music, Drama and Media
+de · nombre de ETER · H für Musik Detmold (Kunst-H) (664) → College of Music, Detmold
+de · nombre de ETER · KH für Medien Köln (Kunst-H) (394) → College of Arts and Media, Cologne
+de · nombre de ETER · H für Musik und Tanz Köln (Kunst-H) (1.420) → Cologne University of Music and Dance
+de · nombre de ETER · Kunstakademie Münster (Kunst-H) (365) → Münster Art Academy University of Fine Arts
+de · nombre de ETER · Alanus H Alfter (Priv. Kunst-H) (1.365) → Alanus University of Arts and Social Sciences
+de · nombre de la ficha · Hochschule der bildenden Künste (HBK) Essen (Priv. Kunst-H) (289) → Hochschule der bildenden Künste (HBK) Essen
+de · nombre de ETER · H der Bildenden Künste Saarbrücken (Kunst-H) (451) → Saar College of Fine Arts
+de · nombre de ETER · Hochschule für Musik Saarbrücken (Kunst-H) (523) → Hochschule für Musik Saar
+de · nombre de ETER · H für Bildende Künste Dresden (Kunst-H) (588) → College of Fine Arts, Dresden
+de · nombre de ETER · Palucca Hochschule für Tanz Dresden (Kunst-H) (185) → Palucca University of Dance Dresden
+de · nombre de ETER · H für Graphik und Buchkunst Leipzig (Kunst-H) (544) → College of Graphic and Book Arts, Leipzig
+de · nombre de ETER · H für Musik und Theater Leipzig (Kunst-H) (1.171) → Felix Mendelssohn Bartholdy College of Music and Dramatic Art, Leipzig
+de · nombre de ETER · Burg Giebichenstein Kunsthochschule Halle (Kunst-H) (1.265) → Burg Giebichenstein Halle University of Art and Design
+de · nombre de ETER · Muthesius Kunsthochschule Kiel (Kunst-H) (551) → Muthesius University - University of Applied Art and Design Science
+de · nombre de ETER · Musikhochschule Lübeck (Kunst-H) (444) → College of Music, Lübeck
+de · nombre de ETER · Hochschule Aalen - Technik und Wirtschaft (FH) (4.269) → University of Aalen - Engineering and Business
+de · nombre de ETER · H Albstadt-Sigmaringen (FH) (2.590) → Albstadt-Sigmaringen University - University of Engineering and Economics
+de · nombre de ETER · H Esslingen (FH) (5.869) → Esslingen University of Applied Sciences
+de · nombre de la ficha · H Furtwangen (FH) (4.603) → Furtwangen University - computer science, technology, economics, media, health
+de · nombre de ETER · H Heilbronn (FH) (6.882) → Heilbronn University
+de · nombre de la ficha · H Karlsruhe (FH) (6.903) → Karlsruhe University of Applied Sciences
+de · nombre de ETER · H Mannheim (FH) (5.148) → Technische Hochschule Mannheim
+de · nombre de ETER · H Offenburg (FH) (3.640) → University of Applied Sciences Offenburg
+de · nombre de la ficha · H Pforzheim (FH) (5.771) → Pforzheim University of Applied Sciences - Design, Technology, Economics and Law
+de · nombre de ETER · Duale Hochschule Baden-Württemberg, Stuttgart (FH) (33.367) → Baden-Wuerttemberg Cooperative State University
+de · nombre de ETER · H Ravensburg-Weingarten (FH) (3.477) → Ravensburg-Weingarten University of Applied Sciences
+de · nombre de ETER · H für Forstwirtschaft Rottenburg (FH) (868) → College of Forest Management, Rottenburg
+de · nombre de ETER · H für Gestaltung Schwäbisch Gmünd (FH) (575) → Fachhochschule of Design, Schwäbisch Gmünd
+de · nombre de ETER · FH Stuttgart, H der Medien (5.195) → Fachhochschule of Printing, Stuttgart
+de · nombre de ETER · Hochschule für Technik Stuttgart (FH) (3.962) → Stuttgart University of Applied Sciences
+de · nombre de ETER · Internationale Hochschule Liebenzell (Kirchl. FH) (321) → Internationale Hochschule Liebenzell (IHL)
+de · nombre de ETER · Karlshochschule International University, Karlsruhe (Priv. FH) (213) → Karlshochschule International University - state-approved university of the Karlshochschule gemeinnützige GmbH Karlsruhe
+de · nombre de ETER · Hochschule der Wirtschaft für Management (HdWM) Mannheim (Priv. FH) (195) → University of Applied Management Studies
+de · nombre de ETER · Merz Akademie Hochschule für Gestaltung, Kunst und Medien, Stuttgart (Priv. FH) (214) → Merz Akademie University of Art, Design and Media, Stuttgart - state recognised
+de · nombre de ETER · Evang. Hochschule Freiburg (Kirchl. FH) (878) → Evangelische Hochschule Freiburg, state-recognised university for the Protestant State Church of Baden
+de · nombre de la ficha · Kath. Hochschule Freiburg i.Br. (Kirchl. FH) (1.856) → Catholic University of Applied Sciences Freiburg, state-recognised university
+de · nombre de ETER · Ostbayerische Technische Hochschule Amberg-Weiden (FH) (4.299) → Ostbayerische Technische Hochschule Amberg-Weiden
+de · nombre de ETER · Hochschule für angewandte Wissenschaften Ansbach (FH) (4.143) → Ansbach University of Applied Sciences
+de · nombre de la ficha · TH Aschaffenburg (FH) (4.033) → Aschaffenburg University of Applied Sciences
+de · nombre de ETER · Hochschule für angewandte Wissenschaften Coburg (FH) (4.426) → Hochschule für angewandte Wissenschaften Coburg
+de · nombre de ETER · Technische Hochschule Deggendorf (FH) (9.345) → Technische Hochschule Deggendorf
+de · nombre de ETER · Hochschule für angewandte Wissenschaften Hof (FH) (3.697) → Hof University of Applied Sciences
+de · nombre de ETER · Technische Hochschule Ingolstadt (FH) (8.579) → Technische Hochschule Ingolstadt
+de · nombre de ETER · Hochschule für angewandte Wissenschaften Landshut (FH) (5.051) → Landshut - University of Applied Sciences
+de · nombre de ETER · Hochschule für angewandte Wissenschaften München (FH) (18.826) → Munich University of Applied Sciences
+de · nombre de ETER · Hochschule für angewandte Wissenschaften Neu-Ulm (FH) (4.284) → University of Applied Sciences Neu-Ulm
+de · nombre de ETER · Technische Hochschule Nürnberg Georg Simon Ohm (FH) (12.261) → Georg Simon Ohm University of Applied Sciences Nuremberg
+de · nombre de ETER · Ostbayerische Technische Hochschule Regensburg (FH) (11.070) → Ostbayerische Technische Hochschule Regensburg
+de · nombre de la ficha · TH Rosenheim (FH) (7.614) → University of Applied Sciences Rosenheim
+de · nombre de la ficha · Technische Hochschule Würzburg-Schweinfurt (THWS) (FH) (9.214) → Technical University of Applied Sciences Würzburg-Schweinfurt
+de · nombre de ETER · HDBW Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften (Priv. FH) (430) → Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften - HDBW
+de · nombre de ETER · Munich Business School München (Priv. FH) (763) → Munich Business School - state accredited private University of Applied Science
+de · nombre de ETER · Alice Salomon Hochschule Berlin (FH) (4.225) → Alice Salomon University of Applied Sciences Berlin
+de · nombre de ETER · H für Technik und Wirtschaft Berlin (FH) (16.028) → Berlin School of Applied Sciences (HTW)
+de · nombre de ETER · bbw Hochschule Berlin (Priv. FH) (678) → bbw university
+de · nombre de ETER · Medical School Berlin, H für Gesundheit und Medizin (Priv. FH) (3.027) → Medical School Berlin - Hochschule für Gesundheit und Medizin (MSB)
+de · nombre de ETER · Berlin International University of Applied Sciences (Priv. FH) (522) → Berlin International University of Applied Sciences
+de · nombre de la ficha · Quadriga Hochschule Berlin (Priv. FH) (145) → Quadriga Hochschule Berlin
+de · nombre de ETER · Evangelische Hochschule Berlin (Kirchl. FH) (1.647) → Protestant University of Applied Science Berlin
+de · nombre de ETER · Katholische Hochschule für Sozialwesen Berlin (Kirchl. FH) (1.341) → Catholic University of Applied Social Sciences Berlin (KHSB) state-accredited university of applied sciences for social services
+de · nombre de ETER · Technische Hochschule Brandenburg (FH) (3.151) → Technische Hochschule Brandenburg
+de · nombre de ETER · Hochschule für nachhaltige Entwicklung Eberswalde (FH) (2.291) → Eberswalde University for Sustainable Development
+de · nombre de ETER · FH Potsdam (3.578) → University of Applied Sciences Potsdam
+de · nombre de ETER · Fachhochschule für Sport und Management Potsdam (Priv. FH) (676) → University of Applied Sciences for Sports and Management Potsdam
+de · nombre de ETER · Technische Hochschule Wildau (FH) (3.478) → Technical University of Applied Sciences Wildau
+de · nombre de la ficha · Theologische Hochschule Elstal (Kirchl. FH) (31) → Theologische Hochschule Elstal
+de · nombre de ETER · H Bremen (FH) (8.596) → University of Applied Sciences Bremen
+de · nombre de ETER · H Bremerhaven (FH) (3.036) → Bremerhaven University of Applied Sciences
+de · nombre de ETER · APOLLON H der Gesundheitswirtschaft Bremen (Priv. FH) (5.076) → APOLLON University of Health Management
+de · nombre de ETER · H für Angewandte Wissenschaften Hamburg (FH) (16.536) → Hamburg University of Applied Sciences
+de · nombre de ETER · MSH Medical School Hamburg (Priv. FH) (5.474) → MSH Medical School Hamburg - University of Applied Sciences and Medical University
+de · nombre de ETER · h_da - H Darmstadt (FH) (13.816) → University of Applied Sciences Darmstadt
+de · nombre de ETER · Frankfurt University of Applied Sciences (FH) (15.061) → Frankfurt University of Applied Sciences
+de · nombre de ETER · Hochschule Fulda (FH) (9.638) → Fulda University of Applied Sciences
+de · nombre de ETER · Hochschule RheinMain (FH) (12.637) → RhineMain University
+de · nombre de ETER · Hochschule Geisenheim University (FH) (1.334) → Hochschule Geisenheim
+de · nombre de ETER · Wilhelm Büchner Hochschule Darmstadt (Priv. Fern-FH) (3.892) → Wilhelm Büchner University of Applied Sciences
+de · nombre de la ficha · DIPLOMA - FH Nordhessen (Priv. FH) (6.486) → DIPLOMA HS - Private University of Applied Sciences North Hesse
+de · nombre de la ficha · Evangelische Hochschule Darmstadt (EHD), (Kirchl. FH) (1.178) → Evangelische Hochschule Hessen
+de · nombre de ETER · CVJM-Hochschule Kassel (Priv. FH) (449) → International YMCA University of Applied Sciences
+de · nombre de ETER · Hochschule Neubrandenburg (FH) (1.730) → University of Applied Sciences Neubrandenburg
+de · nombre de ETER · Hochschule Stralsund (FH) (1.766) → University of Stralsund
+de · nombre de ETER · Hochschule Wismar (FH) (7.315) → Wismar University of Applied Sciences: Technology, Business and Design
+de · nombre de ETER · Hochschule Emden/Leer (FH) (3.563) → University of Applied Sciences Emden/Leer
+de · nombre de ETER · Hochschule Hannover (FH) (8.461) → University of Applied Sciences and Arts in Hannover
+de · nombre de ETER · Hochschule Weserbergland (HSW), Hameln (Priv. FH) (442) → University of Weserbergland
+de · nombre de ETER · Hochschule Osnabrück (FH) (13.058) → Osnabrück University of Applied Sciences
+de · nombre de la ficha · Private Hochschule Göttingen (Priv. FH) (4.458) → PFH Private University of Applied Sciences
+de · nombre de la ficha · Fachhochschule für die Wirtschaft Hannover (FHDW) (Priv. FH) (680) → FHDW Hanover - University of Applied Sciences
+de · nombre de ETER · Leibniz - Fachhochschule Hannover (Priv. FH) (613) → Leibniz FH School of Business
+de · nombre de ETER · FH Aachen (13.475) → FH Aachen - University of Applied Sciences
+de · nombre de ETER · H Bonn-Rhein-Sieg (FH) (9.045) → Bonn-Rhine-Sieg University of Applied Sciences
+de · nombre de ETER · FH Dortmund (13.020) → Dortmund University of Applied Sciences and Arts
+de · nombre de ETER · H Düsseldorf (FH) (10.867) → Hochschule Düsseldorf
+de · nombre de ETER · H Hamm-Lippstadt (FH) (4.263) → University of Hamm-Lippstadt
+de · nombre de ETER · Technische Hochschule Köln (FH) (19.936) → Technische Hochschule Köln
+de · nombre de ETER · FH Münster (13.913) → FH Münster University of Applied Sciences
+de · nombre de ETER · H Niederrhein (FH) (13.406) → Hochschule Niederrhein
+de · nombre de ETER · H Rhein-Waal (FH) (6.076) → Rhine-Waal University of Applied Sciences
+de · nombre de ETER · FH Südwestfalen (9.998) → South Westphalia University of Applied Sciences
+de · nombre de ETER · H Ruhr-West (FH) (5.603) → Ruhr West University of Applied Sciences
+de · nombre de ETER · Fliedner Fachhochschule Düsseldorf (Priv. FH) (2.065) → Fliedner University of Applied Sciences Düsseldorf
+de · nombre de ETER · EBZ Business School Bochum (Priv. FH) (1.149) → EBZ Business School
+de · nombre de ETER · IST-Hochschule für Management Düsseldorf (Priv. FH) (5.371) → IST Hochschule für Management
+de · nombre de ETER · FH der Diakonie Bielefeld-Bethel (Kirchl. FH) (706) → Diaconia - University of Applied Sciences
+de · nombre de ETER · Kath. Hochschule Nordrhein-Westfalen (Kirchl. FH) (5.472) → Catholic University of Applied Sciences North-Rhine Westphalia
+de · nombre de ETER · Technische Hochschule Bingen (FH) (2.115) → Technische Hochschule Bingen
+de · nombre de ETER · Hochschule Kaiserslautern (FH) (5.077) → Hochschule Kaiserslautern (University of Applied Sciences)
+de · nombre de ETER · Hochschule Koblenz (FH) (8.589) → Koblenz University of Applied Sciences
+de · nombre de la ficha · Hochschule für Wirtschaft und Gesellschaft Ludwigshafen (FH) (4.313) → Ludwigshafen University of Business and Society
+de · nombre de ETER · Hochschule Mainz (FH) (5.453) → Hochschule Mainz
+de · nombre de ETER · Hochschule Trier (FH) (6.510) → Trier University - Trier University of Applied Sciences
+de · nombre de ETER · Hochschule Worms (FH) (3.325) → Hochschule Worms, University of Applied Sciences
+de · nombre de ETER · Katholische Hochschule Mainz (Kirchl. FH) (1.280) → Catholic University of Applied Sciences Mainz
+de · nombre de ETER · H für Technik und Wirtschaft des Saarlandes Saarbrücken (FH) (6.234) → Saarland University of Applied Sciences, University of Technology and Economics
+de · nombre de la ficha · Evangelische Hochschule Dresden (Kirchl. FH) (889) → Evangelische Hochschule Dresden
+de · nombre de ETER · Fachhochschule Dresden (Priv. FH) (474) → Fachhochschule Dresden, University of Applied Sciences
+de · nombre de ETER · H Anhalt (FH) (6.813) → Anhalt University of Applied Sciences
+de · nombre de ETER · H Harz (FH) (2.697) → Harz University University of Applied Sciences
+de · nombre de la ficha · H Magdeburg-Stendal (FH) (5.036) → Hochschule Magdeburg-Stendal
+de · nombre de ETER · Hochschule Merseburg (FH) (3.066) → Merseburg University of Applied Sciences
+de · nombre de ETER · Hochschule Flensburg (FH) (3.002) → Hochschule Flensburg
+de · nombre de ETER · FH Westküste, Heide (1.479) → Westcoast University of Applied Sciences
+de · nombre de ETER · Technische Hochschule Lübeck (FH) (4.832) → Technische Hochschule Lübeck
+de · nombre de la ficha · FH Wedel (Priv. FH) (917) → Fachhochschule of Wedel
+de · nombre de ETER · FH Erfurt (4.268) → Fachhochschule of Erfurt
+de · nombre de la ficha · Ernst-Abbe-Hochschule Jena (FH) (3.926) → Ernst Abbe University, Jena
+de · nombre de ETER · Hochschule Nordhausen (FH) (1.983) → Hochschule Nordhausen
+de · nombre de la ficha · Hochschule Schmalkalden (FH) (2.941) → Hochschule Schmalkalden
+de · nombre de ETER · Duale Hochschule Gera-Eisenach (FH) (1.416) → Cooperative State University Gera-Eisenach
+de · nombre de ETER · Hochschule Ludwigsburg für öffentliche Verwaltung und Finanzen (Verw-FH) (2.605) → University of Applied Sciences - Public Administration and Finance Ludwigsburg
+de · nombre de ETER · Hochschule für den öffentlichen Dienst in Bayern (Verw-FH) (4.921) → Hochschule für den öffentlichen Dienst in Bayern
+de · nombre de ETER · H für öffentliche Verwaltung Bremen (Verw-FH) (671) → Hochschule für Öffentliche Verwaltung Bremen
+de · nombre de ETER · Akademie der Polizei Hamburg (Verw-FH) (789) → Akademie der Polizei Hamburg
+de · nombre de ETER · Hochschule der Deutschen Bundesbank Hachenburg (Verw-FH) (368) → Hochschule der Deutschen Bundesbank
+de · nombre de ETER · Hochschule der Polizei Rheinland-Pfalz in Büchenbeuren (Verw-FH) (1.258) → Hochschule der Polizei Rheinland Pfalz
+de · nombre de la ficha · H der Sächsischen Polizei (FH) (Verw-FH) (632) → Hochschule der Sächsischen Polizei (FH)
+de · nombre de ETER · FH Polizei Sachsen-Anhalt, Aschersleben (Verw-FH) (679) → University of Applied Police Sciences Saxony Anhalt
+pe · código oficial · UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS (Licenciada por SUNEDU desde el 10/4/2018) → Universidad Nacional Mayor de San Marcos
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA (Licenciada por SUNEDU desde el 1/6/2018) → Universidad Nacional de San Cristóbal de Huamanga
+pe · código oficial · UNIVERSIDAD NACIONAL DE TRUJILLO (Licenciada por SUNEDU desde el 21/9/2018) → Universidad Nacional de Trujillo
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN AGUSTÍN DE AREQUIPA (Licenciada por SUNEDU desde el 27/8/2018) → Universidad Nacional de San Agustín de Arequipa
+pe · código oficial · UNIVERSIDAD NACIONAL DE INGENIERÍA (Licenciada por SUNEDU desde el 28/11/2017) → Universidad Nacional de Ingeniería
+pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA LA MOLINA (Licenciada por SUNEDU desde el 20/3/2017) → Universidad Nacional Agraria La Molina
+pe · código oficial · PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ (Licenciada por SUNEDU desde el 5/7/2016) → Pontificia Universidad Católica del Perú
+pe · código oficial · UNIVERSIDAD NACIONAL DE LA AMAZONÍA PERUANA (Licenciada por SUNEDU desde el 7/2/2019) → Universidad Nacional de la Amazonía Peruana
+pe · código oficial · UNIVERSIDAD NACIONAL DEL ALTIPLANO (Licenciada por SUNEDU desde el 5/1/2018) → Universidad Nacional del Altiplano
+pe · código oficial · UNIVERSIDAD PERUANA CAYETANO HEREDIA (Licenciada por SUNEDU desde el 26/7/2016) → Universidad Peruana Cayetano Heredia
+pe · código oficial · UNIVERSIDAD CATÓLICA DE SANTA MARÍA (Licenciada por SUNEDU desde el 4/1/2018) → Universidad Católica de Santa María
+pe · código oficial · UNIVERSIDAD NACIONAL DE CAJAMARCA (Licenciada por SUNEDU desde el 23/7/2018) → Universidad Nacional de Cajamarca
+pe · código oficial · UNIVERSIDAD DEL PACÍFICO (Licenciada por SUNEDU desde el 26/7/2016) → Universidad del Pacífico
+pe · código oficial · UNIVERSIDAD DE LIMA (Licenciada por SUNEDU desde el 11/7/2016) → Universidad de Lima
+pe · código oficial · UNIVERSIDAD DE SAN MARTÍN DE PORRES (Licenciada por SUNEDU desde el 10/8/2017) → Universidad de San Martín de Porres
+pe · código oficial · UNIVERSIDAD FEMENINA DEL SAGRADO CORAZÓN (Licenciada por SUNEDU desde el 15/12/2016) → Universidad Femenina del Sagrado Corazón
+pe · código oficial · UNIVERSIDAD DE PIURA (Licenciada por SUNEDU desde el 26/1/2017) → Universidad de Piura
+pe · código oficial · UNIVERSIDAD RICARDO PALMA (Licenciada por SUNEDU desde el 30/12/2016) → Universidad Ricardo Palma
+pe · código oficial · UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN (Licenciada por SUNEDU desde el 18/6/2018) → Universidad Nacional Jorge Basadre Grohmann
+pe · código oficial · UNIVERSIDAD NACIONAL SANTIAGO ANTÚNEZ DE MAYOLO (Licenciada por SUNEDU desde el 3/1/2019) → Universidad Nacional Santiago Antúnez de Mayolo
+pe · código oficial · UNIVERSIDAD NACIONAL DE UCAYALI (Licenciada por SUNEDU desde el 19/11/2018) → Universidad Nacional de Ucayali
+pe · código oficial · UNIVERSIDAD PERUANA UNIÓN (Licenciada por SUNEDU desde el 11/6/2018) → Universidad Peruana Unión
+pe · código oficial · UNIVERSIDAD ANDINA DEL CUSCO (Licenciada por SUNEDU desde el 28/12/2017) → Universidad Andina del Cusco
+pe · código oficial · UNIVERSIDAD PRIVADA DE TACNA (Licenciada por SUNEDU desde el 30/11/2017) → Universidad Privada de Tacna
+pe · código oficial · UNIVERSIDAD PRIVADA ANTENOR ORREGO (Licenciada por SUNEDU desde el 3/4/2018) → Universidad Privada Antenor Orrego
+pe · código oficial · UNIVERSIDAD MARCELINO CHAMPAGNAT (Licenciada por SUNEDU desde el 11/10/2017) → Universidad Marcelino Champagnat
+pe · código oficial · UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S.A.C. (Licenciada por SUNEDU desde el 5/10/2017) → Universidad Peruana de Ciencias Aplicadas
+pe · código oficial · UNIVERSIDAD PRIVADA DEL NORTE S.A.C. (Licenciada por SUNEDU desde el 13/11/2017) → Universidad Privada del Norte S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA SAN PABLO (Licenciada por SUNEDU desde el 21/10/2017) → Universidad Católica San Pablo
+pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL SUR S.A.C. (Licenciada por SUNEDU desde el 8/5/2018) → Universidad Científica del Sur S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA SANTO TORIBIO DE MOGROVEJO (Licenciada por SUNEDU desde el 23/3/2018) → Universidad Católica Santo Toribio de Mogrovejo
+pe · código oficial · UNIVERSIDAD CATÓLICA SEDES SAPIENTIAE (Licenciada por SUNEDU desde el 13/9/2018) → Universidad Católica Sedes Sapientiae
+pe · código oficial · UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS (Licenciada por SUNEDU desde el 27/9/2017) → Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas
+pe · código oficial · UNIVERSIDAD ESAN (Licenciada por SUNEDU desde el 9/4/2018) → Universidad Esan
+pe · código oficial · UNIVERSIDAD ANTONIO RUIZ DE MONTOYA (Licenciada por SUNEDU desde el 2/6/2017) → Universidad Antonio Ruiz de Montoya
+pe · código oficial · UNIVERSIDAD PARA EL DESARROLLO ANDINO (Licenciada por SUNEDU desde el 27/9/2016) → Universidad para el Desarrollo Andino
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONÍA (Licenciada por SUNEDU desde el 1/10/2018) → Universidad Nacional Intercultural de la Amazonía
+pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS (Licenciada por SUNEDU desde el 3/10/2017) → Universidad Nacional José María Arguedas
+pe · código oficial · UNIVERSIDAD NACIONAL DE MOQUEGUA (Licenciada por SUNEDU desde el 9/1/2018) → Universidad Nacional de Moquegua
+pe · código oficial · UNIVERSIDAD AUTÓNOMA DEL PERÚ S.A.C. (Licenciada por SUNEDU desde el 30/7/2018) → Universidad Autónoma del Perú S.A.C.
+pe · código oficial · ASOCIACIÓN CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES (Licenciada por SUNEDU desde el 20/11/2017) → Asociación Civil Universidad de Ciencias y Humanidades
+pe · código oficial · UNIVERSIDAD NACIONAL DE JULIACA (Licenciada por SUNEDU desde el 3/9/2018) → Universidad Nacional de Juliaca
+pe · código oficial · UNIVERSIDAD JAIME BAUSATE Y MEZA (Licenciada por SUNEDU desde el 19/6/2018) → Universidad Jaime Bausate y Meza
+pe · código oficial · UNIVERSIDAD NACIONAL DE JAÉN (Licenciada por SUNEDU desde el 19/1/2018) → Universidad Nacional de Jaén
+pe · código oficial · UNIVERSIDAD LE CORDON BLEU S.A.C. (Licenciada por SUNEDU desde el 19/11/2018) → Universidad Le Cordon Bleu S.A.C.
+pe · código oficial · UNIVERSIDAD DE CIENCIAS Y ARTES DE AMÉRICA LATINA S.A.C. (Licenciada por SUNEDU desde el 11/10/2016) → Universidad de Ciencias y Artes de América Latina S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE CHOTA (Licenciada por SUNEDU desde el 12/12/2018) → Universidad Nacional Autónoma de Chota
+pe · código oficial · UNIVERSIDAD NACIONAL DE BARRANCA (Licenciada por SUNEDU desde el 30/5/2018) → Universidad Nacional de Barranca
+pe · código oficial · UNIVERSIDAD NACIONAL DE CAÑETE (Licenciada por SUNEDU desde el 13/9/2018) → Universidad Nacional de Cañete
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUÍA DE BAGUA (Licenciada por SUNEDU desde el 21/8/2018) → Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA (Licenciada por SUNEDU desde el 26/3/2018) → Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE ALTO AMAZONAS (Licenciada por SUNEDU desde el 5/7/2018) → Universidad Nacional Autónoma de Alto Amazonas
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA ALTOANDINA DE TARMA (Licenciada por SUNEDU desde el 22/10/2018) → Universidad Nacional Autónoma Altoandina de Tarma
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE HUANTA (Licenciada por SUNEDU desde el 21/4/2017) → Universidad Nacional Autónoma de Huanta
+pe · código oficial · UNIVERSIDAD DE INGENIERÍA Y TECNOLOGÍA (Licenciada por SUNEDU desde el 23/3/2016) → Universidad de Ingeniería y Tecnología
+pe · código oficial · UNIVERSIDAD LA SALLE (Licenciada por SUNEDU desde el 23/1/2018) → Universidad la Salle
+pe · código oficial · UNIVERSIDAD MARÍA AUXILIADORA S.A.C. (Licenciada por SUNEDU desde el 22/10/2018) → Universidad María Auxiliadora S.A.C.
+pe · código oficial · UNIVERSIDAD CONTINENTAL S.A.C. (Licenciada por SUNEDU desde el 14/8/2018) → Universidad Continental S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL TECNOLÓGICA DE LIMA SUR (Licenciada por SUNEDU desde el 25/6/2018) → Universidad Nacional Tecnológica de Lima Sur
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE TAYACAJA DANIEL HERNÁNDEZ MORILLO (Licenciada por SUNEDU desde el 19/2/2019) → Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo
+pe · código oficial · UNIVERSIDAD NACIONAL CIRO ALEGRÍA (Licenciada por SUNEDU desde el 5/10/2023) → Universidad Nacional Ciro Alegría
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO (Licenciada por SUNEDU desde el 7/5/2019) → Universidad Nacional de San Antonio Abad del Cusco
+pe · código oficial · UNIVERSIDAD NACIONAL SAN LUIS GONZAGA (Licenciada por SUNEDU desde el 14/1/2022) → Universidad Nacional San Luis Gonzaga
+pe · código oficial · UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ (Licenciada por SUNEDU desde el 4/3/2019) → Universidad Nacional del Centro del Perú
+pe · código oficial · UNIVERSIDAD NACIONAL DE PIURA (Licenciada por SUNEDU desde el 8/5/2019) → Universidad Nacional de Piura
+pe · código oficial · UNIVERSIDAD NACIONAL FEDERICO VILLARREAL (Licenciada por SUNEDU desde el 11/3/2020) → Universidad Nacional Federico Villarreal
+pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA (Licenciada por SUNEDU desde el 2/9/2019) → Universidad Nacional Agraria de la Selva
+pe · código oficial · UNIVERSIDAD NACIONAL HERMILIO VALDIZÁN DE HUÁNUCO (Licenciada por SUNEDU desde el 31/7/2019) → Universidad Nacional Hermilio Valdizán de Huánuco
+pe · código oficial · UNIVERSIDAD NACIONAL DE EDUCACIÓN ENRIQUE GUZMÁN Y VALLE (Licenciada por SUNEDU desde el 13/12/2019) → Universidad Nacional de Educación Enrique Guzmán y Valle
+pe · código oficial · UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRIÓN (Licenciada por SUNEDU desde el 22/8/2019) → Universidad Nacional Daniel Alcides Carrión
+pe · código oficial · UNIVERSIDAD NACIONAL DEL CALLAO (Licenciada por SUNEDU desde el 24/12/2019) → Universidad Nacional del Callao
+pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ FAUSTINO SÁNCHEZ CARRIÓN (Licenciada por SUNEDU desde el 28/1/2020) → Universidad Nacional José Faustino Sánchez Carrión
+pe · código oficial · UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO (Licenciada por SUNEDU desde el 8/6/2023) → Universidad Nacional Pedro Ruiz Gallo
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN MARTÍN (Licenciada por SUNEDU desde el 6/5/2019) → Universidad Nacional de San Martín
+pe · código oficial · UNIVERSIDAD PERUANA LOS ANDES (Licenciada por SUNEDU desde el 18/2/2020) → Universidad Peruana los Andes
+pe · código oficial · UNIVERSIDAD TECNOLÓGICA DE LOS ANDES (Licenciada por SUNEDU desde el 29/2/2020) → Universidad Tecnológica de los Andes
+pe · código oficial · UNIVERSIDAD NACIONAL DE TUMBES (Licenciada por SUNEDU desde el 3/12/2019) → Universidad Nacional de Tumbes
+pe · código oficial · UNIVERSIDAD NACIONAL DEL SANTA (Licenciada por SUNEDU desde el 14/3/2019) → Universidad Nacional del Santa
+pe · código oficial · UNIVERSIDAD DE HUÁNUCO (Licenciada por SUNEDU desde el 7/6/2019) → Universidad de Huánuco
+pe · código oficial · UNIVERSIDAD NACIONAL DE HUANCAVELICA (Licenciada por SUNEDU desde el 3/7/2019) → Universidad Nacional de Huancavelica
+pe · código oficial · UNIVERSIDAD CÉSAR VALLEJO S.A.C. (Licenciada por SUNEDU desde el 11/6/2019) → Universidad César Vallejo S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA NORBERT WIENER S.A. (Licenciada por SUNEDU desde el 11/12/2019) → Universidad Privada Norbert Wiener S.A.
+pe · código oficial · UNIVERSIDAD TECNOLÓGICA DEL PERÚ S.A.C. (Licenciada por SUNEDU desde el 12/6/2019) → Universidad Tecnológica del Perú S.A.C.
+pe · código oficial · UNIVERSIDAD SEÑOR DE SIPÁN S.A.C. (Licenciada por SUNEDU desde el 3/1/2020) → Universidad Señor de Sipán S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL AMAZÓNICA DE MADRE DE DIOS (Licenciada por SUNEDU desde el 14/10/2019) → Universidad Nacional Amazónica de Madre de Dios
+pe · código oficial · UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURÍMAC (Licenciada por SUNEDU desde el 5/2/2020) → Universidad Nacional Micaela Bastidas de Apurímac
+pe · código oficial · UNIVERSIDAD PERUANA DE LAS AMÉRICAS S.A.C. (Licenciada por SUNEDU desde el 1/8/2026) → Universidad Peruana de las Américas S.A.C.
+pe · código oficial · UNIVERSIDAD JOSÉ CARLOS MARIÁTEGUI (Licenciada por SUNEDU desde el 16/1/2026) → Universidad José Carlos Mariátegui
+pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL PERÚ (Licenciada por SUNEDU desde el 25/8/2026) → Universidad Científica del Perú
+pe · código oficial · UNIVERSIDAD CATÓLICA LOS ÁNGELES DE CHIMBOTE (Licenciada por SUNEDU desde el 12/6/2025) → Universidad Católica los Ángeles de Chimbote
+pe · código oficial · UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S.A.C. (Licenciada por SUNEDU desde el 7/11/2019) → Universidad Privada San Juan Bautista S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA DE TRUJILLO BENEDICTO XVI (Licenciada por SUNEDU desde el 25/2/2019) → Universidad Católica de Trujillo Benedicto XVI
+pe · código oficial · UNIVERSIDAD PRIVADA DE TRUJILLO (Licenciada por SUNEDU desde el 8/11/2024) → Universidad Privada de Trujillo
+pe · código oficial · UNIVERSIDAD PERUANA DEL CENTRO (Licenciada por SUNEDU desde el 18/7/2024) → Universidad Peruana del Centro
+pe · código oficial · UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S.A.C. (Licenciada por SUNEDU desde el 12/6/2019) → Universidad Privada de Huancayo Franklin Roosevelt S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL DE FRONTERA (Licenciada por SUNEDU desde el 10/4/2019) → Universidad Nacional de Frontera
+pe · código oficial · UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S.A.C. (Licenciada por SUNEDU desde el 7/2/2026) → Universidad Interamericana para el Desarrollo S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA (Licenciada por SUNEDU desde el 3/7/2019) → Universidad Nacional Intercultural de Quillabamba
+pe · código oficial · UNIVERSIDAD AUTÓNOMA DE ICA S.A.C. (Licenciada por SUNEDU desde el 12/6/2020) → Universidad Autónoma de Ica S.A.C.
+pe · código oficial · FACULTAD DE TEOLOGÍA PONTIFICIA Y CIVIL DE LIMA (Licenciada por SUNEDU desde el 14/3/2020) → Facultad de Teología Pontificia y Civil de Lima
+pe · código oficial · UNIVERSIDAD SAN IGNACIO DE LOYOLA S.R.L. (Licenciada por SUNEDU desde el 9/10/2017) → Universidad San Ignacio de Loyola S.R.L.
