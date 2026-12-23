@@ -37,6 +37,10 @@ TEMAS = {
     'autocompasion': {'acento': '#2F7EA0', 'tinta': '#0F2633', 'claro': '#E3F0F6', 'pizarra': '#48606C', 'portada': ['autoestima', 'calma'], 'pausas': ['calma', 'esperanza'], 'frases': ['bondad', 'paciencia', 'amor']},
     'autoeficacia': {'acento': '#C0761E', 'tinta': '#2A1C0A', 'claro': '#FBEEDD', 'pizarra': '#6A5640', 'portada': ['resiliencia', 'esperanza'], 'pausas': ['esperanza', 'resiliencia'], 'frases': ['perseverancia', 'confianza', 'exito']},
     'habitos':     {'acento': '#3E8E5C', 'tinta': '#10291A', 'claro': '#E4F2E8', 'pizarra': '#476052', 'portada': ['calma', 'meditacion'], 'pausas': ['meditacion', 'calma'], 'frases': ['naturaleza', 'perseverancia', 'tiempo']},
+    'relaciones':  {'acento': '#9A5B2E', 'tinta': '#2A180C', 'claro': '#F6EADF', 'pizarra': '#66503F', 'portada': ['pareja', 'amistad'], 'pausas': ['amistad', 'calma', 'esperanza'], 'frases': ['amor', 'amistad']},
+    'emociones':   {'acento': '#7A5AA8', 'tinta': '#1F1530', 'claro': '#EFE8F7', 'pizarra': '#584C6C', 'portada': ['emociones', 'calma'], 'pausas': ['calma', 'meditacion', 'esperanza'], 'frases': ['paciencia', 'valor']},
+    'familia':     {'acento': '#B7701A', 'tinta': '#2B1B08', 'claro': '#FAEEDC', 'pizarra': '#6A5640', 'portada': ['familia', 'infancia'], 'pausas': ['familia', 'esperanza', 'calma'], 'frases': ['amor', 'paciencia']},
+    'trabajo':     {'acento': '#3F6E8C', 'tinta': '#12222E', 'claro': '#E4EEF4', 'pizarra': '#4A5E6C', 'portada': ['estres', 'calma'], 'pausas': ['calma', 'meditacion'], 'frases': ['trabajo', 'perseverancia']},
     'mind':        {'acento': '#6A55C2', 'tinta': '#1F1B33', 'claro': '#EEEAFB', 'pizarra': '#4A5878', 'portada': ['calma'], 'pausas': ['meditacion', 'esperanza'], 'frases': ['esperanza', 'vida']},
 }
 SIN_TILDES = str.maketrans('áéíóúñü', 'aeiounu')
@@ -133,7 +137,8 @@ def colores_foto(url):
 PORTADAS = ['#16365F', '#0E4F55', '#1D4A2C', '#0B3A4A', '#26306A', '#1F4E6E', '#38461C', '#14504A', '#2B3F5C', '#4A3A12']
 TEMA_NOMBRE = {'estudio': 'estudio', 'ansiedad-examenes': 'ansiedad ante los exámenes', 'ansiedad': 'ansiedad', 'depresion': 'depresión', 'estres': 'estrés', 'autoestima': 'autoestima', 'burnout': 'burnout', 'sueno': 'sueño',
                'personalidad': 'personalidad', 'soledad': 'soledad', 'bienestar': 'bienestar', 'resiliencia': 'resiliencia', 'autocompasion': 'autocompasión',
-               'autoeficacia': 'autoeficacia', 'habitos': 'hábitos saludables', 'tdah': 'TDAH'}
+               'autoeficacia': 'autoeficacia', 'habitos': 'hábitos saludables', 'tdah': 'TDAH',
+               'relaciones': 'relaciones', 'emociones': 'emociones', 'familia': 'familia y crianza', 'trabajo': 'trabajo'}
 USADAS = {}   # fotos ya usadas por tema en esta pasada: cada guía de un mismo tema lleva fotos distintas
 
 

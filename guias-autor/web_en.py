@@ -19,7 +19,8 @@ TEST = {'ansiedad': (M + 'anxiety-test-gad-7/', 'Anxiety test (GAD-7)'), 'depres
         'tdah': (M + 'adhd-test-asrs/', 'Adult ADHD test (ASRS)')}
 GRUPOS = [('ansiedad', 'Anxiety'), ('depresion', 'Depression'), ('estres', 'Stress'), ('autoestima', 'Self-esteem'), ('burnout', 'Burnout'), ('sueno', 'Sleep'),
           ('tdah', 'Adult ADHD'), ('personalidad', 'Personality'), ('soledad', 'Loneliness'), ('bienestar', 'Wellbeing and life satisfaction'),
-          ('resiliencia', 'Resilience'), ('autocompasion', 'Self-compassion'), ('autoeficacia', 'Self-efficacy'), ('habitos', 'Healthy habits')]
+          ('resiliencia', 'Resilience'), ('autocompasion', 'Self-compassion'), ('autoeficacia', 'Self-efficacy'), ('habitos', 'Healthy habits'),
+          ('relaciones', 'Relationships'), ('emociones', 'Emotions'), ('familia', 'Family and parenting'), ('estudio', 'Study and exams'), ('trabajo', 'Work and career')]
 # Free, confidential crisis lines in English-speaking countries (and Spain, where AURZANE is based)
 CRISIS = [('United States', '988', 'Suicide & Crisis Lifeline, call or text, 24/7'), ('Canada', '988', 'Suicide Crisis Helpline, call or text, 24/7'),
           ('United Kingdom', '116 123', 'Samaritans, 24/7'), ('Ireland', '116 123', 'Samaritans, 24/7'), ('Australia', '13 11 14', 'Lifeline, 24/7'),
@@ -59,7 +60,7 @@ def pagina(g, todas):
     est = G.estilo(g)
     a = g['autor']; po = g.get('portada') or {}; foto = po.get('foto') or ''
     velo, luz, medio = G.colores_foto(foto)
-    url = BASE + g['slug'] + '/'; url_es = BASE_ES + g['slug'] + '/'; fecha = g.get('fecha') or '2026-11-30'
+    url = BASE + g['slug'] + '/'; url_es = BASE_ES + (g.get('par') or g['slug']) + '/'; fecha = g.get('fecha') or '2026-11-30'
     url_test, nombre_test = test_de(g)
     caps = g['capitulos']; pausas = {p.get('tras'): p for p in g.get('pausas') or []}
     desc = (g.get('subtitulo') or '')[:158]
@@ -102,11 +103,12 @@ def pagina(g, todas):
                      + '</div></figure>')
     if g.get('conclusion'):
         h.append('<section class="gw-cap" id="takeaways"><h2>Key takeaways</h2><ul class="gw-llevar">' + ''.join(f'<li>{e(x)}</li>' for x in g['conclusion']) + '</ul></section>')
-    fuentes = G.FUENTES.get(g.get('tema'), []) + G.FUENTES.get('_comun', [])
+    fuentes = g.get('fuentes') or G.FUENTES.get(g.get('tema'), []) + G.FUENTES.get('_comun', [])
+    nota_tr = '. ' if g.get('tematica') else ', and translated from the original Spanish. '
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:])}, {_n[0][0]}. ({fecha[:4]}). {g["titulo"]}. AURZANE. {url}'
     h.append(f'<section class="gw-cap" id="sources"><h2>Sources</h2><ol class="gw-fuentes">' + ''.join(f'<li>{e(x)}</li>' for x in fuentes) + '</ol>'
-             f'<p class="gw-der">Written by {e(a["nombre"])}, {e(rol.lower())}, and translated from the original Spanish. © {fecha[:4]} {e(a["nombre"])} and AURZANE. All rights reserved. '
+             f'<p class="gw-der">Written by {e(a["nombre"])}, {e(rol.lower())}{nota_tr}© {fecha[:4]} {e(a["nombre"])} and AURZANE. All rights reserved. '
              f'This guide is for information only and does not replace a professional assessment or treatment.<br>How to cite it: {e(cita)}</p></section></article>')
     rel = [x for x in todas if x['tema'] == g['tema'] and x['slug'] != g['slug']][:6]
     if rel:
@@ -142,6 +144,7 @@ def main():
     orden = {t: k for k, (t, _) in enumerate(GRUPOS)}
     todas.sort(key=lambda x: (orden.get(x['tema'], 99), x['slug'].startswith('ejercicios'), x['slug']))
     for g in todas:
+        if g.get('tematica'): G.completar(g)   # 23/12/2026: fotos reales del tema en portada y pausas
         d = os.path.join(SAL, g['slug']); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(pagina(dict(g), todas))
     open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(indice(todas))

@@ -79,7 +79,7 @@ def main():
     for f in sorted(os.listdir(ES)):
         if not f.endswith('.json'): continue
         g = json.load(open(os.path.join(ES, f), encoding='utf-8'))
-        if not g.get('capitulos') or not g.get('enriquecida'): continue
+        if not g.get('capitulos') or not g.get('enriquecida') or g.get('par'): continue   # temáticas: ya escritas en inglés
         h = huella(g); dest = os.path.join(EN, f)
         g, _ = G.completar(g)   # se traduce la guía tal como sale en la web (título definitivo, frases de las pausas)
         if os.path.exists(dest) and json.load(open(dest, encoding='utf-8')).get('_origen') == h: continue

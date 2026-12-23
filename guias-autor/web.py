@@ -165,13 +165,15 @@ def pagina(g, todas):
           'reviewedBy': {'@type': 'Person', 'name': a['nombre'], 'jobTitle': a.get('rol', '')},
           'publisher': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}}
     # 21/12/2026: si ya hay versión en inglés (guias-autor/textos_en/), se enlaza con hreflang
-    en = os.path.exists(os.path.join(AQUI, 'textos_en', g['slug'] + '.json'))
-    alt = (f'<link rel="alternate" hreflang="es" href="{url}"><link rel="alternate" hreflang="en" href="https://mind.aurzane.com/en/guides/{g["slug"]}/">'
+    # 23/12/2026: las guías temáticas tienen versión inglesa con otro slug (campo «par»)
+    slug_en = g.get('par') or g['slug']
+    en = os.path.exists(os.path.join(AQUI, 'textos_en', slug_en + '.json'))
+    alt = (f'<link rel="alternate" hreflang="es" href="{url}"><link rel="alternate" hreflang="en" href="https://mind.aurzane.com/en/guides/{slug_en}/">'
            f'<link rel="alternate" hreflang="x-default" href="{url}">') if en else ''
     h = [cabeza(g['titulo'], desc, url, foto, alt + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'),
          f'<main class="gw"><style>{CSS % {"acento": legible(est["acento"]), "tinta": est["tinta"], "claro": est["claro"], "pizarra": est["pizarra"], "portada": velo, "luz": luz}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(foto)}\')"><div class="in"><span class="tipo">{e(g.get("tipo", "Guía práctica"))}'
-         + (f' · {e(g["nivel"])}' if not g.get('compacta') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
+         + (f' · {e(g["nivel"])}' if not g.get('compacta') and g.get('nivel') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Revisado por {e(a["nombre"])}, {e(a.get("rol", "").lower())}</b>'
          f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
@@ -202,7 +204,7 @@ def pagina(g, todas):
                      + '</div></figure>')
     if g.get('conclusion'):
         h.append('<section class="gw-cap" id="llevar"><h2>Para llevarte</h2><ul class="gw-llevar">' + ''.join(f'<li>{e(x)}</li>' for x in g['conclusion']) + '</ul></section>')
-    fuentes = G.FUENTES.get(g.get('tema'), []) + G.FUENTES.get('_comun', [])
+    fuentes = g.get('fuentes') or G.FUENTES.get(g.get('tema'), []) + G.FUENTES.get('_comun', [])
     _n = a['nombre'].split()
     cita = f'{" ".join(_n[1:])}, {_n[0][0]}. ({fecha[:4]}). {g["titulo"]}. AURZANE. {url}'
     h.append(f'<section class="gw-cap" id="fuentes"><h2>Fuentes</h2><ol class="gw-fuentes">' + ''.join(f'<li>{e(x)}</li>' for x in fuentes) + '</ol>'
@@ -219,7 +221,8 @@ def pagina(g, todas):
 
 GRUPOS = [('ansiedad', 'Ansiedad'), ('depresion', 'Depresión'), ('estres', 'Estrés'), ('autoestima', 'Autoestima'), ('burnout', 'Burnout'), ('sueno', 'Sueño'),
           ('tdah', 'TDAH en adultos'), ('personalidad', 'Personalidad'), ('soledad', 'Soledad'), ('bienestar', 'Bienestar y satisfacción con la vida'),
-          ('resiliencia', 'Resiliencia'), ('autocompasion', 'Autocompasión'), ('autoeficacia', 'Autoeficacia'), ('habitos', 'Hábitos saludables')]
+          ('resiliencia', 'Resiliencia'), ('autocompasion', 'Autocompasión'), ('autoeficacia', 'Autoeficacia'), ('habitos', 'Hábitos saludables'),
+          ('relaciones', 'Relaciones y pareja'), ('emociones', 'Emociones'), ('familia', 'Familia y crianza'), ('estudio', 'Estudio y exámenes'), ('trabajo', 'Trabajo y carrera')]
 
 
 def indice(todas):
@@ -262,6 +265,7 @@ def main():
     ETIQ = {'soledad-moderada': 'Sientes soledad', 'soledad-severa': ''}
     idx = []
     for g in todas:
+        if g.get('tematica'): continue   # las guías temáticas no son de un resultado de test
         mundo, test, _ = test_de(g)
         idx.append({'slug': g['slug'], 'titulo': g['titulo'], 'nivel': g.get('nivel'), 'etiqueta': ETIQ.get(g['slug'], g.get('nivel')) if not g.get('compacta') else '',
                     'test': f'{mundo}.aurzane.com/{test}', 'foto': re.sub(r'w=\d+', 'w=600', (g.get('portada') or {}).get('foto') or ''), 'tema': g['tema']})
