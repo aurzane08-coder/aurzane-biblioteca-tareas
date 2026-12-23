@@ -340,23 +340,7 @@ def latam1e():
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1e':
     latam1e(); sys.exit(0)
 
-def latam1cl():
-    """Prueba en seco de Chile (23/12/2026): baja y empareja las bases del SIES sin guardar nada (su licencia está pendiente)."""
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-    import nacionales as N
-    meta, regs = N.fuente_cl()
-    pags = json.load(open(os.path.join(N.D, 'universidades_paginas.json'), encoding='utf-8'))
-    fichas = {}
-    for x in pags:
-        fichas.setdefault(x[2], []).append({'clave': x[0], 'nombre': x[1], 'wd': x[3] or '', 'web': x[4], 'alias': x[6] if len(x) > 6 else [], 'cod': x[7] if len(x) > 7 else ''})
-    out, como, desc, mu = N.emparejar('cl', regs, fichas, {}, {})
-    print('CL meta', json.dumps(meta, ensure_ascii=False))
-    print(f'CL: {len(regs)} instituciones · {len(out)} fichas de {len(fichas.get("cl", []))} · {como} · {desc}')
-    for k in sorted(out)[:200]: print('  ', k, out[k])
-
-
-if len(sys.argv) > 1 and sys.argv[1] == 'latam1cl':
-    latam1cl(); sys.exit(0)
+# latam1cl (prueba en seco del SIES de Chile) retirada el 23/12/2026: licencia CC BY-NC 2.0, Adrian decidió no usarla.
 
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
@@ -476,6 +460,40 @@ def chile_lic2():
 
 if len(sys.argv) > 1 and sys.argv[1] == 'chile_lic2':
     chile_lic2(); sys.exit(0)
+
+def chile_datos():
+    """Tercera vuelta (23/12/2026): estructura de las bases CC BY del Mineduc (PAES 2026 del DEMRE y asignaciones de beneficios 2025)."""
+    import subprocess, tempfile, collections, csv, io
+    us = ['https://datosabiertos.mineduc.cl/wp-content/uploads/2026/07/PAES-2026-Oferta-Definitiva-Programas.rar',
+          'https://datosabiertos.mineduc.cl/wp-content/uploads/2026/07/PAES-2026-Matricula.rar',
+          'https://datosabiertos.mineduc.cl/wp-content/uploads/2026/07/PAES-2026-Postulantes.rar',
+          'https://datosabiertos.mineduc.cl/wp-content/uploads/2026/02/Asignaciones-a-Becas-y-Creditos-2025.rar']
+    for u in us:
+        d = tempfile.mkdtemp()
+        r = subprocess.run(f'cd {d} && curl -sSL -m 600 -o b.rar "{u}" && ls -la b.rar && 7z x -y b.rar >/dev/null; find . -type f | head -20', shell=True, capture_output=True, text=True)
+        print(f'\n===== {u}\n{r.stdout}{r.stderr[:300]}')
+        for raiz, _, fs in os.walk(d):
+            for fn in fs:
+                if fn == 'b.rar': continue
+                ruta = os.path.join(raiz, fn)
+                print(f'--- {fn} ({os.path.getsize(ruta)} bytes)')
+                if not re.search(r'\.(csv|txt)$', fn, re.I): continue
+                b = open(ruta, 'rb').read()
+                try: t = b.decode('utf-8')
+                except UnicodeDecodeError: t = b.decode('latin-1')
+                sep = ';' if t[:3000].count(';') > t[:3000].count(',') else ','
+                filas = list(csv.reader(io.StringIO(t), delimiter=sep))
+                cab = filas[0]; print('filas', len(filas) - 1, '| sep', sep, '| columnas', cab)
+                for f in filas[1:4]: print('   ', f)
+                for k, c in enumerate(cab):
+                    if re.search(r'INST|IES|UNIV|BENEF|TIPO|ESTADO|VIA|ANIO|AÑO|NIVEL|PREF|VACANT|CUPO', c, re.I):
+                        cnt = collections.Counter(f[k] for f in filas[1:] if len(f) > k)
+                        print(f'   {c}: {len(cnt)} valores ·', cnt.most_common(12))
+        subprocess.run(['rm', '-rf', d])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'chile_datos':
+    chile_datos(); sys.exit(0)
 
 
 if __name__ == "__main__" and len(sys.argv) == 1:
