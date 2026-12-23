@@ -1,0 +1,34 @@
+name: Universidades Europa (cifras nacionales)
+# Cifras oficiales más recientes que ETER, de la estadística de cada país (23/12/2026): Francia (MESRE, Licence Ouverte),
+# Países Bajos (DUO, CC0), Italia (MUR USTAT, dominio público), Reino Unido (HESA, CC BY 4.0) y España (Ministerio, SIIU).
+# Las baja univ/nacionales.py, las empareja con las fichas y guarda solo las cifras que se muestran en univ/data/nacionales.json.
+# La publicación nocturna del portal (univ-publicar.yml) las recoge sola. Cada mes, el día 12.
+on:
+  workflow_dispatch:
+    inputs:
+      paises:
+        description: 'Países (fr nl it gb es); vacío = todos'
+        required: false
+        default: ''
+  schedule:
+    - cron: '23 4 12 * *'
+permissions:
+  contents: write
+concurrency: univ-nacionales
+jobs:
+  nacionales:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar las estadísticas nacionales y emparejar con las fichas
+        env:
+          NAC_CRUDO: ${{ runner.temp }}/nac-crudo
+        run: python3 -u univ/nacionales.py ${{ github.event.inputs.paises }}
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/nacionales.json univ/data/nacionales.log univ/data/eter_natid.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -qm "univ: cifras oficiales nacionales (Europa)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done
