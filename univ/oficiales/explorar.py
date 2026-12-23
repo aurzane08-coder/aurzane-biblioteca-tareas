@@ -1,6 +1,6 @@
 """Explora las fuentes oficiales de datos abiertos de educación superior (23/11/2026) y muestra su estructura en el registro.
 No guarda nada: sirve para escribir los importadores con los campos reales de cada fuente."""
-import json, re, sys, urllib.request, urllib.parse
+import json, os, re, sys, urllib.request, urllib.parse
 
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AURZANE-datos/1.0 (+https://aurzane.com)'}
 
@@ -243,6 +243,45 @@ def latam1b():
 
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1b':
     latam1b(); sys.exit(0)
+
+def latam1c():
+    """Tercera vuelta (23/12/2026): publicaciones y consultas de la SPU (Argentina); columnas de matrícula y titulados de Chile."""
+    import io, zipfile, subprocess, tempfile, openpyxl
+    for u in ('https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones', 'https://www.argentina.gob.ar/educacion/universidades/informacion/consultas',
+              'https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones/sintesis', 'https://www.argentina.gob.ar/educacion/universidades/informacion/publicaciones/anuarios'):
+        t, _ = get(u, 3000000)
+        print(f'\n===== AR {u} · {(re.search(r"<title>(.*?)</title>", t, re.S) or [None, t[:120]])[1][:140]}')
+        for h, tt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
+            if re.search(r'share|facebook|twitter|whatsapp|linkedin|t\.me|mailto', h): continue
+            if re.search(r'\.(xlsx?|csv|zip|ods|pdf)|estad[ií]stic|anuario|s[ií]ntesis|datos|consulta|publicac|drive|tableau|powerbi|araucano', h + tt, re.I): print('  ', re.sub(r'<[^>]+>|\s+', ' ', tt).strip()[:110], '→', h)
+    for q in ('universidades', 'estadisticas universitarias'):
+        ckan('https://datos.gob.ar', q, 15)
+    d = tempfile.mkdtemp()
+    b = urllib.request.urlopen(urllib.request.Request('https://www.mifuturo.cl/wp-content/uploads/2026/07/Matricula_2026_WEB_10_07_2026.zip', headers=UA), timeout=600).read()
+    open(d + '/m.zip', 'wb').write(b)
+    print(subprocess.run(f'cd {d} && unzip -o -q m.zip && 7z x -y *.rar >/dev/null; ls -la {d}', shell=True, capture_output=True, text=True).stdout)
+    for fn in os.listdir(d):
+        q = os.path.join(d, fn)
+        if fn.lower().endswith(('.csv', '.txt')):
+            print('\n===== CL', fn); print(open(q, 'rb').read(5000).decode('utf-8', 'replace'))
+        elif fn.lower().endswith('.xlsx'):
+            wb = openpyxl.load_workbook(q, read_only=True)
+            for ws in wb.worksheets:
+                print('\n===== CL', fn, 'hoja', ws.title, ws.max_row, ws.max_column)
+                for f in ws.iter_rows(max_row=5, values_only=True): print('  ', f)
+    b = urllib.request.urlopen(urllib.request.Request('https://www.mifuturo.cl/wp-content/uploads/2026/05/TITULADO_2025_web_27_05_2026_E.xlsx', headers=UA), timeout=600).read()
+    wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True)
+    for ws in wb.worksheets:
+        print('\n===== CL titulados hoja', ws.title, ws.max_row, ws.max_column)
+        for f in ws.iter_rows(max_row=5, values_only=True): print('  ', f)
+    t, _ = get('https://www.mifuturo.cl/bases-de-datos-titulados/', 2000000)
+    for m in re.findall(r'[^<>]{0,300}(?:citar|licen|Creative|comercial)[^<>]{0,300}', t, re.I)[:6]: print('CL tit condiciones?', re.sub(r'\s+', ' ', m).strip())
+    t, _ = get('https://datos.gob.cl/dataset/matricula-en-educacion-superior', 2000000)
+    for m in re.findall(r'[^<>]{0,200}(?:licen|Creative|comercial)[^<>]{0,300}', t, re.I)[:6]: print('CL dgc condiciones?', re.sub(r'\s+', ' ', m).strip())
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1c':
+    latam1c(); sys.exit(0)
 
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
