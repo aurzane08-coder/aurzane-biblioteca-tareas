@@ -1,305 +1,347 @@
 
-== co ==
-  CO base de los enlaces: https://snies.mineducacion.gov.co/1778/w3-propertyvalue-67252.html
-  CO bases: Administrativos 2016 → articles-391590_recurso.xlsx | Estudiantes Matriculados en primer curso 2024 → articles-425155_recurso.xlsx | Estudiantes Graduados 2022 → articles-416247_recurso.xlsx | Estudiantes Matriculados en primer curso 2021 → articles-411254_recurso.xlsx | Docentes 2017 → articles-391583_recurso.xlsx | Administrativos 2025 → articles-430283_recurso.xlsx | Estudiantes Matriculados en primer curso 2025 → articles-430140_recurso.xlsx | Metadatos bases consolidadas 2025 → articles-430144_recurso.xlsx | Estudiantes Graduados 2025 → articles-430151_recurso.xlsx | Metadatos bases consolidadas 2023 → articles-417493_recurso.xlsx | Metadatos bases consolidadas 2020 → articles-411185_recurso.xlsx | Docentes 2022 → articles-416249_recurso.xlsx | Estudiantes matriculados en primer curso 2016 → articles-391571_recurso.xlsx | Administrativos 2022 → articles-416250_recurso.xlsx | Administrativos 2017 → articles-391589_recurso.xlsx | Estudiantes inscritos 2020 → articles-406670_recurso.xlsx | Estudiantes Inscritos 2022 → articles-416246_recurso.xlsx | Estudiantes Graduados 2021 → articles-411250_recurso.xlsx | Estudiantes admitidos 2018 → articles-391563_recurso.xlsx | Estudiantes Matriculados 2023 → articles-421539_recurso.xlsx | Estudiantes admitidos 2014 → articles-391567_recurso.xlsx | Docentes 2014 → articles-391586_recurso.xlsx | Estudiantes matriculados en primer curso 2017 → articles-391570_recurso.xlsx | Docentes 2020 → articles-406665_recurso.xlsx | Estudiantes admitidos 2019 → articles-401905_recurso.xlsx | Estudiantes Matriculados 2021 → articles-411252_recurso.xlsx | Estudiantes admitidos 2015 → articles-391566_recurso.xlsx | Estudiantes Admitidos 2023 → articles-421540_recurso.xlsx | Estudiantes Admitidos 2021 → articles-411249_recurso.xlsx | Estudiantes matriculados 2014 → articles-391579_recurso.xlsx | Estudiantes matriculados 2017 → articles-391576_recurso.xlsx | Estudiantes matriculados 2018 → articles-391575_recurso.xlsx | Administrativos 2021 → articles-411247_recurso.xlsx | Estudiantes admitidos 2017 → articles-391564_recurso.xlsx | Estudiantes admitidos 2020 → articles-406666_recurso.xlsx | Docentes 2025 → articles-430146_recurso.xlsx | Estudiantes Matriculados 2022 → articles-416244_recurso.xlsx | Estudiantes matriculados 2020 → articles-406671_recurso.xlsx | Estudiantes Matriculados en primer curso 2023 → articles-421541_recurso.xlsx | Estudiantes graduados 2018 → articles-391581_recurso.xlsx | Estudiantes inscritos 2016 → articles-391559_recurso.xlsx | Estudiantes matriculados en primer curso 2019 → articles-401909_recurso.xlsx | Estudiantes inscritos 2018 → articles-391557_recurso.xlsx | Administrativos 2024 → articles-425147_recurso.xlsx | Estudiantes Inscritos 2025 → articles-430155_recurso.xlsx | Estudiantes admitidos 2016 → articles-391565_recurso.xlsx | Administrativos 2015 → articles-391591_recurso.xlsx | Docentes 2015 → articles-391585_recurso.xlsx | Docentes 2018 → articles-391582_recurso.xlsx | Estudiantes Admitidos 2023 → articles-425153_recurso.xlsx | Estudiantes Admitidos 2025 → articles-430148_recurso.xlsx | Estudiantes Inscritos 2021 → articles-411251_recurso.xlsx | Estudiantes inscritos 2015 → articles-391560_recurso.xlsx | Docentes 2023 → articles-421822_recurso.xlsx | Estudiantes Graduados 2023 → articles-421535_recurso.xlsx | Estudiantes Matriculados 2025 → articles-430149_recurso.xlsx | Docentes 2021 → articles-411248_recurso.xlsx | Docentes 2016 → articles-391584_recurso.xlsx | Estudiantes Inscritos 2024 → articles-425148_recurso.xlsx | Estudiantes matriculados 2016 → articles-391577_recurso.xlsx | Estudiantes Admitidos 2024 → articles-425154_recurso.xlsx | Estudiantes Inscritos 2023 → articles-421538_recurso.xlsx | Estudiantes inscritos 2017 → articles-391558_recurso.xlsx | Estudiantes matriculados 2015 → articles-391578_recurso.xlsx | Estudiantes matriculados en primer curso 2015 → articles-391572_recurso.xlsx | Estudiantes matriculados en primer curso 2020 → articles-406672_recurso.xlsx | Docentes 2019 → articles-401904_recurso.xlsx | Estudiantes graduados 2019 → articles-401906_recurso.xlsx | Administrativos 2020 → articles-406664_recurso.xlsx | Administrativos 2018 → articles-391588_recurso.xlsx | Estudiantes inscritos 2014 → articles-391561_recurso.xlsx | Estudiantes Graduados 2024 → articles-425146_recurso.xlsx | Estudiantes inscritos 2019 → articles-401907_recurso.xlsx | Estudiantes matriculados 2019 → articles-401908_recurso.xlsx | Administrativos 2019 → articles-401903_recurso.xlsx | Estudiantes Admitidos 2022 → articles-416248_recurso.xlsx | Estudiantes graduados 2020 → articles-408968_recurso.xlsx | Administrativos 2023 → articles-421537_recurso.xlsx | Estudiantes matriculados en primer curso 2014 → articles-391573_recurso.xlsx | Docentes 2024 → articles-425156_recurso.xlsx | Estudiantes Matriculados en primer curso 2022 → articles-416245_recurso.xlsx | Estudiantes matriculados en primer curso 2018 → articles-391569_recurso.xlsx | Metadatos bases consolidadas 2024 → articles-425145_recurso.xlsx | Administrativos 2014 → articles-391592_recurso.xlsx | Estudiantes Matriculados 2024 → articles-425151_recurso.xlsx
-  CO est «Estudiantes Matriculados 2025» https://snies.mineducacion.gov.co/1778/articles-430149_recurso.xlsx: 108334 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'MATRICULADOS']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-  CO est columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor MATRICULADOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
-  CO nue «Estudiantes Matriculados en primer curso 2025» https://snies.mineducacion.gov.co/1778/articles-430140_recurso.xlsx: 66589 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'MATRICULADOS PRIMER CURSO']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-  CO nue columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor MATRICULADOS PRIMER CURSO · sexo SEXO · nivel NIVEL DE FORMACIÓN
-  CO sol «Estudiantes Inscritos 2025» https://snies.mineducacion.gov.co/1778/articles-430155_recurso.xlsx: 79664 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'INSCRITOS']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 0, "PROGRAMA ACADÉMICO": "No aplica", "PROGRAMA ACREDITADO": "No", "ID NIVEL ACADÉMICO": 0, "NIVEL ACADÉMICO": "No aplica", "ID NIVEL DE FORMACIÓN": 0, "NIVEL DE FORMACIÓN": "No aplica", "ID MODALIDAD": 0, "MODAL
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 0, "PROGRAMA ACADÉMICO": "No aplica", "PROGRAMA ACREDITADO": "No", "ID NIVEL ACADÉMICO": 0, "NIVEL ACADÉMICO": "No aplica", "ID NIVEL DE FORMACIÓN": 0, "NIVEL DE FORMACIÓN": "No aplica", "ID MODALIDAD": 0, "MODAL
-  CO sol columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor INSCRITOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
-  CO adm «Estudiantes Admitidos 2025» https://snies.mineducacion.gov.co/1778/articles-430148_recurso.xlsx: 70020 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'ADMITIDOS']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-  CO adm columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor ADMITIDOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
-  CO tit «Estudiantes Graduados 2025» https://snies.mineducacion.gov.co/1778/articles-430151_recurso.xlsx: 48845 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'GRADUADOS']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
-  CO tit columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor GRADUADOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
-  CO pdi «Docentes 2025» https://snies.mineducacion.gov.co/1778/articles-430146_recurso.xlsx: 16319 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'ID SEXO', 'SEXO DEL DOCENTE', 'ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE', 'MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE', 'ID TIEMPO DE DEDICACIÓN', 'TIEMPO DE DEDICACIÓN DEL DOCENTE', 'ID TIPO DE CONTRATO', 'TIPO DE CONTRATO', 'AÑO', 'SEMESTRE', 'DOCENTES']
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "ID SEXO": 1, "SEXO DEL DOCENTE": "Masculino", "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": 2, "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": "Doctorado", "ID TIEMPO DE DEDICACIÓN": 1, "TIEMPO DE DEDICACIÓN DEL DOCENTE": "Tiempo Completo o Exclusiv
-    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "ID SEXO": 1, "SEXO DEL DOCENTE": "Masculino", "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": 2, "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": "Doctorado", "ID TIEMPO DE DEDICACIÓN": 1, "TIEMPO DE DEDICACIÓN DEL DOCENTE": "Tiempo Completo o Exclusiv
-  CO pdi columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor DOCENTES · sexo ID SEXO · nivel MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE
-  CO acreditadas en alta calidad: 107 · columnas del registro: ['c_digo_instituci_n', 'nombre_instituci_n', 'n_mero_identificaci_n', 'principal_seccional', 'naturaleza_jur_dica', 'sector', 'car_cter_acad_mico', 'cod_departamento', 'departamento_domicilio', 'municipio_domicilio', 'direcci_n_domicilio', 'tel_fono_domicilio', 'norma_de_creaci_n', 'fecha_norma_de_creaci_n', 'acreditada_alta_calidad', 'fecha_acreditaci_n', 'resoluci_n_de_la_acreditaci', 'vigencia_de_la_acreditaci', 'estado', 'fecha_actualizacion', 'p_gina_web']
-co: 275 instituciones en la fuente (curso 2025) · 273 fichas de 300 · wikidata 0, código oficial 272, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 1 · descartadas: discrepan 0, repetido 0
+== de ==
+  DE informes: ['https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410257005.xlsx?__blob=publicationFile&v=3', 'https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3']
+  DE https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3: 892 filas · 21311-12: Studierende und Studienanfänger/-innen im Wintersemester 2025/2026 nach Hochschularten, Ländern und Hochschulen
+  DE: 288 Hochschulen · ejemplos: [('U Heidelberg in Heidelberg', ['Universität Heidelberg in Heidelberg'], 28666), ('U Heidelberg in Mannheim', ['Universität Heidelberg in Mannheim'], 2751), ('U Bayreuth in Bayreuth', ['Universität Bayreuth in Bayreuth'], 10642), ('U Bayreuth in Kulmbach', ['Universität Bayreuth in Kulmbach'], 415), ('Kath. U Eichstätt-Ingolstadt in Eichstätt (Kirchl. U)', ['Katholische Universität Eichstätt-Ingolstadt in Eichstätt'], 3833), ('Kath. U Eichstätt-Ingolstadt in Ingolstadt (Kirchl. U)', ['Katholische Universität Eichstätt-Ingolstadt in Ingolstadt'], 926)]
+de: 288 instituciones en la fuente (curso 2025-26) · 4 fichas de 599 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 2, nombre de la ficha 2 · descartadas: discrepan 0, repetido 0
+
+== ca ==
+  CA valores: {'International Standard Classification of Education (ISCED)': ["Bachelor's or equivalent", 'Doctoral or equivalent', "Master's or equivalent", 'Not in International Standard Classification of Education (ISCED)', 'Post-secondary non-tertiary education', 'Short-cycle tertiary education', 'Total, International Standard Classification of Education (ISCED)', 'Upper secondary education'], 'st': ['Canadian students', 'International students', 'Not reported, status of student in Canada', 'Total, status of student in Canada'], 'g': ['Gender unknown', 'Man', 'Total, gender', 'Woman']}
+  CA: cursos ['2021/2022', '2022/2023', '2023/2024', '2024/2025'] · último 2024/2025: 235 instituciones
+ca: 234 instituciones en la fuente (curso 2024-25) · 171 fichas de 363 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 171 · descartadas: discrepan 0, repetido 0
+
+== pe ==
+  PE https://www.datosabiertos.gob.pe/api/3/action/package_search?rows=200&q=sunedu HTTP Error 404: Not Found
+  PE: 3641 conjuntos en el portal; de SUNEDU: ['sunedu-carnés-universitarios', 'sunedu-licenciamiento-institucional', 'sunedu-licenciamiento-institucional-noviembre-2026', 'sunedu-programas-académicos', 'sunedu-programas-académicos-noviembre-2026']
+  PE sunedu-licenciamiento-institucional: licencia http://opendefinition.org/licenses/odc-by/ ·  · modificado Mar, 10/13/2026 - 18:08 · recursos: [('Licenciamiento Institucional', 'csv', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional_18.csv'), ('Licenciamiento Institucional - Diccionario', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Diccionario_1.pdf'), ('Licenciamiento Institucional - Metadatos', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Metadatos.pdf')]
+  PE sunedu-licenciamiento-institucional «Licenciamiento Institucional»: 143 filas · columnas: ['CODIGO_ENTIDAD', 'NOMBRE', 'TIPO_GESTION', 'ESTADO_LICENCIAMIENTO', 'FECHA_INICIO_LICENCIAMIENTO', 'FECHA_FIN_LICENCIAMIENTO', 'PERIODO_LICENCIAMIENTO', 'DEPARTAMENTO', 'PROVINCIA', 'DISTRITO', 'UBIGEO', 'LATITUD', 'LONGITUD', 'FECHA_CORTE']
+    ejemplo: {"CODIGO_ENTIDAD": "001", "NOMBRE": "UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS", "TIPO_GESTION": "PÚBLICO", "ESTADO_LICENCIAMIENTO": "LICENCIA OTORGADA", "FECHA_INICIO_LICENCIAMIENTO": "20180410", "FECHA_FIN_LICENCIAMIENTO": "20280410", "PERIODO_LICENCIAMIENTO": "10", "DEPARTAMENTO": "LIMA", "PROVINCIA": "LIMA", "DISTRITO": "LIMA", "UBIGEO": "140101", "LATITUD": "-12.0560257", "LONGITUD": "-77.0844226", "FECHA_CORTE": "20240828"}
+    ejemplo: {"CODIGO_ENTIDAD": "002", "NOMBRE": "UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA", "TIPO_GESTION": "PÚBLICO", "ESTADO_LICENCIAMIENTO": "LICENCIA OTORGADA", "FECHA_INICIO_LICENCIAMIENTO": "20180601", "FECHA_FIN_LICENCIAMIENTO": "20240601", "PERIODO_LICENCIAMIENTO": "6", "DEPARTAMENTO": "AYACUCHO", "PROVINCIA": "HUAMANGA", "DISTRITO": "AYACUCHO", "UBIGEO": "050101", "LATITUD": "-13.1612654", "LONGITUD": "-74.2257339", "FECHA_CORTE": "20240828"}
+  PE sunedu-licenciamiento-institucional: 143 universidades · corte 20240828
+  PE sunedu-licenciamiento-institucional-noviembre-2026: licencia http://opendefinition.org/licenses/odc-by/ ·  · modificado Lun, 11/30/2026 - 17:33 · recursos: [('Licenciamiento Institucional', 'csv', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional_2026.csv'), ('Licenciamiento Institucional - Diccionario', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Diccionario_2.pdf'), ('Licenciamiento Institucional - Metadatos', 'pdf', 'https://www.datosabiertos.gob.pe/sites/default/files/Licenciamiento%20Institucional%20-%20Metadatos_0.pdf')]
+  PE sunedu-licenciamiento-institucional-noviembre-2026 «Licenciamiento Institucional»: 105 filas · columnas: ['CODIGO_ENTIDAD', 'NOMBRE', 'TIPO_ENTIDAD', 'TIPO_GESTION', 'TIPO_CONSTITUCION', 'ESTADO_LICENCIAMIENTO', 'FECHA_INICIO_LICENCIAMIENTO', 'DEPARTAMENTO_PRINCIPAL', 'PROVINCIA_PRINCIPAL', 'DISTRITO_PRINCIPAL', 'UBIGEO', 'LATITUD', 'LONGITUD', 'FECHA_CONSULTA']
+    ejemplo: {"CODIGO_ENTIDAD": "001", "NOMBRE": "UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS", "TIPO_ENTIDAD": "UNIVERSIDAD", "TIPO_GESTION": "PÚBLICO", "TIPO_CONSTITUCION": "PÚBLICA", "ESTADO_LICENCIAMIENTO": "LICENCIADA", "FECHA_INICIO_LICENCIAMIENTO": "2018-04-10", "DEPARTAMENTO_PRINCIPAL": "LIMA", "PROVINCIA_PRINCIPAL": "LIMA", "DISTRITO_PRINCIPAL": "LIMA", "UBIGEO": "150101", "LATITUD": "-12,0560257", "LONGITUD": "-77,0844226", "FECHA_CONSULTA": "2026-11-25"}
+    ejemplo: {"CODIGO_ENTIDAD": "002", "NOMBRE": "UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA", "TIPO_ENTIDAD": "UNIVERSIDAD", "TIPO_GESTION": "PÚBLICO", "TIPO_CONSTITUCION": "PÚBLICA", "ESTADO_LICENCIAMIENTO": "LICENCIADA", "FECHA_INICIO_LICENCIAMIENTO": "2018-06-01", "DEPARTAMENTO_PRINCIPAL": "AYACUCHO", "PROVINCIA_PRINCIPAL": "HUAMANGA", "DISTRITO_PRINCIPAL": "AYACUCHO", "UBIGEO": "050101", "LATITUD": "-13,1612654", "LONGITUD": "-74,2257339", "FECHA_CONSULTA": "2026-11-25"}
+  PE sunedu-licenciamiento-institucional-noviembre-2026: 105 universidades · corte 
+  PE: licenciamiento de sunedu-licenciamiento-institucional, corte 2024-08-28, 143 universidades, licencia http://opendefinition.org/licenses/odc-by/
+pe: 143 instituciones en la fuente (curso None) · 143 fichas de 143 · wikidata 0, código oficial 143, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 0 · descartadas: discrepan 0, repetido 0
 
 Emparejamientos (fuente → ficha):
-co · código oficial · UNIVERSIDAD NACIONAL DE COLOMBIA (54.127) → Universidad Nacional de Colombia
-co · código oficial · UNIVERSIDAD PEDAGOGICA NACIONAL (9.827) → Universidad Pedagógica Nacional
-co · código oficial · UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC (34.701) → Universidad Pedagógica y Tecnológica de Colombia (UPTC)
-co · código oficial · UNIVERSIDAD DEL CAUCA (17.473) → Universidad del Cauca
-co · código oficial · UNIVERSIDAD TECNOLOGICA DE PEREIRA - UTP (18.582) → Universidad Tecnológica de Pereira (UTP)
-co · código oficial · UNIVERSIDAD DE CALDAS (17.180) → Universidad de Caldas
-co · código oficial · UNIVERSIDAD DE CORDOBA (14.451) → Universidad de Córdoba
-co · código oficial · UNIVERSIDAD SURCOLOMBIANA (14.895) → Universidad Surcolombiana
-co · código oficial · UNIVERSIDAD DE LA AMAZONIA (8.074) → Universidad de la Amazonia
-co · código oficial · UNIVERSIDAD MILITAR-NUEVA GRANADA (22.092) → Universidad Militar Nueva Granada
-co · código oficial · UNIVERSIDAD TECNOLOGICA DEL CHOCO-DIEGO LUIS CORDOBA (10.752) → Universidad Tecnológica del Chocó Diego Luis Córdoba
-co · código oficial · UNIVERSIDAD DE LOS LLANOS (8.691) → Universidad de los Llanos
-co · código oficial · UNIVERSIDAD POPULAR DEL CESAR (17.042) → Universidad Popular del Cesar
-co · código oficial · UNIVERSIDAD-COLEGIO MAYOR DE CUNDINAMARCA (8.904) → Universidad Colegio Mayor de Cundinamarca
-co · código oficial · UNIVERSIDAD DEL PACIFICO (3.109) → Universidad del Pacífico
-co · código oficial · UNIVERSIDAD DE ANTIOQUIA (40.875) → Universidad de Antioquia
-co · código oficial · UNIVERSIDAD DEL ATLANTICO (22.320) → Universidad del Atlántico
-co · código oficial · UNIVERSIDAD DEL VALLE (35.803) → Universidad del Valle
-co · código oficial · UNIVERSIDAD INDUSTRIAL DE SANTANDER (25.602) → Universidad Industrial de Santander (UIS)
-co · código oficial · UNIVERSIDAD DE CARTAGENA (28.858) → Universidad de Cartagena
-co · código oficial · UNIVERSIDAD DE NARIÑO (16.013) → Universidad de Nariño
-co · código oficial · UNIVERSIDAD DEL TOLIMA (29.131) → Universidad del Tolima
-co · código oficial · UNIVERSIDAD DEL QUINDIO (17.460) → Universidad del Quindío
-co · código oficial · UNIVERSIDAD FRANCISCO DE PAULA SANTANDER (21.121) → Universidad Francisco de Paula Santander
-co · código oficial · UNIVERSIDAD DE PAMPLONA (25.825) → Universidad de Pamplona
-co · código oficial · UNIVERSIDAD DEL MAGDALENA - UNIMAGDALENA (29.810) → Universidad del Magdalena
-co · código oficial · UNIVERSIDAD DE CUNDINAMARCA (12.948) → Universidad de Cundinamarca (UdeC)
-co · código oficial · UNIVERSIDAD DE SUCRE (6.862) → Universidad de Sucre
-co · código oficial · UNIVERSIDAD DE LA GUAJIRA (17.668) → Universidad de La Guajira
-co · código oficial · UNIVERSIDAD DISTRITAL-FRANCISCO JOSE DE CALDAS (24.251) → Universidad Distrital Francisco José de Caldas
-co · código oficial · PONTIFICIA UNIVERSIDAD JAVERIANA (31.537) → Pontificia Universidad Javeriana
-co · código oficial · UNIVERSIDAD INCCA DE COLOMBIA (9.491) → Universidad INCCA de Colombia
-co · código oficial · UNIVERSIDAD SANTO TOMAS (30.950) → Universidad Santo Tomás
-co · código oficial · UNIVERSIDAD EXTERNADO DE COLOMBIA (11.437) → Universidad Externado de Colombia
-co · código oficial · FUNDACION UNIVERSIDAD DE BOGOTA - JORGE TADEO LOZANO (7.893) → Universidad de Bogotá Jorge Tadeo Lozano
-co · código oficial · UNIVERSIDAD CENTRAL (7.045) → Universidad Central
-co · código oficial · UNIVERSIDAD PONTIFICIA BOLIVARIANA (20.970) → Universidad Pontificia Bolivariana
-co · código oficial · UNIVERSIDAD DE LA SABANA (14.835) → Universidad de La Sabana
-co · código oficial · UNIVERSIDAD EAFIT- (12.886) → Universidad EAFIT
-co · código oficial · UNIVERSIDAD DEL NORTE (11.515) → Universidad del Norte
-co · código oficial · COLEGIO MAYOR DE NUESTRA SEÑORA DEL ROSARIO (11.311) → Universidad del Rosario
-co · código oficial · FUNDACION UNIVERSIDAD DE AMERICA (2.056) → Fundación Universidad de América
-co · código oficial · UNIVERSIDAD DE SAN BUENAVENTURA (14.961) → Universidad de San Buenaventura
-co · código oficial · UNIVERSIDAD CATOLICA DE COLOMBIA (6.827) → Universidad Católica de Colombia
-co · código oficial · UNIVERSIDAD MARIANA (6.395) → Universidad Mariana
-co · código oficial · UNIVERSIDAD DE MANIZALES (8.312) → Universidad de Manizales
-co · código oficial · FUNDACION UNIVERSIDAD AUTONOMA DE COLOMBIA -FUAC- (547) → Universidad Autónoma de Colombia (Fundación)
-co · código oficial · UNIVERSIDAD CATOLICA DE ORIENTE -UCO (4.141) → Universidad Católica de Oriente
-co · código oficial · UNIVERSIDAD SERGIO ARBOLEDA (11.865) → Universidad Sergio Arboleda
-co · código oficial · UNIVERSIDAD EL BOSQUE (14.312) → Universidad El Bosque
-co · código oficial · UNIVERSIDAD DE BOYACA UNIBOYACA (5.795) → Universidad de Boyacá (Uniboyacá)
-co · código oficial · UNIVERSIDAD MANUELA BELTRAN-UMB- (8.666) → Universidad Manuela Beltrán
-co · código oficial · UNIVERSIDAD LA GRAN COLOMBIA (7.235) → Universidad La Gran Colombia
-co · código oficial · UNIVERSIDAD DE LA SALLE (11.359) → Universidad de La Salle
-co · código oficial · UNIVERSIDAD AUTONOMA DEL CARIBE- UNIAUTONOMA (6.091) → Universidad Autónoma del Caribe
-co · código oficial · UNIVERSIDAD SANTIAGO DE CALI (25.476) → Universidad Santiago de Cali
-co · código oficial · UNIVERSIDAD LIBRE (23.845) → Universidad Libre
-co · código oficial · UNIVERSIDAD DE MEDELLIN (7.347) → Universidad de Medellín
-co · código oficial · UNIVERSIDAD DE LOS ANDES (21.958) → Universidad de los Andes
-co · código oficial · UNIVERSIDAD AUTONOMA LATINOAMERICANA-UNAULA- (3.816) → Universidad Autónoma Latinoamericana (UNAULA)
-co · código oficial · CORPORACION UNIVERSIDAD PILOTO DE COLOMBIA (5.984) → Universidad Piloto de Colombia
-co · nombre de la ficha · UNIVERSIDAD COOPERATIVA DE COLOMBIA (36.625) → Universidad Cooperativa de Colombia
-co · código oficial · UNIVERSIDAD AUTONOMA DE BUCARAMANGA-UNAB- (9.848) → Universidad Autónoma de Bucaramanga (UNAB)
-co · código oficial · UNIVERSIDAD METROPOLITANA (4.998) → Universidad Metropolitana
-co · código oficial · UNIVERSIDAD AUTONOMA DE MANIZALES (3.881) → Universidad Autónoma de Manizales
-co · código oficial · UNIVERSIDAD ANTONIO NARIÑO (12.861) → Universidad Antonio Nariño
-co · código oficial · UNIVERSIDAD CATOLICA DE MANIZALES (2.179) → Universidad Católica de Manizales
-co · código oficial · UNIVERSIDAD ICESI (9.790) → Universidad Icesi
-co · código oficial · UNIVERSIDAD AUTONOMA DE OCCIDENTE (9.168) → Universidad Autónoma de Occidente
-co · código oficial · UNIVERSIDAD DE IBAGUE (4.518) → Universidad de Ibagué
-co · código oficial · UNIVERSIDAD TECNOLOGICA DE BOLIVAR (6.561) → Universidad Tecnológica de Bolívar
-co · código oficial · CORPORACIÓN UNIVERSIDAD DEL SINU - ELIAS BECHARA ZAINUM - UNISINU - (16.292) → Universidad del Sinú Elías Bechara Zainúm (UNISINÚ)
-co · código oficial · UNIVERSIDAD DE CIENCIAS APLICADAS Y AMBIENTALES - UDCA (5.029) → Universidad de Ciencias Aplicadas y Ambientales (UDCA)
-co · código oficial · UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA UNAD (208.611) → Universidad Nacional Abierta y a Distancia (UNAD)
-co · código oficial · ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA-ESAP- (19.643) → Escuela Superior de Administración Pública-Esap-
-co · código oficial · DIRECCION DE EDUCACION POLICIAL (28.605) → Dirección Nacional de Escuelas
-co · código oficial · COLEGIO MAYOR DE ANTIOQUIA (5.775) → Colegio Mayor de Antioquia
-co · código oficial · ESCUELA NACIONAL DEL DEPORTE (4.483) → Escuela Nacional del Deporte
-co · código oficial · INSTITUTO DEPARTAMENTAL DE BELLAS ARTES (798) → Instituto Departamental de Bellas Artes
-co · código oficial · INSTITUTO UNIVERSITARIO DE LA PAZ (6.369) → Instituto Universitario de la Paz
-co · código oficial · CONSERVATORIO DEL TOLIMA (663) → Conservatorio del Tolima
-co · código oficial · POLITECNICO COLOMBIANO JAIME ISAZA CADAVID (11.846) → Politécnico Colombiano Jaime Isaza Cadavid
-co · código oficial · INSTITUCION UNIVERSITARIA BELLAS ARTES Y CIENCIAS DE BOLIVAR (1.686) → Institución Universitaria Bellas Artes y Ciencias de Bolívar
-co · código oficial · UNIDAD CENTRAL DEL VALLE DEL CAUCA (7.397) → Unidad Central del Valle del Cauca
-co · código oficial · INSTITUCION UNIVERSITARIA DE ENVIGADO (7.323) → Institución Universitaria de Envigado
-co · código oficial · INSTITUCION UNIVERSITARIA COLEGIOS DE COLOMBIA - UNICOC (2.295) → Institución Universitaria Colegios de Colombia - Unicoc
-co · código oficial · UNIVERSIDAD FUCS (5.765) → Fundación Universitaria de Ciencias de la Salud
-co · código oficial · COLEGIO DE ESTUDIOS SUPERIORES DE ADMINISTRACION-CESA- (1.948) → Colegio de Estudios Superiores de Administración-Cesa-
-co · código oficial · FUNDACIÓN UNIVERSITARIA JUAN N. CORPAS (2.273) → Fundación Universitaria Juan N. Corpas
-co · código oficial · UNIVERSIDAD CES (6.240) → Universidad CES
-co · código oficial · FUNDACION UNIVERSITARIA SAN MARTIN (7.200) → Fundación Universitaria San Martín
-co · código oficial · FUNDACION UNIVERSITARIA MONSERRATE -UNIMONSERRATE (1.624) → Fundación Universitaria Monserrate -Unimonserrate
-co · código oficial · UNIVERSIDAD CATOLICA DE PEREIRA (2.755) → Universidad Católica de Pereira
-co · código oficial · FUNDACION UNIVERSITARIA KONRAD LORENZ (4.125) → Fundación Universitaria Konrad Lorenz
-co · código oficial · FUNDACION UNIVERSITARIA LOS LIBERTADORES (8.801) → Fundación Universitaria los Libertadores
-co · código oficial · FUNDACION UNIVERSITARIA DE POPAYAN (5.238) → Fundación Universitaria de Popayán
-co · código oficial · UNIVERSIDAD CATÓLICA LUIS AMIGÓ (13.323) → Universidad Católica Luis Amigó
-co · código oficial · FUNDACION UNIVERSITARIA JUAN DE CASTELLANOS (3.028) → Fundación Universitaria Juan de Castellanos
-co · código oficial · FUNDACION UNIVERSITARIA MARIA CANO (2.790) → Fundación Universitaria Maria Cano
-co · código oficial · FUNDACION UNIVERSITARIA AGRARIA DE COLOMBIA -UNIAGRARIA- (3.675) → Fundación Universitaria Agraria de Colombia -Uniagraria-
-co · código oficial · FUNDACION UNIVERSITARIA DE SAN GIL - UNISANGIL - (2.104) → Fundación Universitaria de San Gil - Unisangil -
-co · código oficial · POLITECNICO GRANCOLOMBIANO (57.478) → Politécnico Grancolombiano
-co · código oficial · FUNDACION UNIVERSITARIA-CEIPA- (5.229) → Fundación Universitaria-Ceipa-
-co · código oficial · FUNDACION UNIVERSITARIA DEL AREA ANDINA (43.644) → Fundación Universitaria del Área Andina
-co · código oficial · FUNDACIÓN UNIVERSITARIA ESCUELA COLOMBIANA DE REHABILITACIÓN (1.139) → Fundación Escuela Colombiana de Rehabilitación
-co · código oficial · FUNDACION UNIVERSITARIA CATOLICA LUMEN GENTIUM - UNICATÓLICA - CALI (1.850) → Fundación Universitaria Católica Lumen Gentium - Unicatólica - Cali
-co · código oficial · FUNDACION UNIVERSITARIA CATOLICA DEL NORTE (4.078) → Fundación Universitaria Católica del Norte
-co · código oficial · FUNDACIÓN UNIVERSITARIA SAN ALFONSO- FUSA- (125) → Fundación Universitaria San Alfonso- Fusa-
-co · código oficial · FUNDACION UNIVERSITARIA SEMINARIO BIBLICO DE COLOMBIA - FUSBC (197) → Fundación Universitaria Seminario Biblico de Colombia - Fusbc
-co · código oficial · FUNDACION UNIVERSITARIA EMPRESARIAL DE LA CAMARA DE COMERCIO DE BOGOTA- UNIEMPRESARIAL (1.031) → Fundación Universitaria Empresarial de la Camara de Comercio de Bogotá- Uniempresarial
-co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES UNIVERSITARIOS DE URABA ANTONIO ROLDAN BETANCUR (151) → Fundación de Estudios Superiores Universitarios de Uraba Antonio Roldan Betancur
-co · código oficial · INSTITUCION UNIVERSITARIA COLOMBO AMERICANA - UNICA (141) → Institución Universitaria Colombo Americana - Unica
-co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES - MONSEÑOR ABRAHAM ESCUDERO MONTOYA - FUNDES (455) → Fundación de Estudios Superiores - Monseñor Abraham Escudero Montoya - Fundes
-co · código oficial · UNIVERSIDAD INTERNACIONAL DEL TRÓPICO AMERICANO - UNITRÓPICO (4.107) → Universidad Internacional del Trópico Americano (Unitrópico)
-co · código oficial · UNIVERSIDAD CESMAG - UNICESMAG (5.573) → Universidad Mariana CESMAG (UNICESMAG)
-co · código oficial · FUNDACIÓN UNIVERSITARIA COMPENSAR (10.796) → Fundación Universitaria Compensar
-co · código oficial · FUNDACION UNIVERSITARIA SANITAS (1.734) → Fundación Universitaria Sanitas
-co · código oficial · INSTITUCIÓN UNIVERSITARIA VISIÓN DE LAS AMÉRICAS (2.623) → Institución Universitaria Visión de las Américas
-co · código oficial · FUNDACION UNIVERSITARIA SEMINARIO TEOLOGICO BAUTISTA INTERNACIONAL (221) → Fundación Universitaria Seminario Teologico Bautista Internacional
-co · código oficial · INSTITUCION UNIVERSITARIA SALAZAR Y HERRERA (1.750) → Institución Universitaria Salazar y Herrera
-co · código oficial · UNIVERSIDAD SIMON BOLIVAR (18.114) → Universidad Simón Bolívar
-co · código oficial · CORPORACION UNIVERSIDAD DE LA COSTA CUC (12.534) → Corporación Universidad de la Costa (CUC)
-co · código oficial · UNIVERSIDAD ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO (4.465) → Escuela Colombiana de Ingeniería Julio Garavito
-co · código oficial · UNIVERSIDAD EAN (12.481) → Universidad EAN
-co · código oficial · UNIVERSIDAD EIA (2.643) → Universidad EIA
-co · código oficial · CORPORACION UNIVERSITARIA ADVENTISTA - UNAC (1.402) → Corporación Universitaria Adventista - Unac
-co · código oficial · CORPORACION UNIVERSITARIA DE SANTA ROSA DE CABAL-UNISARC- (1.032) → Corporación Universitaria de Santa Rosa de Cabal-Unisarc-
-co · código oficial · CORPORACION UNIVERSITARIA LASALLISTA (1.652) → Corporación Universitaria Lasallista
-co · código oficial · CORPORACION UNIVERSITARIA DEL CARIBE - CECAR (6.577) → Corporación Universitaria del Caribe - Cecar
-co · código oficial · CORPORACION UNIVERSITARIA RAFAEL NUÑEZ (4.353) → Corporación Universitaria Rafael Nuñez
-co · código oficial · CORPORACION UNIVERSITARIA DEL META - UNIMETA (2.052) → Corporación Universitaria del Meta - Unimeta
-co · código oficial · CORPORACION UNIVERSITARIA DEL HUILA-CORHUILA- (2.527) → Corporación Universitaria del Huila-Corhuila-
-co · código oficial · CORPORACION UNIVERSITARIA MINUTO DE DIOS -UNIMINUTO- (95.853) → Corporación Universitaria Minuto de Dios -Uniminuto-
-co · código oficial · CORPORACION UNIVERSITARIA IBEROAMERICANA (30.664) → Corporación Universitaria Iberoamericana
-co · código oficial · CORPORACION UNIVERSITARIA DE CIENCIA Y DESARROLLO - UNICIENCIA (2.403) → Corporación Universitaria de Ciencia y Desarrollo - Uniciencia
-co · código oficial · UNIVERSIDAD DE SANTANDER - UDES (14.402) → Universidad de Santander (UDES)
-co · código oficial · CORPORACION UNIVERSITARIA REMINGTON (16.200) → Corporación Universitaria Remington
-co · código oficial · UNIVERSITARIA AGUSTINIANA- UNIAGUSTINIANA (5.103) → Universitaria Agustiniana- Uniagustiniana
-co · código oficial · CORPORACION UNIVERSITARIA EMPRESARIAL DE SALAMANCA (855) → Corporación Universitaria Empresarial de Salamanca
-co · código oficial · CORPORACION UNIVERSITARIA REPUBLICANA (5.072) → Corporación Universitaria Republicana
-co · código oficial · CORPORACION COLEGIATURA COLOMBIANA (728) → Corporación Colegiatura Colombiana
-co · código oficial · CORPORACION UNIVERSITARIA EMPRESARIAL ALEXANDER VON HUMBOLDT - CUE (1.906) → Corporación Universitaria Empresarial Alexander Von Humboldt - Cue
-co · código oficial · CORPORACION UNIVERSITARIA REFORMADA - CUR - (4.102) → Corporación Universitaria Reformada - Cur -
-co · código oficial · UNIVERSIDAD DE INVESTIGACION Y DESARROLLO - UDI (6.720) → Universidad de Investigación y Desarrollo (UDI)
-co · código oficial · CORPORACION UNIVERSITARIA UNITEC (2.075) → Corporación Universitaria Unitec
-co · código oficial · CORPORACION UNIVERSITARIA AUTONOMA DEL CAUCA (2.100) → Corporación Universitaria Autónoma del Cauca
-co · código oficial · CORPORACION UNIVERSITARIA ANTONIO JOSE DE SUCRE - CORPOSUCRE (4.149) → Corporación Universitaria Antonio Jose de Sucre - Corposucre
-co · código oficial · ESCUELA DE INTELIGENCIA Y CONTRAINTELIGENCIA BRIGADIER GENERAL RICARDO CHARRY SOLANO (165) → Escuela de Inteligencia y Contrainteligencia Brigadier General Ricardo Charry Solano
-co · código oficial · ESCUELA DE LOGISTICA (311) → Escuela de Logística
-co · código oficial · ESCUELA SUPERIOR DE GUERRA GENERAL RAFAEL REYES PRIETO (964) → Escuela Superior de Guerra General Rafael Reyes Prieto
-co · código oficial · CENTRO DE EDUCACION MILITAR - CEMIL (584) → Centro de Educación Militar - Cemil
-co · código oficial · ESCUELA DE POSTGRADOS DE LA FAC-EPFAC (49) → Escuela de Postgrados de la Fuerza Aerea Colombiana Capitan Jose Edmundo Sandoval - Epfac
-co · código oficial · INSTITUTO SUPERIOR DE EDUCACION RURAL-ISER- (1.978) → Instituto Superior de Educación Rural-Iser-
-co · código oficial · INSTITUCIÓN UNIVERSITARIA MAYOR DE CARTAGENA (5.390) → Institución Universitaria Mayor de Cartagena
-co · código oficial · COLEGIO MAYOR DEL CAUCA (3.042) → Colegio Mayor del Cauca
-co · código oficial · INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO (9.943) → Institución Universitaria Pascual Bravo
-co · código oficial · ESCUELA NAVAL DE SUBOFICIALES ARC BARRANQUILLA (890) → Escuela Naval de Suboficiales Arc Barranquilla
-co · código oficial · INSTITUCIÓN UNIVERSITARIA DEL PUTUMAYO (2.350) → Instituto Tecnológico del Putumayo
-co · código oficial · INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA - IUB (15.870) → Institución Universitaria Itsa
-co · código oficial · UNIDADES TECNOLOGICAS DE SANTANDER (28.197) → Unidades Tecnologicas de Santander
-co · código oficial · TECNOLOGICO DE ANTIOQUIA (21.089) → Tecnológico de Antioquia
-co · código oficial · INSTITUCION UNIVERSITARIA ANTONIO JOSE CAMACHO (16.827) → Institución Universitaria Antonio Jose Camacho
-co · código oficial · INSTITUCION UNIVERSITARIA - ITM (28.150) → Instituto Tecnológico Metropolitano
-co · código oficial · TECNOLÓGICO DE ARTES DÉBORA ARANGO INSTITUCIÓN REDEFINIDA (1.505) → Escuela Superior Tecnológica de Artes Debora Arango
-co · código oficial · FUNDACION TECNOLOGICA AUTONOMA DE BOGOTA-FABA- (328) → Fundación Tecnológica Autónoma de Bogotá-Faba-
-co · código oficial · INSTITUCION UNIVERSITARIA ESCOLME (1.402) → Institución Universitaria Escolme
-co · código oficial · FUNDACION UNIVERSITARIA TECNOLOGICO COMFENALCO - CARTAGENA (9.765) → Fundación Universitaria Tecnológico Comfenalco - Cartagena
-co · código oficial · FUNDACION UNIVERSITARIA ANTONIO DE AREVALO - UNITECNAR (2.243) → Fundación Universitaria Antonio de Arevalo - Unitecnar
-co · código oficial · FUNDACION UNIVERSITARIA PARA EL DESARROLLO HUMANO - UNINPAHU (2.514) → Fundación Universitaria para el Desarrollo Humano - Uninpahu
-co · código oficial · FUNDACION TECNOLOGICA AUTONOMA DEL PACIFICO (602) → Fundación Tecnológica Autónoma del Pacífico
-co · código oficial · TECNOLOGICA FITEC (254) → Tecnológica Fitec
-co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES COMFANORTE -F.E.S.C.- (1.434) → Fundación de Estudios Superiores Comfanorte -F.E.S.C.-
-co · código oficial · INSTITUCION UNIVERSITARIA LATINA - UNILATINA (281) → Institución Universitaria Latina - Unilatina
-co · código oficial · FUNDACION UNIVERSITARIA ESUMER (1.777) → Fundación Universitaria Esumer
-co · código oficial · INSTITUCION INTERNACIONAL DE ALTOS ESTUDIOS LEON COOPER (4) → Fundación Tecnológica de Madrid
-co · código oficial · FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI (305) → Fundación Tecnológica Alberto Merani
-co · código oficial · CORPORACION DE ESTUDIOS TECNOLOGICOS DEL NORTE DEL VALLE (419) → Corporación de Estudios Tecnológicos del Norte del Valle
-co · código oficial · CORPORACION UNIVERSITARIA CENTRO SUPERIOR - UNICUCES (648) → Corporación Universitaria Centro Superior - Unicuces
-co · código oficial · CORPORACION ESCUELA SUPERIOR DE ADMINISTRACION Y ESTUDIOS TECNOLOGICOS- EAE (139) → Corporación Escuela Superior de Administración y Estudios Tecnológicos- Eae
-co · código oficial · ESCUELA DE TECNOLOGIAS DE ANTIOQUIA -ETA- (77) → Escuela de Tecnologías de Antioquia -Eta-
-co · código oficial · CORPORACION TECNOLOGICA DE BOGOTA - CTB (115) → Corporación Tecnológica de Bogotá - Ctb
-co · código oficial · INSTITUTO SUPERIOR DE CIENCIAS SOCIALES Y ECONOMICO FAMILIARES-ICSEF- (89) → Instituto Superior de Ciencias Sociales y Económico Familiares-Icsef-
-co · código oficial · CORPORACION DE EDUCACION DEL NORTE DEL TOLIMA - COREDUCACION (225) → Corporación de Educación del Norte del Tolima - Coreducación
-co · código oficial · INSTITUCION UNIVERSITARIA MARCO FIDEL SUAREZ - IUMAFIS (816) → Institución Universitaria Marco Fidel Suarez - Iumafis
-co · código oficial · CORPORACION UNIVERSITARIA AUTONOMA DE NARIÑO -AUNAR- (2.914) → Corporación Universitaria Autónoma de Nariño -Aunar-
-co · código oficial · CORPORACION TECNOLOGICA INDUSTRIAL COLOMBIANA - TEINCO (1.754) → Corporación Tecnológica Industrial Colombiana - Teinco
-co · código oficial · CORPORACION ACADEMIA TECNOLOGICA DE COLOMBIA -ATEC- (104) → Corporación Academia Tecnológica de Colombia -Atec-
-co · código oficial · CORPORACION UNIVERSITARIA POLITECNICO COSTA ATLANTICA (2.309) → Corporación Politécnico de la Costa Atlantica
-co · código oficial · POLITECNICO ICAFT (18) → Politécnico Icaft
-co · código oficial · CORPORACION INTERNACIONAL PARA EL DESARROLLO EDUCATIVO -CIDE- (1.486) → Corporación Internacional para el Desarrollo Educativo -Cide-
-co · código oficial · CORPORACION TECNOLOGICA DE EDUCACION SUPERIOR SAPIENZA CTE (54) → Corporación Tecnológica de Educación Superior Sapienza -Cte-
-co · código oficial · CORPORACION UNIVERSAL DE INVESTIGACION Y TECNOLOGIA -CORUNIVERSITEC- (312) → Corporación Universal de Investigación y Tecnología -Coruniversitec-
-co · código oficial · CORPORACION UNIVERSITARIA COMFACAUCA - UNICOMFACAUCA (3.666) → Corporación Universitaria Comfacauca - Unicomfacauca
-co · código oficial · CORPORACION TECNOLOGICA CATOLICA DE OCCIDENTE - TECOC - (23) → Corporación Tecnológica Católica de Occidente - Tecoc -
-co · código oficial · ESCUELA DE FORMACION DE INFANTERIA DE MARINA (445) → Escuela de Formación de Infanteria de Marina
-co · código oficial · ESCUELA MILITAR DE SUBOFICIALES SARGENTO INOCENCIO CHINCA (2.574) → Escuela Militar de Suboficiales Sargento Inocencio Chinca
-co · código oficial · INSTITUTO DE EDUCACION TECNICA PROFESIONAL DE ROLDANILLO (6.762) → Instituto de Educación Técnica Profesional de Roldanillo
-co · código oficial · INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN JUAN DEL CESAR (1.315) → Instituto Nacional de Formación Técnica Profesional de San Juan del Cesar
-co · código oficial · INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN ANDRES Y PROVIDENCIA - INFOTEP (643) → Instituto Nacional de Formación Técnica Profesional de San Andrés
-co · código oficial · UNIDAD TÉCNICA PARA EL DESARROLLO PROFESIONAL - UTEDÉ (1.948) → Instituto Técnico Agrícola Ita
-co · código oficial · ESCUELA TECNOLOGICA INSTITUTO TECNICO CENTRAL (4.124) → Escuela Tecnológica Instituto Técnico Central
-co · código oficial · INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ - INTENALCO (1.876) → Instituto Técnico Nacional de Comercio Simón Rodríguez - Intenalco
-co · código oficial · INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL (4.342) → Instituto Tolimense de Formación Técnica Profesional
-co · código oficial · INSTITUCIÓN UNIVERSITARIA DEL CARIBE (5.385) → Instituto Nacional de Formación Técnica Profesional - Humberto Velasquez Garcia
-co · código oficial · INSTITUCION UNIVERSITARIA ORIENTE DE CALDAS - UNIOC (731) → Colegio Integrado Nacional Oriente de Caldas - Ies Cinoc
-co · código oficial · FUNDACION ACADEMIA DE DIBUJO PROFESIONAL (1.299) → Fundación Academia de Dibujo Profesional
-co · código oficial · INSTITUCION UNIVERSITARIA EAM (1.095) → Institución Universitaria Eam
-co · código oficial · FUNDACIÓN POLITÉCNICO MINUTO DE DIOS - TEC MD (1.105) → Fundación Politécnico Minuto de Dios - Tec Md
-co · código oficial · FUNDACION INTERAMERICANA TECNICA-FIT- (1.040) → Fundación Interamericana Técnica-Fit-
-co · código oficial · FUNDACION DE EDUCACION SUPERIOR NUEVA AMERICA (818) → Fundación de Educación Superior Nueva America
-co · código oficial · FUNDACION UNIVERSITARIA HORIZONTE (944) → Fundación Universitaria Horizonte
-co · código oficial · FUNDACION UNIVERSITARIA SAN MATEO - SAN MATEO EDUCACION SUPERIOR (5.725) → Fundación Universitaria San Mateo - San Mateo Educación Superior
-co · código oficial · POLITECNICO INTERNACIONAL INSTITUCION DE EDUCACION SUPERIOR (3.984) → Politécnico Internacional Institución de Educación Superior
-co · código oficial · CORPORACION ACADEMIA SUPERIOR DE ARTES (103) → Corporación Academia Superior de Artes
-co · código oficial · CORPORACION POLITECNICO COLOMBO ANDINO (36) → Corporación Politécnico Colombo Andino
-co · código oficial · CORPORACION REGIONAL DE EDUCACION SUPERIOR-CRES-DE CALI (521) → Corporación Regional de Educación Superior-Cres-de Cali
-co · código oficial · CORPORACION UNIVERSITARIA CENDA (1.660) → Corporación Universitaria Cenda
-co · código oficial · CORPORACIÓN UNIFICADA HISPANOAMERICANA DE EDUCACIÓN SUPERIOR (112) → Corporación de Estudios Superiores Salamandra
-co · código oficial · CORPORACION UNIFICADA NACIONAL DE EDUCACION SUPERIOR-CUN- (64.263) → Corporación Unificada Nacional de Educación Superior-Cun-
-co · código oficial · CORPORACION DE EDUCACIÓN SUPERIOR DEL LITORAL (469) → Corporación Educativa del Litoral
-co · código oficial · CORPORACION UNIVERSITARIA LATINOAMERICANA - CUL (3.966) → Corporación Universitaria Latinoamericana - Cul
-co · código oficial · CORPORACION ESCUELA DE ARTES Y LETRAS (639) → Corporación Escuela de Artes y Letras
-co · código oficial · CORPORACION INSTITUTO DE ADMINISTRACION Y FINANZAS - CIAF (1.586) → Corporación Instituto de Administración y Finanzas - Ciaf
-co · código oficial · CORPORACION INSTITUTO SUPERIOR DE EDUCACION SOCIAL-ISES- (51) → Corporación Instituto Superior de Educación Social-Ises-
-co · código oficial · CORPORACION UNIVERSITARIA TALLER CINCO CENTRO DE DISEÑO (986) → Corporación Universitaria Taller Cinco Centro de Diseño
-co · código oficial · CORPORACION UNIVERSITARIA DE CIENCIAS EMPRESARIALES, EDUCACION Y SALUD -UNICORSALUD- (844) → Corporación Universitaria de Ciencias Empresariales, Educación y Salud -Unicorsalud-
-co · código oficial · UNIVERSIDAD ECCI (15.121) → Universidad Ecci
-co · código oficial · ESCUELA DE SUBOFICIALES FAC -CAPITÁN ANDRÉS M. DÍAZ- (466) → Escuela de Suboficiales de la Fuerza Aerea Colombiana Andrés M. Diaz
-co · código oficial · ESCUELA MILITAR DE AVIACION MARCO FIDEL SUAREZ (484) → Escuela Militar de Aviación Marco Fidel Suarez
-co · código oficial · ESCUELA MILITAR DE CADETES GENERAL JOSE MARIA CORDOVA (2.889) → Escuela Militar de Cadetes General Jose Maria Cordova
-co · código oficial · ESCUELA NAVAL DE CADETES ALMIRANTE PADILLA (819) → Escuela Naval de Cadetes Almirante Padilla
-co · código oficial · ESCUELA DE INGENIEROS MILITARES (658) → Escuela de Ingenieros Militares
-co · código oficial · INSTITUTO CARO Y CUERVO (114) → Instituto Caro y Cuervo
-co · código oficial · SERVICIO NACIONAL DE APRENDIZAJE-SENA- (479.214) → Servicio Nacional de Aprendizaje-Sena-
-co · código oficial · FUNDACION UNIVERSITARIA CLARETIANA - UNICLARETIANA (2.871) → Fundación Universitaria Claretiana - Uniclaretiana
-co · código oficial · ESCUELA INTERNACIONAL DE ESTUDIOS SUPERIORES - INTER (17) → Escuela Internacional de Estudios Superiores - Inter
-co · código oficial · CORPORACION UNIVERSITARIA AMERICANA (13.841) → Corporación Universitaria Americana
-co · código oficial · FUNDACION UNIVERSITARIA BELLAS ARTES (502) → Fundación Universitaria Bellas Artes
-co · código oficial · FUNDACION UNIVERSITARIA COLOMBO INTERNACIONAL - UNICOLOMBO (2.679) → Fundación Universitaria Colombo Internacional - Unicolombo
-co · código oficial · TECNOLOGICO COREDI (68) → Tecnológico Coredi
-co · código oficial · CORPORACION TECNOLOGICA INDOAMERICA (354) → Corporación Tecnológica Indoamerica
-co · código oficial · CORPORACION UNIVERSITARIA DE SABANETA - UNISABANETA (434) → Corporación Universitaria de Sabaneta - Unisabaneta
-co · código oficial · LCI - FUNDACION TECNOLOGICA (725) → Lci - Fundación Tecnológica
-co · código oficial · FUNDACION UNIVERSITARIA CAFAM -UNICAFAM (1.908) → Fundación Universitaria Cafam -Unicafam
-co · código oficial · FUNDACIÓN UNIVERSITARIA CERVANTES SAN AGUSTÍN - UNICERVANTES (1.487) → Fundación Universitaria Cervantes San Agustín - Unicervantes
-co · código oficial · FUNDACION UNIVERSITARIA CIEO - UNICIEO (156) → Fundación Universitaria Cieo - Unicieo
-co · código oficial · INSTITUCION UNIVERSITARIA DE COLOMBIA - UNIVERSITARIA DE COLOMBIA (115) → Institución Universitaria de Colombia - Universitaria de Colombia
-co · código oficial · CORPORACION UNIVERSITARIA U DE COLOMBIA (952) → Corporación Universitaria u de Colombia
-co · código oficial · FUNDACION UNIVERSITARIA COMFENALCO SANTANDER (344) → Fundación Universitaria Comfenalco Santander
-co · código oficial · TEC ALIANZA (620) → Corporación Colsubsidio Educación Tecnológica - Cet
-co · código oficial · FUNDACION UNIVERSITARIA COLOMBO GERMANA (1.820) → Fundación Universitaria Colombo Germana
-co · código oficial · FUNDACION ESCUELA TECNOLOGICA DE NEIVA - JESUS OVIEDO PEREZ -FET (1.109) → Fundación Escuela Tecnológica de Neiva - Jesus Oviedo Pérez -Fet
-co · código oficial · CORPORACIÓN UNIVERSITARIA PARA EL DESARROLLO EMPRESARIAL Y SOCIAL - MISIÓN PAZ. (97) → Corporación Universitaria para el Desarrollo Empresarial y Social- Cudes
-co · código oficial · FUNDACION UNIVERSITARIA NAVARRA - UNINAVARRA (1.553) → Fundación Universitaria Navarra - Uninavarra
-co · código oficial · FUNDACION UNIVERSITARIA LUIS G. PAEZ - UNIPAEZ (55) → Fundación Universitaria Luis G. Paez - Unipaez
-co · código oficial · CORPORACION UNIVERSITARIA DE ASTURIAS (13.325) → Corporación Universitaria de Asturias
-co · código oficial · ESEIT - ESCUELA SUPERIOR DE EMPRESA, INGENIERÍA Y TECNOLOGÍA (1.634) → Eseit - Escuela Superior de Empresa, Ingeniería y Tecnología
-co · código oficial · UNIVERSITARIA VIRTUAL INTERNACIONAL (976) → Universitaria Virtual Internacional
-co · código oficial · FUNDACION UNIVERSITARIA CATOLICA DEL SUR - UNICATOLICA DEL SUR (419) → Fundación Universitaria Católica del Sur - Unicatolica del Sur
-co · código oficial · FUNDACION UNIVERSITARIA COMFAMILIAR RISARALDA (1.292) → Fundación Universitaria Comfamiliar Risaralda
-co · código oficial · CORPORACION UNIVERSITARIA DE CATALUÑA (598) → Corporación Universitaria de Cataluña
-co · código oficial · FUNDACION UNIVERSITARIA INTERNACIONAL DE COLOMBIA - UNINCOL (109) → Fundación Universitaria Internacional de Colombia - Unincol
-co · código oficial · FUNDACION UNIVERSITARIA FCV (3) → Fundación Universitaria Fcv
-co · código oficial · FUNDACION UNIVERSITARIA INTERNACIONAL DE LA RIOJA - UNIR (10.169) → Fundación Universitaria Internacional de la Rioja - Unir
-co · código oficial · INSTITUCION UNIVERSITARIA DIGITAL DE ANTIOQUIA -IU. DIGITAL (12.893) → Institución Universitaria Digital de Antioquia -Iu. Digital
-co · código oficial · FUNDACIÓN UNIVERSITARIA SALESIANA (510) → Fundación Universitaria Salesiana
-co · código oficial · UNIVERSIDAD AUTÓNOMA INDÍGENA INTERCULTURAL - UAIIN (1.322) → Universidad Autónoma Indígena Intercultural - Uaiin
-co · código oficial · INSTITUCION UNIVERSITARIA COMANDO DE EDUCACION Y DOCTRINA - CEDOC DEL EJERCITO NACIONAL (168) → Institución Universitaria Comando de Educación y Doctrina - Cedoc del Ejército Nacional
-co · código oficial · FUNDACIÓN UNIVERSITARIA SAN PABLO - UNISANPABLO (60) → Fundación Universitaria San Pablo - Unisanpablo
-co · código oficial · CENTRO DE ESTUDIOS AERONÁUTICOS - CEA (92) → Centro de Estudios Aeronáuticos - Cea
-co · código oficial · CORPORACIÓN UNIVERSITARIA AUTÓNOMA DEL NORTE (313) → Corporación Universitaria Autónoma del Norte
-co · código oficial · CORPORACION TECNICA PROFESIONAL CAMINOS DEL SUROCCIDENTE COLOMBIANO (10) → Corporación Técnica Profesional Caminos del Suroccidente Colombiano
-co · código oficial · UNIVERSITARIA DEL CHICAMOCHA (88) → Universitaria del Chicamocha
+de · nombre de la ficha · Duale Hochschule Baden-Württemberg Mannheim (5.627) → Duale Hochschule Baden Württemberg Mannheim
+de · nombre de la ficha · Duale Hochschule Baden-Württemberg Ravensburg (2.106) → Ravensburg University of Cooperative Education
+de · nombre de ETER · Duale Hochschule Baden-Württemberg Stuttgart (7.300) → Baden-Wuerttemberg Cooperative State University
+de · nombre de ETER · FH des Mittelstandes (FHM) in Bielefeld (Priv. FH) (3.931) → University of Applied Sciences for Medium-Sized Companies (FHM)
+ca · nombre de la ficha · College of the North Atlantic (7.662) → College of the North Atlantic
+ca · nombre de la ficha · University of Prince Edward Island (5.574) → University of Prince Edward Island
+ca · nombre de la ficha · Holland College (3.894) → Holland College
+ca · nombre de la ficha · Acadia University (4.359) → Acadia University
+ca · nombre de la ficha · Atlantic School of Theology (78) → Atlantic School of Theology
+ca · nombre de la ficha · Cape Breton University (7.914) → Cape Breton University
+ca · nombre de la ficha · Dalhousie University (19.983) → Dalhousie University
+ca · nombre de la ficha · University of King's College (990) → University of King's College
+ca · nombre de la ficha · Mount Saint Vincent University (3.873) → Mount Saint Vincent University
+ca · nombre de la ficha · NSCAD University (753) → NSCAD University
+ca · nombre de la ficha · Université Sainte-Anne (525) → Université Sainte-Anne
+ca · nombre de la ficha · St. Francis Xavier University (4.923) → St. Francis Xavier University
+ca · nombre de la ficha · Saint Mary's University (5.847) → Saint Mary's University
+ca · nombre de la ficha · Nova Scotia Community College (NSCC) (12.444) → Nova Scotia Community College
+ca · nombre de la ficha · Mount Allison University (2.445) → Mount Allison University
+ca · nombre de la ficha · University of New Brunswick (10.899) → University of New Brunswick
+ca · nombre de la ficha · Université de Moncton (6.000) → Université de Moncton
+ca · nombre de la ficha · St. Thomas University (1.653) → St. Thomas University
+ca · nombre de la ficha · New Brunswick Community College (6.609) → New Brunswick Community College
+ca · nombre de la ficha · Collège Communautaire du Nouveau-Brunswick (4.146) → Collège Communautaire du Nouveau-Brunswick
+ca · nombre de la ficha · Bishop's University (2.829) → Bishop's University
+ca · nombre de la ficha · McGill University (39.141) → McGill University
+ca · nombre de la ficha · Université de Montréal (70.857) → Université de Montréal
+ca · nombre de la ficha · Université Laval (48.024) → Université Laval
+ca · nombre de la ficha · Université de Sherbrooke (26.571) → Université de Sherbrooke
+ca · nombre de la ficha · Concordia University (37.332) → Concordia University
+ca · nombre de la ficha · Université du Québec à Chicoutimi (8.265) → Université du Québec à Chicoutimi (UQAC)
+ca · nombre de la ficha · Université du Québec à Montréal (33.891) → Université du Québec à Montréal (UQAM)
+ca · nombre de la ficha · Université du Québec en Abitibi-Témiscamingue (5.178) → Université du Québec en Abitibi-Témiscamingue (UQAT)
+ca · nombre de la ficha · Université du Québec à Trois-Rivières (15.321) → Université du Québec à Trois-Rivières (UQTR)
+ca · nombre de la ficha · Université du Québec en Outaouais (6.867) → Université du Québec en Outaouais
+ca · nombre de la ficha · École nationale d'administration publique (2.145) → École nationale d'administration publique
+ca · nombre de la ficha · Institut national de la recherche scientifique (747) → Institut national de la recherche scientifique
+ca · nombre de la ficha · Université du Québec à Rimouski (6.846) → Université du Québec à Rimouski (UQAR)
+ca · nombre de la ficha · École de technologie supérieure (9.036) → École de technologie supérieure
+ca · nombre de la ficha · Télé-université (Téluq) (9.858) → Université TÉLUQ
+ca · nombre de la ficha · Cégep de l'Abitibi-Témiscamingue (2.439) → Cégep de l'Abitibi Témiscamingue
+ca · nombre de la ficha · Cégep André-Laurendeau (3.972) → Cégep André Laurendeau
+ca · nombre de la ficha · Cégep de Chicoutimi (2.586) → Cégep de Chicoutimi
+ca · nombre de la ficha · Cégep de Drummondville (3.489) → Cégep de Drummondville
+ca · nombre de la ficha · Cégep Édouard-Montpetit (8.403) → Cegep Edouard Montpetit
+ca · nombre de la ficha · Cégep de la Gaspésie et des Îles (1.719) → Cégep de la Gaspésie et des Îles
+ca · nombre de la ficha · Cégep de Granby (2.871) → Cégep de Granby
+ca · nombre de la ficha · Cégep de Lanaudière à Joliette (2.607) → Cégep régional de Lanaudière à Joliette
+ca · nombre de la ficha · Cégep de Jonquière (3.633) → Cégep de Jonquière
+ca · nombre de la ficha · Cégep de La Pocatière (1.614) → Cegep de La Pocatiere
+ca · nombre de la ficha · Cégep de Lévis-Lauzon (3.444) → Cégep de Lévis
+ca · nombre de la ficha · Cégep de Limoilou (5.595) → Cégep Limoilou
+ca · nombre de la ficha · Cégep de Maisonneuve (8.088) → Collège de Maisonneuve
+ca · nombre de la ficha · Cégep de l'Outaouais (5.706) → Cégep de l'Outaouais
+ca · nombre de la ficha · Cégep de Thetford (1.605) → Cégep de Thetford
+ca · nombre de la ficha · Cégep de Rimouski (2.886) → Cégep de Rimouski
+ca · nombre de la ficha · Cégep de Rivière-du-Loup (1.359) → Cégep de Rivière-du-Loup
+ca · nombre de la ficha · Cégep de Sainte-Foy (8.514) → Cegep de Sainte Foy
+ca · nombre de la ficha · Cégep de Saint-Hyacinthe (5.523) → Cegep de Saint Hyacinthe
+ca · nombre de la ficha · Cégep Saint-Jean-sur-Richelieu (4.248) → Cégep Saint-Jean-sur-Richelieu
+ca · nombre de la ficha · Cégep de Saint-Jérôme (5.502) → Cegep de Saint Jerome
+ca · nombre de la ficha · Cégep de Saint-Laurent (4.350) → Cégep de Saint-Laurent
+ca · nombre de la ficha · Cégep de Sept-Îles (822) → Cegep de Sept Iles
+ca · nombre de la ficha · Cégep de Shawinigan (1.725) → Cégep de Shawinigan
+ca · nombre de la ficha · Cégep de Sherbrooke (6.288) → Cégep de Sherbrooke
+ca · nombre de la ficha · Cégep de Trois-Rivières (4.710) → Cegep de Trois-Rivieres
+ca · nombre de la ficha · Cégep de Valleyfield (3.045) → Cégep de Valleyfield
+ca · nombre de la ficha · Cégep de Victoriaville (2.409) → Cegep de Victoriaville
+ca · nombre de la ficha · Cégep du Vieux Montréal (7.074) → Cégep du Vieux Montréal
+ca · nombre de la ficha · Cégep Marie-Victorin (5.745) → Cégep Marie-Victorin
+ca · nombre de la ficha · Collège Jean-de-Brébeuf (1.707) → Collège Jean-de-Brébeuf
+ca · nombre de la ficha · Collège Laflèche (1.254) → Collège Laflèche
+ca · nombre de la ficha · Marianopolis College (1.971) → Marianopolis College
+ca · nombre de la ficha · Collège Mérici (630) → Collège Mérici
+ca · nombre de la ficha · Institut de tourisme et d'hôtellerie du Québec (423) → Institut de tourisme et d'hôtellerie du Québec
+ca · nombre de la ficha · Collège d'Alma (1.455) → Collège d'Alma
+ca · nombre de la ficha · École nationale de Cirque (84) → National Circus School
+ca · nombre de la ficha · Brock University (18.909) → Brock University
+ca · nombre de la ficha · Carleton University (30.696) → Carleton University
+ca · nombre de la ficha · University of Guelph (34.110) → University of Guelph
+ca · nombre de la ficha · Lakehead University (9.309) → Lakehead University
+ca · nombre de la ficha · Laurentian University (8.232) → Laurentian University
+ca · nombre de la ficha · McMaster University (38.178) → McMaster University
+ca · nombre de la ficha · Nipissing University (5.595) → Nipissing University
+ca · nombre de la ficha · Queen's University (35.613) → Queen's University
+ca · nombre de la ficha · Toronto Metropolitan University (48.447) → Toronto Metropolitan University
+ca · nombre de la ficha · University of Toronto (102.165) → University of Toronto
+ca · nombre de la ficha · Trent University (13.767) → Trent University
+ca · nombre de la ficha · University of Waterloo (41.445) → University of Waterloo
+ca · nombre de la ficha · Western University (45.165) → Western University
+ca · nombre de la ficha · Wilfrid Laurier University (23.214) → Wilfrid Laurier University
+ca · nombre de la ficha · University of Windsor (16.974) → University of Windsor
+ca · nombre de la ficha · York University (53.127) → York University
+ca · nombre de la ficha · OCAD University (5.058) → OCAD University
+ca · nombre de la ficha · Ontario Tech University (12.453) → Ontario Tech University
+ca · nombre de la ficha · Algoma University (6.243) → Algoma University
+ca · nombre de la ficha · Université de l'Ontario français (354) → Université de l'Ontario français
+ca · nombre de la ficha · Université de Hearst (327) → Université de Hearst
+ca · nombre de la ficha · Algonquin College of Applied Arts and Technology (24.666) → Algonquin College
+ca · nombre de la ficha · Cambrian College (11.541) → Cambrian College
+ca · nombre de la ficha · Centennial College of Applied Arts and Technology (22.227) → Centennial College
+ca · nombre de la ficha · Conestoga College Institute of Technology and Advanced Learning (35.499) → Conestoga College
+ca · nombre de la ficha · Durham College of Applied Arts and Technology (16.863) → Durham College
+ca · nombre de la ficha · George Brown College of Applied Arts and Technology (30.321) → George Brown College
+ca · nombre de la ficha · Loyalist College of Applied Arts and Technology (8.277) → Loyalist College
+ca · nombre de la ficha · Mohawk College of Applied Arts and Technology (20.511) → Mohawk College
+ca · nombre de la ficha · Niagara College of Applied Arts and Technology (15.537) → Niagara College
+ca · nombre de la ficha · Humber College Institute of Technology and Advanced Learning (27.876) → Humber Polytechnic
+ca · nombre de la ficha · St. Clair College of Applied Arts and Technology (15.519) → St. Clair College
+ca · nombre de la ficha · Sault College of Applied Arts and Technology (4.380) → Sault College
+ca · nombre de la ficha · Seneca College of Applied Arts and Technology (31.911) → Seneca Polytechnic
+ca · nombre de la ficha · Sheridan College Institute of Technology and Advanced Learning (26.907) → Sheridan College
+ca · nombre de la ficha · Northern Ontario School of Medicine University (525) → NOSM University
+ca · nombre de la ficha · Brandon University (3.534) → Brandon University
+ca · nombre de la ficha · Canadian Mennonite University (561) → Canadian Mennonite University
+ca · nombre de la ficha · Booth University College (408) → Booth University College
+ca · nombre de la ficha · University of Manitoba (31.965) → University of Manitoba
+ca · nombre de la ficha · University of Winnipeg (10.101) → University of Winnipeg (The)
+ca · nombre de la ficha · Providence University College and Theological Seminary (450) → Providence University College and Theological Seminary
+ca · nombre de la ficha · Assiniboine Community College (3.435) → Assiniboine Community College
+ca · nombre de la ficha · University College of the North (1.176) → University College of the North
+ca · nombre de la ficha · University of Regina (16.989) → University of Regina
+ca · nombre de la ficha · University of Saskatchewan (23.283) → University of Saskatchewan
+ca · nombre de la ficha · Saskatchewan Polytechnic (16.716) → Saskatchewan Polytechnic
+ca · nombre de la ficha · University of Alberta (46.623) → University of Alberta
+ca · nombre de la ficha · Athabasca University (16.023) → Athabasca University
+ca · nombre de la ficha · University of Calgary (39.360) → University of Calgary
+ca · nombre de la ficha · Burman University (354) → Burman University
+ca · nombre de la ficha · Concordia University of Edmonton (2.574) → Concordia University of Edmonton
+ca · nombre de la ficha · University of Lethbridge (8.763) → University of Lethbridge
+ca · nombre de la ficha · The King's University (825) → The King's University
+ca · nombre de la ficha · St. Mary's University (975) → St. Mary's University
+ca · nombre de la ficha · Ambrose University (570) → Ambrose University
+ca · nombre de la ficha · Grant MacEwan University (16.974) → MacEwan University
+ca · nombre de la ficha · Mount Royal University (14.763) → Mount Royal University
+ca · nombre de la ficha · Alberta University of the Arts (1.236) → Alberta University of the Arts
+ca · nombre de la ficha · Bow Valley College (8.970) → Bow Valley College
+ca · nombre de la ficha · Olds College (2.415) → Olds College
+ca · nombre de la ficha · Lakeland College (2.706) → Lakeland College
+ca · nombre de la ficha · Northwestern Polytechnic (2.070) → Northwestern Polytechnic
+ca · nombre de la ficha · Lethbridge Polytechnic (5.232) → Lethbridge Polytechnic
+ca · nombre de la ficha · Medicine Hat College (2.412) → Medicine Hat College
+ca · nombre de la ficha · Keyano College (2.622) → Keyano College
+ca · nombre de la ficha · Red Deer Polytechnic (4.752) → Red Deer Polytechnic
+ca · nombre de la ficha · Northern Alberta Institute of Technology (15.342) → Northern Alberta Institute of Technology
+ca · nombre de la ficha · Southern Alberta Institute of Technology (16.089) → SAIT Polytechnic
+ca · nombre de la ficha · NorQuest College (10.872) → NorQuest College
+ca · nombre de la ficha · University of British Columbia (61.041) → University of British Columbia (The)
+ca · nombre de la ficha · University of Northern British Columbia (3.312) → University of Northern British Columbia
+ca · nombre de la ficha · Royal Roads University (2.271) → Royal Roads University
+ca · nombre de la ficha · Simon Fraser University (30.915) → Simon Fraser University
+ca · nombre de la ficha · University of Victoria (21.687) → University of Victoria
+ca · nombre de la ficha · Justice Institute of British Columbia (7.053) → Justice Institute of British Columbia
+ca · nombre de la ficha · British Columbia Institute of Technology (22.893) → British Columbia Institute of Technology
+ca · nombre de la ficha · College of New Caledonia (3.999) → College of New Caledonia
+ca · nombre de la ficha · Douglas College (16.290) → Douglas College
+ca · nombre de la ficha · Selkirk College (3.234) → Selkirk College
+ca · nombre de la ficha · Vancouver Community College (8.469) → Vancouver Community College
+ca · nombre de la ficha · Northern Lights College (1.764) → Northern Lights College
+ca · nombre de la ficha · Camosun College (8.859) → Camosun College
+ca · nombre de la ficha · North Island College (2.976) → North Island College
+ca · nombre de la ficha · Coast Mountain College (1.269) → Coast Mountain College
+ca · nombre de la ficha · College of the Rockies (3.492) → College of the Rockies
+ca · nombre de la ficha · Nicola Valley Institute of Technology (669) → Nicola Valley Institute of Technology
+ca · nombre de la ficha · Langara College (13.350) → Langara College
+ca · nombre de la ficha · Thompson Rivers University (21.834) → Thompson Rivers University
+ca · nombre de la ficha · Capilano University (9.042) → Capilano University
+ca · nombre de la ficha · Okanagan College (10.251) → Okanagan College
+ca · nombre de la ficha · Vancouver Island University (8.796) → Vancouver Island University
+ca · nombre de la ficha · Emily Carr University of Art and Design (2.850) → Emily Carr University of Art + Design
+ca · nombre de la ficha · Kwantlen Polytechnic University (13.587) → Kwantlen Polytechnic University
+ca · nombre de la ficha · University of the Fraser Valley (12.024) → University of the Fraser Valley
+ca · nombre de la ficha · Yukon University (831) → Yukon University
+ca · nombre de la ficha · Aurora College (324) → Aurora College
+ca · nombre de la ficha · Nunavut Arctic College (393) → Nunavut Arctic College
+pe · código oficial · UNIVERSIDAD NACIONAL MAYOR DE SAN MARCOS (Licenciada por SUNEDU (10 años, hasta 10/4/2028)) → Universidad Nacional Mayor de San Marcos
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN CRISTÓBAL DE HUAMANGA (Licenciada por SUNEDU (6 años, hasta 1/6/2024)) → Universidad Nacional de San Cristóbal de Huamanga
+pe · código oficial · UNIVERSIDAD NACIONAL DE TRUJILLO (Licenciada por SUNEDU (8 años, hasta 21/9/2026)) → Universidad Nacional de Trujillo
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN AGUSTÍN DE AREQUIPA (Licenciada por SUNEDU (10 años, hasta 27/8/2028)) → Universidad Nacional de San Agustín de Arequipa
+pe · código oficial · UNIVERSIDAD NACIONAL DE INGENIERÍA (Licenciada por SUNEDU (10 años, hasta 28/11/2027)) → Universidad Nacional de Ingeniería
+pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA LA MOLINA (Licenciada por SUNEDU (8 años, hasta 20/3/2025)) → Universidad Nacional Agraria La Molina
+pe · código oficial · PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ (Licenciada por SUNEDU (10 años, hasta 5/7/2026)) → Pontificia Universidad Católica del Perú
+pe · código oficial · UNIVERSIDAD NACIONAL DE LA AMAZONÍA PERUANA (Licenciada por SUNEDU (8 años, hasta 7/2/2027)) → Universidad Nacional de la Amazonía Peruana
+pe · código oficial · UNIVERSIDAD NACIONAL DEL ALTIPLANO (Licenciada por SUNEDU (6 años, hasta 5/1/2024)) → Universidad Nacional del Altiplano
+pe · código oficial · UNIVERSIDAD PERUANA CAYETANO HEREDIA (Licenciada por SUNEDU (10 años, hasta 26/7/2026)) → Universidad Peruana Cayetano Heredia
+pe · código oficial · UNIVERSIDAD CATÓLICA DE SANTA MARÍA (Licenciada por SUNEDU (6 años, hasta 4/1/2024)) → Universidad Católica de Santa María
+pe · código oficial · UNIVERSIDAD NACIONAL DE CAJAMARCA (Licenciada por SUNEDU (6 años, hasta 23/7/2024)) → Universidad Nacional de Cajamarca
+pe · código oficial · UNIVERSIDAD DEL PACÍFICO (Licenciada por SUNEDU (8 años, hasta 26/7/2024)) → Universidad del Pacífico
+pe · código oficial · UNIVERSIDAD DE LIMA (Licenciada por SUNEDU (6 años, hasta 11/7/2022)) → Universidad de Lima
+pe · código oficial · UNIVERSIDAD DE SAN MARTÍN DE PORRES (Licenciada por SUNEDU (6 años, hasta 10/8/2023)) → Universidad de San Martín de Porres
+pe · código oficial · UNIVERSIDAD FEMENINA DEL SAGRADO CORAZÓN (Licenciada por SUNEDU (6 años, hasta 15/12/2022)) → Universidad Femenina del Sagrado Corazón
+pe · código oficial · UNIVERSIDAD DE PIURA (Licenciada por SUNEDU (8 años, hasta 26/1/2025)) → Universidad de Piura
+pe · código oficial · UNIVERSIDAD RICARDO PALMA (Licenciada por SUNEDU (6 años, hasta 30/12/2022)) → Universidad Ricardo Palma
+pe · código oficial · UNIVERSIDAD NACIONAL JORGE BASADRE GROHMANN (Licenciada por SUNEDU (6 años, hasta 18/6/2024)) → Universidad Nacional Jorge Basadre Grohmann
+pe · código oficial · UNIVERSIDAD NACIONAL SANTIAGO ANTÚNEZ DE MAYOLO (Licenciada por SUNEDU (6 años, hasta 3/1/2025)) → Universidad Nacional Santiago Antúnez de Mayolo
+pe · código oficial · UNIVERSIDAD NACIONAL DE UCAYALI (Licenciada por SUNEDU (6 años, hasta 19/11/2024)) → Universidad Nacional de Ucayali
+pe · código oficial · UNIVERSIDAD PERUANA UNIÓN (Licenciada por SUNEDU (6 años, hasta 11/6/2024)) → Universidad Peruana Unión
+pe · código oficial · UNIVERSIDAD ANDINA DEL CUSCO (Licenciada por SUNEDU (6 años, hasta 28/12/2023)) → Universidad Andina del Cusco
+pe · código oficial · UNIVERSIDAD PRIVADA DE TACNA (Licenciada por SUNEDU (6 años, hasta 30/11/2023)) → Universidad Privada de Tacna
+pe · código oficial · UNIVERSIDAD PRIVADA ANTENOR ORREGO (Licenciada por SUNEDU (6 años, hasta 3/4/2024)) → Universidad Privada Antenor Orrego
+pe · código oficial · UNIVERSIDAD MARCELINO CHAMPAGNAT (Licenciada por SUNEDU (6 años, hasta 11/10/2023)) → Universidad Marcelino Champagnat
+pe · código oficial · UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S.A.C. (Licenciada por SUNEDU (6 años, hasta 5/10/2023)) → Universidad Peruana de Ciencias Aplicadas
+pe · código oficial · UNIVERSIDAD PRIVADA DEL NORTE S.A.C. (Licenciada por SUNEDU (6 años, hasta 13/11/2023)) → Universidad Privada del Norte S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA SAN PABLO (Licenciada por SUNEDU (6 años, hasta 21/10/2023)) → Universidad Católica San Pablo
+pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL SUR S.A.C. (Licenciada por SUNEDU (6 años, hasta 8/5/2024)) → Universidad Científica del Sur S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA SANTO TORIBIO DE MOGROVEJO (Licenciada por SUNEDU (6 años, hasta 23/3/2024)) → Universidad Católica Santo Toribio de Mogrovejo
+pe · código oficial · UNIVERSIDAD CATÓLICA SEDES SAPIENTIAE (Licenciada por SUNEDU (6 años, hasta 13/9/2024)) → Universidad Católica Sedes Sapientiae
+pe · código oficial · UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS (Licenciada por SUNEDU (6 años, hasta 27/9/2023)) → Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas
+pe · código oficial · UNIVERSIDAD ESAN (Licenciada por SUNEDU (6 años, hasta 9/4/2024)) → Universidad Esan
+pe · código oficial · UNIVERSIDAD ANTONIO RUIZ DE MONTOYA (Licenciada por SUNEDU (6 años, hasta 2/6/2023)) → Universidad Antonio Ruiz de Montoya
+pe · código oficial · UNIVERSIDAD PARA EL DESARROLLO ANDINO (Licenciada por SUNEDU (6 años, hasta 27/9/2022)) → Universidad para el Desarrollo Andino
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA AMAZONÍA (Licenciada por SUNEDU (6 años, hasta 1/10/2024)) → Universidad Nacional Intercultural de la Amazonía
+pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ MARÍA ARGUEDAS (Licenciada por SUNEDU (6 años, hasta 3/10/2023)) → Universidad Nacional José María Arguedas
+pe · código oficial · UNIVERSIDAD NACIONAL DE MOQUEGUA (Licenciada por SUNEDU (6 años, hasta 9/1/2024)) → Universidad Nacional de Moquegua
+pe · código oficial · UNIVERSIDAD AUTÓNOMA DEL PERÚ S.A.C. (Licenciada por SUNEDU (6 años, hasta 30/7/2024)) → Universidad Autónoma del Perú S.A.C.
+pe · código oficial · ASOCIACIÓN CIVIL UNIVERSIDAD DE CIENCIAS Y HUMANIDADES (Licenciada por SUNEDU (6 años, hasta 20/11/2023)) → Asociación Civil Universidad de Ciencias y Humanidades
+pe · código oficial · UNIVERSIDAD NACIONAL DE JULIACA (Licenciada por SUNEDU (6 años, hasta 3/9/2024)) → Universidad Nacional de Juliaca
+pe · código oficial · UNIVERSIDAD JAIME BAUSATE Y MEZA (Licenciada por SUNEDU (6 años, hasta 19/6/2024)) → Universidad Jaime Bausate y Meza
+pe · código oficial · UNIVERSIDAD NACIONAL DE JAÉN (Licenciada por SUNEDU (6 años, hasta 19/1/2024)) → Universidad Nacional de Jaén
+pe · código oficial · UNIVERSIDAD LE CORDON BLEU S.A.C. (Licenciada por SUNEDU (6 años, hasta 19/11/2024)) → Universidad Le Cordon Bleu S.A.C.
+pe · código oficial · UNIVERSIDAD DE CIENCIAS Y ARTES DE AMÉRICA LATINA S.A.C. (Licenciada por SUNEDU (6 años, hasta 11/10/2022)) → Universidad de Ciencias y Artes de América Latina S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE CHOTA (Licenciada por SUNEDU (6 años, hasta 12/12/2024)) → Universidad Nacional Autónoma de Chota
+pe · código oficial · UNIVERSIDAD NACIONAL DE BARRANCA (Licenciada por SUNEDU (6 años, hasta 30/5/2024)) → Universidad Nacional de Barranca
+pe · código oficial · UNIVERSIDAD NACIONAL DE CAÑETE (Licenciada por SUNEDU (6 años, hasta 13/9/2024)) → Universidad Nacional de Cañete
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL FABIOLA SALAZAR LEGUÍA DE BAGUA (Licenciada por SUNEDU (6 años, hasta 21/8/2024)) → Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE LA SELVA CENTRAL JUAN SANTOS ATAHUALPA (Licenciada por SUNEDU (6 años, hasta 26/3/2024)) → Universidad Nacional Intercultural de la Selva Central Juan Santos Atahualpa
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE ALTO AMAZONAS (Licenciada por SUNEDU (6 años, hasta 5/7/2024)) → Universidad Nacional Autónoma de Alto Amazonas
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA ALTOANDINA DE TARMA (Licenciada por SUNEDU (6 años, hasta 22/10/2024)) → Universidad Nacional Autónoma Altoandina de Tarma
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE HUANTA (Licenciada por SUNEDU (6 años, hasta 21/4/2023)) → Universidad Nacional Autónoma de Huanta
+pe · código oficial · UNIVERSIDAD DE INGENIERÍA Y TECNOLOGÍA (Licenciada por SUNEDU (6 años, hasta 23/3/2022)) → Universidad de Ingeniería y Tecnología
+pe · código oficial · UNIVERSIDAD LA SALLE (Licenciada por SUNEDU (6 años, hasta 23/1/2024)) → Universidad la Salle
+pe · código oficial · UNIVERSIDAD MARÍA AUXILIADORA S.A.C. (Licenciada por SUNEDU (6 años, hasta 22/10/2024)) → Universidad María Auxiliadora S.A.C.
+pe · código oficial · UNIVERSIDAD CONTINENTAL S.A.C. (Licenciada por SUNEDU (6 años, hasta 14/8/2024)) → Universidad Continental S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL TECNOLÓGICA DE LIMA SUR (Licenciada por SUNEDU (6 años, hasta 25/6/2024)) → Universidad Nacional Tecnológica de Lima Sur
+pe · código oficial · UNIVERSIDAD NACIONAL TECNOLÓGICA DE SAN JUAN DE LURIGANCHO (Sin licencia de SUNEDU) → Universidad Nacional Tecnológica de San Juan de Lurigancho
+pe · código oficial · UNIVERSIDAD AUTÓNOMA MUNICIPAL DE LOS OLIVOS (Sin licencia de SUNEDU) → Universidad Autónoma Municipal de los Olivos
+pe · código oficial · UNIVERSIDAD NACIONAL AUTÓNOMA DE TAYACAJA DANIEL HERNÁNDEZ MORILLO (Licenciada por SUNEDU (6 años, hasta 19/2/2025)) → Universidad Nacional Autónoma de Tayacaja Daniel Hernández Morillo
+pe · código oficial · UNIVERSIDAD NACIONAL CIRO ALEGRÍA (Licenciada por SUNEDU (6 años, hasta 5/10/2029)) → Universidad Nacional Ciro Alegría
+pe · código oficial · UNIVERSIDAD SEMINARIO EVANGÉLICO DE LIMA (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Seminario Evangélico de Lima
+pe · código oficial · UNIVERSIDAD SEMINARIO BÍBLICO ANDINO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Seminario Bíblico Andino
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD DEL CUSCO (Licenciada por SUNEDU (8 años, hasta 7/5/2027)) → Universidad Nacional de San Antonio Abad del Cusco
+pe · código oficial · UNIVERSIDAD NACIONAL SAN LUIS GONZAGA (Licenciada por SUNEDU (6 años, hasta 14/1/2028)) → Universidad Nacional San Luis Gonzaga
+pe · código oficial · UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ (Licenciada por SUNEDU (6 años, hasta 4/3/2025)) → Universidad Nacional del Centro del Perú
+pe · código oficial · UNIVERSIDAD NACIONAL DE PIURA (Licenciada por SUNEDU (6 años, hasta 8/5/2025)) → Universidad Nacional de Piura
+pe · código oficial · UNIVERSIDAD NACIONAL FEDERICO VILLARREAL (Licenciada por SUNEDU (6 años, hasta 11/3/2026)) → Universidad Nacional Federico Villarreal
+pe · código oficial · UNIVERSIDAD NACIONAL AGRARIA DE LA SELVA (Licenciada por SUNEDU (6 años, hasta 2/9/2025)) → Universidad Nacional Agraria de la Selva
+pe · código oficial · UNIVERSIDAD NACIONAL HERMILIO VALDIZÁN DE HUÁNUCO (Licenciada por SUNEDU (6 años, hasta 31/7/2025)) → Universidad Nacional Hermilio Valdizán de Huánuco
+pe · código oficial · UNIVERSIDAD INCA GARCILASO DE LA VEGA ASOCIACIÓN CIVIL (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Inca Garcilaso de la Vega Asociación Civil
+pe · código oficial · UNIVERSIDAD NACIONAL DE EDUCACIÓN ENRIQUE GUZMÁN Y VALLE (Licenciada por SUNEDU (6 años, hasta 13/12/2025)) → Universidad Nacional de Educación Enrique Guzmán y Valle
+pe · código oficial · UNIVERSIDAD NACIONAL DANIEL ALCIDES CARRIÓN (Licenciada por SUNEDU (6 años, hasta 22/8/2025)) → Universidad Nacional Daniel Alcides Carrión
+pe · código oficial · UNIVERSIDAD NACIONAL DEL CALLAO (Licenciada por SUNEDU (6 años, hasta 24/12/2025)) → Universidad Nacional del Callao
+pe · código oficial · UNIVERSIDAD NACIONAL JOSÉ FAUSTINO SÁNCHEZ CARRIÓN (Licenciada por SUNEDU (6 años, hasta 28/1/2026)) → Universidad Nacional José Faustino Sánchez Carrión
+pe · código oficial · UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO (Licenciada por SUNEDU (6 años, hasta 8/6/2029)) → Universidad Nacional Pedro Ruiz Gallo
+pe · código oficial · UNIVERSIDAD NACIONAL DE SAN MARTÍN (Licenciada por SUNEDU (6 años, hasta 6/5/2025)) → Universidad Nacional de San Martín
+pe · código oficial · UNIVERSIDAD ANDINA NÉSTOR CÁCERES VELÁSQUEZ (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Andina Néstor Cáceres Velásquez
+pe · código oficial · UNIVERSIDAD PERUANA LOS ANDES (Licenciada por SUNEDU (6 años, hasta 18/2/2026)) → Universidad Peruana los Andes
+pe · código oficial · UNIVERSIDAD TECNOLÓGICA DE LOS ANDES (Licenciada por SUNEDU (6 años, hasta 1/3/2026)) → Universidad Tecnológica de los Andes
+pe · código oficial · UNIVERSIDAD NACIONAL DE TUMBES (Licenciada por SUNEDU (6 años, hasta 3/12/2025)) → Universidad Nacional de Tumbes
+pe · código oficial · UNIVERSIDAD NACIONAL DEL SANTA (Licenciada por SUNEDU (6 años, hasta 14/3/2025)) → Universidad Nacional del Santa
+pe · código oficial · UNIVERSIDAD PARTICULAR DE CHICLAYO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Particular de Chiclayo
+pe · código oficial · UNIVERSIDAD DE HUÁNUCO (Licenciada por SUNEDU (6 años, hasta 7/6/2025)) → Universidad de Huánuco
+pe · código oficial · UNIVERSIDAD NACIONAL DE HUANCAVELICA (Licenciada por SUNEDU (6 años, hasta 3/7/2025)) → Universidad Nacional de Huancavelica
+pe · código oficial · UNIVERSIDAD CÉSAR VALLEJO S.A.C. (Licenciada por SUNEDU (6 años, hasta 11/6/2025)) → Universidad César Vallejo S.A.C.
+pe · código oficial · UNIVERSIDAD ALAS PERUANAS S.A. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Alas Peruanas S.A.
+pe · código oficial · UNIVERSIDAD PRIVADA NORBERT WIENER S.A. (Licenciada por SUNEDU (6 años, hasta 11/12/2025)) → Universidad Privada Norbert Wiener S.A.
+pe · código oficial · UNIVERSIDAD TECNOLÓGICA DEL PERÚ S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2025)) → Universidad Tecnológica del Perú S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA ANTONIO GUILLERMO URRELO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Antonio Guillermo Urrelo S.A.C.
+pe · código oficial · UNIVERSIDAD SEÑOR DE SIPÁN S.A.C. (Licenciada por SUNEDU (6 años, hasta 3/1/2026)) → Universidad Señor de Sipán S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL AMAZÓNICA DE MADRE DE DIOS (Licenciada por SUNEDU (6 años, hasta 14/10/2025)) → Universidad Nacional Amazónica de Madre de Dios
+pe · código oficial · UNIVERSIDAD NACIONAL MICAELA BASTIDAS DE APURÍMAC (Licenciada por SUNEDU (6 años, hasta 5/2/2026)) → Universidad Nacional Micaela Bastidas de Apurímac
+pe · código oficial · UNIVERSIDAD PERUANA DE LAS AMÉRICAS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de las Américas S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DE CIENCIAS E INFORMÁTICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Ciencias e Informática S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA TELESUP S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Telesup S.A.C.
+pe · código oficial · UNIVERSIDAD SAN PEDRO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad San Pedro
+pe · código oficial · UNIVERSIDAD JOSÉ CARLOS MARIÁTEGUI (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad José Carlos Mariátegui
+pe · código oficial · UNIVERSIDAD CIENTÍFICA DEL PERÚ (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Científica del Perú
+pe · código oficial · UNIVERSIDAD CATÓLICA LOS ÁNGELES DE CHIMBOTE (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Católica los Ángeles de Chimbote
+pe · código oficial · UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA S.A.C. (Licenciada por SUNEDU (6 años, hasta 7/11/2025)) → Universidad Privada San Juan Bautista S.A.C.
+pe · código oficial · UNIVERSIDAD CATÓLICA DE TRUJILLO BENEDICTO XVI (Licenciada por SUNEDU (6 años, hasta 25/2/2025)) → Universidad Católica de Trujillo Benedicto XVI
+pe · código oficial · UNIVERSIDAD PRIVADA SERGIO BERNALES S.A. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Sergio Bernales S.A.
+pe · código oficial · UNIVERSIDAD PRIVADA DE PUCALLPA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de Pucallpa S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA DE TRUJILLO (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de Trujillo
+pe · código oficial · UNIVERSIDAD PRIVADA SAN CARLOS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada San Carlos S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA SIMÓN BOLÍVAR S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Simón Bolívar S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DEL ORIENTE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana del Oriente S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA JUAN MEJÍA BACA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Juan Mejía Baca S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DEL CENTRO (Licenciada por SUNEDU (6 años, hasta 18/7/2030)) → Universidad Peruana del Centro
+pe · código oficial · UNIVERSIDAD PRIVADA ARZOBISPO LOAYZA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Arzobispo Loayza S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA DE HUANCAYO FRANKLIN ROOSEVELT S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2025)) → Universidad Privada de Huancayo Franklin Roosevelt S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL DE FRONTERA (Licenciada por SUNEDU (6 años, hasta 10/4/2025)) → Universidad Nacional de Frontera
+pe · código oficial · UNIVERSIDAD CIENCIAS DE LA SALUD S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Ciencias de la Salud S.A.C.
+pe · código oficial · UNIVERSIDAD DE AYACUCHO FEDERICO FROEBEL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad de Ayacucho Federico Froebel S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA AUSTRAL DEL CUSCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Austral del Cusco S.A.C.
+pe · código oficial · UNIVERSIDAD AUTÓNOMA SAN FRANCISCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Autónoma San Francisco S.A.C.
+pe · código oficial · UNIVERSIDAD SAN ANDRÉS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad San Andrés S.A.C.
+pe · código oficial · UNIVERSIDAD INTERAMERICANA PARA EL DESARROLLO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Interamericana para el Desarrollo S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA JUAN PABLO II S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Juan Pablo II S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA LEONARDO DA VINCI S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Leonardo da Vinci S.A.C.
+pe · código oficial · UNIVERSIDAD NACIONAL INTERCULTURAL DE QUILLABAMBA (Licenciada por SUNEDU (6 años, hasta 3/7/2025)) → Universidad Nacional Intercultural de Quillabamba
+pe · código oficial · UNIVERSIDAD LATINOAMERICANA CIMA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Latinoamericana Cima S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA AUTÓNOMA DEL SUR S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Autónoma del Sur S.A.C.
+pe · código oficial · UNIVERSIDAD SANTO DOMINGO DE GUZMÁN S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Santo Domingo de Guzmán S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA LÍDER PERUANA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Líder Peruana S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA PERUANO ALEMANA S.A.C. (Licenciada por SUNEDU (6 años, hasta 5/8/2025)) → Universidad Privada Peruano Alemana S.A.C.
+pe · código oficial · UNIVERSIDAD GLOBAL DEL CUSCO S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Global del Cusco S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA SANTO TOMÁS DE AQUINO DE CIENCIA E INTEGRACIÓN S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana Santo Tomás de Aquino de Ciencia e Integración S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA SISE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada Sise S.A.C.
+pe · código oficial · GRUPO EDUCATIVO UNIVERSIDAD PRIVADA DE ICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Grupo Educativo Universidad Privada de Ica S.A.C.
+pe · código oficial · UNIVERSIDAD AUTÓNOMA DE ICA S.A.C. (Licenciada por SUNEDU (6 años, hasta 12/6/2026)) → Universidad Autónoma de Ica S.A.C.
+pe · código oficial · UNIVERSIDAD PRIVADA DE LA SELVA PERUANA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Privada de la Selva Peruana S.A.C.
+pe · código oficial · UNIVERSIDAD POLITÉCNICA AMAZÓNICA S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Politécnica Amazónica S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DE INTEGRACIÓN GLOBAL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Integración Global S.A.C.
+pe · código oficial · UNIVERSIDAD DE LAMBAYEQUE S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad de Lambayeque S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DE ARTE ORVAL S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Arte Orval S.A.C.
+pe · código oficial · UNIVERSIDAD PERUANA DE INVESTIGACIÓN Y NEGOCIOS S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Peruana de Investigación y Negocios S.A.C.
+pe · código oficial · UNIVERSIDAD MARÍTIMA DEL PERÚ S.A.C. (Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese) → Universidad Marítima del Perú S.A.C.
+pe · código oficial · FACULTAD DE TEOLOGÍA PONTIFICIA Y CIVIL DE LIMA (Licenciada por SUNEDU (6 años, hasta 14/3/2026)) → Facultad de Teología Pontificia y Civil de Lima
+pe · código oficial · UNIVERSIDAD SAN IGNACIO DE LOYOLA S.R.L. (Licenciada por SUNEDU (6 años, hasta 9/10/2023)) → Universidad San Ignacio de Loyola S.R.L.
