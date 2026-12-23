@@ -1,133 +1,305 @@
 
-== ar ==
-  AR anuario elegido: «Adelanto Anuario 2024» https://www.argentina.gob.ar/sites/default/files/2020/04/adelanto_anuario_24_14-08.zip
-  AR C 2.1.5a: «Cuadro 2.1.5a - Estudiantes, nuevos inscriptos, reinscriptos y egresados de títulos de pregrado y grado por género (1) según institución. Instituciones de gesti» · 68 instituciones · columnas [('', ''), ('', ''), ('ESTUDIANTES', 'TOTAL'), ('ESTUDIANTES', 'VARONES'), ('ESTUDIANTES', 'MUJERES'), ('NUEVOS INSCRIPTOS', 'TOTAL'), ('NUEVOS INSCRIPTOS', 'VARONES'), ('NUEVOS INSCRIPTOS', 'MUJERES'), ('REINSCRIPTOS', 'TOTAL'), ('REINSCRIPTOS', 'VARONES'), ('REINSCRIPTOS', 'MUJERES'), ('EGRESADOS', 'TOTAL'), ('EGRESADOS', 'VARONES'), ('EGRESADOS', 'MUJERES')]
-  AR C2.2.5a: «Cuadro 2.2.5 a - Estudiantes, nuevos inscriptos, reinscriptos y egresados de títulos de pregrado y grado por género (1) según institución. Instituciones de gest» · 57 instituciones · columnas [('', ''), ('', ''), ('ESTUDIANTES', 'TOTAL'), ('ESTUDIANTES', 'VARONES'), ('ESTUDIANTES', 'MUJERES'), ('NUEVOS INSCRIPTOS', 'TOTAL'), ('NUEVOS INSCRIPTOS', 'VARONES'), ('NUEVOS INSCRIPTOS', 'MUJERES'), ('REINSCRIPTOS', 'TOTAL'), ('REINSCRIPTOS', 'VARONES'), ('REINSCRIPTOS', 'MUJERES'), ('EGRESADOS', 'TOTAL'), ('EGRESADOS', 'VARONES'), ('EGRESADOS', 'MUJERES')]
-  AR C3.1.4: doctorado en 41 instituciones
-  AR C 3.2.4.a.b: doctorado en 28 instituciones
-  AR sin ficha segura (3): priv «Cs de la Salud de la Fundación Barceló» · priv «Escuela de Medicina del Hospital Italiano» · priv «IUDPT»
-ar: 122 instituciones en la fuente (curso 2024) · 122 fichas de 164 · wikidata 0, código oficial 0, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 122 · descartadas: discrepan 0, repetido 0
+== co ==
+  CO base de los enlaces: https://snies.mineducacion.gov.co/1778/w3-propertyvalue-67252.html
+  CO bases: Administrativos 2016 → articles-391590_recurso.xlsx | Estudiantes Matriculados en primer curso 2024 → articles-425155_recurso.xlsx | Estudiantes Graduados 2022 → articles-416247_recurso.xlsx | Estudiantes Matriculados en primer curso 2021 → articles-411254_recurso.xlsx | Docentes 2017 → articles-391583_recurso.xlsx | Administrativos 2025 → articles-430283_recurso.xlsx | Estudiantes Matriculados en primer curso 2025 → articles-430140_recurso.xlsx | Metadatos bases consolidadas 2025 → articles-430144_recurso.xlsx | Estudiantes Graduados 2025 → articles-430151_recurso.xlsx | Metadatos bases consolidadas 2023 → articles-417493_recurso.xlsx | Metadatos bases consolidadas 2020 → articles-411185_recurso.xlsx | Docentes 2022 → articles-416249_recurso.xlsx | Estudiantes matriculados en primer curso 2016 → articles-391571_recurso.xlsx | Administrativos 2022 → articles-416250_recurso.xlsx | Administrativos 2017 → articles-391589_recurso.xlsx | Estudiantes inscritos 2020 → articles-406670_recurso.xlsx | Estudiantes Inscritos 2022 → articles-416246_recurso.xlsx | Estudiantes Graduados 2021 → articles-411250_recurso.xlsx | Estudiantes admitidos 2018 → articles-391563_recurso.xlsx | Estudiantes Matriculados 2023 → articles-421539_recurso.xlsx | Estudiantes admitidos 2014 → articles-391567_recurso.xlsx | Docentes 2014 → articles-391586_recurso.xlsx | Estudiantes matriculados en primer curso 2017 → articles-391570_recurso.xlsx | Docentes 2020 → articles-406665_recurso.xlsx | Estudiantes admitidos 2019 → articles-401905_recurso.xlsx | Estudiantes Matriculados 2021 → articles-411252_recurso.xlsx | Estudiantes admitidos 2015 → articles-391566_recurso.xlsx | Estudiantes Admitidos 2023 → articles-421540_recurso.xlsx | Estudiantes Admitidos 2021 → articles-411249_recurso.xlsx | Estudiantes matriculados 2014 → articles-391579_recurso.xlsx | Estudiantes matriculados 2017 → articles-391576_recurso.xlsx | Estudiantes matriculados 2018 → articles-391575_recurso.xlsx | Administrativos 2021 → articles-411247_recurso.xlsx | Estudiantes admitidos 2017 → articles-391564_recurso.xlsx | Estudiantes admitidos 2020 → articles-406666_recurso.xlsx | Docentes 2025 → articles-430146_recurso.xlsx | Estudiantes Matriculados 2022 → articles-416244_recurso.xlsx | Estudiantes matriculados 2020 → articles-406671_recurso.xlsx | Estudiantes Matriculados en primer curso 2023 → articles-421541_recurso.xlsx | Estudiantes graduados 2018 → articles-391581_recurso.xlsx | Estudiantes inscritos 2016 → articles-391559_recurso.xlsx | Estudiantes matriculados en primer curso 2019 → articles-401909_recurso.xlsx | Estudiantes inscritos 2018 → articles-391557_recurso.xlsx | Administrativos 2024 → articles-425147_recurso.xlsx | Estudiantes Inscritos 2025 → articles-430155_recurso.xlsx | Estudiantes admitidos 2016 → articles-391565_recurso.xlsx | Administrativos 2015 → articles-391591_recurso.xlsx | Docentes 2015 → articles-391585_recurso.xlsx | Docentes 2018 → articles-391582_recurso.xlsx | Estudiantes Admitidos 2023 → articles-425153_recurso.xlsx | Estudiantes Admitidos 2025 → articles-430148_recurso.xlsx | Estudiantes Inscritos 2021 → articles-411251_recurso.xlsx | Estudiantes inscritos 2015 → articles-391560_recurso.xlsx | Docentes 2023 → articles-421822_recurso.xlsx | Estudiantes Graduados 2023 → articles-421535_recurso.xlsx | Estudiantes Matriculados 2025 → articles-430149_recurso.xlsx | Docentes 2021 → articles-411248_recurso.xlsx | Docentes 2016 → articles-391584_recurso.xlsx | Estudiantes Inscritos 2024 → articles-425148_recurso.xlsx | Estudiantes matriculados 2016 → articles-391577_recurso.xlsx | Estudiantes Admitidos 2024 → articles-425154_recurso.xlsx | Estudiantes Inscritos 2023 → articles-421538_recurso.xlsx | Estudiantes inscritos 2017 → articles-391558_recurso.xlsx | Estudiantes matriculados 2015 → articles-391578_recurso.xlsx | Estudiantes matriculados en primer curso 2015 → articles-391572_recurso.xlsx | Estudiantes matriculados en primer curso 2020 → articles-406672_recurso.xlsx | Docentes 2019 → articles-401904_recurso.xlsx | Estudiantes graduados 2019 → articles-401906_recurso.xlsx | Administrativos 2020 → articles-406664_recurso.xlsx | Administrativos 2018 → articles-391588_recurso.xlsx | Estudiantes inscritos 2014 → articles-391561_recurso.xlsx | Estudiantes Graduados 2024 → articles-425146_recurso.xlsx | Estudiantes inscritos 2019 → articles-401907_recurso.xlsx | Estudiantes matriculados 2019 → articles-401908_recurso.xlsx | Administrativos 2019 → articles-401903_recurso.xlsx | Estudiantes Admitidos 2022 → articles-416248_recurso.xlsx | Estudiantes graduados 2020 → articles-408968_recurso.xlsx | Administrativos 2023 → articles-421537_recurso.xlsx | Estudiantes matriculados en primer curso 2014 → articles-391573_recurso.xlsx | Docentes 2024 → articles-425156_recurso.xlsx | Estudiantes Matriculados en primer curso 2022 → articles-416245_recurso.xlsx | Estudiantes matriculados en primer curso 2018 → articles-391569_recurso.xlsx | Metadatos bases consolidadas 2024 → articles-425145_recurso.xlsx | Administrativos 2014 → articles-391592_recurso.xlsx | Estudiantes Matriculados 2024 → articles-425151_recurso.xlsx
+  CO est «Estudiantes Matriculados 2025» https://snies.mineducacion.gov.co/1778/articles-430149_recurso.xlsx: 108334 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'MATRICULADOS']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+  CO est columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor MATRICULADOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
+  CO nue «Estudiantes Matriculados en primer curso 2025» https://snies.mineducacion.gov.co/1778/articles-430140_recurso.xlsx: 66589 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'MATRICULADOS PRIMER CURSO']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+  CO nue columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor MATRICULADOS PRIMER CURSO · sexo SEXO · nivel NIVEL DE FORMACIÓN
+  CO sol «Estudiantes Inscritos 2025» https://snies.mineducacion.gov.co/1778/articles-430155_recurso.xlsx: 79664 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'INSCRITOS']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 0, "PROGRAMA ACADÉMICO": "No aplica", "PROGRAMA ACREDITADO": "No", "ID NIVEL ACADÉMICO": 0, "NIVEL ACADÉMICO": "No aplica", "ID NIVEL DE FORMACIÓN": 0, "NIVEL DE FORMACIÓN": "No aplica", "ID MODALIDAD": 0, "MODAL
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 0, "PROGRAMA ACADÉMICO": "No aplica", "PROGRAMA ACREDITADO": "No", "ID NIVEL ACADÉMICO": 0, "NIVEL ACADÉMICO": "No aplica", "ID NIVEL DE FORMACIÓN": 0, "NIVEL DE FORMACIÓN": "No aplica", "ID MODALIDAD": 0, "MODAL
+  CO sol columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor INSCRITOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
+  CO adm «Estudiantes Admitidos 2025» https://snies.mineducacion.gov.co/1778/articles-430148_recurso.xlsx: 70020 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'ADMITIDOS']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+  CO adm columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor ADMITIDOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
+  CO tit «Estudiantes Graduados 2025» https://snies.mineducacion.gov.co/1778/articles-430151_recurso.xlsx: 48845 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'CÓDIGO SNIES DEL PROGRAMA', 'PROGRAMA ACADÉMICO', 'PROGRAMA ACREDITADO', 'ID NIVEL ACADÉMICO', 'NIVEL ACADÉMICO', 'ID NIVEL DE FORMACIÓN', 'NIVEL DE FORMACIÓN', 'ID MODALIDAD', 'MODALIDAD', 'ID ÁREA', 'ÁREA DE CONOCIMIENTO', 'ID NÚCLEO', 'NÚCLEO BÁSICO DEL CONOCIMIENTO (NBC)', 'ID CINE CAMPO AMPLIO', 'DESC CINE CAMPO AMPLIO', 'ID CINE CAMPO ESPECIFICO', 'DESC CINE CAMPO ESPECIFICO', 'ID CINE CAMPO DETALLADO', 'DESC CINE CAMPO DETALLADO', 'CÓDIGO DEL DEPARTAMENTO (PROGRAMA)', 'DEPARTAMENTO DE OFERTA DEL PROGRAMA', 'CÓDIGO DEL MUNICIPIO (PROGRAMA)', 'MUNICIPIO DE OFERTA DEL PROGRAMA', 'ID SEXO', 'SEXO', 'AÑO', 'SEMESTRE', 'GRADUADOS']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "CÓDIGO SNIES DEL PROGRAMA": 1, "PROGRAMA ACADÉMICO": "INGENIERIA AGRONOMICA", "PROGRAMA ACREDITADO": "Si", "ID NIVEL ACADÉMICO": 1, "NIVEL ACADÉMICO": "Pregrado", "ID NIVEL DE FORMACIÓN": 6, "NIVEL DE FORMACIÓN": "Universitario", "ID MODALI
+  CO tit columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor GRADUADOS · sexo SEXO · nivel NIVEL DE FORMACIÓN
+  CO pdi «Docentes 2025» https://snies.mineducacion.gov.co/1778/articles-430146_recurso.xlsx: 16319 filas · columnas: ['CÓDIGO DE LA INSTITUCIÓN', 'IES PADRE', 'INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)', 'TIPO IES', 'ID SECTOR IES', 'SECTOR IES', 'ID CARÁCTER IES', 'CARÁCTER IES', 'CÓDIGO DEL DEPARTAMENTO (IES)', 'DEPARTAMENTO DE DOMICILIO DE LA IES', 'CÓDIGO DEL MUNICIPIO IES', 'MUNICIPIO DE DOMICILIO DE LA IES', 'IES ACREDITADA', 'ID SEXO', 'SEXO DEL DOCENTE', 'ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE', 'MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE', 'ID TIEMPO DE DEDICACIÓN', 'TIEMPO DE DEDICACIÓN DEL DOCENTE', 'ID TIPO DE CONTRATO', 'TIPO DE CONTRATO', 'AÑO', 'SEMESTRE', 'DOCENTES']
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "ID SEXO": 1, "SEXO DEL DOCENTE": "Masculino", "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": 2, "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": "Doctorado", "ID TIEMPO DE DEDICACIÓN": 1, "TIEMPO DE DEDICACIÓN DEL DOCENTE": "Tiempo Completo o Exclusiv
+    ejemplo: {"CÓDIGO DE LA INSTITUCIÓN": 1101, "IES PADRE": 1101, "INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES)": "UNIVERSIDAD NACIONAL DE COLOMBIA", "TIPO IES": "Principal", "ID SECTOR IES": 1, "SECTOR IES": "Oficial", "ID CARÁCTER IES": 4, "CARÁCTER IES": "Universidad", "CÓDIGO DEL DEPARTAMENTO (IES)": 11, "DEPARTAMENTO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "CÓDIGO DEL MUNICIPIO IES": 11001, "MUNICIPIO DE DOMICILIO DE LA IES": "Bogotá, D.C.", "IES ACREDITADA": "Si", "ID SEXO": 1, "SEXO DEL DOCENTE": "Masculino", "ID MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": 2, "MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE": "Doctorado", "ID TIEMPO DE DEDICACIÓN": 1, "TIEMPO DE DEDICACIÓN DEL DOCENTE": "Tiempo Completo o Exclusiv
+  CO pdi columnas: padre IES PADRE · código CÓDIGO DE LA INSTITUCIÓN · nombre INSTITUCIÓN DE EDUCACIÓN SUPERIOR (IES) · año AÑO · semestre SEMESTRE · valor DOCENTES · sexo ID SEXO · nivel MÁXIMO NIVEL DE FORMACIÓN DEL DOCENTE
+  CO acreditadas en alta calidad: 107 · columnas del registro: ['c_digo_instituci_n', 'nombre_instituci_n', 'n_mero_identificaci_n', 'principal_seccional', 'naturaleza_jur_dica', 'sector', 'car_cter_acad_mico', 'cod_departamento', 'departamento_domicilio', 'municipio_domicilio', 'direcci_n_domicilio', 'tel_fono_domicilio', 'norma_de_creaci_n', 'fecha_norma_de_creaci_n', 'acreditada_alta_calidad', 'fecha_acreditaci_n', 'resoluci_n_de_la_acreditaci', 'vigencia_de_la_acreditaci', 'estado', 'fecha_actualizacion', 'p_gina_web']
+co: 275 instituciones en la fuente (curso 2025) · 273 fichas de 300 · wikidata 0, código oficial 272, id nacional (ETER) 0, nombre de ETER 0, nombre de la ficha 1 · descartadas: discrepan 0, repetido 0
 
 Emparejamientos (fuente → ficha):
-ar · nombre de la ficha · Universidad Nacional del Alto Uruguay (1.349) → Universidad Nacional del Alto Uruguay
-ar · nombre de la ficha · Universidad Nacional de las Artes (22.932) → Universidad Nacional de las Artes
-ar · nombre de la ficha · Universidad Nacional Arturo Jauretche (35.231) → Universidad Nacional Arturo Jauretche
-ar · nombre de la ficha · Universidad Nacional de Avellaneda (19.766) → Universidad Nacional de Avellaneda
-ar · nombre de la ficha · Universidad de Buenos Aires (304.567) → Universidad de Buenos Aires
-ar · nombre de la ficha · Universidad Nacional de Catamarca (16.452) → Universidad Nacional de Catamarca
-ar · nombre de la ficha · Universidad Nacional del Centro de la Provincia de Buenos Aires (19.269) → Universidad Nacional del Centro de la Provincia de Buenos Aires
-ar · nombre de la ficha · Universidad Nacional del Chaco Austral (17.458) → Universidad Nacional del Chaco Austral
-ar · nombre de la ficha · Universidad Nacional de Chilecito (3.680) → Universidad Nacional de Chilecito
-ar · nombre de la ficha · Universidad Nacional del Comahue (33.565) → Universidad Nacional del Comahue
-ar · nombre de la ficha · Universidad Nacional de los Comechingones (1.816) → Universidad Nacional de los Comechingones
-ar · nombre de la ficha · Universidad Nacional de Córdoba (159.928) → Universidad Nacional de Córdoba
-ar · nombre de la ficha · Universidad Nacional de Cuyo (34.098) → Universidad Nacional de Cuyo
-ar · nombre de la ficha · Universidad de la Defensa Nacional (8.492) → Universidad de la Defensa Nacional
-ar · nombre de la ficha · Universidad Nacional de Entre Ríos (25.664) → Universidad Nacional de Entre Ríos
-ar · nombre de la ficha · Universidad Nacional de Formosa (9.064) → Universidad Nacional de Formosa
-ar · nombre de la ficha · Universidad Nacional de General Sarmiento (23.325) → Universidad Nacional de General Sarmiento
-ar · nombre de la ficha · Universidad Nacional Guillermo Brown (4.830) → Universidad Nacional Guillermo Brown
-ar · nombre de la ficha · Universidad Nacional de Hurlingham (40.219) → Universidad Nacional de Hurlingham
-ar · nombre de la ficha · Universidad Nacional de José C. Paz (29.941) → Universidad Nacional de José C. Paz
-ar · nombre de la ficha · Universidad Nacional de Jujuy (32.101) → Universidad Nacional de Jujuy
-ar · nombre de la ficha · Universidad Nacional de La Matanza (47.380) → Universidad Nacional de La Matanza
-ar · nombre de la ficha · Universidad Nacional de La Pampa (14.519) → Universidad Nacional de La Pampa
-ar · nombre de la ficha · Universidad Nacional de La Plata (123.134) → Universidad Nacional de La Plata
-ar · nombre de la ficha · Universidad Nacional de La Rioja (28.048) → Universidad Nacional de La Rioja
-ar · nombre de la ficha · Universidad Nacional de Lanús (16.583) → Universidad Nacional de Lanús
-ar · nombre de la ficha · Universidad Nacional del Litoral (57.094) → Universidad Nacional del Litoral
-ar · nombre de la ficha · Universidad Nacional de Lomas de Zamora (35.247) → Universidad Nacional de Lomas de Zamora
-ar · nombre de la ficha · Universidad Nacional de Luján (23.425) → Universidad Nacional de Luján
-ar · nombre de la ficha · Universidad Nacional Madres de Plaza de Mayo (1.791) → Universidad Nacional Madres de Plaza de Mayo
-ar · nombre de la ficha · Universidad Nacional de Mar del Plata (46.845) → Universidad Nacional de Mar del Plata
-ar · nombre de la ficha · Universidad Nacional de Misiones (28.048) → Universidad Nacional de Misiones
-ar · nombre de la ficha · Universidad Nacional de Moreno (13.476) → Universidad Nacional de Moreno
-ar · nombre de la ficha · Universidad Nacional del Nordeste (64.187) → Universidad Nacional del Nordeste
-ar · nombre de la ficha · Universidad Nacional del Noroeste de la Provincia de Buenos Aires (8.767) → Universidad Nacional del Noroeste de la Provincia de Buenos Aires
-ar · nombre de la ficha · Universidad Nacional del Oeste (16.112) → Universidad Nacional del Oeste
-ar · nombre de la ficha · Universidad Nacional de la Patagonia Austral (11.910) → Universidad Nacional de la Patagonia Austral
-ar · nombre de la ficha · Universidad Nacional de la Patagonia San Juan Bosco (27.456) → Universidad Nacional de la Patagonia San Juan Bosco
-ar · nombre de la ficha · Universidad Pedagógica Nacional (3.724) → Universidad Pedagógica Nacional
-ar · nombre de la ficha · Universidad Nacional de Quilmes (32.975) → Universidad Nacional de Quilmes
-ar · nombre de la ficha · Universidad Nacional de Rafaela (3.263) → Universidad Nacional de Rafaela
-ar · nombre de la ficha · Universidad Nacional de Río Cuarto (16.868) → Universidad Nacional de Río Cuarto
-ar · nombre de la ficha · Universidad Nacional de Río Negro (13.495) → Universidad Nacional de Río Negro
-ar · nombre de la ficha · Universidad Nacional de Rosario (104.357) → Universidad Nacional de Rosario
-ar · nombre de la ficha · Universidad Nacional de Salta (38.191) → Universidad Nacional de Salta
-ar · nombre de la ficha · Universidad Nacional de San Antonio de Areco (2.522) → Universidad Nacional de San Antonio de Areco
-ar · nombre de la ficha · Universidad Nacional de San Juan (28.315) → Universidad Nacional de San Juan
-ar · nombre de la ficha · Universidad Nacional de San Luis (19.602) → Universidad Nacional de San Luis
-ar · nombre de la ficha · Universidad Nacional de General San Martín (25.340) → Universidad Nacional de General San Martín
-ar · nombre de la ficha · Universidad Nacional de Santiago del Estero (21.102) → Universidad Nacional de Santiago del Estero
-ar · nombre de la ficha · Universidad Nacional Raúl Scalabrini Ortiz (3.554) → Universidad Nacional Raúl Scalabrini Ortiz
-ar · nombre de la ficha · Universidad Nacional del Sur (27.426) → Universidad Nacional del Sur
-ar · nombre de la ficha · Universidad Tecnológica Nacional (115.196) → Universidad Tecnológica Nacional
-ar · nombre de la ficha · Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur (4.699) → Universidad Nacional de Tierra del Fuego, Antártida e Islas del Atlántico Sur
-ar · nombre de la ficha · Universidad Nacional de Tres de Febrero (18.411) → Universidad Nacional de Tres de Febrero
-ar · nombre de la ficha · Universidad Nacional de Tucumán (79.953) → Universidad Nacional de Tucumán
-ar · nombre de la ficha · Universidad Nacional de Villa María (9.469) → Universidad Nacional de Villa María
-ar · nombre de la ficha · Universidad Nacional de Villa Mercedes (3.902) → Universidad Nacional de Villa Mercedes
-ar · nombre de la ficha · Instituto Universitario de Gendarmería Nacional (3.212) → Instituto Universitario de Gendarmería Nacional
-ar · nombre de la ficha · Instituto Universitario de la Policía Federal Argentina (6.922) → Instituto Universitario de la Policía Federal Argentina
-ar · nombre de la ficha · Instituto Universitario de Seguridad Marítima (1.652) → Instituto Universitario de Seguridad Marítima
-ar · nombre de la ficha · Universidad Autónoma de Entre Ríos (32.918) → Universidad Autónoma de Entre Ríos
-ar · nombre de la ficha · Universidad del Chubut (3.457) → Universidad del Chubut
-ar · nombre de la ficha · Universidad Provincial de Ezeiza (7.510) → Universidad Provincial de Ezeiza
-ar · nombre de la ficha · Universidad Provincial de Córdoba (22.978) → Universidad Provincial de Córdoba
-ar · nombre de la ficha · Universidad Provincial de Laguna Blanca (749) → Universidad Provincial de Laguna Blanca
-ar · nombre de la ficha · Universidad Provincial del Sudoeste (2.977) → Universidad Provincial del Sudoeste
-ar · nombre de la ficha · Instituto Universitario Patagónico de las Artes (3.643) → Instituto Universitario Patagónico de las Artes
-ar · nombre de la ficha · Universidad Abierta Interamericana (30.844) → Universidad Abierta Interamericana
-ar · nombre de la ficha · Universidad del Aconcagua (8.837) → Universidad del Aconcagua
-ar · nombre de la ficha · Universidad Adventista del Plata (3.405) → Universidad Adventista del Plata
-ar · nombre de la ficha · Universidad Argentina John F. Kennedy (19.952) → Universidad Argentina John F. Kennedy
-ar · nombre de la ficha · Universidad Argentina de la Empresa (59.699) → Universidad Argentina de la Empresa
-ar · nombre de la ficha · Universidad Atlántida Argentina (3.469) → Universidad Atlántida Argentina
-ar · nombre de la ficha · Universidad Austral (5.020) → Universidad Austral
-ar · nombre de la ficha · Universidad de Belgrano (14.232) → Universidad de Belgrano
-ar · nombre de la ficha · Universidad Blas Pascal (7.521) → Universidad Blas Pascal
-ar · nombre de la ficha · Universidad CAECE (3.529) → Universidad CAECE
-ar · nombre de la ficha · Universidad del CEMA (1.718) → Universidad del CEMA
-ar · nombre de la ficha · Universidad Católica Argentina (22.383) → Universidad Católica Argentina
-ar · nombre de la ficha · Universidad Católica de Cuyo (11.259) → Universidad Católica de Cuyo
-ar · nombre de la ficha · Universidad Católica de Córdoba (9.542) → Universidad Católica de Córdoba
-ar · nombre de la ficha · Universidad Católica de La Plata (7.811) → Universidad Católica de La Plata
-ar · nombre de la ficha · Universidad Católica de Salta (34.733) → Universidad Católica de Salta
-ar · nombre de la ficha · Universidad Católica de Santa Fe (4.685) → Universidad Católica de Santa Fe
-ar · nombre de la ficha · Universidad Católica de Santiago del Estero (9.435) → Universidad Católica de Santiago del Estero
-ar · nombre de la ficha · Universidad Católica de las Misiones (1.307) → Universidad Católica de las Misiones
-ar · nombre de la ficha · Universidad del Centro Educativo Latinoamericano (2.196) → Universidad del Centro Educativo Latinoamericano
-ar · nombre de la ficha · Universidad Champagnat (2.216) → Universidad Champagnat
-ar · nombre de la ficha · Universidad de Ciencias Empresariales y Sociales (15.404) → Universidad de Ciencias Empresariales y Sociales
-ar · nombre de la ficha · Universidad del Cine (1.728) → Universidad del Cine
-ar · nombre de la ficha · Universidad de Concepción del Uruguay (5.484) → Universidad de Concepción del Uruguay
-ar · nombre de la ficha · Universidad de Congreso (12.004) → Universidad de Congreso
-ar · nombre de la ficha · Universidad de la Cuenca del Plata (9.107) → Universidad de la Cuenca del Plata
-ar · nombre de la ficha · Universidad Empresarial Siglo 21 (73.076) → Universidad Empresarial Siglo 21
-ar · nombre de la ficha · Universidad del Este (4.008) → Universidad del Este
-ar · nombre de la ficha · Universidad FASTA (23.032) → Universidad FASTA
-ar · nombre de la ficha · Universidad Favaloro (2.641) → Universidad Favaloro
-ar · nombre de la ficha · Universidad de Flores (7.019) → Universidad de Flores
-ar · nombre de la ficha · Universidad Gastón Dachary (4.424) → Universidad Gastón Dachary
-ar · nombre de la ficha · Universidad del Gran Rosario (9.679) → Universidad del Gran Rosario
-ar · nombre de la ficha · Universidad ISALUD (6.956) → Universidad ISALUD
-ar · nombre de la ficha · Universidad Juan Agustín Maza (5.184) → Universidad Juan Agustín Maza
-ar · nombre de la ficha · Universidad Maimónides (6.229) → Universidad Maimónides
-ar · nombre de la ficha · Universidad de la Marina Mercante (4.357) → Universidad de la Marina Mercante
-ar · nombre de la ficha · Universidad de Mendoza (10.381) → Universidad de Mendoza
-ar · nombre de la ficha · Universidad del Museo Social Argentino (2.043) → Universidad del Museo Social Argentino
-ar · nombre de la ficha · Universidad del Norte Santo Tomás de Aquino (6.866) → Universidad del Norte Santo Tomás de Aquino
-ar · nombre de la ficha · Universidad de Palermo (15.255) → Universidad de Palermo
-ar · nombre de la ficha · Universidad Salesiana (1.256) → Universidad Salesiana
-ar · nombre de la ficha · Universidad del Salvador (13.447) → Universidad del Salvador
-ar · nombre de la ficha · Universidad de San Andrés (3.530) → Universidad de San Andrés
-ar · nombre de la ficha · Universidad de San Isidro (804) → Universidad de San Isidro
-ar · nombre de la ficha · Universidad Torcuato Di Tella (4.381) → Universidad Torcuato Di Tella
-ar · nombre de la ficha · Instituto Universitario CEMIC (718) → Instituto Universitario CEMIC
-ar · nombre de la ficha · Instituto Universitario de Ciencias Biomédicas de Córdoba (474) → Instituto Universitario de Ciencias Biomédicas de Córdoba
-ar · nombre de la ficha · Instituto Universitario ESEADE (236) → Instituto Universitario ESEADE
-ar · nombre de la ficha · Universidad Escuela Argentina de Negocios (2.107) → Universidad Escuela Argentina de Negocios
-ar · nombre de la ficha · Escuela Universitaria de Teología (52) → Escuela Universitaria de Teología
-ar · nombre de la ficha · Instituto Tecnológico de Buenos Aires (588) → Instituto Tecnológico de Buenos Aires
-ar · nombre de la ficha · Instituto Universitario Italiano de Rosario (2.536) → Instituto Universitario Italiano de Rosario
-ar · nombre de la ficha · Instituto Universitario River Plate (895) → Instituto Universitario River Plate
+co · código oficial · UNIVERSIDAD NACIONAL DE COLOMBIA (54.127) → Universidad Nacional de Colombia
+co · código oficial · UNIVERSIDAD PEDAGOGICA NACIONAL (9.827) → Universidad Pedagógica Nacional
+co · código oficial · UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC (34.701) → Universidad Pedagógica y Tecnológica de Colombia (UPTC)
+co · código oficial · UNIVERSIDAD DEL CAUCA (17.473) → Universidad del Cauca
+co · código oficial · UNIVERSIDAD TECNOLOGICA DE PEREIRA - UTP (18.582) → Universidad Tecnológica de Pereira (UTP)
+co · código oficial · UNIVERSIDAD DE CALDAS (17.180) → Universidad de Caldas
+co · código oficial · UNIVERSIDAD DE CORDOBA (14.451) → Universidad de Córdoba
+co · código oficial · UNIVERSIDAD SURCOLOMBIANA (14.895) → Universidad Surcolombiana
+co · código oficial · UNIVERSIDAD DE LA AMAZONIA (8.074) → Universidad de la Amazonia
+co · código oficial · UNIVERSIDAD MILITAR-NUEVA GRANADA (22.092) → Universidad Militar Nueva Granada
+co · código oficial · UNIVERSIDAD TECNOLOGICA DEL CHOCO-DIEGO LUIS CORDOBA (10.752) → Universidad Tecnológica del Chocó Diego Luis Córdoba
+co · código oficial · UNIVERSIDAD DE LOS LLANOS (8.691) → Universidad de los Llanos
+co · código oficial · UNIVERSIDAD POPULAR DEL CESAR (17.042) → Universidad Popular del Cesar
+co · código oficial · UNIVERSIDAD-COLEGIO MAYOR DE CUNDINAMARCA (8.904) → Universidad Colegio Mayor de Cundinamarca
+co · código oficial · UNIVERSIDAD DEL PACIFICO (3.109) → Universidad del Pacífico
+co · código oficial · UNIVERSIDAD DE ANTIOQUIA (40.875) → Universidad de Antioquia
+co · código oficial · UNIVERSIDAD DEL ATLANTICO (22.320) → Universidad del Atlántico
+co · código oficial · UNIVERSIDAD DEL VALLE (35.803) → Universidad del Valle
+co · código oficial · UNIVERSIDAD INDUSTRIAL DE SANTANDER (25.602) → Universidad Industrial de Santander (UIS)
+co · código oficial · UNIVERSIDAD DE CARTAGENA (28.858) → Universidad de Cartagena
+co · código oficial · UNIVERSIDAD DE NARIÑO (16.013) → Universidad de Nariño
+co · código oficial · UNIVERSIDAD DEL TOLIMA (29.131) → Universidad del Tolima
+co · código oficial · UNIVERSIDAD DEL QUINDIO (17.460) → Universidad del Quindío
+co · código oficial · UNIVERSIDAD FRANCISCO DE PAULA SANTANDER (21.121) → Universidad Francisco de Paula Santander
+co · código oficial · UNIVERSIDAD DE PAMPLONA (25.825) → Universidad de Pamplona
+co · código oficial · UNIVERSIDAD DEL MAGDALENA - UNIMAGDALENA (29.810) → Universidad del Magdalena
+co · código oficial · UNIVERSIDAD DE CUNDINAMARCA (12.948) → Universidad de Cundinamarca (UdeC)
+co · código oficial · UNIVERSIDAD DE SUCRE (6.862) → Universidad de Sucre
+co · código oficial · UNIVERSIDAD DE LA GUAJIRA (17.668) → Universidad de La Guajira
+co · código oficial · UNIVERSIDAD DISTRITAL-FRANCISCO JOSE DE CALDAS (24.251) → Universidad Distrital Francisco José de Caldas
+co · código oficial · PONTIFICIA UNIVERSIDAD JAVERIANA (31.537) → Pontificia Universidad Javeriana
+co · código oficial · UNIVERSIDAD INCCA DE COLOMBIA (9.491) → Universidad INCCA de Colombia
+co · código oficial · UNIVERSIDAD SANTO TOMAS (30.950) → Universidad Santo Tomás
+co · código oficial · UNIVERSIDAD EXTERNADO DE COLOMBIA (11.437) → Universidad Externado de Colombia
+co · código oficial · FUNDACION UNIVERSIDAD DE BOGOTA - JORGE TADEO LOZANO (7.893) → Universidad de Bogotá Jorge Tadeo Lozano
+co · código oficial · UNIVERSIDAD CENTRAL (7.045) → Universidad Central
+co · código oficial · UNIVERSIDAD PONTIFICIA BOLIVARIANA (20.970) → Universidad Pontificia Bolivariana
+co · código oficial · UNIVERSIDAD DE LA SABANA (14.835) → Universidad de La Sabana
+co · código oficial · UNIVERSIDAD EAFIT- (12.886) → Universidad EAFIT
+co · código oficial · UNIVERSIDAD DEL NORTE (11.515) → Universidad del Norte
+co · código oficial · COLEGIO MAYOR DE NUESTRA SEÑORA DEL ROSARIO (11.311) → Universidad del Rosario
+co · código oficial · FUNDACION UNIVERSIDAD DE AMERICA (2.056) → Fundación Universidad de América
+co · código oficial · UNIVERSIDAD DE SAN BUENAVENTURA (14.961) → Universidad de San Buenaventura
+co · código oficial · UNIVERSIDAD CATOLICA DE COLOMBIA (6.827) → Universidad Católica de Colombia
+co · código oficial · UNIVERSIDAD MARIANA (6.395) → Universidad Mariana
+co · código oficial · UNIVERSIDAD DE MANIZALES (8.312) → Universidad de Manizales
+co · código oficial · FUNDACION UNIVERSIDAD AUTONOMA DE COLOMBIA -FUAC- (547) → Universidad Autónoma de Colombia (Fundación)
+co · código oficial · UNIVERSIDAD CATOLICA DE ORIENTE -UCO (4.141) → Universidad Católica de Oriente
+co · código oficial · UNIVERSIDAD SERGIO ARBOLEDA (11.865) → Universidad Sergio Arboleda
+co · código oficial · UNIVERSIDAD EL BOSQUE (14.312) → Universidad El Bosque
+co · código oficial · UNIVERSIDAD DE BOYACA UNIBOYACA (5.795) → Universidad de Boyacá (Uniboyacá)
+co · código oficial · UNIVERSIDAD MANUELA BELTRAN-UMB- (8.666) → Universidad Manuela Beltrán
+co · código oficial · UNIVERSIDAD LA GRAN COLOMBIA (7.235) → Universidad La Gran Colombia
+co · código oficial · UNIVERSIDAD DE LA SALLE (11.359) → Universidad de La Salle
+co · código oficial · UNIVERSIDAD AUTONOMA DEL CARIBE- UNIAUTONOMA (6.091) → Universidad Autónoma del Caribe
+co · código oficial · UNIVERSIDAD SANTIAGO DE CALI (25.476) → Universidad Santiago de Cali
+co · código oficial · UNIVERSIDAD LIBRE (23.845) → Universidad Libre
+co · código oficial · UNIVERSIDAD DE MEDELLIN (7.347) → Universidad de Medellín
+co · código oficial · UNIVERSIDAD DE LOS ANDES (21.958) → Universidad de los Andes
+co · código oficial · UNIVERSIDAD AUTONOMA LATINOAMERICANA-UNAULA- (3.816) → Universidad Autónoma Latinoamericana (UNAULA)
+co · código oficial · CORPORACION UNIVERSIDAD PILOTO DE COLOMBIA (5.984) → Universidad Piloto de Colombia
+co · nombre de la ficha · UNIVERSIDAD COOPERATIVA DE COLOMBIA (36.625) → Universidad Cooperativa de Colombia
+co · código oficial · UNIVERSIDAD AUTONOMA DE BUCARAMANGA-UNAB- (9.848) → Universidad Autónoma de Bucaramanga (UNAB)
+co · código oficial · UNIVERSIDAD METROPOLITANA (4.998) → Universidad Metropolitana
+co · código oficial · UNIVERSIDAD AUTONOMA DE MANIZALES (3.881) → Universidad Autónoma de Manizales
+co · código oficial · UNIVERSIDAD ANTONIO NARIÑO (12.861) → Universidad Antonio Nariño
+co · código oficial · UNIVERSIDAD CATOLICA DE MANIZALES (2.179) → Universidad Católica de Manizales
+co · código oficial · UNIVERSIDAD ICESI (9.790) → Universidad Icesi
+co · código oficial · UNIVERSIDAD AUTONOMA DE OCCIDENTE (9.168) → Universidad Autónoma de Occidente
+co · código oficial · UNIVERSIDAD DE IBAGUE (4.518) → Universidad de Ibagué
+co · código oficial · UNIVERSIDAD TECNOLOGICA DE BOLIVAR (6.561) → Universidad Tecnológica de Bolívar
+co · código oficial · CORPORACIÓN UNIVERSIDAD DEL SINU - ELIAS BECHARA ZAINUM - UNISINU - (16.292) → Universidad del Sinú Elías Bechara Zainúm (UNISINÚ)
+co · código oficial · UNIVERSIDAD DE CIENCIAS APLICADAS Y AMBIENTALES - UDCA (5.029) → Universidad de Ciencias Aplicadas y Ambientales (UDCA)
+co · código oficial · UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA UNAD (208.611) → Universidad Nacional Abierta y a Distancia (UNAD)
+co · código oficial · ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA-ESAP- (19.643) → Escuela Superior de Administración Pública-Esap-
+co · código oficial · DIRECCION DE EDUCACION POLICIAL (28.605) → Dirección Nacional de Escuelas
+co · código oficial · COLEGIO MAYOR DE ANTIOQUIA (5.775) → Colegio Mayor de Antioquia
+co · código oficial · ESCUELA NACIONAL DEL DEPORTE (4.483) → Escuela Nacional del Deporte
+co · código oficial · INSTITUTO DEPARTAMENTAL DE BELLAS ARTES (798) → Instituto Departamental de Bellas Artes
+co · código oficial · INSTITUTO UNIVERSITARIO DE LA PAZ (6.369) → Instituto Universitario de la Paz
+co · código oficial · CONSERVATORIO DEL TOLIMA (663) → Conservatorio del Tolima
+co · código oficial · POLITECNICO COLOMBIANO JAIME ISAZA CADAVID (11.846) → Politécnico Colombiano Jaime Isaza Cadavid
+co · código oficial · INSTITUCION UNIVERSITARIA BELLAS ARTES Y CIENCIAS DE BOLIVAR (1.686) → Institución Universitaria Bellas Artes y Ciencias de Bolívar
+co · código oficial · UNIDAD CENTRAL DEL VALLE DEL CAUCA (7.397) → Unidad Central del Valle del Cauca
+co · código oficial · INSTITUCION UNIVERSITARIA DE ENVIGADO (7.323) → Institución Universitaria de Envigado
+co · código oficial · INSTITUCION UNIVERSITARIA COLEGIOS DE COLOMBIA - UNICOC (2.295) → Institución Universitaria Colegios de Colombia - Unicoc
+co · código oficial · UNIVERSIDAD FUCS (5.765) → Fundación Universitaria de Ciencias de la Salud
+co · código oficial · COLEGIO DE ESTUDIOS SUPERIORES DE ADMINISTRACION-CESA- (1.948) → Colegio de Estudios Superiores de Administración-Cesa-
+co · código oficial · FUNDACIÓN UNIVERSITARIA JUAN N. CORPAS (2.273) → Fundación Universitaria Juan N. Corpas
+co · código oficial · UNIVERSIDAD CES (6.240) → Universidad CES
+co · código oficial · FUNDACION UNIVERSITARIA SAN MARTIN (7.200) → Fundación Universitaria San Martín
+co · código oficial · FUNDACION UNIVERSITARIA MONSERRATE -UNIMONSERRATE (1.624) → Fundación Universitaria Monserrate -Unimonserrate
+co · código oficial · UNIVERSIDAD CATOLICA DE PEREIRA (2.755) → Universidad Católica de Pereira
+co · código oficial · FUNDACION UNIVERSITARIA KONRAD LORENZ (4.125) → Fundación Universitaria Konrad Lorenz
+co · código oficial · FUNDACION UNIVERSITARIA LOS LIBERTADORES (8.801) → Fundación Universitaria los Libertadores
+co · código oficial · FUNDACION UNIVERSITARIA DE POPAYAN (5.238) → Fundación Universitaria de Popayán
+co · código oficial · UNIVERSIDAD CATÓLICA LUIS AMIGÓ (13.323) → Universidad Católica Luis Amigó
+co · código oficial · FUNDACION UNIVERSITARIA JUAN DE CASTELLANOS (3.028) → Fundación Universitaria Juan de Castellanos
+co · código oficial · FUNDACION UNIVERSITARIA MARIA CANO (2.790) → Fundación Universitaria Maria Cano
+co · código oficial · FUNDACION UNIVERSITARIA AGRARIA DE COLOMBIA -UNIAGRARIA- (3.675) → Fundación Universitaria Agraria de Colombia -Uniagraria-
+co · código oficial · FUNDACION UNIVERSITARIA DE SAN GIL - UNISANGIL - (2.104) → Fundación Universitaria de San Gil - Unisangil -
+co · código oficial · POLITECNICO GRANCOLOMBIANO (57.478) → Politécnico Grancolombiano
+co · código oficial · FUNDACION UNIVERSITARIA-CEIPA- (5.229) → Fundación Universitaria-Ceipa-
+co · código oficial · FUNDACION UNIVERSITARIA DEL AREA ANDINA (43.644) → Fundación Universitaria del Área Andina
+co · código oficial · FUNDACIÓN UNIVERSITARIA ESCUELA COLOMBIANA DE REHABILITACIÓN (1.139) → Fundación Escuela Colombiana de Rehabilitación
+co · código oficial · FUNDACION UNIVERSITARIA CATOLICA LUMEN GENTIUM - UNICATÓLICA - CALI (1.850) → Fundación Universitaria Católica Lumen Gentium - Unicatólica - Cali
+co · código oficial · FUNDACION UNIVERSITARIA CATOLICA DEL NORTE (4.078) → Fundación Universitaria Católica del Norte
+co · código oficial · FUNDACIÓN UNIVERSITARIA SAN ALFONSO- FUSA- (125) → Fundación Universitaria San Alfonso- Fusa-
+co · código oficial · FUNDACION UNIVERSITARIA SEMINARIO BIBLICO DE COLOMBIA - FUSBC (197) → Fundación Universitaria Seminario Biblico de Colombia - Fusbc
+co · código oficial · FUNDACION UNIVERSITARIA EMPRESARIAL DE LA CAMARA DE COMERCIO DE BOGOTA- UNIEMPRESARIAL (1.031) → Fundación Universitaria Empresarial de la Camara de Comercio de Bogotá- Uniempresarial
+co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES UNIVERSITARIOS DE URABA ANTONIO ROLDAN BETANCUR (151) → Fundación de Estudios Superiores Universitarios de Uraba Antonio Roldan Betancur
+co · código oficial · INSTITUCION UNIVERSITARIA COLOMBO AMERICANA - UNICA (141) → Institución Universitaria Colombo Americana - Unica
+co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES - MONSEÑOR ABRAHAM ESCUDERO MONTOYA - FUNDES (455) → Fundación de Estudios Superiores - Monseñor Abraham Escudero Montoya - Fundes
+co · código oficial · UNIVERSIDAD INTERNACIONAL DEL TRÓPICO AMERICANO - UNITRÓPICO (4.107) → Universidad Internacional del Trópico Americano (Unitrópico)
+co · código oficial · UNIVERSIDAD CESMAG - UNICESMAG (5.573) → Universidad Mariana CESMAG (UNICESMAG)
+co · código oficial · FUNDACIÓN UNIVERSITARIA COMPENSAR (10.796) → Fundación Universitaria Compensar
+co · código oficial · FUNDACION UNIVERSITARIA SANITAS (1.734) → Fundación Universitaria Sanitas
+co · código oficial · INSTITUCIÓN UNIVERSITARIA VISIÓN DE LAS AMÉRICAS (2.623) → Institución Universitaria Visión de las Américas
+co · código oficial · FUNDACION UNIVERSITARIA SEMINARIO TEOLOGICO BAUTISTA INTERNACIONAL (221) → Fundación Universitaria Seminario Teologico Bautista Internacional
+co · código oficial · INSTITUCION UNIVERSITARIA SALAZAR Y HERRERA (1.750) → Institución Universitaria Salazar y Herrera
+co · código oficial · UNIVERSIDAD SIMON BOLIVAR (18.114) → Universidad Simón Bolívar
+co · código oficial · CORPORACION UNIVERSIDAD DE LA COSTA CUC (12.534) → Corporación Universidad de la Costa (CUC)
+co · código oficial · UNIVERSIDAD ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO (4.465) → Escuela Colombiana de Ingeniería Julio Garavito
+co · código oficial · UNIVERSIDAD EAN (12.481) → Universidad EAN
+co · código oficial · UNIVERSIDAD EIA (2.643) → Universidad EIA
+co · código oficial · CORPORACION UNIVERSITARIA ADVENTISTA - UNAC (1.402) → Corporación Universitaria Adventista - Unac
+co · código oficial · CORPORACION UNIVERSITARIA DE SANTA ROSA DE CABAL-UNISARC- (1.032) → Corporación Universitaria de Santa Rosa de Cabal-Unisarc-
+co · código oficial · CORPORACION UNIVERSITARIA LASALLISTA (1.652) → Corporación Universitaria Lasallista
+co · código oficial · CORPORACION UNIVERSITARIA DEL CARIBE - CECAR (6.577) → Corporación Universitaria del Caribe - Cecar
+co · código oficial · CORPORACION UNIVERSITARIA RAFAEL NUÑEZ (4.353) → Corporación Universitaria Rafael Nuñez
+co · código oficial · CORPORACION UNIVERSITARIA DEL META - UNIMETA (2.052) → Corporación Universitaria del Meta - Unimeta
+co · código oficial · CORPORACION UNIVERSITARIA DEL HUILA-CORHUILA- (2.527) → Corporación Universitaria del Huila-Corhuila-
+co · código oficial · CORPORACION UNIVERSITARIA MINUTO DE DIOS -UNIMINUTO- (95.853) → Corporación Universitaria Minuto de Dios -Uniminuto-
+co · código oficial · CORPORACION UNIVERSITARIA IBEROAMERICANA (30.664) → Corporación Universitaria Iberoamericana
+co · código oficial · CORPORACION UNIVERSITARIA DE CIENCIA Y DESARROLLO - UNICIENCIA (2.403) → Corporación Universitaria de Ciencia y Desarrollo - Uniciencia
+co · código oficial · UNIVERSIDAD DE SANTANDER - UDES (14.402) → Universidad de Santander (UDES)
+co · código oficial · CORPORACION UNIVERSITARIA REMINGTON (16.200) → Corporación Universitaria Remington
+co · código oficial · UNIVERSITARIA AGUSTINIANA- UNIAGUSTINIANA (5.103) → Universitaria Agustiniana- Uniagustiniana
+co · código oficial · CORPORACION UNIVERSITARIA EMPRESARIAL DE SALAMANCA (855) → Corporación Universitaria Empresarial de Salamanca
+co · código oficial · CORPORACION UNIVERSITARIA REPUBLICANA (5.072) → Corporación Universitaria Republicana
+co · código oficial · CORPORACION COLEGIATURA COLOMBIANA (728) → Corporación Colegiatura Colombiana
+co · código oficial · CORPORACION UNIVERSITARIA EMPRESARIAL ALEXANDER VON HUMBOLDT - CUE (1.906) → Corporación Universitaria Empresarial Alexander Von Humboldt - Cue
+co · código oficial · CORPORACION UNIVERSITARIA REFORMADA - CUR - (4.102) → Corporación Universitaria Reformada - Cur -
+co · código oficial · UNIVERSIDAD DE INVESTIGACION Y DESARROLLO - UDI (6.720) → Universidad de Investigación y Desarrollo (UDI)
+co · código oficial · CORPORACION UNIVERSITARIA UNITEC (2.075) → Corporación Universitaria Unitec
+co · código oficial · CORPORACION UNIVERSITARIA AUTONOMA DEL CAUCA (2.100) → Corporación Universitaria Autónoma del Cauca
+co · código oficial · CORPORACION UNIVERSITARIA ANTONIO JOSE DE SUCRE - CORPOSUCRE (4.149) → Corporación Universitaria Antonio Jose de Sucre - Corposucre
+co · código oficial · ESCUELA DE INTELIGENCIA Y CONTRAINTELIGENCIA BRIGADIER GENERAL RICARDO CHARRY SOLANO (165) → Escuela de Inteligencia y Contrainteligencia Brigadier General Ricardo Charry Solano
+co · código oficial · ESCUELA DE LOGISTICA (311) → Escuela de Logística
+co · código oficial · ESCUELA SUPERIOR DE GUERRA GENERAL RAFAEL REYES PRIETO (964) → Escuela Superior de Guerra General Rafael Reyes Prieto
+co · código oficial · CENTRO DE EDUCACION MILITAR - CEMIL (584) → Centro de Educación Militar - Cemil
+co · código oficial · ESCUELA DE POSTGRADOS DE LA FAC-EPFAC (49) → Escuela de Postgrados de la Fuerza Aerea Colombiana Capitan Jose Edmundo Sandoval - Epfac
+co · código oficial · INSTITUTO SUPERIOR DE EDUCACION RURAL-ISER- (1.978) → Instituto Superior de Educación Rural-Iser-
+co · código oficial · INSTITUCIÓN UNIVERSITARIA MAYOR DE CARTAGENA (5.390) → Institución Universitaria Mayor de Cartagena
+co · código oficial · COLEGIO MAYOR DEL CAUCA (3.042) → Colegio Mayor del Cauca
+co · código oficial · INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO (9.943) → Institución Universitaria Pascual Bravo
+co · código oficial · ESCUELA NAVAL DE SUBOFICIALES ARC BARRANQUILLA (890) → Escuela Naval de Suboficiales Arc Barranquilla
+co · código oficial · INSTITUCIÓN UNIVERSITARIA DEL PUTUMAYO (2.350) → Instituto Tecnológico del Putumayo
+co · código oficial · INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA - IUB (15.870) → Institución Universitaria Itsa
+co · código oficial · UNIDADES TECNOLOGICAS DE SANTANDER (28.197) → Unidades Tecnologicas de Santander
+co · código oficial · TECNOLOGICO DE ANTIOQUIA (21.089) → Tecnológico de Antioquia
+co · código oficial · INSTITUCION UNIVERSITARIA ANTONIO JOSE CAMACHO (16.827) → Institución Universitaria Antonio Jose Camacho
+co · código oficial · INSTITUCION UNIVERSITARIA - ITM (28.150) → Instituto Tecnológico Metropolitano
+co · código oficial · TECNOLÓGICO DE ARTES DÉBORA ARANGO INSTITUCIÓN REDEFINIDA (1.505) → Escuela Superior Tecnológica de Artes Debora Arango
+co · código oficial · FUNDACION TECNOLOGICA AUTONOMA DE BOGOTA-FABA- (328) → Fundación Tecnológica Autónoma de Bogotá-Faba-
+co · código oficial · INSTITUCION UNIVERSITARIA ESCOLME (1.402) → Institución Universitaria Escolme
+co · código oficial · FUNDACION UNIVERSITARIA TECNOLOGICO COMFENALCO - CARTAGENA (9.765) → Fundación Universitaria Tecnológico Comfenalco - Cartagena
+co · código oficial · FUNDACION UNIVERSITARIA ANTONIO DE AREVALO - UNITECNAR (2.243) → Fundación Universitaria Antonio de Arevalo - Unitecnar
+co · código oficial · FUNDACION UNIVERSITARIA PARA EL DESARROLLO HUMANO - UNINPAHU (2.514) → Fundación Universitaria para el Desarrollo Humano - Uninpahu
+co · código oficial · FUNDACION TECNOLOGICA AUTONOMA DEL PACIFICO (602) → Fundación Tecnológica Autónoma del Pacífico
+co · código oficial · TECNOLOGICA FITEC (254) → Tecnológica Fitec
+co · código oficial · FUNDACION DE ESTUDIOS SUPERIORES COMFANORTE -F.E.S.C.- (1.434) → Fundación de Estudios Superiores Comfanorte -F.E.S.C.-
+co · código oficial · INSTITUCION UNIVERSITARIA LATINA - UNILATINA (281) → Institución Universitaria Latina - Unilatina
+co · código oficial · FUNDACION UNIVERSITARIA ESUMER (1.777) → Fundación Universitaria Esumer
+co · código oficial · INSTITUCION INTERNACIONAL DE ALTOS ESTUDIOS LEON COOPER (4) → Fundación Tecnológica de Madrid
+co · código oficial · FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI (305) → Fundación Tecnológica Alberto Merani
+co · código oficial · CORPORACION DE ESTUDIOS TECNOLOGICOS DEL NORTE DEL VALLE (419) → Corporación de Estudios Tecnológicos del Norte del Valle
+co · código oficial · CORPORACION UNIVERSITARIA CENTRO SUPERIOR - UNICUCES (648) → Corporación Universitaria Centro Superior - Unicuces
+co · código oficial · CORPORACION ESCUELA SUPERIOR DE ADMINISTRACION Y ESTUDIOS TECNOLOGICOS- EAE (139) → Corporación Escuela Superior de Administración y Estudios Tecnológicos- Eae
+co · código oficial · ESCUELA DE TECNOLOGIAS DE ANTIOQUIA -ETA- (77) → Escuela de Tecnologías de Antioquia -Eta-
+co · código oficial · CORPORACION TECNOLOGICA DE BOGOTA - CTB (115) → Corporación Tecnológica de Bogotá - Ctb
+co · código oficial · INSTITUTO SUPERIOR DE CIENCIAS SOCIALES Y ECONOMICO FAMILIARES-ICSEF- (89) → Instituto Superior de Ciencias Sociales y Económico Familiares-Icsef-
+co · código oficial · CORPORACION DE EDUCACION DEL NORTE DEL TOLIMA - COREDUCACION (225) → Corporación de Educación del Norte del Tolima - Coreducación
+co · código oficial · INSTITUCION UNIVERSITARIA MARCO FIDEL SUAREZ - IUMAFIS (816) → Institución Universitaria Marco Fidel Suarez - Iumafis
+co · código oficial · CORPORACION UNIVERSITARIA AUTONOMA DE NARIÑO -AUNAR- (2.914) → Corporación Universitaria Autónoma de Nariño -Aunar-
+co · código oficial · CORPORACION TECNOLOGICA INDUSTRIAL COLOMBIANA - TEINCO (1.754) → Corporación Tecnológica Industrial Colombiana - Teinco
+co · código oficial · CORPORACION ACADEMIA TECNOLOGICA DE COLOMBIA -ATEC- (104) → Corporación Academia Tecnológica de Colombia -Atec-
+co · código oficial · CORPORACION UNIVERSITARIA POLITECNICO COSTA ATLANTICA (2.309) → Corporación Politécnico de la Costa Atlantica
+co · código oficial · POLITECNICO ICAFT (18) → Politécnico Icaft
+co · código oficial · CORPORACION INTERNACIONAL PARA EL DESARROLLO EDUCATIVO -CIDE- (1.486) → Corporación Internacional para el Desarrollo Educativo -Cide-
+co · código oficial · CORPORACION TECNOLOGICA DE EDUCACION SUPERIOR SAPIENZA CTE (54) → Corporación Tecnológica de Educación Superior Sapienza -Cte-
+co · código oficial · CORPORACION UNIVERSAL DE INVESTIGACION Y TECNOLOGIA -CORUNIVERSITEC- (312) → Corporación Universal de Investigación y Tecnología -Coruniversitec-
+co · código oficial · CORPORACION UNIVERSITARIA COMFACAUCA - UNICOMFACAUCA (3.666) → Corporación Universitaria Comfacauca - Unicomfacauca
+co · código oficial · CORPORACION TECNOLOGICA CATOLICA DE OCCIDENTE - TECOC - (23) → Corporación Tecnológica Católica de Occidente - Tecoc -
+co · código oficial · ESCUELA DE FORMACION DE INFANTERIA DE MARINA (445) → Escuela de Formación de Infanteria de Marina
+co · código oficial · ESCUELA MILITAR DE SUBOFICIALES SARGENTO INOCENCIO CHINCA (2.574) → Escuela Militar de Suboficiales Sargento Inocencio Chinca
+co · código oficial · INSTITUTO DE EDUCACION TECNICA PROFESIONAL DE ROLDANILLO (6.762) → Instituto de Educación Técnica Profesional de Roldanillo
+co · código oficial · INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN JUAN DEL CESAR (1.315) → Instituto Nacional de Formación Técnica Profesional de San Juan del Cesar
+co · código oficial · INSTITUTO NACIONAL DE FORMACION TECNICA PROFESIONAL DE SAN ANDRES Y PROVIDENCIA - INFOTEP (643) → Instituto Nacional de Formación Técnica Profesional de San Andrés
+co · código oficial · UNIDAD TÉCNICA PARA EL DESARROLLO PROFESIONAL - UTEDÉ (1.948) → Instituto Técnico Agrícola Ita
+co · código oficial · ESCUELA TECNOLOGICA INSTITUTO TECNICO CENTRAL (4.124) → Escuela Tecnológica Instituto Técnico Central
+co · código oficial · INSTITUTO TECNICO NACIONAL DE COMERCIO SIMON RODRIGUEZ - INTENALCO (1.876) → Instituto Técnico Nacional de Comercio Simón Rodríguez - Intenalco
+co · código oficial · INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL (4.342) → Instituto Tolimense de Formación Técnica Profesional
+co · código oficial · INSTITUCIÓN UNIVERSITARIA DEL CARIBE (5.385) → Instituto Nacional de Formación Técnica Profesional - Humberto Velasquez Garcia
+co · código oficial · INSTITUCION UNIVERSITARIA ORIENTE DE CALDAS - UNIOC (731) → Colegio Integrado Nacional Oriente de Caldas - Ies Cinoc
+co · código oficial · FUNDACION ACADEMIA DE DIBUJO PROFESIONAL (1.299) → Fundación Academia de Dibujo Profesional
+co · código oficial · INSTITUCION UNIVERSITARIA EAM (1.095) → Institución Universitaria Eam
+co · código oficial · FUNDACIÓN POLITÉCNICO MINUTO DE DIOS - TEC MD (1.105) → Fundación Politécnico Minuto de Dios - Tec Md
+co · código oficial · FUNDACION INTERAMERICANA TECNICA-FIT- (1.040) → Fundación Interamericana Técnica-Fit-
+co · código oficial · FUNDACION DE EDUCACION SUPERIOR NUEVA AMERICA (818) → Fundación de Educación Superior Nueva America
+co · código oficial · FUNDACION UNIVERSITARIA HORIZONTE (944) → Fundación Universitaria Horizonte
+co · código oficial · FUNDACION UNIVERSITARIA SAN MATEO - SAN MATEO EDUCACION SUPERIOR (5.725) → Fundación Universitaria San Mateo - San Mateo Educación Superior
+co · código oficial · POLITECNICO INTERNACIONAL INSTITUCION DE EDUCACION SUPERIOR (3.984) → Politécnico Internacional Institución de Educación Superior
+co · código oficial · CORPORACION ACADEMIA SUPERIOR DE ARTES (103) → Corporación Academia Superior de Artes
+co · código oficial · CORPORACION POLITECNICO COLOMBO ANDINO (36) → Corporación Politécnico Colombo Andino
+co · código oficial · CORPORACION REGIONAL DE EDUCACION SUPERIOR-CRES-DE CALI (521) → Corporación Regional de Educación Superior-Cres-de Cali
+co · código oficial · CORPORACION UNIVERSITARIA CENDA (1.660) → Corporación Universitaria Cenda
+co · código oficial · CORPORACIÓN UNIFICADA HISPANOAMERICANA DE EDUCACIÓN SUPERIOR (112) → Corporación de Estudios Superiores Salamandra
+co · código oficial · CORPORACION UNIFICADA NACIONAL DE EDUCACION SUPERIOR-CUN- (64.263) → Corporación Unificada Nacional de Educación Superior-Cun-
+co · código oficial · CORPORACION DE EDUCACIÓN SUPERIOR DEL LITORAL (469) → Corporación Educativa del Litoral
+co · código oficial · CORPORACION UNIVERSITARIA LATINOAMERICANA - CUL (3.966) → Corporación Universitaria Latinoamericana - Cul
+co · código oficial · CORPORACION ESCUELA DE ARTES Y LETRAS (639) → Corporación Escuela de Artes y Letras
+co · código oficial · CORPORACION INSTITUTO DE ADMINISTRACION Y FINANZAS - CIAF (1.586) → Corporación Instituto de Administración y Finanzas - Ciaf
+co · código oficial · CORPORACION INSTITUTO SUPERIOR DE EDUCACION SOCIAL-ISES- (51) → Corporación Instituto Superior de Educación Social-Ises-
+co · código oficial · CORPORACION UNIVERSITARIA TALLER CINCO CENTRO DE DISEÑO (986) → Corporación Universitaria Taller Cinco Centro de Diseño
+co · código oficial · CORPORACION UNIVERSITARIA DE CIENCIAS EMPRESARIALES, EDUCACION Y SALUD -UNICORSALUD- (844) → Corporación Universitaria de Ciencias Empresariales, Educación y Salud -Unicorsalud-
+co · código oficial · UNIVERSIDAD ECCI (15.121) → Universidad Ecci
+co · código oficial · ESCUELA DE SUBOFICIALES FAC -CAPITÁN ANDRÉS M. DÍAZ- (466) → Escuela de Suboficiales de la Fuerza Aerea Colombiana Andrés M. Diaz
+co · código oficial · ESCUELA MILITAR DE AVIACION MARCO FIDEL SUAREZ (484) → Escuela Militar de Aviación Marco Fidel Suarez
+co · código oficial · ESCUELA MILITAR DE CADETES GENERAL JOSE MARIA CORDOVA (2.889) → Escuela Militar de Cadetes General Jose Maria Cordova
+co · código oficial · ESCUELA NAVAL DE CADETES ALMIRANTE PADILLA (819) → Escuela Naval de Cadetes Almirante Padilla
+co · código oficial · ESCUELA DE INGENIEROS MILITARES (658) → Escuela de Ingenieros Militares
+co · código oficial · INSTITUTO CARO Y CUERVO (114) → Instituto Caro y Cuervo
+co · código oficial · SERVICIO NACIONAL DE APRENDIZAJE-SENA- (479.214) → Servicio Nacional de Aprendizaje-Sena-
+co · código oficial · FUNDACION UNIVERSITARIA CLARETIANA - UNICLARETIANA (2.871) → Fundación Universitaria Claretiana - Uniclaretiana
+co · código oficial · ESCUELA INTERNACIONAL DE ESTUDIOS SUPERIORES - INTER (17) → Escuela Internacional de Estudios Superiores - Inter
+co · código oficial · CORPORACION UNIVERSITARIA AMERICANA (13.841) → Corporación Universitaria Americana
+co · código oficial · FUNDACION UNIVERSITARIA BELLAS ARTES (502) → Fundación Universitaria Bellas Artes
+co · código oficial · FUNDACION UNIVERSITARIA COLOMBO INTERNACIONAL - UNICOLOMBO (2.679) → Fundación Universitaria Colombo Internacional - Unicolombo
+co · código oficial · TECNOLOGICO COREDI (68) → Tecnológico Coredi
+co · código oficial · CORPORACION TECNOLOGICA INDOAMERICA (354) → Corporación Tecnológica Indoamerica
+co · código oficial · CORPORACION UNIVERSITARIA DE SABANETA - UNISABANETA (434) → Corporación Universitaria de Sabaneta - Unisabaneta
+co · código oficial · LCI - FUNDACION TECNOLOGICA (725) → Lci - Fundación Tecnológica
+co · código oficial · FUNDACION UNIVERSITARIA CAFAM -UNICAFAM (1.908) → Fundación Universitaria Cafam -Unicafam
+co · código oficial · FUNDACIÓN UNIVERSITARIA CERVANTES SAN AGUSTÍN - UNICERVANTES (1.487) → Fundación Universitaria Cervantes San Agustín - Unicervantes
+co · código oficial · FUNDACION UNIVERSITARIA CIEO - UNICIEO (156) → Fundación Universitaria Cieo - Unicieo
+co · código oficial · INSTITUCION UNIVERSITARIA DE COLOMBIA - UNIVERSITARIA DE COLOMBIA (115) → Institución Universitaria de Colombia - Universitaria de Colombia
+co · código oficial · CORPORACION UNIVERSITARIA U DE COLOMBIA (952) → Corporación Universitaria u de Colombia
+co · código oficial · FUNDACION UNIVERSITARIA COMFENALCO SANTANDER (344) → Fundación Universitaria Comfenalco Santander
+co · código oficial · TEC ALIANZA (620) → Corporación Colsubsidio Educación Tecnológica - Cet
+co · código oficial · FUNDACION UNIVERSITARIA COLOMBO GERMANA (1.820) → Fundación Universitaria Colombo Germana
+co · código oficial · FUNDACION ESCUELA TECNOLOGICA DE NEIVA - JESUS OVIEDO PEREZ -FET (1.109) → Fundación Escuela Tecnológica de Neiva - Jesus Oviedo Pérez -Fet
+co · código oficial · CORPORACIÓN UNIVERSITARIA PARA EL DESARROLLO EMPRESARIAL Y SOCIAL - MISIÓN PAZ. (97) → Corporación Universitaria para el Desarrollo Empresarial y Social- Cudes
+co · código oficial · FUNDACION UNIVERSITARIA NAVARRA - UNINAVARRA (1.553) → Fundación Universitaria Navarra - Uninavarra
+co · código oficial · FUNDACION UNIVERSITARIA LUIS G. PAEZ - UNIPAEZ (55) → Fundación Universitaria Luis G. Paez - Unipaez
+co · código oficial · CORPORACION UNIVERSITARIA DE ASTURIAS (13.325) → Corporación Universitaria de Asturias
+co · código oficial · ESEIT - ESCUELA SUPERIOR DE EMPRESA, INGENIERÍA Y TECNOLOGÍA (1.634) → Eseit - Escuela Superior de Empresa, Ingeniería y Tecnología
+co · código oficial · UNIVERSITARIA VIRTUAL INTERNACIONAL (976) → Universitaria Virtual Internacional
+co · código oficial · FUNDACION UNIVERSITARIA CATOLICA DEL SUR - UNICATOLICA DEL SUR (419) → Fundación Universitaria Católica del Sur - Unicatolica del Sur
+co · código oficial · FUNDACION UNIVERSITARIA COMFAMILIAR RISARALDA (1.292) → Fundación Universitaria Comfamiliar Risaralda
+co · código oficial · CORPORACION UNIVERSITARIA DE CATALUÑA (598) → Corporación Universitaria de Cataluña
+co · código oficial · FUNDACION UNIVERSITARIA INTERNACIONAL DE COLOMBIA - UNINCOL (109) → Fundación Universitaria Internacional de Colombia - Unincol
+co · código oficial · FUNDACION UNIVERSITARIA FCV (3) → Fundación Universitaria Fcv
+co · código oficial · FUNDACION UNIVERSITARIA INTERNACIONAL DE LA RIOJA - UNIR (10.169) → Fundación Universitaria Internacional de la Rioja - Unir
+co · código oficial · INSTITUCION UNIVERSITARIA DIGITAL DE ANTIOQUIA -IU. DIGITAL (12.893) → Institución Universitaria Digital de Antioquia -Iu. Digital
+co · código oficial · FUNDACIÓN UNIVERSITARIA SALESIANA (510) → Fundación Universitaria Salesiana
+co · código oficial · UNIVERSIDAD AUTÓNOMA INDÍGENA INTERCULTURAL - UAIIN (1.322) → Universidad Autónoma Indígena Intercultural - Uaiin
+co · código oficial · INSTITUCION UNIVERSITARIA COMANDO DE EDUCACION Y DOCTRINA - CEDOC DEL EJERCITO NACIONAL (168) → Institución Universitaria Comando de Educación y Doctrina - Cedoc del Ejército Nacional
+co · código oficial · FUNDACIÓN UNIVERSITARIA SAN PABLO - UNISANPABLO (60) → Fundación Universitaria San Pablo - Unisanpablo
+co · código oficial · CENTRO DE ESTUDIOS AERONÁUTICOS - CEA (92) → Centro de Estudios Aeronáuticos - Cea
+co · código oficial · CORPORACIÓN UNIVERSITARIA AUTÓNOMA DEL NORTE (313) → Corporación Universitaria Autónoma del Norte
+co · código oficial · CORPORACION TECNICA PROFESIONAL CAMINOS DEL SUROCCIDENTE COLOMBIANO (10) → Corporación Técnica Profesional Caminos del Suroccidente Colombiano
+co · código oficial · UNIVERSITARIA DEL CHICAMOCHA (88) → Universitaria del Chicamocha
