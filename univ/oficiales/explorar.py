@@ -382,6 +382,57 @@ if len(sys.argv) > 1 and sys.argv[1] == 'europa':
 if len(sys.argv) > 1 and sys.argv[1] == 'detalle':
     detalle(); sys.exit(0)
 
+def chile_lic():
+    """Chile sin el SIES (23/12/2026): licencias de la CNA, del Mineduc y de datos.gob.cl, y lo que tiene Wikidata (CC0)."""
+    for q in ('acreditacion', 'acreditación institucional', 'comision nacional de acreditacion', 'instituciones de educacion superior',
+              'educacion superior', 'cna'):
+        t, _ = get('https://datos.gob.cl/api/3/action/package_search?rows=25&q=' + urllib.parse.quote(q), 3000000)
+        print(f'\n===== datos.gob.cl «{q}»')
+        try:
+            for pk in json.loads(t)['result']['results']:
+                print('-', pk.get('name'), '|', pk.get('title'), '|', (pk.get('organization') or {}).get('title'), '| licencia:',
+                      pk.get('license_title'), pk.get('license_id'), pk.get('license_url'), '|', (pk.get('metadata_modified') or '')[:10])
+                for r in pk.get('resources', [])[:5]: print('     ·', r.get('format'), r.get('name'), r.get('url'))
+        except Exception as e: print('ERROR', e, t[:300])
+    t, _ = get('https://datos.gob.cl/api/3/action/license_list', 200000); print('\n===== datos.gob.cl licencias\n', t[:3000])
+    t, _ = get('https://datos.gob.cl/api/3/action/organization_list?all_fields=true&limit=400', 2000000)
+    try: print('\n===== datos.gob.cl organizaciones educación:', [(o.get('name'), o.get('title'), o.get('package_count')) for o in json.loads(t)['result'] if re.search(r'educ|acredit|cna|mineduc|superior', (o.get('name') or '') + (o.get('title') or ''), re.I)])
+    except Exception as e: print('ERROR orgs', e, t[:200])
+    for nom, u in (('CNA inicio', 'https://www.cnachile.cl/'), ('CNA buscador', 'https://www.cnachile.cl/Paginas/buscador-avanzado.aspx'),
+                   ('CNA acreditación institucional', 'https://www.cnachile.cl/Paginas/Acreditacion-institucional.aspx'),
+                   ('Mineduc datos abiertos', 'https://datosabiertos.mineduc.cl/'), ('Mineduc datos abiertos ES', 'https://datosabiertos.mineduc.cl/educacion-superior/'),
+                   ('Mineduc directorio ES', 'https://datosabiertos.mineduc.cl/directorio-de-instituciones-de-educacion-superior/'),
+                   ('Acreditación Mineduc', 'https://www.mifuturo.cl/acreditacion/')):
+        t, ct = get(u, 3000000)
+        print(f'\n===== {nom} {u} [{ct}] {len(t)} car.', t[:200].replace('\n', ' ') if t.startswith('ERROR') else '')
+        pl = re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', ' ', t)); pl = re.sub(r'\s+', ' ', pl)
+        for m in re.finditer(r'(?i)(licen|creative|commons|derechos reservados|t.rminos|condiciones de uso|reutiliz|copyright|©|cc[ -]by|atribuci)', pl):
+            print('   texto:', pl[max(0, m.start() - 160):m.end() + 200])
+        for h in sorted(set(re.findall(r'href="([^"]+)"', t))):
+            if re.search(r'buscador|acredit|t.rmino|legal|licen|datos|xls|csv|json|_api|descarg|transparen|directorio', h, re.I): print('   enlace:', h)
+    sp = """SELECT ?u ?uLabel ?est ?fecha ?fund ?tipo ?tipoLabel ?miembro ?miembroLabel ?sedeLabel WHERE {
+      ?u wdt:P17 wd:Q298; wdt:P31/wdt:P279* wd:Q38723 .
+      OPTIONAL { ?u p:P2196 ?s . ?s ps:P2196 ?est . OPTIONAL { ?s pq:P585 ?fecha } }
+      OPTIONAL { ?u wdt:P571 ?fund } OPTIONAL { ?u wdt:P31 ?tipo } OPTIONAL { ?u wdt:P463 ?miembro } OPTIONAL { ?u wdt:P131 ?sede }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } }"""
+    t, _ = get('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(sp), 30000000)
+    try:
+        import collections
+        fs = json.loads(t)['results']['bindings']; v = lambda x, k: (x.get(k) or {}).get('value', '')
+        us = {v(x, 'u') for x in fs}; con_est = {v(x, 'u') for x in fs if v(x, 'est')}
+        print(f'\n===== Wikidata Chile: {len(us)} instituciones · con estudiantes {len(con_est)} · con fundación {len({v(x, "u") for x in fs if v(x, "fund")})}')
+        print('tipos:', collections.Counter(v(x, 'tipoLabel') for x in {(v(x, 'u'), v(x, 'tipoLabel')): x for x in fs}.values()).most_common(20))
+        print('miembro de:', collections.Counter(v(x, 'miembroLabel') for x in {(v(x, 'u'), v(x, 'miembroLabel')): x for x in fs}.values()).most_common(20))
+        vis = set()
+        for x in fs:
+            if v(x, 'est') and (v(x, 'u'), v(x, 'est')) not in vis:
+                vis.add((v(x, 'u'), v(x, 'est'))); print('  est', v(x, 'u').split('/')[-1], v(x, 'uLabel'), v(x, 'est'), v(x, 'fecha')[:10])
+    except Exception as e: print('ERROR Wikidata', e, t[:300])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'chile_lic':
+    chile_lic(); sys.exit(0)
+
 
 if __name__ == "__main__" and len(sys.argv) == 1:
     # Colombia: SNIES (Ministerio de Educación) en datos.gov.co
