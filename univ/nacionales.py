@@ -661,8 +661,12 @@ def fuente_pe():
             cab = list(filas[0])
             c_id = col_n(cab, r'COD.*(ENTIDAD|UNIV)') ; c_nom = col_n(cab, r'^NOMBRE$|NOMBRE.*(ENTIDAD|UNIV)')
             if 'licenci' in pk:
-                c_e = col_n(cab, r'ESTADO.*LICENCI'); c_f = col_n(cab, r'FECHA.*FIN'); c_p = col_n(cab, r'PERIODO.*LICENCI'); c_c = col_n(cab, r'FECHA.*CORTE')
-                corte = max((limpio(x.get(c_c)) for x in filas if c_c and re.match(r'^\d{8}$', limpio(x.get(c_c)))), default='')
+                # el corte de 2024 trae FECHA_CORTE y fin de licencia (AAAAMMDD); el de noviembre de 2026, FECHA_CONSULTA e inicio (AAAA-MM-DD)
+                c_e = col_n(cab, r'ESTADO.*LICENCI'); c_f = col_n(cab, r'FECHA.*FIN'); c_i = col_n(cab, r'FECHA.*INICIO'); c_p = col_n(cab, r'PERIODO.*LICENCI')
+                c_c = col_n(cab, r'FECHA.*CORTE') or col_n(cab, r'FECHA.*CONSULTA')
+                def f8(v): return re.sub(r'\D', '', limpio(v))[:8]
+                corte = max((f8(x.get(c_c)) for x in filas if c_c and re.match(r'^\d{8}$', f8(x.get(c_c)))), default='')
+                p(f'  PE {pk}: estados', dict(__import__('collections').Counter(limpio(x.get(c_e)) for x in filas)))
                 p(f'  PE {pk}: {len(filas)} universidades · corte {corte}')
                 if not (c_id and c_e) or corte <= lic_corte: continue
                 lic, lic_corte = {}, corte
@@ -670,9 +674,10 @@ def fuente_pe():
                 for x in filas:
                     i, e = natid_norm(x.get(c_id)), sin_tilde(x.get(c_e))
                     if not i: continue
-                    if 'OTORGADA' in e:
-                        fin = limpio(x.get(c_f)); per = limpio(x.get(c_p))
+                    if 'OTORGADA' in e or e == 'LICENCIADA':
+                        fin = f8(x.get(c_f)) if c_f else ''; per = limpio(x.get(c_p)) if c_p else ''; ini = f8(x.get(c_i)) if c_i else ''
                         lic[i] = 'Licenciada por SUNEDU' + (f' ({per} años' if per else '') + (f'{", hasta" if per else " (hasta"} {int(fin[6:8])}/{int(fin[4:6])}/{fin[:4]})' if re.match(r'^\d{8}$', fin) else (')' if per else ''))
+                        if not (per or fin) and re.match(r'^\d{8}$', ini): lic[i] += f' desde el {int(ini[6:8])}/{int(ini[4:6])}/{ini[:4]}'
                     elif 'DENEGADA' in e: lic[i] = 'Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese'
                     else: lic[i] = 'Sin licencia de SUNEDU'
                     regs.setdefault(i, {'id': i, 'nombre': limpio(x.get(c_nom))})
@@ -1092,16 +1097,23 @@ def fuente_de():
     p(f'  DE {url}: {len(filas)} filas · {tit}')
     regs, nombres = [], []
     for r in filas:
-        k = next((i for i, c in enumerate(r) if isinstance(c, str) and c.strip()), None)
-        if k is None: continue
+        # columna A: Hochschulart y Land; B: Hochschule; C: sus sedes («U Heidelberg in Mannheim»), ya sumadas en la fila de B
+        k = next((i for i, c in enumerate(r[:3]) if isinstance(c, str) and c.strip()), None)
+        if k != 1: continue
         nom = re.sub(r'\s+', ' ', r[k]).strip()
-        v = [n(x) if not (isinstance(x, str) and x.strip() in ('-', '–')) else 0 for x in r[k + 1:k + 28]]
-        if len(v) < 19 or v[0] is None or nom in DE_LAND or re.match(r'^\d', nom): continue
+        v = [n(x) if not (isinstance(x, str) and x.strip() in ('-', '–')) else 0 for x in r[3:30]]
+        if len(v) < 19 or v[0] is None or nom in DE_LAND: continue
         nombres.append((nom, v))
-    todos = {x for x, _ in nombres}
-    for nom, v in nombres:
-        mm = re.match(r'^(.+?) in [A-ZÄÖÜ].*$', nom)
-        if mm and mm.group(1) in todos: continue   # sede de otra fila
+    base = {re.sub(r'\s*\([^)]*\)\s*$', '', x): x for x, _ in nombres}
+    suma = {}
+    for nom, v in nombres:   # sede en otro Land («TU München in Heilbronn», en Baden-Württemberg): se suma a su Hochschule
+        mm = re.match(r'^(.+?) in [A-ZÄÖÜ][^()]*', nom)
+        dueño = base.get(mm.group(1)) if mm else None
+        clave = dueño if dueño and dueño != nom else nom
+        if clave != nom: p(f'  DE: sede en otro Land «{nom}» → «{clave}»')
+        s0 = suma.setdefault(clave, [0] * len(v))
+        for j, x in enumerate(v): s0[j] += x or 0
+    for nom, v in suma.items():
         if not v[0]: continue
         regs.append({'id': '', 'nombre': nom, 'variantes': de_variantes(nom), 'curso': meta['curso'], 'est': v[0], 'nue': v[1], 'int': v[6], 'muj': v[18]})
     p(f'  DE: {len(regs)} Hochschulen · ejemplos:', [(x['nombre'], x['variantes'], x['est']) for x in regs[:6]])
