@@ -1,0 +1,32 @@
+name: Universidades Europa (ETER)
+# Cifras oficiales de las instituciones europeas (ETER, European Tertiary Education Register) para las fichas de NEXUS (23/12/2026).
+# Baja ETER (API oficial o volcado de Zenodo), lo empareja con las fichas y guarda solo las cifras que se muestran en
+# univ/data/eter.json (las condiciones de ETER no dejan redistribuir la base completa: la descarga se queda en el ejecutor).
+# Opcional: secretos ETER_USER y ETER_PASS (cuenta gratuita de eter-project.com) para incluir datos de acceso restringido.
+# La publicación nocturna del portal (univ-publicar.yml) recoge eter.json sola. Cada mes, el día 9.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 5 9 * *'
+permissions:
+  contents: write
+concurrency: univ-eter
+jobs:
+  eter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar ETER y emparejar con las fichas
+        env:
+          ETER_USER: ${{ secrets.ETER_USER }}
+          ETER_PASS: ${{ secrets.ETER_PASS }}
+          ETER_CRUDO: ${{ runner.temp }}/eter-crudo
+        run: python3 -u univ/eter.py
+      - name: Guardar
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add univ/data/eter.json univ/data/eter.log univ/data/eter_campos.txt 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -qm "univ: cifras oficiales de ETER (Europa)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 7; done
