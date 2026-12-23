@@ -19,7 +19,7 @@ jobs:
         env:
           SCORECARD_KEY: ${{ secrets.SCORECARD_KEY }}
         run: |
-          if [ -f univ/data/us_programas.log ] && grep -q completo univ/data/us_programas.log && [ "$(python3 -c "import gzip,json,datetime;print(json.load(gzip.open('univ/data/us_programas_crudo.json.gz','rt')).get('mes'))" 2>/dev/null)" = "$(date +%Y-%m)" ]; then echo "Ya completo este mes"; exit 0; fi
+          if [ -f univ/data/us_programas.log ] && grep -q completo univ/data/us_programas.log && [ "$(python3 -c "import gzip,json;d=json.load(gzip.open('univ/data/us_programas_crudo.json.gz','rt'));print(d.get('mes'),d.get('v'))" 2>/dev/null)" = "$(date +%Y-%m) 2" ]; then echo "Ya completo este mes"; exit 0; fi
           python3 -u univ/us_programas.py
       - name: Guardar
         run: |

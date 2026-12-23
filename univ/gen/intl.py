@@ -6,6 +6,7 @@ Solo se generan las fichas con datos propios suficientes (10 o más carreras, o 
 publicar en otro idioma páginas casi vacías o casi iguales (AdSense). Cada una enlaza con hreflang con su ficha en español.
 elegibles(G) se llama antes de generar las fichas españolas (para poner sus enlaces de idioma); generar(G) al final."""
 import os, re, json, html, collections, urllib.parse
+import cifras_idiomas as CI
 
 E = lambda s: html.escape(str(s or ''), quote=True)
 SITIO = 'https://nexus.aurzane.com'
@@ -49,12 +50,7 @@ def _sub_en():
 def elegibles(G):
     """{(país, slug)} con datos suficientes, y el mapa de enlaces de idioma para las fichas españolas."""
     INVEST = G['INVEST']; rank_de = G['rank_de']; out = {}
-    # 21/12/2026: las que el detector de calidad (calidad/informe.json) marca como casi duplicadas o hechas en serie se generan con noindex
-    # y sin enlace de idioma desde la ficha española, hasta que tengan más datos propios (se revisa sola cada semana)
-    try:
-        L = json.load(open(os.path.join(os.path.dirname(__file__), '..', '..', 'calidad', 'informe.json'), encoding='utf-8')).get('listas') or {}
-        FLOJAS = set(L.get('duplicada') or []) | set(L.get('plantilla') or []) | set(L.get('vacia') or [])
-    except Exception: FLOJAS = set()
+    # 23/12/2026: si van a Google o no lo decide decidir(G) con los datos de cada ficha (antes, el informe de calidad de cada semana)
     # se publica cuando Adrian da el visto bueno a las muestras (archivo univ/intl.activo)
     if not os.path.exists(os.path.join(os.path.dirname(__file__), '..', 'intl.activo')) and not os.environ.get('INTL_PRUEBA'): return out
     for pais, (lg, ruta, _, _) in PAISES.items():
@@ -62,8 +58,39 @@ def elegibles(G):
             r = rank_de(u); iid = r[5] if r and len(r) > 5 else None
             if len(u.get('carreras') or []) >= 10 or (iid and INVEST.get(iid, {}).get('campos')) or (u.get('cifras') or {}).get('matriculas'):
                 url = SITIO + ruta + u['slug'] + '/'
-                out[(pais, u['slug'])] = (lg, url, url in FLOJAS)
+                out[(pais, u['slug'])] = (lg, url, False)
     return out
+
+
+def puntos(G, u, pais, lg):
+    """Datos reales que muestra la ficha: cifras oficiales, carreras, áreas de investigación y el resumen «About»."""
+    clave = f'{G["PSLUG"][pais]}/{u["slug"]}'
+    d = CI.datos_oficiales(G, u, clave, lg)
+    c = u.get('cifras') or {}
+    p = len(d[0]) if d else (sum(1 for k in ('matriculas', 'ingressantes', 'concluintes', 'vagas', 'inscritos') if c.get(k)) if lg == 'pt' else 0)
+    p += len(u.get('carreras') or [])
+    r = G['rank_de'](u); iid = r[5] if r and len(r) > 5 else None
+    x = (G['INVEST'].get(iid) or {}) if iid else {}
+    p += len(x.get('campos') or []) + len(x.get('anos') or [])
+    if lg == 'en' and CI.wiki_txt(G, clave): p += 3
+    return p
+
+
+def decidir(G):
+    """23/12/2026: qué fichas van a Google (cifras_idiomas.decidir). Se llama antes de las fichas españolas, que solo enlazan
+    con hreflang las que van a Google."""
+    ELEG = G['INTL_ELEG']
+    if not ELEG: return
+    pref = [SITIO + r for _, r, _, _ in PAISES.values()]
+    est = {k: v for k, v in CI.cargar_fuera(G['DATOS']).items() if k.startswith(tuple(pref))}
+    flojas, imp = CI.informe_flojas()
+    por = {(p, u['slug']): u for p in PAISES for u in G['por_pais'].get(p, [])}
+    n = collections.Counter()
+    for k, (lg, url, _) in list(ELEG.items()):
+        f = CI.decidir(url, puntos(G, por[k], k[0], lg), est, flojas, imp)
+        ELEG[k] = (lg, url, f); n[(lg, f)] += 1
+    CI.guardar_fuera(G['DATOS'], est, pref)
+    print('INTL: fuera de Google ' + ', '.join(f'{lg} {n[(lg, True)]} de {n[(lg, True)] + n[(lg, False)]}' for lg in ('pt', 'en')) + f' (marcadas por un informe: {len(est)})')
 
 
 def generar(G):
@@ -228,6 +255,15 @@ def generar(G):
             f'<li><span>{E(x["n"])}</span><b>{f(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / top[0]["mat"] * 100))}%"></i></li>' for x in top) + '</ul>') if len(top) >= 2 else ''
         return f'<section class="card investigacion cifras-censo"><h2>{E(u["nombre"])} em números</h2><p>{" ".join(fr)}</p><dl class="datos">{dl}</dl>{lista}<p class="sub">Fonte: Censo da Educação Superior (INEP).</p></section>'
 
+    def top_cursos(u):
+        top = sorted([x for x in u.get('carreras') or [] if x.get('mat')], key=lambda x: -x['mat'])[:6]
+        if len(top) < 2: return ''
+        f = fmt['pt']; tot = (u.get('cifras') or {}).get('matriculas') or 0
+        return ('<section class="card investigacion cifras-censo"><h2>Os cursos com mais estudantes</h2>'
+                + (f'<p>O seu maior curso reúne {round(top[0]["mat"] / tot * 100)}% dos estudantes.</p>' if tot and top[0]['mat'] <= tot else '') + '<ul class="inv-campos">' + ''.join(
+                    f'<li><span>{E(x["n"])}</span><b>{f(x["mat"])}</b><i style="--v:{max(4, round(x["mat"] / top[0]["mat"] * 100))}%"></i></li>' for x in top) + '</ul>'
+                '<p class="sub">Fonte: Censo da Educação Superior (INEP).</p></section>')
+
     def programas(u, lg):
         cs = u.get('carreras') or []
         if not cs: return ''
@@ -238,6 +274,7 @@ def generar(G):
             if lg == 'en':
                 g = ("Undergraduate degrees" if re.search(r'Grado|Bachelor|Licenciatura|^BA|^BSc', g, re.I) else "Postgraduate degrees" if re.search(r'M[áa]ster|Master|Posgrado|Postgrad', g, re.I)
                      else 'Doctoral degrees' if re.search(r'Doctor|PhD', g, re.I) else 'Foundation and other courses' if g else 'Programmes')
+            if lg == 'pt' and g == 'Áreas y facultades': g = 'Áreas e centros'
             grupos.setdefault(g or ('Programmes' if lg == 'en' else 'Cursos'), []).append(c)
         ORD = ['Bacharelado', 'Licenciatura', 'Tecnológico', 'Undergraduate degrees', 'Foundation and other courses', 'Programmes', 'Cursos',
                'Mestrado', 'Mestrado profissional', 'Postgraduate degrees', 'Doutorado', 'Doctoral degrees']
@@ -248,6 +285,7 @@ def generar(G):
             p = []
             if lg == 'pt':
                 m = [MOD_PT.get(x, x) for x in c.get('mod') or []]
+                if c.get('campo'): p.append(c['campo'])
                 if m: p.append(', '.join(m))
                 if c.get('sedes'): p.append(', '.join(c['sedes'][:4]) + ('…' if len(c['sedes']) > 4 else ''))
             return f'<small>{E(" · ".join(p))}</small>' if p else ''
@@ -270,19 +308,23 @@ def generar(G):
         for u in us:
             canon = SITIO + ruta + u['slug'] + '/'; es = url_es(u)
             info = UINFO.get(f'{PSLUG[pais]}/{u["slug"]}') or {}
+            clave = f'{PSLUG[pais]}/{u["slug"]}'
+            oficial = CI.bloque_oficial(G, u, clave, lg)   # 23/12/2026: «en cifras oficiales», como la ficha española
+            sobre = CI.sobre_en(G, u, clave, ya_est=bool(oficial)) if lg == 'en' else ''
             tipo = (t['pub'] if u['tipo'] == 'Pública' else t['priv'] if u['tipo'] == 'Privada' else '')
             lugar = ', '.join(x for x in (u['ciudad'], u['region']) if x) or nomp
             n = len(u.get('carreras') or [])
             n_gr = sum(1 for c in u.get('carreras') or [] if not re.search(r'Mestrado|Doutorado|Especializa', c.get('grupo') or ''))
             if lg == 'pt':
                 intro = f'{u["nombre"]} é uma instituição de ensino superior {("pública " if tipo == "Pública" else "privada ") if tipo else ""}em {lugar}' + (',' if n_gr else '')
-                intro += f' com {f(n_gr)} cursos de graduação registrados nos dados oficiais do Ministério da Educação.' if n_gr else '.'
+                intro += (f' com {f(n_gr)} curso{"s" if n_gr != 1 else ""} de graduação registrado{"s" if n_gr != 1 else ""} nos dados oficiais do Ministério da Educação.') if n_gr else '.'
             else:
                 intro = f'{u["nombre"]} is a {tipo.lower() + " " if tipo else ""}higher education institution in {lugar}' + (',' if n else '')
                 intro += f' with {f(n)} programmes listed in official data.' if n else '.'
             datos = [(t['pais'], 'Brasil' if lg == 'pt' else nomp.replace('the ', '')), (t['ciudad'], u['ciudad']), (t['region'], u['region']), (t['tipo'], tipo)]
             if info.get('fund'): datos.append((t['fund'], str(info['fund'])))
-            if info.get('est'): datos.append((t['est'], f(info['est'])))
+            if info.get('est') and not ((u.get('cifras') or {}).get('matriculas') or f'{PSLUG[pais]}/{u["slug"]}' in G['NAC'] or (G['ETER'].get(f'{PSLUG[pais]}/{u["slug"]}') or {}).get('estudiantes')):
+                datos.append((t['est'], f(info['est'])))
             dl = ''.join(f'<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>' for a, b in datos if b)
             if u.get('web'):
                 dom = re.sub(r'^https?://(www\.)?', '', u['web']).rstrip('/')
@@ -297,12 +339,14 @@ def generar(G):
             fuentes = ([('https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior', 'Censo da Educação Superior (INEP)')] if pais == 'Brasil' else
                        [('https://discoveruni.gov.uk/', 'Discover Uni (HESA and Office for Students)')] if pais == 'Reino Unido' and n else [])
             fuentes += [('https://openalex.org', 'OpenAlex')] + ([(f'https://www.wikidata.org/wiki/{info["q"]}', 'Wikidata')] if info.get('q') else [])
+            if oficial and pais != 'Brasil': fuentes.append(('https://www.eter-project.com', 'ETER (European Tertiary Education Register)'))
+            if 'about-wiki' in sobre and info.get('wiki_en'): fuentes.append((f'https://en.wikipedia.org/wiki/{urllib.parse.quote(info["wiki_en"].replace(" ", "_"))}', 'Wikipedia (CC BY-SA 4.0)'))
             tit = (f'{u["nombre"]}: cursos, pesquisa e como entrar' if lg == 'pt' else f'{u["nombre"]}: programmes, research and how to apply')
             if len(tit) > 68: tit = u['nombre'] + (' | Universidades do Brasil' if lg == 'pt' and len(u['nombre']) < 40 else '')
             desc = intro[:157] + ('…' if len(intro) > 157 else '')
             jl = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': u['nombre'], 'url': u.get('web') or canon,
                   'address': {k: v for k, v in {'@type': 'PostalAddress', 'addressLocality': u['ciudad'] or None, 'addressRegion': u['region'] or None, 'addressCountry': cc}.items() if v}}
-            cuerpo = (cifras_pt(u) if lg == 'pt' else '') + programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
+            cuerpo = ((oficial + top_cursos(u) if oficial else cifras_pt(u)) if lg == 'pt' else oficial + sobre) + programas(u, lg) + investigacion(u, lg, nomp) + f'<section class="card"><h2>{E(acc_t)}</h2>{acc_h}</section>'
             floja = ELEG[(pais, u['slug'])][2]
             h = (cabeza(lg, tit, desc, canon, None if floja else es, og=commons(fa, 1280) if fa else None, jsonld=jl, noindex=floja) + topbar(lg, pais, es) + f'''
 <main><section class="hero ficha-h{' con-foto' if hf else ''}"{hf}><div class="wrap">{migas([(("Universidades do Brasil" if lg == "pt" else "Universities in " + CORTO.get(nomp, nomp.replace("the ", ""))), ruta), (u["nombre"], "")])}

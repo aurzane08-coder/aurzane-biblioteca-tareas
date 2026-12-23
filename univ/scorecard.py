@@ -4,7 +4,7 @@ Fuente: API oficial del College Scorecard (api.data.gov), los mismos datos públ
 Une cada institución con su ficha de AURZANE por el dominio de su web oficial y, si no, por nombre + ciudad.
 Solo se guardan cifras que publica la fuente; ninguna se calcula ni se estima.
 Salida: univ/data/scorecard.json  {id de la ficha: {campos}}  +  univ/data/scorecard.log (cobertura)."""
-import json, gzip, os, re, sys, unicodedata, urllib.request, urllib.parse
+import json, gzip, os, re, sys, unicodedata, urllib.request, urllib.parse, urllib.error
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 PAGINA = 'https://collegescorecard.ed.gov/data/'
@@ -45,33 +45,81 @@ API_CAMPOS = {
     'latest.student.retention_rate.four_year.full_time': 'permanencia', 'latest.earnings.10_yrs_after_entry.median': 'salario_10',
     'latest.aid.median_debt.completers.overall': 'deuda_mediana', 'location.lat': 'lat', 'location.lon': 'lon',
 }
+# 23/12/2026: más datos oficiales para las fichas en inglés y en español (informe de calidad: fichas de pequeños colleges con 15 a 40
+# palabras propias). Los centros de menos de 4 años publican su graduación y permanencia en columnas propias (C150_L4, RET_FT_L4),
+# que antes no se bajaban: por eso muchas fichas de community colleges y escuelas técnicas salían casi vacías.
+API_EXTRA = {
+    'latest.cost.attendance.academic_year': 'coste_total', 'latest.aid.federal_loan_rate': 'prestamo_fed',
+    'latest.student.part_time_share': 'tiempo_parcial', 'latest.student.demographics.women': 'mujeres', 'latest.student.share_25_older': 'mayores_25',
+    'latest.earnings.6_yrs_after_entry.median': 'salario_6', 'latest.completion.completion_rate_less_than_4yr_150nt': 'graduacion_l4',
+    'latest.student.retention_rate.lt_four_year.full_time': 'permanencia_l4', 'school.online_only': 'solo_online', 'school.locale': 'localidad',
+    'school.minority_serving.historically_black': 'hbcu', 'school.minority_serving.tribal': 'tribal',
+    'latest.cost.net_price.public.by_income_level.0-30000': 'neto_bajo_pub', 'latest.cost.net_price.private.by_income_level.0-30000': 'neto_bajo_priv',
+    'school.ft_faculty_rate': 'profesores_tc', 'school.faculty_salary': 'salario_prof', 'school.degrees_awarded.predominant': 'grado_pred',
+    'latest.student.grad_students': 'estudiantes_posgrado', 'latest.aid.median_debt.completers.monthly_payments': 'cuota_mensual',
+}
 CRUDO = os.path.join(D, 'scorecard_crudo.json.gz')   # páginas ya bajadas: sin clave propia la API deja ~10 consultas por hora
+
+
+def _consulta(clave, pagina, campos, por_pagina=100):
+    q = urllib.parse.urlencode({'api_key': clave, 'school.operating': 1, 'per_page': por_pagina, 'page': pagina, 'fields': ','.join(campos)})
+    return json.loads(urllib.request.urlopen(urllib.request.Request(API + '?' + q, headers=UA), timeout=90).read())
+
+
+def campos_validos(clave):
+    """Columnas extra que la API acepta (si cambia el nombre de una, se deja fuera esa sola y el resto sigue)."""
+    try: _consulta(clave, 0, list(API_CAMPOS) + list(API_EXTRA), 1); return list(API_EXTRA)
+    except urllib.error.HTTPError as e:
+        if e.code != 400: raise
+    ok = []
+    for c in API_EXTRA:
+        try: _consulta(clave, 0, ['id', c], 1); ok.append(c)
+        except urllib.error.HTTPError as e:
+            if e.code != 400: raise
+            print('Columna no aceptada por la API (se omite):', c)
+    return ok
 
 
 def descargar():
     """Baja todas las instituciones abiertas de la API oficial, por páginas de 100, y continúa donde lo dejó.
-    Con la clave gratuita de api.data.gov (secreto SCORECARD_KEY) baja todo de una vez; sin ella usa DEMO_KEY poco a poco."""
-    import time
+    Con la clave gratuita de api.data.gov (secreto SCORECARD_KEY) baja todo de una vez; sin ella usa DEMO_KEY poco a poco.
+    23/12/2026: al empezar un mes nuevo (o al cambiar las columnas) NO se tiran las páginas viejas: se siguen usando hasta que
+    llegan las nuevas, para que ninguna ficha pierda sus datos mientras dura la descarga."""
+    import time, datetime
     clave = os.environ.get('SCORECARD_KEY') or 'DEMO_KEY'
+    mes = datetime.date.today().strftime('%Y-%m')
     estado = json.load(gzip.open(CRUDO)) if os.path.exists(CRUDO) else {'paginas': {}, 'total': None}
-    if estado.get('mes') != __import__('datetime').date.today().strftime('%Y-%m'): estado = {'paginas': {}, 'total': None, 'mes': __import__('datetime').date.today().strftime('%Y-%m')}
+    firma = mes + '|' + ','.join(sorted(API_EXTRA))
+    if estado.get('firma') != firma:
+        try: extra = campos_validos(clave)
+        except Exception as e: print('Pausa de la API:', e); extra = None
+        if extra is not None:
+            viejas = list(estado.get('viejas') or []) + list((estado.get('paginas') or {}).values())
+            estado = {'paginas': {}, 'total': None, 'mes': mes, 'firma': firma, 'extra': extra, 'viejas': viejas}
+    extra = estado.get('extra') or []
+    campos = list(API_CAMPOS) + extra
     hechas = 0
     while True:
         tot = estado['total']; faltan = [p for p in range((tot + 99) // 100 if tot else 1) if str(p) not in estado['paginas']]
         if not faltan: break
         if clave == 'DEMO_KEY' and hechas >= 9: break
         p = faltan[0]
-        q = urllib.parse.urlencode({'api_key': clave, 'school.operating': 1, 'per_page': 100, 'page': p, 'fields': ','.join(API_CAMPOS)})
-        try: r = json.loads(urllib.request.urlopen(urllib.request.Request(API + '?' + q, headers=UA), timeout=90).read())
+        try: r = _consulta(clave, p, campos)
         except Exception as e: print('Pausa de la API:', e); break
         estado['total'] = r['metadata']['total']; estado['paginas'][str(p)] = r['results']; hechas += 1
         print(f'Página {p + 1} de {(estado["total"] + 99) // 100}', flush=True)
         time.sleep(1 if clave != 'DEMO_KEY' else 2)
-    json.dump(estado, gzip.open(CRUDO, 'wt', encoding='utf-8'), separators=(',', ':'))
     tot = estado['total'] or 0
-    completo = tot and len(estado['paginas']) >= (tot + 99) // 100
-    filas = [{API_CAMPOS[k]: v for k, v in x.items() if k in API_CAMPOS} for lst in estado['paginas'].values() for x in lst]
-    return completo, len(estado['paginas']), (tot + 99) // 100, filas
+    completo = bool(tot) and len(estado['paginas']) >= (tot + 99) // 100
+    if completo: estado.pop('viejas', None)
+    json.dump(estado, gzip.open(CRUDO, 'wt', encoding='utf-8'), separators=(',', ':'))
+    MAPA = dict(API_CAMPOS, **API_EXTRA)
+    por_id = {}
+    for lst in (estado.get('viejas') or []) + list(estado['paginas'].values()):   # las nuevas pisan a las viejas
+        for x in lst:
+            f = {MAPA[k]: v for k, v in x.items() if k in MAPA}
+            if f.get('unitid') is not None: por_id[f['unitid']] = f
+    return completo, len(estado['paginas']), (tot + 99) // 100, list(por_id.values())
 
 
 def num(v):
