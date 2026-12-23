@@ -757,7 +757,7 @@ def fuente_ec():
 
 FUENTES = {'fr': fuente_fr, 'nl': fuente_nl, 'it': fuente_it, 'gb': fuente_gb, 'es': fuente_es,
            'mx': fuente_mx, 'co': fuente_co, 'pe': fuente_pe, 'ec': fuente_ec}
-POR_DEFECTO = ['fr', 'nl', 'mx', 'co']   # it, gb y es no responden desde GitHub; pe y ec, apagados (ver abajo)
+POR_DEFECTO = ['fr', 'nl', 'mx', 'co']   # it, gb y es no responden desde GitHub; ec, apagado; pe (licenciamiento), de y ca se añaden abajo
 # Prueba del 23/12/2026 desde GitHub: México (ANUIES) y Colombia (SNIES) se bajan bien. Perú: SUNEDU solo publica en
 # datosabiertos.gob.pe licenciamiento, programas y carnés universitarios, no matrícula ni docentes por universidad (sus
 # estadísticas del SIBE no son datos abiertos descargables): queda listo por si los publica. Ecuador: datosabiertos.gob.ec
