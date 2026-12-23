@@ -73,17 +73,19 @@ def bases():
         rutas[k] = max(cs, key=os.path.getsize)
         p(f'  {k}: {u} → {os.path.basename(rutas[k])}')
         pdfs = [os.path.join(r, f) for r, _, fs in os.walk(d) for f in fs if f.lower().endswith('.pdf')]
-        if pdfs and k == 'postulantes': diccionario(pdfs[0])
+        if pdfs: diccionario(pdfs[0], 'ESTADO_PREF' if k == 'postulantes' else 'VIA_INGRESO' if k == 'matricula' else 'VAC_1ER')
     return rutas, anio
 
 
-def diccionario(pdf):
-    """Del diccionario de variables (PDF) se apuntan en el registro los códigos de ESTADO_PREF, para revisar el filtro de válidas."""
+def diccionario(pdf, var):
+    """Del diccionario de variables (PDF) se apuntan en el registro los códigos de la variable, para revisar los filtros."""
     try:
         from pypdf import PdfReader
         t = '\n'.join(pg.extract_text() or '' for pg in PdfReader(pdf).pages)
-        i = t.find('ESTADO_PREF')
-        p('  diccionario ESTADO_PREF:', re.sub(r'\s+', ' ', t[i:i + 2500]) if i >= 0 else '(no aparece)')
+        i = t.find(var)
+        p(f'  diccionario {var}:', re.sub(r'\s+', ' ', t[i:i + 2500]) if i >= 0 else '(no aparece)')
+        j = t.find('ANEXO')
+        if j >= 0: p('  anexo:', re.sub(r'\s+', ' ', t[j:j + 2500]))
     except Exception as ex: p('  diccionario:', ex)
 
 
@@ -100,8 +102,8 @@ def n(v):
     return int(v) if v.isdigit() else 0
 
 
-# Estados de una postulación válida en el diccionario del DEMRE: seleccionada (24), en lista de espera (25) y válida pero sin
-# alcanzar lugar en una preferencia anterior o posterior (26). El resto son postulaciones anuladas o que no cumplen requisitos.
+# Estados de una postulación válida (anexo I del diccionario del DEMRE): 24 en lista de seleccionados, 25 en lista de espera y
+# 26 seleccionado en una preferencia anterior (no se da en la primera). El resto no cumple requisitos o le falta algún puntaje.
 VALIDAS = {'24', '25', '26'}
 
 
@@ -130,12 +132,13 @@ def cifras():
         i = inst_carr.get((x.get('COD_CARRERA_PREF') or '').strip())
         if i and e in VALIDAS: regs[i]['sol'] += 1
     p('  estados de las primeras preferencias regulares:', est.most_common(25))
-    sin = 0
+    sin, vias = 0, collections.Counter()
     for x in leer(rutas['matricula']):
+        vias[((x.get('VIA_INGRESO') or '').strip(), (x.get('PREFERENCIA') or '').strip() == '0')] += 1
         i = inst_carr.get((x.get('CODIGO_CARRERA') or '').strip())
         if i: regs[i]['nue'] += 1
         else: sin += 1
-    p(f'  matrícula sin carrera en la oferta: {sin}')
+    p(f'  matrícula sin carrera en la oferta: {sin} · por vía de ingreso (vía, sin preferencia):', vias.most_common(30))
     return anio, {i: dict(r, nombre=nom_inst.get(i, '')) for i, r in regs.items()}
 
 
