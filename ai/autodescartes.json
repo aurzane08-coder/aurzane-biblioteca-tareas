@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-23",
+  "id": "pmc-PMC13891103",
+  "tipo": "estudio",
+  "titulo": "Choosing the appropriate rating scale for patient inclusion and primary endpoint definition in depression trials: MADRS or HAMD?",
+  "url": "https://europepmc.org/article/PMC/PMC13891103",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13891103.1/PMC13891103.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-23",
   "id": "oa-W7225301151",
   "tipo": "libro",
   "titulo": "The Role of Language and Pragmatics in Conceptual Abstraction: Interactive Experiments and Emergent Communication Models Using Reference Games",
@@ -3249,17 +3260,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-104/10.17140_pcsoj-1-104.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-1-e001",
-  "tipo": "libro",
-  "titulo": "Advancing Science, Clinical Care and Education: Shall we Update Engel’s Biopsychosocial Model to a Bio-Psycho-Socio-Cultural Model?",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-1-e001",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-e001/10.17140_pcsoj-1-e001.pdf"
   ]
  }
 ]
