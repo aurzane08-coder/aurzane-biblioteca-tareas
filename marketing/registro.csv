@@ -2031,3 +2031,5 @@
 2026-12-23,3,facebook,frase-576fd8cc,ok,1153657707292633
 2026-12-23,3,pinterest,frase-ee9880ea,feed,
 2026-12-23,6,youtube,frase-736901ef,ok,https://youtu.be/8IEo7H3iL5c
+2026-12-23,7,tiktok,frase-bfd50f90,error,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>
+2026-12-23,7,youtube,frase-4a6eab49,ok,https://youtu.be/xeFVAoII1n8
