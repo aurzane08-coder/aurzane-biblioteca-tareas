@@ -191,8 +191,8 @@ def frases_oferta(G, u, C, vecinas, amplio=False):
             fr.append(f'Con {N} programas distintos en el catálogo, es la institución de {ciu} con más oferta, por delante de {abajo["nombre"]} ({na(abajo)}).' if _h(u['slug'], 2) else
                       f'Ninguna otra institución de {ciu} tiene tanta oferta en el catálogo: {N} programas, frente a los {na(abajo)} de {abajo["nombre"]}, la segunda.')
         else:
-            fr.append(f'Por número de programas es la {ordn(k)} de las {len(lc)} instituciones de {ciu} con oferta en AURZANE: tiene {N}, entre {arriba["nombre"]} ({na(arriba)})'
-                      + (f' y {abajo["nombre"]} ({na(abajo)}).' if abajo else ', y es la que menos ofrece de la ciudad.'))
+            fr.append(f'Por número de programas es la {ordn(k)} de las {len(lc)} instituciones de {ciu} con oferta en AURZANE: tiene {N}, entre {arriba["nombre"]} ({na(arriba)}) y {abajo["nombre"]} ({na(abajo)}).' if abajo else
+                      f'De las {len(lc)} instituciones de {ciu} con oferta en AURZANE, es la que menos programas tiene ({N}); la anterior es {arriba["nombre"]}, con {na(arriba)}.')
         cajas.append(('🏙️', f'{ordn(k)} de {len(lc)}', f'por oferta en {ciu}'))
     lr = C['oferta_reg'].get(reg) or []
     if reg and reg != ciu and len(lr) >= 3 and u in lr:
@@ -399,7 +399,7 @@ def frases_ciudad(G, u, C, vecinas):
         else: rep = ''
         s = f'Además de ella, {ciu} tiene {nv} {"institución" if nv == 1 else "instituciones"} en AURZANE{rep}'
         if nof: s += f'; {len(nof)} con oferta en el catálogo, que suman {ap(sum(len(C["sets"][id(v)]) for v in nof))} programas'
-        if ninv: s += f', y {ninv} con datos de investigación'
+        if ninv: s += (f', y {ninv} con datos de investigación' if nof else f'; {"todas" if ninv == nv else str(ninv)} con datos de investigación' if nv > 1 else '; también con datos de investigación')
         fr.append(s + '.')
     else:
         lr = [v for v in C['us'] if (v.get('region') or '') == (u.get('region') or '') and v is not u] if u.get('region') else []

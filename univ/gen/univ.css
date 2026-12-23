@@ -519,3 +519,4 @@ table.ctx-t td{white-space:normal}
 .analisis-es .inv-anos tr.yo td{background:color-mix(in srgb,var(--gold) 16%,var(--surface));font-weight:600}
 .analisis-es .eter-lista{columns:2 260px;margin:8px 0 0;padding-left:18px;line-height:1.55}
 .analisis-es .cercanas a,.analisis-es a{text-decoration:none}
+.analisis-es details>table{width:100%}

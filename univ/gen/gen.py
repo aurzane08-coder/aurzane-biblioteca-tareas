@@ -2132,6 +2132,7 @@ def ficha(u, vecinas):
                             'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
                             'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),
                             'datos': _plano(bloque_sc + bloque_sobre[len(bloque_et):], 2200), 'retenida': _ret, 'mejorable': url in MEJORABLES_Q,
+                            'ya_valiosa': url in VALIOSAS_FUERA,   # el informe ya la ve valiosa si volviera: la IA va antes a las que no
                             'analisis': _plano(re.sub(r'<(table|details)\b.*?</\1>', ' ', bloque_an, flags=re.S), 1500),
                             'eter': eter_hechos(u, _clave), 'cifras_fuente': cifras_fuente(_clave),
                             'areas': [[a, len(grupos[a])] for a in orden_g[:6]],
@@ -3032,7 +3033,8 @@ _PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezue
 def _prio(x):
     # 23/12/2026: primero las mejorables que ya salen en Google (más impresiones antes), después las retenidas y luego el resto
     url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]
-    return (-h['imp'], 0 if h.get('mejorable') and h['imp'] else 1 if h.get('retenida') else 2, _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or '') - len(h.get('analisis') or ''))
+    return (-h['imp'], 0 if h.get('mejorable') and h['imp'] else 3 if h.get('ya_valiosa') else 1 if h.get('retenida') else 2,
+            _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or '') - len(h.get('analisis') or ''))
 _pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
 json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('fichas casi iguales fuera de Google hasta tener texto propio:', len(FUERA_D), '· con texto propio:', len(TEXTOS), '· pendientes de texto:', len(HECHOS_PEND))
