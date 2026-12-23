@@ -117,7 +117,12 @@ def ver(url):
     """Muestra el texto de una página o script público (para ver cómo descarga sus datos), recortado."""
     try: t = C.bajar(url, 90).decode('utf-8', 'replace')
     except Exception as e: print('no baja:', str(e)[:160]); return
-    print(f'{len(t)} caracteres'); print(t[:12000])
+    print(f'{len(t)} caracteres')
+    ls = sorted(set(re.findall(r'''(?:href|src)=["']([^"']+)["']''', t)))
+    datos = [l for l in ls if re.search(r'\.(csv|xlsx?|zip|rar|dbf|7z)(\?|$)|document_library|/documents/', l, re.I)]
+    if datos:
+        print(f'{len(datos)} enlaces a archivos:'); [print('  ', urllib.parse.urljoin(url, l)[:220]) for l in datos[:150]]
+    else: print(t[:12000])
 
 
 if __name__ == '__main__':
