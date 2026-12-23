@@ -433,6 +433,50 @@ def chile_lic():
 if len(sys.argv) > 1 and sys.argv[1] == 'chile_lic':
     chile_lic(); sys.exit(0)
 
+def curl_ca(u, n=3000000):
+    """curl con la cadena completada por el AIA del certificado (la CNA no envía el intermedio); nunca sin verificar."""
+    import subprocess, tempfile
+    r = subprocess.run(['curl', '-sSL', '-m', '90', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0', u], capture_output=True)
+    if r.returncode == 0: return r.stdout[:n].decode('utf-8', 'replace')
+    host = urllib.parse.urlparse(u).hostname; d = tempfile.mkdtemp()
+    sc = subprocess.run(f'echo | openssl s_client -connect {host}:443 -servername {host} -showcerts 2>/dev/null | openssl x509 -noout -text', shell=True, capture_output=True, text=True).stdout
+    aia = re.findall(r'CA Issuers - URI:(\S+)', sc); print('   AIA:', aia, '| curl:', r.stderr.decode()[:200])
+    if not aia: return 'ERROR sin AIA'
+    subprocess.run(f'curl -sS {aia[0]} -o {d}/i.der && (openssl x509 -inform DER -in {d}/i.der -out {d}/i.pem || cp {d}/i.der {d}/i.pem) && cat /etc/ssl/certs/ca-certificates.crt {d}/i.pem > {d}/ca.pem', shell=True)
+    r = subprocess.run(['curl', '-sSL', '-m', '90', '--cacert', f'{d}/ca.pem', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0', u], capture_output=True)
+    return r.stdout[:n].decode('utf-8', 'replace') if r.returncode == 0 else 'ERROR ' + r.stderr.decode()[:300]
+
+
+def chile_lic2():
+    """Segunda vuelta (23/12/2026): términos de la CNA y licencia de cada conjunto en datosabiertos.mineduc.cl."""
+    pats = r'(?i)(licen|creative|commons|derechos reservados|t.rminos|condiciones|reutiliz|copyright|©|cc[ -]by|atribuci|propiedad intelectual)'
+    def mira(nom, t, enl=r'buscador|acredit|t.rmino|legal|licen|xls|csv|zip|rar|json|_api|descarg|transparen|directorio|instituc'):
+        print(f'\n===== {nom} {len(t)} car.', t[:300].replace('\n', ' ') if t.startswith('ERROR') else '')
+        pl = re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', ' ', t)); pl = re.sub(r'\s+', ' ', pl)
+        vis = set()
+        for m in re.finditer(pats, pl):
+            fr = pl[max(0, m.start() - 200):m.end() + 260]
+            if fr[:60] not in vis: vis.add(fr[:60]); print('   texto:', fr)
+        for h in sorted(set(re.findall(r'href="([^"]+)"', t)))[:150]:
+            if re.search(enl, h, re.I): print('   enlace:', h)
+    for u in ('https://www.cnachile.cl/', 'https://www.cnachile.cl/Paginas/buscador-avanzado.aspx', 'https://www.cnachile.cl/Paginas/Inicio.aspx',
+              'https://www.cnachile.cl/Paginas/Acreditacion-institucional.aspx', 'https://www.cnachile.cl/Paginas/transparencia.aspx',
+              "https://www.cnachile.cl/_api/web/lists?$select=Title,ItemCount&$top=200"):
+        mira('CNA ' + u, curl_ca(u))
+    for u in ('https://datosabiertos.mineduc.cl/asignaciones-de-becas-y-creditos-en-educacion-superior/', 'https://datosabiertos.mineduc.cl/postulaciones-a-becas-y-creditos-en-educacion-superior/',
+              'https://datosabiertos.mineduc.cl/pruebas-de-admision-a-la-educacion-superior/', 'https://datosabiertos.mineduc.cl/matricula-en-educacion-superior/',
+              'https://datosabiertos.mineduc.cl/wp-json/wp/v2/pages/2077', 'https://datosabiertos.mineduc.cl/?s=licencia'):
+        t, _ = get(u, 3000000); mira('Mineduc ' + u, t)
+    for pk in ('asignaciones-fuas', 'matricula-en-educacion-superior'):
+        t, _ = get('https://datos.gob.cl/api/3/action/package_show?id=' + pk, 200000)
+        try:
+            x = json.loads(t)['result']; print(f'\n===== datos.gob.cl {pk}:', {k: x.get(k) for k in ('license_title', 'license_url', 'author', 'maintainer', 'notes', 'extras')})
+        except Exception as e: print('ERROR', pk, e, t[:200])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'chile_lic2':
+    chile_lic2(); sys.exit(0)
+
 
 if __name__ == "__main__" and len(sys.argv) == 1:
     # Colombia: SNIES (Ministerio de Educación) en datos.gov.co
