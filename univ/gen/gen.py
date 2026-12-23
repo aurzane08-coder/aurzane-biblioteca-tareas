@@ -1341,7 +1341,7 @@ def pagina_pais(p):
 </div></section>
 {panel_listado(p, us)}
 <div class="wrap">{ciudades_html}{todas}
-{estudiar_en(p, us)}
+{_CTX.pais_es(globals(), p, us)}{estudiar_en(p, us)}
 <section class="card guia-auto" style="margin-top:24px"><h2>Cómo es el acceso a la universidad en {e(p)}</h2>{''.join('<p>' + e(x) + '</p>' for x in _acceso(p))}<h3>Cómo elegir universidad y carrera</h3><p>{e(_ELEGIR)}</p></section>
 <p class="fuente">{fuente_pais(p)}</p></div>
 </main>''' + pie()
