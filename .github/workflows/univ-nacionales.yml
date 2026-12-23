@@ -3,6 +3,8 @@ name: Universidades Europa (cifras nacionales)
 # Países Bajos (DUO, CC0), Italia (MUR USTAT, dominio público), Reino Unido (HESA, CC BY 4.0) y España (Ministerio, SIIU).
 # América Latina (23/12/2026): México (ANUIES, formato 911), Colombia (SNIES), Perú (SUNEDU) y Ecuador (SENESCYT).
 # Las baja univ/nacionales.py, las empareja con las fichas y guarda solo las cifras que se muestran en univ/data/nacionales.json.
+# Más países (23/12/2026): Alemania (Destatis, reutilización libre citando la fuente), Canadá (Statistics Canada, Open Licence) y
+# Perú (licenciamiento más reciente de SUNEDU, ODC-BY).
 # Chile (23/12/2026): sin el SIES (licencia CC BY-NC, no comercial); solo datos del DEMRE (CC BY), univ/chile_cifras.py:
 #   cifras de admisión (chile_cifras.json) y oferta de carreras del Sistema de Acceso (chile_oferta.json).
 #   Con paises = «cl» solo se rehace Chile.
@@ -11,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       paises:
-        description: 'Países (fr nl it gb es mx co pe ec br ar; cl = solo Chile); vacío = los que responden (ver POR_DEFECTO en univ/nacionales.py) y Chile'
+        description: 'Países (fr nl it gb es mx co pe ec br ar de ca; cl = solo Chile); vacío = los que responden (ver POR_DEFECTO en univ/nacionales.py) y Chile'
         required: false
         default: ''
   schedule:

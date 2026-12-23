@@ -642,6 +642,22 @@ for p, us in por_pais.items():
         u['slug'] = s
     us.sort(key=lambda x: x['nombre'].lower())
 
+# Perú (23/12/2026): licenciamiento institucional MÁS RECIENTE de SUNEDU (datos abiertos del Perú, ODC-BY), que univ/nacionales.py
+# baja cada mes (univ-nacionales.yml) y guarda en nacionales.json (fuentes.pe.lic, por código SUNEDU). Sustituye a la etiqueta del
+# importador (corte anterior) y recalcula el estado oficial; la ficha muestra la fuente y la fecha de corte junto a la etiqueta.
+_PEF = ((cargar_json('nacionales.json') or {}).get('fuentes') or {}).get('pe') or {}
+if _PEF.get('lic') and _PEF.get('lic_corte'):
+    _pe_c = collections.Counter()
+    for u in UNIS:
+        if u['pais'] != 'Perú': continue
+        _t = _PEF['lic'].get(str(u['extra'].get('cod') or '').lstrip('0'))
+        if not _t: _pe_c['sin código en el corte'] += 1; continue
+        _pe_c['cambia' if _t != u['extra'].get('acreditacion') else 'igual'] += 1
+        u['extra']['acreditacion'] = _t
+        u['extra']['acreditacion_fuente'] = (_PEF.get('lic_url') or '', _PEF['lic_corte'], _PEF.get('lic_licencia') or '')
+        u['estado'], u['estado_fuente'] = ('sin_licencia' if _t.startswith(('Licencia denegada', 'Sin licencia')) else 'licenciada'), 'SUNEDU'
+    print('Perú, licenciamiento SUNEDU', _PEF['lic_corte'], dict(_pe_c))
+
 # fuera de listados, cifras, buscador y sitemap: sin licencia (Perú), cerradas y copias vacías duplicadas (Argentina)
 EXCLUIDAS = [u for u in UNIS if u.get('estado') in ('sin_licencia', 'cerrada', 'duplicada')]
 _NOM_SLUG = {(u['pais'], _nrm(u['nombre'])): u['slug'] for u in UNIS}
@@ -1426,6 +1442,7 @@ if (_CLC.get('fuente') or {}).get('nombre') and _CLC.get('universidades'):
     NAC.update({c: v for c, v in _CLC['universidades'].items() if c not in NAC and v.get('f') == 'cl' and (v.get('nue') or v.get('sol'))})
 _NAC_SIGLA = {'fr': 'SISE', 'nl': 'DUO', 'it': 'USTAT', 'gb': 'HESA', 'es': 'SIIU', 'mx': 'la ANUIES', 'co': 'el SNIES', 'pe': 'la SUNEDU', 'ec': 'la SENESCYT'}
 _NAC_SIGLA.update({'br': 'el INEP', 'ar': 'la SPU', 'cl': 'el DEMRE'})
+_NAC_SIGLA.update({'de': 'Destatis', 'ca': 'Statistics Canada', 'pt': 'la DGEEC', 'au': 'el Departamento de Educación', 'gb': 'HESA'})   # 23/12/2026
 _NAC_PUESTO = {}
 for _cl in sorted((k for k in NAC if NAC[k].get('est')), key=lambda k: -NAC[k]['est']):
     _NAC_PUESTO.setdefault((_cl.split('/')[0], NAC[_cl]['f']), []).append(_cl)
@@ -1474,7 +1491,7 @@ def _eter_datos(u, clave):
         if doc: cajas.append(('🔬', aprox(doc), 'estudiantes de doctorado', f'Hacen su tesis doctoral aquí. {P}.')); A['doc'] = doc
         if nc.get('int') and est >= 50:
             pc = round(nc['int'] / est * 100)
-            if pc >= 1: cajas.append(('🌍', f'{pc} %', 'estudiantes internacionales', f'{pc} de cada 100 estudiantes llegaron de otro país para estudiar aquí. {P}.')); A['int'] = pc
+            if pc >= 1: cajas.append(('🌍', f'{pc} %', fu.get('int_txt') or 'estudiantes internacionales', f'{pc} de cada 100 estudiantes {fu.get("int_exp") or "llegaron de otro país para estudiar aquí"}. {P}.')); A['int'] = pc
         if nc.get('muj') and est >= 50:
             pc = round(nc['muj'] / est * 100)
             if 1 <= pc <= 99: cajas.append(('👩‍🎓', f'{pc} %', 'mujeres entre sus estudiantes', f'{pc} de cada 100 estudiantes son mujeres. {P}.')); A['muj'] = pc
@@ -1843,7 +1860,11 @@ def ficha(u, vecinas):
     if u['extra'].get('acronimo'): dato.append(('Siglas', e(u['extra']['acronimo'])))
     if u['extra'].get('anio'): dato.append(('Creada en', e(u['extra']['anio'])))
     if u['extra'].get('en_linea'): dato.append(('Modalidad', 'En línea'))
-    if u['extra'].get('acreditacion'): dato.append(('Acreditación', e(u['extra']['acreditacion'])))
+    if u['extra'].get('acreditacion'):
+        _af = u['extra'].get('acreditacion_fuente')   # Perú: corte del licenciamiento de SUNEDU (23/12/2026)
+        _afc = f'{int(_af[1][8:10])}/{int(_af[1][5:7])}/{_af[1][:4]}' if _af and re.match(r'^\d{4}-\d\d-\d\d$', _af[1]) else ''
+        dato.append(('Licenciamiento' if _af else 'Acreditación', e(u['extra']['acreditacion']) + (
+            f' <small class="sub">(fuente: <a href="{e(_af[0])}" target="_blank" rel="noopener">SUNEDU, datos abiertos del Perú</a>, corte del {_afc}; licencia: {e(_af[2])})</small>' if _af and _afc else '')))
     rk = rank_de(u)
     if rk: dato.append(('Ranking mundial', f'<a href="{BASE}acerca/#ranking" title="Posición por citas científicas en OpenAlex">n.º {fmt(rk[0])} del mundo · n.º {fmt(rk[1])} en {e(p)}</a>'))
     if u['web']:

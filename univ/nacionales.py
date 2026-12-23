@@ -36,7 +36,7 @@ Emparejamiento estricto con las fichas (nada de parecidos; si dos métodos discr
   4. Nombre exacto normalizado frente al nombre o un alias de la ficha. Únicos en los dos lados.
 Salida: univ/data/nacionales.json {fuentes: {pais: {...}}, universidades: {clave: {f, curso, est, doc, int, muj}}} (solo las
 cifras que muestra cada ficha) + univ/data/nacionales.log (cobertura, columnas, descartes).
-Uso: python3 univ/nacionales.py [fr nl it gb es mx co pe ec]   (NAC_CRUDO=carpeta para las descargas; por defecto /tmp/nac-crudo)"""
+Uso: python3 univ/nacionales.py [fr nl it gb es mx co pe ec br ar de ca]   (NAC_CRUDO=carpeta para las descargas; por defecto /tmp/nac-crudo)"""
 import csv, datetime, gzip, html, io, json, os, re, sys, time, urllib.parse, urllib.request, zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -641,16 +641,17 @@ def fuente_pe():
     sun = [x for x in nombres if x.startswith('sunedu')]
     p(f'  PE: {len(nombres)} conjuntos en el portal; de SUNEDU: {sun}')
     # 23/12/2026: SUNEDU solo publica licenciamiento, programas y carnés universitarios (no matrícula ni docentes por universidad);
-    # si algún día publica esas estadísticas, este bucle las recoge. El último licenciamiento es el que tiene la fecha más reciente.
-    sun.sort(key=lambda x: (not re.search(r'20\d\d', x), x), reverse=True)
-    lic, regs = {}, {}
+    # si algún día publica esas estadísticas, este bucle las recoge.
+    # Licenciamiento: SUNEDU publica cada corte como un conjunto nuevo («sunedu-licenciamiento-institucional-noviembre-2026»), y
+    # el conjunto sin fecha se quedó en el corte del 28/8/2024. Se leen todos y gana el de FECHA_CORTE más reciente. La etiqueta
+    # se escribe igual que en univ/oficiales/importar.py y gen.py la pone en la ficha (por código SUNEDU) con su fuente y su corte.
+    lic, lic_corte, regs = {}, '', {}
     for pk in sun:
         if not re.search(r'licenci|matricul|docent|ingres|postul|egres|gradu|titul|estudiant', pk, re.I): continue
-        if 'licenci' in pk and lic: continue
-        try: res = json.loads(pedir(PE_API + 'package_show?id=' + pk, t=120, intentos=2))['result']
+        try: res = json.loads(pedir(PE_API + 'package_show?id=' + urllib.parse.quote(pk), t=120, intentos=2))['result']
         except Exception as ex: p('  PE', pk, ex); continue
         res = res[0] if isinstance(res, list) else res
-        p(f'  PE {pk}: licencia {res.get("license_title")} · modificado {res.get("metadata_modified")} · recursos:', [(x.get('name'), x.get('format'), x.get('url')) for x in res.get('resources') or []][:8])
+        p(f'  PE {pk}: licencia {res.get("license_title")} · {res.get("license_url") or ""} · modificado {res.get("metadata_modified")} · recursos:', [(x.get('name'), x.get('format'), x.get('url')) for x in res.get('resources') or []][:8])
         for rs in (res.get('resources') or [])[:3]:
             if not re.search(r'csv|xlsx|zip', (rs.get('format') or '') + (rs.get('url') or ''), re.I): continue
             try: filas = leer_tabla(pedir(rs['url'], t=600), rs['url'])
@@ -660,11 +661,21 @@ def fuente_pe():
             cab = list(filas[0])
             c_id = col_n(cab, r'COD.*(ENTIDAD|UNIV)') ; c_nom = col_n(cab, r'^NOMBRE$|NOMBRE.*(ENTIDAD|UNIV)')
             if 'licenci' in pk:
-                c_e = col_n(cab, r'ESTADO.*LICENCI'); c_f = col_n(cab, r'FECHA.*FIN')
+                c_e = col_n(cab, r'ESTADO.*LICENCI'); c_f = col_n(cab, r'FECHA.*FIN'); c_p = col_n(cab, r'PERIODO.*LICENCI'); c_c = col_n(cab, r'FECHA.*CORTE')
+                corte = max((limpio(x.get(c_c)) for x in filas if c_c and re.match(r'^\d{8}$', limpio(x.get(c_c)))), default='')
+                p(f'  PE {pk}: {len(filas)} universidades · corte {corte}')
+                if not (c_id and c_e) or corte <= lic_corte: continue
+                lic, lic_corte = {}, corte
+                lic_lic = (res.get('license_title') or '', rs['url'], pk)
                 for x in filas:
-                    if c_id and 'OTORGADA' in sin_tilde(x.get(c_e)):
-                        fin = limpio(x.get(c_f))
-                        lic[natid_norm(x.get(c_id))] = 'Licenciada por SUNEDU' + (f' hasta {int(fin[6:8])}/{int(fin[4:6])}/{fin[:4]}' if re.match(r'^\d{8}$', fin) else '')
+                    i, e = natid_norm(x.get(c_id)), sin_tilde(x.get(c_e))
+                    if not i: continue
+                    if 'OTORGADA' in e:
+                        fin = limpio(x.get(c_f)); per = limpio(x.get(c_p))
+                        lic[i] = 'Licenciada por SUNEDU' + (f' ({per} años' if per else '') + (f'{", hasta" if per else " (hasta"} {int(fin[6:8])}/{int(fin[4:6])}/{fin[:4]})' if re.match(r'^\d{8}$', fin) else (')' if per else ''))
+                    elif 'DENEGADA' in e: lic[i] = 'Licencia denegada por SUNEDU: no puede admitir nuevos estudiantes y está en proceso de cese'
+                    else: lic[i] = 'Sin licencia de SUNEDU'
+                    regs.setdefault(i, {'id': i, 'nombre': limpio(x.get(c_nom))})
                 continue
             campo = 'est' if re.search(r'matricul|estudiant', pk, re.I) else 'pdi' if re.search(r'docent', pk, re.I) else 'nue' if re.search(r'ingres', pk, re.I) else \
                 'sol' if re.search(r'postul', pk, re.I) else 'tit' if re.search(r'gradu|titul', pk, re.I) else 'egr'
@@ -680,12 +691,16 @@ def fuente_pe():
                 d = regs.setdefault(i, {'id': i, 'nombre': limpio(x.get(c_nom))})
                 d[campo] = d.get(campo, 0) + ((n(x.get(c_v)) or 0) if c_v else 1)   # sin columna de cantidad: una fila por persona
             break
+    if lic:
+        lt, lu, lp = lic_lic
+        meta.update({'lic': lic, 'lic_corte': f'{lic_corte[:4]}-{lic_corte[4:6]}-{lic_corte[6:]}', 'lic_url': 'https://www.datosabiertos.gob.pe/dataset/' + lp,
+                     'lic_licencia': 'Open Data Commons Attribution (ODC-BY)' if 'odc-by' in (lt or '').lower() or 'attribution' in (lt or '').lower() else lt})
+        p(f'  PE: licenciamiento de {lp}, corte {meta["lic_corte"]}, {len(lic)} universidades, licencia {lt}')
     out = []
     for i, d in regs.items():
-        if not d.get('est'): continue
-        d['curso'] = meta.get('curso', '')
+        d['curso'] = meta.get('curso', '') or (lic_corte[:4] if lic_corte else '')
         if lic.get(i): d['etq'] = [lic[i]]
-        out.append(d)
+        if d.get('est') or d.get('etq'): out.append(d)
     return meta, out
 
 
@@ -820,7 +835,7 @@ def fuente_br():
 
 FUENTES['br'] = fuente_br
 POR_DEFECTO += ['br']
-LATAM_COD = {'br'}   # fichas creadas con el código oficial de la misma fuente: si la ficha lo tiene, solo se empareja por él
+LATAM_COD = {'br', 'pe'}   # fichas creadas con el código oficial de la misma fuente: si la ficha lo tiene, solo se empareja por él
 
 # ================================================================ Chile: FUERA (decisión de Adrian, 23/12/2026)
 # Las cifras por institución del SIES (Subsecretaría de Educación Superior, Mineduc: matrícula, titulados y personal académico de
@@ -1000,6 +1015,155 @@ FUENTES['ar'] = fuente_ar
 POR_DEFECTO += ['ar']
 
 
+# ================================================================ Alemania (23/12/2026)
+# Statistisches Bundesamt (Destatis), «Statistischer Bericht - Statistik der Studierenden» (EVAS 21311, resultados definitivos del
+# semestre de invierno), tabla 21311-12 «Studierende und Studienanfänger/-innen nach Hochschularten, Ländern und Hochschulen».
+# Condiciones de Destatis (https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html): reutilización permitida
+# también con fines comerciales, sin permiso expreso, citando la fuente («Statistisches Bundesamt (Destatis)»); el propio
+# informe dice «Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet».
+# Cifras por centro: estudiantes, estudiantes de primer semestre universitario (1. Hochschulsemester), extranjeros y mujeres.
+# Las filas «X in Ort» son sedes de una misma Hochschule y no se cuentan aparte.
+# Emparejamiento: el informe abrevia los nombres («U Freiburg i.Br.», «TU Dresden», «H Aalen»). Se desarrollan las abreviaturas
+# oficiales de Destatis y se compara el nombre exacto con el de la ficha y con el de ETER; en la ficha también vale su nombre sin
+# el epónimo («Albert-Ludwigs-Universität Freiburg» → «Universität Freiburg»), solo si así queda único en los dos lados.
+DE_PAG = 'https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/_publikationen-innen-hochschulen-studierende-endg.html'
+DE_XLSX = 'https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3'
+DE_ABREV = {'U': 'Universität', 'TU': 'Technische Universität', 'TH': 'Technische Hochschule', 'PH': 'Pädagogische Hochschule', 'H': 'Hochschule',
+            'FH': 'Fachhochschule', 'HAW': 'Hochschule für Angewandte Wissenschaften', 'HfM': 'Hochschule für Musik', 'HfMT': 'Hochschule für Musik und Theater',
+            'HMT': 'Hochschule für Musik und Theater', 'HfBK': 'Hochschule für Bildende Künste', 'KH': 'Kunsthochschule', 'HU': 'Humboldt-Universität zu',
+            'FU': 'Freie Universität', 'Kath.': 'Katholische', 'Ev.': 'Evangelische', 'Theol.': 'Theologische', 'Phil.-Theol.': 'Philosophisch-Theologische',
+            'Priv.': 'Private', 'Kirchl.': 'Kirchliche', 'f.': 'für', 'd.': 'der', 'u.': 'und', 'Hochsch.': 'Hochschule', 'Akad.': 'Akademie',
+            'Wiss.': 'Wissenschaften', 'angew.': 'angewandte', 'Techn.': 'Technische', 'Med.': 'Medizinische', 'Verw.': 'Verwaltung', 'Kunsth.': 'Kunsthochschule'}
+DE_LUGAR = [(r'\bi\.\s?Br\.', 'im Breisgau'), (r'\ba\.\s?M\.', 'am Main'), (r'\ba\.\s?d\.\s?O\.', '(Oder)'), (r'\bi\.\s?d\.\s?OPf\.', 'in der Oberpfalz'), (r'\ba\.\s?Rh\.', 'am Rhein')]
+DE_LAND = {'Baden-Württemberg', 'Bayern', 'Berlin', 'Brandenburg', 'Bremen', 'Hamburg', 'Hessen', 'Mecklenburg-Vorpommern', 'Niedersachsen',
+           'Nordrhein-Westfalen', 'Rheinland-Pfalz', 'Saarland', 'Sachsen', 'Sachsen-Anhalt', 'Schleswig-Holstein', 'Thüringen', 'Insgesamt', 'Deutschland'}
+
+
+def de_variantes(nom):
+    """«U Freiburg i.Br. (Priv. U)» → ['Universität Freiburg im Breisgau', 'Universität Freiburg']: nombre desarrollado, con y sin
+    la coletilla de lugar."""
+    t = re.sub(r'\s*\((?:Priv|Kirchl|Staatl)[^)]*\)\s*$', '', nom).strip()
+    con, sin = t, t
+    for pat, rep in DE_LUGAR:
+        con = re.sub(pat, rep, con); sin = re.sub(pat, '', sin)
+    def exp(x): return re.sub(r'\s+', ' ', ' '.join(DE_ABREV.get(w, w) for w in x.split())).strip()
+    return list(dict.fromkeys([exp(con), exp(sin)]))
+
+
+def de_alias(nom):
+    """Nombre de la ficha (o de ETER) sin el epónimo: «Albert-Ludwigs-Universität Freiburg» → «Universität Freiburg»;
+    «Eberhard Karls Universität Tübingen» → «Universität Tübingen»; «Universität zu Köln» → «Universität Köln»."""
+    out = []
+    m = re.match(r'^.*?\b[A-ZÄÖÜ][\w.]*-Universität\s+(.+)$', nom or '')
+    if m: out.append('Universität ' + m.group(1))
+    m = re.match(r'^(?:Eberhard Karls|Bergische|Westfälische Wilhelms-)\s*Universität\s+(.+)$', nom or '')
+    if m: out.append('Universität ' + m.group(1))
+    out += [re.sub(r'\bUniversität zu\b', 'Universität', x) for x in [nom or ''] + out if ' zu ' in x]
+    return [x for x in out if x != nom]
+
+
+def de_xlsx():
+    try:
+        h = texto(pedir(DE_PAG, t=60, intentos=2))
+        ls = sorted({urllib.parse.urljoin(DE_PAG, html.unescape(x)) for x in re.findall(r'href="([^"]*statistischer-bericht-studierende-hochschulen-endg-\d+\.xlsx[^"]*)"', h)},
+                    key=lambda u: int(re.search(r'endg-(\d+)', u).group(1)))
+        p('  DE informes:', ls)
+        if ls: return ls[-1]
+    except Exception as ex: p('  DE página de publicaciones:', ex)
+    return DE_XLSX
+
+
+def fuente_de():
+    import openpyxl
+    url = de_xlsx()
+    meta = {'nombre': 'Statistisches Bundesamt (Destatis), Statistik der Studierenden', 'corta': 'la Oficina Federal de Estadística de Alemania (Destatis)',
+            'url': DE_PAG, 'licencia': 'reutilización libre, también comercial, citando la fuente (Statistisches Bundesamt, Destatis)',
+            'est_txt': 'estudiantes matriculados', 'est_exp': 'Todos los niveles, incluido el doctorado si se matricula. Semestre de invierno.',
+            'int_txt': 'estudiantes con nacionalidad extranjera', 'int_exp': 'tienen nacionalidad extranjera (también quienes hicieron el bachillerato en Alemania)',
+            'notas': {'nue': 'Empezaron sus estudios universitarios aquí, en su primer semestre, en el semestre de invierno.'}}
+    wb = openpyxl.load_workbook(io.BytesIO(pedir(url, t=300)), read_only=True, data_only=True)
+    ws = next((w for w in wb.worksheets if w.title.strip() == '21311-12'), None)
+    if ws is None: p('  DE: no está la tabla 21311-12; hojas:', [w.title for w in wb.worksheets]); return meta, []
+    filas = [list(r) for r in ws.iter_rows(values_only=True)]
+    tit = next((str(c) for r in filas[:5] for c in r if c and '21311-12' in str(c)), '')
+    m = re.search(r'Wintersemester\s+(20\d\d)\s*/\s*(\d{2,4})', tit)
+    meta['curso'] = f'{m.group(1)}-{m.group(2)[-2:]}' if m else ''
+    meta['periodo'] = 'semestre de invierno'
+    p(f'  DE {url}: {len(filas)} filas · {tit}')
+    regs, nombres = [], []
+    for r in filas:
+        k = next((i for i, c in enumerate(r) if isinstance(c, str) and c.strip()), None)
+        if k is None: continue
+        nom = re.sub(r'\s+', ' ', r[k]).strip()
+        v = [n(x) if not (isinstance(x, str) and x.strip() in ('-', '–')) else 0 for x in r[k + 1:k + 28]]
+        if len(v) < 19 or v[0] is None or nom in DE_LAND or re.match(r'^\d', nom): continue
+        nombres.append((nom, v))
+    todos = {x for x, _ in nombres}
+    for nom, v in nombres:
+        mm = re.match(r'^(.+?) in [A-ZÄÖÜ].*$', nom)
+        if mm and mm.group(1) in todos: continue   # sede de otra fila
+        if not v[0]: continue
+        regs.append({'id': '', 'nombre': nom, 'variantes': de_variantes(nom), 'curso': meta['curso'], 'est': v[0], 'nue': v[1], 'int': v[6], 'muj': v[18]})
+    p(f'  DE: {len(regs)} Hochschulen · ejemplos:', [(x['nombre'], x['variantes'], x['est']) for x in regs[:6]])
+    return meta, regs
+
+
+FUENTES['de'] = fuente_de
+ALIAS_FICHA = {'de': de_alias}
+
+# ================================================================ Canadá (23/12/2026)
+# Statistics Canada, tabla 37-10-0232-01 «Postsecondary enrolments, by institution» (Postsecondary Student Information System,
+# PSIS), CSV completo de la tabla. Licencia: Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence),
+# que permite el uso comercial citando la fuente. Cifras: matriculados (todos los programas), estudiantes internacionales,
+# mujeres y doctorado (CINE 8). Emparejamiento: nombre exacto de la institución («McGill University»), único en los dos lados.
+CA_ZIP = 'https://www150.statcan.gc.ca/n1/tbl/csv/37100232-eng.zip'
+
+
+def fuente_ca():
+    meta = {'nombre': 'Statistics Canada, tabla 37-10-0232-01 (Postsecondary Student Information System)', 'corta': 'Statistics Canada',
+            'url': 'https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3710023201', 'licencia': 'Statistics Canada Open Licence',
+            'est_txt': 'estudiantes matriculados', 'est_exp': 'Todos los programas y niveles, a tiempo completo o parcial.'}
+    os.makedirs(CRUDO, exist_ok=True)
+    zf = os.path.join(CRUDO, 'ca-37100232.zip')
+    import subprocess
+    r = subprocess.run(['curl', '-sSL', '-m', '900', '--retry', '2', '-A', NAV, '-o', zf, '-w', '%{http_code}', CA_ZIP], capture_output=True, timeout=1000)
+    if not r.stdout.startswith(b'2'): raise RuntimeError(f'StatCan HTTP {r.stdout.decode()} {r.stderr.decode()[:200]}')
+    z = zipfile.ZipFile(zf)
+    datos, ult, vals = {}, '', {}
+    with z.open('37100232.csv') as fh:
+        rd = csv.reader(io.TextIOWrapper(fh, encoding='utf-8-sig'))
+        cab = next(rd); ix = {c: i for i, c in enumerate(cab)}
+        c_isced = next(c for c in cab if c.startswith('International Standard Classification'))
+        c_tipo, c_reg = ix.get('Institution type'), ix.get('Registration status')
+        c_cip = next((ix[c] for c in cab if c.startswith('Classification of Instructional Programs')), None)
+        c_st, c_g = ix.get('Status of student in Canada'), ix.get('Gender')
+        for row in rd:
+            if row[ix['DGUID']] or ', ' not in row[ix['GEO']]: continue   # solo instituciones (sin DGUID); Canadá y provincias lo tienen
+            if any(c is not None and not row[c].startswith('Total') for c in (c_tipo, c_reg, c_cip)): continue
+            isc, st, g = row[ix[c_isced]], row[c_st], row[c_g]
+            for c, x in ((c_isced, isc), ('st', st), ('g', g)): vals.setdefault(c, set()).add(x)
+            tot_isc, tot_st, tot_g = isc.startswith('Total'), st.startswith('Total'), g.startswith('Total')
+            campo = ('est' if tot_isc and tot_st and tot_g else 'int' if tot_isc and st.startswith('International') and tot_g else
+                     'muj' if tot_isc and tot_st and g == 'Woman' else 'doc' if re.match(r'Doctoral', isc) and tot_st and tot_g else None)
+            if not campo: continue
+            a = row[ix['REF_DATE']]; v = n(row[ix['VALUE']])
+            if v is None: continue
+            datos.setdefault(a, {}).setdefault(row[ix['GEO']], {})[campo] = v
+    p('  CA valores:', {k: sorted(v)[:20] for k, v in vals.items()})
+    if not datos: return meta, []
+    ult = max(datos); meta['curso'] = curso_de(ult)
+    p(f'  CA: cursos {sorted(datos)[-4:]} · último {ult}: {len(datos[ult])} instituciones')
+    regs = []
+    for geo, d in datos[ult].items():
+        if not d.get('est'): continue
+        nom, prov = geo.rsplit(', ', 1)
+        regs.append({'id': '', 'nombre': nom, 'curso': meta['curso'], **d})
+    return meta, regs
+
+
+FUENTES['ca'] = fuente_ca
+
+
 # ================================================================ puente con ETER (identificador nacional)
 def natid_eter():
     f = os.path.join(D, 'eter_natid.json')
@@ -1034,20 +1198,22 @@ def emparejar(iso, regs, fichas, eter_f, natid):
     for f in fs:
         if f['wd']: por_wd.setdefault(f['wd'], set()).add(f['clave'])
         if f.get('cod'): por_cod.setdefault(natid_norm(f['cod']), set()).add(f['clave'])
-        for nm in {eter.norm(f['nombre'])} | {eter.norm(a) for a in f['alias'] or []}:
+        extra = ALIAS_FICHA.get(iso)   # nombres derivados de la ficha (Alemania: sin el epónimo), solo valen si quedan únicos
+        for nm in {eter.norm(x) for x in [f['nombre']] + list(f['alias'] or []) + [y for x in [f['nombre']] + list(f['alias'] or []) for y in (extra(x) if extra else [])]}:
             if len(nm) >= 4: por_nom.setdefault(nm, set()).add(f['clave'])
     claves_pais = {f['clave'] for f in fs}
     con_cod = {f['clave'] for f in fs if f.get('cod')}
     eid_clave = {v['eter_id']: c for c, v in eter_f.items() if c in claves_pais}
     for c, v in eter_f.items():
-        if c in claves_pais and v.get('nombre_eter'): por_eter_nom.setdefault(eter.norm(v['nombre_eter']), set()).add(c)
+        if c in claves_pais and v.get('nombre_eter'):
+            for x in [v['nombre_eter']] + (ALIAS_FICHA[iso](v['nombre_eter']) if iso in ALIAS_FICHA else []): por_eter_nom.setdefault(eter.norm(x), set()).add(c)
     nat_clave = {}
     for eid, nat in natid.items():
         if eid in eid_clave: nat_clave.setdefault(natid_norm(nat), set()).add(eid_clave[eid])
     r_wd, r_nom, r_id = {}, {}, {}
     for r in regs:
         if r.get('wikidata'): r_wd.setdefault(r['wikidata'], []).append(r)
-        r_nom.setdefault(eter.norm(r['nombre']), []).append(r)
+        for nm in {eter.norm(x) for x in [r['nombre']] + list(r.get('variantes') or [])}: r_nom.setdefault(nm, []).append(r)
         r_id.setdefault(natid_norm(r['id']), []).append(r)
     asign, como, desc = {}, {'wikidata': 0, 'código oficial': 0, 'id nacional (ETER)': 0, 'nombre de ETER': 0, 'nombre de la ficha': 0}, {'discrepan': 0, 'repetido': 0}
     for k, r in enumerate(regs):
@@ -1057,10 +1223,13 @@ def emparejar(iso, regs, fichas, eter_f, natid):
         i = natid_norm(r['id'])
         if i and len(r_id.get(i, [])) == 1 and len(nat_clave.get(i, ())) == 1: cand['id nacional (ETER)'] = next(iter(nat_clave[i]))
         if i and len(r_id.get(i, [])) == 1 and len(por_cod.get(i, ())) == 1: cand['código oficial'] = next(iter(por_cod[i]))
-        nm = eter.norm(r['nombre'])
-        if len(nm) >= 4 and len(r_nom.get(nm, [])) == 1:
-            if len(por_eter_nom.get(nm, ())) == 1: cand['nombre de ETER'] = next(iter(por_eter_nom[nm]))
-            if len(por_nom.get(nm, ())) == 1: cand['nombre de la ficha'] = next(iter(por_nom[nm]))
+        por_m = {'nombre de ETER': set(), 'nombre de la ficha': set()}   # variantes del nombre oficial (Alemania: abreviaturas de Destatis)
+        for nm in {eter.norm(x) for x in [r['nombre']] + list(r.get('variantes') or [])}:
+            if len(nm) >= 4 and len(r_nom.get(nm, [])) == 1:
+                if len(por_eter_nom.get(nm, ())) == 1: por_m['nombre de ETER'] |= por_eter_nom[nm]
+                if len(por_nom.get(nm, ())) == 1: por_m['nombre de la ficha'] |= por_nom[nm]
+        if any(len(v) > 1 for v in por_m.values()): desc['discrepan'] += 1; continue
+        cand.update({m: next(iter(v)) for m, v in por_m.items() if v})
         if iso in LATAM_COD and 'código oficial' not in cand:   # una ficha con código oficial no se empareja por parecido de nombre
             cand = {m: c for m, c in cand.items() if c not in con_cod}
         if not cand: continue
@@ -1081,7 +1250,7 @@ def emparejar(iso, regs, fichas, eter_f, natid):
         if out[c].get('ead') and out[c]['ead'] > r['est']: out[c].pop('ead')
         if out[c].get('pdi_dr') and out[c]['pdi_dr'] > (out[c].get('pdi') or 0): out[c].pop('pdi_dr')
         como[m] += 1
-        muestras.append(f'{iso} · {m} · {r["nombre"]} ({fmt(r["est"])}) → {nombres[c]}')
+        muestras.append(f'{iso} · {m} · {r["nombre"]} ({fmt(r["est"]) if r.get("est") else "; ".join(r.get("etq") or [])}) → {nombres[c]}')
     return out, como, desc, muestras
 
 
