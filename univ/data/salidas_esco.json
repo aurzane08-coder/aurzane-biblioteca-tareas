@@ -100207,6 +100207,422 @@
 "http://data.europa.eu/esco/occupation/99ebf2c2-1811-4c77-b2e6-7008cba29ea0",
 "veterinary technician"
 ]
+],
+"ingeniería civil en minas": [
+[
+"http://data.europa.eu/esco/occupation/47300afa-5496-484c-8f65-14247a98b2b8",
+"obrero de construcción civil/obrera de construcción civil"
+],
+[
+"http://data.europa.eu/esco/occupation/aaeb2402-2ab3-411f-9a44-8ff4dd092de6",
+"mayorista de maquinaria de minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a",
+"ingeniero técnico civil/ingeniera técnica civil"
+],
+[
+"http://data.europa.eu/esco/occupation/ba1e5427-46e0-4b6c-b196-5312d136dd3b",
+"especialista en importación y exportación de maquinaria de la minería, construcción e ingeniería civil"
+],
+[
+"http://data.europa.eu/esco/occupation/30aef4c6-49ca-4464-bf82-78ed88b3eb9b",
+"ingeniero técnico civil especializado en diseño técnico/ingeniera técnica civil especializada en diseño técnico"
+],
+[
+"http://data.europa.eu/esco/occupation/7c205166-d862-45fc-90e5-58a3aa3721dd",
+"supervisor de obras viales/supervisora de obras viales"
+],
+[
+"http://data.europa.eu/esco/occupation/578470d7-1848-44cd-a769-96cdd64b2c37",
+"empleado administrativo de registro civil/empleada administrativa de registro civil"
+],
+[
+"http://data.europa.eu/esco/occupation/3f3748a7-4bb3-40b4-9ae3-1c5040c70f52",
+"ingeniero civil especializado en vías férreas/ingeniera civil especializada en vías férreas"
+],
+[
+"http://data.europa.eu/esco/occupation/d6d1af75-7811-4914-b16f-50441bcb0e74",
+"ingeniero de minas especialista en salud y seguridad/ingeniera de minas especialista en salud y seguridad"
+],
+[
+"http://data.europa.eu/esco/occupation/d7d986e1-7333-431b-9719-0c5c6939e360",
+"ingeniero civil/ingeniera civil"
+],
+[
+"http://data.europa.eu/esco/occupation/7ef064b1-aab8-4818-a468-8f17acbfd995",
+"técnico en energía hidráulica/técnica en energía hidráulica"
+],
+[
+"http://data.europa.eu/esco/occupation/05ebeb56-6ceb-488d-ba91-ed15088efc8e",
+"supervisor de construcción de puentes/supervisora de construcción de puentes"
+],
+[
+"http://data.europa.eu/esco/occupation/b3855886-bfee-4fd9-827e-2a0b6b4b4441",
+"ingeniero de minas especialista en ventilación/ingeniera de minas especialista en ventilación"
+],
+[
+"http://data.europa.eu/esco/occupation/1790c821-c582-4944-8597-d2d4a66f6a6d",
+"geólogo de minas/geóloga de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/03b2f112-a891-461d-a8d4-effb9dcf2df6",
+"ingeniero de minas especialista en canteras/ingeniera de minas especialista en canteras"
+],
+[
+"http://data.europa.eu/esco/occupation/efd5d3cb-3716-43b7-b21b-98e17f00e9eb",
+"peón de minas/peona de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/e69697d0-2639-4aad-b73a-05e0b98357b1",
+"ingeniero eléctrico de minas/ingeniera eléctrica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/fcbb66f5-843b-4152-9ce4-e7b19c2a88d9",
+"ingeniero mecánico de minas/ingeniera mecánica de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/c07ab008-79c1-4516-8dcc-8289f797dc34",
+"electricista de minas"
+],
+[
+"http://data.europa.eu/esco/occupation/04849c5c-9236-4a75-aabb-11c6d03e459c",
+"ingeniero técnico naval/ingeniera técnica naval"
+]
+],
+"enfermero/a universitario/a": [
+[
+"http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+"enfermero especialista/enfermera especialista"
+],
+[
+"http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4",
+"asistente de atención veterinaria"
+],
+[
+"http://data.europa.eu/esco/occupation/5ee264b2-9bc5-40f6-9db3-c87143af6b2d",
+"enfermero/enfermera"
+],
+[
+"http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+"enfermero responsable de cuidados generales/enfermera responsable de cuidados generales"
+],
+[
+"http://data.europa.eu/esco/occupation/16e65196-3449-4c88-b379-0aa98f43db2b",
+"enfermero anestesista/enfermera anestesista"
+],
+[
+"http://data.europa.eu/esco/occupation/36494988-69d2-4420-9db4-eb56605ac983",
+"enfermero de práctica avanzada/enfermera de práctica avanzada"
+],
+[
+"http://data.europa.eu/esco/occupation/95cda6a9-a70a-4a93-9442-11d573cb4a02",
+"enfermero obstétrico-ginecológico/enfermera obstétrico-ginecológica"
+],
+[
+"http://data.europa.eu/esco/occupation/605e58d6-ad27-4828-b1f5-16707f327fa0",
+"profesor universitario de ciencias de la educación/profesora universitaria de ciencias de la educación"
+],
+[
+"http://data.europa.eu/esco/occupation/306e9867-cf55-446f-88c6-8adad5369f8c",
+"profesor universitario de ciencias de la Tierra/profesora universitaria de ciencias de la Tierra"
+],
+[
+"http://data.europa.eu/esco/occupation/c90a6ebe-adcc-4395-9f5b-ff3e96e93cef",
+"profesor universitario de estudios religiosos/profesora universitaria de estudios religiosos"
+],
+[
+"http://data.europa.eu/esco/occupation/9905cc76-d48b-49b1-94ab-17becb30be1a",
+"profesor universitario de ciencias de la alimentación/profesora universitaria de ciencias de la alimentación"
+],
+[
+"http://data.europa.eu/esco/occupation/8b128a08-606f-4bb1-806e-07e0ed98b40e",
+"profesor universitario de ciencias del espacio/profesora universitaria de ciencias del espacio"
+],
+[
+"http://data.europa.eu/esco/occupation/c262bb96-03bb-4c97-a45b-0cf36db5b048",
+"profesor universitario colaborador/profesora universitaria colaboradora"
+],
+[
+"http://data.europa.eu/esco/occupation/34852729-a2f6-4063-aa90-18b3d16754f7",
+"jefe de departamento universitario/jefa de departamento universitario"
+],
+[
+"http://data.europa.eu/esco/occupation/59a02420-91df-4e46-b37b-22e3fd8c11f0",
+"profesor universitario de física/profesora universitaria de física"
+],
+[
+"http://data.europa.eu/esco/occupation/ae2c1bf4-669e-4fec-a7d7-698753699083",
+"profesor universitario de filosofía/profesora universitaria de filosofía"
+],
+[
+"http://data.europa.eu/esco/occupation/49023c69-302f-4671-b26f-7229d1a53915",
+"profesor universitario de comunicación/profesora universitaria de comunicación"
+],
+[
+"http://data.europa.eu/esco/occupation/a36c14e6-ed96-467d-8390-6f9cf47ac350",
+"profesor universitario de historia/profesora universitaria de historia"
+],
+[
+"http://data.europa.eu/esco/occupation/5fdfa822-c1ba-477e-87cc-3d742e59310d",
+"profesor universitario de biología/profesora universitaria de biología"
+],
+[
+"http://data.europa.eu/esco/occupation/e74513c3-8ba8-462f-978c-0450522f4427",
+"profesor universitario de química/profesora universitaria de química"
+]
+],
+"licenciado/a en enfermería": [
+[
+"http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7",
+"auxiliar de enfermería"
+],
+[
+"http://data.europa.eu/esco/occupation/0c041d1e-1841-4acb-b0a1-2c387a61bf65",
+"auxiliar de enfermería en consulta médica"
+],
+[
+"http://data.europa.eu/esco/occupation/8289625a-c1c1-4a49-8ddd-37be4c3cd3fc",
+"profesor de formación profesional para auxiliares de enfermería y matronas/profesora de formación profesional para auxiliares de enfermería y matronas"
+],
+[
+"http://data.europa.eu/esco/occupation/1bbaf82c-67ae-4beb-9a55-7298acf5b2af",
+"profesor universitario de enfermería/profesora universitaria de enfermería"
+],
+[
+"http://data.europa.eu/esco/occupation/7005c266-d1a9-42ac-8c36-b42d5d755463",
+"técnico de cuidados auxiliares de enfermería /técnica de cuidados auxiliares de enfermería"
+],
+[
+"http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+"enfermero especialista/enfermera especialista"
+],
+[
+"http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082",
+"técnico de atención sociosanitaria/técnica de atención sociosanitaria"
+],
+[
+"http://data.europa.eu/esco/occupation/5fd099da-218a-460e-bd5b-b42f1b76c67c",
+"farmacéutico de hospital/farmacéutica de hospital"
+],
+[
+"http://data.europa.eu/esco/occupation/66ca3643-e6f3-4c75-9300-40d813185b3e",
+"ayudante de quiropráctico"
+],
+[
+"http://data.europa.eu/esco/occupation/045f05f2-4ff8-46b2-9d08-e12a81657498",
+"administrativo de centro médico/administrativa de centro médico"
+],
+[
+"http://data.europa.eu/esco/occupation/30194ac4-93b8-4450-8a15-f6f7cbe351cb",
+"asistente de matrona"
+],
+[
+"http://data.europa.eu/esco/occupation/36494988-69d2-4420-9db4-eb56605ac983",
+"enfermero de práctica avanzada/enfermera de práctica avanzada"
+],
+[
+"http://data.europa.eu/esco/occupation/3b46ee4d-a220-4c83-ad90-937456596889",
+"operario de máquina de fabricación de chicle/operaria de máquina de fabricación de chicle"
+],
+[
+"http://data.europa.eu/esco/occupation/3ce4691e-ecea-4278-939e-b89ab01087b8",
+"gestor de telecomunicaciones/gestora de telecomunicaciones"
+],
+[
+"http://data.europa.eu/esco/occupation/1a1ea837-0103-4230-8756-533a77c5f9f4",
+"montador de recipientes contenedores/montadora de recipientes contenedores"
+],
+[
+"http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016",
+"valorador de empresas/valoradora de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/7dbb116c-a4e7-41e8-9f28-c8a738d93e28",
+"técnico de filtración de bebidas/técnica de filtración de bebidas"
+],
+[
+"http://data.europa.eu/esco/occupation/e31c83ac-cb74-4936-88f1-90ed0997b29b",
+"encargado de entretenimiento y recreo/encargada de entretenimiento y recreo"
+],
+[
+"http://data.europa.eu/esco/occupation/2be85651-c94a-4531-9df8-3cc56932960e",
+"operador de máquina termoselladora/operadora de máquina termoselladora"
+],
+[
+"http://data.europa.eu/esco/occupation/976f752c-5f10-42ca-84fb-89aa529af04f",
+"conductor de servicios de transporte de enfermos/conductora de servicios de transporte de enfermos"
+]
+],
+"terapeuta ocupacional": [
+[
+"http://data.europa.eu/esco/occupation/33da5532-8c4e-4d1b-b52e-c201ee1bc7ab",
+"terapeuta ocupacional"
+],
+[
+"http://data.europa.eu/esco/occupation/82cbe20d-967c-4161-9ecd-eafc724d171c",
+"asistente de terapia ocupacional"
+],
+[
+"http://data.europa.eu/esco/occupation/0b2d3242-22a3-4de5-bd29-efd39cdf2c31",
+"terapeuta de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/eb48ccbd-75f2-4799-81be-443034858473",
+"terapeuta artístico/terapeuta artística"
+],
+[
+"http://data.europa.eu/esco/occupation/c2a29b8d-1042-4766-a162-e174c7a77421",
+"terapeuta complementario/terapeuta complementaria"
+],
+[
+"http://data.europa.eu/esco/occupation/80a2aba7-ef7d-46ef-a8ec-15ff6131c0f1",
+"terapeuta especializado en medicina china tradicional/terapeuta especializada en medicina china tradicional"
+],
+[
+"http://data.europa.eu/esco/occupation/0abed785-00f8-4692-9f5f-f2b56efdb829",
+"terapeuta de masaje para animales"
+],
+[
+"http://data.europa.eu/esco/occupation/394bdd9b-3ee8-43a9-b943-442ce146bb21",
+"terapeuta deportivo/terapeuta deportiva"
+],
+[
+"http://data.europa.eu/esco/occupation/f4f671d5-208f-4423-a250-c049de8d9adc",
+"hidroterapeuta de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/8021f3a2-e3de-43c0-b366-075da74dc5b7",
+"terapeuta especializado en trastornos del lenguaje/terapeuta especializada en trastornos del lenguaje"
+],
+[
+"http://data.europa.eu/esco/occupation/5beafebe-9211-4b3a-adf1-6161097a3975",
+"fisioterapeuta de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/6d03eaef-1ce5-4a1e-bb41-0908e1af1b65",
+"analista de ocupaciones y del mercado de trabajo"
+],
+[
+"http://data.europa.eu/esco/occupation/f9395e4d-d66f-49ce-a8f5-721991139e79",
+"experto en terapia recreativa/experta en terapia recreativa"
+],
+[
+"http://data.europa.eu/esco/occupation/e81269d8-f301-4c82-9235-ba33ec9b0434",
+"osteópata de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/289c7385-2342-4a4e-b0b1-7b2e977aea79",
+"especialista en terapias alternativas para animales"
+],
+[
+"http://data.europa.eu/esco/occupation/3d616092-b4fd-4c14-b0e9-a9119bbbd171",
+"terapeuta musical"
+],
+[
+"http://data.europa.eu/esco/occupation/be2896db-9ab7-4719-a558-96b18c93027d",
+"quiropráctico de animales/quiropráctica de animales"
+],
+[
+"http://data.europa.eu/esco/occupation/9487f835-b5a9-4742-8ecf-35520911e28c",
+"masajistas terapéuticos"
+],
+[
+"http://data.europa.eu/esco/occupation/a317e9c2-62d5-4a24-8ad4-5cb7b9db3f3b",
+"fisioterapeuta especializado/fisioterapeuta especializada"
+],
+[
+"http://data.europa.eu/esco/occupation/ceda6443-e1dd-4890-b018-42318e3abac2",
+"sofrólogo/sofróloga"
+]
+],
+"teología": [
+[
+"http://data.europa.eu/esco/occupation/c90a6ebe-adcc-4395-9f5b-ff3e96e93cef",
+"profesor universitario de estudios religiosos/profesora universitaria de estudios religiosos"
+]
+],
+"licenciada/o en administración de empresas": [
+[
+"http://data.europa.eu/esco/occupation/3db35c88-bcb7-4de4-914a-9a9839a3c911",
+"profesor de formación profesional en administración de empresas/profesora de formación profesional en administración de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/6e6839b6-099c-4802-906e-7f2c8203ee69",
+"director de departamento de administración/directora de departamento de administración"
+],
+[
+"http://data.europa.eu/esco/occupation/d18a8976-a283-42ad-9541-75c49396dbd7",
+"empleado de agencia de lotería/empleada de agencia de lotería"
+],
+[
+"http://data.europa.eu/esco/occupation/4ed22a87-8478-4731-be11-5942eacb2e16",
+"especialista en financiación pública"
+],
+[
+"http://data.europa.eu/esco/occupation/0ba06640-e0ac-4911-9e43-289a8e41651e",
+"formador para empresas/formadora para empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/50760da6-abc3-424c-b159-8ddf0818e016",
+"valorador de empresas/valoradora de empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/e297ec12-4712-40a4-ad98-ba004cacb205",
+"director de datos/directora de datos"
+],
+[
+"http://data.europa.eu/esco/occupation/1ad59946-d13e-441e-9b36-56e1df055e21",
+"auditor de cuentas/auditora de cuentas"
+],
+[
+"http://data.europa.eu/esco/occupation/6c3fd65e-2d24-47d8-bc22-9e93512bdcc2",
+"primer ejecutivo/primera ejecutiva"
+],
+[
+"http://data.europa.eu/esco/occupation/276a4ff1-a67c-4677-9f20-dc85f1060e1b",
+"técnico analista de administración y sistemas/técnica analista de administración y sistemas"
+],
+[
+"http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+"director de empresa/directora de empresa"
+],
+[
+"http://data.europa.eu/esco/occupation/7d7ea936-a1c6-499d-9aa7-054e943b019b",
+"director de agencia de interpretación/directora de agencia de interpretación"
+],
+[
+"http://data.europa.eu/esco/occupation/6e1b1bd7-9eec-4f10-bce7-94a27d9023e8",
+"coordinador de admisiones/coordinadora de admisiones"
+],
+[
+"http://data.europa.eu/esco/occupation/a14e96a7-6c4d-4d69-8c6f-7ccadf77bac5",
+"director de formación en empresas/directora de formación en empresas"
+],
+[
+"http://data.europa.eu/esco/occupation/8b304664-ba25-45fe-a5bf-80c727943a86",
+"gerente de viñedo"
+],
+[
+"http://data.europa.eu/esco/occupation/b471350e-23ce-4789-a821-5500b28cffe1",
+"agente judicial"
+],
+[
+"http://data.europa.eu/esco/occupation/0752ed49-03e7-4d75-8314-a051b3771a1d",
+"personal directivo de la administración pública"
+],
+[
+"http://data.europa.eu/esco/occupation/3f6fc9db-18c1-45e8-819e-baf7b6cfe372",
+"letrado de la Administración de Justicia/letrada de la Administración de Justicia"
+],
+[
+"http://data.europa.eu/esco/occupation/a7f63810-a21a-4e7e-8aa2-6637d14ea3c1",
+"empleado de tramitación judicial/empleada de tramitación judicial"
+],
+[
+"http://data.europa.eu/esco/occupation/81480b40-a318-47f3-9b2c-56b69ed67d95",
+"administrador de redes de TIC/administradora de redes de TIC"
+]
 ]
 },
 "ocupaciones": {
