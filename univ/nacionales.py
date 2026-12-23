@@ -817,6 +817,103 @@ FUENTES['br'] = fuente_br
 POR_DEFECTO += ['br']
 LATAM_COD = {'br'}   # fichas creadas con el código oficial de la misma fuente: si la ficha lo tiene, solo se empareja por él
 
+# ================================================================ Chile (23/12/2026)
+# SIES, Subsecretaría de Educación Superior (Mineduc), mifuturo.cl: base de matrícula (por carrera y sede; se suma por institución),
+# base de titulados y base de personal académico. Código SIES de la institución, el mismo de las fichas (univ/oficiales/importar.py).
+# OJO, licencia: el catálogo oficial datos.gob.cl publica estas bases del Mineduc con licencia Creative Commons BY-NC 2.0 (no comercial)
+# y mifuturo.cl pide citar el portal. Como AURZANE lleva anuncios, Chile NO está en POR_DEFECTO hasta que Adrian lo decida.
+CL_PAGS = {'mat': 'https://www.mifuturo.cl/bases-de-datos-de-matriculados/', 'tit': 'https://www.mifuturo.cl/bases-de-datos-titulados/',
+           'pac': 'https://www.mifuturo.cl/bases-de-datos-personal-academico/'}
+
+
+def cl_ultimo(pag, pat):
+    h = texto(pedir(pag, t=120))
+    us = sorted({urllib.parse.urljoin(pag, html.unescape(x)) for x in re.findall(r'href="([^"]+)"', h) if re.search(pat, x, re.I)},
+                key=lambda u: (int((re.search(r'_(20\d\d)_', u) or re.search(r'(20\d\d)', u)).group(1)), u))
+    if not us: raise RuntimeError(f'sin enlace «{pat}» en {pag}')
+    p('  CL', pag, '→', us[-1])
+    return us[-1]
+
+
+def cl_matricula():
+    import subprocess, tempfile
+    u = cl_ultimo(CL_PAGS['mat'], r'Matricula_20\d\d_WEB[^/]*\.(zip|rar)$')
+    d = tempfile.mkdtemp(dir=CRUDO if os.path.isdir(CRUDO) else None)
+    open(os.path.join(d, 'm.bin'), 'wb').write(pedir(u, t=900))
+    subprocess.run(f'cd {d} && (unzip -o -q m.bin || true) && for r in *.rar; do [ -f "$r" ] && 7z x -y "$r" >/dev/null; done; true', shell=True, check=True)
+    cs = [os.path.join(d, x) for x in os.listdir(d) if x.lower().endswith('.csv')]
+    if not cs: raise RuntimeError('la base de matrícula no trae CSV')
+    t = texto(open(max(cs, key=os.path.getsize), 'rb').read())
+    return u, list(csv.DictReader(io.StringIO(t), delimiter=';'))
+
+
+def cl_xlsx(u, pat_cab):
+    import openpyxl
+    wb = openpyxl.load_workbook(io.BytesIO(pedir(u, t=900)), read_only=True, data_only=True)
+    return wb
+
+
+def fuente_cl():
+    meta = {'nombre': 'SIES, Subsecretaría de Educación Superior de Chile (Mineduc, mifuturo.cl)', 'corta': 'el SIES de la Subsecretaría de Educación Superior de Chile',
+            'url': CL_PAGS['mat'], 'licencia': 'datos del Mineduc, citando el portal mifuturo.cl (datos.gob.cl: CC BY-NC 2.0)', 'periodo': 'año',
+            'est_txt': 'estudiantes matriculados', 'est_exp': 'Pregrado, posgrado y postítulo, con la matrícula oficial de cada año.'}
+    u, filas = cl_matricula()
+    cab = list(filas[0]) if filas else []
+    p(f'  CL matrícula: {len(filas)} filas · columnas: {cab[:40]}')
+    c_tot = col_n(cab, r'^TOTAL MATRICULA$'); c_muj = col_n(cab, r'^TOTAL MATRICULA MUJERES$'); c_pri = col_n(cab, r'^TOTAL MATRICULA PRIMER ANO$')
+    c_id = col_n(cab, r'CODIGO DE INSTITUCION') or col_n(cab, r'CODIGO.*INSTITUC'); c_nom = col_n(cab, r'NOMBRE INSTITUCION')
+    c_niv = col_n(cab, r'CARRERA CLASIFICACION NIVEL 1'); c_mod = col_n(cab, r'^MODALIDAD$'); c_acr = col_n(cab, r'ACREDITACION INSTITUCIONAL'); c_a = col_n(cab, r'^ANO$')
+    p(f'  CL columnas elegidas: total {c_tot} · mujeres {c_muj} · primer año {c_pri} · código {c_id} · nivel {c_niv} · modalidad {c_mod} · acreditación {c_acr}')
+    if not (c_tot and c_id): return meta, []
+    a = max((int(m.group(0)) for x in filas[:50] for m in [re.search(r'20\d\d', str(x.get(c_a)))] if m), default=0)
+    regs = {}
+    for x in filas:
+        i = natid_norm(x.get(c_id))
+        if not i: continue
+        r = regs.setdefault(i, {'id': i, 'nombre': limpio(x.get(c_nom)), 'curso': str(a), 'est': 0, 'muj': 0, 'nue': 0, 'doc': 0, 'ead': 0})
+        v = n(x.get(c_tot)) or 0
+        r['est'] += v; r['muj'] += n(x.get(c_muj)) or 0; r['nue'] += n(x.get(c_pri)) or 0
+        if c_niv and re.search(r'DOCTOR', sin_tilde(x.get(c_niv))): r['doc'] += v
+        if c_mod and re.search(r'NO PRESENCIAL', sin_tilde(x.get(c_mod))): r['ead'] += v
+        if c_acr and sin_tilde(x.get(c_acr)).strip() == 'ACREDITADA': r['etq'] = ['Acreditación institucional vigente (según el SIES)']
+    meta['curso'] = str(a); notas = {}
+    try:   # titulados (el último año cerrado)
+        ut = cl_ultimo(CL_PAGS['tit'], r'TITULADO_20\d\d_web[^/]*\.xlsx$')
+        ws = cl_xlsx(ut, '').worksheets[0]; it = ws.iter_rows(values_only=True); ct = [limpio(c) for c in next(it)]
+        k_tot, k_id = ct.index(col_n(ct, r'^TOTAL TITULACIONES$')), ct.index(col_n(ct, r'CODIGO INSTITUCION'))
+        at = ''
+        for f in it:
+            i = natid_norm(f[k_id]) if k_id < len(f) else ''
+            if i in regs: regs[i]['tit'] = regs[i].get('tit', 0) + (n(f[k_tot]) or 0)
+            at = at or str(f[0] or '')
+        at = (re.search(r'20\d\d', at) or [''])[0] if re.search(r'20\d\d', at) else ''
+        if at and at != str(a): notas['tit'] = f'Se titularon en {at}.'
+        p(f'  CL titulados {at}: en {sum(1 for r in regs.values() if r.get("tit"))} instituciones')
+    except Exception as ex: p('  CL titulados:', ex)
+    try:   # personal académico: total de personas y con doctorado
+        up = cl_ultimo(CL_PAGS['pac'], r'PAC_web_20\d\d_SIES[^/]*\.xlsx$')
+        ws = next(w for w in cl_xlsx(up, '').worksheets if re.search(r'N.mero', w.title))
+        rows = list(ws.iter_rows(values_only=True))
+        h = next(k for k, f in enumerate(rows) if 'Total General' in [limpio(c) for c in f])
+        cab3 = [limpio(c) for c in rows[h]]
+        k_tot, k_dr = cab3.index('Total General'), cab3.index('Doctor')
+        ap = ''
+        for f in rows[h + 1:]:
+            i = natid_norm(f[1]) if len(f) > 1 else ''
+            if i in regs and n(f[k_tot]):
+                regs[i]['pdi'] = n(f[k_tot]); regs[i]['pdi_dr'] = n(f[k_dr]) or 0
+                ap = ap or str(f[0] or '')
+        ap = (re.search(r'20\d\d', ap) or [''])[0] if re.search(r'20\d\d', ap) else ''
+        if ap and ap != str(a): notas['pdi'] = f'Dato de {ap}.'
+        p(f'  CL personal académico {ap}: en {sum(1 for r in regs.values() if r.get("pdi"))} instituciones')
+    except Exception as ex: p('  CL personal académico:', ex)
+    meta['notas'] = notas
+    return meta, [{k: v for k, v in r.items() if v} for r in regs.values() if r['est']]
+
+
+FUENTES['cl'] = fuente_cl   # no está en POR_DEFECTO: ver la nota de la licencia arriba
+LATAM_COD |= {'cl'}
+
 
 # ================================================================ puente con ETER (identificador nacional)
 def natid_eter():

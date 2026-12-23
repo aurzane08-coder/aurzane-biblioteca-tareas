@@ -318,6 +318,28 @@ def latam1d():
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1d':
     latam1d(); sys.exit(0)
 
+def latam1e():
+    """Quinta vuelta (23/12/2026): hojas del adelanto del Anuario 2024 de la SPU (Argentina)."""
+    import io, zipfile, openpyxl
+    b = urllib.request.urlopen(urllib.request.Request('https://www.argentina.gob.ar/sites/default/files/2020/04/adelanto_anuario_24_14-08.zip', headers=UA), timeout=600).read()
+    z = zipfile.ZipFile(io.BytesIO(b))
+    print(z.read('Nota_Adelanto_Parcial_Anuario.txt').decode('latin-1'))
+    for fn in z.namelist():
+        if not re.search(r'Z (1\.1|2\.1|2\.2|3\.1|3\.2|4\.)', fn): continue
+        wb = openpyxl.load_workbook(io.BytesIO(z.read(fn)), read_only=True, data_only=True)
+        print(f'\n===== {fn}: {len(wb.worksheets)} hojas')
+        for ws in wb.worksheets:
+            filas = [f for f in ws.iter_rows(max_row=40, values_only=True) if any(x is not None for x in f)]
+            tit = ' | '.join(str(x) for f in filas[:3] for x in f if x)[:300]
+            inst = any(re.search(r'instituci', str(x), re.I) for f in filas[:10] for x in f)
+            print(f'--- hoja {ws.title} {ws.max_row}x{ws.max_column} · {tit}')
+            if inst and re.search(r'estudiant|inscript|egresad|docente|cargo|alumn', tit, re.I):
+                for f in filas[:16]: print('     ', [x for x in f][:14])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1e':
+    latam1e(); sys.exit(0)
+
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
     ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
