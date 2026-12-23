@@ -340,6 +340,24 @@ def latam1e():
 if len(sys.argv) > 1 and sys.argv[1] == 'latam1e':
     latam1e(); sys.exit(0)
 
+def latam1cl():
+    """Prueba en seco de Chile (23/12/2026): baja y empareja las bases del SIES sin guardar nada (su licencia está pendiente)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    import nacionales as N
+    meta, regs = N.fuente_cl()
+    pags = json.load(open(os.path.join(N.D, 'universidades_paginas.json'), encoding='utf-8'))
+    fichas = {}
+    for x in pags:
+        fichas.setdefault(x[2], []).append({'clave': x[0], 'nombre': x[1], 'wd': x[3] or '', 'web': x[4], 'alias': x[6] if len(x) > 6 else [], 'cod': x[7] if len(x) > 7 else ''})
+    out, como, desc, mu = N.emparejar('cl', regs, fichas, {}, {})
+    print('CL meta', json.dumps(meta, ensure_ascii=False))
+    print(f'CL: {len(regs)} instituciones · {len(out)} fichas de {len(fichas.get("cl", []))} · {como} · {desc}')
+    for k in sorted(out)[:200]: print('  ', k, out[k])
+
+
+if len(sys.argv) > 1 and sys.argv[1] == 'latam1cl':
+    latam1cl(); sys.exit(0)
+
 def europa():
     """Francia, Reino Unido y Alemania (02/12/2026): fuentes abiertas con la oferta de cada universidad."""
     ods = 'https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets'
