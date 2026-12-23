@@ -2384,6 +2384,7 @@ def comparar():
 <div class="cmp-campos">{''.join(f'<div class="cmp-campo"><label for="cmpQ{i}">Universidad {i + 1}</label><input id="cmpQ{i}" type="search" autocomplete="off" placeholder="Escribe el nombre o la ciudad" data-i="{i}"><ul class="cmp-sug" id="cmpS{i}" role="listbox" hidden></ul></div>' for i in range(3))}</div>
 <p class="sub" style="margin:12px 0 0">Los datos salen de los registros oficiales de cada país. <a href="{BASE}acerca/">Fuentes y método</a>.</p></div>
 <div id="comparador" style="margin-top:22px"></div>
+{_CTX.comparar_populares(globals())}
 </div></main>''' + pie()
     escribir('comparar/index.html', h)
     URLS.append((SITIO + BASE + 'comparar/', '0.8'))

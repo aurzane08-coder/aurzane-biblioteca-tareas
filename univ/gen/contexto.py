@@ -446,7 +446,7 @@ US_METRICAS = [   # (clave, función, nombre, mejor si es alto)
 def us_comparar(u, d, est, lista, url_de):
     """Ficha de EE. UU.: dónde queda frente a las demás del mismo estado, con las más parecidas nombradas, y una tabla de
     instituciones parecidas (mismo tipo y mismo título principal) del estado."""
-    if not est or len(lista) < 4: return ''
+    if not est or len(lista) < 2: return ''
     fr = []; nom = u['nombre']
     for k, fn, nombre, alto in US_METRICAS:
         v = fn(d)
@@ -472,18 +472,23 @@ def us_comparar(u, d, est, lista, url_de):
         elif k == 'deuda':
             fr.append(f'Graduates leave with a median federal debt of {fmtv(v)}, less than at {100 - p_}% of the colleges in {est}; {nombres} have similar debt levels.' if p_ <= 50 else
                       f'Graduates leave with a median federal debt of {fmtv(v)}, more than at {p_}% of the colleges in {est}; {nombres} have similar debt levels.')
-    if not fr: return ''
     pares = [(uv, dv) for uv, dv in lista if uv is not u and dv.get('control') == d.get('control') and dv.get('grado_pred') == d.get('grado_pred')]
-    tam = d.get('estudiantes_grado') or 0
-    pares = sorted(pares, key=lambda z: (abs((z[1].get('estudiantes_grado') or 0) - tam), z[0]['nombre']))[:6]
+    if len(pares) < 3: pares = [(uv, dv) for uv, dv in lista if uv is not u and dv.get('control') == d.get('control')]
+    tam = (d.get('estudiantes_grado') or 0) + (d.get('estudiantes_posgrado') or 0)
+    pares = sorted(pares, key=lambda z: (abs((z[1].get('estudiantes_grado') or 0) + (z[1].get('estudiantes_posgrado') or 0) - tam), z[0]['nombre']))[:6]
+    if not fr and not pares: return ''
+    if not fr:   # sin cifras comparables: al menos con quién se parece en su estado (mismo tipo, tamaño más cercano)
+        tipo = {1: 'public', 2: 'private nonprofit', 3: 'private for-profit'}.get(d.get('control'), '')
+        fr.append(f'{nom} reports few comparable figures to the College Scorecard, so here are the {tipo + " " if tipo else ""}colleges in {est} closest to it in size: '
+                  + lista_y([f'{uv["nombre"]} in {uv.get("ciudad") or est}' for uv, _ in pares[:3]], 'en') + '.')
     filas = []
     for uv, dv in [(u, d)] + pares:
         g = dv.get('graduacion_6') if dv.get('graduacion_6') is not None else dv.get('graduacion_l4'); s = dv.get('salario_10') if dv.get('salario_10') is not None else dv.get('salario_6')
         filas.append(([f'<b>{E(uv["nombre"])}</b>' if uv is u else f'<a href="{url_de(uv)}">{E(uv["nombre"])}</a>', E(uv.get('ciudad') or ''),
-                       f'{int(dv["estudiantes_grado"]):,}' if dv.get('estudiantes_grado') else '–', _pc(dv['admision']) if dv.get('admision') is not None else '–',
+                       f'{int(dv["estudiantes_grado"]):,}' if dv.get('estudiantes_grado') else (f'{int(dv["estudiantes_posgrado"]):,} (graduate)' if dv.get('estudiantes_posgrado') else '–'), _pc(dv['admision']) if dv.get('admision') is not None else '–',
                        _usd(_neto(dv)) if _neto(dv) is not None else '–', _pc(g) if g is not None else '–', _usd(s) if s is not None else '–'], uv is u))
     return (f'<section class="card ctx" id="compared"><h2>How {E(nom)} compares in {E(est)}</h2><p>{E(" ".join(fr))}</p>'
-            + (f'<h3>Similar colleges in {E(est)}</h3>' + tabla(['College', 'City', 'Undergraduates', 'Acceptance', 'Net price', 'Completion', 'Earnings'], filas) if pares else '')
+            + (f'<h3>Similar colleges in {E(est)}</h3>' + tabla(['College', 'City', 'Students', 'Acceptance', 'Net price', 'Completion', 'Earnings'], filas) if pares else '')
             + '<p class="sub">Same type of institution and same main kind of degree, closest in size. Source: College Scorecard, U.S. Department of Education.</p></section>')
 
 
@@ -513,19 +518,19 @@ def us_programas(G, u, d, est, todos, detalle, url_de):
         L = [z for z in idx.get((t_, lv), []) if z[2]['slug'] != u['slug']]
         nivel = LV_EN.get(lv, 'program')
         t = f'{t_} ({nivel})' + (f': {aw:,} awarded here in the latest year.' if aw else '.')
+        es_ = [z for z in L if z[3] == est]
+        top = sorted(es_, key=lambda z: (-z[0], z[2]['nombre']))[:2]
+        en_est = ((f'in {est} it is also offered by {lista_y([z[2]["nombre"] for z in top], "en")}' + (f' and {len(es_) - 2} more' if len(es_) > 2 else '')) if es_ else
+                  f'no other college in {est} on AURZANE awards it') if est else ''
         if len(L) >= 4:
             m = mediana([z[0] for z in L if z[0]] or [0])
-            t += f' Across the US, {len(L) + 1:,} institutions award this {nivel}, with a median of {round(m):,} a year' + (', so this is one of the larger programs.' if aw and aw > m * 1.5 else ', so this is a smaller program than most.' if aw and aw < m * 0.6 else '.')
-        es_ = [z for z in L if z[3] == est]
-        if est and es_:
-            top = sorted(es_, key=lambda z: (-z[0], z[2]['nombre']))[:2]
-            t += f' In {est} it is also offered by {lista_y([z[2]["nombre"] for z in top], "en")}' + (f' and {len(es_) - 2} more.' if len(es_) > 2 else '.')
-        elif est: t += f' No other college in {est} on AURZANE awards it.'
+            t += f' Across the US, {len(L) + 1:,} institutions award it, with a median of {round(m):,} a year' + (' (this is one of the larger programs)' if aw and aw > m * 1.5 else ' (this one is smaller than most)' if aw and aw < m * 0.6 else '') + (f'; {en_est}.' if en_est else '.')
+        elif en_est: t += ' ' + en_est[:1].upper() + en_est[1:] + '.'
         if gan:
             ys = [z[1] for z in L if z[1]]
             if len(ys) >= 4:
                 m = mediana(ys)
-                t += f' Graduates here earn a median {_usd(gan[1])} a year {gan[0]} year{"s" if gan[0] != 1 else ""} after finishing, ' + ('above' if gan[1] > m * 1.05 else 'below' if gan[1] < m * 0.95 else 'close to') + f' the national median of {_usd(m)} for this {nivel}.'
+                t += f' Graduates of this {t_} {nivel} at {u["nombre"]} earn a median {_usd(gan[1])} a year {gan[0]} year{"s" if gan[0] != 1 else ""} after finishing, ' + ('above' if gan[1] > m * 1.05 else 'below' if gan[1] < m * 0.95 else 'close to') + f' the national median of {_usd(m)}.'
         lis.append(f'<li>{E(t)}</li>')
     return (f'<section class="card ctx" id="programs-compared"><h2>Programs at {E(u["nombre"])} compared</h2>'
             f'<details class="grupo-des" open><summary>{len(lis)} program{"s" if len(lis) != 1 else ""} with official figures</summary><ul class="ctx-l">{"".join(lis)}</ul></details>'
@@ -660,22 +665,23 @@ def _perfiles_es(G, p, us):
                 a0, v0 = amb.most_common(1)[0]
                 b.append(f'su oferta en NEXUS reúne {G["oferta"](u)}, sobre todo de {a0.lower()} ({fmt(v0)})')
             else: b.append(f'su oferta en NEXUS reúne {G["oferta"](u)}')
-        x = invest(G, u); extra = []
+        x = invest(G, u); inv = ''
+        corto = u['extra'].get('acronimo') or u['nombre']
         if x:
             c0, v0 = x['campos'][0]; t5 = pubs5(x)
-            b.append(f'en investigación publica sobre todo de {c0.lower()} ({v0} % de sus trabajos' + (f', {G["mas"](t5)} en cinco años)' if t5 else ')'))
+            inv = f'En investigación, {corto} publica sobre todo de {c0.lower()} ({v0} % de sus trabajos' + (f', {G["mas"](t5)} en cinco años)' if t5 else ')')
             ls = list(x.get('lineas') or [])[:3]
-            if len(ls) >= 2: extra.append(f'Sus temas de investigación más activos son {lista_y([l_.lower() if not l_[:2].isupper() else l_ for l_ in ls])}.')
+            if len(ls) >= 2: inv += f', con temas como {lista_y([l_.lower() if not l_[:2].isupper() else l_ for l_ in ls])}'
             anos = sorted(x.get('anos') or [])
             if len(anos) >= 3 and anos[0][1] >= 10:
                 a0, a1 = anos[0], anos[-1]; cb = round((a1[1] - a0[1]) / a0[1] * 100)
-                if cb >= 15: extra.append(f'Su producción crece: de {fmt(a0[1])} trabajos en {a0[0]} a {fmt(a1[1])} en {a1[0]}.')
-                elif cb <= -15: extra.append(f'Publica menos que hace unos años: {fmt(a0[1])} trabajos en {a0[0]} y {fmt(a1[1])} en {a1[0]}.')
+                if cb >= 15: inv += f'; su producción ha pasado de {fmt(a0[1])} trabajos en {a0[0]} a {fmt(a1[1])} en {a1[0]}'
+                elif cb <= -15: inv += f'; publica menos que hace unos años ({fmt(a0[1])} trabajos en {a0[0]} y {fmt(a1[1])} en {a1[0]})'
             rk = _rank_pais(G, p).get(u['slug'])
-            if rk and t5: extra.append(f'Por publicaciones es la {rk[0]}.ª de las {fmt(rk[1])} instituciones de {p} con datos de investigación.')
-        if not b and not fu: continue
-        resto = lista_y(b)
-        ps.append(s + '.' + (' ' + resto[:1].upper() + resto[1:] + '.' if resto else '') + (' ' + ' '.join(extra) if extra else ''))
+            if rk and t5 and rk[1] >= 5: inv += f', y es la {rk[0]}.ª de las {fmt(rk[1])} instituciones de {p} con datos de investigación'
+            inv += '.'
+        if not b and not fu and not inv: continue
+        ps.append(s + ('; ' + '; '.join(b) if b else '') + '.' + (' ' + inv if inv else ''))
     return ps
 
 
@@ -704,10 +710,10 @@ def nc_extra(G, k, nombre, lst, filas_todas, MED_G, NOM_G):
         if len(todas) >= 5:
             pos = 1 + sum(1 for z in todas if z[0] > f['nota'])
             m = mediana([z[0] for z in todas])
-            t += f' Es la {pos}.ª nota más alta de sus {len(todas)} grados con nota de corte; la mediana de la universidad es {fmt_nota(round(m, 2))}.'
+            t = t[:-1] + f', la {pos}.ª nota más alta de sus {len(todas)} grados con nota de corte (mediana de sus grados: {fmt_nota(round(m, 2))}).'
         misma = [z for z in todas if z[2] == amb and G['slug'](z[1]) != k and z[1] != nombre]
         misma = sorted({z[1]: z for z in misma}.values(), key=lambda z: -z[0])[:3]
-        if misma: t += f' Otras carreras de {amb.lower()} allí: ' + ', '.join(f'{z[1]} ({fmt_nota(z[0])})' for z in misma) + '.'
+        if misma: t += f' Otras carreras de {amb.lower()} en la {f["universidad"]}: ' + ', '.join(f'{z[1]} ({fmt_nota(z[0])})' for z in misma) + '.' if f['universidad'].lower().startswith('universidad') else f' Otras carreras de {amb.lower()} en {f["universidad"]}: ' + ', '.join(f'{z[1]} ({fmt_nota(z[0])})' for z in misma) + '.'
         lis.append(f'<li>{E(t)}</li>')
     alt = []
     for prov in sorted({f.get('provincia') for f in lst if f.get('provincia')}):
@@ -731,3 +737,118 @@ def nc_extra(G, k, nombre, lst, filas_todas, MED_G, NOM_G):
             + (f'<h3 style="margin-top:18px">Alternativas de {E(amb.lower())} con nota más baja en la misma provincia</h3><ul class="ctx-l">{"".join(f"<li>{E(a_)}</li>" for a_ in alt[:10])}</ul>' if alt else '')
             + rel
             + '<p class="sub">Calculado por AURZANE con todas las notas de corte oficiales del curso (QEDU, Ministerio de Ciencia, Innovación y Universidades).</p></section>')
+
+
+# =====================================================================================================================
+# «Study in Spain»: páginas de ciudad en inglés
+# =====================================================================================================================
+AMB_EN = {'Salud y bienestar': 'health', 'Educación': 'education', 'Ingeniería, industria y construcción': 'engineering and construction',
+          'Informática y telecomunicaciones': 'computing and telecommunications', 'Empresa, economía y derecho': 'business, economics and law',
+          'Ciencias naturales y matemáticas': 'natural sciences and mathematics', 'Ciencias sociales y comunicación': 'social sciences and communication',
+          'Artes y humanidades': 'arts and humanities', 'Agro, veterinaria y medio natural': 'agriculture, veterinary science and the environment',
+          'Servicios: turismo, deporte y seguridad': 'tourism, sport and security'}
+
+
+def _nc_univ(G):
+    if '_CTX_NCU' in G: return G['_CTX_NCU']
+    d = collections.defaultdict(list)
+    for f in (G.get('NC') or {}).get('filas') or []:
+        if f.get('nota'): d[f.get('cod_univ')].append((f['nota'], G['limpiar_titulo'](f['titulo'])))
+    G['_CTX_NCU'] = d
+    return d
+
+
+def ciudad_en_es(G, c, ce, lista, url_en, ciudad_en):
+    """Cada universidad de una ciudad española, en inglés: fundación, estudiantes (SIIU), grados por área, notas de corte e
+    investigación; y las ciudades universitarias más cercanas."""
+    import intl as _I
+    campo = lambda x: (_I.CAMPO.get(x) or (x, x))[0].lower()
+    NCU = _nc_univ(G); ps = []
+    for u in lista[:10]:
+        nom = u['nombre']; corto = u['extra'].get('acronimo') or nom
+        tipo = 'public' if u['tipo'] == 'Pública' else 'private'
+        fu = fundacion(G, u); est, fe = estudiantes(G, u)
+        s = f'{nom} is a {tipo} university' + (f' founded in {fu}' if fu else '') + (' that teaches online' if u['extra'].get('en_linea') else '')
+        b = []
+        if est: b.append(f'it has {ap(est, "en")} students according to {"the Spanish Ministry of Universities (SIIU)" if fe == "es" else "ETER" if fe == "eter" else "official figures"}')
+        if u['n']:
+            amb = collections.Counter(G['ambito'](x) for x in u['carreras'] or []); amb.pop('Otras áreas', None)
+            b.append(f'it offers {u["n"]:,} official degree programmes' + (f', mostly in {AMB_EN.get(amb.most_common(1)[0][0], amb.most_common(1)[0][0].lower())} ({amb.most_common(1)[0][1]})' if amb else ''))
+        notas = sorted(NCU.get(u['extra'].get('cod')) or [], reverse=True)
+        t2 = ''
+        if len(notas) >= 3:
+            t2 = (f' At {corto}, the most demanding degree to get into is {notas[0][1]} (cut-off mark {dec(notas[0][0], "en", 2)} out of 14), and the median cut-off across its {len(notas)} degrees with a mark is '
+                  f'{dec(mediana([z[0] for z in notas]), "en", 2)}; ' + (f'{sum(1 for z in notas if z[0] <= 5)} of them admitted anyone who passed the entrance exam.' if any(z[0] <= 5 for z in notas) else 'none of them had places left for anyone who just passed the exam.'))
+        x = invest(G, u); t3 = ''
+        if x:
+            c0, v0 = x['campos'][0]; t5 = pubs5(x)
+            t3 = f' In research, {corto} publishes mainly in {campo(c0)} ({v0}% of its papers' + (f', {ap(t5, "en")} in five years).' if t5 else ').')
+        ps.append(s + ('; ' + '; '.join(b) if b else '') + '.' + t2 + t3)
+    perto = cercanas(G, 'España', c, 5)
+    if perto: ps.append(f'Other university cities near {ce}: ' + lista_y([f'{ciudad_en(cc)} ({d:,} km, {n} institution{"s" if n != 1 else ""})' for cc, d, n in perto], 'en') + '.')
+    if not ps: return ''
+    return (f'<section class="card ctx" style="margin-top:28px"><h2>The universities of {E(ce)}, one by one</h2>' + ''.join(f'<p>{E(p_)}</p>' for p_ in ps)
+            + '<p class="sub">Sources: official registry of Spanish universities (RUCT), SIIU student figures, cut-off marks of the Spanish Ministry of Science, Innovation and Universities (QEDU), Wikidata and OpenAlex. Straight-line distances.</p></section>')
+
+
+def ciudades_en_indice(G, hechas_info):
+    """Índice «Study in Spain by city»: una fila por ciudad con sus cifras."""
+    if not hechas_info: return ''
+    filas = []
+    for ce, cs, lista, x in hechas_info:
+        npub = sum(1 for u in lista if u['tipo'] == 'Pública'); ng = sum(u['n'] or 0 for u in lista)
+        big = max(lista, key=lambda u: estudiantes(G, u)[0])
+        filas.append(([f'<a href="{cs}/">{E(ce)}</a>', str(len(lista)), str(npub), ap(ng, 'en') if ng else '–', ap(x['pop'], 'en') if x.get('pop') else '–',
+                       E(big['nombre']) if estudiantes(G, big)[0] else '–'], False))
+    lis = []
+    for ce, cs, lista, x in hechas_info:
+        npub = sum(1 for u in lista if u['tipo'] == 'Pública'); big = max(lista, key=lambda u: estudiantes(G, u)[0]); eb = estudiantes(G, big)[0]
+        lis.append(f'{ce} has {len(lista)} universities ({npub} public)' + (f'; the largest is {big["nombre"]}, with {ap(eb, "en")} students.' if eb else '.'))
+    return (f'<section class="card ctx" style="margin-top:28px"><h2>Spanish university cities compared</h2><p>{E(" ".join(lis))}</p>'
+            + tabla(['City', 'Universities', 'Public', 'Degrees', 'Population', 'Largest university'], filas)
+            + '<p class="sub">Sources: RUCT (degrees), SIIU (students) and Wikidata (population). Figures rounded down.</p></section>')
+
+
+# =====================================================================================================================
+# Comparador: comparaciones ya hechas con datos reales (la página era solo un buscador vacío para Google)
+# =====================================================================================================================
+def comparar_populares(G, maximo=10):
+    """Las dos instituciones más grandes (por estudiantes oficiales) de las ciudades con más universidades, lado a lado."""
+    fmt = G['fmt']; pares = []
+    ciu = collections.defaultdict(list)
+    for p, us in G['por_pais'].items():
+        for u in us:
+            if u.get('ciudad') and estudiantes(G, u)[0] and u.get('estado') not in ('duplicada', 'cerrada'): ciu[(p, u['ciudad'])].append(u)
+    orden = sorted(ciu.items(), key=lambda kv: -sum(estudiantes(G, u)[0] for u in kv[1]))
+    vistos = set()
+    for (p, c), us in orden:
+        if len(us) < 2 or p in vistos: continue
+        a, b = sorted(us, key=lambda u: -estudiantes(G, u)[0])[:2]
+        pares.append((p, c, a, b)); vistos.add(p)
+        if len(pares) >= maximo: break
+    if not pares: return ''
+    bloques = []
+    for p, c, a, b in pares:
+        fila = []
+        def dato(u):
+            x = invest(G, u)
+            return {'est': estudiantes(G, u)[0], 'fund': fundacion(G, u), 'n': u['n'] or 0, 'pubs': pubs5(x), 'campo': x['campos'][0][0] if x else '', 'tipo': u.get('tipo_txt') or u.get('tipo') or ''}
+        da, db = dato(a), dato(b)
+        for nom, k, f_ in (('Tipo', 'tipo', str), ('Fundación', 'fund', lambda v: str(v) if v else '–'), ('Estudiantes (cifra oficial)', 'est', lambda v: G['aprox'](v) if v else '–'),
+                           ('Carreras y programas en NEXUS', 'n', lambda v: G['aprox'](v) if v else '–'), ('Trabajos de investigación en cinco años', 'pubs', lambda v: G['aprox'](v) if v else '–'),
+                           ('Área en la que más publica', 'campo', lambda v: v or '–')):
+            fila.append(([E(nom), E(f_(da[k])), E(f_(db[k]))], False))
+        fr = [f'En {c} ({p}), {a["nombre"]} tiene {G["mas"](da["est"])} estudiantes y {b["nombre"]}, {G["mas"](db["est"])}.']
+        if da['fund'] and db['fund'] and da['fund'] != db['fund']:
+            vieja, nueva = (a, b) if da['fund'] < db['fund'] else (b, a)
+            fr.append(f'{vieja["nombre"]} es {abs(da["fund"] - db["fund"])} años más antigua que {nueva["nombre"]}.')
+        if da['pubs'] and db['pubs']:
+            mas_inv = a if da['pubs'] >= db['pubs'] else b
+            fr.append(f'En investigación publica más {mas_inv["nombre"]}' + (f', sobre todo de {(da if mas_inv is a else db)["campo"].lower()}.' if (da if mas_inv is a else db)['campo'] else '.'))
+        url = f'?u={G["PSLUG"][p]}/{a["slug"]},{G["PSLUG"][p]}/{b["slug"]}'
+        bloques.append(f'<article class="card ctx" style="margin-top:18px"><h3 style="margin-top:0">{E(a["nombre"])} o {E(b["nombre"])}</h3><p>{E(" ".join(fr))}</p>'
+                       + tabla(['Dato', a['nombre'], b['nombre']], fila)
+                       + f'<p class="pasos"><a class="btn btn-claro" href="{E(url)}">Abrir esta comparación</a> <a class="btn btn-claro" href="{G["BASE"]}{G["PSLUG"][p]}/ciudad/{G["slug"](c)}/">Universidades en {E(c)}</a></p></article>')
+    return (f'<section style="margin-top:30px"><h2>Comparaciones ya hechas: las dos más grandes de {len(pares)} grandes ciudades universitarias</h2>'
+            '<p class="sub">Una por país: las ciudades con más estudiantes en sus universidades y, en cada una, las dos instituciones con más estudiantes según las cifras oficiales.</p>'
+            + ''.join(bloques) + '<p class="fuente">Fuentes: cifras oficiales de estudiantes de cada país y ETER, oferta oficial, Wikidata (fundación) y OpenAlex (investigación). Cifras redondeadas a la baja.</p></section>')

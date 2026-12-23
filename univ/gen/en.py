@@ -558,7 +558,7 @@ def generar(G):
     por_c = {}
     for u in us:
         if u['ciudad']: por_c.setdefault(u['ciudad'], []).append(u)
-    hechas = []
+    hechas = []; hechas_info = []
     for c, lista in sorted(por_c.items(), key=lambda kv: -len(kv[1])):
         if len(lista) < 2: continue
         x = CIU.get(_n(c)) or {}
@@ -583,14 +583,14 @@ def generar(G):
 <div class="wrap" style="padding-top:28px"><section class="card vivir-en"><h2>Living and studying in {E(ce)}</h2>{('<p>' + E(x['txt_en']) + '</p>') if x.get('txt_en') else ''}{dl}
 {('<p class="pasos">' + mapa + '</p>') if mapa else ''}{('<p class="sub">Read more about ' + E(ce) + ': ' + leer + '</p>') if leer else ''}
 <p class="sub">Sources: official registry of Spanish universities (RUCT){', Wikidata' if x.get('q') else ''}{', Wikipedia (CC BY-SA)' if x.get('txt_en') else ''}.</p></section>
-<h2 style="margin-top:30px">Universities in {E(ce)}</h2><div class="grid-u">{''.join(tarjeta(u) for u in lista)}</div>
+<h2 style="margin-top:30px">Universities in {E(ce)}</h2><div class="grid-u">{''.join(tarjeta(u) for u in lista)}</div>{CTX.ciudad_en_es(G, c, ce, lista, url_en, ciudad_en)}
 <section class="cta" style="margin-top:24px"><b>Moving to Spain to study?</b><p>Read how admission works, the student visa and what it costs to live here.</p><a class="btn btn-luz" href="{EN_BASE}guides/apply-to-a-spanish-university/">How to apply</a> <a class="btn btn-claro" href="{EN_BASE}guides/cost-of-studying-in-spain/">Costs</a></section>
 </div></main>''' + pie()
-        esc(f'cities/{cs}/index.html', hh); URLS.append(canon); hechas.append((ce, cs, len(lista)))
+        esc(f'cities/{cs}/index.html', hh); URLS.append(canon); hechas.append((ce, cs, len(lista))); hechas_info.append((ce, cs, lista, x))
     if hechas:
         idx = cabeza('Study in Spain by city: universities in each Spanish city', 'Where to study in Spain: every Spanish city with two or more universities, with their degrees and key facts.', f'{SITIO}{EN_BASE}cities/') + topbar() + f'''
 <main><section class="hero"><div class="wrap">{migas(("Study in Spain", EN_BASE), ("Cities", ""))}<h1>Study in Spain <em>by city</em></h1><p class="lead">Every Spanish city with two or more universities, with key facts and the universities you can choose.</p></div></section>
-<div class="wrap" style="padding-top:28px"><div class="paises">{''.join(f'<a class="pais" href="{EN_BASE}cities/{cs}/"><span><b>{E(ce)}</b><small>{n} universities</small></span></a>' for ce, cs, n in hechas)}</div></div></main>''' + pie()
+<div class="wrap" style="padding-top:28px"><div class="paises">{''.join(f'<a class="pais" href="{EN_BASE}cities/{cs}/"><span><b>{E(ce)}</b><small>{n} universities</small></span></a>' for ce, cs, n in hechas)}</div>{CTX.ciudades_en_indice(G, hechas_info)}</div></main>''' + pie()
         esc('cities/index.html', idx); URLS.append(f'{SITIO}{EN_BASE}cities/')
     print(f'EN: {len(hechas)} páginas de ciudad')
 
