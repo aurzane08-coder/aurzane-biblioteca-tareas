@@ -1194,7 +1194,7 @@ def main():
     except Exception: pass
     fuentes, univ = dict(previo.get('fuentes') or {}), {c: v for c, v in (previo.get('universidades') or {}).items() if v.get('f') not in paises}
     natid = natid_eter()
-    muestras = []
+    muestras, hechos = [], []
     for iso in paises:
         p(f'\n== {iso} ==')
         try: meta, regs = FUENTES[iso]()
@@ -1206,14 +1206,33 @@ def main():
             univ.update({c: v for c, v in (previo.get('universidades') or {}).items() if v.get('f') == iso}); continue
         out, como, desc, mu = emparejar(iso, regs, fichas, eter_f, natid)
         meta.update({'registros': len(regs), 'fichas': len(out), 'descarga': str(HOY)})
-        fuentes[iso] = meta; univ.update(out); muestras += mu
+        fuentes[iso] = meta; univ.update(out); muestras += mu; hechos.append(iso)
         p(f'{iso}: {len(regs)} instituciones en la fuente (curso {meta.get("curso")}) · {len(out)} fichas de {len(fichas.get(iso, []))} · '
           + ', '.join(f'{k} {v}' for k, v in como.items()) + ' · descartadas: ' + ', '.join(f'{k} {v}' for k, v in desc.items()))
     json.dump({'nota': 'Cifras oficiales nacionales más recientes que ETER; solo las que muestra cada ficha. Ver univ/nacionales.py.',
-               'fuentes': fuentes, 'universidades': dict(sorted(univ.items()))},
+               'ejecucion': {'paises': hechos, 'fecha': str(HOY)}, 'fuentes': fuentes, 'universidades': dict(sorted(univ.items()))},
               open(os.path.join(D, 'nacionales.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     open(os.path.join(D, 'nacionales.log'), 'w', encoding='utf-8').write('\n'.join(log) + '\n\nEmparejamientos (fuente → ficha):\n' + '\n'.join(muestras) + '\n')
 
 
+def fusionar(ruta):
+    """23/12/2026: dos ejecuciones seguidas (cada una con sus países) parten de copias distintas del repositorio; al guardar, la
+    última pisaba lo de la anterior. Ahora el workflow vuelve a la versión más reciente de main y solo cambia los países que
+    esta ejecución bajó de verdad (ejecucion.paises), conservando los demás tal como estén."""
+    nuevo = json.load(open(ruta, encoding='utf-8'))
+    f = os.path.join(D, 'nacionales.json')
+    try: act = json.load(open(f, encoding='utf-8'))
+    except Exception: act = {}
+    ps = set((nuevo.get('ejecucion') or {}).get('paises') or [])
+    fu = {k: v for k, v in (act.get('fuentes') or {}).items() if k not in ps}
+    fu.update({k: v for k, v in (nuevo.get('fuentes') or {}).items() if k in ps})
+    un = {c: v for c, v in (act.get('universidades') or {}).items() if v.get('f') not in ps}
+    un.update({c: v for c, v in (nuevo.get('universidades') or {}).items() if v.get('f') in ps})
+    json.dump({'nota': nuevo.get('nota') or act.get('nota'), 'ejecucion': nuevo.get('ejecucion'), 'fuentes': dict(sorted(fu.items())), 'universidades': dict(sorted(un.items()))},
+              open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(f'Fusión: países de esta ejecución {sorted(ps)}; en el archivo: {sorted(fu)}')
+
+
 if __name__ == '__main__':
-    main()
+    if len(sys.argv) > 2 and sys.argv[1] == '--fusionar': fusionar(sys.argv[2])
+    else: main()
