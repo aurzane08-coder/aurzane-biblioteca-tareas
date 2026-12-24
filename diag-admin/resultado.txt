@@ -1,17 +1,17 @@
-Diagnóstico 2026-12-24 10:38 UTC
+Diagnóstico 2026-12-24 10:41 UTC
 
 == Supabase desde GitHub (comparación) ==
 es_admin sin token: HTTP 401 {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
 
 == Supabase desde el servidor ==
-es_admin sin token:          HTTP 401 (0.13s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
-es_admin con token inválido: HTTP 401 (0.1s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
+es_admin sin token:          HTTP 401 (0.19s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
+es_admin con token inválido: HTTP 401 (0.22s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
 auth/v1/settings:            HTTP 200
 
 == Nuestros PHP sin sesión (debe ser 401/403 limpio) ==
-/panel/control.php    HTTP 403 (0.05s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
+/panel/control.php    HTTP 403 (0.04s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
 /panel/datos.php      HTTP 403 (0.02s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
-/ai/api.php           HTTP 403 (0.27s) cuerpo: {"error":"Solo para administradores"}
+/ai/api.php           HTTP 403 (0.28s) cuerpo: {"error":"Solo para administradores"}
 
 == Cómo comprueban la sesión datos.php y api.php ==
 public_html/panel/datos.php: 1489 bytes, modificado 2026-11-09 13:01, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: datos.php
@@ -36,5 +36,57 @@ privado-colegios/bajas.json             158 B  2026-12-23 11:58  JSON ok
 privado-colegios/solicitudes.json       793 B  2026-12-06 21:19  JSON ok
 
 == Registros de errores PHP (últimas líneas, enmascaradas) ==
+
+== Carpeta public_html/panel y reglas ==
+public_html/panel/control.php     0644      6439  2026-12-24 09:13  dueño yo
+public_html/panel/datos.php       0644      1489  2026-11-09 13:01  dueño yo
+public_html/panel/index.html      0644       542  2026-11-23 09:36  dueño yo
+public_html/panel/panel.js        0644     12980  2026-11-23 09:36  dueño yo
+public_html/panel/videos          0755       dir  2026-12-21 11:01  dueño yo
+public_html/panel/.htaccess       0644       241  2026-11-24 16:25  dueño yo
+public_html/ai/api.php            0644      3933  2026-11-02 23:43  dueño yo
+public_html/ai                    0755       dir  2026-11-23 09:36  dueño yo
+-- public_html/panel/.htaccess (241 B, 2026-11-24 16:25), líneas con reglas que pueden bloquear:
+   3: <FilesMatch "\.js$"> 
+   5: </FilesMatch> 
+-- public_html/ai/.htaccess: no existe
+-- public_html/.htaccess (6557 B, 2026-12-23 15:05), líneas con reglas que pueden bloquear:
+   5: RewriteCond %{HTTP_HOST} ^www\. [NC] 
+   15: RewriteCond %{HTTP_ACCEPT} image/avif 
+   20: <FilesMatch "\.(?i:jpe?g|png|avif)$"> 
+   23: </FilesMatch> 
+   44: <FilesMatch "^(admin[a-z-]*|generar-informe|guardados-almacen|wp-login)\.(html|php)$"> 
+   46: </FilesMatch> 
+   50: RewriteRule ^(ai|panel|privado-ai|wp-admin)(/|$) - [E=AZ_PRIV:1] 
+   54: RewriteRule ^ - [F,L] 
+   55: RewriteRule ^xmlrpc\.php$ - [F,L] 
+   58: Header set X-Robots-Tag "noindex, nofollow, noarchive" env=AZ_PRIV 
+   66: <Files "guardados-almacen.html"> 
+   95:  <FilesMatch "\.html$"> 
+   97:  </FilesMatch> 
+   100:  <FilesMatch "\.html$"> 
+   102:  </FilesMatch> 
+   115: <FilesMatch "^aurzane-.*\.(js|css)$"> 
+   117: </FilesMatch> 
+   122: <FilesMatch "^aurzane-.*\.(js|css)$"> 
+   123: Header set Access-Control-Allow-Origin "*" 
+   124: </FilesMatch> 
+   132: <FilesMatch "\.woff2$"> 
+   134: </FilesMatch> 
+   135: <FilesMatch "\.(webp|avif|jpe?g|png|gif|svg|ico)$"> 
+   137: </FilesMatch> 
+   138: <Files "aurzane-paleta.js"> 
+   146: <FilesMatch "\.(html|php)$"> 
+   147: Header set Content-Security-Policy-Report-Only "script-src 'self' 'unsafe-inline' https://aurzane.com https://*.aurzane.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com https://*.googlesyndication.com https://*.google.com https://*.gstatic.com https://*.doubleclick.net htt
+   148: </FilesMatch> 
+-- .htaccess: no existe
+
+== Variantes de la petición a control.php ==
+POST con navegador, sin Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+POST con navegador, con Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+POST datos.php con navegador:         HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+POST colegios/solicitudes.php:        HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+GET  panel/panel.js:                  HTTP 502
+control.php por CLI sin token:        {"error":"Solo para administradores de AURZANE"}
 
 PHP 8.2.37, memory_limit 768M
