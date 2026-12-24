@@ -1,14 +1,14 @@
 {
  "huellas": {
   "lecturas.css": "f806d6290d6e848c",
-  "index.html": "7fcc5cf7059c5e6a",
+  "index.html": "b098d920b5015f0c",
   "1984/index.html": "84a034bb22047e09",
   "aura/index.html": "cc74c71c3ff52dff",
   "crimen-y-castigo/index.html": "37574aea2a7d0bd3",
   "frankenstein/index.html": "4e3f4dabdb659b0d",
   "la-odisea/index.html": "78a87143849822f1",
   "rebelion-en-la-granja/index.html": "89af6714dc089eee",
-  "sitemap.xml": "2fa09b27541e250f",
+  "sitemap.xml": "683ef0271439be8f",
   "cien-anos-de-soledad/index.html": "47da1400970a60a5",
   "el-perfume/index.html": "829a416bfb7681e0",
   "la-casa-de-los-espiritus/index.html": "1a6fb9599e4e9b72",
@@ -21,7 +21,7 @@
   "hamlet/index.html": "1bce036c0ff25b39",
   "maria/index.html": "b235f5fc209c2635",
   "momo/index.html": "10508b098b1e43d8",
-  "en/index.html": "1ef2d28fc49b1fc9",
+  "en/index.html": "50516b6ea7ac8a28",
   "en/1984/index.html": "26441eafb3d46523",
   "en/aura/index.html": "94bd47696479668f",
   "en/cien-anos-de-soledad/index.html": "3de650cc5bbeeb6e",
@@ -134,9 +134,11 @@
   "en/martin-fierro/index.html": "c632591217049d11",
   "en/pedro-paramo-paternina/index.html": "5427fea7e46ab642",
   "en/brave-new-world/index.html": "83c851480ece4d34",
-  "en/wonder/index.html": "602eba3bbe5c1330"
+  "en/wonder/index.html": "602eba3bbe5c1330",
+  "maus/index.html": "da2ad05e99bdc018",
+  "en/maus/index.html": "9dfa968fe80c2844"
  },
- "publicadas": 65,
+ "publicadas": 66,
  "portada_es": {
   "1984": true,
   "aura": false,
@@ -194,9 +196,10 @@
   "martin-fierro": true,
   "pedro-paramo": true,
   "un-mundo-feliz": true,
-  "wonder": true
+  "wonder": true,
+  "maus": true
  },
- "publicadas_en": 63,
+ "publicadas_en": 64,
  "sin_portada": {
   "el-nino-con-el-pijama-de-rayas": "2026-12-21",
   "el-guardian-entre-el-centeno": "2026-12-22",

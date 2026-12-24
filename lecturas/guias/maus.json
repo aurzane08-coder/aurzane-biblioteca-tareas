@@ -1,0 +1,134 @@
+{
+ "anio": "1986",
+ "genero": "Novela gráfica / Cómic autobiográfico",
+ "movimiento": "Literatura del Holocausto",
+ "breve": "Maus es una novela gráfica autobiográfica que relata dos historias paralelas: el testimonio de Vladek Spiegelman, un judío polaco superviviente del Holocausto, y la compleja relación con su hijo Art, autor del libro. A través de conversaciones en Nueva York, Vladek narra cómo logró sobrevivir junto a su esposa Anja a la persecución nazi en Polonia y al horror del campo de concentración de Auschwitz. Paralelamente, la obra muestra la dificultad de Art para entender a su padre, un hombre traumatizado, tacaño y obsesivo, cuya conducta refleja las secuelas permanentes de la guerra. La narración utiliza animales antropomórficos para representar a los distintos grupos étnicos y nacionales. Al final del relato, un Vladek anciano y enfermo termina de contar su historia, confundiendo a Art con su primer hijo fallecido durante la guerra, justo antes de morir. La obra concluye mostrando que el trauma del genocidio permanece vivo a través de las generaciones.",
+ "partes": [
+  {
+   "titulo": "Parte 1: La persecución y los escondites (Maus I)",
+   "texto": "Art visita a su padre Vladek en Nueva York para pedirle que le cuente sus recuerdos de la Segunda Guerra Mundial. Vladek relata su juventud en Polonia, su matrimonio con Anja y la próspera vida familiar antes de la invasión nazi. A medida que el antisemitismo se intensifica, la población judía es recluida en guetos. Vladek utiliza su astucia, recursos económicos e ingenio para construir escondites y proteger a sus allegados. Tras sufrir constantes delaciones y enviar a su primogénito a un destino trágico para salvarlo, Vladek y Anja son traicionados al intentar huir a Hungría y acaban arrestados por los alemanes."
+  },
+  {
+   "titulo": "Parte 2: El infierno de Auschwitz (Maus II)",
+   "texto": "La narración se traslada al interior del campo de concentración de Auschwitz-Birkenau. Vladek describe las desgarradoras condiciones de vida, el hambre extrema, el trabajo forzado y la constante amenaza de las cámaras de gas. Gracias a sus habilidades prácticas, como hablar inglés y reparar calzado, consigue empleos ventajosos que le permiten sobrevivir y mantener un contacto secreto con Anja, internada en el campo vecino de Birkenau. Mientras narra este horror, en el presente de la historia, Art expresa su propia culpa por el éxito comercial de su libro y reflexiona sobre la dificultad de retratar el sufrimiento ajeno."
+  },
+  {
+   "titulo": "Parte 3: La liberación y el reencuentro",
+   "texto": "Ante el avance del ejército soviético, los prisioneros son evacuados en duras marchas hacia el interior de Alemania. Vladek sobrevive a epidemias y al hacinamiento extremo en vagones de tren hasta ser liberado por las tropas estadounidenses. Tras el fin de la guerra, regresa a Polonia y logra reencontrarse milagrosamente con Anja. Sin embargo, la sombra de la tragedia destruye la paz posterior: Anja se suicida años después en Estados Unidos, dejando una profunda herida emocional en Vladek y en su hijo Art."
+  },
+  {
+   "titulo": "Parte 4: El legado del trauma en el presente",
+   "texto": "En la línea temporal del presente, la relación entre Art y Vladek alcanza su desenlace. El anciano se muestra cada vez más debilitado por las enfermedades, mientras mantiene discusiones constantes con su segunda esposa y con su hijo debido a su obsesión por el ahorro. En sus últimos momentos de vida, Vladek confunde a Art con su difunto hijo Richieu, dejando ver que el dolor del pasado nunca se borró. La obra concluye con la lápida de los padres y la firma del autor, sellando el peso del testimonio familiar."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Vladek Spiegelman",
+   "texto": "Protagonista y padre del autor. En el pasado es un hombre pragmático, astuto y con gran capacidad de adaptación que sobrevive al Holocausto. En el presente es un anciano tacaño, desconfiado y difícil, profundamente marcado por el trauma de la guerra."
+  },
+  {
+   "nombre": "Art Spiegelman",
+   "texto": "Autor, narrador e hijo de Vladek. Es un dibujante neurótico e inseguro que busca comprender a su padre y procesar la trágica historia familiar. A lo largo de la obra lucha contra la culpa del superviviente y la responsabilidad ética de retratar el dolor."
+  },
+  {
+   "nombre": "Anja Zylberberg",
+   "texto": "Primera esposa de Vladek y madre de Art. Es una mujer sensible y adinerada que sufre depresión. Aunque sobrevive a Auschwitz, el impacto emocional del genocidio la lleva al suicidio años después, dejando una ausencia que condiciona a toda la familia."
+  },
+  {
+   "nombre": "Mala Spiegelman",
+   "texto": "Segunda esposa de Vladek y también superviviente del Holocausto. Mantiene una relación conflictiva con Vladek debido al carácter obsesivo de este con el dinero. Representa las dificultades de rehacer la vida tras haber experimentado el horror de los campos."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El trauma transgeneracional",
+   "texto": "La obra analiza cómo el sufrimiento extremo vivido por los padres afecta directamente a la salud mental y emocional de los hijos. Art padece la sombra del Holocausto y de un hermano fallecido al que nunca conoció, mostrando que las secuelas del dolor se heredan social y psicológicamente."
+  },
+  {
+   "tema": "La supervivencia y la culpa",
+   "texto": "El relato cuestiona la idea del héroe tradicional. Vladek sobrevive gracias a su suerte, inteligencia y pragmatismo, pero haber salido con vida genera en los supervivientes y en sus descendientes una constante culpa respecto a quienes perecieron en los campos."
+  },
+  {
+   "tema": "La memoria y el arte",
+   "texto": "Spiegelman muestra la dificultad de documentar la historia oral y convertir la tragedia real en una obra gráfica. El autor reflexiona explícitamente sobre los límites del arte, la ética de la representación y el temor a simplificar el dolor humano."
+  },
+  {
+   "tema": "Las relaciones paternofiliales",
+   "texto": "La compleja dinámica entre Art y Vladek articula toda la narración. A través de discusiones cotidianas y confesiones, la obra explora la búsqueda de empatía, la frustración mutua y la dificultad de comunicación entre dos generaciones separadas por una brecha histórica insalvable."
+  }
+ ],
+ "contexto": "Art Spiegelman creó Maus entre las décadas de 1970 y 1980 en Estados Unidos, periodo en el que se consolidó la novela gráfica para lectores adultos. La obra se encuadra tras las consecuencias del Holocausto, el genocidio perpetrado por el régimen nazi durante la Segunda Guerra Mundial en el que asesinaron a millones de judíos. Entender este marco es esencial porque la historia no solo reconstruye los hechos históricos acontecidos en Europa, sino que muestra cómo dicho trauma alteró la vida cotidiana y la salud emocional de las familias de supervivientes que emigraron a América tras la contienda.",
+ "estilo": "La obra utiliza una estructura metanarrativa que combina la entrevista en el presente con los recuerdos del pasado. Su recurso más famoso es el uso de animales antropomórficos: los judíos son dibujados como ratones, los alemanes como gatos y los polacos como cerdos. El dibujo en blanco y negro, de trazo expresivo y paneles detallados, crea una atmósfera claustrofóbica y mantiene un tono sobrio, directo y alejado del sentimentalismo.",
+ "psico": "Desde la psicología basada en la evidencia, Maus ilustra con precisión el trastorno de estrés postraumático y la transmisión intergeneracional del trauma. Las conductas de Vladek en el presente, como la hipervigilancia, la acumulación compulsiva y la rigidez cognitiva, constituyen respuestas adaptativas del pasado que quedaron cristalizadas como secuelas psicológicas. Asimismo, la vivencia de Art refleja el impacto de crecer en un entorno condicionado por el duelo no resuelto de los progenitores y la culpa del superviviente. La obra demuestra cómo la elaboración de relatos autobiográficos puede servir como una herramienta de procesamiento emocional y reestructuración de la memoria.",
+ "examen": [
+  [
+   "¿Por qué utiliza Art Spiegelman animales para representar a los distintos grupos humanos?",
+   "El autor emplea la alegoría animal para desmitificar las teorías raciales del nazismo, que reducía a los judíos a alimañas. Al dibujar ratones y gatos, Spiegelman evidencia la irracionalidad del odio racial y genera un distanciamiento gráfico que permite abordar el horror del Holocausto de forma reflexiva."
+  ],
+  [
+   "¿Cómo influye el pasado de Vladek en su comportamiento diario durante su vejez?",
+   "Las vivencias extremas del Holocausto dejaron en Vladek secuelas psicológicas permanentes. Su tacañería, la acumulación de objetos inservibles y su actitud desconfiada son mecanismos de defensa desarrollados durante la guerra para sobrevivir, los cuales no pudo desactivar al regresar a la vida cotidiana en tiempo de paz."
+  ],
+  [
+   "¿Qué papel cumple la figura del difunto hermano Richieu en la vida de Art?",
+   "Richieu es el hermano mayor de Art que murió en el Holocausto antes de que Art naciera. Funciona como un fantasma idealizado por los padres, una sombra constante con la que Art siente que compite implícitamente, simbolizando el peso de las pérdidas familiares no superadas."
+  ],
+  [
+   "¿Qué conflicto ético plantea Art Spiegelman sobre la creación de su propio libro?",
+   "Art manifiesta dudas sobre la legitimidad de mercantilizar y hacer arte a partir del sufrimiento de su familia. Le abruma el éxito comercial de la primera parte y teme simplificar la realidad de los campos de concentración o presentar a su padre mediante un estereotipo."
+  ],
+  [
+   "¿Qué importancia tienen los diarios perdidos de Anja en el desarrollo de la trama?",
+   "Los diarios de Anja representan la voz perdida de la madre y la perspectiva femenina del trauma. Su destrucción por parte de Vladek provoca un grave enfrentamiento con Art, ya que lo priva de conocer el testimonio materno y simboliza la imposibilidad de recuperar toda la verdad."
+  ],
+  [
+   "¿Qué significado tiene la escena final en la que Vladek confunde a Art con Richieu?",
+   "La confusión demuestra que Vladek nunca pudo escapar mentalmente del pasado trágico de la guerra. Al llamar a su hijo vivo con el nombre del hijo fallecido, la obra refleja que el trauma del Holocausto acompañó al protagonista hasta sus últimos momentos de vida."
+  ]
+ ],
+ "actividades": [
+  "Organizar un debate en clase sobre el uso de la metáfora animal en la obra y evaluar si este recurso facilita o dificulta la empatía con los personajes históricos.",
+  "Redactar un ensayo breve analizando las diferencias entre el comportamiento de Vladek durante la guerra y sus hábitos obsesivos en el presente.",
+  "Entrevistar a un familiar mayor sobre un acontecimiento relevante de su pasado y transformar ese testimonio en una pequeña historieta ilustrada.",
+  "Analizar en grupos la escena en la que Art conversa con su terapeuta para identificar los síntomas del trauma transgeneracional descritos en el texto."
+ ],
+ "hoja": [
+  "¿De qué manera el formato de la novela gráfica ayuda a comprender un hecho histórico tan complejo como el Holocausto?",
+  "¿Consideras que Vladek es retratado como un personaje heroico o como una persona con grandes defectos? Explica tu respuesta con ejemplos.",
+  "¿Qué consecuencias emocionales y psicológicas observas en Art por haber crecido con padres supervivientes de un genocidio?",
+  "¿Por qué crees que Vladek destruyó los diarios de Anja y cómo afecta esa acción a la relación con su hijo?",
+  "¿Qué relación existe entre la tacañería de Vladek en su vejez y la falta de recursos que sufrió en los campos de concentración?",
+  "¿Qué importancia tiene la preservación de la memoria histórica familiar según lo expuesto en esta obra?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata el resumen de Maus de Art Spiegelman?",
+   "Maus es una novela gráfica autobiográfica que relata la historia real de Vladek Spiegelman, un judío polaco que sobrevivió al Holocausto y a Auschwitz, contada a través de las entrevistas que le realiza su hijo Art en el presente para plasmarlas en un cómic."
+  ],
+  [
+   "¿Cuál es el resumen de Maus parte 1 y parte 2?",
+   "La parte 1 narra la persecución nazi en Polonia, los escondites de la familia y su posterior detención. La parte 2 describe la vida y supervivencia dentro del campo de Auschwitz, la liberación tras la guerra y las secuelas traumáticas en la vejez del protagonista."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Maus?",
+   "Los personajes principales son Vladek Spiegelman (superviviente del Holocausto), Art Spiegelman (hijo y autor de la obra), Anja Spiegelman (madre de Art y primera esposa de Vladek) y Mala Spiegelman (segunda esposa de Vladek)."
+  ],
+  [
+   "¿Por qué es importante el libro Maus?",
+   "Es una obra fundamental porque revolucionó el mundo del cómic al tratar un tema histórico trágico con gran rigor testimonial, convirtiéndose en la primera novela gráfica en ganar el afamado Premio Pulitzer."
+  ]
+ ],
+ "t": "Maus",
+ "t_en": "Maus",
+ "a": "Art Spiegelman",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "ESO",
+  "Secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-24"
+}
