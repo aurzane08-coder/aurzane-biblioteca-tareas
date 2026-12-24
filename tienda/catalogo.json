@@ -1,5 +1,24 @@
 [
  {
+  "id": "el-invierno-del-mundo-ken-follett",
+  "titulo": "El invierno del mundo",
+  "autor": "Ken Follett",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-24",
+  "isbn": "9788401354458",
+  "portada": "https://covers.openlibrary.org/b/id/12334470-M.jpg?default=false",
+  "anio": "2012",
+  "editorial": "Plaza & Janés",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una novela monumental muy buscada para maratonar durante las vacaciones navideñas.",
+  "tendencia_fecha": "2026-12-24",
+  "porque": "Este libro es para quienes disfrutan de las grandes sagas históricas que siguen el destino de varias familias a través de los conflictos del siglo XX. Aporta una inmersión profunda y coral en los años previos y durante la Segunda Guerra Mundial, mostrando cómo la política global transforma la vida cotidiana de personas corrientes."
+ },
+ {
   "id": "el-cine-segun-hitchcock-francois-truffaut",
   "titulo": "El cine según Hitchcock",
   "autor": "François Truffaut",
