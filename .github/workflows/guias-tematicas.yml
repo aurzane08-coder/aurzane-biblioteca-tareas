@@ -3,8 +3,7 @@ name: Guías temáticas (borradores)
 # Quedan como borrador ("borrador_ia": true) hasta que Claude las revise; aquí no se publica nada.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 8,14,20 * * *'   # tras el reinicio diario del cupo gratuito de Gemini (08:00 UTC)
+  # 24/12/2026: horario quitado. Las 39 guías temáticas ya están escritas y publicadas; solo se lanza a mano.
 permissions:
   contents: write
 concurrency: guias-tematicas
