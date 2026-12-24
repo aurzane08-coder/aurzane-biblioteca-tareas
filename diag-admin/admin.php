@@ -50,4 +50,21 @@ foreach (['public_html/panel/error_log', 'public_html/ai/error_log', 'public_htm
   echo "-- $f (" . gmdate('Y-m-d H:i', filemtime($p)) . ")\n";
   foreach (array_slice(file($p), -8) as $l) echo '   ' . $ocultar($l) . "\n";
 }
+
+echo "\n== Carpeta public_html/panel y reglas ==\n";
+foreach (array_merge(glob("$raiz/public_html/panel/{,.}*", GLOB_BRACE) ?: [], ["$raiz/public_html/ai/api.php", "$raiz/public_html/ai"]) as $f) { if (in_array(basename($f), ['.', '..'])) continue;
+  echo str_pad(str_replace("$raiz/", '', $f), 34) . substr(sprintf('%o', fileperms($f)), -4) . '  ' . str_pad(is_dir($f) ? 'dir' : filesize($f), 8, ' ', STR_PAD_LEFT) . '  ' . gmdate('Y-m-d H:i', filemtime($f)) . (function_exists('posix_getpwuid') ? '  dueño ' . (fileowner($f) === getmyuid() ? 'yo' : 'OTRO') : '') . "\n"; }
+foreach (['public_html/panel/.htaccess', 'public_html/ai/.htaccess', 'public_html/.htaccess', '.htaccess'] as $f) {
+  $p = "$raiz/$f"; if (!is_file($p)) { echo "-- $f: no existe\n"; continue; }
+  echo "-- $f (" . filesize($p) . " B, " . gmdate('Y-m-d H:i', filemtime($p)) . "), líneas con reglas que pueden bloquear:\n";
+  foreach (file($p) as $i => $l) if (preg_match('/panel|Require|Deny|Allow|\[F|Forbidden|FilesMatch|Files |Limit|AZ_PRIV|php|Authorization|HTTP_/i', $l)) echo '   ' . ($i + 1) . ': ' . $ocultar($l) . "\n";
+}
+echo "\n== Variantes de la petición a control.php ==\n";
+$ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+echo "POST con navegador, sin Authorization: " . $http('https://aurzane.com/panel/control.php', ["User-Agent: $ua", 'Content-Type: application/json'], '{"accion":"estado"}') . "\n";
+echo "POST con navegador, con Authorization: " . $http('https://aurzane.com/panel/control.php', ["User-Agent: $ua", 'Content-Type: application/json', 'Authorization: Bearer a.b.c', 'Origin: https://aurzane.com'], '{"accion":"estado"}') . "\n";
+echo "POST datos.php con navegador:         " . $http('https://aurzane.com/panel/datos.php', ["User-Agent: $ua", 'Content-Type: application/json', 'Origin: https://aurzane.com'], '{"token":"a.b.c"}') . "\n";
+echo "POST colegios/solicitudes.php:        " . $http('https://aurzane.com/colegios/solicitudes.php', ["User-Agent: $ua", 'Content-Type: application/json', 'Authorization: Bearer a.b.c'], '{}') . "\n";
+echo "GET  panel/panel.js:                  "; $ch = curl_init('https://aurzane.com/panel/panel.js'); curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_NOBODY => true, CURLOPT_HTTPHEADER => ["User-Agent: $ua"]]); curl_exec($ch); echo 'HTTP ' . curl_getinfo($ch, CURLINFO_HTTP_CODE) . "\n";
+echo "control.php por CLI sin token:        " . $ocultar((string)shell_exec('cd ' . escapeshellarg("$raiz/public_html/panel") . ' && php control.php 2>&1 | head -c 300')) . "\n";
 echo "\nPHP " . PHP_VERSION . ", memory_limit " . ini_get('memory_limit') . "\n";
