@@ -36,7 +36,7 @@
   10
  ],
  "ed:Frontiers in psychiatry": [
-  11,
+  12,
   12
  ],
  "ed:Advances in rheumatology (London, England)": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  78,
+  80,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  113,
+  115,
   33
  ],
  "ed:Stress biology": [
@@ -409,7 +409,7 @@
  ],
  "ed:Frontiers in pharmacology": [
   0,
-  2
+  3
  ],
  "ed:Frontiers in immunology": [
   1,
@@ -1434,5 +1434,9 @@
  "ed:JMIR nursing": [
   0,
   1
+ ],
+ "ed:Health science reports": [
+  1,
+  0
  ]
 }
