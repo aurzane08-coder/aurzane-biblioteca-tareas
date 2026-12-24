@@ -1,84 +1,5 @@
 [
  {
-  "consulta": "ingeniería en sevilla",
-  "titulo": "Estudiar ingeniería en Sevilla: universidades y oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "ingenieria en madrid",
-  "titulo": "Estudiar ingeniería en Madrid: guía de universidades y grados",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "hec montreal",
-  "titulo": "HEC Montréal: cómo acceder, oferta académica y vida estudiantil",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "que carrera estudiar en paraguay",
-  "titulo": "Qué carrera estudiar en Paraguay: guía práctica de orientación",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "test",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "como preparar el examen de ingreso universitario en paraguay",
-  "titulo": "Cómo preparar el examen de ingreso universitario en Paraguay",
-  "mundo": "learn",
-  "test": "estres",
-  "oferta": "universidades",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "universidades en uruguay",
-  "titulo": "Guía de universidades en Uruguay: Carreras y opciones de estudio",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "cuantas universidades hay en uruguay",
-  "titulo": "Sistema de educación superior en Uruguay: Todo lo que debes saber",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "URY",
-  "pais_nombre": "Uruguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-01"
- },
- {
-  "consulta": "howard college",
-  "titulo": "Howard College: Oferta Académica, Carreras y Proceso de Admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "bard college",
-  "titulo": "Bard College: Cómo Entrar, Carreras y Oportunidades de Estudio",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-03"
- },
- {
   "consulta": "avila university",
   "titulo": "Avila University: Programas, Admisiones y Vida Universitaria",
   "mundo": "nexus",
@@ -1818,5 +1739,92 @@
   "mundo": "build",
   "test": "estres",
   "fecha": "2026-12-23"
+ },
+ {
+  "consulta": "presupuesto reformas",
+  "titulo": "Cómo planificar un presupuesto de reformas sin estrés ni sorpresas",
+  "mundo": "build",
+  "test": "estres",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "reformas presupuesto",
+  "titulo": "Organizar las finanzas del hogar: clave para afrontar una reforma",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "presupuestos de reformas",
+  "titulo": "Guía práctica para gestionar el presupuesto de reformas con calma",
+  "mundo": "build",
+  "test": "estres",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "el arbol de la ciencia resumen y analisis",
+  "titulo": "El árbol de la ciencia: Resumen y análisis para la EBAU en España",
+  "mundo": "learn",
+  "test": "",
+  "oferta": "libros",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "razones para seguir viviendo resumen",
+  "titulo": "Razones para seguir viviendo: Resumen y claves sobre la depresión",
+  "mundo": "mind",
+  "test": "depresion",
+  "oferta": "test",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "resumen de volar sobre el pantano",
+  "titulo": "Volar sobre el Pantano: Resumen y Análisis Psicológico para Estudiantes",
+  "mundo": "learn",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "southeastern university",
+  "titulo": "Guía para Estudiar en Universidades de EE. UU. desde Bolivia",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "azul ruben dario pdf",
+  "titulo": "Azul de Rubén Darío en Nicaragua: Análisis y guía de lectura",
+  "mundo": "learn",
+  "test": "",
+  "oferta": "libros",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "libro de superacion personal",
+  "titulo": "Libros de superación personal clave para el éxito en Nicaragua",
+  "mundo": "mind",
+  "test": "autoestima",
+  "oferta": "libros",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-24"
  }
 ]
