@@ -31,6 +31,17 @@ jobs:
           { echo "Diagnóstico $(date -u +%F' '%H:%M) UTC"; echo
             echo "== Supabase desde GitHub (comparación) =="
             curl -s -o /tmp/b -w "es_admin sin token: HTTP %{http_code} " -X POST https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/rpc/es_admin -H "apikey: sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw" -H "Content-Type: application/json" -d '{}'; head -c 200 /tmp/b; echo; echo
+            echo "== Nuestros PHP desde GitHub, como un navegador =="
+            UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+            for t in "control.php|/panel/control.php|{\"accion\":\"estado\"}" "datos.php|/panel/datos.php|{\"token\":\"a.b.c\"}" "api.php|/ai/api.php|" "solicitudes.php|/colegios/solicitudes.php|{}" "panel.js|/panel/panel.js|" "admin.html|/admin.html|"; do
+              IFS='|' read n u b <<< "$t"
+              for a in "sin" "con"; do
+                H=(); [ $a = con ] && H=(-H "Authorization: Bearer a.b.c")
+                if [ -n "$b" ]; then curl -s -o /tmp/b -w "$n ($a Authorization) POST: HTTP %{http_code} " -A "$UA" -H "Origin: https://aurzane.com" -H "Content-Type: application/json" "${H[@]}" -X POST -d "$b" "https://aurzane.com$u"
+                else curl -s -o /tmp/b -w "$n ($a Authorization) GET: HTTP %{http_code} " -A "$UA" "${H[@]}" "https://aurzane.com$u"; fi
+                head -c 160 /tmp/b | tr '\n' ' '; echo
+              done
+            done; echo
             $SSH "$SG_DEST" "cat > /tmp/diag-admin.php && php /tmp/diag-admin.php; rm -f /tmp/diag-admin.php" < diag-admin/admin.php 2>&1
           } | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g; s/\b[0-9]{1,3}(\.[0-9]{1,3}){3}\b/[ip]/g' > diag-admin/resultado.txt
           cat diag-admin/resultado.txt
