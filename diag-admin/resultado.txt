@@ -1,31 +1,31 @@
-Diagnóstico 2026-12-24 10:44 UTC
+Diagnóstico 2026-12-24 10:50 UTC
 
 == Supabase desde GitHub (comparación) ==
 es_admin sin token: HTTP 401 {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
 
 == Nuestros PHP desde GitHub, como un navegador ==
-control.php (sin Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fcontrol.php&y=ipc:[ip]:1798109047.
-control.php (con Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fcontrol.php&y=ipc:[ip]:1798109047.
-datos.php (sin Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fdatos.php&y=ipr:[ip]:1798109047.92
-datos.php (con Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fdatos.php&y=ipc:[ip]:1798109047.98
-api.php (sin Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fai%2Fapi.php&y=ipc:[ip]:1798109048.033"></
-api.php (con Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fai%2Fapi.php&y=ipc:[ip]:1798109048.088"></
-solicitudes.php (sin Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fcolegios%2Fsolicitudes.php&y=ipc:[ip]:1798
-solicitudes.php (con Authorization) POST: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fcolegios%2Fsolicitudes.php&y=ipc:[ip]:1798
-panel.js (sin Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fpanel.js&y=ipc:[ip]:1798109048.236
-panel.js (con Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fpanel%2Fpanel.js&y=ipc:[ip]:1798109048.283
-admin.html (sin Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fadmin.html&y=ipc:[ip]:1798109048.333"></me
-admin.html (con Authorization) GET: HTTP 202 <html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fadmin.html&y=ipc:[ip]:1798109048.382"></me
+control.php (sin Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+control.php (con Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+datos.php (sin Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+datos.php (con Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+api.php (sin Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+api.php (con Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+solicitudes.php (sin Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+solicitudes.php (con Authorization) POST: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+panel.js (sin Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+panel.js (con Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+admin.html (sin Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
+admin.html (con Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
 
 == Supabase desde el servidor ==
-es_admin sin token:          HTTP 401 (0.18s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
-es_admin con token inválido: HTTP 401 (0.12s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
+es_admin sin token:          HTTP 401 (0.35s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
+es_admin con token inválido: HTTP 401 (0.11s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
 auth/v1/settings:            HTTP 200
 
 == Nuestros PHP sin sesión (debe ser 401/403 limpio) ==
-/panel/control.php    HTTP 403 (0.05s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
+/panel/control.php    HTTP 403 (0.04s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
 /panel/datos.php      HTTP 403 (0.02s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
-/ai/api.php           HTTP 403 (0.17s) cuerpo: {"error":"Solo para administradores"}
+/ai/api.php           HTTP 403 (0.26s) cuerpo: {"error":"Solo para administradores"}
 
 == Cómo comprueban la sesión datos.php y api.php ==
 public_html/panel/datos.php: 1489 bytes, modificado 2026-11-09 13:01, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: datos.php
@@ -64,11 +64,11 @@ public_html/ai                    0755       dir  2026-11-23 09:36  dueño yo
    3: <FilesMatch "\.js$"> 
    5: </FilesMatch> 
 -- public_html/ai/.htaccess: no existe
--- public_html/.htaccess (6557 B, 2026-12-23 15:05), líneas con reglas que pueden bloquear:
-   5: RewriteCond %{HTTP_HOST} ^www\. [NC] 
-   15: RewriteCond %{HTTP_ACCEPT} image/avif 
-   20: <FilesMatch "\.(?i:jpe?g|png|avif)$"> 
-   23: </FilesMatch> 
+-- public_html/.htaccess (6557 B, 2026-12-24 10:48), líneas con reglas que pueden bloquear:
+   5: RewriteCond %{HTTP_ACCEPT} image/avif 
+   10: <FilesMatch "\.(?i:jpe?g|png|avif)$"> 
+   13: </FilesMatch> 
+   24: RewriteCond %{HTTP_HOST} ^www\. [NC] 
    44: <FilesMatch "^(admin[a-z-]*|generar-informe|guardados-almacen|wp-login)\.(html|php)$"> 
    46: </FilesMatch> 
    50: RewriteRule ^(ai|panel|privado-ai|wp-admin)(/|$) - [E=AZ_PRIV:1] 
@@ -97,10 +97,30 @@ public_html/ai                    0755       dir  2026-11-23 09:36  dueño yo
 
 == Variantes de la petición a control.php ==
 POST con navegador, sin Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
-POST con navegador, con Authorization: HTTP 502 (0.03s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+POST con navegador, con Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 POST datos.php con navegador:         HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 POST colegios/solicitudes.php:        HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 GET  panel/panel.js:                  HTTP 502
 control.php por CLI sin token:        {"error":"Solo para administradores de AURZANE"}
 
 PHP 8.2.37, memory_limit 768M
+
+== Navegador real desde GitHub ==
+admin.html abierto: https://aurzane.com/admin.html
+Errores al abrir sin sesión:
+  HTTP 403 POST https://aurzane.com/patrocinio.php
+  consola: Failed to load resource: the server responded with a status of 403 ()
+  HTTP 403 POST https://aurzane.com/colegios/solicitudes.php
+  consola: Failed to load resource: the server responded with a status of 403 ()
+  HTTP 401 GET https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/membrete_cambios
+  consola: Failed to load resource: the server responded with a status of 401 ()
+  HTTP 401 POST https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/rpc/admin_opiniones
+  consola: Failed to load resource: the server responded with a status of 401 ()
+
+Peticiones desde la página (token falso):
+  control.php sin token: HTTP 403 [application/json; charset=utf-8] {"error":"Solo para administradores de AURZANE"}
+  control.php token falso: HTTP 403 [application/json; charset=utf-8] {"error":"Solo para administradores de AURZANE"}
+  datos.php token falso: HTTP 403 [application/json; charset=utf-8] {"error":"Esta cuenta no tiene acceso al panel."}
+  api.php token falso: HTTP 403 [application/json; charset=utf-8] {"error":"Solo para administradores"}
+  solicitudes.php token falso: HTTP 403 [application/json; charset=utf-8] {"error":"Solo para administradores de AURZANE"}
+  patrocinio.php admin: HTTP 403 [application/json; charset=utf-8] {"error":"Solo para administradores"}
