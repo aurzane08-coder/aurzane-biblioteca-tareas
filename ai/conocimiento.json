@@ -430,5 +430,14 @@
   "fallo": 0,
   "fecha": "2026-12-21",
   "ejemplo": "Tienda: portada rota: Duérmete, niño"
+ },
+ "automatizacion|la automatización «guías temáticas (borradores)» falla y el reintento no lo arregló.": {
+  "receta": "avisar",
+  "motivo": "El script de GitHub Actions no encuentra el directorio de guías temáticas en inglés y Git falla al buscar archivos en español.",
+  "explicacion": "Falta la estructura de directorios guias-autor/tematicas/en y el repositorio local no contiene los archivos esperados para git add o commit. Verifica que el paso previo del workflow cree las carpetas necesarias antes de ejecutar el script de Python y revisa el estado del repositorio clonado en el runner.",
+  "ok": 0,
+  "fallo": 0,
+  "fecha": "2026-12-24",
+  "ejemplo": "La automatización «Guías temáticas (borradores)» falla y el reintento no lo arregló."
  }
 }
