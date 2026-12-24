@@ -1,5 +1,13 @@
 [
  {
+  "fecha": "2026-12-24",
+  "id": "cur-23ae566415",
+  "tipo": "curiosidad",
+  "titulo": "¿El estrés agudo te hace más empático?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: El gancho afirma que el estrés hace más empático, pero la explicación y el estudio dicen lo contrario (disminuye la empatía)."
+ },
+ {
   "fecha": "2026-12-23",
   "id": "pmc-PMC13895302",
   "tipo": "estudio",
@@ -3249,17 +3257,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-101/10.17140_pcsoj-1-101.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-1-103",
-  "tipo": "libro",
-  "titulo": "From Brain to Mind: A Plain Route from Neurobiology to Psychology",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-1-103",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-103/10.17140_pcsoj-1-103.pdf"
   ]
  }
 ]
