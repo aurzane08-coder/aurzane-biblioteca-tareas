@@ -1,0 +1,40 @@
+Diagnóstico 2026-12-24 10:38 UTC
+
+== Supabase desde GitHub (comparación) ==
+es_admin sin token: HTTP 401 {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
+
+== Supabase desde el servidor ==
+es_admin sin token:          HTTP 401 (0.13s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
+es_admin con token inválido: HTTP 401 (0.1s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
+auth/v1/settings:            HTTP 200
+
+== Nuestros PHP sin sesión (debe ser 401/403 limpio) ==
+/panel/control.php    HTTP 403 (0.05s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
+/panel/datos.php      HTTP 403 (0.02s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
+/ai/api.php           HTTP 403 (0.27s) cuerpo: {"error":"Solo para administradores"}
+
+== Cómo comprueban la sesión datos.php y api.php ==
+public_html/panel/datos.php: 1489 bytes, modificado 2026-11-09 13:01, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: datos.php
+public_html/ai/api.php: 3933 bytes, modificado 2026-11-02 23:43, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: api.php
+public_html/panel/control.php: 6439 bytes, modificado 2026-12-24 09:13, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: control.php
+
+== privado-ai/control ==
+carpeta: existe, permisos 0700
+acciones.json                          4443 B  2026-12-23 19:24  JSON ok
+apps.json                               427 B  2026-12-24 09:13  JSON ok
+auto-aurzane-biblioteca-tareas.json    10927 B  2026-12-24 09:13  JSON ok
+auto-aurzane.json                      5741 B  2026-12-22 23:36  JSON ok
+calidad.json                          36502 B  2026-12-23 20:55  JSON ok
+hechas-aurzane-biblioteca-tareas.json     1547 B  2026-12-24 09:13  JSON ok
+hechas-aurzane.json                       2 B  2026-12-22 23:36  JSON ok
+videos.json                           11867 B  2026-12-22 23:37  JSON ok
+yt-estado.json                          660 B  2026-12-24 09:13  JSON ok
+privado-ai/panel.json                 20335 B  2026-12-23 14:03  JSON ok
+privado-colegios/catalogo.json     11434477 B  2026-12-23 10:26  JSON ok
+privado-colegios/enviados.json       385679 B  2026-12-23 10:36  JSON ok
+privado-colegios/bajas.json             158 B  2026-12-23 11:58  JSON ok
+privado-colegios/solicitudes.json       793 B  2026-12-06 21:19  JSON ok
+
+== Registros de errores PHP (últimas líneas, enmascaradas) ==
+
+PHP 8.2.37, memory_limit 768M
