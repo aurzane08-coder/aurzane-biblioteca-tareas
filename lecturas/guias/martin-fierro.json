@@ -1,0 +1,132 @@
+{
+ "anio": "1872",
+ "genero": "Poesía",
+ "movimiento": "Literatura gauchesca",
+ "breve": "La obra narra la historia de Martín Fierro, un gaucho pacífico que vive feliz con su familia hasta que es reclutado por la fuerza para defender la frontera contra los indígenas. Tras sufrir abusos de la autoridad, huir y perder su hogar, se convierte en un fugitivo perseguido por la ley. En la primera parte, el gaucho vaga errante y se enfrenta a numerosas tragedias. En la segunda parte, titulada la vuelta, reencuentra a sus hijos y se cruza con otros personajes que comparten sus penas. Al final, los protagonistas deciden separar sus caminos para evitar nuevos conflictos, aconsejando a las nuevas generaciones prudencia y sabiduría tras una vida marcada por el dolor y la injusticia social.",
+ "partes": [
+  {
+   "titulo": "La ida o primera parte",
+   "texto": "Presenta la vida feliz de Martín Fierro en las pampas antes de la injusta leva militar. Muestra el sufrimiento en la frontera, los abusos de los mandos, la deserción del protagonista y el momento en que regresa para descubrir que su rancho está destruido y su familia ausente. Huérfano de hogar, mata a un hombre en una pelea de pulpería tras ser provocado y comienza su vida como gaucho matrero, un fugitivo constante perseguido por la policía que prefiere la libertad extrema a la opresión del Estado."
+  },
+  {
+   "titulo": "El encuentro con Cruz",
+   "texto": "Durante una persecución policial, el sargento Cruz decide cambiar de bando y salvar la vida de Martín Fierro, impresionado por su valentía en combate. A partir de ese momento, ambos forman una sólida amistad y deciden huir juntos hacia las tierras de los indígenas, buscando refugio frente a una sociedad que los condena. Esta unión simboliza la solidaridad y el apoyo mutuo entre los marginados, aquellos que no tienen derechos ni voz dentro del sistema político e institucional de la época."
+  },
+  {
+   "titulo": "La vuelta o segunda parte",
+   "texto": "Martín Fierro regresa a la civilización tras años de sufrimiento en el desierto, donde ha muerto su fiel amigo Cruz. En este tramo se reencuentra con sus dos hijos y con el hijo de Cruz, llamado Picardía. Cada uno de ellos comparte sus propias vivencias de dolor y abandono. Además, se produce un duelo dialéctico o payada entre Fierro y el hermano de un hombre al que Fierro había matado en el pasado. Al final, demuestran haber aprendido de la experiencia y el sufrimiento acumulado."
+  },
+  {
+   "titulo": "Desenlace y moraleja",
+   "texto": "Tras los reencuentros familiares y la payada, los protagonistas toman una decisión definitiva para proteger su futuro y el de sus seres queridos. Deciden cambiar sus nombres verdaderos y separarse, tomando rumbos distintos para no llamar la atención de la justicia ni provocar nuevas desgracias. Fierro ofrece a sus hijos una serie de sabios consejos sobre la vida, el trabajo, la prudencia y el respeto a la familia, marcando el cierre definitivo de su ciclo como gaucho errante."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Martín Fierro",
+   "texto": "Es el protagonista absoluto. Al principio es un gaucho trabajador, padre de familia y respetuoso con las leyes. Los abusos del sistema lo transforman en un rebelde endurecido por el dolor, la violencia y la pérdida. A lo largo de la obra madura profundamente, pasando de la queja airada contra la injusticia a la reflexión sobre la prudencia y la necesidad de integrarse en la sociedad."
+  },
+  {
+   "nombre": "Cruz",
+   "texto": "Es un sargento de la policía que experimenta una profunda crisis de conciencia al ver la injusticia con la que tratan a Martín Fierro. Decide traicionar a sus superiores y unirse al protagonista. Es valiente, leal y comprensivo. Su amistad con Fierro aporta el contrapunto emocional de compañerismo, demostrando que la empatía puede surgir en los contextos más hostiles."
+  },
+  {
+   "nombre": "Picardía",
+   "texto": "Es el hijo de Cruz. Crece huérfano y solitario, teniendo que apañárselas en la vida mediante la picardía, el juego y pequeños engaños para sobrevivir. Cuando se reencuentra con Fierro y sus hermanos, comparte su historia. A través de su personaje se muestra la vulnerabilidad de la infancia desamparada y cómo la falta de oportunidades empuja a los jóvenes hacia la marginalidad."
+  },
+  {
+   "nombre": "El Moreno",
+   "texto": "Es el hermano de un hombre al que Martín Fierro mató en una pelea en la primera parte. Aparece en el final de la vuelta para desafiar a Fierro a una payada de contrapunto. Es inteligente, culto y seguro de sí mismo. Su presencia equilibra el relato, permitiendo que el conflicto final se resuelva mediante la palabra y el saber popular en lugar de la violencia física."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Injusticia social",
+   "texto": "La obra denuncia cómo el Estado y las autoridades utilizan al gaucho como mano de obra barata y carne de cañón en la frontera, despojándolo de sus tierras, su libertad y su dignidad. El autor muestra la profunda brecha entre la ley teórica y la realidad de los abusos de poder cotidianos."
+  },
+  {
+   "tema": "Libertad frente a autoridad",
+   "texto": "El gaucho valora por encima de todo su independencia en la inmensidad de la pampa. Las normas impuestas por la civilización se perciben siempre como una forma de opresión. La tensión entre el deseo de vivir sin ataduras y la persecución constante de la ley marca todo el destino del protagonista."
+  },
+  {
+   "tema": "Amistad y lealtad",
+   "texto": "En un entorno hostil donde todos persiguen al protagonista, el vínculo afectivo con otros marginados, como Cruz, representa el único apoyo emocional real. La solidaridad entre los desamparados se plantea como la única herramienta válida de supervivencia frente al abandono institucional."
+  },
+  {
+   "tema": "El dolor y la memoria",
+   "texto": "El sufrimiento constante transforma la identidad de los personajes. El recuerdo de lo perdido y la culpa por los actos violentos cometidos generan una carga psicológica pesada. La memoria se convierte en el motor que impulsa el aprendizaje vital y la búsqueda posterior de la sabiduría."
+  }
+ ],
+ "contexto": "José Hernández escribió la obra en Argentina a finales del siglo XIX, en un momento clave de transformación del país, donde el gobierno intentaba modernizarse eliminando la forma de vida tradicional del gaucho mediante el alistamiento militar y el cercamiento de las tierras. Como periodista, político y defensor de los derechos de los sectores rurales, el autor quiso visibilizar el sufrimiento de esta población marginada. La obra importa porque se convirtió en el gran poema nacional argentino, reflejando la identidad cultural y los conflictos sociopolíticos de una época fundacional.",
+ "estilo": "El texto está escrito en verso, utilizando estrofas populares como la sextina gauchesca. El narrador adopta la voz directa del propio gaucho, lo que otorga una enorme autenticidad al relato. El lenguaje reproduce el habla rural y campesina de la pampa argentina, lleno de modismos, metáforas basadas en la naturaleza y refranes tradicionales, logrando un tono marcadamente oral, emotivo y persuasivo.",
+ "psico": "Desde la psicología basada en la evidencia, la obra refleja de manera excelente los efectos del trauma crónico, la impotencia aprendida y el impacto del estrés ambiental severo en la conducta humana. Martín Fierro sufre una pérdida abrupta de su entorno seguro, lo que desencadena respuestas de hipervigilancia, agresividad reactiva y aislamiento social. No obstante, el desarrollo del personaje muestra resiliencia: la capacidad de procesar el sufrimiento a través de la introspección, reparar vínculos afectivos y canalizar el dolor hacia el consejo prudente y la regulación emocional en la madurez.",
+ "examen": [
+  [
+   "¿Cuál es el motivo principal por el que Martín Fierro huye a la pampa?",
+   "Martín Fierro huye porque es reclutado por la fuerza para defender la frontera, sufre abusos de autoridad, pierde su hogar y su familia, y termina cometiendo un homicidio en defensa propia tras una pelea, convirtiéndose en un fugitivo perseguido por la justicia."
+  ],
+  [
+   "¿Qué papel desempeña el sargento Cruz en la primera parte?",
+   "El sargento Cruz cambia de bando durante una persecución al admirar la valentía de Fierro. Su amistad representa la lealtad y la solidaridad entre marginados, convirtiéndose en el compañero inseparable que ayuda al protagonista a soportar las penalidades."
+  ],
+  [
+   "¿Qué diferencia fundamental hay entre la ida y la vuelta?",
+   "La ida muestra la rebeldía, el dolor y la huida de un gaucho acosado por la injusticia. La vuelta se centra en el reencuentro con sus hijos, la madurez, la reflexión sobre la experiencia vivida y la búsqueda de integración mediante la prudencia."
+  ],
+  [
+   "¿Cómo se resuelve el conflicto final con el Moreno?",
+   "El conflicto se resuelve mediante una payada, un duelo dialéctico de canto y sabiduría popular. Esto demuestra que los personajes han superado la violencia física y priorizan el entendimiento intelectual y la palabra."
+  ],
+  [
+   "¿Qué tipo de narrador utiliza la obra y qué efecto produce?",
+   "Utiliza un narrador interno que habla en primera persona, adoptando la voz del propio gaucho. Esto aporta una gran cercanía emocional, verosimilitud y permite conectar directamente con el sufrimiento y la visión del mundo del protagonista."
+  ],
+  [
+   "¿Cuál es el propósito principal del autor al escribir esta obra?",
+   "El autor busca denunciar los abusos de poder y la injusticia social que sufrían los gauchos en las zonas rurales, dándoles voz y visibilidad literaria para concienciar a la sociedad sobre su situación de marginación."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta desde el punto de vista de uno de los hijos de Martín Fierro contando cómo afectó la ausencia de su padre a su infancia.",
+  "Compara los consejos finales que da Martín Fierro con los valores educativos actuales sobre la convivencia y la resolución pacífica de conflictos.",
+  "Investiga el contexto histórico de la campaña al desierto y explica cómo afectó al modo de vida tradicional del gaucho argentino.",
+  "Elige una estrofa de la obra y reescribe su mensaje principal utilizando lenguaje cotidiano actual sin perder el sentido original."
+ ],
+ "hoja": [
+  "¿Crees que la violencia cometida por Martín Fierro está justificada por los abusos que sufre o existen otras formas de respuesta ante la injusticia?",
+  "¿De qué manera influye la pérdida de la familia en el cambio de personalidad del protagonista entre el inicio y el final de la obra?",
+  "Analiza el papel de la amistad entre Fierro y Cruz como factor protector frente a la adversidad extrema.",
+  "¿Por qué piensas que la sociedad de la época criminalizaba al gaucho en lugar de proteger sus derechos fundamentales?",
+  "Reflexiona sobre el significado de los consejos finales del padre a sus hijos: ¿qué valor tienen la prudencia y el silencio en situaciones de conflicto?",
+  "¿Consideras que hoy en día existen colectivos que sufren una marginación social similar a la que vivía el gaucho en el siglo XIX?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata el resumen de Martín Fierro?",
+   "Es la historia de un gaucho pacífico obligado a marchar a la frontera, cuyos abusos lo convierten en un fugitivo. Tras años de sufrimiento y pérdidas, se reencuentra con sus hijos y aconseja sobre la prudencia y la superación del dolor."
+  ],
+  [
+   "¿Cuáles son las diferencias entre la primera parte y la segunda parte?",
+   "La primera parte, llamada la ida, muestra la rebeldía, la violencia y la huida del gaucho frente a la injusticia. La segunda parte, la vuelta, se enfoca en el reencuentro familiar, la madurez y la integración pacífica."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Martín Fierro?",
+   "Los personajes principales son Martín Fierro, el gaucho protagonista; su fiel amigo el sargento Cruz; sus hijos y el hijo de Cruz, Picardía; y el Moreno, con quien se enfrenta en el duelo final."
+  ],
+  [
+   "¿Cuándo se escribió la obra de José Hernández?",
+   "La primera parte fue publicada en 1872 y la segunda parte apareció en 1879, convirtiéndose ambas en el máximo exponente de la literatura gauchesca argentina."
+  ]
+ ],
+ "t": "Martín Fierro",
+ "t_en": "Martín Fierro",
+ "a": "José Hernández",
+ "paises": [
+  "Argentina"
+ ],
+ "cursos": [
+  "Secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-24"
+}

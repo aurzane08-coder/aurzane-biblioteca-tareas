@@ -1,0 +1,134 @@
+{
+ "genero": "Novel",
+ "movimiento": "Interwar literature",
+ "breve": "The novel describes a dystopian future society called the World State, where humanity is artificially produced and conditioned from birth into distinct biological castes (Alphas, Betas, Gammas, Deltas, and Epsilons). In this world, old age, disease, family, art, and religion have been eliminated, replacing them with constant consumption, superficial entertainment, promiscuous sex, and a drug called soma to suppress any negative emotion. Bernard Marx, a flawed and nonconformist Alpha, travels with Lenina Crowne to a savage reservation in New Mexico. There they meet John, the son of a World State woman born naturally. John is brought to civilization, but his moral vision based on the works of Shakespeare clashes brutally with the vacuous hedonism of technological society. After failing in his attempt to free them from soma and overwhelmed by social pressure, mob harassment, and guilt, John decides to isolate himself and finally commits suicide upon finding no ethical place in that world.",
+ "partes": [
+  {
+   "titulo": "Conditioning and Social Structure (Chapters 1 to 6)",
+   "texto": "The functioning of the World State is presented through the London Hatchery and Conditioning Centre. Biological technology determines hierarchical castes from gestation. Hypnopaedic learning shapes the population's values, promoting consumerism and stability in exchange for individual freedom. Bernard Marx and Helmholtz Watson show the first signs of alienation and dissent with the prevailing system."
+  },
+  {
+   "titulo": "The Journey to the Savage Reservation (Chapters 7 to 9)",
+   "texto": "Bernard and Lenina travel to the Malpais reservation in New Mexico, where people live outside technological control, maintaining traditional customs, diseases, and religion. There they discover Linda, a former Alpha lost years ago, and her son John, who has grown up reading Shakespeare. John longs to experience that supposedly civilized world his mother has described with nostalgia."
+  },
+  {
+   "titulo": "Culture Shock and Fascination with the Savage (Chapters 10 to 15)",
+   "texto": "John and Linda are brought to London. Bernard uses John as an attraction to gain social status, while Linda takes refuge in massive doses of soma until she dies. John suffers a profound ethical shock in the face of the emptiness, lack of empathy, and promiscuity of technological society. His pain culminates when he tries to prevent the distribution of soma among Delta workers, causing a public disturbance."
+  },
+  {
+   "titulo": "The Philosophical Debate and the Tragic Ending (Chapters 16 to 18)",
+   "texto": "John and Mustapha Mond, one of the State Controllers, hold an intense dialogue about truth, beauty, freedom, and religion versus guaranteed comfort. Mond argues that happiness requires renouncing freedom and suffering. After Bernard and Helmholtz are exiled, John tries to live alone in an abandoned lighthouse, but media pressure and remorse after yielding to a collective orggy lead him to suicide."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "John (The Savage)",
+   "texto": "Son of Linda and the Director. Raised on the reservation, he feeds on Shakespearean literature. He possesses a strong moral sense and seeks pure love. Upon clashing with the emptiness of the World State, he goes from hope to tragic disillusionment and suicide."
+  },
+  {
+   "nombre": "Bernard Marx",
+   "texto": "Plus Alpha with a physique below his caste average. He is insecure, self-conscious, and resentful of the system. Although he seeks to rebel, when he achieves fame thanks to John he adopts the same vanity he criticized, showing the fragility of his principles before social recognition."
+  },
+  {
+   "nombre": "Lenina Crowne",
+   "texto": "Model Beta caste citizen, conditioned to follow social norms, the use of soma, and promiscuity. She feels a genuine attraction to John, but is incapable of understanding his ethical idealism, trapped within the dogmas of her ideological conditioning."
+  },
+  {
+   "nombre": "Helmholtz Watson",
+   "texto": "Alpha caste intellectual and poet with superior talent. He feels that words should serve to express deep emotions and not just advertising slogans. His discontent is philosophical and noble, willingly accepting exile in order to write with true freedom."
+  },
+  {
+   "nombre": "Mustapha Mond",
+   "texto": "One of the ten Controllers of the World State. He is a brilliant former scientist who renounced pure research to maintain social stability. He represents conscious power: he knows forbidden literature and science, but rationally sacrifices them in exchange for collective order."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Technological control and the loss of individuality",
+   "texto": "Science and genetic engineering are used to nullify human diversity and manufacture submissive citizens. By eliminating natural gestation and the family, the State assumes a monopoly on identity, demonstrating how technical progress without ethics can completely crush individual freedom."
+  },
+  {
+   "tema": "Hedonistic happiness versus truth",
+   "texto": "The novel contrasts superficial happiness based on immediate pleasure, consumption, and soma, against truth, art, and emotional maturity. The work raises whether it is worth suffering in exchange for experiencing authentic and transcendent feelings."
+  },
+  {
+   "tema": "Consumerism and the commodification of existence",
+   "texto": "In this society, everything is designed to encourage incessant and disposable consumption. Clothing, leisure, and even affective relationships are governed by the logic of use and throw away, criticizing the drift of a dehumanized capitalist economy."
+  },
+  {
+   "tema": "Psychological manipulation and hypnopaedia",
+   "texto": "Through phrases repeated during sleep and Pavlovian conditioning, power nullifies critical thinking from childhood. The system ensures that people love their own servitude without the need to employ visible physical violence."
+  }
+ ],
+ "contexto": "Aldous Huxley wrote the novel in 1931, in the midst of the interwar period, a time of profound economic instability after the Great Depression and the rapid rise of industrialism and assembly-line production driven by Henry Ford. Impressed by the vertiginous technological development and the rise of mass consumption in the United States, Huxley warned of the danger of a society that sacrificed human values for the sake of efficiency and material comfort. The work warns about how totalitarianisms are not only imposed through terror, but also through anesthetic entertainment and generalized complacency.",
+ "estilo": "The work uses an omniscient third-person narrator with a satirical, ironic, and clairvoyant tone. It stands out for the use of parallel montage in the early chapters, jumping between multiple conversations to show social mechanization. The language combines scientific and biological terminology with constant Shakespearean allusions. Through the clash between technical discourses and poetic ideals, Huxley contrasts the coldness of the technological utopia with the richness of the human spirit.",
+ "psico": "From behavioral and cognitive psychology, the work illustrates how classical conditioning and vicarious learning can shape behavior and beliefs. Soma represents experiential avoidance: the attempt to eradicate emotional distress through substances instead of developing frustration tolerance and resilience. Humanistic psychology stresses that self-actualization requires authenticity, autonomy, and acceptance of pain as an inherent part of personal development. Eliminating negative emotions through hedonic anesthesia does not generate true well-being, but a state of emotional numbing that prevents psychological maturity and deep emotional bonds.",
+ "examen": [
+  [
+   "How does the World State condition children from birth?",
+   "The State uses biological cloning through the Bokanovsky process and Pavlovian conditioning, applying electric shocks and unpleasant noises to generate aversion toward flowers and books. In addition, it employs hypnopaedia, guiding their moral values during sleep to indoctrinate them in consumption and unconditional acceptance of their social caste."
+  ],
+  [
+   "What function does the substance called soma fulfill in the society described by Huxley?",
+   "Soma is a drug distributed by the government to eliminate any symptom of sadness, anguish, or critical thinking. It acts as an emotional anesthesia that provides immediate evasion without a hangover or apparent side effects, thus guaranteeing social peace and the submission of citizens by avoiding internal conflict."
+  ],
+  [
+   "Explain the culture shock between John the Savage and World State society.",
+   "John has been raised with traditional ethical concepts, religion, and the literature of Shakespeare. Upon arriving in London, he suffers a visceral rejection of the lack of modesty, the superficiality of sex without love, the absence of family ties, and the constant avoidance of pain through soma, which makes his integration into that society impossible."
+  ],
+  [
+   "What do the figures of Bernard Marx and Helmholtz Watson represent within the plot?",
+   "Both represent different forms of dissent within a conforming society. Bernard embodies a rebellion motivated by physical insecurity and individual resentment. Helmholtz represents genuine intellectual and creative nonconformism, desiring to express deep truths through writing beyond State slogans."
+  ],
+  [
+   "What is Mustapha Mond's main argument to justify the ban on art and pure science?",
+   "Mond argues that authentic art and pure science require suffering, instability, and questioning of reality. To maintain social stability and the superficial happiness of the majority, it is essential to sacrifice truth, Shakespearean beauty, and the search for knowledge, thus guaranteeing a quiet society without conflict."
+  ],
+  [
+   "Why is John the Savage's outcome profoundly tragic?",
+   "Because John understands that there is no place where he can live with dignity and ethical coherence. Incapable of escaping media harassment and after momentarily succumbing to an orgiastic ritual driven by the crowd, he feels unbearable guilt for having betrayed his principles and decides to hang himself at the lighthouse."
+  ]
+ ],
+ "actividades": [
+  "Organize a class debate divided into two groups: one will defend the stability and absence of suffering of the World State and the other will defend individual freedom and authentic emotions described by John.",
+  "Draft a comparative chart between Pavlovian conditioning and hypnopaedia that appear in the novel and advertising and social media mechanisms today.",
+  "Write a short reflective essay in which students imagine what a day of their life in the society of Brave New World would be like belonging to a specific caste.",
+  "Analyze in small groups a Shakespearean passage quoted by John and contrast it with one of the hypnopaedic phrases of the World State to discuss their stylistic and moral differences."
+ ],
+ "hoja": [
+  "Do you think a society that eliminates pain and sadness can be truly happy? Argue your response.",
+  "Analyze the phrase 'Everyone belongs to everyone else'. What consequences does the abolition of privacy and family have in the novel?",
+  "In what way does the use of soma in the work resemble or differ from the current consumption of pharmaceuticals, social media, or entertainment to evade distress?",
+  "Compare Bernard Marx's attitude before and after becoming famous for bringing John to civilization. What does this tell us about his character?",
+  "If you could choose between living on the Savage Reservation or in the World State, which would you choose and for what ethical reasons?",
+  "Explain what role Shakespearean literature plays in the construction of John's identity and why it is impossible for him to live without it."
+ ],
+ "faq": [
+  [
+   "brave new world summary",
+   "It is a dystopian novel that describes a future society where technology, genetic conditioning, and the drug soma eliminate suffering at the expense of freedom, art, and individuality. The plot follows the clash between this perfect system and John, a man educated outside civilization."
+  ],
+  [
+   "brave new world summary by chapter",
+   "The work is divided into three main blocks: the first chapters explain the indoctrination laboratory and castes; the central part narrates the visit to the Savage Reservation and the discovery of John; and the final chapters show John's arrival in London, his debate with Mond, and his tragic end."
+  ],
+  [
+   "brave new world characters",
+   "The key characters are John the Savage (the moral conflict), Bernard Marx (the insecure nonconformist), Lenina Crowne (the perfectly conditioned citizen), Helmholtz Watson (the dissenting intellectual), and Mustapha Mond (the Controller who justifies total control in exchange for social stability)."
+  ],
+  [
+   "brave new world summary no spoilers",
+   "Cinematic and television adaptations made for the small screen exist. Although they adapt the general premise and key characters, they usually modify passages of the ending or simplify the deep philosophical debates between John and Mustapha Mond to make the plot more dynamic."
+  ]
+ ],
+ "t": "Brave New World",
+ "a": "Aldous Huxley",
+ "anio": "1932",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-24"
+}
