@@ -1,0 +1,41 @@
+name: Diagnóstico del admin (servidor)
+# 24/12/2026: prueba desde SiteGround la comprobación de administrador (es_admin) y los datos que lee control.php.
+# Solo guarda códigos HTTP, tamaños y errores enmascarados (sin tokens, claves, correos ni IPs).
+on:
+  push:
+    paths: ['diag-admin/lanzar.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: diag-admin
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 -o LogLevel=ERROR" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - name: Probar en el servidor
+        run: |
+          { echo "Diagnóstico $(date -u +%F' '%H:%M) UTC"; echo
+            echo "== Supabase desde GitHub (comparación) =="
+            curl -s -o /tmp/b -w "es_admin sin token: HTTP %{http_code} " -X POST https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/rpc/es_admin -H "apikey: sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw" -H "Content-Type: application/json" -d '{}'; head -c 200 /tmp/b; echo; echo
+            $SSH "$SG_DEST" "cat > /tmp/diag-admin.php && php /tmp/diag-admin.php; rm -f /tmp/diag-admin.php" < diag-admin/admin.php 2>&1
+          } | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/[correo]/g; s/\b[0-9]{1,3}(\.[0-9]{1,3}){3}\b/[ip]/g' > diag-admin/resultado.txt
+          cat diag-admin/resultado.txt
+      - name: Guardar el resultado
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add diag-admin/resultado.txt; git commit -qm "diag admin: resultado" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
