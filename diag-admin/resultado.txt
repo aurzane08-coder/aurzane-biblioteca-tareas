@@ -1,4 +1,4 @@
-Diagnóstico 2026-12-24 10:55 UTC
+Diagnóstico 2026-12-24 10:58 UTC
 
 == Supabase desde GitHub (comparación) ==
 es_admin sin token: HTTP 401 {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
@@ -18,14 +18,14 @@ admin.html (sin Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gatewa
 admin.html (con Authorization) GET: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a pad
 
 == Supabase desde el servidor ==
-es_admin sin token:          HTTP 401 (0.27s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
-es_admin con token inválido: HTTP 401 (0.1s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
+es_admin sin token:          HTTP 401 (0.17s) cuerpo: {"code":"42501","details":null,"hint":null,"message":"permission denied for function es_admin"}
+es_admin con token inválido: HTTP 401 (0.11s) cuerpo: {"code":"PGRST301","details":null,"hint":null,"message":"Expected 3 parts in JWT; got 1"}
 auth/v1/settings:            HTTP 200
 
 == Nuestros PHP sin sesión (debe ser 401/403 limpio) ==
 /panel/control.php    HTTP 403 (0.05s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
 /panel/datos.php      HTTP 403 (0.02s) cuerpo: 403 - Forbidden | Access to this page is forbidden. 
-/ai/api.php           HTTP 403 (0.28s) cuerpo: {"error":"Solo para administradores"}
+/ai/api.php           HTTP 403 (0.16s) cuerpo: {"error":"Solo para administradores"}
 
 == Cómo comprueban la sesión datos.php y api.php ==
 public_html/panel/datos.php: 1489 bytes, modificado 2026-11-09 13:01, rutas Supabase: /rest/v1/rpc/es_admin, sintaxis: datos.php
@@ -34,6 +34,7 @@ public_html/panel/control.php: 8037 bytes, modificado 2026-12-24 10:54, rutas Su
 
 == privado-ai/control ==
 carpeta: existe, permisos 0700
+acceso.json                             349 B  2026-12-24 10:56  JSON ok
 acciones.json                          4443 B  2026-12-23 19:24  JSON ok
 apps.json                               427 B  2026-12-24 10:54  JSON ok
 auto-aurzane-biblioteca-tareas.json    13097 B  2026-12-24 10:54  JSON ok
@@ -50,6 +51,9 @@ privado-colegios/bajas.json             158 B  2026-12-23 11:58  JSON ok
 privado-colegios/solicitudes.json       793 B  2026-12-06 21:19  JSON ok
 
 == Rechazos recientes de control.php (privado-ai/control/acceso.json: solo fecha, motivo y código) ==
+  2026-12-24 10:55  HTTP 0  sin_token
+  2026-12-24 10:56  HTTP 0  sin_token
+  2026-12-24 10:56  HTTP 401  supabase_401: PGRST301 JWT cryptographic operation failed
 
 == Registros de errores PHP (últimas líneas, enmascaradas) ==
 
@@ -99,7 +103,7 @@ public_html/ai                    0755       dir  2026-11-23 09:36  dueño yo
 
 == Variantes de la petición a control.php ==
 POST con navegador, sin Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
-POST con navegador, con Authorization: HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
+POST con navegador, con Authorization: HTTP 502 (0.03s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 POST datos.php con navegador:         HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 POST colegios/solicitudes.php:        HTTP 502 (0.02s) cuerpo: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding to disable
 GET  panel/panel.js:                  HTTP 502
