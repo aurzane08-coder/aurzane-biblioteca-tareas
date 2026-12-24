@@ -6,17 +6,37 @@
 //  - colegios_pausar / colegios_activar: se aplican al momento (archivo «activo» de privado-colegios).
 // Nunca guarda ni devuelve correos de colegios: solo cifras.
 header('Content-Type: application/json; charset=utf-8'); header('Cache-Control: no-store');
-$tk = preg_replace('/^Bearer\s+/i', '', $_SERVER['HTTP_AUTHORIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? '');
-$ch = curl_init('https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/rpc/es_admin');
-curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15, CURLOPT_POSTFIELDS => '{}',
-  CURLOPT_HTTPHEADER => ['apikey: sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw', 'Authorization: Bearer ' . $tk, 'Content-Type: application/json']]);
-if (!$tk || trim((string)curl_exec($ch)) !== 'true') { http_response_code(403); echo '{"error":"Solo para administradores de AURZANE"}'; exit; }
+// 24/12/2026: el token también puede venir en el cuerpo ({"token": ...}, como datos.php) por si el servidor no pasa la
+// cabecera Authorization, y cada rechazo deja su motivo (sin token ni datos personales) en privado-ai/control/acceso.json
+// y en la respuesta («motivo»), para saber a la primera si es la sesión, Supabase o la lista de administradores.
+$cuerpo_in = file_get_contents('php://input');
+$in_tk = json_decode($cuerpo_in, true) ?: [];
+$tk = trim(preg_replace('/^Bearer\s+/i', '', $_SERVER['HTTP_AUTHORIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? (function_exists('getallheaders') ? (array_change_key_case(getallheaders())['authorization'] ?? '') : '')));
+if (!$tk && is_string($in_tk['token'] ?? null)) $tk = trim($in_tk['token']);
+$motivo = 'sin_token'; $cod = 0;
+if ($tk) {
+  $ch = curl_init('https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/rpc/es_admin');
+  curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 15, CURLOPT_POSTFIELDS => '{}',
+    CURLOPT_HTTPHEADER => ['apikey: sb_publishable___1v6VjDew0l8uGfMyb9Nw_YyCLTPPw', 'Authorization: Bearer ' . $tk, 'Content-Type: application/json']]);
+  $resp = trim((string)curl_exec($ch)); $cod = (int)curl_getinfo($ch, CURLINFO_HTTP_CODE); $err = curl_error($ch);
+  if ($cod === 200 && $resp === 'true') $motivo = '';
+  elseif ($cod === 200) $motivo = 'no_admin (es_admin=' . substr($resp, 0, 10) . ')';
+  elseif (!$cod) $motivo = 'supabase_sin_respuesta: ' . substr($err, 0, 80);
+  else { $j = json_decode($resp, true); $motivo = 'supabase_' . $cod . ': ' . substr(preg_replace('/[^\w .:,()\/-]/u', '', (string)(($j['code'] ?? '') . ' ' . ($j['message'] ?? $j['msg'] ?? $j['error'] ?? substr($resp, 0, 80)))), 0, 120); }
+}
+if ($motivo !== '') {
+  $fa = dirname(__DIR__, 2) . '/privado-ai/control/acceso.json';
+  $l = is_file($fa) ? (json_decode((string)file_get_contents($fa), true) ?: []) : [];
+  $l[] = ['fecha' => gmdate('Y-m-d H:i'), 'motivo' => $motivo, 'http' => $cod];
+  @file_put_contents($fa, json_encode(array_slice($l, -30), JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT)); @chmod($fa, 0600);
+  http_response_code(403); echo json_encode(['error' => 'Solo para administradores de AURZANE', 'motivo' => $motivo], JSON_UNESCAPED_UNICODE); exit;
+}
 
 $raiz = dirname(__DIR__, 2);                       // www/aurzane.com
 $ctl = "$raiz/privado-ai/control"; $col = "$raiz/privado-colegios";
 if (!is_dir($ctl)) @mkdir($ctl, 0700, true);
 $leer = fn($f, $d = []) => is_file($f) ? (json_decode(file_get_contents($f), true) ?: $d) : $d;
-$in = json_decode(file_get_contents('php://input'), true) ?: [];
+$in = $in_tk;
 $acc = $in['accion'] ?? 'estado';
 
 if ($acc === 'colegios_pausar') { @unlink("$col/activo"); echo '{"ok":true,"activo":false}'; exit; }

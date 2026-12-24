@@ -44,6 +44,8 @@ foreach (['privado-ai/panel.json', 'privado-colegios/catalogo.json', 'privado-co
   $j = json_decode(file_get_contents($p), true);
   echo str_pad($f, 34) . str_pad(filesize($p), 9, ' ', STR_PAD_LEFT) . " B  " . gmdate('Y-m-d H:i', filemtime($p)) . "  " . ($j === null ? 'JSON NO VÁLIDO: ' . json_last_error_msg() : 'JSON ok') . "\n";
 }
+echo "\n== Rechazos recientes de control.php (privado-ai/control/acceso.json: solo fecha, motivo y código) ==\n";
+foreach (array_slice(json_decode((string)@file_get_contents("$ctl/acceso.json"), true) ?: [], -15) as $a) echo '  ' . ($a['fecha'] ?? '') . '  HTTP ' . ($a['http'] ?? '') . '  ' . $ocultar((string)($a['motivo'] ?? '')) . "\n";
 echo "\n== Registros de errores PHP (últimas líneas, enmascaradas) ==\n";
 foreach (['public_html/panel/error_log', 'public_html/ai/error_log', 'public_html/error_log'] as $f) {
   $p = "$raiz/$f"; if (!is_file($p)) continue;
