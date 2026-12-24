@@ -1,5 +1,5 @@
 {
-"_que_es": "Fichas de universidades en español que salieron de Google por las duplicadas falsas del medidor antiguo (antes del 23/12/2026). Decisión de Adrian: NO vuelven a Google hasta que AdSense responda, aunque mejoren o tengan texto propio; siguen con noindex,follow y fuera del sitemap. Para devolverlas, poner \"devolver\": true. En la siguiente publicación de NEXUS vuelven las que el último informe de calidad (calidad/informe.json, listas.fuera_valiosa) ve valiosas si volvieran o que ya tienen texto propio; las demás siguen fuera hasta mejorar.",
+"_que_es": "Fichas de universidades en español que salieron de Google por las duplicadas falsas del medidor antiguo (antes del 23/12/2026). Decisión de Adrian: NO vuelven a Google hasta que AdSense responda, aunque mejoren o tengan texto propio; siguen con noindex,follow y fuera del sitemap. Interruptor: el general de NEXUS, univ/data/devolver_a_google.json (\"devolver\": true), o \"devolver\": true aquí. Entonces, en la siguiente publicación, vuelven las que el último informe de calidad (calidad/informe.json, listas.fuera_valiosa) ve valiosas si volvieran o que ya tienen texto propio; las demás siguen fuera hasta mejorar.",
 "devolver": false,
 "desde": "2026-12-23",
 "urls": [

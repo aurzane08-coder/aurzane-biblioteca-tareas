@@ -1981,12 +1981,12 @@ try:
 except Exception: DUP_TODAS, IMP_Q = set(), {}
 # 23/12/2026 (Adrian): las fichas en español que salieron de Google por las duplicadas falsas del medidor antiguo NO vuelven a Google hasta
 # que AdSense responda, aunque ya tengan texto propio o salgan valiosas: se mejoran, pero siguen con noindex,follow y fuera del sitemap.
-# Interruptor: univ/data/retenidas_adsense.json, "devolver": true. Entonces vuelven las que el último informe de calidad ve valiosas si
+# Interruptor: univ/data/devolver_a_google.json (el general de NEXUS) o univ/data/retenidas_adsense.json, "devolver": true. Entonces vuelven las que el último informe de calidad ve valiosas si
 # volvieran (calidad/informe.json, listas.fuera_valiosa) o que ya tienen su texto propio; las demás siguen fuera hasta mejorar.
 try: _RET = json.load(open(os.path.join(DATOS, 'retenidas_adsense.json'), encoding='utf-8'))
 except Exception: _RET = {}
 RETENIDAS = set(_RET.get('urls') or [])
-DEVOLVER = bool(_RET.get('devolver'))
+DEVOLVER = bool(_RET.get('devolver')) or _CI.DEVOLVER   # 24/12/2026: el interruptor general de Adrian (univ/data/devolver_a_google.json) también las devuelve
 try: VALIOSAS_FUERA = set(_inf['listas'].get('fuera_valiosa') or [])
 except Exception: VALIOSAS_FUERA = set()
 RET_FUERA, RET_VUELVEN = [], []
@@ -2121,7 +2121,7 @@ def ficha(u, vecinas):
     _ret = url in RETENIDAS
     if _ret and DEVOLVER and url in VALIOSAS_FUERA: FUERA_D.discard(url); RET_VUELVEN.append(url)
     elif _txt and (not _ret or DEVOLVER): FUERA_D.discard(url)
-    elif not _ret and url in FUERA_D and url in VALIOSAS_FUERA:   # las demás (p. ej. las 74 duplicadas de EE. UU.): vuelven si el informe ya las ve valiosas
+    elif DEVOLVER and not _ret and url in FUERA_D and url in VALIOSAS_FUERA:   # las demás (p. ej. las 74 duplicadas de EE. UU.): con el interruptor, vuelven si el informe ya las ve valiosas
         FUERA_D.discard(url); RET_VUELVEN.append(url)
     elif (url in FLOJAS_Q or url in FUERA_D) and not IMP_Q.get(url):
         FUERA_D.add(url)
