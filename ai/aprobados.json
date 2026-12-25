@@ -1,5 +1,62 @@
 [
  {
+  "id": "oa-W7253992275",
+  "tipo": "libro",
+  "titulo": "Guía Integral del Desarrollo Psicomotor del Niño de 0 a 2 Años",
+  "url": "https://doi.org/10.67672/0kj6rh20",
+  "autores": "Anderson Stalin Medina Aguirre, Paula Beatriz Córdova Gutiérrez, Gloria Jacqueline Cabrera Santos",
+  "anio": 2026,
+  "editorial": "",
+  "doi": "10.67672/0kj6rh20",
+  "pdf": "https://queyam.com/editorial/home/catalog/download/70/71/769",
+  "pdfs": [
+   "https://queyam.com/editorial/home/catalog/download/70/71/769"
+  ],
+  "landings": [
+   "https://doi.org/10.67672/0kj6rh20"
+  ],
+  "lic": "cc-by",
+  "idioma": "es",
+  "tema": "Children's Physical and Motor Development",
+  "resumen": "Esta guía ofrece una visión integral del desarrollo psicomotor infantil durante los primeros dos años de vida, desde una perspectiva centrada en el niño, la familia y la fisioterapia pediátrica. Aborda los fundamentos del neurodesarrollo, la neuroplasticidad y la variabilidad motora, así como las principales dimensiones del desarrollo: motora, postural, sensorial, cognitiva, comunicativa y socioemocional. Asimismo, presenta orientaciones para la evaluación mediante observación clínica, valoración funcional y herramientas estandarizadas, diferenciando las características del desarrollo típico, el retraso del desarrollo y el desarrollo psicomotor atípico. De manera práctica, la obra organiza la progresión del desarrollo entre los 0 y 24 meses, describiendo habilidades esperadas, signos de alarma, posibles alteraciones y factores de riesgo que requieren atención oportuna. Su enfoque busca f",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY, de una editorial académica.",
+  "pdf_origen": "https://queyam.com/editorial/home/catalog/download/70/71/769",
+  "paginas": 120,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7253992275.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/oa-W7253992275.pdf",
+  "publicado": "2026-12-25",
+  "nota": 9,
+  "auto": true
+ },
+ {
+  "id": "oa-W7254313175",
+  "tipo": "libro",
+  "titulo": "The Promotion of Self-Regulated Learning (SRL) in the Classroom",
+  "url": "https://doi.org/10.3390/books978-3-7258-9937-1",
+  "autores": "",
+  "anio": 2026,
+  "editorial": "Multidisciplinary Digital Publishing Institute",
+  "doi": "10.3390/books978-3-7258-9937-1",
+  "pdf": "https://mdpi-res.com/bookfiles/book/13883/The_Promotion_of_SelfRegulated_Learning_SRL_in_the_Classroom.pdf?v=1798121802",
+  "pdfs": [
+   "https://mdpi-res.com/bookfiles/book/13883/The_Promotion_of_SelfRegulated_Learning_SRL_in_the_Classroom.pdf?v=1798121802"
+  ],
+  "landings": [
+   "https://doi.org/10.3390/books978-3-7258-9937-1"
+  ],
+  "lic": "cc-by-nc-nd",
+  "idioma": "en",
+  "tema": "Innovative Teaching and Learning Methods",
+  "resumen": "Self-regulated learning (SRL) investigates how learners manage their cognition, motivation and emotions during learning. SRL has emerged as one of the most influential frameworks for understanding the competencies students need to navigate today’s complex educational environments. Educational research has shown that interventions that improve students’ metacognition and strategy use result in improved learning outcomes. Yet many students lack necessary SRL competencies, and there is little or no explicit teaching of SRL knowledge and strategies in schools. The reprint presents new cutting-edge research that helps us understand how the self-regulation of learning can be promoted. The research ranges from studies that investigate students’ and teachers’ SRL knowledge, beliefs and practices, instructional interventions that can facilitate students’ development of SRL competencies and instit",
+  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-ND, de MDPI eBooks.",
+  "pdf_origen": "https://mdpi-res.com/bookfiles/book/13883/The_Promotion_of_SelfRegulated_Learning_SRL_in_the_Classroom.pdf?v=1798121802",
+  "paginas": 240,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7254313175.jpg",
+  "publicado": "2026-12-25",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13897121",
   "tipo": "estudio",
   "titulo": "Acupuncture and amygdala–dorsolateral prefrontal cortex connectivity in insomnia–depression comorbidity: a hypothesis-driven narrative review",
