@@ -1,70 +1,5 @@
 [
  {
-  "consulta": "avila university",
-  "titulo": "Avila University: Programas, Admisiones y Vida Universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "clemson university",
-  "titulo": "Clemson University: Carreras, Costos y Requisitos de Admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "berkeley college",
-  "titulo": "Berkeley College: Oferta Educativa y Carreras Profesionales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "universidades en puebla",
-  "titulo": "Universidades en Puebla: guía completa para elegir carrera en México",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "licenciaturas en monterrey",
-  "titulo": "Licenciaturas en Monterrey: opciones y guía vocacional en México",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "MEX",
-  "pais_nombre": "México",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "universidades en manta",
-  "titulo": "Universidades en Manta: Oferta Académica y Carreras en Ecuador",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "institutos en quito",
-  "titulo": "Institutos Superiores en Quito: Guía de Estudio y Carreras",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "universidades",
-  "pais": "ECU",
-  "pais_nombre": "Ecuador",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-03"
- },
- {
   "consulta": "volar sobre el pantano",
   "titulo": "Guía de lectura y reflexión de Volar sobre el pantano para jóvenes",
   "mundo": "learn",
@@ -1826,5 +1761,78 @@
   "pais_nombre": "Nicaragua",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-24"
+ },
+ {
+  "consulta": "presupuesto reforma piso 90 metros",
+  "titulo": "Cuánto cuesta reformar un piso de 90 metros: guía de presupuestos",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "carreras universitarias",
+  "titulo": "Guía de carreras universitarias y opciones de estudio en Uruguay",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia temprana",
+  "titulo": "Estrategias de regulación emocional para adolescentes en Uruguay",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "libros",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "manejo de emociones en la adolescencia",
+  "titulo": "Habilidades emocionales para la adolescencia temprana en Paraguay",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "resumen el club de las 5 de la mañana",
+  "titulo": "Hábitos de estudio y el club de las 5 de la mañana: Guía práctica",
+  "mundo": "learn",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "etica del psicologo libro",
+  "titulo": "Ética profesional del psicólogo en Guatemala: principios y dilemas",
+  "mundo": "mind",
+  "test": "personalidad",
+  "oferta": "libros",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "carreras universidad mariano galvez",
+  "titulo": "Guía de carreras universitarias y orientación vocacional en Guatemala",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-25"
  }
 ]
