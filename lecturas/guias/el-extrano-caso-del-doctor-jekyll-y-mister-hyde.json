@@ -1,0 +1,130 @@
+{
+ "anio": "1886",
+ "genero": "novela",
+ "movimiento": "literatura victoriana y fantástico",
+ "breve": "La historia comienza en Londres con el abogado Gabriel Utterson, quien investiga la extraña relación entre su respetable amigo el doctor Henry Jekyll y un individuo violento y despreciable llamado Edward Hyde. Utterson descubre que Hyde aparece siempre que Jekyll desaparece y que el doctor ha firmado un testamento a favor de este desconocido. Con el tiempo, Hyde comete crímenes brutales en la ciudad, lo que desata el pánico. Al final, a través de cartas póstumas, se revela la verdad. Jekyll había inventado una poción para separar la parte buena de la mala en el ser humano. Al beberla, se transformaba en Hyde, liberando sus impulsos más oscuros sin culpa. Sin embargo, el lado malvado fue ganando fuerza hasta dominarlo por completo, lo que llevó al doctor a un callejón sin salida y a un trágico final.",
+ "partes": [
+  {
+   "titulo": "Planteamiento e investigación",
+   "texto": "El abogado Utterson escucha una historia inquietante sobre un hombre llamado Hyde que pisoteó a una niña sin mostrar remordimiento. Al revisar el testamento de su amigo el doctor Jekyll, descubre que toda su fortuna pasará a manos de este misterioso y cruel personaje. Intrigado y preocupado por la seguridad de Jekyll, Utterson decide vigilar la zona para conocer a Hyde y proteger al médico."
+  },
+  {
+   "titulo": "El aumento de la violencia",
+   "texto": "Pasa el tiempo y la ciudad se convence de la maldad de Hyde tras presenciar cómo asesina brutalmente a un respetable anciano en plena calle. La policía le busca sin descanso, pero parece haber desaparecido por completo. Por su parte, el doctor Jekyll parece recuperar la calma, recibe a sus amigos y se muestra más sociable y dedicado a obras de caridad, aunque esta mejoría dura poco."
+  },
+  {
+   "titulo": "El aislamiento del doctor",
+   "texto": "Sin previo aviso, el doctor Jekyll se encierra en su laboratorio y rechaza cualquier contacto con el exterior. Su amigo el doctor Lanyon muere tras sufrir un terrible impacto emocional relacionado directamente con Jekyll. Utterson, muy desconcertado y temeroso de lo peor, intenta averiguar qué ocurre tras las puertas cerradas del despacho, mientras el mayordomo Poole le pide ayuda urgente porque nota que algo extraño sucede."
+  },
+  {
+   "titulo": "La verdad y el final",
+   "texto": "El mayordomo y el abogado tiran abajo la puerta del laboratorio y encuentran el cuerpo sin vida de Hyde vistiendo la ropa de Jekyll. Sobre la mesa hay varios documentos y cartas que explican todo el misterio. Utterson lee la confesión escrita por el propio Jekyll, donde relata su experimento científico fallido, la dependencia de la poción y cómo perdió el control de su propia identidad para siempre."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Doctor Henry Jekyll",
+   "texto": "Es un médico respetable, inteligente y adinerado que se preocupa mucho por su reputación social. Esconde un profundo deseo de dar rienda suelta a sus impulsos más oscuros. Al final, su experimento sale mal, destruye su vida y provoca que pierda totalmente el control sobre su propia voluntad."
+  },
+  {
+   "nombre": "Edward Hyde",
+   "texto": "Representa la maldad pura, la crueldad y la falta total de empatía. Es físicamente repulsivo y despierta un rechazo instintivo en todos los que lo ven. A medida que avanza la historia, este personaje gana fuerza, tamaño y poder, hasta ahogar por completo la conciencia de Jekyll."
+  },
+  {
+   "nombre": "Gabriel John Utterson",
+   "texto": "Es un abogado serio, racional, fiel a sus amigos y con una curiosidad discreta. Funciona como el hilo conductor de la investigación. A lo largo de la trama, intenta mantener la moral y el orden frente a unos acontecimientos que escapan por completo a su comprensión lógica."
+  },
+  {
+   "nombre": "Doctor Hastie Lanyon",
+   "texto": "Es un médico tradicional, amigo de Jekyll, que defiende la ciencia prudente y rechaza las teorías excéntricas. Su evolución se quiebra cuando presencia la transformación de Hyde, un hecho tan traumático que le provoca una enfermedad mortal de la que ya no logra recuperarse."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La dualidad humana",
+   "texto": "La obra plantea que en el interior de cada persona conviven el bien y el mal. Stevenson explora qué pasaría si pudiéramos separar ambas naturalezas en lugar de aprender a convivir con ellas, mostrando que reprimir los impulsos oscuros no los hace desaparecer, sino que aumenta su peligro cuando finalmente se liberan sin ningún tipo de control moral."
+  },
+  {
+   "tema": "La hipocresía social",
+   "texto": "La sociedad victoriana exigía una fachada impecable de respeto, moralidad y buenas costumbres. El doctor Jekyll crea a Hyde precisamente para poder cometer sus maldades en secreto sin manchar su nombre público. Esto refleja cómo la necesidad de aparentar perfección puede obligar a las personas a ocultar su verdadera identidad y sus frustraciones internas."
+  },
+  {
+   "tema": "Los límites de la ciencia",
+   "texto": "El protagonista utiliza la química para desafiar las leyes de la naturaleza y de la moral. El relato advierte sobre el peligro de la ambición científica desmedida, recordando que hay experimentos y conocimientos para los que la mente y la ética humana no están preparadas, lo que suele acarrear consecuencias destructivas inevitables."
+  }
+ ],
+ "contexto": "La novela se publicó en Londres en plena época victoriana, un periodo caracterizado por la rigidez moral, el auge industrial y la preocupación por las apariencias. En esos años, la ciencia avanzaba muy deprisa y empezaban a calar las teorías sobre la evolución y la herencia genética. Esta atmósfera influyó en la literatura de terror y misterio, reflejando el miedo colectivo a que el ser humano perdiera el control de su propia civilización y aflorara su lado más salvaje.",
+ "estilo": "La novela utiliza un narrador omnisciente y varios puntos de vista a través de cartas y testimonios de los personajes, lo que aporta un tono de misterio e investigación policial. El lenguaje es sobrio, propio de la burguesía británica, y emplea el uso del doble y la atmósfera nocturna y brumosa de Londres como recurso clave para generar suspense y tensión psicológica.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra el concepto de la represión emocional. Cuando intentamos ocultar o negar nuestros pensamientos y emociones desagradables en lugar de aceptarlos y gestionarlos de forma saludable, estos tienden a intensificarse y a manifestarse de manera descontrolada. La división de la personalidad en Jekyll y Hyde refleja cómo la falta de integración psicológica y el autoengaño conducen al sufrimiento y a la ruina personal.",
+ "examen": [
+  [
+   "¿Cuál es el objetivo principal del experimento que realiza el doctor Jekyll?",
+   "El doctor Jekyll buscaba separar la parte buena y la parte mala que conviven en el ser humano mediante una poción química. Su intención inicial era permitir que su conciencia bondadosa quedara libre de culpa mientras daba rienda suelta a sus impulsos oscuros a través de otra identidad."
+  ],
+  [
+   "¿Qué papel desempeña el abogado Utterson en el desarrollo de la historia?",
+   "Utterson actúa como el investigador principal y el hilo conductor de la trama. A través de sus ojos y de su empeño por proteger a su amigo Jekyll, el lector va conociendo las pistas, los documentos y los misteriosos encuentros con el malvado Edward Hyde hasta llegar a la resolución final."
+  ],
+  [
+   "¿Por qué el doctor Lanyon sufre un impacto tan grave al ver a Hyde?",
+   "Lanyon presenció cómo Edward Hyde bebía la poción y se transformaba en el respetable doctor Jekyll. Este hecho derrumbó por completo su visión científica y racional del mundo, provocándole un trauma psicológico tan intenso que le causó una enfermedad mortal."
+  ],
+  [
+   "¿Cómo influye la sociedad victoriana en el comportamiento de Jekyll?",
+   "La estricta moral de la época exigía una reputación impecable y ocultar cualquier defecto. Jekyll sentía vergüenza de sus deseos oscuros y creó a Hyde como una vía de escape para satisfacerlos en secreto sin dañar su imagen pública ni perder su estatus social."
+  ],
+  [
+   "¿Qué ocurre finalmente con el equilibrio entre Jekyll y Hyde?",
+   "El equilibrio se rompe porque el lado malvado de Hyde es cada vez más fuerte y necesita menos la poción para manifestarse. Al final, Jekyll pierde el control de su cuerpo y su voluntad, quedando atrapado y sin posibilidad de frenar a su alter ego."
+  ],
+  [
+   "¿Qué mensaje principal transmite la obra sobre la naturaleza humana?",
+   "La novela transmite que el bien y el mal coexisten en el interior de todas las personas. En lugar de intentar separarlos o reprimirlos por completo, es necesario aceptarlos y aprender a gestionarlos con responsabilidad ética y autoconocimiento emocional."
+  ]
+ ],
+ "actividades": [
+  "Escribe un breve diario desde el punto de vista del mayordomo Poole mientras nota los extraños ruidos en el despacho.",
+  "Compara en un esquema las diferencias físicas y de comportamiento entre el doctor Jekyll y Edward Hyde.",
+  "Diseña una campaña publicitaria moderna advirtiendo sobre los peligros de reprimir las emociones negativas.",
+  "Inventa un final alternativo donde Jekyll logre pedir ayuda a tiempo antes de perder el control."
+ ],
+ "hoja": [
+  "¿Crees que en la actualidad las personas siguen ocultando su verdadera forma de ser para encajar en la sociedad?",
+  "¿Por qué piensas que el personaje de Hyde resulta físicamente repulsivo para quienes lo rodean?",
+  "¿Hasta qué punto crees que somos responsables de nuestros impulsos cuando sentimos rabia o frustración?",
+  "¿Piensas que la ciencia actual corre el riesgo de cometer errores similares a los del doctor Jekyll?",
+  "¿De qué manera crees que se puede integrar la parte oscura o negativa de uno mismo de forma saludable?",
+  "¿Qué enseñanza te deja la forma en que termina la relación entre el doctor Jekyll y su alter ego?"
+ ],
+ "faq": [
+  [
+   "¿Quiénes son los personajes principales del extraño caso del doctor jekyll y mister hyde?",
+   "Los personajes principales son el doctor Henry Jekyll, un médico respetable; Edward Hyde, su alter ego malvado y violento; y Gabriel John Utterson, el abogado que investiga los hechos y descubre la verdad a través de las cartas póstumas."
+  ],
+  [
+   "¿Cuál es el argumento principal de la obra?",
+   "La novela narra la investigación de un abogado sobre la extraña relación entre su amigo el doctor Jekyll y un criminal llamado Hyde. Al final se descubre que ambos son la misma persona, dividida por un experimento químico que salió mal."
+  ],
+  [
+   "¿Cómo termina la historia de Jekyll y Hyde?",
+   "Termina con la muerte de ambos. Al perder el control sobre las transformaciones y quedarse sin los ingredientes necesarios para la poción, Jekyll se encierra en su laboratorio y se suicida tras dejar una carta confesando toda la verdad."
+  ],
+  [
+   "¿Qué simboliza Edward Hyde en la novela?",
+   "Hyde simboliza el lado oscuro, los instintos reprimidos, la violencia y la maldad que la sociedad victoriana intentaba ocultar bajo una fachada de falsa perfección moral y buenas costumbres."
+  ]
+ ],
+ "t": "El extraño caso del doctor Jekyll y míster Hyde",
+ "t_en": "Strange Case of Dr Jekyll and Mr Hyde",
+ "a": "Robert Louis Stevenson",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "ESO",
+  "Secundaria"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-25"
+}
