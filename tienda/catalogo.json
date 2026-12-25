@@ -1,5 +1,26 @@
 [
  {
+  "id": "habitos-atomicos-james-clear",
+  "titulo": "Hábitos atómicos",
+  "autor": "James Clear",
+  "temas": [
+   "habitos",
+   "autoeficacia",
+   "productividad"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9786075691251",
+  "portada": "",
+  "anio": "2026",
+  "editorial": "Editorial Planeta Mexicana",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es para quienes desean transformar su día a día mediante cambios pequeños pero constantes. Aporta un sistema claro y aplicable para construir buenos hábitos, eliminar los malos y entender cómo funciona la conducta.",
+  "tendencia": "El regalo estrella de autoayuda y preparación de propósitos para el nuevo año que entra.",
+  "tendencia_fecha": "2026-12-25"
+ },
+ {
   "id": "el-invierno-del-mundo-ken-follett",
   "titulo": "El invierno del mundo",
   "autor": "Ken Follett",
@@ -1873,6 +1894,24 @@
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
  },
  {
+  "id": "camino-de-lagrimas-jorge-bucay",
+  "titulo": "Camino de lágrimas",
+  "autor": "Jorge Bucay",
+  "temas": [
+   "duelo",
+   "emociones"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-12-25",
+  "isbn": "9789875662001",
+  "portada": "https://covers.openlibrary.org/b/id/1055909-M.jpg?default=false",
+  "anio": "2001",
+  "editorial": "Debolsillo",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Este libro es para quienes atraviesan una pérdida y necesitan un acompañamiento respetuoso en su proceso de duelo. Aporta una guía clara para aceptar el dolor y encontrar el aprendizaje necesario para seguir adelante."
+ },
+ {
   "id": "la-opcion-b-sheryl-sandberg",
   "titulo": "La opción B",
   "autor": "Sheryl Sandberg",
@@ -2849,25 +2888,6 @@
   "idioma": "",
   "resumen": "",
   "porque": "Es para personas que quieren entrenar su mente para ver el lado positivo de la vida de forma realista. Aporta un método optimista y accesible para fortalecer la salud mental frente a la adversidad."
- },
- {
-  "id": "habitos-atomicos-james-clear",
-  "titulo": "Hábitos atómicos",
-  "autor": "James Clear",
-  "temas": [
-   "habitos",
-   "autoeficacia",
-   "productividad"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9786075691251",
-  "portada": "",
-  "anio": "2026",
-  "editorial": "Editorial Planeta Mexicana",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es para quienes desean transformar su día a día mediante cambios pequeños pero constantes. Aporta un sistema claro y aplicable para construir buenos hábitos, eliminar los malos y entender cómo funciona la conducta."
  },
  {
   "id": "el-poder-de-los-habitos-charles-duhigg",
