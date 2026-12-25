@@ -4,11 +4,11 @@ Actualizado: 2026-12-25. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 244 | 95 |
-| bluesky | 159 | 858 |
-| mastodon | 159 | 858 |
-| instagram | 219 | 0 |
-| facebook | 218 | 312 |
+| telegram | 246 | 95 |
+| bluesky | 160 | 861 |
+| mastodon | 160 | 863 |
+| instagram | 221 | 0 |
+| facebook | 220 | 314 |
 | threads | 0 | 0 |
 | pinterest | 106 | 2 |
 
@@ -19,11 +19,11 @@ Actualizado: 2026-12-25. Clics de personas (sin bots ni vistas previas) que entr
 | calc-hipoteca | 30 |
 | test-tdah | 29 |
 | test-habitos | 29 |
+| test-ansiedad | 29 |
 | test-sueno | 28 |
+| test-personalidad | 28 |
+| calc-calorias | 28 |
 | test-autocompasion | 27 |
-| test-ansiedad | 27 |
-| calc-calorias | 27 |
-| test-personalidad | 26 |
 | curso-neuro | 25 |
 | calc-sueldo | 24 |
 | calc-reforma | 24 |

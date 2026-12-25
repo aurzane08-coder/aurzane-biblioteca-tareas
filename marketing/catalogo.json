@@ -24118,6 +24118,31 @@
    "alta": "2026-12-22"
   },
   {
+   "id": "guia-el-extrano-caso-del-doctor-jekyll-y-mister-hyde",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-extrano-caso-del-doctor-jekyll-y-mister-hyde/",
+   "titulo": "El extraño caso del doctor Jekyll y míster Hyde",
+   "autor": "Robert Louis Stevenson",
+   "ganchos": [
+    "El extraño caso del doctor Jekyll y míster Hyde: resumen y personajes",
+    "¿Te mandaron leer El extraño caso del doctor Jekyll y míster Hyde?",
+    "El extraño caso del doctor Jekyll y míster Hyde, de Robert Louis Stevenson: guía de lectura"
+   ],
+   "texto": "La historia comienza en Londres con el abogado Gabriel Utterson, quien investiga la extraña relación entre su respetable amigo el doctor Henry Jekyll y un individuo violento y despreciable llamado Edward Hyde.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-25"
+  },
+  {
    "id": "guia-el-fantasma-de-canterville",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24543,6 +24568,31 @@
    "alta": "2026-12-22"
   },
   {
+   "id": "guia-la-colmena",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/la-colmena/",
+   "titulo": "La colmena",
+   "autor": "Camilo José Cela",
+   "ganchos": [
+    "La colmena: resumen y personajes",
+    "¿Te mandaron leer La colmena?",
+    "La colmena, de Camilo José Cela: guía de lectura"
+   ],
+   "texto": "La obra retrata la vida cotidiana en Madrid durante el invierno de mil novecientos cuarenta y tres, en plena posguerra española.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-25"
+  },
+  {
    "id": "guia-la-familia-de-pascual-duarte",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24891,6 +24941,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-21"
+  },
+  {
+   "id": "guia-marianela",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/marianela/",
+   "titulo": "Marianela",
+   "autor": "Benito Pérez Galdós",
+   "ganchos": [
+    "Marianela: resumen y personajes",
+    "¿Te mandaron leer Marianela?",
+    "Marianela, de Benito Pérez Galdós: guía de lectura"
+   ],
+   "texto": "Marianela es una joven huérfana, desfavorecida y de humilde apariencia que trabaja como lazarillo de Pablo, un joven ciego de nacimiento perteneciente a una familia acomodada.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-25"
   },
   {
    "id": "guia-martin-fierro",
@@ -58774,6 +58849,33 @@
    "emoji": "",
    "foto_q": "green leaves sunlight",
    "alta": "2026-11-17"
+  },
+  {
+   "id": "cur-4cd97e4a86",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué estudiar sin parar no funciona?",
+   "ganchos": [
+    "¿Por qué estudiar sin parar no funciona?",
+    "¿Por qué estudiar sin parar no funciona? 🧠",
+    "Espaciar el estudio mejora drásticamente la memoria a largo plazo frente a concentrarlo to"
+   ],
+   "texto": "Espaciar el estudio mejora drásticamente la memoria a largo plazo frente a concentrarlo todo el día antes. Hermann Ebbinghaus descubrió el efecto de espaciamiento en 1885. Dejar pasar tiempo entre sesiones de repaso obliga al cerebro a esforzarse más en recuperar la información, lo que consolida los recuerdos de forma mucho más eficaz.\n\nFuente: Hermann Ebbinghaus, 1885",
+   "hashtags": [
+    "psicologia",
+    "aprendizaje",
+    "estudiar",
+    "memoria",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Espaciar el estudio mejora drásticamente la memoria a largo plazo frente a concentrarlo todo el día antes.",
+   "alta": "2026-12-25"
   },
   {
    "id": "cur-f291f21869",
