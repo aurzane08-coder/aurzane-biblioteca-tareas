@@ -417,7 +417,7 @@
   "receta": "relanzar_enlaces",
   "motivo": "Fallo de CORS por caché antigua de fuentes en la CDN de SiteGround.",
   "explicacion": "Las fuentes propias en aurzane.com/fuentes/ ya tienen la cabecera Access-Control-Allow-Origin: * en el .htaccess. La CDN de SiteGround guardó una copia vieja. Se resuelve solo al caducar la caché o purgándola. Las fuentes no rompen la página, que usa la letra del sistema si fallan.",
-  "ok": 1,
+  "ok": 4,
   "fallo": 0,
   "fecha": "2026-12-19",
   "ejemplo": "Prueba fallida en https://ovp.aurzane.com/apt-a-cliente.html: El portal carga vacío o sin botones · error de JavaScript: Access to font at 'https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2'"

@@ -4788,15 +4788,15 @@
   "pruebas_total": 57
  },
  {
-  "fecha": "2026-12-25T03:24",
-  "estado": "mal",
-  "avisos": 4,
-  "arreglos": 1,
+  "fecha": "2026-12-25T03:34",
+  "estado": "ok",
+  "avisos": 0,
+  "arreglos": 0,
   "errores_24h": 0,
   "redes_ok_24h": 26,
   "cola": 0,
   "publicados": 383,
-  "pruebas_ok": 5,
+  "pruebas_ok": 57,
   "pruebas_total": 57
  }
 ]
