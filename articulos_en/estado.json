@@ -185,9 +185,9 @@
  },
  "cerebro-aprende-mejor-cuando-descansas": {
   "titulo": "Why your brain learns better when you rest",
-  "resumen": "Discover how sleep consolidates memory and moves what you have learned into the long term. A key process for retaining complex information.",
+  "resumen": "Discover how sleep consolidates memory and shifts what you have learned into long-term storage. A key process for retaining complex information.",
   "categoria": "Memory",
-  "huella": "9a1d53bf704ca3db",
+  "huella": "3502d966fc9b3557",
   "fecha": "2026-12-25",
   "nota": 10
  },
@@ -208,26 +208,26 @@
   "nota": 10
  },
  "musica-ansiedad-aguda-examenes-pruebas": {
-  "titulo": "Music against acute anxiety before tests and exams",
-  "resumen": "Discover how music helps reduce acute anxiety and calm the body before high demand or evaluation situations.",
+  "titulo": "Music for acute anxiety before exams and tests",
+  "resumen": "Discover how music helps reduce acute anxiety and calm the body before high-demand or evaluative situations.",
   "categoria": "anxiety",
-  "huella": "8a6143c15a284bc1",
+  "huella": "13dd0a675f64fbe1",
   "fecha": "2026-12-25",
   "nota": 10
  },
  "mejores-libros-kristin-neff-autocompasion": {
-  "titulo": "Kristin Neff's best books on self-compassion",
+  "titulo": "The Best Books by Kristin Neff on Self-Compassion",
   "resumen": "Discover Kristin Neff's essential works to learn how to treat yourself with kindness and understand the science behind self-compassion.",
   "categoria": "Self-Esteem",
-  "huella": "f6e50a90d9d52d0b",
+  "huella": "edb0745a25981389",
   "fecha": "2026-12-25",
   "nota": 10
  },
  "memento-mori-aceptacion-muerte-mejora-vida": {
   "titulo": "Memento Mori: How Accepting Death Improves Your Life",
-  "resumen": "Discover how accepting the finiteness of life transforms your perspective, reduces fear, and gives deeper meaning to your everyday life.",
+  "resumen": "Discover how accepting the finiteness of life transforms your perspective, reduces fear, and brings a deeper sense of meaning to your everyday life.",
   "categoria": "Mental health",
-  "huella": "8eb14f9d8136ae2f",
+  "huella": "3fb16790d56f6e49",
   "fecha": "2026-12-25",
   "nota": 10
  },
@@ -240,10 +240,10 @@
   "nota": 10
  },
  "esencialismo-enfocarte-lo-importante": {
-  "titulo": "Essentialism: How to Focus on What Matters",
+  "titulo": "Essentialism: How to focus on what matters",
   "resumen": "Learn the power of essentialism to prioritize what matters, say no without guilt, and regain your mental wellbeing.",
   "categoria": "Wellbeing",
-  "huella": "3925fd8f2dfac360",
+  "huella": "310e9e25a03c1d4a",
   "fecha": "2026-12-25",
   "nota": 10
  },
@@ -273,9 +273,9 @@
  },
  "perspectivas-depresion-resistente-tratamiento": {
   "titulo": "New perspectives on treatment-resistant depression",
-  "resumen": "We explore how science is investigating transcranial magnetic stimulation and the biological processes of resistant depression.",
+  "resumen": "We explore how science is investigating transcranial magnetic stimulation and the biological processes behind resistant depression.",
   "categoria": "Mental health",
-  "huella": "8b35ca80c096d93f",
+  "huella": "3cd44850f19207a7",
   "fecha": "2026-12-25",
   "nota": 10
  },
@@ -293,6 +293,38 @@
   "categoria": "Mental Health",
   "huella": "f110e9a304f1d989",
   "fecha": "2026-12-24",
+  "nota": 10
+ },
+ "como-la-acupuntura-ayuda-en-la-depdepression-leve-moderada": {
+  "titulo": "How acupuncture helps with mild and moderate depression",
+  "resumen": "Discover how this non-pharmacological therapy addresses depression by reducing inflammation and supporting brain neuroplasticity.",
+  "categoria": "Mental health",
+  "huella": "aec0accac4a76571",
+  "fecha": "2026-12-25",
+  "nota": 10
+ },
+ "entrenamiento-flow-mindfulness-atletas-elite": {
+  "titulo": "Training the mind like the body: A mindfulness program for elite athletes",
+  "resumen": "A study involving 105 elite handball athletes found that a mindfulness and flow state training program significantly improved decision making, mental well-being, and the ability to enter a state of flow during competition.",
+  "categoria": "Sports Science",
+  "huella": "038d87099ce3e997",
+  "fecha": "2026-12-25",
+  "nota": 10
+ },
+ "equilibrio-vida-trabajo-enfermeria-burnout": {
+  "titulo": "Working more hours, and reporting a better balance? The paradox found in a study of 500 nurses",
+  "resumen": "A study of 500 Jordanian nurses found that those who worked more than 50 hours a week reported higher work-life balance scores than those who worked less, a result that needs to be read with care rather than as a prescription.",
+  "categoria": "Work-Life Balance",
+  "huella": "904fde0fd06f392a",
+  "fecha": "2026-12-25",
+  "nota": 10
+ },
+ "impacto-psicologico-actos-racistas": {
+  "titulo": "The psychological impact of racist incidents",
+  "resumen": "Understand how racist episodes affect the mental health of immigrants and refugees, and what role racial trauma plays.",
+  "categoria": "mental health",
+  "huella": "8856adc5d7d919ab",
+  "fecha": "2026-12-25",
   "nota": 10
  }
 }
