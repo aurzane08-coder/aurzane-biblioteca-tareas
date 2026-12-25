@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-4cd97e4a86",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué estudiar sin parar no funciona?",
+  "dato": "Espaciar el estudio mejora drásticamente la memoria a largo plazo frente a concentrarlo todo el día antes.",
+  "resumen": "Espaciar el estudio mejora drásticamente la memoria a largo plazo frente a concentrarlo todo el día antes. Hermann Ebbinghaus descubrió el efecto de espaciamiento en 1885. Dejar pasar tiempo entre sesiones de repaso obliga al cerebro a esforzarse más en recuperar la información, lo que consolida los recuerdos de forma mucho más eficaz.",
+  "fuente": "Hermann Ebbinghaus, 1885",
+  "hashtags": [
+   "psicologia",
+   "aprendizaje",
+   "estudiar",
+   "memoria"
+  ],
+  "fuente_id": "tema-359-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Hermann Ebbinghaus, 1885",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-25",
+  "fecha": "2026-12-25",
+  "auto": true,
+  "verificacion": "El efecto de espaciamiento está científicamente respaldado y descrito con precisión sin exageraciones."
+ },
+ {
   "id": "cur-f291f21869",
   "tipo": "curiosidad",
   "titulo": "¿La desnutrición infantil afecta a la salud mental materna?",
