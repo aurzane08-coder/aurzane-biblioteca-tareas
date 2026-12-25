@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2026-12-25",
+  "id": "pmc-PMC13897107",
+  "tipo": "estudio",
+  "titulo": "Innate immune remodeling in breast cancer–depression comorbidity: myeloid and metabolic regulation of the tumor immune microenvironment and tumor–brain crosstal",
+  "url": "https://europepmc.org/article/PMC/PMC13897107",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13897107.1/PMC13897107.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-24",
   "id": "pmc-PMC13897175",
   "tipo": "estudio",
@@ -3246,17 +3257,6 @@
   "motivo": "No tiene un PDF libre que se pueda descargar",
   "probados": [
    "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-108/10.17140_pcsoj-1-108.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-27",
-  "id": "ia-psychology-and-cognitive-sciences-10.17140-pcsoj-1-e002",
-  "tipo": "libro",
-  "titulo": "The Evolution of Psychology",
-  "url": "https://archive.org/details/psychology-and-cognitive-sciences-10.17140-pcsoj-1-e002",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": [
-   "200 application/pdf https://archive.org/download/psychology-and-cognitive-sciences-10.17140-pcsoj-1-e002/10.17140_pcsoj-1-e002.pdf"
   ]
  }
 ]
