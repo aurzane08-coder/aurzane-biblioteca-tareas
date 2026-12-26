@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25",
+ "generado": "2026-12-26",
  "productos": [
   {
    "id": "test-personalidad",
@@ -58874,6 +58874,87 @@
    "emoji": "",
    "foto_q": "green leaves sunlight",
    "alta": "2026-11-17"
+  },
+  {
+   "id": "cur-18be43c93f",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué crees que tu opinión es la única correcta?",
+   "ganchos": [
+    "¿Por qué crees que tu opinión es la única correcta?",
+    "¿Por qué crees que tu opinión es la única correcta? 🧠",
+    "Tendemos a buscar y recordar solo la información que confirma lo que ya pensamos."
+   ],
+   "texto": "Tendemos a buscar y recordar solo la información que confirma lo que ya pensamos. Este sesgo de confirmación hace que ignoremos datos que contradicen nuestras creencias. Así protegemos nuestra autoimagen, aunque nos lleve a tomar decisiones equivocadas y a malinterpretar la realidad.\n\nFuente: Wason, 1960",
+   "hashtags": [
+    "psicologia",
+    "sesgoconfirmativo",
+    "mente",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tendemos a buscar y recordar solo la información que confirma lo que ya pensamos.",
+   "alta": "2026-12-26"
+  },
+  {
+   "id": "cur-e1d698f3ad",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13629795/",
+   "titulo": "¿Por qué el pasado infantil afecta a la salud mental?",
+   "ganchos": [
+    "¿Por qué el pasado infantil afecta a la salud mental?",
+    "¿Por qué el pasado infantil afecta a la salud mental? 🧠",
+    "Los problemas en el funcionamiento de la personalidad conectan el maltrato infantil con lo"
+   ],
+   "texto": "Los problemas en el funcionamiento de la personalidad conectan el maltrato infantil con los trastornos adultos. Un estudio con más de mil adultos analizó cómo las experiencias difíciles en la infancia influyen en el bienestar mental. Los resultados muestran que esta relación está mediada por dificultades en el funcionamiento de la personalidad.\n\nFuente: European journal of psychotraumatology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "divulgacion",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Los problemas en el funcionamiento de la personalidad conectan el maltrato infantil con los trastornos adultos.",
+   "alta": "2026-12-26"
+  },
+  {
+   "id": "cur-ca05d8497e",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13728786/",
+   "titulo": "¿Tu intestino causa tu insomnio y depresión?",
+   "ganchos": [
+    "¿Tu intestino causa tu insomnio y depresión?",
+    "¿Tu intestino causa tu insomnio y depresión? 🧠",
+    "La falta de sueño altera las bacterias del intestino y desencadena inflamación que afecta "
+   ],
+   "texto": "La falta de sueño altera las bacterias del intestino y desencadena inflamación que afecta al cerebro. Un estudio reciente muestra que el eje intestino cerebro conecta los problemas para dormir con la depresión. Las alteraciones en la microbiota provocan inflamación que altera la función de las sinapsis neuronales.\n\nFuente: Frontiers in Immunology",
+   "hashtags": [
+    "psicologia",
+    "saludmental",
+    "insomnio",
+    "divulgacion",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La falta de sueño altera las bacterias del intestino y desencadena inflamación que afecta al cerebro.",
+   "alta": "2026-12-26"
   },
   {
    "id": "cur-4cd97e4a86",
