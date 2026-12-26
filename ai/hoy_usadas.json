@@ -47,38 +47,10 @@
   "fw-1f88664e86",
   "fw-e14fd9d52a",
   "fw-62421ee74c",
-  "fw-2d2089cbaf"
+  "fw-2d2089cbaf",
+  "cita-8f83d66dac"
  ],
  "dias": {
-  "2026-11-25": {
-   "fecha": "2026-11-25",
-   "frase": {
-    "texto": "Pueblos libres, recordad esta máxima: Podemos adquirir la libertad, pero nunca se recupera una vez que se pierde.",
-    "autor": "Jean Jacques Rousseau",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-eb236fa978",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Sabías que dormir duplica tu capacidad de resolver problemas?",
-    "texto": "Durante el sueño profundo, el cerebro reorganiza los recuerdos para ayudarte a encontrar soluciones que despierto no veías. El cerebro procesa la información del día y detecta patrones ocultos. En un experimento de la Universidad de Lübeck, los participantes que durmieron tuvieron más del doble de éxito descubriendo una regla matemática oculta frente a quienes se quedaron despiertos.",
-    "fuente": "Wagner et al., 2004",
-    "url": "https://mind.aurzane.com/"
-   },
-   "ejercicio": {
-    "titulo": "Meditación guiada de 5 minutos",
-    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
-   },
-   "test": {
-    "titulo": "Test de resiliencia gratis (Brief Resilience Scale)",
-    "url": "https://mind.aurzane.com/test-de-resiliencia/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/2305147.mp3",
-    "credito": "«MKHLSDRV — Dream on», MKHLSDRV (Jamendo), CC BY-SA"
-   }
-  },
   "2026-11-26": {
    "fecha": "2026-11-26",
    "frase": {
@@ -947,6 +919,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1721196.mp3",
     "credito": "«Splendor In The Grass - Lenny Wiles Lionstar», Lenny Wiles Lionstar GALAXY BANDSTAND (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-26": {
+   "fecha": "2026-12-26",
+   "frase": {
+    "texto": "Cada cosa de estas que ve u oye un niño es una semilla en su alma, que luego echa tallo y da fruto.",
+    "autor": "Miguel de Unamuno",
+    "obra": "La tía Tula",
+    "url": "https://aurzane.com/biblioteca/libro/la-tia-tula.html",
+    "fuente": ""
+   },
+   "curiosidad": {
+    "titulo": "¿El estrés bloquea tu mente?",
+    "texto": "Yerkes y Dodson demostraron en 1908 que el estrés moderado mejora el rendimiento, pero en exceso lo destruye. Esta ley muestra que necesitamos cierta activación para rendir bien. Sin embargo, cuando la ansiedad supera nuestro límite, la memoria de trabajo colapsa y nuestra capacidad de resolución de problemas cae en picado.",
+    "fuente": "Yerkes y Dodson, 1908",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Relajación muscular progresiva de Jacobson guiada (8 min)",
+    "url": "https://mind.aurzane.com/ejercicios/relajacion-muscular-progresiva/"
+   },
+   "test": {
+    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
+    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1472880.mp3",
+    "credito": "«Heartbroken Shelly», The Dream Pop Project (Jamendo), CC BY"
    }
   }
  }

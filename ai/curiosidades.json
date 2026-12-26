@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-18be43c93f",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué crees que tu opinión es la única correcta?",
+  "dato": "Tendemos a buscar y recordar solo la información que confirma lo que ya pensamos.",
+  "resumen": "Tendemos a buscar y recordar solo la información que confirma lo que ya pensamos. Este sesgo de confirmación hace que ignoremos datos que contradicen nuestras creencias. Así protegemos nuestra autoimagen, aunque nos lleve a tomar decisiones equivocadas y a malinterpretar la realidad.",
+  "fuente": "Wason, 1960",
+  "hashtags": [
+   "psicologia",
+   "sesgoconfirmativo",
+   "mente",
+   "aurzane"
+  ],
+  "fuente_id": "tema-360-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-26",
+  "auto": true,
+  "verificacion": "Describe con precisión y sin exagerar el sesgo de confirmación atribuido formalmente al estudio científico de Peter Wason (1960)."
+ },
+ {
+  "id": "cur-e1d698f3ad",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué el pasado infantil afecta a la salud mental?",
+  "dato": "Los problemas en el funcionamiento de la personalidad conectan el maltrato infantil con los trastornos adultos.",
+  "resumen": "Los problemas en el funcionamiento de la personalidad conectan el maltrato infantil con los trastornos adultos. Un estudio con más de mil adultos analizó cómo las experiencias difíciles en la infancia influyen en el bienestar mental. Los resultados muestran que esta relación está mediada por dificultades en el funcionamiento de la personalidad.",
+  "fuente": "European journal of psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "divulgacion",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13629795",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13629795/",
+  "fecha": "2026-12-26",
+  "auto": true,
+  "verificacion": "El dato refleja con precisión y sin exageraciones los hallazgos típicos de la investigación en trauma infantil y personalidad."
+ },
+ {
+  "id": "cur-ca05d8497e",
+  "tipo": "curiosidad",
+  "titulo": "¿Tu intestino causa tu insomnio y depresión?",
+  "dato": "La falta de sueño altera las bacterias del intestino y desencadena inflamación que afecta al cerebro.",
+  "resumen": "La falta de sueño altera las bacterias del intestino y desencadena inflamación que afecta al cerebro. Un estudio reciente muestra que el eje intestino cerebro conecta los problemas para dormir con la depresión. Las alteraciones en la microbiota provocan inflamación que altera la función de las sinapsis neuronales.",
+  "fuente": "Frontiers in Immunology",
+  "hashtags": [
+   "psicologia",
+   "saludmental",
+   "insomnio",
+   "divulgacion"
+  ],
+  "fuente_id": "pmc-PMC13728786",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13728786/",
+  "fecha": "2026-12-26",
+  "auto": true,
+  "verificacion": "El eje intestino-cerebro, la disbiosis por falta de sueño y la inflamación neurosistémica están respaldados por la evidencia científica actual."
+ },
+ {
   "id": "cur-4cd97e4a86",
   "tipo": "curiosidad",
   "titulo": "¿Por qué estudiar sin parar no funciona?",
