@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-26",
+  "id": "ia-btt-guia-clinica-tcc-dbt-espanol-2027",
+  "tipo": "libro",
+  "titulo": "Guia Clinica en Espanol 2027: 261 Recursos Gratuitos de TCC, DBT, ACT y Formularios Terapeuticos",
+  "url": "https://archive.org/details/btt-guia-clinica-tcc-dbt-espanol-2027",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 4 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-guia-clinica-tcc-dbt-espanol-2027/Guia-Clinica-TCC-DBT-ACT-Espanol-2027.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
   "id": "oa-W7254212969",
   "tipo": "libro",
   "titulo": "Artificial Intelligence and the Colonization of Subjectivity: Ideological Neutrality, Psychic Capture, and the Erosion of Human Autonomy",
@@ -3242,17 +3253,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-mediacion-familiar-marco-transformador/mediacion-familiar-marco-trans"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-trilogia-del-tentador_202611",
-  "tipo": "libro",
-  "titulo": "Trilogía del Tentador",
-  "url": "https://archive.org/details/trilogia-del-tentador_202611",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://libros.ubu.es/servpubu-acceso-abierto/catalog/download/112/119/135"
   ]
  }
 ]
