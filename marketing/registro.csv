@@ -2118,3 +2118,9 @@
 2026-12-26,7,youtube,frase-2b9e377d,error,vídeo sin generar y sin sustituto
 2026-12-26,7,tiktok,frase-be664b53,ok,v_inbox_file~v2.7723667841803716629 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-26,7,youtube,frase-2b9e377d,ok,https://youtu.be/BquOvsCu7Oc
+2026-12-26,2,telegram,lectura-el-inversor-inteligente-benjamin-graham,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-26,2,bluesky,lectura-el-demonio-de-la-depresion-andrew-solomon,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n5loktgxmt2l
+2026-12-26,2,mastodon,lectura-la-era-del-capitalismo-de-la-vigilancia-shoshana-zuboff,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-26,2,instagram,lectura-la-bola-de-nieve-warren-buffett-y-el-negocio-de-la-vida-alice-schroede,ok,18146510425616727
+2026-12-26,2,facebook,lectura-el-viento-conoce-mi-nombre-isabel-allende,ok,1492936676296483
+2026-12-26,2,pinterest,lectura-la-cancion-de-aquiles-madeline-miller,feed,
