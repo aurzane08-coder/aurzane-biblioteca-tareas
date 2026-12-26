@@ -913,7 +913,7 @@
   var css = 'https://aurzane.com/aurzane-ds.css?v=h9e6e4636';
   if (d.readyState === 'loading' && d.currentScript && d.currentScript.parentNode === d.head) d.write('<link rel="stylesheet" href="' + css + '" data-azds="1">');
   else { var l = d.createElement('link'); l.rel = 'stylesheet'; l.href = css; l.setAttribute('data-azds', '1'); (d.head || d.documentElement).appendChild(l); }
-  var s = d.createElement('script'); s.src = 'https://aurzane.com/aurzane-ds.js?v=hfa2d9ad3'; s.defer = true; s.setAttribute('data-azds', '1');
+  var s = d.createElement('script'); s.src = 'https://aurzane.com/aurzane-ds.js?v=had6b4212'; s.defer = true; s.setAttribute('data-azds', '1');
   (d.head || d.documentElement).appendChild(s);
 })(document);
 
