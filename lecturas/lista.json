@@ -736,10 +736,14 @@
    "san manuel bueno martir resumen y analisis",
    "analisis literario de san manuel bueno martir"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-26",
   "wd_no": "2026-12-21",
   "saltar_hasta": "2026-12-26",
-  "t_en": "San Manuel Bueno, Martyr"
+  "t_en": "San Manuel Bueno, Martyr",
+  "dem_en": 1,
+  "busquedas_en": [
+   "san manuel bueno martyr summary"
+  ]
  },
  "luces-de-bohemia": {
   "t": "Luces de bohemia",
@@ -1570,10 +1574,20 @@
    "el cuarto de atras analisis literario",
    "carmen martin gaite el cuarto de atras analisis"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-26",
   "wd": "Q5824548",
   "saltar_hasta": "2026-12-26",
-  "t_en": "The Back Room"
+  "t_en": "The Back Room",
+  "dem_en": 7,
+  "busquedas_en": [
+   "the back room movie summary",
+   "the back room zora neale hurston summary",
+   "the back room characters",
+   "the back room cast",
+   "the back room movie characters",
+   "the small back room cast",
+   "the back room movie cast"
+  ]
  },
  "los-girasoles-ciegos": {
   "t": "Los girasoles ciegos",
@@ -5140,10 +5154,12 @@
    "polvo y ceniza personajes",
    "polvo y ceniza resumen por capítulos"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-26",
   "wd_no": "2026-12-21",
   "saltar_hasta": "2026-12-26",
-  "t_en": "Polvo y ceniza"
+  "t_en": "Polvo y ceniza",
+  "dem_en": 0,
+  "busquedas_en": []
  },
  "maria": {
   "t": "María",
