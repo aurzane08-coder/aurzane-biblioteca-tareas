@@ -1,70 +1,5 @@
 [
  {
-  "consulta": "volar sobre el pantano",
-  "titulo": "Guía de lectura y reflexión de Volar sobre el pantano para jóvenes",
-  "mundo": "learn",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "DOM",
-  "pais_nombre": "República Dominicana",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "un grito desesperado carlos cuauhtémoc sánchez",
-  "titulo": "Análisis psicológico de Un grito desesperado y claves para estudiantes",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "DOM",
-  "pais_nombre": "República Dominicana",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-03"
- },
- {
-  "consulta": "doble grado en derecho y ade notas de corte",
-  "titulo": "Doble Grado en Derecho y ADE: Notas de Corte y Salidas Profesionales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "grau audiologia general",
-  "titulo": "Grado en Audiología General: Qué es, Asignaturas y Salidas Laborales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "estudios de licenciatura en parís",
-  "titulo": "Estudiar en París: Guía para cursar una licenciatura en Francia",
-  "mundo": "learn",
-  "test": "",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "carreras tecnicas",
-  "titulo": "Carreras técnicas en Estados Unidos: Opciones y salidas laborales",
-  "mundo": "build",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "USA",
-  "pais_nombre": "Estados Unidos (hispanohablantes)",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "estudiar en estados unidos desde argentina",
-  "titulo": "Cómo estudiar en universidades de Estados Unidos desde Argentina",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-12-04"
- },
- {
   "consulta": "ansiedad por examenes finales universidad",
   "titulo": "Cómo superar la ansiedad por exámenes en la facultad en Argentina",
   "mundo": "mind",
@@ -1834,5 +1769,78 @@
   "pais_nombre": "Guatemala",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-25"
+ },
+ {
+  "consulta": "presupuesto reforma piso 80 metros",
+  "titulo": "Presupuesto para reformar un piso de 80 m²: desglose y costes reales",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "de que trata habitos atomicos",
+  "titulo": "Hábitos atómicos en Honduras: cómo aplicarlos al estudio y la vida",
+  "mundo": "learn",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "razones para seguir viviendo",
+  "titulo": "Razones para seguir viviendo: entender la salud mental en Honduras",
+  "mundo": "mind",
+  "test": "depresion",
+  "oferta": "test",
+  "pais": "HND",
+  "pais_nombre": "Honduras",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "libros sobre duelo",
+  "titulo": "Cómo afrontar la pérdida: libros clave sobre duelo en Puerto Rico",
+  "mundo": "mind",
+  "test": "depresion",
+  "oferta": "libros",
+  "pais": "PRI",
+  "pais_nombre": "Puerto Rico",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "el cuerpo lleva la cuenta",
+  "titulo": "Sanar el trauma: qué nos enseña El cuerpo lleva la cuenta",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "PRI",
+  "pais_nombre": "Puerto Rico",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "el cuerpo lleva la cuenta",
+  "titulo": "Cómo sanar el trauma en Cuba: Claves de 'El cuerpo lleva la cuenta'",
+  "mundo": "mind",
+  "test": "estres",
+  "oferta": "libros",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "el derecho a decir no",
+  "titulo": "Asertividad y límites sanos: Guía práctica para aplicar en Cuba",
+  "mundo": "live",
+  "test": "autoestima",
+  "oferta": "test",
+  "pais": "CUB",
+  "pais_nombre": "Cuba",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-26"
  }
 ]
