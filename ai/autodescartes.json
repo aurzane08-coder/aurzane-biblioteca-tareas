@@ -1,6 +1,35 @@
 [
  {
   "fecha": "2026-12-26",
+  "id": "oa-W7254212969",
+  "tipo": "libro",
+  "titulo": "Artificial Intelligence and the Colonization of Subjectivity: Ideological Neutrality, Psychic Capture, and the Erosion of Human Autonomy",
+  "url": "https://philarchive.org/rec/NIAAIA",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-26",
+  "id": "oa-W7254174496",
+  "tipo": "libro",
+  "titulo": "The Productive Ontological Gap",
+  "url": "https://philarchive.org/rec/NIATPO-11",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-26",
+  "id": "ia-btt-2027-q1-lms-course-modules-school-counseling-supervision-oer",
+  "tipo": "libro",
+  "titulo": "2027 Q1 Counseling, Psychology & School Counseling LMS Course Modules (.imscc, CC BY 4.0)",
+  "url": "https://archive.org/details/btt-2027-q1-lms-course-modules-school-counseling-supervision-oer",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-2027-q1-lms-course-modules-school-counseling-supervision-oer/BTT-2027-Q1-LMS-"
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
   "id": "ia-review-of-psychopedagogy-v11-n1-2022",
   "tipo": "libro",
   "titulo": "Review of Psychopedagogy, Vol. 11 No. 1 (2022)",
@@ -3224,39 +3253,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://libros.ubu.es/servpubu-acceso-abierto/catalog/download/112/119/135"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-desarrollo-positivo-adolescente-que-papel-tiene",
-  "tipo": "libro",
-  "titulo": "Desarrollo positivo adolescente: ¿qué papel tiene la inteligencia emocional, el estilo de afrontamiento y la asertividad en la prevención del consumo de cannabi",
-  "url": "https://archive.org/details/aurzane-bib-desarrollo-positivo-adolescente-que-papel-tiene",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 27 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-desarrollo-positivo-adolescente-que-papel-tiene/desarrollo-positivo-a"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-que-papel-juega-autorregulacion-aprendizaje-comportamiento",
-  "tipo": "libro",
-  "titulo": "¿Qué papel juega la autorregulación en el aprendizaje y comportamiento del estudiante?",
-  "url": "https://archive.org/details/aurzane-bib-que-papel-juega-autorregulacion-aprendizaje-comportamiento",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-que-papel-juega-autorregulacion-aprendizaje-comportamiento/que-papel-"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-estrategias-innovacion-apoyo-social-familias-voluntariado",
-  "tipo": "libro",
-  "titulo": "Estrategias de innovación para el apoyo social de las familias. Voluntariado, mentoría y e-parenting",
-  "url": "https://archive.org/details/aurzane-bib-estrategias-innovacion-apoyo-social-familias-voluntariado",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 33 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-estrategias-innovacion-apoyo-social-familias-voluntariado/estrategias"
   ]
  }
 ]
