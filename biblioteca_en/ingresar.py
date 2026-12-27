@@ -194,7 +194,7 @@ body{background:var(--lb-fondo);color:var(--lb-tinta);margin:0;font-family:"Inst
 main.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
 main h1,main h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;color:var(--lb-tinta)}main p,main li{line-height:1.6}
 main a{color:var(--lb-acc)}
-html[data-tema="oscuro"] .lb-cat,html[data-tema="oscuro"] .lb-ficha,html[data-tema="oscuro"] .lb-subs,html[data-tema="oscuro"] .lb-why,html[data-tema="oscuro"] .lb-libro,html[data-tema="oscuro"] section{--t2:var(--t)}
+html[data-tema="oscuro"] [style*="--t:"]{--t2:var(--t)!important}
 .lb-hero{position:relative;color:#F7F4EC;border-radius:22px;overflow:hidden;padding:46px 34px;margin:18px auto 26px;background-size:cover;background-position:center}
 .lb-hero h1{font-family:"Bodoni Moda",serif;font-size:clamp(1.9rem,4vw,2.6rem);margin:.1em 0 .3em;color:#F7F4EC}.lb-hero p{max-width:62ch;font-size:1.02rem;line-height:1.6;color:#F7F4EC}
 .lb-hero small{position:absolute;right:14px;bottom:8px;font-size:.7rem;opacity:.75}.lb-miga{color:#F7F4EC;opacity:.85;text-decoration:none;font-weight:600}
@@ -305,7 +305,7 @@ def pagina_indice(todos):
             + f'<section class="lb-hero" style="background-image:linear-gradient(100deg,rgba(15,36,29,.95),rgba(15,36,29,.5)),url(\'{f}\')"><a class="lb-miga" href="https://aurzane.com/biblioteca/">Biblioteca AURZANE en español</a>'
             + f'<h1>AURZANE Library</h1><p>{abajo(len(todos))} free books in English to read online, chapter by chapter, without signing up. Classics of fiction, poetry, drama, history, philosophy and science, each one with its own guide: what it is about, who will enjoy it and why it is worth reading today.</p><small>Photo: {E(a)} / Unsplash</small></section>'
             + '<h2>Browse by category</h2><div class="lb-cats">'
-            + ''.join(f'<a class="lb-cat" style="{col(c["id"])}" href="/en/library/{c["id"]}/"><b>{E(c["en"])}</b><span>{abajo(len(por_cat[c["id"]]))} books</span></a>' for c in cats)
+            + ''.join(f'<a class="lb-cat" style="{col(c["id"])}" href="/en/library/{c["id"]}/"><b>{E(c["en"])}</b><span>{abajo(len(por_cat[c["id"]]))} {"book" if len(por_cat[c["id"]]) == 1 else "books"}</span></a>' for c in cats)
             + '</div><h2>Recently added</h2><div class="lb-grid">' + ''.join(tarjeta(r) for r in nuevos) + '</div>' + PIE)
 
 
@@ -316,7 +316,7 @@ def pagina_cat(c, todos, sub=None):
     url = f'{URL}{c["id"]}/' + (f'{slug(SUB_EN[sub])}/' if sub else '')
     i = [x['id'] for x in J['categorias']].index(c['id']); f, a = foto(i + (sub or 0))
     subs = ''.join(f'<a href="/en/library/{c["id"]}/{slug(SUB_EN[n])}/"{" aria-current=\"page\"" if n == sub else ""}>{E(SUB_EN[n])}</a>' for n in ns)
-    intro = (f'{abajo(len(libros))} free books in {nombre.lower()}, all in the public domain and ready to read online. ' + (f'Here you will find {c["en"].lower()} classics, each with its own guide.' if not sub else
+    intro = (f'{abajo(len(libros))} free {"book" if len(libros) == 1 else "books"} in {nombre.lower()}, all in the public domain and ready to read online. ' + (f'Here you will find {c["en"].lower()} classics, each with its own guide.' if not sub else
              f'Part of our {c["en"]} collection. Pick a book to see what it is about, who it is for and why it is still worth reading.'))
     return (cabeza(f'{nombre}: free books to read online | AURZANE Library', intro[:155], url, f)
             + f'<section class="lb-hero" style="background-image:linear-gradient(100deg,rgba(15,36,29,.95),rgba(15,36,29,.5)),url(\'{f}\')"><a class="lb-miga" href="/en/library/' + (f'{c["id"]}/">{E(c["en"])}' if sub else '">Library') + '</a>'
