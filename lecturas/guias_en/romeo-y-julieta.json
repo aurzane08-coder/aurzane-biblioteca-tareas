@@ -1,0 +1,138 @@
+{
+ "genero": "Drama (Tragedy)",
+ "movimiento": "Renaissance / Elizabethan theatre",
+ "breve": "In the Italian city of Verona, the Montague and Capulet families maintain an ancient hatred that stains the streets with blood. Romeo Montague secretly attends a Capulet party and falls madly in love with Juliet, the only daughter of his enemies. She returns his love and both decide to marry in secret with the help of Friar Lawrence, hoping to reconcile their families. However, violence breaks out when Juliet's cousin Tybalt kills Romeo's friend Mercutio. In revenge, Romeo kills Tybalt and is banished from the city. Faced with her father's command to marry Count Paris, Juliet takes a potion devised by the friar that simulates her death. A communication failure prevents Romeo from learning of the plan; upon seeing his beloved in the tomb, he consumes a lethal poison. Upon waking and finding him dead, Juliet commits suicide with Romeo's dagger. Grief finally unites both families in peace.",
+ "partes": [
+  {
+   "titulo": "Act I: The Inopportune Meeting",
+   "texto": "Presents the street brawling between the servants of the Montagues and the Capulets, quelled by Prince Escalus. Romeo suffers from unrequited love until his friends convince him to attend the Capulet ball in disguise. There he meets Juliet and love at first sight is immediate between them. Upon discovering each other's identity, they understand the gravity of the danger they face, but desire and mutual fascination are already inevitable."
+  },
+  {
+   "titulo": "Act II: The Promise and the Secret Marriage",
+   "texto": "Includes the famous balcony scene, where the two young people openly declare their passion and decide to unite in marriage. With the mediation of Juliet's nurse and the complicity of Friar Lawrence, who sees this union as an opportunity to eradicate the hatred between the two noble houses, the couple holds a clandestine wedding the following day. Love is presented as an overwhelming and secret force."
+  },
+  {
+   "titulo": "Act III: Tragedy Unleashed",
+   "texto": "Marks the tragic turning point of the play. Tybalt challenges Romeo, but Romeo refuses to fight because he is married to Juliet. Mercutio intervenes and dies at Tybalt's hands. In a fit of anger and rage, Romeo kills Tybalt, which leads to his banishment decreed by the prince. After consummating their marriage on a secret night, Romeo flees to Mantua while Juliet's parents force her to marry Count Paris."
+  },
+  {
+   "titulo": "Act IV: The Desperate Plan",
+   "texto": "Faced with the anguish of being forced into bigamy, Juliet turns to Friar Lawrence. The religious man gives her a secret elixir that will keep her plunged in a deathlike trance for forty-two hours. The young woman ingests the substance the night before the wedding with Paris. The next morning, her family finds her lifeless body, cancels the marriage, and places her remains in the family vault."
+  },
+  {
+   "titulo": "Act V: The Fatal Denouement in the Crypt",
+   "texto": "The friar's letter explaining the plan to Romeo goes astray due to an epidemic. Romeo receives false news of Juliet's death, buys a mortal poison, and travels to Verona. After killing Paris at the gates of the tomb, he drinks the potion and dies beside Juliet. She wakes up, sees Romeo's corpse, and stabs herself. Horror finally unites the rivals."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Romeo Montague",
+   "texto": "Young nobleman characterized by his passionate and impulsive temperament. He shifts from a melancholic and idealized infatuation at the beginning to an absolute vital commitment to Juliet. His inability to manage extreme emotions leads him to make hasty decisions with tragic consequences."
+  },
+  {
+   "nombre": "Juliet Capulet",
+   "texto": "Girl of almost fourteen who matures vertiginously throughout the play. Initially obedient, she transforms her naivety into bravery and cunning to defend her emotional autonomy. Her determination to control her own destiny defies the harsh patriarchal impositions of her time."
+  },
+  {
+   "nombre": "Friar Lawrence",
+   "texto": "Franciscan friar who acts as confidant, mentor, and guide to the couple. He conceives the secret wedding as a social pacification strategy. Although he acts with good intentions, his complex plans and excessive confidence in chance trigger the fatal outcome."
+  },
+  {
+   "nombre": "Tybalt Capulet",
+   "texto": "Juliet's cousin, defined by a bellicose, inflexible character obsessed with family honor. His inability to tolerate the presence of the Montagues and his desire for revenge trigger the spiral of violence that destroys Verona's peace."
+  },
+  {
+   "nombre": "Mercutio",
+   "texto": "Romeo's close friend, characterized by his biting wit, unpredictable temperament, and skeptical view of love. His tragic death marks the turning point where initial comedy definitively transforms into irretrievable tragedy."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Passionate Love and Youthful Impulsivity",
+   "texto": "The play explores the overwhelming force of adolescent love, capable of eclipsing reason and provoking impetuous acts. This extreme passion operates as a catalyst that accelerates time and leads to making rushed decisions without weighing the real consequences."
+  },
+  {
+   "tema": "Inherited Hatred and Collective Violence",
+   "texto": "The historical rivalry between the Montagues and the Capulets evidences how social prejudices and grudges transmitted across generations destroy the community fabric. The absurd confrontation devours the youngest and most innocent members of both families."
+  },
+  {
+   "tema": "Fate Versus Free Will",
+   "texto": "Shakespeare poses the conflict between the forces of uncontrollable chance and individual decisions. Unfortunate events, such as delayed letters or bad coincidences, suggest the presence of an inescapable fatality that conditions human life."
+  },
+  {
+   "tema": "Generational Conflict and Patriarchy",
+   "texto": "The text shows the incomprehension between parents, focused on political alliances and social status, and children, who seek personal fulfillment. The authoritarian dominance of the father figure limits freedom of choice and renders youth emotional needs invisible."
+  }
+ ],
+ "contexto": "William Shakespeare wrote this tragedy towards the end of the sixteenth century, in the midst of the English Renaissance during the reign of Elizabeth I. The theatre of the era was a massive space where different social classes coexisted. The play draws on previous Italian tales, but Shakespeare transforms the popular story into a masterpiece by humanizing the characters and employing dazzling poetry. Understanding this context helps gauge the play's audacity: it challenged conventions regarding arranged marriages of the nobility and introduced a profound reflection on the dire consequences of civil wars and dynastic disputes.",
+ "estilo": "The play is a theatrical drama structured in five acts that combines blank verse with prose and elaborate poetic forms such as the sonnet. Shakespeare uses dramatic contrast, moving rapidly from festive comedy to absolute tragedy. Notable is the use of dramatic irony, since the audience knows the tragic destiny revealed by the prologue, in addition to brilliant metaphors based on light, darkness, and time.",
+ "psico": "From the psychology of development, the play illustrates the immaturity of the prefrontal cortex in adolescence, an area linked to impulse control and risk assessment. Romeo and Juliet experience intense surges of dopamine and oxytocin, typical of early infatuation, which clouds critical judgment. Furthermore, the hostile environment generates tunnel vision where suicide is mistakenly perceived as the only escape route. The conflict evidences the phenomenon of group polarization: hatred between lineages blinds individuals, reinforcing defensive identities that prevent empathy and favor reactive violence.",
+ "examen": [
+  [
+   "What role does the prologue play in the development of the play?",
+   "The prologue, recited by the Chorus, fulfills the function of warning the spectator about the tragic end of the protagonists before the action begins. This strategy generates dramatic irony, since the audience contemplates the impulsive decisions of the characters knowing beforehand that fatality will mark the inevitable outcome of their love story."
+  ],
+  [
+   "How does Mercutio's death influence the plot structure?",
+   "Mercutio's death is the turning point where the play abandons comedic tones and plunges fully into tragedy. It breaks Romeo's apparent neutrality, who driven by rage and honor kills Tybalt, causing his immediate banishment from Verona and precipitating the collapse of the initial plan."
+  ],
+  [
+   "Why does the plan devised by Friar Lawrence fail?",
+   "The plan fails mainly due to communication failures aggravated by chance. An epidemic prevents the messenger friar from delivering the explanatory letter to Romeo in Mantua. Romeo receives incomplete news about Juliet's death, which causes his hasty return and consumes the fatal outcome before she wakes up."
+  ],
+  [
+   "In what way does generational conflict manifest in the play?",
+   "The conflict manifests in Lord Capulet's insistence on arranging Juliet's marriage to Paris, ignoring his daughter's will. Facing the authoritarian and traditional model of the parents, the young generation tries to affirm its emotional autonomy, finding in secrecy and rebellion its only alternative."
+  ],
+  [
+   "Analyze the symbolism of the contrast between light and darkness in the play.",
+   "Light represents idealized beauty and Juliet's presence for Romeo, but it also symbolizes the danger of day, where vigilante society pursues their love. Darkness acts as an intimate refuge where the lovers can love each other in secret, inverting the conventional symbolism of night."
+  ],
+  [
+   "What consequences does the tragic outcome have for the society of Verona?",
+   "The suicide of Romeo and Juliet exposes the devastation caused by sterile disputes. Upon discovering the corpses of their children, Montague and Capulet understand the futility of their confrontation, agree to peace, and erect golden statues in their memory, founding social reconciliation upon an irreparable loss."
+  ]
+ ],
+ "actividades": [
+  "Hold a guided class debate evaluating whether the tragedy was the product of inevitable chance or the irresponsible decisions of the protagonists.",
+  "Draft in pairs the letter that Friar Lawrence should have sent to Romeo, ensuring the clear transmission of the plan.",
+  "Dramatize in small groups the balcony scene adapting the original language to contemporary youth expressions.",
+  "Develop a conceptual map connecting the kinship relations, alliances, and enmities between the Montague and Capulet houses."
+ ],
+ "hoja": [
+  "Do you think the love between Romeo and Juliet would have endured had they managed to escape Verona together? Justify your answer considering the evolution of their characters.",
+  "Analyze Friar Lawrence's responsibility in the tragic outcome of the play. Did he act with prudence or imprudence?",
+  "Compare Tybalt's attitude with Mercutio's regarding violence and family honor.",
+  "Explain how Juliet reacts to her father's command to marry Paris and what this reveals about her personal transformation.",
+  "In what way does inherited hatred between families affect the youngest members who did not start the conflict?",
+  "If you could change a single decision of any character to avoid the tragedy, which one would you choose and how would it alter the story?"
+ ],
+ "faq": [
+  [
+   "romeo and juliet summary",
+   "In the beginning, two enemy families in Verona fuel their hatred while Romeo and Juliet fall in love at a dance. In the development, they marry in secret, but the deaths of Mercutio and Tybalt cause Romeo's banishment. In the end, a communication error leads both to suicide, achieving the final reconciliation of their families."
+  ],
+  [
+   "romeo and juliet characters",
+   "The main characters are Romeo Montague, passionate and impulsive; Juliet Capulet, a determined and brave young woman; Friar Lawrence, a well-intentioned but imprudent religious man; Tybalt, Juliet's enraged and bellicose cousin; and Mercutio, Romeo's sarcastic and witty friend whose death triggers the tragedy."
+  ],
+  [
+   "romeo and juliet summary by act",
+   "The play is divided into five acts: in Act 1 they meet at the dance; in Act 2 they celebrate their secret wedding; in Act 3 Romeo kills Tybalt and is banished; in Act 4 Juliet fakes her death with a potion; and in Act 5 Romeo believes her dead and both commit suicide."
+  ],
+  [
+   "romeo and juliet summary sparknotes",
+   "Film adaptations usually maintain the original plot but modify the setting, era, and aesthetics. While Shakespeare's text is a theatrical piece in sixteenth-century verse, modern films adjust the dialogue and accelerate the visual rhythm while maintaining the central tragic conflict."
+  ]
+ ],
+ "t": "Romeo and Juliet",
+ "a": "William Shakespeare",
+ "anio": "1597",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-27"
+}
