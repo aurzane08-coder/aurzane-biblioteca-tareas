@@ -2130,7 +2130,7 @@ def ficha(u, vecinas):
     if _ret and not DEVOLVER:
         fina = True; RET_FUERA.append(url)
     # textos propios (IA): primero las mejorables que ya ven en Google, después las retenidas y el resto de mejorables y casi iguales
-    if not _txt and (url in DUP_TODAS or url in FUERA_D or _ret or url in MEJORABLES_Q) and u.get('estado') in (None, '', 'licenciada'):
+    if not _txt and (url in DUP_TODAS or url in FUERA_D or _ret or url in MEJORABLES_Q or (NUCLEO_ON and url not in NUCLEO)) and u.get('estado') in (None, '', 'licenciada'):   # 27/12/2026: también las que quedan fuera del núcleo, para que vuelvan con texto propio
         HECHOS_PEND[url] = {'nombre': u['nombre'], 'pais': p, 'lugar': lugar, 'tipo': u.get('tipo_txt') or '', 'ies': u.get('tipo_ies') or '',
                             'oferta': oferta(u) if n else '', 'anio': u['extra'].get('anio') or '', 'en_linea': bool(u['extra'].get('en_linea')),
                             'misma_ciudad': len(vecinas), 'vecinas': [v['nombre'] for v in vecinas[:5]], 'imp': IMP_Q.get(url, 0),
@@ -3061,7 +3061,7 @@ def _prio(x):
     url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]
     return (-h['imp'], 0 if url in NUCLEO else 1, 0 if h.get('mejorable') and h['imp'] else 3 if h.get('ya_valiosa') else 1 if h.get('retenida') else 2,
             _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or '') - len(h.get('analisis') or ''))
-_pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
+_pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:9000])   # 27/12/2026: cola grande para escribir todas las fichas por tandas
 json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('fichas casi iguales fuera de Google hasta tener texto propio:', len(FUERA_D), '· con texto propio:', len(TEXTOS), '· pendientes de texto:', len(HECHOS_PEND))
 print('retenidas hasta la respuesta de AdSense (univ/data/retenidas_adsense.json):', len(RETENIDAS), '· devolver:', DEVOLVER, '· fuera ahora:', len(RET_FUERA), '· vuelven a Google por estar ya valiosas:', len(RET_VUELVEN))
