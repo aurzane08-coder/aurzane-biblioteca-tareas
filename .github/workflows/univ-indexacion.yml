@@ -1,0 +1,37 @@
+name: "NEXUS: qué páginas tiene Google"
+# 27/12/2026: inspección de URL de Search Console, hasta 1.800 páginas de NEXUS al día (univ/indexacion.py). Solo lectura.
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    paths: ['univ/indexacion.py']
+  workflow_dispatch:
+    inputs:
+      limite: { description: 'URL a inspeccionar', default: '1800' }
+permissions: { contents: write }
+concurrency: univ-indexacion
+jobs:
+  inspeccionar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      LIMITE: ${{ inputs.limite || (github.event_name == 'push' && '300' || '1800') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u univ/indexacion.py
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add univ/data/indexacion.json univ/data/indexacion.md 2>/dev/null; git commit -qm "NEXUS: estado de indexación en Google" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
