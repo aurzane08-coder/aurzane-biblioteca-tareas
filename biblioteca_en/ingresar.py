@@ -224,6 +224,12 @@ html[data-tema="oscuro"] [style*="--t:"]{--t2:var(--t)!important}
 .lb-banda h2{color:#F7F4EC!important;margin:0 0 6px}.lb-banda p{max-width:60ch;margin:0 0 6px}.lb-banda small{position:absolute;right:14px;bottom:8px;font-size:.7rem;opacity:.75}
 .lb-banda .lb-btn{background:#F7F4EC;color:#0E1513!important}
 main h2{margin:1.4em 0 .5em}
+html,body{overflow-x:clip}
+.lb-dos{padding:18px;border-radius:24px;background:color-mix(in srgb,var(--t) 26%,var(--lb-fondo))}
+.lb-subs{padding:14px;border-radius:18px;background:color-mix(in srgb,var(--t) 20%,var(--lb-tarj));border-left:5px solid var(--t2)}
+.lb-miga,.lb-miga2 a{display:inline-block;padding:10px 0;min-height:40px;box-sizing:border-box}
+html[data-tema="oscuro"] .lb-chips span{background:rgba(0,0,0,.32)}
+footer.site{color:#E4E1D8}footer.site a{color:#F7F4EC!important;text-decoration:none}footer.site a:hover{text-decoration:underline}
 '''
 FOTOS = [('photo-1507842217343-583bb7270b66', 'Giammarco Boscaro'), ('photo-1481627834876-b7833e8f5570', 'Iñaki del Olmo'), ('photo-1512820790803-83ca734da794', 'Kimberly Farmer'),
          ('photo-1519682337058-a94d519337bc', 'Jaredd Craig'), ('photo-1495446815901-a7297e633e8d', 'Thought Catalog'), ('photo-1524578271613-d550eacf6090', 'Clarissa Watson')]
