@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """AURZANE Library in English, fase 2 (27/12/2026, pedida por Adrian). Entra sola, por tandas, cada noche.
 De los candidatos de biblioteca_en/candidatos.json (cosechar.py) toma primero los clásicos de Proyecto Gutenberg más leídos y, por cada libro:
-  1. Comprueba en Gutendex que es de dominio público también en Europa: todos los autores murieron hace más de 70 años
+  1. Comprueba en el catálogo de Proyecto Gutenberg que es de dominio público también en Europa: todos los autores murieron hace más de 70 años
      (o, si no consta la muerte, nacieron antes de 1850). Si no, se descarta.
   2. La IA lo coloca en la jerarquía de la biblioteca (biblioteca/jerarquia.json: categoría > subcategoría) y escribe una ficha
      propia en inglés (de qué trata, para quién es, por qué leerlo). Así cada página aporta texto propio, no copiado.
@@ -114,7 +114,33 @@ Answer ONLY JSON: {{"sub": main subcategory number, "sub2": second subcategory n
     return d
 
 
+def cargar_catalogo():
+    import csv, io
+    t = http('https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv', t=180)
+    cat = {}
+    for f in csv.DictReader(io.StringIO(t)):
+        if f.get('Type') != 'Text': continue
+        aut = []
+        for x in (f.get('Authors') or '').split(';'):
+            x = x.strip()
+            if not x or re.search(r'\[(Editor|Translator|Illustrator|Contributor|Commentator|Compiler)', x): continue
+            x = re.sub(r'\s*\[[^\]]*\]', '', x)
+            m = re.search(r',\s*(\d{3,4})?\??\s*-\s*(\d{3,4})?\??\s*$', x)
+            nac, mue = (int(m.group(1)) if m and m.group(1) else None), (int(m.group(2)) if m and m.group(2) else None)
+            if re.search(r'BCE?\b', x): nac, mue = -1, -1
+            nom = re.sub(r',\s*[\d?\s\-BCE]+$', '', x).strip()
+            if ',' in nom: ap, n_ = nom.split(',', 1); nom = f'{n_.strip()} {ap.strip()}'
+            aut.append({'name': nom, 'birth_year': nac, 'death_year': mue})
+        cat[f['Text#']] = {'languages': [l.strip() for l in (f.get('Language') or '').split(';')], 'authors': aut,
+                           'subjects': [x.strip() for x in (f.get('Subjects') or '').split(';') if x.strip()],
+                           'bookshelves': [x.strip() for x in (f.get('Bookshelves') or '').split(';') if x.strip()]}
+    print('catálogo de Gutenberg:', len(cat))
+    return cat
+
+
 def ingresar():
+    global CATALOGO
+    CATALOGO = cargar_catalogo()
     cand = leer(CAND, {}); ing = leer(ING, {})
     gut = sorted([(k, v) for k, v in cand.items() if v.get('fuente') == 'Project Gutenberg' and k not in ing],
                  key=lambda kv: -(kv[1].get('descargas') or 0))
@@ -123,18 +149,15 @@ def ingresar():
         if hechos >= MAX or fallos >= 8 or time.time() > fin: break
         gid = re.search(r'/ebooks/(\d+)', c.get('url', '')); gid = gid and gid.group(1)
         if not gid: ing[k] = {'descartado': 'sin id'}; continue
-        try: meta = json.loads(http(f'https://gutendex.com/books/{gid}/', t=30))
-        except Exception as e: print('  gutendex', gid, str(e)[:60]); fallos += 1; time.sleep(3); continue
-        fallos = 0
-        if 'en' not in (meta.get('languages') or []): ing[k] = {'descartado': 'no es inglés'}; continue
-        aut = meta.get('authors') or []
+        meta = CATALOGO.get(gid)
+        if not meta: ing[k] = {'descartado': 'no está en el catálogo'}; continue
+        if 'en' not in meta['languages']: ing[k] = {'descartado': 'no es inglés'}; continue
+        aut = meta['authors']
         ok = bool(aut) and all((a.get('death_year') is not None and a['death_year'] <= LIMITE_MUERTE) or (a.get('death_year') is None and (a.get('birth_year') or 9999) < 1850) for a in aut)
         if not ok: ing[k] = {'descartado': 'no consta dominio público en Europa'}; continue
-        fm = meta.get('formats') or {}
-        u_txt = next((u for t_, u in fm.items() if t_.startswith('text/plain') and not u.endswith('.zip')), None)
-        if not u_txt: ing[k] = {'descartado': 'sin texto'}; continue
-        try: texto = limpiar_gutenberg(http(u_txt, t=90))
-        except Exception as e: print('  texto', gid, str(e)[:60]); continue
+        u_txt = f'https://www.gutenberg.org/cache/epub/{gid}/pg{gid}.txt'
+        try: texto = limpiar_gutenberg(http(u_txt, t=90)); fallos = 0
+        except Exception as e: print('  texto', gid, str(e)[:60]); fallos += 1; time.sleep(3); continue
         pal = len(texto.split())
         if pal < 3000: ing[k] = {'descartado': 'demasiado corto'}; continue
         d = clasificar(c, meta)
@@ -143,10 +166,9 @@ def ingresar():
         if any(v.get('slug') == s for v in ing.values()): s = f'{s}-{gid}'
         caps = capitulos(texto)
         portada = ''
-        u_por = fm.get('image/jpeg')
-        if u_por:
+        if True:
             try:
-                b = http(u_por.replace('.small.', '.medium.'), binario=True)
+                b = http(f'https://www.gutenberg.org/cache/epub/{gid}/pg{gid}.cover.medium.jpg', binario=True)
                 if len(b) > 3000 and 'OK' in remoto_bin(f'mkdir -p {DIR}/covers && cat > {DIR}/covers/{s}.jpg && echo OK', b): portada = f'/en/library/covers/{s}.jpg'
             except Exception: pass
         rec = {'slug': s, 'gid': gid, 'titulo': d.get('title') or c['t'], 'subtitulo': d.get('subtitle') or '', 'autores': [a['name'] for a in aut],
