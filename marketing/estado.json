@@ -3277,13 +3277,13 @@
     "threads": "ovp"
    },
    "2": {
-    "telegram": "auto-aurzane-com-novedades",
-    "bluesky": "auto-aurzane-com-mapa",
-    "mastodon": "biblio-learn",
-    "instagram": "notas-corte",
-    "facebook": "universidades",
-    "threads": "biblio-build",
-    "pinterest": "biblio-nexus"
+    "telegram": "biblioteca",
+    "bluesky": "universidades",
+    "mastodon": "biblio-live",
+    "instagram": "articulos",
+    "facebook": "biblio-learn",
+    "threads": "notas-corte",
+    "pinterest": "biblio-mind"
    },
    "3": {
     "telegram": "frase-2be32cbe",
@@ -3367,6 +3367,57 @@
    "9": {
     "tiktok": "frase-dc0f8127",
     "youtube": "frase-05ac7760"
+   }
+  },
+  "2027-01-09": {
+   "1": {
+    "telegram": "test-autoestima",
+    "bluesky": "test-autocompasion",
+    "mastodon": "curso-metod",
+    "instagram": "test-tdah",
+    "facebook": "calc-hipoteca",
+    "threads": "test-habitos"
+   },
+   "2": {
+    "telegram": "guia-la-casa-de-los-espiritus",
+    "bluesky": "guia-martin-fierro",
+    "mastodon": "guia-las-aventuras-de-tom-sawyer",
+    "instagram": "guia-dona-barbara",
+    "facebook": "lectura-el-guion-robert-mckee",
+    "threads": "guia-el-perfume",
+    "pinterest": "guia-don-segundo-sombra"
+   },
+   "3": {
+    "telegram": "frase-99aee87f",
+    "bluesky": "frase-dc684661",
+    "mastodon": "frase-9adadb94",
+    "instagram": "frase-35ad5e94",
+    "facebook": "frase-e108282d",
+    "threads": "frase-114ab727",
+    "pinterest": "frase-b188cca5"
+   },
+   "4": {
+    "instagram": "cur-8eebad2d82",
+    "facebook": "frase-e108282d",
+    "youtube": "frase-a35f10b5",
+    "telegram": "cur-18be43c93f"
+   },
+   "5": {
+    "instagram": "cur-f291f21869",
+    "facebook": "cur-01c23828d6",
+    "youtube": "frase-4abfb4cd",
+    "telegram": "cur-f4ba22d80c"
+   },
+   "6": {
+    "youtube": "frase-18f80446"
+   },
+   "7": {
+    "tiktok": "frase-5593812e",
+    "youtube": "frase-a089b7eb"
+   },
+   "9": {
+    "tiktok": "frase-3e01c007",
+    "youtube": "frase-a8d7e10c"
    }
   }
  },

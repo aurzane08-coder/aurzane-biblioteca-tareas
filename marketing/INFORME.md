@@ -1,24 +1,24 @@
 # Informe de marketing
 
-Actualizado: 2026-12-26. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-27. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 251 | 95 |
-| bluesky | 164 | 896 |
-| mastodon | 164 | 880 |
-| instagram | 226 | 0 |
-| facebook | 225 | 324 |
+| telegram | 252 | 95 |
+| bluesky | 165 | 906 |
+| mastodon | 165 | 889 |
+| instagram | 227 | 0 |
+| facebook | 226 | 325 |
 | threads | 0 | 0 |
-| pinterest | 109 | 2 |
+| pinterest | 110 | 2 |
 
 ## Productos con más clics
 
 | Producto | Clics |
 |---|---|
 | test-tdah | 30 |
+| test-personalidad | 30 |
 | calc-hipoteca | 30 |
-| test-personalidad | 29 |
 | test-habitos | 29 |
 | test-ansiedad | 29 |
 | test-sueno | 28 |

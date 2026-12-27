@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26",
+ "generado": "2026-12-27",
  "productos": [
   {
    "id": "test-personalidad",
@@ -19546,6 +19546,76 @@
    "img": null,
    "emoji": "📖",
    "alta": "2026-10-26"
+  },
+  {
+   "id": "amazon-lecturas-escolares",
+   "tipo": "libro",
+   "mundo": "aurzane",
+   "origen": "amazon",
+   "url": "https://amzn.to/3VN3w70",
+   "titulo": "Lecturas escolares: la lista de AURZANE en Amazon",
+   "autor": "AURZANE",
+   "ganchos": [
+    "Las lecturas del cole, en una sola lista",
+    "¿Qué libros mandan leer en el instituto?",
+    "Lecturas escolares elegidas por un psicólogo"
+   ],
+   "texto": "Los libros que más se leen en el colegio y el instituto, reunidos en una lista. La guía de lectura de cada uno está gratis en aurzane.com.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Libros",
+    "QueLeer"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "amazon-estudiar-mejor",
+   "tipo": "libro",
+   "mundo": "learn",
+   "origen": "amazon",
+   "url": "https://www.amazon.es/shop/z5464099v/list/36G18K80VGAU9?tag=z5464099v-21",
+   "titulo": "Estudiar mejor: la lista de AURZANE en Amazon",
+   "autor": "AURZANE",
+   "ganchos": [
+    "Material para estudiar mejor, según la ciencia",
+    "Lo que de verdad ayuda a concentrarse",
+    "Tu escritorio de estudio, en una lista"
+   ],
+   "texto": "Libros y material para estudiar con técnicas que funcionan: concentración, organización y descanso. Más técnicas de estudio gratis en aurzane.com.",
+   "hashtags": [
+    "TecnicasDeEstudio",
+    "Estudiar",
+    "PAU"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📝",
+   "alta": "2026-12-22"
+  },
+  {
+   "id": "amazon-tienda",
+   "tipo": "libro",
+   "mundo": "aurzane",
+   "origen": "amazon",
+   "url": "https://www.amazon.es/shop/z5464099v?tag=z5464099v-21",
+   "titulo": "La tienda de AURZANE en Amazon",
+   "autor": "AURZANE",
+   "ganchos": [
+    "Lo que recomendamos, en un solo sitio",
+    "Libros y material elegidos por un psicólogo"
+   ],
+   "texto": "Lecturas escolares, material de estudio y libros de psicología y bienestar elegidos para AURZANE.",
+   "hashtags": [
+    "Libros",
+    "Recomendados"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "🛍️",
+   "alta": "2026-12-22"
   },
   {
    "id": "lectura-el-invierno-del-mundo-ken-follett",
@@ -62646,48 +62716,6 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
-  },
-  {
-   "id": "auto-aurzane-com-novedades",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/novedades/",
-   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-   "ganchos": [
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
-    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
-   ],
-   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-21"
-  },
-  {
-   "id": "auto-aurzane-com-mapa",
-   "tipo": "seccion",
-   "mundo": "aurzane",
-   "origen": "sitemap",
-   "url": "https://aurzane.com/mapa/",
-   "titulo": "Mapa de AURZANE: todas las páginas",
-   "ganchos": [
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas",
-    "Mapa de AURZANE: todas las páginas"
-   ],
-   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
-   "hashtags": [
-    "AURZANE"
-   ],
-   "aviso": "",
-   "img": null,
-   "emoji": "✨",
-   "alta": "2026-12-21"
   }
  ]
 }
