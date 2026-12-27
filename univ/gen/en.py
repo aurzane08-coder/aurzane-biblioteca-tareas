@@ -134,6 +134,9 @@ def decidir(G):
         url = pref + u['slug'] + '/'
         if u['slug'] in canon or CI.decidir(url, puntos_us(G, u, SC[u['id']]), est, flojas, imp): fuera.add(u['slug'])
     CI.guardar_fuera(G['DATOS'], est, [pref])
+    if G.get('NUCLEO_ON'):   # 27/12/2026: núcleo de NEXUS (gen.py): en inglés solo van a Google las de fichas del núcleo
+        _es = G['SITIO'] + G['BASE'] + G['PSLUG']['Estados Unidos'] + '/'
+        fuera |= {u['slug'] for u in us_us if _es + u['slug'] + '/' not in G['NUCLEO']}
     G['US_EN_FUERA'] = fuera; G['US_EN_CANON'] = canon
     G['US_CON_EN'].difference_update(fuera)
     print(f'EN: fichas de EE. UU. fuera de Google {len(fuera)} de {len(us_us)} (duplicadas con canónica {len(canon)}, marcadas por un informe {len(est)})')

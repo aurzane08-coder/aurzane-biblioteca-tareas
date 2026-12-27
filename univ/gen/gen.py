@@ -1942,6 +1942,7 @@ def pagina_ciudad(p, c, us):
     # 21/12/2026 (AdSense): páginas de ciudad casi iguales a otras, sin impresiones en Google: fuera de Google hasta que mejoren (se revisa cada semana)
     floja = canon in FLOJAS_Q if _CI.DEVOLVER else (canon in FUERA_CIU or canon in FLOJAS_CIU)   # interruptor: univ/data/devolver_a_google.json
     if floja: FLOJAS_FUERA.append(canon); FUERA_CIU.add(canon)
+    if NUCLEO_ON and not floja and len(us) < 3 and not any(f'{SITIO}{BASE}{PSLUG[p]}/{x["slug"]}/' in NUCLEO for x in us): floja = True; NUCLEO_FUERA.append(canon)
     h = cabeza(tit, desc, canon, og_img=commons(fc, 1280, local=False) if fc else None, jsonld=jsonld, robots='noindex,follow' if floja else None) + topbar('espana' if p == 'España' else 'paises') + f'''
 <main><section class="hero{' con-foto' if hf else ''}"{hf.replace(' style="', ' style="padding-bottom:40px;') if hf else ' style="padding-bottom:40px"'}><div class="wrap">{migas(("Universidades", BASE), (p, f"{BASE}{PSLUG[p]}/"), (c, ""))}
 <h1>{bandera(iso, "g")} Universidades en <em>{e(c)}</em></h1><p class="lead">{e(lead)}</p>{cred}</div></section>
@@ -2141,6 +2142,7 @@ def ficha(u, vecinas):
                             'carreras': [c.get('n') for a in orden_g[:4] for c in grupos[a][:4] if c.get('n')][:14]}
     if p == 'Chile' and not u['extra'].get('cl_demre') and not fina:   # Chile sin oferta del DEMRE (ver _chile_oficial): fuera de Google y del sitemap
         fina = True
+    if NUCLEO_ON and not fina and url not in NUCLEO: fina = True; NUCLEO_FUERA.append(url)
     if fina: FINAS.append(url)
     _est = u.get('estado')
     if _est in ('sin_licencia', 'cerrada', 'duplicada'):
@@ -2987,6 +2989,28 @@ paises()
 for p in ORDEN_P:
     for u in por_pais[p]:
         if u['ciudad']: CIUDAD_PAISES[u['ciudad']].add(p)
+# 27/12/2026 (Adrian): NÚCLEO DE NEXUS. La inspección de URL (univ/indexacion.py) mostró que Google indexa menos del 5 % de NEXUS y que
+# a dos de cada tres páginas ni entra: demasiadas páginas parecidas. Se deja en Google solo un núcleo fuerte de fichas en español (las de
+# texto propio, las que ya tienen impresiones, las mejor situadas en el ranking mundial y las de países hispanohablantes con más oferta);
+# el resto sigue visible para quien llega, pero con noindex,follow y fuera del sitemap. Las ciudades quedan si tienen alguna ficha del núcleo
+# o 3 universidades o más. Interruptor y tamaño: univ/data/devolver_a_google.json ("nucleo": true, "nucleo_max": 3000). Al mejorar
+# (texto propio, impresiones) una ficha entra sola en el núcleo en la siguiente publicación.
+HISPANOS = {'España', 'México', 'Colombia', 'Argentina', 'Perú', 'Venezuela', 'Chile', 'Ecuador', 'Guatemala', 'Cuba', 'Bolivia', 'República Dominicana',
+            'Honduras', 'Paraguay', 'El Salvador', 'Nicaragua', 'Costa Rica', 'Panamá', 'Uruguay', 'Puerto Rico', 'Guinea Ecuatorial'}
+try: _NCF = json.load(open(os.path.join(DATOS, 'devolver_a_google.json'), encoding='utf-8'))
+except Exception: _NCF = {}
+NUCLEO_ON, NUCLEO_MAX = bool(_NCF.get('nucleo')), int(_NCF.get('nucleo_max') or 3000)
+NUCLEO, NUCLEO_FUERA = set(), []
+def _pts_nucleo(u):
+    url = f'{SITIO}{BASE}{PSLUG[u["pais"]]}/{u["slug"]}/'
+    r = rank_de(u) or []
+    return url, ((1000 if url in TEXTOS else 0) + (500 + min(IMP_Q.get(url, 0), 2000) if IMP_Q.get(url) else 0)
+                 + (max(0, 400 - r[0] / 5) if r and r[0] else 0) + (120 if u['pais'] in HISPANOS else 0) + min(u.get('n') or 0, 150)
+                 + (40 if u.get('descripcion') else 0) + (30 if (u.get('foto_archivo') or u.get('foto_ciudad')) else 0))
+if NUCLEO_ON:
+    _pts = sorted((_pts_nucleo(u) for p_ in ORDEN_P for u in por_pais[p_] if u.get('estado') in (None, '', 'licenciada')), key=lambda x: -x[1])
+    NUCLEO = {url for url, _ in _pts[:NUCLEO_MAX]} | {url for url, _ in _pts if url in TEXTOS or IMP_Q.get(url)}
+    print('núcleo de NEXUS en Google:', len(NUCLEO), 'fichas de', len(_pts))
 # 23/12/2026: qué fichas en inglés y portugués van a Google, antes de las fichas españolas (que solo enlazan con hreflang esas)
 sys.path.insert(0, AQUI)
 import en as _en   # versión en inglés «Study in Spain» (nexus.aurzane.com/en/)
@@ -3028,7 +3052,7 @@ try:
     print('Secciones de la app activas:', sorted(k for k, v in _mods.items() if v.get('n')))
 except Exception as _ex: print('modulos:', _ex)
 sitemap()
-print('fichas casi vacías fuera de Google:', len(FINAS), '· de ellas, casi iguales sin datos propios:', len(FLOJAS_FUERA))
+print('fuera por no estar en el núcleo:', len(NUCLEO_FUERA)); print('fichas casi vacías fuera de Google:', len(FINAS), '· de ellas, casi iguales sin datos propios:', len(FLOJAS_FUERA))
 json.dump(sorted(FUERA_D), open(os.path.join(DATOS, 'fuera_duplicadas.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 if not _CI.DEVOLVER: json.dump(sorted(FUERA_CIU), open(os.path.join(DATOS, 'fuera_ciudades.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 _PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezuela', 'espana', 'estados-unidos', 'brasil', 'bolivia', 'guatemala']

@@ -1,4 +1,7 @@
 {
  "devolver": true,
- "_nota": "Interruptor de Adrian (23/12/2026). false: las páginas de NEXUS que hoy están fuera de Google (noindex) siguen fuera aunque mejoren, hasta que haya respuesta de AdSense; solo salen páginas nuevas si el informe de calidad las marca como casi duplicadas. true: vuelven solas a Google las que ya tienen más datos que cuando salieron (fichas en inglés y portugués, univ/data/fuera_idiomas.json) y las páginas de ciudad que el informe ya no marca (univ/data/fuera_ciudades.json). Para devolverlas: cambiar false por true y publicar."
+ "_nota": "Interruptor de Adrian (23/12/2026). false: las páginas de NEXUS que hoy están fuera de Google (noindex) siguen fuera aunque mejoren, hasta que haya respuesta de AdSense; solo salen páginas nuevas si el informe de calidad las marca como casi duplicadas. true: vuelven solas a Google las que ya tienen más datos que cuando salieron (fichas en inglés y portugués, univ/data/fuera_idiomas.json) y las páginas de ciudad que el informe ya no marca (univ/data/fuera_ciudades.json). Para devolverlas: cambiar false por true y publicar.",
+ "nucleo": true,
+ "nucleo_max": 3000,
+ "_nota_nucleo": "27/12/2026 (Adrian dio el visto bueno): núcleo de NEXUS. Solo van a Google las 3000 fichas más fuertes (más las que tienen texto propio o impresiones), sus versiones en inglés y portugués y las ciudades con alguna de ellas o 3 universidades o más. El resto sigue visible, con noindex,follow. Para quitarlo: \"nucleo\": false."
 }

@@ -90,6 +90,7 @@ def decidir(G):
     n = collections.Counter()
     for k, (lg, url, _) in list(ELEG.items()):
         f = CI.decidir(url, puntos(G, por[k], k[0], lg), est, flojas, imp)
+        if G.get('NUCLEO_ON') and G['SITIO'] + G['BASE'] + G['PSLUG'][k[0]] + '/' + k[1] + '/' not in G['NUCLEO']: f = True   # 27/12/2026: núcleo de NEXUS
         ELEG[k] = (lg, url, f); n[(lg, f)] += 1
     CI.guardar_fuera(G['DATOS'], est, pref)
     print('INTL: fuera de Google ' + ', '.join(f'{lg} {n[(lg, True)]} de {n[(lg, True)] + n[(lg, False)]}' for lg in ('pt', 'en')) + f' (marcadas por un informe: {len(est)})')
