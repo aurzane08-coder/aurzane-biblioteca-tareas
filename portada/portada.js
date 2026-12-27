@@ -73,7 +73,7 @@ function alternarTema() {
   /* Lo último: el feed de novedades que publica la IA de AURZANE */
   fetch('/novedades/feed.xml', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (x) {
     if (!x) return;
-    var doc = new DOMParser().parseFromString(x, 'application/xml'), it = Array.prototype.slice.call(doc.querySelectorAll('item'), 0, 8);
+    var doc = new DOMParser().parseFromString(x, 'application/xml'), it = Array.prototype.slice.call(doc.querySelectorAll('item')).filter(function (i) { /* 27/12/2026 (Adrian): sin «Estudio reciente» en la portada; sí libros y artículos */ return !/^Estudio reciente:/.test(((i.querySelector('title') || {}).textContent) || ''); }).slice(0, 8);
     if (!it.length) return;
     $('nLista').innerHTML = it.map(function (i) {
       var t = (i.querySelector('title') || {}).textContent || '', l = (i.querySelector('link') || {}).textContent || '/novedades/', f = new Date((i.querySelector('pubDate') || {}).textContent || '');

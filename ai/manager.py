@@ -1682,7 +1682,7 @@ except Exception as e:
 _sm = smap if 'smap' in dir() else set()
 conexiones['fuera_sitemap'] = sorted({v for v in (re.sub(r'/index\.html$', '/', u) for u in conexiones['fuera_sitemap']) if v.rstrip('/') not in _sm})
 if conexiones['fuera_sitemap']:
-    open(OUT + '/sitemap-ai.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{E(u)}</loc></url>' for u in conexiones['fuera_sitemap']) + '</urlset>')
+    open(OUT + '/sitemap-ai.xml', 'w', encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{E(u)}</loc></url>' for u in conexiones['fuera_sitemap'] if '/biblioteca/recientes/' not in u.rstrip('/') + '/' or u.rstrip('/').endswith('/biblioteca/recientes')) + '</urlset>')
 # reparación de enlaces internos rotos con redirección 301 a la página más parecida
 rotos_int = [r for r in enl_inf.get('rotos', []) if str(r.get('estado')) == '404' and re.match(r'^https://([a-z]+\.)?aurzane\.com/', r['url'])]
 malas = [r for r in conexiones['redirecciones'] if r['desde'].rstrip('/') == r['hacia'].rstrip('/')]
