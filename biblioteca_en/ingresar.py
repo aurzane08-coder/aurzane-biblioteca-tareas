@@ -165,23 +165,30 @@ def ingresar():
 
 # ---------- páginas ----------
 CSS = '''
+:root{--lb-fondo:#F6F3EC;--lb-tinta:#14201B;--lb-suave:#4A5852;--lb-tarj:#FFFFFF;--lb-acc:#1F5C47}
+html[data-tema="oscuro"]{--lb-fondo:#101A16;--lb-tinta:#ECE7DA;--lb-suave:#B3BDB6;--lb-tarj:#17241F;--lb-acc:#8FD3B5}
+body{background:var(--lb-fondo);color:var(--lb-tinta);margin:0;font-family:"Instrument Sans",system-ui,sans-serif}
+main.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+main h1,main h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;color:var(--lb-tinta)}main p,main li{line-height:1.6}
+main a{color:var(--lb-acc)}
+html[data-tema="oscuro"] .lb-cat,html[data-tema="oscuro"] .lb-ficha,html[data-tema="oscuro"] .lb-subs,html[data-tema="oscuro"] .lb-why,html[data-tema="oscuro"] .lb-libro,html[data-tema="oscuro"] section{--t2:var(--t)}
 .lb-hero{position:relative;color:#F7F4EC;border-radius:22px;overflow:hidden;padding:46px 34px;margin:18px auto 26px;background-size:cover;background-position:center}
 .lb-hero h1{font-family:"Bodoni Moda",serif;font-size:clamp(1.9rem,4vw,2.6rem);margin:.1em 0 .3em;color:#F7F4EC}.lb-hero p{max-width:62ch;font-size:1.02rem;line-height:1.6;color:#F7F4EC}
 .lb-hero small{position:absolute;right:14px;bottom:8px;font-size:.7rem;opacity:.75}.lb-miga{color:#F7F4EC;opacity:.85;text-decoration:none;font-weight:600}
 .lb-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:10px 0 30px}
-.lb-cat{display:block;text-decoration:none!important;color:inherit;border-radius:16px;padding:16px 18px;border-left:5px solid var(--t2);background:color-mix(in srgb,var(--t) 16%,var(--navy-2,#fff))}
-.lb-cat b{display:block;color:var(--t2);font-size:1.08rem}.lb-cat span{font-size:.88rem;opacity:.85}.lb-cat:is(:hover,:focus-visible) b{text-decoration:underline;text-underline-offset:3px}
-.lb-subs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}.lb-subs a{text-decoration:none!important;border-radius:99px;padding:6px 14px;font-weight:600;font-size:.88rem;background:color-mix(in srgb,var(--t) 30%,transparent);color:inherit}
+.lb-cat{display:block;text-decoration:none!important;color:inherit;border-radius:16px;padding:16px 18px;border-left:5px solid var(--t2);background:color-mix(in srgb,var(--t) 18%,var(--lb-tarj))}
+.lb-cat b{display:block;color:var(--t2);font-size:1.08rem}.lb-cat span{font-size:.88rem;color:var(--lb-suave)}.lb-cat:is(:hover,:focus-visible) b{text-decoration:underline;text-underline-offset:3px}
+.lb-subs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}.lb-subs a{color:var(--lb-tinta)!important;text-decoration:none!important;border-radius:99px;padding:6px 14px;font-weight:600;font-size:.88rem;background:color-mix(in srgb,var(--t) 30%,transparent);color:inherit}
 .lb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin:8px 0 34px}
 .lb-libro{text-decoration:none!important;color:inherit;display:flex;flex-direction:column;gap:6px}.lb-libro img,.lb-sin{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .lb-sin{display:flex;align-items:flex-end;padding:12px;font-family:"Bodoni Moda",serif;color:#F7F4EC;background:linear-gradient(160deg,var(--t2),#0F241D)}
-.lb-libro b{font-size:.95rem;line-height:1.3}.lb-libro span{font-size:.82rem;opacity:.75}
+.lb-libro b{font-size:.95rem;line-height:1.3;color:var(--lb-tinta)}.lb-libro span{font-size:.82rem;color:var(--lb-suave)}
 .lb-ficha{display:grid;grid-template-columns:240px 1fr;gap:30px;align-items:start;margin:24px 0}@media(max-width:700px){.lb-ficha{grid-template-columns:1fr}}
 .lb-ficha .lb-p img,.lb-ficha .lb-sin{max-width:240px}.lb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.lb-chips span{border-radius:99px;padding:4px 12px;font-size:.82rem;background:color-mix(in srgb,var(--t) 30%,transparent)}
-.lb-btn{display:inline-block;margin:10px 10px 0 0;padding:11px 20px;border-radius:12px;font-weight:700;text-decoration:none!important;background:var(--gold,#2E6B4F);color:var(--navy,#fff)}
-.lb-why{border-left:5px solid var(--t2);border-radius:14px;padding:14px 20px;background:color-mix(in srgb,var(--t) 14%,var(--navy-2,#fff))}
+.lb-btn{display:inline-block;margin:10px 10px 0 0;padding:11px 20px;border-radius:12px;font-weight:700;text-decoration:none!important;background:var(--lb-acc);color:var(--lb-fondo)}
+.lb-why{border-left:5px solid var(--t2);border-radius:14px;padding:14px 20px;background:color-mix(in srgb,var(--t) 16%,var(--lb-tarj))}
 .lb-lector{max-width:70ch;margin:0 auto;font-family:Georgia,"Bodoni Moda",serif;font-size:1.12rem;line-height:1.75}.lb-lector h2{margin-top:2.2em;font-family:"Bodoni Moda",serif}
-.lb-indice{columns:2 220px;margin:16px 0 30px;padding:18px 22px;border-radius:14px;background:color-mix(in srgb,#A9C6F5 14%,var(--navy-2,#fff))}.lb-indice a{text-decoration:none!important;display:block;padding:3px 0}
+.lb-indice{columns:2 220px;margin:16px 0 30px;padding:18px 22px;border-radius:14px;background:color-mix(in srgb,#A9C6F5 16%,var(--lb-tarj))}.lb-indice a{text-decoration:none!important;display:block;padding:3px 0}
 .lb-cred{font-size:.82rem;opacity:.8;margin-top:30px}
 '''
 FOTOS = [('photo-1507842217343-583bb7270b66', 'Giammarco Boscaro'), ('photo-1481627834876-b7833e8f5570', 'Iñaki del Olmo'), ('photo-1512820790803-83ca734da794', 'Kimberly Farmer'),
@@ -200,7 +207,7 @@ def cabeza(titulo, desc, url, img='', ld=None, robots=''):
 <title>{E(titulo)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">{robots}
 <meta property="og:type" content="website"><meta property="og:site_name" content="AURZANE"><meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{f'<meta property="og:image" content="{E(img)}">' if img else ''}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/biblioteca/biblioteca.css"><link rel="stylesheet" href="/en/library/library.css?v={hashlib.md5(CSS.encode()).hexdigest()[:8]}">
+<link rel="stylesheet" href="/biblioteca/biblioteca.css?v=20261025a"><link rel="stylesheet" href="/en/library/library.css?v={hashlib.md5(CSS.encode()).hexdigest()[:8]}">
 {f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''}
 <meta name="google-adsense-account" content="ca-pub-8763758728010451"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010451" crossorigin="anonymous"></script>
 </head>
