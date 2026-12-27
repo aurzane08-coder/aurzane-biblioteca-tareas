@@ -219,7 +219,7 @@ html[data-tema="oscuro"] [style*="--t:"]{--t2:var(--t)!important}
 .lb-ficha{padding:26px;border-radius:22px;background:color-mix(in srgb,var(--t) 22%,var(--lb-tarj))}
 .lb-ficha h1{margin:0 0 .2em;font-size:clamp(2rem,4vw,2.8rem)}
 .lb-dos{display:grid;grid-template-columns:3fr 2fr;gap:18px;margin:0 0 22px}@media(max-width:760px){.lb-dos{grid-template-columns:1fr}}
-.lb-bloque{border-radius:18px;padding:20px 24px;background:color-mix(in srgb,var(--t) 12%,var(--lb-tarj));border-top:5px solid var(--t2)}.lb-bloque h2{margin:0 0 8px}
+.lb-bloque{border-radius:18px;padding:20px 24px;background:color-mix(in srgb,var(--t) 12%,var(--lb-tarj));border-top:5px solid var(--t2)}.lb-bloque h2{margin:0 0 8px}.lb-bloque p+h2{margin-top:20px}
 .lb-banda{position:relative;border-radius:22px;overflow:hidden;color:#F7F4EC;padding:38px 30px;margin:26px 0;background-size:cover;background-position:center}
 .lb-banda h2{color:#F7F4EC!important;margin:0 0 6px}.lb-banda p{max-width:60ch;margin:0 0 6px}.lb-banda small{position:absolute;right:14px;bottom:8px;font-size:.7rem;opacity:.75}
 .lb-banda .lb-btn{background:#F7F4EC;color:#0E1513!important}
