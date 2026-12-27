@@ -1,13 +1,13 @@
 # Revisión de diseño de toda la web
 
-3 páginas, 17 secciones, 2 secciones planas.
+4 páginas, 22 secciones, 1 secciones planas.
 
-- **bloqueante**: desborde 3
-- **importante**: secciones planas 2, contraste 14
-- **mejora**: botones pequeños 2
+- **bloqueante**: 
+- **importante**: secciones planas 1, contraste 16
+- **mejora**: 
 
 ## Páginas por arreglar (peor primero)
 
-- https://aurzane.com/en/library/book/frankenstein/index.html: desborde 1, secciones planas 1, contraste 6
-- https://aurzane.com/en/library/novela/index.html: desborde 1, secciones planas 1, contraste 4, botones pequeños 1
-- https://aurzane.com/en/library/index.html: desborde 1, contraste 4, botones pequeños 1
+- https://aurzane.com/en/library/novela/index.html: contraste 8
+- https://aurzane.com/en/library/novela/literary-classics/index.html: contraste 8
+- https://aurzane.com/en/library/book/frankenstein/index.html: secciones planas 1

@@ -1,123 +1,76 @@
 {
 "https://aurzane.com/en/library/index.html | claro | 1280": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1474
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1476
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1476
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1476
-}
-],
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Biblioteca AURZANE en español",
-"ancho": 285,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
@@ -128,11 +81,6 @@
 "fondo": true
 }
 ],
-"desborde": [
-{
-"px": 170
-}
-],
 "lentitud": [
 {
 "texto": "script en la cabecera que frena la carga (falta defer)",
@@ -141,124 +89,77 @@
 ]
 },
 "https://aurzane.com/en/library/index.html | claro | 820": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1915
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1917
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1917
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1938
-}
-],
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Biblioteca AURZANE en español",
-"ancho": 285,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
@@ -277,115 +178,77 @@
 ]
 },
 "https://aurzane.com/en/library/index.html | claro | 390": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 8207
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 8230
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 8230
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 8250
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1103,
+"y": 1222,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 1686,
+"y": 1806,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 2270,
+"y": 2389,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 2854,
+"y": 2973,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 3438,
+"y": 3557,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 4021,
+"y": 4141,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 4605,
+"y": 4724,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 5189,
+"y": 5308,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 5773,
+"y": 5892,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 6356,
+"y": 6476,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 6940,
+"y": 7059,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 7524,
+"y": 7643,
 "ancho": 342
 },
 {
@@ -404,86 +267,77 @@
 ]
 },
 "https://aurzane.com/en/library/index.html | oscuro | 1280": {
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Biblioteca AURZANE en español",
-"ancho": 285,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 621,
+"y": 740,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 997,
+"y": 1116,
 "ancho": 190
 },
 {
@@ -494,11 +348,6 @@
 "fondo": true
 }
 ],
-"desborde": [
-{
-"px": 170
-}
-],
 "lentitud": [
 {
 "texto": "script en la cabecera que frena la carga (falta defer)",
@@ -507,86 +356,77 @@
 ]
 },
 "https://aurzane.com/en/library/index.html | oscuro | 820": {
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Biblioteca AURZANE en español",
-"ancho": 285,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 734,
+"y": 754,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1095,
+"y": 1115,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1455,
+"y": 1475,
 "ancho": 180
 },
 {
@@ -609,73 +449,73 @@
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1103,
+"y": 1222,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 1686,
+"y": 1806,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 2270,
+"y": 2389,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 2854,
+"y": 2973,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 3438,
+"y": 3557,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 4021,
+"y": 4141,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 4605,
+"y": 4724,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 5189,
+"y": 5308,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/meditations.jpg",
 "rota": false,
-"y": 5773,
+"y": 5892,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 6356,
+"y": 6476,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 6940,
+"y": 7059,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 7524,
+"y": 7643,
 "ancho": 342
 },
 {
@@ -694,233 +534,66 @@
 ]
 },
 "https://aurzane.com/en/library/book/frankenstein/index.html | claro | 1280": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1992
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1994
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1994
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 1994
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 144,
+"y": 164,
 "ancho": 240
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 1481,
+"y": 1537,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 1481,
+"y": 1537,
 "ancho": 190
 },
 {
 "src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
 "rota": false,
-"y": 809,
+"y": 865,
 "ancho": 1232,
-"fondo": true
-}
-],
-"desborde": [
-{
-"px": 170
-}
-],
-"lentitud": [
-{
-"texto": "imagen sin ancho ni alto (hace saltar la página)",
-"src": "https://aurzane.com/en/library/covers/frankenstein.jpg"
-},
-{
-"texto": "script en la cabecera que frena la carga (falta defer)",
-"src": "https://aurzane.com/aurzane-paleta.js"
-}
-],
-"planas": [
-{
-"el": "section.lb-dos",
-"titulo": "What it is about",
-"y": 415,
-"alto": 369,
-"fotos": 0,
-"acentos": 0,
-"veredicto": "plana"
-}
-]
-},
-"https://aurzane.com/en/library/book/frankenstein/index.html | claro | 820": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2129
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2131
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2131
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2151
-}
-],
-"imagenes": [
-{
-"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
-"rota": false,
-"y": 144,
-"ancho": 240
-},
-{
-"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
-"rota": false,
-"y": 1232,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
-"rota": false,
-"y": 1232,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
-"rota": false,
-"y": 1232,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
-"rota": false,
-"y": 1232,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 1613,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
-"rota": false,
-"y": 1613,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
-"rota": false,
-"y": 1613,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
-"rota": false,
-"y": 1613,
-"ancho": 180
-},
-{
-"src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
-"rota": false,
-"y": 958,
-"ancho": 772,
 "fondo": true
 }
 ],
@@ -939,7 +612,93 @@
 "el": "section.lb-dos",
 "titulo": "What it is about",
 "y": 435,
-"alto": 497,
+"alto": 405,
+"fotos": 0,
+"acentos": 0,
+"veredicto": "plana"
+}
+]
+},
+"https://aurzane.com/en/library/book/frankenstein/index.html | claro | 820": {
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 164,
+"ancho": 240
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 1314,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 1314,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 1314,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 1314,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 1694,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 1694,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 1694,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 1694,
+"ancho": 180
+},
+{
+"src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
+"rota": false,
+"y": 1039,
+"ancho": 772,
+"fondo": true
+}
+],
+"lentitud": [
+{
+"texto": "imagen sin ancho ni alto (hace saltar la página)",
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg"
+},
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+],
+"planas": [
+{
+"el": "section.lb-dos",
+"titulo": "What it is about",
+"y": 455,
+"alto": 559,
 "fotos": 0,
 "acentos": 0,
 "veredicto": "plana"
@@ -947,103 +706,65 @@
 ]
 },
 "https://aurzane.com/en/library/book/frankenstein/index.html | claro | 390": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 7012
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 7035
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 7035
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 7055
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 144,
+"y": 164,
 "ancho": 240
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 2165,
+"y": 2349,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 2749,
+"y": 2933,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 3333,
+"y": 3517,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 3917,
+"y": 4101,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 4500,
+"y": 4684,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 5084,
+"y": 5268,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 5668,
+"y": 5852,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 6252,
+"y": 6436,
 "ancho": 342
 },
 {
 "src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
 "rota": false,
-"y": 1865,
+"y": 2049,
 "ancho": 342,
 "fondo": true
 }
@@ -1060,128 +781,67 @@
 ]
 },
 "https://aurzane.com/en/library/book/frankenstein/index.html | oscuro | 1280": {
-"contraste": [
-{
-"el": "span",
-"texto": "Fiction · Literary classics",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-},
-{
-"el": "span",
-"texto": "First published 1818",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-},
-{
-"el": "span",
-"texto": "Adults",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-},
-{
-"el": "span",
-"texto": "75000+ words",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-},
-{
-"el": "span",
-"texto": "29 chapters",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-},
-{
-"el": "span",
-"texto": "Free · public domain",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 268
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 144,
+"y": 164,
 "ancho": 240
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 1084,
+"y": 1140,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 1481,
+"y": 1537,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 1481,
+"y": 1537,
 "ancho": 190
 },
 {
 "src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
 "rota": false,
-"y": 809,
+"y": 865,
 "ancho": 1232,
 "fondo": true
-}
-],
-"desborde": [
-{
-"px": 170
 }
 ],
 "lentitud": [
@@ -1193,135 +853,68 @@
 "texto": "script en la cabecera que frena la carga (falta defer)",
 "src": "https://aurzane.com/aurzane-paleta.js"
 }
-],
-"planas": [
-{
-"el": "section.lb-dos",
-"titulo": "What it is about",
-"y": 415,
-"alto": 369,
-"fotos": 0,
-"acentos": 2,
-"veredicto": "plana"
-}
 ]
 },
 "https://aurzane.com/en/library/book/frankenstein/index.html | oscuro | 820": {
-"contraste": [
-{
-"el": "span",
-"texto": "Fiction · Literary classics",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 251
-},
-{
-"el": "span",
-"texto": "First published 1818",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 251
-},
-{
-"el": "span",
-"texto": "Adults",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 251
-},
-{
-"el": "span",
-"texto": "75000+ words",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 288
-},
-{
-"el": "span",
-"texto": "29 chapters",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 288
-},
-{
-"el": "span",
-"texto": "Free · public domain",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 288
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 144,
+"y": 164,
 "ancho": 240
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1232,
+"y": 1314,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 1232,
+"y": 1314,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1232,
+"y": 1314,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1232,
+"y": 1314,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 1613,
+"y": 1694,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 1613,
+"y": 1694,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 1613,
+"y": 1694,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 1613,
+"y": 1694,
 "ancho": 180
 },
 {
 "src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
 "rota": false,
-"y": 958,
+"y": 1039,
 "ancho": 772,
 "fondo": true
 }
@@ -1335,135 +928,68 @@
 "texto": "script en la cabecera que frena la carga (falta defer)",
 "src": "https://aurzane.com/aurzane-paleta.js"
 }
-],
-"planas": [
-{
-"el": "section.lb-dos",
-"titulo": "What it is about",
-"y": 435,
-"alto": 497,
-"fotos": 0,
-"acentos": 2,
-"veredicto": "plana"
-}
 ]
 },
 "https://aurzane.com/en/library/book/frankenstein/index.html | oscuro | 390": {
-"contraste": [
-{
-"el": "span",
-"texto": "Fiction · Literary classics",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 448
-},
-{
-"el": "span",
-"texto": "First published 1818",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 485
-},
-{
-"el": "span",
-"texto": "Adults",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 485
-},
-{
-"el": "span",
-"texto": "75000+ words",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 522
-},
-{
-"el": "span",
-"texto": "29 chapters",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 522
-},
-{
-"el": "span",
-"texto": "Free · public domain",
-"ratio": 4.31,
-"minimo": 4.5,
-"color": "rgb(236, 231, 218)",
-"fondo": "rgb(89,110,128)",
-"y": 559
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 144,
+"y": 164,
 "ancho": 240
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 2165,
+"y": 2349,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 2749,
+"y": 2933,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 3333,
+"y": 3517,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 3917,
+"y": 4101,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
 "rota": false,
-"y": 4500,
+"y": 4684,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 5084,
+"y": 5268,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 5668,
+"y": 5852,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 6252,
+"y": 6436,
 "ancho": 342
 },
 {
 "src": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1600&auto=format&fit=crop",
 "rota": false,
-"y": 1865,
+"y": 2049,
 "ancho": 342,
 "fondo": true
 }
@@ -1480,208 +1006,156 @@
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | claro | 1280": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2454
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2456
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2456
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 2456
-}
-],
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 808,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 1184,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 1581,
+"y": 2028,
 "ancho": 190
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 1581,
-"ancho": 190
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 1997,
-"ancho": 190
-}
-],
-"desborde": [
-{
-"px": 170
 }
 ],
 "lentitud": [
@@ -1692,202 +1166,155 @@
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | claro | 820": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 3099
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 3101
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 3101
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 3122
-}
-],
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 778,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 1139,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1499,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 1878,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 2259,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 2259,
+"y": 2289,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 2259,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 2259,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 2658,
+"y": 2671,
 "ancho": 180
 }
 ],
@@ -1899,202 +1326,155 @@
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | claro | 390": {
-"contraste": [
-{
-"el": "p",
-"texto": "AURZANE Library · Free public-domain books, chosen and descr",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 16563
-},
-{
-"el": "a",
-"texto": "All categories",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 16586
-},
-{
-"el": "a",
-"texto": "Reading guides",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 16586
-},
-{
-"el": "a",
-"texto": "Biblioteca en español",
-"ratio": 3.84,
-"minimo": 4.5,
-"color": "rgb(145, 146, 142)",
-"fondo": "rgb(43,58,48)",
-"y": 16606
-}
-],
-"pequenos": [
-{
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
-}
-],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 663,
+"y": 711,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 1247,
+"y": 1295,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 1830,
+"y": 1878,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 2414,
+"y": 2462,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 2998,
+"y": 3046,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 3582,
+"y": 3630,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 4213,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 4165,
+"y": 4797,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 4749,
+"y": 5381,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 5333,
+"y": 5965,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 5917,
+"y": 6548,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 6500,
+"y": 7132,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 7084,
+"y": 7716,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 7668,
+"y": 8300,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 8252,
+"y": 8883,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 8835,
+"y": 9467,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 9419,
+"y": 10051,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 10023,
+"y": 10654,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 10606,
+"y": 11238,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 11190,
+"y": 11822,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 11774,
+"y": 12406,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 12358,
+"y": 12989,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 12941,
+"y": 13573,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 14157,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 13525,
-"ancho": 342
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 14129,
-"ancho": 342
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 14732,
+"y": 14762,
 "ancho": 342
 }
 ],
@@ -2103,184 +1483,233 @@
 "texto": "script en la cabecera que frena la carga (falta defer)",
 "src": "https://aurzane.com/aurzane-paleta.js"
 }
-],
-"planas": [
-{
-"el": "div.lb-subs",
-"titulo": "Literary classics",
-"y": 394,
-"alto": 247,
-"fotos": 0,
-"acentos": 0,
-"veredicto": "plana"
-}
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | oscuro | 1280": {
-"pequenos": [
+"contraste": [
 {
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 367
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 410
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 410
 }
 ],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 432,
+"y": 480,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 808,
+"y": 856,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 808,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1184,
+"y": 1232,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 1184,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 1581,
+"y": 1629,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 1629,
 "ancho": 190
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 1581,
+"y": 2028,
 "ancho": 190
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 1581,
-"ancho": 190
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 1997,
-"ancho": 190
-}
-],
-"desborde": [
-{
-"px": 170
 }
 ],
 "lentitud": [
@@ -2291,164 +1720,229 @@
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | oscuro | 820": {
-"pequenos": [
+"contraste": [
 {
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 353
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 353
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 353
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 353
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 396
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 396
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 396
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 396
 }
 ],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 418,
+"y": 466,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 778,
+"y": 826,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 778,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 1139,
+"y": 1187,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 1139,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 1499,
+"y": 1547,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 1499,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 1878,
+"y": 1908,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 1878,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 2259,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 2259,
+"y": 2289,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 2289,
 "ancho": 180
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 2259,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 2259,
-"ancho": 180
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 2658,
+"y": 2671,
 "ancho": 180
 }
 ],
@@ -2460,164 +1954,229 @@
 ]
 },
 "https://aurzane.com/en/library/novela/index.html | oscuro | 390": {
-"pequenos": [
+"contraste": [
 {
-"el": "a.lb-miga",
-"texto": "Library",
-"ancho": 64,
-"alto": 19,
-"y": 120
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 428
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 470
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 470
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 513
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 555
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 598
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 640
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 640
 }
 ],
 "imagenes": [
 {
 "src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
 "rota": false,
-"y": 663,
+"y": 711,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/alice-s-adventures-in-wonderland.jpg",
 "rota": false,
-"y": 1247,
+"y": 1295,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/cranford.jpg",
 "rota": false,
-"y": 1830,
+"y": 1878,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
 "rota": false,
-"y": 2414,
+"y": 2462,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/dracula.jpg",
 "rota": false,
-"y": 2998,
+"y": 3046,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
 "rota": false,
-"y": 3582,
+"y": 3630,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 4213,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
 "rota": false,
-"y": 4165,
+"y": 4797,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/little-women.jpg",
 "rota": false,
-"y": 4749,
+"y": 5381,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
 "rota": false,
-"y": 5333,
+"y": 5965,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
 "rota": false,
-"y": 5917,
+"y": 6548,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
 "rota": false,
-"y": 6500,
+"y": 7132,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/romeo-and-juliet.jpg",
 "rota": false,
-"y": 7084,
+"y": 7716,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
 "rota": false,
-"y": 7668,
+"y": 8300,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
 "rota": false,
-"y": 8252,
+"y": 8883,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
 "rota": false,
-"y": 8835,
+"y": 9467,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
 "rota": false,
-"y": 9419,
+"y": 10051,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
 "rota": false,
-"y": 10023,
+"y": 10654,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
 "rota": false,
-"y": 10606,
+"y": 11238,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
 "rota": false,
-"y": 11190,
+"y": 11822,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
 "rota": false,
-"y": 11774,
+"y": 12406,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
 "rota": false,
-"y": 12358,
+"y": 12989,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
 "rota": false,
-"y": 12941,
+"y": 13573,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 14157,
 "ancho": 342
 },
 {
 "src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
 "rota": false,
-"y": 13525,
-"ancho": 342
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
-"rota": false,
-"y": 14129,
-"ancho": 342
-},
-{
-"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
-"rota": false,
-"y": 14732,
+"y": 14762,
 "ancho": 342
 }
 ],
@@ -2626,16 +2185,1187 @@
 "texto": "script en la cabecera que frena la carga (falta defer)",
 "src": "https://aurzane.com/aurzane-paleta.js"
 }
-],
-"planas": [
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | claro | 1280": {
+"imagenes": [
 {
-"el": "div.lb-subs",
-"titulo": "Literary classics",
-"y": 394,
-"alto": 247,
-"fotos": 0,
-"acentos": 0,
-"veredicto": "plana"
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 2071,
+"ancho": 190
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | claro | 820": {
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 2714,
+"ancho": 180
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | claro | 390": {
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 763,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 1347,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 1930,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 2514,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 3098,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 3682,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 4265,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 4849,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 5433,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 6017,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 6600,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 7184,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 7768,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 8352,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 8955,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 9539,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 10123,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 10706,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 11290,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 11874,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 12458,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 13062,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 13666,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 14269,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 14873,
+"ancho": 342
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | oscuro | 1280": {
+"contraste": [
+{
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 393
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 436
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 436
+}
+],
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 506,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 882,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 1258,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 1655,
+"ancho": 190
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 2071,
+"ancho": 190
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | oscuro | 820": {
+"contraste": [
+{
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 379
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 379
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 379
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 379
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 422
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 422
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 422
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 422
+}
+],
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 492,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 852,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 1213,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 1573,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 1954,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 2315,
+"ancho": 180
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 2714,
+"ancho": 180
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
+}
+]
+},
+"https://aurzane.com/en/library/novela/literary-classics/index.html | oscuro | 390": {
+"contraste": [
+{
+"el": "a",
+"texto": "Literary classics",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 480
+},
+{
+"el": "a",
+"texto": "Contemporary fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 522
+},
+{
+"el": "a",
+"texto": "Romance",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 522
+},
+{
+"el": "a",
+"texto": "Mystery & crime",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 565
+},
+{
+"el": "a",
+"texto": "Science fiction & fantasy",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 607
+},
+{
+"el": "a",
+"texto": "Historical fiction",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 650
+},
+{
+"el": "a",
+"texto": "Horror & thrillers",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 692
+},
+{
+"el": "a",
+"texto": "Short stories",
+"ratio": 4.45,
+"minimo": 4.5,
+"color": "rgb(236, 231, 218)",
+"fondo": "rgb(87,107,125)",
+"y": 692
+}
+],
+"imagenes": [
+{
+"src": "https://aurzane.com/en/library/covers/a-tale-of-two-cities.jpg",
+"rota": false,
+"y": 763,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/cranford.jpg",
+"rota": false,
+"y": 1347,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/crime-and-punishment.jpg",
+"rota": false,
+"y": 1930,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/dracula.jpg",
+"rota": false,
+"y": 2514,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/frankenstein.jpg",
+"rota": false,
+"y": 3098,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/history-of-tom-jones-a-foundling.jpg",
+"rota": false,
+"y": 3682,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/jane-eyre.jpg",
+"rota": false,
+"y": 4265,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/little-women.jpg",
+"rota": false,
+"y": 4849,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/middlemarch.jpg",
+"rota": false,
+"y": 5433,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/moby-dick-or-the-whale.jpg",
+"rota": false,
+"y": 6017,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/pride-and-prejudice.jpg",
+"rota": false,
+"y": 6600,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+"rota": false,
+"y": 7184,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-blue-castle.jpg",
+"rota": false,
+"y": 7768,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
+"rota": false,
+"y": 8352,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-count-of-monte-cristo.jpg",
+"rota": false,
+"y": 8955,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-enchanted-april.jpg",
+"rota": false,
+"y": 9539,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+"rota": false,
+"y": 10123,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-great-gatsby.jpg",
+"rota": false,
+"y": 10706,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-odyssey.jpg",
+"rota": false,
+"y": 11290,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-picture-of-dorian-gray.jpg",
+"rota": false,
+"y": 11874,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-scarlet-letter.jpg",
+"rota": false,
+"y": 12458,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
+"rota": false,
+"y": 13062,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
+"rota": false,
+"y": 13666,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-8-of-9.jpg",
+"rota": false,
+"y": 14269,
+"ancho": 342
+},
+{
+"src": "https://aurzane.com/en/library/covers/the-yellow-wallpaper.jpg",
+"rota": false,
+"y": 14873,
+"ancho": 342
+}
+],
+"lentitud": [
+{
+"texto": "script en la cabecera que frena la carga (falta defer)",
+"src": "https://aurzane.com/aurzane-paleta.js"
 }
 ]
 }
