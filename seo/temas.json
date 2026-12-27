@@ -1,66 +1,5 @@
 [
  {
-  "consulta": "ansiedad por examenes finales universidad",
-  "titulo": "Cómo superar la ansiedad por exámenes en la facultad en Argentina",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "libros",
-  "pais": "ARG",
-  "pais_nombre": "Argentina",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "cuantas universidades hay en panama",
-  "titulo": "Sistema de universidades en Panamá: guía para elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "universidades abiertas panamá",
-  "titulo": "Cómo acceder a universidades en Panamá: requisitos y opciones",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "libros",
-  "pais": "PAN",
-  "pais_nombre": "Panamá",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-04"
- },
- {
-  "consulta": "columbia ny",
-  "titulo": "Columbia University: Guía de admisiones, carreras y vida estudiantil",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "brown universidad",
-  "titulo": "Universidad Brown: Oferta académica, admisión y plan de estudios",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "anahuac mayab",
-  "titulo": "Universidad Anáhuac Mayab: Carreras, costos y proceso de ingreso",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "berklee university",
-  "titulo": "Berklee College of Music: Cómo entrar, becas y carreras musicales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-05"
- },
- {
   "consulta": "instituto tecnologico",
   "titulo": "Elegir un instituto tecnológico: Carreras técnicas y salidas laborales",
   "mundo": "nexus",
@@ -1842,5 +1781,78 @@
   "pais_nombre": "Cuba",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-26"
+ },
+ {
+  "consulta": "los secretos de la motivación",
+  "titulo": "Los secretos de la motivación: cómo activarla y mantenerla",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "volar sobre el pantano resumen",
+  "titulo": "Volar sobre el pantano: Resumen, análisis y reflexiones clave",
+  "mundo": "mind",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "MEX",
+  "pais_nombre": "México",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "el talento de los adolescentes",
+  "titulo": "Cómo detectar el talento en adolescentes y orientar su futuro",
+  "mundo": "learn",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "MEX",
+  "pais_nombre": "México",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar a la Línea de la Vida, 800 911 2000 (México, gratis, 24 horas). ",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "volar sobre el pantano resumen",
+  "titulo": "Resumen y análisis de Volar sobre el pantano: guía de resiliencia en Ecuador",
+  "mundo": "learn",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "ECU",
+  "pais_nombre": "Ecuador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
+  "titulo": "Manejo de emociones en la adolescencia: clave para estudiantes en Ecuador",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "ECU",
+  "pais_nombre": "Ecuador",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "estadistica inferencial para psicologia",
+  "titulo": "Estadística inferencial en psicología: guía y claves para aprobar",
+  "mundo": "learn",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "influencia la psicología de la persuasión",
+  "titulo": "Psicología de la persuasión en República Dominicana: cómo aplicarla",
+  "mundo": "mind",
+  "test": "personalidad",
+  "oferta": "test",
+  "pais": "DOM",
+  "pais_nombre": "República Dominicana",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-27"
  }
 ]
