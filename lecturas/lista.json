@@ -3,7 +3,8 @@
   "t": "Lazarillo de Tormes",
   "a": "Anónimo",
   "paises": [
-   "España"
+   "España",
+   "cualquier país"
   ],
   "cursos": [
    "ESO"
@@ -121,7 +122,8 @@
   "a": "Miguel de Cervantes",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -441,7 +443,8 @@
   "dem_fecha": "2026-12-21",
   "saltar_hasta": "2026-12-30",
   "wd": "Q76859633",
-  "anio": "1844"
+  "anio": "1844",
+  "t_en": "Don Juan Tenorio"
  },
  "rimas-y-leyendas": {
   "t": "Rimas y leyendas",
@@ -824,7 +827,8 @@
   "a": "Juan Ramón Jiménez",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -868,7 +872,9 @@
   "a": "Federico García Lorca",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -927,7 +933,9 @@
   "a": "Federico García Lorca",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -1035,7 +1043,8 @@
   "t": "Romancero gitano",
   "a": "Federico García Lorca",
   "paises": [
-   "España"
+   "España",
+   "Japón y Corea"
   ],
   "cursos": [
    "Bachillerato",
@@ -1870,7 +1879,9 @@
   "a": "Gabriel García Márquez",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -1935,7 +1946,9 @@
   "a": "Gabriel García Márquez",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -1998,7 +2011,8 @@
   "a": "Gabriel García Márquez",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -2158,7 +2172,9 @@
   "a": "William Shakespeare",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -2222,7 +2238,9 @@
   "a": "William Shakespeare",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -2285,7 +2303,8 @@
   "a": "William Shakespeare",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -2348,7 +2367,10 @@
   "a": "Franz Kafka",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -2412,7 +2434,9 @@
   "a": "Antoine de Saint-Exupéry",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "cualquier país"
   ],
   "cursos": [
    "Primaria",
@@ -2476,7 +2500,9 @@
   "a": "George Orwell",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -2539,7 +2565,9 @@
   "a": "George Orwell",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -2602,7 +2630,8 @@
   "a": "Ray Bradbury",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -2666,7 +2695,8 @@
   "a": "Aldous Huxley",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -2730,7 +2760,8 @@
   "a": "William Golding",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -2794,7 +2825,9 @@
   "a": "Mary Shelley",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -2903,7 +2936,8 @@
   "a": "Ana Frank",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3144,7 +3178,10 @@
   "a": "Harper Lee",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3206,7 +3243,10 @@
   "a": "J. D. Salinger",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -3263,7 +3303,9 @@
   "a": "Jane Austen",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "Bachillerato",
@@ -3325,7 +3367,8 @@
   "a": "Louisa May Alcott",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3389,7 +3432,8 @@
   "a": "Robert Louis Stevenson",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3512,7 +3556,8 @@
   "a": "Julio Verne",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3565,7 +3610,8 @@
   "a": "Bram Stoker",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3692,7 +3738,10 @@
   "a": "Ernest Hemingway",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -3755,7 +3804,8 @@
   "a": "John Steinbeck",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "ESO",
@@ -3805,7 +3855,8 @@
   "a": "Mark Twain",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "cualquier país"
   ],
   "cursos": [
    "ESO",
@@ -4057,7 +4108,8 @@
   "a": "Juan Rulfo",
   "paises": [
    "Latinoamérica",
-   "México"
+   "México",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -4269,7 +4321,8 @@
   "a": "Laura Esquivel",
   "paises": [
    "Latinoamérica",
-   "México"
+   "México",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato",
@@ -4638,7 +4691,8 @@
   "a": "Mario Vargas Llosa",
   "paises": [
    "Latinoamérica",
-   "Perú"
+   "Perú",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato",
@@ -5383,7 +5437,8 @@
   "a": "Jorge Luis Borges",
   "paises": [
    "Argentina",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5472,7 +5527,8 @@
   "a": "Horacio Quiroga",
   "paises": [
    "Argentina",
-   "Latinoamérica"
+   "Latinoamérica",
+   "España"
   ],
   "cursos": [
    "Primaria"
@@ -5668,7 +5724,8 @@
   "a": "Isabel Allende",
   "paises": [
    "Chile",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5839,7 +5896,8 @@
   "t": "La tregua",
   "a": "Mario Benedetti",
   "paises": [
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5895,7 +5953,8 @@
   "a": "Julio Cortázar",
   "paises": [
    "Argentina",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -6056,7 +6115,9 @@
   "a": "Fiódor Dostoievski",
   "paises": [
    "España",
-   "Latinoamérica"
+   "Latinoamérica",
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)"
   ],
   "cursos": [
    "Bachillerato",
@@ -6366,5 +6427,5199 @@
    "wonder characters jack will",
    "wonder characters analysis"
   ]
+ },
+ "kokoro": {
+  "t": "Kokoro",
+  "t_en": "Kokoro",
+  "a": "Natsume Sōseki",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de kokoro",
+   "resumen kokoro natsume soseki",
+   "resumen de boku no kokoro",
+   "kokoro personajes",
+   "personajes kokoro connect",
+   "boku no kokoro personajes",
+   "boku no kokoro personajes femeninos",
+   "kokoro ga sakebitagatterunda personajes",
+   "boku no kokoro personajes masculinos",
+   "boku no kokoro personajes edad",
+   "kokoro natsume soseki personajes",
+   "kokoro analisis",
+   "kokoro libro analisis",
+   "kokoro natsume soseki analisis"
+  ],
+  "dem_en": 30,
+  "busquedas_en": [
+   "kokoro summary",
+   "kokoro summary sparknotes",
+   "kokoro book summary",
+   "kokoro connect summary",
+   "kokoro soseki summary",
+   "kokoro story summary",
+   "kokoro chapter summary",
+   "kokoro natsume sōseki summary",
+   "kokoro part 1 summary",
+   "kokoro part 3 summary",
+   "kokoro characters",
+   "kokoro characters natsume soseki",
+   "characters kokoro connect",
+   "kokoro connect characters name",
+   "kokoro kikuchi characters",
+   "kokoro omori characters",
+   "kokoro connect characters age",
+   "kokoro book characters",
+   "kokoro anime characters",
+   "kokoro cartoon characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "soy-un-gato": {
+  "t": "Soy un gato",
+  "t_en": "I Am a Cat",
+  "a": "Natsume Sōseki",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 3,
+  "busquedas": [
+   "resumen de soy un gato",
+   "resumen del libro soy un gato",
+   "soy un gato personajes"
+  ],
+  "dem_en": 29,
+  "busquedas_en": [
+   "i am a cat summary",
+   "i am a cat summary sparknotes",
+   "i am a cat synopsis",
+   "i am a cat analysis",
+   "i am a cat book summary",
+   "i am a cat movie summary",
+   "i am a cat plot summary",
+   "i am a cat soseki summary",
+   "i am a cat chapter summary",
+   "i am a cat natsume soseki summary",
+   "i am a cat characters",
+   "i am a cat character names",
+   "i am a cat book characters",
+   "i am a cat natsume soseki characters",
+   "i am a cat main character",
+   "i am cat vr characters",
+   "i am cat all characters",
+   "i am cat game characters",
+   "i am cat wiki characters",
+   "list of characters in cats"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "rashomon": {
+  "t": "Rashōmon",
+  "t_en": "Rashomon",
+  "a": "Ryūnosuke Akutagawa",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 3,
+  "busquedas": [
+   "resumen de rashomon",
+   "rashomon personajes",
+   "rashomon analisis"
+  ],
+  "dem_en": 22,
+  "busquedas_en": [
+   "rashomon summary",
+   "rashomon summary and analysis",
+   "rashomon summary by ryunosuke akutagawa",
+   "rashomon summary akutagawa",
+   "rashomon summary book",
+   "rashomon movie summary",
+   "rashomon plot summary",
+   "rashomon 1950 summary",
+   "rashomon play summary",
+   "rashomon movie summary in malayalam",
+   "rashomon characters",
+   "rashomon characters names",
+   "rashomon main characters",
+   "rashomon 1950 characters",
+   "rashomon book characters",
+   "rashomon ryunosuke akutagawa characters",
+   "rashomon explained",
+   "rashomon ending explained",
+   "rashomon themes",
+   "rashomon story themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pabellon-de-oro": {
+  "t": "El pabellón de oro",
+  "t_en": "The Temple of the Golden Pavilion",
+  "a": "Yukio Mishima",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "el pabellón de oro resumen"
+  ],
+  "dem_en": 18,
+  "busquedas_en": [
+   "the temple of the golden pavilion summary",
+   "the temple of the golden pavilion chapter summary",
+   "temple of the golden pavilion analysis",
+   "temple of the golden pavilion plot",
+   "the temple of the golden pavilion synopsis",
+   "temple of the golden pavilion sparknotes",
+   "the temple of the golden pavilion by yukio mishima summary",
+   "the temple of the golden pavilion quotes",
+   "the temple of the golden pavilion characters",
+   "the temple of the golden pavilion main character",
+   "the temple of the golden pavilion themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "nieve-de-primavera": {
+  "t": "Nieve de primavera",
+  "t_en": "Spring Snow",
+  "a": "Yukio Mishima",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "nieve en primavera resumen por capítulos"
+  ],
+  "dem_en": 20,
+  "busquedas_en": [
+   "spring snow summary",
+   "spring snow analysis",
+   "spring snow plot",
+   "spring snow chapter summary",
+   "spring snow book summary",
+   "spring snow mishima summary",
+   "spring snow plot summary",
+   "spring snow chapter 1 summary",
+   "spring snow meaning",
+   "spring snow characters",
+   "spring snow film characters",
+   "spring snow mishima characters",
+   "spring snow themes",
+   "spring snow theme song",
+   "spring snow mishima themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-casa-de-las-bellas-durmientes": {
+  "t": "La casa de las bellas durmientes",
+  "t_en": "The House of the Sleeping Beauties",
+  "a": "Yasunari Kawabata",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 5,
+  "busquedas": [
+   "resumen la casa de las bellas durmientes",
+   "la casa de las bellas durmientes resumen por capítulos",
+   "la casa de las bellas durmientes yasunari kawabata resumen",
+   "la casa de las bellas durmientes analisis"
+  ],
+  "dem_en": 2,
+  "busquedas_en": [
+   "the house of sleeping beauties summary",
+   "house of the sleeping beauties analysis"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-grano-de-trigo": {
+  "t": "El grano de trigo",
+  "t_en": "The Grain of Wheat",
+  "a": "Arishima Takeo",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "resumen de la hormiga y el grano de trigo"
+  ],
+  "dem_en": 5,
+  "busquedas_en": [
+   "the grain of wheat summary",
+   "a grain of wheat themes",
+   "what are the parts of a wheat grain"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "nuestra-tierra": {
+  "t": "Nuestra tierra",
+  "t_en": "Our Land",
+  "a": "Park Kyung-ni",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 3,
+  "busquedas": [
+   "tierra nuestra personajes",
+   "nuestra tierra analisis",
+   "nuestra tierra lucrecia martel analisis"
+  ],
+  "dem_en": 12,
+  "busquedas_en": [
+   "bharat our land summary",
+   "bharat our land summary stanza wise",
+   "bharat our land summary class 9",
+   "bharat our land summary in english",
+   "bharat our land summary in hindi",
+   "bharat our land summary pdf",
+   "bharat our land summary short",
+   "bharat our land characters",
+   "our land summary",
+   "bharat our land themes",
+   "bharat our land themes and messages",
+   "bharat our land chapter summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "por-favor-cuida-de-mama": {
+  "t": "Por favor, cuida de mamá",
+  "t_en": "Please Look After Mom",
+  "a": "Shin Kyung-sook",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "por favor cuida de mamá resumen",
+   "por favor cuida de mamá personajes"
+  ],
+  "dem_en": 23,
+  "busquedas_en": [
+   "please look after mom summary",
+   "please look after mom summary sparknotes",
+   "please look after mom ending explained",
+   "please look after mom review",
+   "please look after mom ending",
+   "please look after mom analysis",
+   "please look after mom synopsis",
+   "please look after mom plot",
+   "please look after mom book summary",
+   "please look after my mom summary",
+   "please look after mom characters",
+   "please look after mom themes",
+   "please look after mother review",
+   "please look after mom chapter summary",
+   "please look after mom chapter 4 summary",
+   "please look after mom chapter 1 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-vegetariana": {
+  "t": "La vegetariana",
+  "t_en": "The Vegetarian",
+  "a": "Han Kang",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de la vegetariana de han kang",
+   "resumen de la vegetariana",
+   "resumen de la novela la vegetariana",
+   "la vegetariana personajes",
+   "la vegetariana libro personajes",
+   "la vegetariana han kang personajes",
+   "la vegetariana resumen por capítulos",
+   "la vegetariana análisis",
+   "la vegetariana analisis literario",
+   "la vegetariana analisis psicologico",
+   "la vegetariana libro analisis",
+   "la vegetariana han kang analisis",
+   "la vegetariana han kang analisis literario",
+   "han kang la vegetariana analisis"
+  ],
+  "dem_en": 29,
+  "busquedas_en": [
+   "the vegetarian summary",
+   "the vegetarian summary and analysis",
+   "the vegetarian summary by chapter",
+   "the vegetarian summary book",
+   "the vegetarian summary sparknotes",
+   "the vegetarian summary no spoilers",
+   "the vegetarian summary han kang",
+   "the vegetarian analysis",
+   "the vegetarian synopsis",
+   "the vegetarian plot",
+   "the vegetarian characters",
+   "the vegetarian characters name",
+   "the vegetarian characters han kang",
+   "the vegetarian character list",
+   "the vegetarian character analysis",
+   "the vegetarian book characters",
+   "the vegetarian main characters",
+   "the vegetarian han kang main characters",
+   "the vegetarian themes",
+   "the vegetarian book themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pato-salvaje": {
+  "t": "El pato salvaje",
+  "t_en": "The Wild Duck",
+  "a": "Henrik Ibsen",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "el pato salvaje personajes",
+   "el pato salvaje ibsen análisis"
+  ],
+  "dem_en": 16,
+  "busquedas_en": [
+   "the wild duck summary",
+   "the wild duck analysis",
+   "the wild duck synopsis",
+   "the wild duck plot",
+   "the wild duck ibsen summary",
+   "the wild duck play summary",
+   "the wild duck plot summary",
+   "the wild duck's nest summary",
+   "the wild duck act 1 summary",
+   "the wild duck summary and analysis",
+   "the wild duck characters",
+   "the wild duck ibsen characters",
+   "what is the wild duck about",
+   "the wild duck themes",
+   "the wild duck by henrik ibsen themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "diario-de-ana-frank": {
+  "t": "Diario de Ana Frank",
+  "t_en": "The Diary of a Young Girl",
+  "a": "Ana Frank",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 27,
+  "busquedas": [
+   "resumen de diario de ana frank",
+   "resumen de el diario de ana frank para niños",
+   "resumen de el diario de ana frank por fechas",
+   "resumen diario de ana frank pdf",
+   "resumen diario de ana frank el rincon del vago",
+   "resumen de la obra diario de ana frank",
+   "resumen de todo el diario de ana frank",
+   "resumen de la novela diario de ana frank",
+   "resumen del diario de ana frank corto",
+   "resumen del diario de ana frank por capítulos pdf",
+   "diario de ana frank personajes",
+   "diario de ana frank personajes principales",
+   "el diario de ana frank personajes principales y secundarios",
+   "el diario de ana frank personajes y sus caracteristicas",
+   "el diario de ana frank personajes secundarios",
+   "el diario de ana frank resumen personajes",
+   "personajes importantes del diario de ana frank",
+   "personajes principales del diario de ana frank y sus características",
+   "personajes de el diario de ana frank película",
+   "personajes secundarios del diario de ana frank brainly"
+  ],
+  "dem_en": 1,
+  "busquedas_en": [
+   "the diary of a young by anne frank themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-nieves-del-kilimanjaro": {
+  "t": "Las nieves del Kilimanjaro",
+  "t_en": "The Snows of Kilimanjaro",
+  "a": "Ernest Hemingway",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "resumen de las nieves del kilimanjaro",
+   "las nieves del kilimanjaro analisis"
+  ],
+  "dem_en": 19,
+  "busquedas_en": [
+   "the snows of kilimanjaro summary in hindi",
+   "the snows of kilimanjaro analysis",
+   "the snows of kilimanjaro plot",
+   "hemingway the snows of kilimanjaro summary",
+   "the snows of kilimanjaro book summary",
+   "the snows of kilimanjaro story summary",
+   "the snows of kilimanjaro short summary",
+   "the snows of kilimanjaro summary and analysis",
+   "the snows of kilimanjaro movie plot",
+   "hemingway the snows of kilimanjaro analysis",
+   "the snows of kilimanjaro synopsis",
+   "the snows of kilimanjaro main characters",
+   "the snows of kilimanjaro summary sparknotes",
+   "the snows of kilimanjaro movie synopsis",
+   "what happens at the end of the snows of kilimanjaro",
+   "the snows of kilimanjaro plot summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-extranjero": {
+  "t": "El extranjero",
+  "t_en": "The Stranger",
+  "a": "Albert Camus",
+  "paises": [
+   "Japón y Corea",
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 25,
+  "busquedas": [
+   "resumen de el extranjero de albert camus",
+   "resumen de el extranjero",
+   "resumen de libro el extranjero",
+   "resumen detallado de el extranjero",
+   "resumen el extranjero por capitulos",
+   "resumen y analisis de el extranjero",
+   "resumen de la película el extranjero",
+   "el extranjero personajes",
+   "el extranjero personajes principales",
+   "el extranjero personajes principales y secundarios",
+   "el extranjero camus personajes",
+   "el extranjero libro personajes",
+   "el extranjero todos los personajes",
+   "el extranjero resumen por capitulos",
+   "el extranjero-camus resumen por capitulos",
+   "el extranjero análisis",
+   "el extranjero analisis literario",
+   "el extranjero analisis por capitulos",
+   "el extranjero análisis filosófico",
+   "el extranjero análisis psicológico"
+  ],
+  "dem_en": 35,
+  "busquedas_en": [
+   "the stranger summary",
+   "the stranger summary chapter 1",
+   "the stranger summary chapter 3",
+   "the stranger summary and analysis",
+   "the stranger summary albert camus",
+   "the stranger summary no spoilers",
+   "the stranger summary book",
+   "the stranger summary by chapter",
+   "the stranger summary harlan coben",
+   "the stranger summary netflix",
+   "the stranger characters",
+   "the stranger characters netflix",
+   "the stranger characters analysis",
+   "the stranger characters camus",
+   "the stranger characters book",
+   "the stranger characters harlan coben",
+   "the stranger characters names",
+   "the stranger characters 3",
+   "the characters stranger things",
+   "the stranger themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "los-miserables": {
+  "t": "Los miserables",
+  "t_en": "Les Misérables",
+  "a": "Victor Hugo",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 30,
+  "busquedas": [
+   "resumen de los miserables",
+   "resumen de los miserables de víctor hugo",
+   "resumen de los miserables corto",
+   "resumen de los miserables de victor hugo por capitulos",
+   "resumen de los miserables por capítulos",
+   "resumen de los miserables pelicula",
+   "resumen de los miserables obra",
+   "resumen de los miserables para niños",
+   "resumen de los miserables musical",
+   "resumen de los miserables libro",
+   "los miserables personajes",
+   "los miserables personajes principales",
+   "los miserables personajes principales y secundarios",
+   "los miserables personajes pelicula",
+   "los miserables personajes musical",
+   "los miserables personajes secundarios",
+   "los miserables personajes y resumen",
+   "los miserables personajes libro",
+   "los miserables personajes y sus características",
+   "obra los miserables personajes"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "les misérables summary",
+   "les misérables summary by chapter",
+   "les misérables summary pdf",
+   "les miserables summary musical",
+   "les miserables summary movie",
+   "les misérables summary sparknotes",
+   "les miserables summary book",
+   "les miserables summary for kids",
+   "les miserables summary no spoilers",
+   "les misérables summary essay",
+   "les misérables characters",
+   "les misérables characters and their characteristics",
+   "les misérables characters 2012",
+   "les misérables characters musical",
+   "les miserables characters list",
+   "les miserables characters movie",
+   "les miserables characters and their roles",
+   "les miserables characters wiki",
+   "les miserables characters names",
+   "les miserables characters eponine"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "un-viejo-que-leia-novelas-de-amor": {
+  "t": "Un viejo que leía novelas de amor",
+  "t_en": "The Old Man Who Read Love Stories",
+  "a": "Luis Sepúlveda",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de un viejo que leía novelas de amor",
+   "resumen de un viejo que leía novelas de amor por capítulos",
+   "resumen completo de libro un viejo que leia novelas de amor",
+   "resumen capitulo 3 un viejo que leia novelas de amor",
+   "un viejo que leía novelas de amor resumen capítulo 1",
+   "un viejo que leia novelas de amor resumen personajes",
+   "luis sepulveda un viejo que leia novelas de amor resumen",
+   "un viejo que leía novelas de amor personajes",
+   "un viejo que leía novelas de amor personajes secundarios",
+   "personajes principales de un viejo que leia novelas de amor",
+   "todos los personajes de un viejo que leía novelas de amor",
+   "un viejo que leia novelas de amor resumen por capitulos",
+   "un viejo que leia novelas de amor analisis"
+  ],
+  "dem_en": 7,
+  "busquedas_en": [
+   "the old man who read love stories summary",
+   "the old man who read love stories analysis",
+   "the old man who read love stories chapter 1 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "tokio-blues": {
+  "t": "Tokio blues",
+  "t_en": "Norwegian Wood",
+  "a": "Haruki Murakami",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen de tokio blues",
+   "resumen tokio blues por capítulos",
+   "resumen de la novela tokio blues",
+   "tokio blues personajes",
+   "tokio blues personajes principales",
+   "tokio blues libro personajes",
+   "tokio blues murakami personajes",
+   "tokio blues resumen por capítulos",
+   "tokio blues análisis"
+  ],
+  "dem_en": 36,
+  "busquedas_en": [
+   "norwegian wood summary",
+   "norwegian wood summary chapters",
+   "norwegian wood summary in hindi",
+   "norwegian wood summary book",
+   "norwegian wood summary without spoilers",
+   "norwegian wood summary sparknotes",
+   "norwegian wood plot",
+   "norwegian wood analysis",
+   "norwegian wood overview",
+   "norwegian wood analysis reddit",
+   "norwegian wood characters",
+   "norwegian wood characters names",
+   "norwegian wood characters list",
+   "norwegian wood characters mbti",
+   "norwegian wood character analysis",
+   "norwegian wood symbols",
+   "norwegian wood book characters",
+   "murakami norwegian wood characters",
+   "norwegian wood female characters",
+   "norwegian wood main characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "kitchen": {
+  "t": "Kitchen",
+  "t_en": "Kitchen",
+  "a": "Banana Yoshimoto",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 15,
+  "busquedas": [
+   "resumen de kitchen banana yoshimoto",
+   "resumen de la kitchen",
+   "resumen de la trama kitchen",
+   "kitchen personajes",
+   "kitchen little personajes",
+   "fermat kitchen personajes",
+   "hell's kitchen personajes",
+   "toca kitchen personajes",
+   "goofy's kitchen personajes",
+   "creature kitchen personajes",
+   "kitchen banana yoshimoto personajes",
+   "toca boca kitchen personajes",
+   "kitchen resumen por capítulos",
+   "kitchen analisis",
+   "kitchen banana yoshimoto analisis"
+  ],
+  "dem_en": 31,
+  "busquedas_en": [
+   "kitchen summary",
+   "kitchen summary banana yoshimoto",
+   "summary kitchen house",
+   "kitchen confidential summary",
+   "hells kitchen summary",
+   "kitchen debate summary",
+   "hell's kitchen summary broadway",
+   "kitchen book summary",
+   "kitchen helper summary for resume",
+   "kitchen helper summary for cv",
+   "kitchen characters",
+   "kitchen characters banana yoshimoto",
+   "kitchen characters date everything",
+   "fermat kitchen characters",
+   "goofy's kitchen characters",
+   "hell's kitchen characters",
+   "creature kitchen characters",
+   "kitchen princess characters",
+   "toca kitchen characters",
+   "kitchen soldier characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-fin-del-mundo-y-un-despiadado-pais-de-las-maravillas": {
+  "t": "El fin del mundo y un despiadado país de las maravillas",
+  "t_en": "Hard-Boiled Wonderland and the End of the World",
+  "a": "Haruki Murakami",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 27,
+  "busquedas_en": [
+   "hard-boiled wonderland and the end of the world summary",
+   "hard boiled wonderland and the end of the world chapter summary",
+   "hard boiled wonderland and the end of the world plot summary",
+   "hard boiled wonderland and the end of the world synopsis",
+   "hard boiled wonderland and the end of the world analysis",
+   "hard boiled wonderland and the end of the world plot",
+   "hard boiled wonderland and the end of the world characters",
+   "haruki murakami hard boiled wonderland and the end of the world summary",
+   "hard boiled wonderland and the end of the world chapter 1 summary",
+   "murakami hard boiled wonderland and the end of the world analysis",
+   "hard boiled wonderland and the end of the world summary",
+   "hard boiled wonderland and the end of the world sparknotes",
+   "hard boiled wonderland and the end of the world story",
+   "hard boiled wonderland and the end of the world main character",
+   "hard boiled wonderland and the end of the world ending explained",
+   "hard boiled wonderland and the end of the world themes",
+   "hard boiled wonderland and the end of the world explained",
+   "hard-boiled wonderland and the end of the world chapter summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "luna-de-miel": {
+  "t": "Luna de miel",
+  "t_en": "Honeymoon",
+  "a": "Yi Sang",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 7,
+  "busquedas": [
+   "resumen de luna de miel en familia",
+   "luna de miel personajes",
+   "luna de miel en familia personajes",
+   "luna de miel en familia personajes nombres",
+   "luna de miel con mama personajes",
+   "personajes de luna de miel en familia en la actualidad",
+   "pelicula luna de miel en familia personajes"
+  ],
+  "dem_en": 24,
+  "busquedas_en": [
+   "honeymoon summary",
+   "honeymoon movie summary",
+   "honeymoon 2014 summary",
+   "busman's honeymoon summary",
+   "honeymoon crasher summary",
+   "honeymoon phase summary",
+   "honeymoon james patterson summary",
+   "honeymoon crashers book summary",
+   "honeymoon flight poem summary",
+   "the golden honeymoon summary",
+   "honeymoon characters",
+   "honeymoon characters names",
+   "honeymoon movie characters",
+   "honeymoon 2014 characters",
+   "honeymoon movie characters name",
+   "honeymoon phase characters",
+   "haunted honeymoon characters",
+   "busman's honeymoon characters",
+   "nagendran honeymoon characters",
+   "honeymoon in vegas characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-alas": {
+  "t": "Las alas",
+  "t_en": "The Wings",
+  "a": "Yi Sang",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de las alasitas",
+   "resumen de las alas son para volar",
+   "resumen de las alas de sophie",
+   "resumen de alas rotas",
+   "resumen de alaska",
+   "resumen de alastor",
+   "resumen del libro de las alas caracolí",
+   "resumen de buscando alaska",
+   "resumen de no alas drogas",
+   "resumen alas rotas khalil gibran",
+   "las alas de sophie personajes",
+   "las alas del.deseo personajes",
+   "las alas de leonardo resumen por capitulos",
+   "las alas del deseo analisis"
+  ],
+  "dem_en": 21,
+  "busquedas_en": [
+   "the wings summary",
+   "the wings analysis",
+   "the broken wings summary",
+   "the wings book summary",
+   "the wings novel summary",
+   "the invention of wings summary",
+   "the wings that bind summary",
+   "the wings characters",
+   "the wings characters book",
+   "the show wings characters",
+   "the wings cartoon characters",
+   "the fourth wings characters",
+   "the wings theme song",
+   "the wings theme",
+   "the invention of wings themes",
+   "the wings yi sang themes",
+   "the wings that bind chapter summary",
+   "the wings of the dove chapter summary",
+   "serpent and the wings of night chapter summary",
+   "summary of the chapter wings of change"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "sangre-de-fuego": {
+  "t": "Sangre de fuego",
+  "t_en": "Fiery Blood",
+  "a": "Chae Man-sik",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 3,
+  "busquedas": [
+   "resumen de sangre y fuego",
+   "sangre y fuego personajes",
+   "a sangre y fuego resumen por capitulos"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-muerte-de-ivan-ilich": {
+  "t": "La muerte de Iván Ilich",
+  "t_en": "The Death of Ivan Ilyich",
+  "a": "León Tolstói",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 10,
+  "busquedas": [
+   "resumen de la muerte de iván ilich",
+   "resumen de la muerte de ivan ilich leon tolstoi",
+   "resumen la muerte de iván ilich por capítulos",
+   "la muerte de iván ilich resumen corto",
+   "la muerte de iván ilich resumen capítulo 1",
+   "la muerte de iván ilich personajes",
+   "personajes principales de la muerte de ivan ilich",
+   "la muerte de ivan ilich resumen por capitulos",
+   "la muerte de ivan ilich analisis",
+   "la muerte de ivan ilich analisis literario"
+  ],
+  "dem_en": 34,
+  "busquedas_en": [
+   "the death of ivan ilyich summary and analysis",
+   "the death of ivan ilyich summary no spoilers",
+   "the death of ivan ilyich summary in bengali",
+   "the death of ivan ilyich summary by chapter",
+   "the death of ivan ilyich summary chapter 2",
+   "the death of ivan ilych summary",
+   "the death of ivan ilyich analysis",
+   "the death of ivan ilyich synopsis",
+   "the death of ivan ilyich plot",
+   "the death of ivan ilyich analysis reddit",
+   "the death of ivan ilyich characters",
+   "the death of ivan ilyich characters list",
+   "the death of ivan ilych character map",
+   "the death of ivan ilyich character analysis",
+   "the death of ivan ilyich main characters",
+   "what is the message of the death of ivan ilyich",
+   "the death of ivan ilyich short summary",
+   "the death of ivan ilyich themes",
+   "the death of ivan ilyich main themes",
+   "the death of ivan ilyich essay topics"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "mi-querido-sputnik": {
+  "t": "Mi querido Sputnik",
+  "t_en": "Sputnik Sweetheart",
+  "a": "Haruki Murakami",
+  "paises": [
+   "Japón y Corea"
+  ],
+  "cursos": [
+   "secundaria"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 21,
+  "busquedas_en": [
+   "sputnik sweetheart summary",
+   "sputnik sweetheart review",
+   "sputnik sweetheart analysis",
+   "sputnik sweetheart plot",
+   "sputnik sweetheart review reddit",
+   "murakami sputnik sweetheart summary",
+   "sputnik sweetheart chapter summary",
+   "sputnik sweetheart plot summary",
+   "haruki murakami sputnik sweetheart summary",
+   "sputnik sweetheart explained",
+   "sputnik sweetheart characters",
+   "sputnik sweetheart what happened to miu",
+   "sputnik sweetheart themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "todo-se-desmorona": {
+  "t": "Todo se desmorona",
+  "t_en": "Things Fall Apart",
+  "a": "Chinua Achebe",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 5,
+  "busquedas": [
+   "resumen de todo se desmorona",
+   "resumen del libro todo se desmorona",
+   "todo se desmorona personajes",
+   "todo se desmorona resumen por capítulos",
+   "todo se desmorona analisis"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "things fall apart summary",
+   "things fall apart summary by chapter",
+   "things fall apart summary chapter 1",
+   "things fall apart summary chapter 1-13",
+   "things fall apart summary and analysis",
+   "things fall apart summary chapter 6",
+   "things fall apart summary of each chapter",
+   "things fall apart summary chapter 1 6",
+   "things fall apart summary part 1",
+   "things fall apart summary chapter 14",
+   "things fall apart characters",
+   "things fall apart characters list",
+   "things fall apart characters analysis",
+   "things fall apart characters and their roles",
+   "things fall apart characters pictures",
+   "things fall apart characters name",
+   "things fall apart characters pdf",
+   "things fall apart characters summary",
+   "things fall apart characters and characterization",
+   "things fall apart characters ikemefuna"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "hambre-de-ot": {
+  "t": "Hambre de ôt",
+  "t_en": "No Longer at Ease",
+  "a": "Chinua Achebe",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 28,
+  "busquedas_en": [
+   "no longer at ease summary",
+   "no longer at ease summary of each chapter",
+   "no longer at ease summary pdf",
+   "no longer at ease summary of each chapter pdf",
+   "no longer at ease summary chapter 1",
+   "no longer at ease analysis",
+   "no longer at ease plot",
+   "no longer at ease novel summary",
+   "no longer at ease plot summary",
+   "no longer at ease chapter summary",
+   "no longer at ease characters",
+   "no longer at ease characters analysis",
+   "no longer at ease main character",
+   "no longer at ease by chinua achebe characters",
+   "no longer at ease themes",
+   "no longer at ease by chinua achebe themes",
+   "major themes in no longer at ease",
+   "no longer at ease meaning",
+   "no longer at ease chapter 1",
+   "no longer at ease chapter 1 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-flecha-de-dios": {
+  "t": "La flecha de Dios",
+  "t_en": "Arrow of God",
+  "a": "Chinua Achebe",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 32,
+  "busquedas_en": [
+   "arrow of god summary",
+   "arrow of god summary litcharts",
+   "arrow of god summary and themes",
+   "arrow of god summary pdf",
+   "arrow of god summary chapter 1",
+   "arrow of god summary by chapter",
+   "arrow of god summary by chinua achebe",
+   "arrow of god summary in hindi",
+   "arrow of god plot summary",
+   "arrow of god summary sparknotes",
+   "arrow of god characters",
+   "arrow of god characters who died",
+   "arrow of god character list",
+   "arrow of god character analysis",
+   "arrow of god chinua achebe characters",
+   "arrow of god main character",
+   "characters in arrow of god pdf",
+   "women characters in arrow of god",
+   "arrow of god themes",
+   "arrow of god by chinua achebe themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-leon-y-la-joya": {
+  "t": "El león y la joya",
+  "t_en": "The Lion and the Jewel",
+  "a": "Wole Soyinka",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 37,
+  "busquedas_en": [
+   "the lion and the jewel summary",
+   "the lion and the jewel summary and analysis",
+   "the lion and the jewel summary in english",
+   "the lion and the jewel summary essay",
+   "the lion and the jewel summary sparknotes",
+   "the lion and the jewel summary in bangla",
+   "the lion and the jewel summary in tamil",
+   "the lion and the jewel summary by chapter",
+   "the lion and the jewel summary in hindi",
+   "the lion and the jewel summary essay in english",
+   "the lion and the jewel characters",
+   "the lion and the jewel characters summary",
+   "the lion and the jewel character analysis",
+   "sidi the lion and the jewel characters",
+   "the lion and the jewel main characters",
+   "the lion and the jewel by wole soyinka characters",
+   "major characters in the lion and the jewel",
+   "characters and characterization in the lion and the jewel",
+   "who are the major characters of the lion and the jewel discuss",
+   "the lion and the jewel themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-muerte-y-el-jinete-del-rey": {
+  "t": "La muerte y el jinete del rey",
+  "t_en": "Death and the King's Horseman",
+  "a": "Wole Soyinka",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 32,
+  "busquedas_en": [
+   "death and the king's horseman summary",
+   "death and the king's horseman summary sparknotes",
+   "summary of death and the king's horseman pdf",
+   "death and the king's horseman summary in tamil",
+   "death and the king's horseman summary in hindi",
+   "death and the king's horseman play summary",
+   "soyinka death and the king's horseman summary",
+   "death and the king's horseman plot summary",
+   "death and the king's horseman full summary",
+   "death and the king's horseman detailed summary",
+   "death and the king's horseman characters",
+   "death and the king's horseman analysis",
+   "death and the king's horseman analysis pdf",
+   "wole soyinka – death and the king’s horseman characters",
+   "death and the king's horseman main character",
+   "death and the king's horseman elesin character",
+   "death and the king's horseman character analysis",
+   "death and the king's horseman critical analysis",
+   "wole soyinka death and the king's horseman analysis",
+   "death and the king's horseman summary and analysis"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "mi-vida": {
+  "t": "Mi vida",
+  "t_en": "Ake: The Years of Childhood",
+  "a": "Wole Soyinka",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 27,
+  "busquedas": [
+   "resumen de mi vida",
+   "resumen de mi vida con los chicos walter",
+   "resumen de mi vida laboral",
+   "resumen de mi vida en ingles",
+   "resumen de mi vida thomas mann",
+   "resumen de mi vida ejemplo",
+   "resumen de mi vida con los chicos walter temporada 2",
+   "resumen de mi vida nena leal letra",
+   "resumen de mi vida personal",
+   "resumen de mi vida con los chicos walter temporada 1",
+   "sos mi vida personajes",
+   "mi vida oculta personajes",
+   "mi 19 vida personajes",
+   "guardian de mi vida personajes",
+   "luz de mi vida personajes",
+   "me robó mi vida personajes",
+   "mi vida y yo personajes",
+   "mi vida eres tu personajes",
+   "guardian de mi vida personajes nombres",
+   "guardian de mi vida personajes principales"
+  ],
+  "dem_en": 1,
+  "busquedas_en": [
+   "ake the years of childhood summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "llora-la-querida-patria": {
+  "t": "Llora, la querida patria",
+  "t_en": "Cry, the Beloved Country",
+  "a": "Alan Paton",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 33,
+  "busquedas_en": [
+   "cry the beloved country summary",
+   "cry the beloved country summary by chapter",
+   "cry the beloved country summary and analysis",
+   "cry the beloved country summary in tamil",
+   "cry the beloved country summary book 1",
+   "cry the beloved country summary chapter 1",
+   "cry the beloved country summary book 2",
+   "cry the beloved country summary sparknotes",
+   "cry the beloved country summary grade 12",
+   "cry the beloved country summary essay",
+   "cry the beloved country characters",
+   "cry the beloved country characters and their roles",
+   "cry the beloved country characters names",
+   "cry the beloved country characters explained",
+   "cry the beloved country character analysis",
+   "cry the beloved country character list",
+   "cry the beloved country symbols",
+   "cry the beloved country main characters",
+   "cry the beloved country all characters",
+   "cry the beloved country 1995 characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "guerra-de-la-guarda": {
+  "t": "Guerra de la guarda",
+  "t_en": "Waiting for the Barbarians",
+  "a": "J. M. Coetzee",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 32,
+  "busquedas_en": [
+   "waiting for the barbarians summary",
+   "waiting for the barbarians summary sparknotes",
+   "waiting for the barbarians summary pdf",
+   "waiting for the barbarians summary chapter 1",
+   "waiting for the barbarians book summary",
+   "waiting for the barbarians plot summary",
+   "waiting for the barbarians poem summary",
+   "waiting for the barbarians coetzee summary",
+   "waiting for the barbarians chapter summary",
+   "waiting for the barbarians movie summary",
+   "waiting for the barbarians characters",
+   "waiting for the barbarians book characters",
+   "waiting for the barbarians main character",
+   "waiting for the barbarians magistrate character analysis",
+   "waiting for the barbarians explained",
+   "waiting for the barbarians rating",
+   "waiting for the barbarians themes",
+   "waiting for the barbarians book themes",
+   "what happens at the end of waiting for the barbarians",
+   "waiting for the barbarians what is it about"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "desgracia": {
+  "t": "Desgracia",
+  "t_en": "Disgrace",
+  "a": "J. M. Coetzee",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 4,
+  "busquedas": [
+   "la desgracia personajes",
+   "desgracia ruby gloom personajes",
+   "libro desgracia resumen por capítulos",
+   "desgracia coetzee analisis"
+  ],
+  "dem_en": 25,
+  "busquedas_en": [
+   "disgrace summary",
+   "disgrace summary pdf",
+   "disgrace coetzee summary",
+   "disgrace book summary",
+   "disgrace chapter summary",
+   "disgrace plot summary",
+   "disgrace short summary",
+   "disgrace of gijon summary",
+   "disgrace chapter 1 summary",
+   "disgrace chapter 20 summary",
+   "disgrace characters",
+   "disgrace novel characters",
+   "disgrace coetzee characters",
+   "disgrace main characters",
+   "disgrace themes",
+   "disgrace themes pdf",
+   "disgrace novel themes",
+   "disgrace coetzee themes",
+   "disgrace chapter 1",
+   "disgrace chapter 6 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "vida-y-epoca-de-michael-k": {
+  "t": "Vida y época de Michael K.",
+  "t_en": "Life & Times of Michael K",
+  "a": "J. M. Coetzee",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 11,
+  "busquedas_en": [
+   "life & times of michael k summary",
+   "life and times of michael k analysis",
+   "life and times of michael k sparknotes",
+   "life and times of michael k synopsis",
+   "life and times of michael k by jm coetzee summary",
+   "life and times of michael k review",
+   "life and times of michael k characters",
+   "life and times of michael k themes",
+   "life and times of michael k summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "nacido-en-una-familia-libre": {
+  "t": "Nacido en una familia libre",
+  "t_en": "Burger's Daughter",
+  "a": "Nadine Gordimer",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 8,
+  "busquedas_en": [
+   "burger's daughter summary",
+   "burger's daughter analysis",
+   "nadine gordimer burger's daughter summary",
+   "burger's daughter characters",
+   "burger's daughter sparknotes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-hija-de-burger": {
+  "t": "La hija de Burger",
+  "t_en": "July's People",
+  "a": "Nadine Gordimer",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 32,
+  "busquedas_en": [
+   "july's people summary",
+   "july's people summary pdf",
+   "july's people summary in bangla",
+   "july's people summary sparknotes",
+   "july's people summary in malayalam",
+   "july people summary in hindi",
+   "july's people analysis",
+   "july's people analysis pdf",
+   "july's people review",
+   "july's people plot",
+   "july's people characters",
+   "july people characteristics",
+   "july's people character list",
+   "july's people themes",
+   "july's people summary and analysis",
+   "july's people by nadine gordimer themes",
+   "july's people chapter summary",
+   "july's people chapter 1",
+   "july's people chapter 1 pdf",
+   "july's people chapter analysis"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-conservador": {
+  "t": "El conservador",
+  "t_en": "The Conservationist",
+  "a": "Nadine Gordimer",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 3,
+  "busquedas": [
+   "resumen de conservadores",
+   "resumen de conservadores y liberales",
+   "resumen de hegemonía conservadora"
+  ],
+  "dem_en": 4,
+  "busquedas_en": [
+   "the conservationist summary",
+   "nadine gordimer the conservationist summary",
+   "the conservationist characters",
+   "the conservationist by nadine gordimer characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-cuento-de-la-criada-no-aplica-cambiar-por-mariposa-de-bronce": {
+  "t": "El cuento de la criada (no aplica, cambiar por: Mariposa de bronce)",
+  "t_en": "Efuru",
+  "a": "Flora Nwapa",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 6,
+  "busquedas_en": [
+   "efuru summary",
+   "efuru novel summary",
+   "flora nwapa efuru summary",
+   "efuru summary and analysis",
+   "efuru characters",
+   "efuru themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "italo-no-aplica-cambiar-por-el-granjero-de-tcheou": {
+  "t": "Ítalo (no aplica, cambiar por: El granjero de Tcheou)",
+  "t_en": "The Joys of Motherhood",
+  "a": "Buchi Emecheta",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 26,
+  "busquedas_en": [
+   "the joys of motherhood summary",
+   "the joys of motherhood analysis",
+   "the joys of motherhood synopsis",
+   "the joys of motherhood plot",
+   "the joys of motherhood short summary",
+   "the joys of motherhood chapter summary",
+   "the joys of motherhood chapter 1 summary",
+   "buchi emecheta the joys of motherhood summary",
+   "the joys of motherhood chapter 2 summary",
+   "the joys of motherhood chapter 3 summary",
+   "the joys of motherhood characters",
+   "the joys of motherhood by buchi emecheta characters",
+   "what are the joys of motherhood",
+   "the joys of motherhood themes",
+   "joys of motherhood summary and themes",
+   "the joys of motherhood chapter 8 summary",
+   "the joys of motherhood chapter 5 summary",
+   "the joys of motherhood chapter 10 summary",
+   "the joys of motherhood chapter 4 summary",
+   "the joys of motherhood chapter 1 summary sparknotes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "ciudadela-de-sol": {
+  "t": "Ciudadela de sol",
+  "t_en": "Second-Class Citizen",
+  "a": "Buchi Emecheta",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 33,
+  "busquedas_en": [
+   "second class citizen summary",
+   "second class citizen summary pdf",
+   "second class citizen summary chapter 1",
+   "second class citizen summary of all chapters",
+   "second class citizen analysis",
+   "second class citizen sparknotes",
+   "second class citizen plot",
+   "second class citizen analysis pdf",
+   "second class citizen synopsis",
+   "second class citizen book summary",
+   "second class citizen characters",
+   "second class citizen character analysis",
+   "characters in second class citizen pdf",
+   "characters in second class citizen by buchi emecheta",
+   "characters in second class citizen and their roles",
+   "10 characters in second class citizen",
+   "major characters in second class citizen",
+   "minor characters in second class citizen",
+   "second class citizen themes",
+   "themes in second class citizen by buchi emecheta"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-precio-de-la-novia": {
+  "t": "El precio de la novia",
+  "t_en": "The Bride Price",
+  "a": "Buchi Emecheta",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 4,
+  "busquedas_en": [
+   "the bride price summary",
+   "the bride price buchi emecheta summary",
+   "the bride price characters",
+   "who pays the bride price"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "hierba-canta": {
+  "t": "Hierba canta",
+  "t_en": "The Grass Is Singing",
+  "a": "Doris Lessing",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 22,
+  "busquedas_en": [
+   "the grass is singing summary",
+   "the grass is singing summary pdf",
+   "the grass is singing analysis",
+   "the grass is singing plot",
+   "the grass is singing sparknotes",
+   "the grass is singing synopsis",
+   "the grass is singing theme",
+   "the grass is singing bangla summary",
+   "the grass is singing summary sparknotes",
+   "the grass is singing chapter summary",
+   "the grass is singing characters",
+   "the grass is singing character analysis",
+   "doris lessing the grass is singing characters",
+   "what is the book the grass is singing about",
+   "the grass is singing themes",
+   "the grass is singing chapter 1",
+   "the grass is singing chapter 1 summary",
+   "the grass is singing chapter wise summary",
+   "the grass is singing plot summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "tres-dias-y-un-ano": {
+  "t": "Tres días y un año",
+  "t_en": "Tsotsi",
+  "a": "Athol Fugard",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 38,
+  "busquedas_en": [
+   "tsotsi summary",
+   "tsotsi summary chapter 1 to 12",
+   "tsotsi summary grade 11 pdf",
+   "tsotsi summary and analysis",
+   "tsotsi summary pdf",
+   "tsotsi summary chapter 12",
+   "tsotsi summary notes",
+   "tsotsi summary of each chapter",
+   "tsotsi character summary",
+   "what is tsotsi about",
+   "tsotsi characters",
+   "tsotsi characters and their roles",
+   "tsotsi characters analysis",
+   "tsotsi characters names",
+   "tsotsi characters in the book",
+   "tsotsi characters novel",
+   "tsotsi movie characters",
+   "tsotsi main characters",
+   "butcher tsotsi characters",
+   "boston tsotsi characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-camino-de-sizwe-bansi": {
+  "t": "El camino de Sizwe Bansi",
+  "t_en": "Sizwe Banzi Is Dead",
+  "a": "Athol Fugard",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 6,
+  "busquedas_en": [
+   "sizwe banzi is dead analysis",
+   "sizwe banzi is dead themes",
+   "sizwe banzi is dead synopsis",
+   "sizwe banzi is dead story",
+   "sizwe banzi is dead play script",
+   "sizwe banzi is dead characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-cartas-de-la-senorita-amy": {
+  "t": "Las cartas de la señorita Amy",
+  "t_en": "Master Harold... and the Boys",
+  "a": "Athol Fugard",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 21,
+  "busquedas_en": [
+   "master harold and the boys summary",
+   "master harold and the boys summary pdf",
+   "master harold and the boys play summary",
+   "master harold and the boys summary sparknotes",
+   "master harold and the boys plot summary",
+   "master harold and the boys analysis",
+   "master harold and the boys sparknotes",
+   "master harold and the boys plot",
+   "master harold and the boys summary and analysis",
+   "master harold and the boys by athol fugard summary",
+   "master harold and the boys characters",
+   "master harold and the boys character analysis",
+   "master harold and the boys cast",
+   "master harold and the boys cast geffen",
+   "master harold and the boys movie cast",
+   "master harold and the boys original cast",
+   "master harold and the boys play cast",
+   "master harold and the boys national theatre cast",
+   "the play master harold and the boys has five characters",
+   "master harold and the boys themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-viaje-del-africano-blanco": {
+  "t": "El viaje del africano blanco",
+  "t_en": "An African Thunderstorm",
+  "a": "David Rubadiri",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 13,
+  "busquedas_en": [
+   "an african thunderstorm summary",
+   "an african thunderstorm analysis",
+   "an african thunderstorm analysis pdf",
+   "an african thunderstorm analysis powerpoint",
+   "an african thunderstorm poem summary",
+   "an african thunderstorm poem analysis",
+   "an african thunderstorm by david rubadiri summary",
+   "what is the poem an african thunderstorm about",
+   "an african thunderstorm themes",
+   "an african thunderstorm poem themes",
+   "an african thunderstorm by david rubadiri themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "sonando-con-la-libertad": {
+  "t": "Soñando con la libertad",
+  "t_en": "Kaffir Boy",
+  "a": "Mark Mathabane",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "soñando con la libertad personajes",
+   "soñando con la libertad manhwa personajes"
+  ],
+  "dem_en": 8,
+  "busquedas_en": [
+   "kaffir boy summary",
+   "kaffir boy book review",
+   "kaffir boy book summary",
+   "excerpt from kaffir boy summary",
+   "kaffir boy in america summary",
+   "kaffir boy mark mathabane summary",
+   "kaffir boy quotes",
+   "kaffir boy characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-tamborin": {
+  "t": "El tamborín",
+  "t_en": "The Famished Road",
+  "a": "Ben Okri",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 15,
+  "busquedas_en": [
+   "the famished road summary",
+   "the famished road summary chapter by chapter",
+   "the famished road summary in hindi",
+   "the famished road review",
+   "the famished road analysis",
+   "the famished road sparknotes",
+   "the famished road plot",
+   "the famished road review guardian",
+   "the famished road plot summary",
+   "ben okri the famished road summary",
+   "the famished road characters",
+   "the famished road themes",
+   "the famished road book review"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "puro-cuento": {
+  "t": "Puro cuento",
+  "t_en": "Purple Hibiscus",
+  "a": "Chimamanda Ngozi Adichie",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "la fama es puro cuento personajes"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "purple hibiscus summary",
+   "purple hibiscus summary by chapter",
+   "purple hibiscus summary chapter 1",
+   "purple hibiscus summary and analysis",
+   "purple hibiscus summary pdf",
+   "purple hibiscus summary chapter 7",
+   "purple hibiscus summary chapter 2",
+   "purple hibiscus summary and themes",
+   "purple hibiscus summary chapter 10",
+   "purple hibiscus summary chapter 8",
+   "purple hibiscus characters",
+   "purple hibiscus characters list",
+   "purple hibiscus characters analysis",
+   "purple hibiscus characters pdf",
+   "purple hibiscus characters names",
+   "purple hibiscus character map",
+   "purple hibiscus character analysis pdf",
+   "purple hibiscus character ages",
+   "purple hibiscus book characters",
+   "purple hibiscus main characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "medio-sol-amarillo": {
+  "t": "Medio sol amarillo",
+  "t_en": "Half of a Yellow Sun",
+  "a": "Chimamanda Ngozi Adichie",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "medio sol amarillo personajes"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "half of a yellow sun summary",
+   "half of a yellow sun summary by chapter",
+   "half of a yellow sun summary in hindi",
+   "half of a yellow sun summary sparknotes",
+   "half of a yellow sun summary chapter 1",
+   "half of a yellow sun book summary",
+   "half of a yellow sun plot summary",
+   "half of a yellow sun movie summary",
+   "adichie half of a yellow sun summary",
+   "half of a yellow sun detailed summary",
+   "half of a yellow sun characters",
+   "half of a yellow sun character analysis",
+   "half of a yellow sun character list",
+   "half of a yellow sun character analysis olanna",
+   "half of a yellow sun main characters",
+   "half of a yellow sun movie characters",
+   "half of a yellow sun symbols",
+   "are the characters in half of a yellow sun real",
+   "what does half of a yellow sun mean",
+   "half of a yellow sun author"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "algo-alrededor-de-tu-cuello": {
+  "t": "Algo alrededor de tu cuello",
+  "t_en": "The Thing Around Your Neck",
+  "a": "Chimamanda Ngozi Adichie",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "algo alrededor de tu cuello resumen",
+   "algo alrededor de tu cuello analisis"
+  ],
+  "dem_en": 32,
+  "busquedas_en": [
+   "the thing around your neck summary",
+   "the thing around your neck summary pdf",
+   "the thing around your neck summary and analysis",
+   "the thing around your neck summary of each story",
+   "the thing around your neck summary akunna",
+   "the thing around my neck summary",
+   "the thing around her neck summary",
+   "the thing around your neck analysis",
+   "the thing around your neck sparknotes",
+   "the thing around your neck plot",
+   "the thing around your neck characters",
+   "the thing around your neck character analysis",
+   "the thing around your neck symbols",
+   "the thing around your neck main characters",
+   "the thing around your neck short story characters",
+   "the thing around your neck main character name",
+   "the thing around your neck akunna character analysis",
+   "what does the thing around your neck symbolize",
+   "what is the thing around your neck about",
+   "what is the thing that goes around your neck"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "madiba-mi-larga-marcha-hacia-la-libertad": {
+  "t": "Madiba: Mi larga marcha hacia la libertad",
+  "t_en": "Long Walk to Freedom",
+  "a": "Nelson Mandela",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 39,
+  "busquedas_en": [
+   "long walk to freedom summary",
+   "long walk to freedom summary in hindi",
+   "long walk to freedom summary class 10",
+   "long walk to freedom summary in 100 words",
+   "long walk to freedom summary in english",
+   "long walk to freedom summary in short",
+   "long walk to freedom book review",
+   "long walk to freedom story",
+   "long walk to freedom sparknotes",
+   "long walk to freedom synopsis",
+   "long walk to freedom characters",
+   "long walk to freedom character sketch",
+   "long walk to freedom actors",
+   "mandela long walk to freedom characters",
+   "long walk to freedom main characters",
+   "nelson mandela long walk to freedom characters name",
+   "mandela long walk to freedom actors",
+   "nelson mandela long walk to freedom character sketch",
+   "nelson mandela long walk to freedom characteristics",
+   "nelson mandela long walk to freedom main characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-dia-en-que-murio-el-presidente": {
+  "t": "El día en que murió el presidente",
+  "t_en": "The Suitcase",
+  "a": "Es'kia Mphahlele",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 12,
+  "busquedas_en": [
+   "the suitcase analysis",
+   "the suitcase kid summary",
+   "the lemon suitcase summary",
+   "the someday suitcase summary",
+   "the suitcase killer summary",
+   "the suitcase book summary",
+   "mad men the suitcase summary",
+   "the suitcase killer movie summary",
+   "the suitcase short story summary",
+   "the suitcase characters",
+   "the suitcase kid characters",
+   "the suitcase book characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "canciones-de-inocencia": {
+  "t": "Canciones de inocencia",
+  "t_en": "Houseboy",
+  "a": "Ferdinand Oyono",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 12,
+  "busquedas_en": [
+   "houseboy novel summary",
+   "houseboy plot summary",
+   "houseboy chapter 1 summary",
+   "houseboy ferdinand oyono summary",
+   "houseboy characters",
+   "houseboy novel characters",
+   "houseboy ferdinand oyono characters",
+   "houseboy themes",
+   "houseboy novel themes",
+   "summary of houseboy"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-viejo-negro-y-la-medalla": {
+  "t": "El viejo negro y la medalla",
+  "t_en": "The Old Man and the Medal",
+  "a": "Ferdinand Oyono",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 20,
+  "busquedas_en": [
+   "the old man and the medal summary",
+   "the old man and the medal summary pdf",
+   "the old man and the medal summary sparknotes",
+   "the old man and the medal summary notes",
+   "the old man and the medal summary pdf in english",
+   "the old man and the medal novel summary",
+   "the old man and the medal analysis",
+   "the old man and the medal characters summary",
+   "the old man and the medal chapter summary",
+   "the old man and the medal plot",
+   "the old man and the medal characters",
+   "old man and the medal analysis",
+   "the old man and the medal themes",
+   "the old man and the medal chapter 1",
+   "the old man and the medal chapter 1 summary",
+   "the old man and the medal analysis chapter by chapter"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "monzon-negro": {
+  "t": "Monzón negro",
+  "t_en": "Mission to Kala",
+  "a": "Mongo Beti",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 9,
+  "busquedas_en": [
+   "mission to kala summary notes pdf",
+   "mission to kala analysis",
+   "summary of mission to kala by mongo beti",
+   "plot summary of mission to kala by mongo beti",
+   "mission to kala summary",
+   "mission to kala characters",
+   "mission to kala themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pobre-cristo-de-bomba": {
+  "t": "El pobre Cristo de Bomba",
+  "t_en": "The Poor Christ of Bomba",
+  "a": "Mongo Beti",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 5,
+  "busquedas_en": [
+   "the poor christ of bomba summary sparknotes",
+   "the poor christ of bomba analysis",
+   "the poor christ of bomba characters",
+   "poor christ of bomba themes",
+   "themes in the novel the poor christ of bomba"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-asesinato-de-nagat": {
+  "t": "El asesinato de Nagat",
+  "t_en": "So Long a Letter",
+  "a": "Mariama Bâ",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 32,
+  "busquedas_en": [
+   "so long a letter summary",
+   "so long a letter summary and analysis",
+   "so long a letter summary pdf download",
+   "so long a letter summary by chapter",
+   "so long a letter summary pdf",
+   "so long a letter summary sparknotes",
+   "so long a letter analysis",
+   "so long a letter analysis pdf",
+   "so long a letter plot",
+   "so long a letter plot summary",
+   "so long a letter characters",
+   "so long a letter characters summary",
+   "so long a letter character list",
+   "so long a letter character analysis",
+   "so long a letter main character",
+   "characters in so long a letter by mariama ba",
+   "what is so long a letter about",
+   "which is the longest letter in english",
+   "so long a letter themes",
+   "so long a letter themes pdf"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "mi-vida-sin-mi": {
+  "t": "Mi vida sin mí",
+  "t_en": "The African Child",
+  "a": "Camara Laye",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "mi vida sin mí resumen"
+  ],
+  "dem_en": 5,
+  "busquedas_en": [
+   "the african child summary",
+   "the african child summary pdf",
+   "camara laye the african child summary",
+   "plot summary of the african child by camara laye",
+   "themes in the african child by camara laye"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-dolor-de-la-piel": {
+  "t": "El dolor de la piel",
+  "t_en": "Skin",
+  "a": "Sindiwe Magona",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 37,
+  "busquedas_en": [
+   "skin summary",
+   "skin summary movie",
+   "skins summary season 1",
+   "emergency skin summary",
+   "cold skin summary",
+   "donkey skin summary",
+   "skin game summary",
+   "skin 2018 summary",
+   "american skin summary",
+   "under the skin summary",
+   "skin characters",
+   "skin characters test",
+   "skins characters season 1",
+   "skins characters gen 1",
+   "skins characters gen 2",
+   "skins characters ranked",
+   "skins characters quiz",
+   "skins characters mbti",
+   "skins characters season 3",
+   "skins characters age"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "madres-y-hijas": {
+  "t": "Madres y hijas",
+  "t_en": "Mother to Mother",
+  "a": "Sindiwe Magona",
+  "paises": [
+   "Sudáfrica y Nigeria"
+  ],
+  "cursos": [
+   "secondary school"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 26,
+  "busquedas_en": [
+   "mother to mother summary",
+   "mother to mother summary pdf",
+   "mother to mother summary pdf download",
+   "mother to mother summary chapter 1",
+   "mother to mother book summary",
+   "mother to mother analysis",
+   "mother to mother theme",
+   "mother to mother sindiwe magona summary",
+   "what makes a mother a mother",
+   "mother to mother characters",
+   "mother vs mother cast",
+   "what is mother's mom called",
+   "mother to mother themes",
+   "what is the theme of mother to son",
+   "mother to mother chapter summary",
+   "mother to mother summary chapter 5",
+   "mother to mother chapter 1",
+   "mother to mother chapter 1 questions and answers pdf",
+   "mother to mother chapter 1 summary",
+   "mother to mother chapter 2 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "antigona": {
+  "t": "Antígona",
+  "t_en": "Antigone",
+  "a": "Sófocles",
+  "paises": [
+   "Bachillerato Internacional (IB)",
+   "España"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 31,
+  "busquedas": [
+   "resumen de antígona",
+   "resumen de antígona de sófocles",
+   "resumen de antígona vélez pdf",
+   "resumen de antígona vélez",
+   "resumen de antigona furiosa",
+   "resumen de antigona y edipo rey",
+   "resumen de antigona perez",
+   "resumen de antigona gonzalez",
+   "resumen de antigona completo",
+   "resumen de la obra antígona",
+   "antígona personajes",
+   "antígona personajes principales",
+   "antígona personajes principales y secundarios",
+   "antigona personajes hermanos",
+   "personajes antigona sofocles",
+   "personajes antigona velez",
+   "antigona libro personajes",
+   "antigona resumen personajes",
+   "antigona furiosa personajes",
+   "antigona perez personajes"
+  ],
+  "dem_en": 37,
+  "busquedas_en": [
+   "antigone summary",
+   "antigone summary and analysis",
+   "antigone summary video",
+   "antigone summary essay",
+   "antigone summary pdf",
+   "antigone summary litcharts",
+   "antigone summary by scene",
+   "antigone summary in kannada",
+   "antigone summary in bengali",
+   "antigone now summary",
+   "antigone characters",
+   "antigone characters 4 letters",
+   "antigone characters crossword",
+   "antigone characters list",
+   "antigone characters iona",
+   "antigone characters iota",
+   "antigone characters female",
+   "antigone characters and their roles",
+   "antigone play characters",
+   "symbols in antigone"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "un-tranvia-llamado-deseo": {
+  "t": "Un tranvía llamado Deseo",
+  "t_en": "A Streetcar Named Desire",
+  "a": "Tennessee Williams",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 12,
+  "busquedas": [
+   "resumen de un tranvía llamado deseo",
+   "resumen de un tranvia llamado deseo tennessee williams",
+   "resumen de la pelicula un tranvia llamado deseo",
+   "un tranvía llamado deseo resumen por escenas",
+   "un tranvía llamado deseo resumen pdf",
+   "un tranvía llamado deseo obra de teatro resumen",
+   "un tranvía llamado deseo personajes",
+   "un tranvía llamado deseo análisis personajes",
+   "un tranvía llamado deseo obra de teatro personajes",
+   "un tranvia llamado deseo analisis",
+   "un tranvia llamado deseo tennessee williams analisis"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "a streetcar named desire summary",
+   "a streetcar named desire summary and analysis",
+   "a streetcar named desire summary by scene",
+   "a streetcar named desire summary in hindi",
+   "a streetcar named desire summary scene 3",
+   "a streetcar named desire summary scene 2",
+   "a streetcar named desire summary scene 10",
+   "a streetcar named desire summary sparknotes",
+   "a streetcar named desire litcharts summary",
+   "a streetcar named desire characters",
+   "a streetcar named desire characters ages",
+   "a streetcar named desire character list",
+   "a streetcar named desire character descriptions",
+   "a streetcar named desire character profiles",
+   "a streetcar named desire character breakdown",
+   "a streetcar named desire character map",
+   "a streetcar named desire character blanche",
+   "a streetcar named desire character quotes",
+   "a streetcar named desire character relationships",
+   "a streetcar named desire themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "casa-de-munecas": {
+  "t": "Casa de muñecas",
+  "t_en": "A Doll's House",
+  "a": "Henrik Ibsen",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 29,
+  "busquedas": [
+   "resumen de casa de muñecas de henrik ibsen",
+   "resumen de casa de muñecas",
+   "resumen de casa de muñecas por capítulos",
+   "resumen completo de casa de muñecas",
+   "resumen de la casa de muñecas katherine mansfield",
+   "resumen de libro casa de muñecas",
+   "resumen de la obra casa de muñecas pdf",
+   "resumen por actos de casa de muñecas",
+   "resumen del acto 3 de casa de muñecas",
+   "resumen del acto 2 de casa de muñecas",
+   "casa de muñecas personajes",
+   "casa de muñecas personajes principales y secundarios",
+   "casa de muñecas personajes y sus características",
+   "casa de muñecas personajes principales",
+   "gaby casa de muñecas personajes",
+   "casa de muñecas libro personajes",
+   "casa de muñecas ibsen personajes",
+   "gaby casa de muñecas personajes español",
+   "obra casa de muñecas personajes",
+   "gabby casa de muñecas personajes png"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "a doll's house summary",
+   "a doll's house summary and analysis",
+   "a doll's house summary act 1",
+   "a doll's house summary per act",
+   "a doll's house summary act 2",
+   "a doll's house summary in hindi",
+   "a doll's house summary in bengali",
+   "a doll's house summary in urdu",
+   "a doll's house summary essay",
+   "what is the main theme of a doll's house",
+   "a doll's house characters",
+   "a doll's house characters list",
+   "a doll's house characters analysis",
+   "a doll's house characters ages",
+   "doll's house characters name",
+   "a doll's house summary and characters",
+   "the doll's house characters katherine mansfield",
+   "a doll's house character crossword clue",
+   "a doll's house character breakdown",
+   "a doll's house character map"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-gran-gatsby": {
+  "t": "El gran Gatsby",
+  "t_en": "The Great Gatsby",
+  "a": "F. Scott Fitzgerald",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 20,
+  "busquedas": [
+   "resumen de el gran gatsby",
+   "resumen de el gran gatsby por capítulos",
+   "resumen el gran gatsby pelicula",
+   "resumen el gran gatsby libro",
+   "resumen del primer capitulo de el gran gatsby",
+   "resumen del capitulo 2 de el gran gatsby",
+   "resumen capitulo 6 el gran gatsby",
+   "resumen del libro el gran gatsby por capitulos",
+   "el gran gatsby personajes",
+   "el gran gatsby personajes pelicula",
+   "el gran gatsby personajes principales",
+   "el gran gatsby personajes libro",
+   "personajes de el gran gatsby 2013",
+   "personajes de el gran gatsby leonardo dicaprio",
+   "el gran gatsby resumen por capitulos",
+   "el gran gatsby libro resumen por capítulos",
+   "el gran gatsby analisis literario",
+   "el gran gatsby analisis",
+   "el gran gatsby análisis psicológico",
+   "el gran gatsby libro analisis"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "the great gatsby summary",
+   "the great gatsby summary chapter 1",
+   "the great gatsby summary chapter 2",
+   "the great gatsby summary chapter 4",
+   "the great gatsby summary chapter 7",
+   "the great gatsby summary chapter 9",
+   "the great gatsby summary chapter 6",
+   "the great gatsby summary chapter 3",
+   "the great gatsby summary chapter 8",
+   "the great gatsby summary chapter 5",
+   "the great gatsby characters",
+   "the great gatsby characters movie",
+   "the great gatsby characters names",
+   "the great gatsby characters movie 2013",
+   "the great gatsby characters and descriptions",
+   "the great gatsby characters book",
+   "the great gatsby characters and their roles",
+   "the great gatsby characters leonardo",
+   "the great gatsby characters female",
+   "what are the main characters in the great gatsby"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-uvas-de-la-ira": {
+  "t": "Las uvas de la ira",
+  "t_en": "The Grapes of Wrath",
+  "a": "John Steinbeck",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 10,
+  "busquedas": [
+   "resumen de las uvas de la ira",
+   "resumen de la pelicula las uvas de la ira",
+   "resumen de la obra las uvas de la ira",
+   "resumen libro las uvas de la ira",
+   "las uvas de la ira resumen por capítulos",
+   "las uvas de la ira resumen corto",
+   "las uvas de la ira personajes",
+   "las uvas de la ira analisis",
+   "las uvas de la ira john steinbeck analisis"
+  ],
+  "dem_en": 35,
+  "busquedas_en": [
+   "the grapes of wrath summary",
+   "the grapes of wrath summary in hindi",
+   "the grapes of wrath summary and analysis",
+   "the grapes of wrath summary chapter 1",
+   "the grapes of wrath summary by chapter",
+   "the grapes of wrath summary chapter 4",
+   "the grapes of wrath summary in tamil",
+   "the grapes of wrath summary movie",
+   "the grapes of wrath plot",
+   "the grapes of wrath sparknotes",
+   "the grapes of wrath characters",
+   "the grapes of wrath characters crossword",
+   "the grapes of wrath characters nyt",
+   "the grapes of wrath characters crossword clue",
+   "the grapes of wrath character list",
+   "the grapes of wrath character analysis",
+   "the grapes of wrath character map",
+   "the grapes of wrath main characters",
+   "the grapes of wrath play characters",
+   "the grapes of wrath book characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "jane-eyre": {
+  "t": "Jane Eyre",
+  "t_en": "Jane Eyre",
+  "a": "Charlotte Brontë",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de jane eyre",
+   "resumen de jane eyre por capitulos",
+   "resumen corto de jane eyre",
+   "resumen jane eyre charlotte bronte",
+   "resumen de la pelicula jane eyre",
+   "argumento de jane eyre resumen",
+   "jane eyre personajes",
+   "jane eyre personajes principales y secundarios",
+   "jane eyre personajes principales",
+   "jane eyre pelicula personajes",
+   "jane eyre resumen y personajes",
+   "jane eyre resumen por capitulos",
+   "jane eyre analisis",
+   "jane eyre analisis literario"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "jane eyre summary",
+   "jane eyre summary by chapter",
+   "jane eyre summary pdf",
+   "jane eyre summary chapter 34",
+   "jane eyre summary chapter 27",
+   "jane eyre summary and analysis",
+   "jane eyre summary no spoilers",
+   "jane eyre summary chapter 1",
+   "jane eyre summary chapter 30",
+   "jane eyre summary chapter 24",
+   "jane eyre characters",
+   "jane eyre characters list",
+   "jane eyre characters movie",
+   "jane eyre characters age",
+   "jane eyre characters name",
+   "jane eyre characters map",
+   "jane eyre characters mbti",
+   "jane eyre characters book",
+   "jane eyre characters and descriptions",
+   "jane eyre characters family tree"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "cumbres-borrascosas": {
+  "t": "Cumbres borrascosas",
+  "t_en": "Wuthering Heights",
+  "a": "Emily Brontë",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 32,
+  "busquedas": [
+   "resumen de cumbres borrascosas",
+   "resumen de cumbres borrascosas libro",
+   "resumen de cumbres borrascosas de emily bronte",
+   "resumen de cumbres borrascosas pelicula",
+   "resumen de cumbres borrascosas pdf",
+   "resumen de cumbres borrascosas 2026",
+   "resumen de cumbres borrascosas novela",
+   "resumen de cumbres borrascosas corto",
+   "resumen de cumbres borrascosas final",
+   "breve resumen de cumbres borrascosas",
+   "cumbres borrascosas personajes",
+   "cumbres borrascosas personajes libro",
+   "cumbres borrascosas personajes 2026",
+   "cumbres borrascosas personajes pelicula",
+   "cumbres borrascosas personajes principales y secundarios",
+   "cumbres borrascosas personajes principales",
+   "cumbres borrascosas personajes pelicula 2026",
+   "cumbres borrascosas personajes arbol genealogico",
+   "cumbres borrascosas personajes descripcion",
+   "cumbres borrascosas personajes edades"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "wuthering heights summary",
+   "wuthering heights summary book",
+   "wuthering heights summary movie",
+   "wuthering heights summary by chapter",
+   "wuthering heights summary chapter 1",
+   "wuthering heights summary no spoilers",
+   "wuthering heights summary chapter 31",
+   "wuthering heights summary chapter 14",
+   "wuthering heights summary chapter 13",
+   "wuthering heights summary and analysis",
+   "wuthering heights characters",
+   "wuthering heights characters 2026",
+   "wuthering heights characters movie",
+   "wuthering heights characters book",
+   "wuthering heights characters ages",
+   "wuthering heights characters family tree",
+   "wuthering heights characters map",
+   "wuthering heights characters relationships",
+   "wuthering heights characters explained",
+   "wuthering heights characters description"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-corazon-de-las-tinieblas": {
+  "t": "El corazón de las tinieblas",
+  "t_en": "Heart of Darkness",
+  "a": "Joseph Conrad",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 10,
+  "busquedas": [
+   "resumen de el corazon de las tinieblas",
+   "resumen de la novela el corazón de las tinieblas de joseph conrad",
+   "el corazón de las tinieblas resumen por capítulos",
+   "el corazón de las tinieblas resumen corto",
+   "el corazón de las tinieblas resumen pdf",
+   "el corazón de las tinieblas personajes",
+   "el corazón de las tinieblas personajes principales y secundarios",
+   "el corazon de las tinieblas analisis",
+   "el corazón de las tinieblas análisis pdf"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "heart of darkness summary",
+   "heart of darkness summary part 1",
+   "heart of darkness summary and analysis",
+   "heart of darkness summary part 2",
+   "heart of darkness summary part 3",
+   "heart of darkness summary chapter 1",
+   "heart of darkness summary chapter 2",
+   "heart of darkness summary in hindi",
+   "heart of darkness summary in bengali",
+   "heart of darkness summary chapters",
+   "heart of darkness characters",
+   "heart of darkness characters list",
+   "heart of darkness characters analysis",
+   "heart of darkness characters summary",
+   "heart of darkness characters names",
+   "heart of darkness characters ps1",
+   "heart of darkness character map",
+   "heart of darkness character kurtz",
+   "heart of darkness character descriptions",
+   "heart of darkness main characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "retrato-del-artista-adolescente": {
+  "t": "Retrato del artista adolescente",
+  "t_en": "A Portrait of the Artist as a Young Man",
+  "a": "James Joyce",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 5,
+  "busquedas": [
+   "resumen del retrato del artista adolescente",
+   "retrato del artista adolescente resumen por capítulos",
+   "retrato del artista adolescente personajes",
+   "retrato del artista adolescente análisis"
+  ],
+  "dem_en": 36,
+  "busquedas_en": [
+   "a portrait of the artist as a young man summary",
+   "a portrait of the artist as a young man summary chapter 1",
+   "a portrait of the artist as a young man summary in hindi",
+   "a portrait of the artist as a young man summary in bengali",
+   "a portrait of the artist as a young man summary and analysis",
+   "a portrait of the artist as a young man summary in bangla",
+   "a portrait of the artist as a young man summary chapter 2",
+   "a portrait of the artist as a young man summary chapter by chapter",
+   "a portrait of the artist as a young man summary in english",
+   "a portrait of the artist as a young man summary chapter 4",
+   "a portrait of the artist as a young man characters",
+   "a portrait of the artist as a young man character list",
+   "a portrait of the artist as a young man character map",
+   "a portrait of the artist as a young man main characters",
+   "a portrait of the artist as a young man all characters",
+   "a portrait of the artist as a young man symbols",
+   "james joyce a portrait of the artist as a young man characters",
+   "characters of the novel a portrait of the artist as a young man",
+   "the main character of a portrait of the artist as a young man is named after",
+   "a portrait of the artist as a young man short summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "ulises": {
+  "t": "Ulises",
+  "t_en": "Ulysses",
+  "a": "James Joyce",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 28,
+  "busquedas": [
+   "resumen de ulises de james joyce",
+   "resumen de ulises",
+   "resumen de ulises y calipso",
+   "resumen de ulises 2300",
+   "resumen de ulises y el ciclope polifemo",
+   "resumen de ulises y las sirenas",
+   "resumen de ulises la odisea",
+   "resumen de ulises y penelope",
+   "resumen de ulises de james joyce rincón del vago",
+   "resumen historia de ulises",
+   "ulises personajes",
+   "ulises personajes principales",
+   "personajes ulises 31",
+   "personajes ulises joyce",
+   "ulises 31 personajes principales",
+   "ulises 2300 personajes",
+   "ulises dibujos personajes",
+   "ulises novela personajes",
+   "ulises ke personajes",
+   "la familia ulises personajes"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "ulysses summary",
+   "ulysses summary alfred lord tennyson",
+   "ulysses summary in hindi",
+   "ulysses summary in tamil",
+   "ulysses summary in english",
+   "ulysses summary in kannada",
+   "ulysses summary and analysis",
+   "ulysses summary pdf",
+   "ulysses summary line by line",
+   "ulysses short summary",
+   "ulysses characters",
+   "ulysses characters joyce",
+   "ulysses characters analysis",
+   "ulysses characters name",
+   "ulysses characters anime",
+   "characters ulysses james joyce",
+   "ulysses 31 characters",
+   "hms ulysses characters",
+   "ulysses main characters",
+   "ulysses book characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "madame-bovary": {
+  "t": "Madame Bovary",
+  "t_en": "Madame Bovary",
+  "a": "Gustave Flaubert",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 24,
+  "busquedas": [
+   "resumen de madame bovary",
+   "resumen de madame bovary de gustave flaubert",
+   "resumen de madame bovary pdf",
+   "resumen de madame bovary corto",
+   "resumen de madame bovary por partes",
+   "resumen completo de madame bovary",
+   "resumen breve de madame bovary",
+   "resumen detallado de madame bovary",
+   "resumen de obra madame bovary",
+   "resumen de la pelicula madame bovary",
+   "madame bovary personajes",
+   "madame bovary personajes principales",
+   "madame bovary personajes principales y secundarios",
+   "madame bovary personajes secundarios",
+   "madame bovary analisis personajes",
+   "madame bovary resumen personajes",
+   "gustave flaubert madame bovary personajes",
+   "madame bovary resumen por capitulos",
+   "madame bovary analisis literario",
+   "madame bovary analisis"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "madame bovary summary",
+   "madame bovary summary by chapter",
+   "madame bovary summary and analysis",
+   "madame bovary summary pdf",
+   "madame bovary summary in hindi",
+   "madame bovary summary in bengali",
+   "madame bovary summary chapter 1",
+   "madame bovary summary no spoilers",
+   "madame bovary summary in english",
+   "madame bovary summary in kannada",
+   "madame bovary characters",
+   "madame bovary characters analysis",
+   "madame bovary character map",
+   "madame bovary character description",
+   "madame bovary character name",
+   "madame bovary character sketch",
+   "madame bovary character ages",
+   "madame bovary characteristics",
+   "madame bovary main characters",
+   "madame bovary themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-nausea": {
+  "t": "La náusea",
+  "t_en": "Nausea",
+  "a": "Jean-Paul Sartre",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 10,
+  "busquedas": [
+   "resumen de la náusea",
+   "resumen de la nausea jean paul sartre",
+   "resumen de la obra la náusea",
+   "la nausea personajes",
+   "la nausea jean paul sartre personajes",
+   "la náusea resumen por capítulos",
+   "la nausea analisis",
+   "la nausea analisis literario",
+   "la nausea sartre analisis",
+   "la nausea jean paul sartre analisis literario"
+  ],
+  "dem_en": 28,
+  "busquedas_en": [
+   "nausea summary",
+   "nausea summary in bangla",
+   "nausea summary sartre",
+   "nausea book summary",
+   "nausea chapter summary",
+   "nausea plot summary",
+   "nausea novel bangla summary",
+   "nausea jean paul summary",
+   "nausea sartre plot summary",
+   "what is nausea sickness",
+   "nausea characters",
+   "sartre nausea characters",
+   "nausea book characters",
+   "nausea symbol",
+   "what does nausea look like",
+   "nausea example",
+   "nausea themes",
+   "nausea sartre themes",
+   "nausea book themes",
+   "nausea description"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "pedro-y-el-capitan": {
+  "t": "Pedro y el capitán",
+  "t_en": "Pedro and the Captain",
+  "a": "Mario Benedetti",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 6,
+  "busquedas": [
+   "resumen de pedro y el capitan",
+   "pedro y el capitán resumen por capítulos",
+   "pedro y el capitán personajes",
+   "pedro y el capitan analisis",
+   "pedro y el capitan mario benedetti analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "los-pasos-perdidos": {
+  "t": "Los pasos perdidos",
+  "t_en": "The Lost Steps",
+  "a": "Alejo Carpentier",
+  "paises": [
+   "Bachillerato Internacional (IB)"
+  ],
+  "cursos": [
+   "Literature"
+  ],
+  "origen": "ia",
+  "dem": 7,
+  "busquedas": [
+   "resumen de los pasos perdidos de alejo carpentier",
+   "resumen de los pasos perdidos",
+   "los pasos perdidos personajes",
+   "los pasos perdidos resumen por capítulos",
+   "los pasos perdidos analisis",
+   "los pasos perdidos alejo carpentier analisis",
+   "analisis literario de los pasos perdidos de alejo carpentier"
+  ],
+  "dem_en": 3,
+  "busquedas_en": [
+   "the lost steps summary",
+   "the lost steps alejo carpentier summary",
+   "the lost steps characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-hobbit": {
+  "t": "El hobbit",
+  "t_en": "The Hobbit",
+  "a": "J.R.R. Tolkien",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 22,
+  "busquedas": [
+   "resumen de el hobbit",
+   "resumen de el hobbit un viaje inesperado",
+   "resumen de el hobbit la batalla de los 5 ejercitos",
+   "resumen de el hobbit libro",
+   "resumen corto de el hobbit",
+   "resumen el hobbit por capitulos",
+   "resumen el hobbit 1",
+   "resumen el hobbit jrr tolkien",
+   "resumen de la pelicula el hobbit",
+   "el hobbit personajes",
+   "el hobbit personajes enanos",
+   "el hobbit personajes elfos",
+   "el hobbit personajes hombres",
+   "el hobbit personajes elfos nombres",
+   "el hobbit personajes nombres",
+   "el hobbit personajes gollum",
+   "el hobbit personajes principales",
+   "el hobbit personajes pelicula",
+   "el hobbit personajes malos",
+   "el hobbit resumen por capitulos"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "the hobbit summary",
+   "the hobbit summary all chapters",
+   "the hobbit summary book",
+   "the hobbit summary movie",
+   "the hobbit summary and analysis",
+   "the hobbit summary for kids",
+   "the hobbit summary chapter 8",
+   "the hobbit summary no spoilers",
+   "the hobbit summary chapter 7",
+   "the hobbit summary chapter 3",
+   "the hobbit characters",
+   "the hobbit characters cast",
+   "the hobbit characters movie",
+   "the hobbit characters dwarves",
+   "the hobbit characters names",
+   "the hobbit characters elves",
+   "the hobbit characters in lord of the rings",
+   "the hobbit characters with pictures",
+   "the hobbit characters female",
+   "the hobbit characters book"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "harry-potter-y-la-piedra-filosofal": {
+  "t": "Harry Potter y la piedra filosofal",
+  "t_en": "Harry Potter and the Philosopher's Stone",
+  "a": "J.K. Rowling",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 22,
+  "busquedas": [
+   "resumen de harry potter y la piedra filosofal",
+   "resumen de harry potter y la piedra filosofal capítulo 1",
+   "resumen de harry potter y la piedra filosofal libro",
+   "resumen de harry potter y la piedra filosofal corto",
+   "resumen de harry potter y la piedra filosofal capítulo 2",
+   "resumen de harry potter y la piedra filosofal en ingles",
+   "resumen de harry potter y la piedra filosofal capítulo 3",
+   "resumen de harry potter y la piedra filosofal capítulo 4",
+   "resumen de harry potter y la piedra filosofal por capítulos",
+   "resumen de harry potter y la piedra filosofal capitulo 10",
+   "harry potter y la piedra filosofal personajes",
+   "harry potter y la piedra filosofal personajes principales y secundarios",
+   "harry potter y la piedra filosofal personajes principales",
+   "harry potter y la piedra filosofal personajes secundarios",
+   "harry potter y la piedra filosofal personajes animados",
+   "harry potter y la piedra filosofal personajes libro",
+   "harry potter y la piedra filosofal película personajes",
+   "harry potter y la piedra filosofal personajes y sus caracteristicas",
+   "harry potter y la piedra filosofal libro personajes principales",
+   "resumen harry potter y la piedra filosofal personajes"
+  ],
+  "dem_en": 38,
+  "busquedas_en": [
+   "harry potter and the philosopher's stone summary",
+   "harry potter and the philosopher's stone summary in 50 words",
+   "harry potter and the philosopher's stone summary in 300 words",
+   "harry potter and the philosopher's stone summary in 500 words",
+   "harry potter and the philosopher's stone summary in 100 words",
+   "harry potter and the philosopher's stone summary in 250 words",
+   "harry potter and the philosopher's stone summary in 150 words",
+   "harry potter and the philosopher's stone summary in 200 words",
+   "harry potter and the philosopher's stone summary book",
+   "harry potter and the philosopher's stone summary in bengali",
+   "harry potter and the philosopher's stone characters",
+   "harry potter and the philosopher's stone characters name",
+   "harry potter and the philosopher's stone characters cast",
+   "harry potter and the philosopher's stone characters list",
+   "harry potter and the philosopher's stone characters with pictures",
+   "harry potter and the philosopher's stone characters age",
+   "harry potter and the philosopher's stone characters book",
+   "harry potter and the philosopher's stone characters in order",
+   "harry potter and the philosopher's stone characters images",
+   "harry potter and the sorcerer's stone characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-aventuras-de-huckleberry-finn": {
+  "t": "Las aventuras de Huckleberry Finn",
+  "t_en": "The Adventures of Huckleberry Finn",
+  "a": "Mark Twain",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen de las aventuras de huckleberry finn",
+   "resumen de las aventuras de huckleberry finn por capítulos",
+   "resumen corto de las aventuras de huckleberry finn",
+   "resumen de la novela las aventuras de huckleberry finn",
+   "las aventuras de huckleberry finn resumen para niños",
+   "las aventuras de huckleberry finn personajes",
+   "personajes principales de las aventuras de huckleberry finn",
+   "las aventuras de huckleberry finn resumen por capítulos",
+   "las aventuras de huckleberry finn analisis"
+  ],
+  "dem_en": 36,
+  "busquedas_en": [
+   "the adventures of huckleberry finn summary",
+   "the adventures of huckleberry finn summary in 100 words",
+   "the adventures of huckleberry finn summary in 200 words",
+   "the adventures of huckleberry finn summary by chapter",
+   "the adventures of huckleberry finn summary in 150 words",
+   "the adventures of huckleberry finn summary in hindi",
+   "the adventures of huckleberry finn summary and analysis",
+   "the adventures of huckleberry finn summary in 500 words",
+   "the adventures of huckleberry finn summary chapter 1",
+   "the adventures of huckleberry finn summary sparknotes",
+   "the adventures of huckleberry finn characters",
+   "the adventures of huckleberry finn character analysis",
+   "the adventures of huckleberry finn character map",
+   "the adventures of huckleberry finn main characters",
+   "the adventures of huckleberry finn all characters",
+   "the adventures of huckleberry finn jim character analysis",
+   "the adventures of huckleberry finn by mark twain characters",
+   "the adventures of huckleberry finn tom sawyer character analysis",
+   "characters in the novel the adventures of huckleberry finn",
+   "the adventures of huckleberry finn themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "cuento-de-navidad": {
+  "t": "Cuento de Navidad",
+  "t_en": "A Christmas Carol",
+  "a": "Charles Dickens",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 26,
+  "busquedas": [
+   "resumen de cuento de navidad",
+   "resumen de cuento de navidad charles dickens por capitulos",
+   "resumen de cuento de navidad de dickens",
+   "resumen de la película cuento de navidad",
+   "resumen de la novela cuento de navidad",
+   "resumen del cuento de navidad de charles dickens para niños",
+   "resumen del cuento de navidad de juan bosch",
+   "resumen del cuento de navidad de ray bradbury",
+   "resumen cuento de navidad rincón del vago",
+   "resumen del libro cuento de navidad de charles dickens",
+   "cuento de navidad personajes",
+   "cuento de navidad personajes principales",
+   "scrooge cuento de navidad personajes",
+   "cuento de navidad pelicula personajes",
+   "barbie cuento de navidad personajes",
+   "cuento de navidad mickey personajes",
+   "cuento de navidad dickens personajes",
+   "cuento de navidad disney personajes",
+   "cuento antes de navidad personajes",
+   "cuento de navidad televisa personajes"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "a christmas carol summary",
+   "a christmas carol summary and analysis",
+   "a christmas carol summary of each stave",
+   "a christmas carol summary stave 1",
+   "a christmas carol summary for kids",
+   "a christmas carol summary book",
+   "a christmas carol summary by chapter",
+   "a christmas carol summary video",
+   "a christmas carol summary stave by stave",
+   "a christmas carol summary in hindi",
+   "a christmas carol characters",
+   "a christmas carol characters and description",
+   "a christmas carol characters pdf",
+   "a christmas carol characters list",
+   "a christmas carol characters disney",
+   "a christmas carol characters ghosts",
+   "a christmas carol characters female",
+   "a christmas carol characters movie",
+   "a christmas carol characters jim carrey",
+   "a christmas carol characters analysis"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "oliver-twist": {
+  "t": "Oliver Twist",
+  "t_en": "Oliver Twist",
+  "a": "Charles Dickens",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 22,
+  "busquedas": [
+   "resumen de oliver twist",
+   "resumen de oliver twist de charles dickens",
+   "resumen de oliver twist corto",
+   "resumen de oliver twist en ingles",
+   "resumen de oliver twist en español",
+   "resumen de libro oliver twist",
+   "resumen completo de oliver twist",
+   "resumen oliver twist 10 lineas",
+   "resumen de la película oliver twist",
+   "resumen de la obra oliver twist por capítulos",
+   "oliver twist personajes",
+   "oliver twist personajes principales y secundarios",
+   "oliver twist personajes principales",
+   "oliver twist personajes pelicula",
+   "oliver twist personajes secundarios",
+   "oliver twist musical personajes",
+   "oliver twist 2005 personajes",
+   "oliver twist libro personajes",
+   "oliver twist resumen por capitulos",
+   "resumen libro oliver twist por capitulos"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "oliver twist summary",
+   "oliver twist summary in 100 words",
+   "oliver twist summary by chapter",
+   "oliver twist summary in hindi",
+   "oliver twist summary in bengali",
+   "oliver twist summary pdf",
+   "oliver twist summary for kids",
+   "oliver twist summary in english",
+   "oliver twist summary in short",
+   "oliver twist summary essay",
+   "oliver twist characters",
+   "oliver twist characters list",
+   "oliver twist characters movie",
+   "oliver twist characters names",
+   "oliver twist characters and their roles",
+   "oliver twist characters in order",
+   "oliver twist characters analysis",
+   "oliver twist characters images",
+   "oliver twist characters musical",
+   "oliver twist characters female"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "peter-pan": {
+  "t": "Peter Pan",
+  "t_en": "Peter Pan",
+  "a": "J.M. Barrie",
+  "paises": [
+   "cualquier país",
+   "España"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 27,
+  "busquedas": [
+   "resumen de peter pan",
+   "resumen de peter pan para niños",
+   "resumen de peter pan capitulo 1",
+   "resumen de peter pan y wendy",
+   "resumen de peter pan por capítulos",
+   "resumen de peter pan capitulo 2",
+   "resumen de peter pan libro",
+   "resumen de peter pan capitulo 4",
+   "resumen de peter pan de james matthew barrie",
+   "resumen de peter pan corto",
+   "peter pan personajes",
+   "peter pan personajes disney",
+   "peter pan personajes principales",
+   "peter pan personajes del cuento",
+   "peter pan personajes pelicula",
+   "peter pan personajes animados",
+   "peter pan personajes niños perdidos",
+   "peter pan personajes nombres",
+   "peter pan personajes reales",
+   "peter pan personajes para imprimir"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "peter pan summary",
+   "peter pan summary for kids",
+   "peter pan summary story",
+   "peter pan summary essay",
+   "peter pan summary by chapter",
+   "peter pan summary chapter 1",
+   "peter pan summary disney",
+   "peter pan summary pdf",
+   "peter pan summary in hindi",
+   "peter pan summary book",
+   "peter pan characters",
+   "peter pan characters disney",
+   "peter pan characters names and pictures",
+   "peter pan characters costumes",
+   "peter pan characters names",
+   "peter pan characters list",
+   "peter pan characters lost boys",
+   "peter pan characters for halloween",
+   "peter pan characters niche",
+   "peter pan characters halloween costumes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "alicia-en-el-pais-de-las-maravillas": {
+  "t": "Alicia en el país de las maravillas",
+  "t_en": "Alice's Adventures in Wonderland",
+  "a": "Lewis Carroll",
+  "paises": [
+   "cualquier país",
+   "España"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 29,
+  "busquedas": [
+   "resumen de alicia en el país de las maravillas",
+   "resumen de alicia en el país de las maravillas en 10 líneas",
+   "resumen de alicia en el país de las maravillas corto",
+   "resumen de alicia en el país de las maravillas por capítulos",
+   "resumen de alicia en el país de las maravillas para niños",
+   "resumen de alicia en el país de las maravillas corto para niños",
+   "resumen de alicia en el pais de las maravillas lewis carrol",
+   "resumen de alicia en el pais de las maravillas live action",
+   "resumen de alicia en el pais de las maravillas capitulo 3",
+   "resumen de alicia en el pais de las maravillas capitulo 2",
+   "alicia en el país de las maravillas personajes",
+   "alicia en el país de las maravillas personajes live action",
+   "alicia en el país de las maravillas personajes animados",
+   "alicia en el país de las maravillas personajes nombres",
+   "alicia en el país de las maravillas personajes gemelos",
+   "alicia en el país de las maravillas personajes disfraz",
+   "alicia en el país de las maravillas personajes principales y secundarios",
+   "alicia en el país de las maravillas personajes tim burton",
+   "alicia en el pais de las maravillas resumen por capitulos",
+   "alicia en el país de las maravillas analisis"
+  ],
+  "dem_en": 37,
+  "busquedas_en": [
+   "alice's adventures in wonderland summary",
+   "alice's adventures in wonderland summary by chapter",
+   "alice's adventures in wonderland summary pdf",
+   "alice's adventures in wonderland summary short",
+   "alice's adventures in wonderland story",
+   "alice's adventures in wonderland analysis",
+   "alice's adventures in wonderland synopsis",
+   "alice's adventures in wonderland plot",
+   "alice adventures in wonderland story book",
+   "alice's adventures in wonderland overview",
+   "alice's adventures in wonderland characters",
+   "alice’s adventures in wonderland characters names",
+   "alice's adventures in wonderland characters with pictures",
+   "alice's adventures in wonderland characters movie",
+   "alice's adventures in wonderland characters book",
+   "alice's adventures in wonderland character crossword clue",
+   "alice's adventures in wonderland character analysis",
+   "alice's adventures in wonderland character list",
+   "alice's adventures in wonderland character the mock",
+   "alice's adventures in wonderland cast"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-llamada-de-lo-salvaje": {
+  "t": "La llamada de lo salvaje",
+  "t_en": "The Call of the Wild",
+  "a": "Jack London",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 11,
+  "busquedas": [
+   "resumen de la llamada de lo salvaje",
+   "resumen de la llamada de lo salvaje de jack london",
+   "resumen de la obra la llamada de lo salvaje",
+   "resumen de la pelicula la llamada de lo salvaje",
+   "resumen libro la llamada de lo salvaje",
+   "resumen por capitulos la llamada de lo salvaje",
+   "la llamada de lo salvaje personajes",
+   "la llamada de lo salvaje libro personajes",
+   "personajes principales de la llamada de lo salvaje",
+   "la llamada de lo salvaje resumen por capítulos",
+   "la llamada de lo salvaje analisis"
+  ],
+  "dem_en": 33,
+  "busquedas_en": [
+   "the call of the wild summary book",
+   "the call of the wild summary chapter 1",
+   "the call of the wild summary pdf",
+   "the call of the wild summary chapter 2",
+   "the call of the wild summary chapter 5",
+   "the call of the wild summary all chapters",
+   "the call of the wild summary chapter 3",
+   "the call of the wild summary chapter 7",
+   "the call of the wild plot",
+   "the call of the wild analysis",
+   "the call of the wild characters",
+   "the call of the wild characters pictures",
+   "the call of the wild character names",
+   "the call of the wild character list",
+   "the call of the wild symbols",
+   "the hunter call of the wild characters",
+   "the call of the wild main characters",
+   "the call of the wild book characters",
+   "the call of the wild movie characters",
+   "the call of the wild all characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "colmillo-blanco": {
+  "t": "Colmillo Blanco",
+  "t_en": "White Fang",
+  "a": "Jack London",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 23,
+  "busquedas": [
+   "resumen de colmillo blanco",
+   "resumen de colmillo blanco de jack london",
+   "resumen de colmillo blanco para niños",
+   "resumen de colmillo blanco capítulo 1",
+   "resumen de colmillo blanco capítulo 2",
+   "resumen de colmillo blanco capítulo 3",
+   "resumen de colmillo blanco corto",
+   "resumen de colmillo blanco brainly",
+   "resumen completo de colmillo blanco",
+   "resumen colmillo blanco pdf",
+   "colmillo blanco personajes",
+   "colmillo blanco personajes principales y secundarios",
+   "colmillo blanco personajes principales",
+   "colmillo blanco personajes y sus caracteristicas",
+   "colmillo blanco personajes secundarios",
+   "colmillo blanco pelicula personajes",
+   "libro colmillo blanco personajes",
+   "colmillo blanco 2018 personajes",
+   "personajes colmillo blanco jack london",
+   "colmillo blanco resumen por capitulos"
+  ],
+  "dem_en": 32,
+  "busquedas_en": [
+   "white fang summary",
+   "white fang summary by chapter",
+   "white fang summary book",
+   "white fang summary pdf",
+   "white fang novel",
+   "white fang plot",
+   "white fang analysis",
+   "white fang novel by jack london",
+   "white fang novel review",
+   "white fang novel study pdf",
+   "white fang characters",
+   "white fang characters movie",
+   "white fang characters names",
+   "white fang characters rwby",
+   "white fang character traits",
+   "white fang character list",
+   "white fang 2018 characters",
+   "white fang book characters",
+   "white fang 1991 characters",
+   "white fang main characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "viaje-al-centro-de-la-tierra": {
+  "t": "Viaje al centro de la tierra",
+  "t_en": "Journey to the Center of the Earth",
+  "a": "Jules Verne",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 28,
+  "busquedas": [
+   "resumen de viaje al centro de la tierra",
+   "resumen de viaje al centro de la tierra de julio verne",
+   "resumen de viaje al centro de la tierra para imprimir",
+   "resumen de viaje al centro de la tierra para niños",
+   "resumen de viaje al centro de la tierra libro",
+   "resumen corto de viaje al centro de la tierra",
+   "breve resumen de viaje al centro de la tierra",
+   "resumen de la película viaje al centro de la tierra",
+   "resumen por capitulos de viaje al centro de la tierra",
+   "resumen de el cuento viaje al centro de la tierra",
+   "viaje al centro de la tierra personajes",
+   "viaje al centro de la tierra personajes y sus características",
+   "viaje al centro de la tierra personajes principales y secundarios",
+   "viaje al centro de la tierra personajes principales",
+   "viaje al centro de la tierra personajes libro",
+   "viaje al centro de la tierra personajes pelicula",
+   "viaje al centro de la tierra personajes secundarios",
+   "viaje al centro de la tierra 2 personajes",
+   "axel viaje al centro de la tierra personajes",
+   "viaje al centro de la tierra 1 personajes"
+  ],
+  "dem_en": 38,
+  "busquedas_en": [
+   "journey to the center of the earth summary",
+   "journey to the center of the earth summary class 12",
+   "journey to the center of the earth summary per chapter",
+   "journey to the center of the earth summary book",
+   "journey to the center of the earth summary in 100 words",
+   "journey to the center of the earth summary pdf",
+   "journey to the center of the earth summary in hindi",
+   "journey to the center of the earth summary movie",
+   "journey to the center of the earth plot summary",
+   "journey to the center of the earth chapter summary",
+   "journey to the center of the earth characters",
+   "journey to the center of the earth characters book",
+   "journey to the center of the earth characters movie",
+   "journey to the center of the earth main characters",
+   "journey to the center of the earth 2 characters",
+   "journey to the center of the earth 2008 characters",
+   "journey to the center of the earth 1959 characters",
+   "journey to the center of the earth all characters",
+   "journey to the center of the earth character list",
+   "journey to the center of the earth jules verne characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-conde-de-montecristo": {
+  "t": "El conde de Montecristo",
+  "t_en": "The Count of Monte Cristo",
+  "a": "Alexandre Dumas",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 25,
+  "busquedas": [
+   "resumen de el conde de montecristo",
+   "resumen de el conde de montecristo por capitulos",
+   "resumen de el conde de montecristo de alejandro dumas",
+   "resumen corto de el conde de montecristo",
+   "resumen de libro el conde de montecristo",
+   "resumen de la película el conde de montecristo",
+   "resumen de la pelicula el conde de montecristo 2002",
+   "resumen capitulo 1 el conde de montecristo",
+   "breve resumen de la obra el conde de montecristo",
+   "el conde de montecristo resumen por capítulos pdf",
+   "el conde de montecristo personajes",
+   "el conde de montecristo personajes principales y secundarios",
+   "el conde de montecristo personajes principales",
+   "el conde de montecristo personajes libro",
+   "el conde de montecristo personajes pelicula",
+   "el conde de montecristo personajes secundarios",
+   "el conde de montecristo personajes 2024",
+   "el conde de montecristo 2002 personajes",
+   "el conde de montecristo serie personajes",
+   "el conde de montecristo resumen personajes"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "the count of monte cristo summary",
+   "the count of monte cristo summary by chapter",
+   "the count of monte cristo summary no spoilers",
+   "the count of monte cristo summary in short",
+   "the count of monte cristo summary pdf",
+   "the count of monte cristo summary movie",
+   "the count of monte cristo summary sparknotes",
+   "the count of monte cristo summary book",
+   "the count of monte cristo summary without spoilers",
+   "the count of monte cristo summary in 200 words",
+   "the count of monte cristo characters",
+   "the count of monte cristo characters map",
+   "the count of monte cristo characters movie",
+   "the count of monte cristo characters book",
+   "the count of monte cristo characters summary",
+   "the count of monte cristo characters 2024",
+   "the count of monte cristo characters haydee",
+   "the count of monte cristo characters pictures",
+   "the count of monte cristo characters explained",
+   "the count of monte cristo characters and their roles"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "los-tres-mosqueteros": {
+  "t": "Los tres mosqueteros",
+  "t_en": "The Three Musketeers",
+  "a": "Alexandre Dumas",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 21,
+  "busquedas": [
+   "resumen de los tres mosqueteros",
+   "resumen de los tres mosqueteros de alejandro dumas",
+   "resumen de los tres mosqueteros por capítulos",
+   "resumen de los tres mosqueteros para niños",
+   "resumen corto de los tres mosqueteros",
+   "breve resumen de los tres mosqueteros",
+   "resumen de la obra los tres mosqueteros",
+   "resumen del cuento de los tres mosqueteros",
+   "resumen de d artagnan y los tres mosqueteros",
+   "resumen del capitulo 1 de los tres mosqueteros",
+   "los tres mosqueteros personajes",
+   "los tres mosqueteros personajes principales",
+   "los tres mosqueteros personajes principales y secundarios",
+   "los tres mosqueteros personajes disney",
+   "los tres mosqueteros mickey personajes",
+   "dartacan y los tres mosqueteros personajes",
+   "mickey donald goofy los tres mosqueteros personajes",
+   "los tres mosqueteros nombres de los personajes",
+   "los tres mosqueteros resumen por capítulos",
+   "los tres mosqueteros analisis literario"
+  ],
+  "dem_en": 36,
+  "busquedas_en": [
+   "the three musketeers summary",
+   "the three musketeers summary pdf",
+   "the three musketeers summary by chapter",
+   "the three musketeers summary grade 10",
+   "the three musketeers summary chapter 1",
+   "the three musketeers novel",
+   "the three musketeers story",
+   "the three musketeers plot",
+   "the three musketeers book review",
+   "the three musketeers synopsis",
+   "the three musketeers characters",
+   "the three musketeers characters and their characteristics",
+   "the three musketeers characters names",
+   "the three musketeers characters description",
+   "the three musketeers characters movie",
+   "the three musketeers character crossword",
+   "the three musketeers character personalities",
+   "the three musketeers character list",
+   "the three musketeers characteristics",
+   "the three musketeers character map"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "moby-dick": {
+  "t": "Moby Dick",
+  "t_en": "Moby-Dick",
+  "a": "Herman Melville",
+  "paises": [
+   "cualquier país"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 4,
+  "busquedas_en": [
+   "moby-dick summary",
+   "moby-dick characters",
+   "moby-dick characters ishmael",
+   "moby-dick themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "las-brujas": {
+  "t": "Las brujas",
+  "t_en": "The Witches",
+  "a": "Roald Dahl",
+  "paises": [
+   "cualquier país",
+   "España"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 27,
+  "busquedas": [
+   "resumen de las brujas de roald dahl",
+   "resumen de las brujas",
+   "resumen de las brujas de salem",
+   "resumen de las brujas libro",
+   "resumen de las brujas de mayfair",
+   "resumen de las brujas de cachiche",
+   "resumen corto de las brujas",
+   "resumen de las brujas de zugarramurdi",
+   "resumen de las brujas de roald dahl por capítulos",
+   "resumen de las brujas de naica",
+   "las brujas personajes",
+   "las brujas personajes principales",
+   "las brujas personajes libro",
+   "las brujas 1990 personajes",
+   "las brujas pelicula personajes",
+   "las brujas libro personajes principales",
+   "las brujas 2020 personajes",
+   "las brujas mayfair personajes",
+   "las tres brujas personajes",
+   "las brujas de salem personajes"
+  ],
+  "dem_en": 24,
+  "busquedas_en": [
+   "the witches summary",
+   "the witches summary by chapter",
+   "the witches summary macbeth",
+   "the witches analysis macbeth",
+   "the witches characters",
+   "the witches characters roald dahl",
+   "the witches characters 1990",
+   "the witches characters 2020",
+   "the witches characters book",
+   "the witches themes",
+   "the witches themes macbeth",
+   "the witches theme song",
+   "the witches key themes",
+   "the witches roald dahl themes",
+   "the witches of eastwick themes",
+   "the witches chapter summary",
+   "the witches chapter 5 summary",
+   "hide the witches chapter summary",
+   "the manningtree witches chapter summary",
+   "the witches chapter 4 summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "charlie-y-la-fabrica-de-chocolate": {
+  "t": "Charlie y la fábrica de chocolate",
+  "t_en": "Charlie and the Chocolate Factory",
+  "a": "Roald Dahl",
+  "paises": [
+   "cualquier país",
+   "España"
+  ],
+  "cursos": [
+   "clásicos juveniles y literatura infantil más leída"
+  ],
+  "origen": "ia",
+  "dem": 24,
+  "busquedas": [
+   "resumen de charlie y la fábrica de chocolate",
+   "resumen de charlie y la fábrica de chocolate capítulo 1",
+   "resumen de charlie y la fábrica de chocolate libro",
+   "resumen de charlie y la fábrica de chocolate capítulo 2",
+   "resumen de charlie y la fabrica de chocolate roald dahl",
+   "resumen de charlie y la fábrica de chocolate por capítulos",
+   "resumen de charlie y la fábrica de chocolate corto",
+   "resumen de charlie y la fábrica de chocolate en ingles",
+   "resumen largo de charlie y la fábrica de chocolate",
+   "resumen breve de charlie y la fabrica de chocolate",
+   "charlie y la fábrica de chocolate personajes",
+   "charlie y la fábrica de chocolate personajes umpa lumpa",
+   "charlie y la fábrica de chocolate personajes principales",
+   "charlie y la fábrica de chocolate personajes principales y secundarios",
+   "charlie y la fabrica de chocolate personajes pequeños",
+   "charlie y la fábrica de chocolate personajes libro",
+   "charlie y la fabrica de chocolate personajes secundarios",
+   "charlie y la fabrica de chocolate personajes pelicula",
+   "charlie y la fabrica de chocolate personajes nombres",
+   "charlie y la fábrica de chocolate personajes 2005"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "charlie and the chocolate factory summary",
+   "charlie and the chocolate factory summary in 100 words",
+   "charlie and the chocolate factory summary in 50 words",
+   "charlie and the chocolate factory summary in 200 words",
+   "charlie and the chocolate factory summary for kids",
+   "charlie and the chocolate factory summary in 500 words",
+   "charlie and the chocolate factory summary in 20 words",
+   "charlie and the chocolate factory summary in 300 words",
+   "charlie and the chocolate factory summary in hindi",
+   "charlie and the chocolate factory summary chapter 1",
+   "charlie and the chocolate factory characters",
+   "charlie and the chocolate factory characters 2005",
+   "charlie and the chocolate factory characters names and pictures",
+   "charlie and the chocolate factory characters 1971",
+   "charlie and the chocolate factory characters oompa loompa",
+   "charlie and the chocolate factory characters costumes",
+   "charlie and the chocolate factory characters original",
+   "charlie and the chocolate factory characters names",
+   "charlie and the chocolate factory characters violet",
+   "charlie and the chocolate factory characters pictures"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "cartas-marruecas": {
+  "t": "Cartas marruecas",
+  "t_en": "Moroccan Letters",
+  "a": "José Cadalso",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 8,
+  "busquedas": [
+   "resumen de cartas marruecas",
+   "resumen de cartas marruecas de josé cadalso",
+   "cartas marruecas resumen de cada carta",
+   "cartas marruecas personajes",
+   "cartas marruecas personajes principales",
+   "cartas marruecas resumen por capitulos",
+   "cartas marruecas analisis",
+   "cartas marruecas jose cadalso analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "fortunata-y-jacinta": {
+  "t": "Fortunata y Jacinta",
+  "t_en": "Fortunata and Jacinta",
+  "a": "Benito Pérez Galdós",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 21,
+  "busquedas": [
+   "resumen de fortunata y jacinta",
+   "resumen de fortunata y jacinta de benito perez galdos",
+   "resumen corto de fortunata y jacinta",
+   "breve resumen de fortunata y jacinta",
+   "resumen fortunata y jacinta por capitulos",
+   "resumen del argumento de fortunata y jacinta",
+   "fortunata y jacinta personajes",
+   "fortunata y jacinta personajes principales y secundarios",
+   "fortunata y jacinta personajes descripción",
+   "fortunata y jacinta personajes principales",
+   "fortunata y jacinta personajes serie",
+   "fortunata y jacinta analisis personajes",
+   "personajes fortunata y jacinta libro",
+   "fortunata y jacinta benito perez galdos personajes",
+   "esquema personajes fortunata y jacinta",
+   "personajes secundarios de fortunata y jacinta",
+   "fortunata y jacinta resumen por capitulos",
+   "fortunata y jacinta analisis",
+   "fortunata y jacinta analisis literario",
+   "benito perez galdos fortunata y jacinta analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "miau": {
+  "t": "Miau",
+  "t_en": "Miau",
+  "a": "Benito Pérez Galdós",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen de miau",
+   "resumen del libro miau de benito pérez galdós",
+   "miau personajes",
+   "miau galdos personajes",
+   "miau miau power personajes",
+   "tokyo miau miau personajes",
+   "pokemon personajes miau",
+   "miau resumen por capítulos",
+   "miau benito perez galdos resumen por capitulos"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "soledades": {
+  "t": "Soledades",
+  "t_en": "Solitudes",
+  "a": "Luis de Góngora",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 6,
+  "busquedas": [
+   "resumen de soledades",
+   "resumen de soledades de antonio machado",
+   "resumen de soledades de gongora",
+   "soledades personajes",
+   "soledades gongora analisis",
+   "soledades machado analisis"
+  ],
+  "dem_en": 2,
+  "busquedas_en": [
+   "two solitudes summary",
+   "two solitudes characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "poeta-en-nueva-york": {
+  "t": "Poeta en Nueva York",
+  "t_en": "Poet in New York",
+  "a": "Federico García Lorca",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen de poeta en nueva york",
+   "poeta en nueva york resumen por capítulos",
+   "poeta en nueva york resumen para niños",
+   "poeta en nueva york personajes",
+   "poeta en nueva york análisis",
+   "lorca poeta en nueva york analisis",
+   "analisis literario de poeta en nueva york",
+   "la aurora poeta en nueva york analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "tres-sombreros-de-copa": {
+  "t": "Tres sombreros de copa",
+  "t_en": "Three Top Hats",
+  "a": "Miguel Mihura",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 17,
+  "busquedas": [
+   "resumen de tres sombreros de copa",
+   "resumen de tres sombreros de copa por actos",
+   "resumen de tres sombreros de copa de miguel mihura",
+   "resumen detallado tres sombreros de copa",
+   "resumen primer acto tres sombreros de copa",
+   "resumen por capitulos tres sombreros de copa",
+   "tres sombreros de copa resumen y análisis",
+   "tres sombreros de copa resumen pdf",
+   "tres sombreros de copa resumen el rincon del vago",
+   "tres sombreros de copa resumen personajes",
+   "tres sombreros de copa personajes",
+   "tres sombreros de copa personajes principales",
+   "tres sombreros de copa resumen por capitulos",
+   "tres sombreros de copa analisis",
+   "miguel mihura tres sombreros de copa analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "cronica-del-rey-pasmado": {
+  "t": "Crónica del rey pasmado",
+  "t_en": "Chronicle of the Confounded King",
+  "a": "Gonzalo Torrente Ballester",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 5,
+  "busquedas": [
+   "resumen cronica del rey pasmado",
+   "crónica del rey pasmado resumen por capítulos",
+   "cronica del rey pasmado personajes",
+   "crónica del rey pasmado análisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-conde-lucanor": {
+  "t": "El conde Lucanor",
+  "t_en": "Book of Count Lucanor",
+  "a": "Don Juan Manuel",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 13,
+  "busquedas": [
+   "resumen de el conde lucanor",
+   "resumen de el conde lucanor por capitulos",
+   "resumen de el conde lucanor de don juan manuel",
+   "resumen el conde lucanor por cuentos",
+   "resumen del cuento de el conde lucanor",
+   "resumen sobre el conde lucanor",
+   "resumen cuento 1 el conde lucanor",
+   "el conde lucanor personajes",
+   "el conde lucanor personajes principales",
+   "el conde lucanor resumen por capítulos",
+   "el conde lucanor analisis",
+   "el conde lucanor analisis literario",
+   "don juan manuel el conde lucanor analisis"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "cantar-de-mio-cid": {
+  "t": "Cantar de mio Cid",
+  "t_en": "Lay of the Cid",
+  "a": "Anónimo",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "ESO y Bachillerato"
+  ],
+  "origen": "ia",
+  "dem": 19,
+  "busquedas": [
+   "resumen de cantar de mio cid",
+   "resumen cantar de mio cid por capitulos",
+   "resumen completo cantar de mio cid",
+   "resumen del cantar de mio cid por cantos",
+   "resumen del cantar de mio cid pdf",
+   "resumen del cantar de mio cid en castellano moderno",
+   "resumen del libro cantar de mio cid",
+   "resumen del primer cantar de mio cid",
+   "resumen del tercer cantar de mio cid",
+   "resumen corto del cantar de mio cid",
+   "cantar de mio cid personajes",
+   "cantar de mio cid personajes principales",
+   "el cantar de mio cid resumen y personajes",
+   "personajes secundarios del cantar de mío cid",
+   "todos los personajes del cantar de mío cid",
+   "personajes principales y secundarios del cantar de mio cid",
+   "el cantar de mio cid resumen por capitulos",
+   "cantar de mio cid analisis",
+   "cantar de mio cid analisis literario"
+  ],
+  "dem_en": 1,
+  "busquedas_en": [
+   "the lay of the cid summary"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "matilda": {
+  "t": "Matilda",
+  "t_en": "Matilda",
+  "a": "Roald Dahl",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 24,
+  "busquedas": [
+   "resumen de matilda",
+   "resumen de matilda de roald dahl",
+   "resumen de matilda libro",
+   "resumen de matilda para niños",
+   "resumen de matilda inicio desarrollo y final",
+   "resumen de matilda corto",
+   "resumen de matilda capítulo 2",
+   "resumen de matilda capítulo 1",
+   "resumen de matilda la pelicula",
+   "resumen de matilda por capitulos",
+   "matilda personajes",
+   "matilda personajes principales",
+   "matilda personajes pelicula",
+   "matilda personajes niños",
+   "matilda personajes nombres",
+   "matilda personajes trenzas",
+   "matilda personajes bruce",
+   "matilda personajes hoy en dia",
+   "matilda personajes tronchatoro",
+   "matilda personajes lavanda"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "matilda summary",
+   "matilda summary book",
+   "matilda summary movie",
+   "matilda summary in 100 words",
+   "matilda summary in 50 words",
+   "matilda summary in 300 words",
+   "matilda summary for kids",
+   "matilda summary in 200 words",
+   "matilda summary by chapter",
+   "matilda summary pdf",
+   "matilda characters",
+   "matilda characters movie",
+   "matilda characters musical",
+   "matilda characters dress up",
+   "matilda characters trunchbull",
+   "matilda characters halloween",
+   "matilda characters lavender",
+   "matilda characters female",
+   "matilda characters names",
+   "matilda characters costumes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "fray-perico-y-su-borrico": {
+  "t": "Fray Perico y su borrico",
+  "t_en": "Fray Perico and His Donkey",
+  "a": "Juan Muñoz Martín",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen corto de fray perico y su borrico",
+   "resumen fray perico y su borrico prueba",
+   "resumen fray perico y su borrico pdf",
+   "resumen de la obra fray perico y su borrico",
+   "fray perico y su borrico personajes",
+   "fray perico y su borrico personajes principales",
+   "personajes secundarios de fray perico y su borrico",
+   "todos los personajes de fray perico y su borrico",
+   "fray perico y su borrico resumen por capítulos"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pirata-garrapata": {
+  "t": "El pirata Garrapata",
+  "t_en": "Garrapata the Pirate",
+  "a": "Juan Muñoz Martín",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 4,
+  "busquedas": [
+   "resumen de el pirata garrapata",
+   "resumen del pirata garrapata por capitulos",
+   "el pirata garrapata personajes",
+   "el pirata garrapata resumen por capítulos"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pequeno-nicolas": {
+  "t": "El pequeño Nicolás",
+  "t_en": "Little Nicholas",
+  "a": "René Goscinny",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 13,
+  "busquedas": [
+   "resumen de el pequeño nicolas",
+   "resumen el pequeño nicolás por capítulos",
+   "resumen del libro el pequeño nicolás inicio desarrollo y final",
+   "resumen del libro el pequeño nicolás diga",
+   "resumen del pequeño nicolás corto",
+   "el pequeño nicolas personajes",
+   "el pequeño nicolás personajes principales y secundarios",
+   "el pequeño nicolas personajes principales",
+   "el pequeño nicolas libro personajes",
+   "el pequeño nicolás resumen y personajes",
+   "personajes el pequeño nicolas dibujos",
+   "personajes secundarios de el pequeño nicolas",
+   "el pequeño nicolás resumen por capítulos"
+  ],
+  "dem_en": 11,
+  "busquedas_en": [
+   "little nicholas movie",
+   "little nicholas movie where to watch",
+   "little nicholas movie netflix",
+   "little nicholas movie 2022",
+   "little nicholas characters",
+   "little nicholas cast",
+   "little's theme nicholas britell"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "pippi-calzaslargas": {
+  "t": "Pippi Calzaslargas",
+  "t_en": "Pippi Longstocking",
+  "a": "Astrid Lindgren",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 7,
+  "busquedas": [
+   "resumen de pippi calzaslargas",
+   "pippi calzaslargas personajes",
+   "pippi calzaslargas personajes en la actualidad",
+   "pippi calzaslargas nombre personajes",
+   "personajes pippi calzaslargas caballo",
+   "personajes pippi calzaslargas mono",
+   "personajes pippi calzaslargas serie"
+  ],
+  "dem_en": 31,
+  "busquedas_en": [
+   "pippi longstocking summary",
+   "pippi longstocking plot",
+   "pippi longstocking review",
+   "pippi longstocking analysis",
+   "pippi longstocking overview",
+   "pippi longstocking book summary",
+   "pippi longstocking.movie.summary",
+   "pippi longstocking short summary",
+   "pippi longstocking chapter summary",
+   "pippi longstocking chapter 1 summary",
+   "pippi longstocking characters",
+   "pippi longstocking characters list",
+   "pippi longstocking characters names",
+   "pippi longstocking characters wiki",
+   "pippi longstocking character traits",
+   "pippi longstocking character description",
+   "pippi longstocking characteristics",
+   "pippi longstocking character analysis",
+   "pippi longstocking cartoon characters",
+   "pippi longstocking themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-monstruo-de-colores": {
+  "t": "El monstruo de colores",
+  "t_en": "The Color Monster",
+  "a": "Anna Llenas",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 6,
+  "busquedas": [
+   "resumen de el monstruo de colores",
+   "el monstruo de colores de anna llenas resumen",
+   "el monstruo de colores personajes",
+   "el monstruo de colores personajes principales",
+   "cuento el monstruo de colores personajes",
+   "el monstruo de colores analisis"
+  ],
+  "dem_en": 6,
+  "busquedas_en": [
+   "the color monster summary",
+   "the color monster synopsis",
+   "the color monster by anna llenas summary",
+   "the color monster characters",
+   "the color monster book characters",
+   "the color monster theme"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "a-que-sabe-la-luna": {
+  "t": "¿A qué sabe la luna?",
+  "t_en": "What Does the Moon Taste Like?",
+  "a": "Michael Grejniec",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 8,
+  "busquedas": [
+   "resumen de a que sabe la luna",
+   "a que sabe la luna personajes",
+   "a que sabe la luna personajes para imprimir",
+   "a que sabe la luna personajes para colorear",
+   "cuento a que sabe la luna personajes",
+   "imagenes personajes del cuento a que sabe la luna para imprimir",
+   "imagenes de los personajes del cuento a que sabe la luna",
+   "analisis del cuento a que sabe la luna"
+  ],
+  "dem_en": 0,
+  "busquedas_en": [],
+  "dem_fecha": "2026-12-27"
+ },
+ "donde-viven-los-monstruos": {
+  "t": "Donde viven los monstruos",
+  "t_en": "Where the Wild Things Are",
+  "a": "Maurice Sendak",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 10,
+  "busquedas": [
+   "resumen de donde viven los monstruos",
+   "resumen de la pelicula donde viven los monstruos",
+   "donde viven los monstruos personajes",
+   "donde viven los monstruos personajes principales",
+   "donde viven los monstruos pelicula personajes",
+   "donde viven los monstruos libro personajes",
+   "donde viven los monstruos nombres de los personajes",
+   "donde viven los monstruos analisis",
+   "donde viven los monstruos análisis psicológico",
+   "analisis de la pelicula donde viven los monstruos"
+  ],
+  "dem_en": 24,
+  "busquedas_en": [
+   "where the wild things are summary",
+   "where the wild things are summary book",
+   "where the wild things are summary movie",
+   "where the wild things go summary",
+   "where the wild things are plot",
+   "where the wild things are analysis",
+   "where the wild things are plot explained",
+   "where the wild things are plot movie",
+   "where the wild things are plot twist",
+   "where the wild things are analysis picture book",
+   "where the wild things are characters",
+   "where the wild things are characters names",
+   "where the wild things are characters names and pictures",
+   "where the wild things are characters book",
+   "where the wild things are characters movie",
+   "where the wild things are characters crossword clue",
+   "where the wild things are characters represent",
+   "where the wild things are characters explained",
+   "where the wild things are characters carol",
+   "where the wild things are characters max"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-grufalo": {
+  "t": "El Grúfalo",
+  "t_en": "The Gruffalo",
+  "a": "Julia Donaldson",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "el grúfalo personajes"
+  ],
+  "dem_en": 26,
+  "busquedas_en": [
+   "the gruffalo summary",
+   "the gruffalo summary story",
+   "the gruffalo summary for kids",
+   "the gruffalo plot",
+   "the gruffalo analysis",
+   "the gruffalo overview",
+   "the gruffalo book summary",
+   "the gruffalo's child summary",
+   "the gruffalo plot summary",
+   "the gruffalo short summary",
+   "the gruffalo characters",
+   "the gruffalo characters printable",
+   "the gruffalo characters toys",
+   "the gruffalo characters pdf",
+   "the gruffalo characters cast",
+   "the gruffalo characters gruffalo granny",
+   "the gruffalo characters voices",
+   "the gruffalo characters animals",
+   "the gruffalo characters costumes",
+   "the gruffalo characters names"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "adivina-cuanto-te-quiero": {
+  "t": "Adivina cuánto te quiero",
+  "t_en": "Guess How Much I Love You",
+  "a": "Sam McBratney",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 2,
+  "busquedas": [
+   "resumen de adivina cuánto te quiero",
+   "adivina cuanto te quiero personajes"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "guess how much i love you summary",
+   "guess how much i love you plot",
+   "guess how much i love you synopsis",
+   "guess how much i love you book summary",
+   "guess how much i love you play summary",
+   "guess how much i love you play plot",
+   "guess how much i love you book plot",
+   "guess how much i love you royal court plot",
+   "guess how much i love you luke norris synopsis",
+   "luke norris guess how much i love you plot",
+   "guess how much i love you characters",
+   "guess how much i love you characters names",
+   "guess how much i love you cast",
+   "guess how much i love you cast royal court",
+   "guess how much i love you storyline",
+   "guess how much i love you book characters",
+   "guess how much i love you show characters",
+   "guess how much i love you cartoon characters",
+   "guess how much i love you theme song",
+   "guess how much i love you theme song lyrics"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-pequeno-vampiro": {
+  "t": "El pequeño vampiro",
+  "t_en": "The Little Vampire",
+  "a": "Angela Sommer-Bodenburg",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 17,
+  "busquedas": [
+   "resumen de el pequeño vampiro",
+   "resumen de el pequeño vampiro en peligro",
+   "resumen de libro el pequeño vampiro",
+   "resumen el pequeño vampiro ángela sommer bodenburg",
+   "resumen del libro el pequeño vampiro por capítulos gratis",
+   "el pequeño vampiro personajes",
+   "el pequeño vampiro personajes principales",
+   "el pequeño vampiro personajes y características",
+   "el pequeño vampiro 2017 personajes",
+   "el pequeño vampiro pelicula personajes",
+   "el pequeño vampiro libro personajes",
+   "el pequeño vampiro 3d personajes",
+   "el pequeño vampiro pelicula animada personajes",
+   "el pequeño vampiro en peligro personajes",
+   "personajes secundarios de el pequeño vampiro",
+   "el pequeño vampiro resumen por capítulos",
+   "el pequeño vampiro en peligro resumen por capítulos"
+  ],
+  "dem_en": 20,
+  "busquedas_en": [
+   "the little vampire summary",
+   "the little vampire plot",
+   "the little vampire review",
+   "the little vampire book summary",
+   "the little vampire movie review",
+   "the little vampire 3d plot",
+   "the little vampire 2000 review",
+   "the little vampire 2017 review",
+   "is the little vampire on netflix",
+   "the little vampire characters",
+   "the little vampire characters names",
+   "the little vampire characters 2000",
+   "the little vampire characters 2017",
+   "the little vampire actors",
+   "the little vampire actors now",
+   "the little vampire 3d characters",
+   "the little vampire cartoon characters",
+   "the little vampire 3d characters names",
+   "the little vampire theme song",
+   "the little vampire theme"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-maravillosa-medicina-de-jorge": {
+  "t": "La maravillosa medicina de Jorge",
+  "t_en": "George's Marvellous Medicine",
+  "a": "Roald Dahl",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 9,
+  "busquedas": [
+   "resumen de la maravillosa medicina de jorge",
+   "la maravillosa medicina de jorge resumen por capítulos",
+   "la maravillosa medicina de jorge resumen capítulo 1",
+   "la maravillosa medicina de jorge resumen capítulo 2",
+   "la maravillosa medicina de jorge personajes",
+   "personajes principales de la maravillosa medicina de jorge",
+   "personajes secundarios de la maravillosa medicina de jorge",
+   "la maravillosa medicina de jorge analisis"
+  ],
+  "dem_en": 32,
+  "busquedas_en": [
+   "george's marvellous medicine summary",
+   "george's marvellous medicine summary pdf",
+   "george's marvellous medicine plot",
+   "george's marvellous medicine overview",
+   "george's marvellous medicine short summary",
+   "george's marvellous medicine chapter summary",
+   "george's marvellous medicine plot summary",
+   "roald dahl george's marvellous medicine summary",
+   "george's marvellous medicine chapter 1 summary",
+   "george's marvellous medicine chapter 3 summary",
+   "george's marvellous medicine characters",
+   "george's marvellous medicine characters pictures",
+   "george's marvellous medicine character description",
+   "george's marvellous medicine main characters",
+   "roald dahl george's marvellous medicine characters",
+   "george's marvellous medicine grandma character description",
+   "george's marvellous medicine grandma character description pdf",
+   "george's marvellous medicine themes",
+   "summary of george's marvellous medicine",
+   "george's marvellous medicine chapter 1"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-superzorro": {
+  "t": "El Superzorro",
+  "t_en": "Fantastic Mr Fox",
+  "a": "Roald Dahl",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 8,
+  "busquedas": [
+   "resumen de libro el superzorro",
+   "resumen el superzorro roald dahl",
+   "el superzorro personajes principales y secundarios",
+   "el superzorro personajes",
+   "el superzorro personajes secundarios",
+   "el superzorro personajes principales",
+   "libro el superzorro personajes",
+   "el superzorro resumen por capitulos"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "fantastic mr fox summary",
+   "fantastic mr fox summary movie",
+   "fantastic mr fox summary pdf",
+   "fantastic mr fox summary book",
+   "fantastic mr fox summary by chapter",
+   "fantastic mr fox summary roald dahl",
+   "fantastic mr fox summary for kids",
+   "fantastic mr fox plot",
+   "fantastic mr fox synopsis",
+   "fantastic mr fox analysis",
+   "fantastic mr fox characters",
+   "fantastic mr fox characters names",
+   "fantastic mr fox characters with pictures",
+   "fantastic mr fox characters rat",
+   "fantastic mr fox characters ash",
+   "fantastic mr fox characters costumes",
+   "fantastic mr fox characters farmers",
+   "fantastic mr fox characters list",
+   "fantastic mr fox characters movie",
+   "fantastic mr fox characters book"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-gran-gigante-bonachon": {
+  "t": "El Gran Gigante Bonachón",
+  "t_en": "The BFG",
+  "a": "Roald Dahl",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 8,
+  "busquedas": [
+   "resumen de el gran gigante bonachón",
+   "resumen el gran gigante bonachón por capítulos",
+   "resumen el gran gigante bonachón pdf",
+   "el gran gigante bonachón resumen completo",
+   "el gran gigante bonachón personajes",
+   "el gran gigante bonachón personajes principales",
+   "personajes secundarios de el gran gigante bonachón"
+  ],
+  "dem_en": 30,
+  "busquedas_en": [
+   "the bfg summary",
+   "the bfg summary book",
+   "the bfg plot",
+   "the bfg synopsis book",
+   "the bfg analysis",
+   "the bfg story summary",
+   "the bfg plot summary",
+   "the bfg short summary",
+   "the bfg characters",
+   "the bfg characters names",
+   "the bfg character description",
+   "the bfg character traits",
+   "the bfg character analysis",
+   "the bfg book characters",
+   "the bfg main characters",
+   "the bfg 1989 characters",
+   "the bfg themes",
+   "the bfg theme song",
+   "the bfg book themes",
+   "the bfg roald dahl themes"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "james-y-el-melocoton-gigante": {
+  "t": "James y el melocotón gigante",
+  "t_en": "James and the Giant Peach",
+  "a": "Roald Dahl",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 8,
+  "busquedas": [
+   "resumen de james y el melocotón gigante",
+   "resumen de james y el melocotón gigante por capítulos",
+   "resumen de la obra james y el melocoton gigante",
+   "james y el melocoton gigante personajes",
+   "personajes del libro james y el melocoton gigante",
+   "personajes principales de james y el melocoton gigante",
+   "imágenes de los personajes de james y el melocotón gigante",
+   "james y el melocotón gigante resumen por capítulos"
+  ],
+  "dem_en": 36,
+  "busquedas_en": [
+   "james and the giant peach summary",
+   "james and the giant peach summary for kids",
+   "james and the giant peach summary pdf",
+   "james and the giant peach summary by chapter",
+   "james and the giant peach summary chapter 1",
+   "james and the giant peach summary sparknotes",
+   "james and the giant peach summary book",
+   "james and the giant peach summary video",
+   "james and the giant peach plot summary",
+   "james and the giant peach short summary",
+   "james and the giant peach characters",
+   "james and the giant peach characters images",
+   "james and the giant peach characters movie",
+   "james and the giant peach characters printable",
+   "james and the giant peach characters miss spider",
+   "james and the giant peach characters book",
+   "james and the giant peach characters names",
+   "james and the giant peach characters costumes",
+   "james and the giant peach characters drawing",
+   "james and the giant peach characters play"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-libro-de-la-selva": {
+  "t": "El libro de la selva",
+  "t_en": "The Jungle Book",
+  "a": "Rudyard Kipling",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 23,
+  "busquedas": [
+   "resumen de el libro de la selva",
+   "resumen de el libro de la selva rudyard kipling",
+   "resumen de mowgli el libro de la selva",
+   "resumen de el libro cuentos de la selva",
+   "resumen corto de el libro de la selva",
+   "resumen de la obra el libro de la selva",
+   "resumen de la película el libro de la selva",
+   "resumen de el libro el llamado de la selva",
+   "hazme un resumen de el libro de la selva",
+   "resumen de la novela el libro de la selva",
+   "el libro de la selva personajes",
+   "el libro de la selva personajes principales",
+   "el libro de la selva personajes nombres",
+   "el libro de la selva personajes rey mono",
+   "el libro de la selva personajes lobos",
+   "el libro de la selva personajes principales y secundarios",
+   "el libro de la selva personajes live action",
+   "el libro de la selva personajes en español",
+   "el libro de la selva personajes pantera",
+   "el libro de la selva personajes animados"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "the jungle book summary",
+   "the jungle book summary in 100 words",
+   "the jungle book summary in 150 words",
+   "the jungle book summary in 150 words pdf",
+   "the jungle book summary by rudyard kipling",
+   "the jungle book summary by chapter",
+   "the jungle book summary in english",
+   "the jungle book summary upton sinclair",
+   "the jungle book summary in tamil",
+   "the jungle book summary sparknotes",
+   "the jungle book characters",
+   "the jungle book characters names",
+   "the jungle book characters 1967",
+   "the jungle book characters live action",
+   "the jungle book characters disney",
+   "the jungle book characters 2016",
+   "the jungle book characters pictures",
+   "the jungle book characters list",
+   "the jungle book characters in real life",
+   "the jungle book characters voice in hindi"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-mago-de-oz": {
+  "t": "El mago de Oz",
+  "t_en": "The Wonderful Wizard of Oz",
+  "a": "L. Frank Baum",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 25,
+  "busquedas": [
+   "resumen de el mago de oz",
+   "resumen de el mago de oz lyman frank baum",
+   "resumen de el mago de oz libro",
+   "resumen de el maravilloso mago de oz",
+   "resumen corto de el mago de oz",
+   "resumen el mago de oz para imprimir",
+   "resumen de la película el mago de oz",
+   "resumen de la pelicula el mago de oz 1939",
+   "resumen de dorothy y el mago de oz",
+   "resumen del cuento de el mago de oz",
+   "el mago de oz personajes",
+   "el mago de oz personajes principales",
+   "el mago de oz personajes y caracteristicas",
+   "el mago de oz personajes secundarios",
+   "el mago de oz personajes principales y secundarios",
+   "el mago de oz personajes animados",
+   "el mago de oz personajes nombres",
+   "el mago de oz personajes sobrenaturales",
+   "el mago de oz personajes dibujos",
+   "el mago de oz personajes pelicula"
+  ],
+  "dem_en": 33,
+  "busquedas_en": [
+   "the wonderful wizard of oz summary",
+   "the wonderful wizard of oz summary by chapter",
+   "the wonderful wizard of oz summary chapter 1",
+   "the wonderful wizard of oz plot",
+   "the wonderful wizard of oz analysis",
+   "the wonderful wizard of oz book summary",
+   "the wonderful wizard of oz short summary",
+   "the wonderful wizard of oz movie summary",
+   "the wonderful wizard of oz book chapter summary",
+   "the wonderful wizard of oz chapter 13 summary",
+   "the wonderful wizard of oz characters",
+   "the wonderful wizard of oz characters names",
+   "the wonderful wizard of oz cast",
+   "the wonderful wizard of oz actors",
+   "the wonderful wizard of oz cast 2013",
+   "the wonderful wizard of oz main characters",
+   "the wonderful wizard of oz book characters",
+   "the wonderful wizard of oz all characters",
+   "the wonderful wizard of oz 1900 characters",
+   "the wonderful wizard of oz movie characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "la-telarana-de-charlotte": {
+  "t": "La telaraña de Charlotte",
+  "t_en": "Charlotte's Web",
+  "a": "E.B. White",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 14,
+  "busquedas": [
+   "resumen de la telaraña de charlotte",
+   "resumen de la pelicula la telaraña de charlotte",
+   "la telaraña de charlotte resumen por capítulos",
+   "la telaraña de charlotte resumen corto",
+   "resumen la telaraña de charlotte capitulo 6",
+   "la telaraña de charlotte personajes",
+   "la telaraña de charlotte personajes principales",
+   "la telaraña de charlotte 2 personajes",
+   "la telaraña de charlotte reparto personajes",
+   "la telaraña de charlotte pelicula personajes",
+   "la telaraña de charlotte nombre de los personajes",
+   "personajes secundarios de la telaraña de charlotte",
+   "personajes del libro la telaraña de charlotte"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "charlotte's web summary",
+   "charlotte's web summary for kids",
+   "charlotte's web summary by chapter",
+   "charlotte's web summary chapter 1",
+   "charlotte's web summary book",
+   "charlotte's web summary chapter 2",
+   "charlotte's web summary pdf free",
+   "charlotte's web summary sparknotes",
+   "charlotte's web summary of the story",
+   "charlotte's web summary chapter 4",
+   "charlotte's web characters",
+   "charlotte's web characters names",
+   "charlotte's web characters pictures",
+   "charlotte's web characters movie",
+   "charlotte's web characters costumes",
+   "charlotte's web characters cast",
+   "charlotte's web characters dress up",
+   "charlotte's web characters animals",
+   "charlotte's web characters printable",
+   "charlotte's web characters book"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-jardin-secreto": {
+  "t": "El jardín secreto",
+  "t_en": "The Secret Garden",
+  "a": "Frances Hodgson Burnett",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 21,
+  "busquedas": [
+   "resumen de el jardín secreto",
+   "resumen de el jardin secreto frances hodgson burnett",
+   "resumen de el jardin secreto por capitulos",
+   "resumen de el jardin secreto libro",
+   "resumen corto de el jardin secreto",
+   "resumen el jardín secreto pdf",
+   "resumen de la obra el jardin secreto",
+   "resumen de la pelicula el jardin secreto",
+   "resumen cuento el jardín secreto",
+   "resumen del libro el jardín secreto capitulo 1",
+   "el jardín secreto personajes",
+   "el jardín secreto personajes y sus características",
+   "el jardin secreto personajes principales",
+   "el jardín secreto personajes secundarios",
+   "el jardín secreto personajes principales y secundarios",
+   "el jardin secreto pelicula personajes",
+   "libro el jardin secreto personajes",
+   "el jardín secreto 1993 personajes",
+   "el jardin secreto resumen por capitulos",
+   "el jardin secreto frances hodgson burnett resumen por capitulos"
+  ],
+  "dem_en": 39,
+  "busquedas_en": [
+   "the secret garden summary",
+   "the secret garden summary pdf",
+   "the secret garden summary for kids",
+   "the secret garden summary by chapter",
+   "the secret garden summary in 100 words",
+   "the secret garden summary in hindi",
+   "the secret garden summary chapter 1",
+   "the secret garden summary chapter 3",
+   "the secret garden summary pdf in english",
+   "the secret garden summary in 150 words",
+   "the secret garden characters",
+   "the secret garden characters musical",
+   "the secret garden characters book",
+   "the secret garden characters pictures",
+   "the secret garden characters name",
+   "the secret garden characters drawing",
+   "the secret garden characters movie",
+   "the secret garden characters summary",
+   "the secret garden characters analysis",
+   "the secret garden character breakdown"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-lugar-mas-bonito-del-mundo": {
+  "t": "El lugar más bonito del mundo",
+  "t_en": "The Most Beautiful Place in the World",
+  "a": "Ann Cameron",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 22,
+  "busquedas": [
+   "resumen de el lugar más bonito del mundo",
+   "resumen de libro el lugar mas bonito del mundo",
+   "resumen corto de el lugar mas bonito del mundo",
+   "resumen el lugar más bonito del mundo pdf",
+   "resumen el lugar mas bonito del mundo ann cameron",
+   "resumen de la obra el lugar más bonito del mundo brainly",
+   "resumen de la historia el lugar más bonito del mundo",
+   "resumen libro el lugar mas bonito del mundo gratis",
+   "resumen del primer capítulo de el lugar más bonito del mundo",
+   "resumen del libro el lugar más bonito del mundo por capítulos",
+   "el lugar más bonito del mundo personajes principales y secundarios",
+   "el lugar más bonito del mundo personajes",
+   "el lugar más bonito del mundo personajes y sus características",
+   "el lugar mas bonito del mundo personajes principales",
+   "el lugar más bonito del mundo personajes secundarios",
+   "dibujos el lugar mas bonito del mundo personajes",
+   "el lugar mas bonito del mundo descripcion de los personajes",
+   "personajes del cuento el lugar más bonito del mundo",
+   "personajes imagenes del libro el lugar mas bonito del mundo",
+   "el lugar más bonito del mundo resumen por capítulos"
+  ],
+  "dem_en": 21,
+  "busquedas_en": [
+   "the most beautiful place in the world book summary",
+   "the most beautiful roof in the world summary",
+   "the most beautiful day in the world summary",
+   "the most beautiful boy in the world summary",
+   "the most beautiful girl in the world plot",
+   "the most beautiful walk in the world analysis",
+   "the most beautiful girl in the world synopsis",
+   "the most beautiful you in the world plot",
+   "the most beautiful boy in the world plot",
+   "the most beautiful you in the world story summary",
+   "the most beautiful girl in the world cast",
+   "the most beautiful you in the world cast",
+   "the most beautiful boy in the world cast",
+   "the most beautiful day in the world cast",
+   "the most beautiful culture in the world cast",
+   "the most beautiful woman in the world cast",
+   "the most beautiful girl in the world cast indonesia",
+   "the most beautiful you in the world cast name",
+   "the most beautiful death in the world cast",
+   "the most beautiful roof in the world chapter 1"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "kika-superbruja-y-el-libro-de-hechizos": {
+  "t": "Kika Superbruja y el libro de hechizos",
+  "t_en": "Lilly the Witch and the Magic Book",
+  "a": "Knister",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 1,
+  "busquedas": [
+   "kika superbruja y el libro de hechizos resumen"
+  ],
+  "dem_en": 1,
+  "busquedas_en": [
+   "lilly the witch the dragon and the magic book characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "marcelino-pan-y-vino": {
+  "t": "Marcelino pan y vino",
+  "t_en": "Marcelino Pan y Vino",
+  "a": "José María Sánchez Silva",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 19,
+  "busquedas": [
+   "resumen de marcelino pan y vino",
+   "resumen de marcelino pan y vino para niños",
+   "resumen de marcelino pan y vino capítulo 1",
+   "resumen de marcelino pan y vino capítulo 3",
+   "resumen de marcelino pan y vino capítulo 2",
+   "resumen de marcelino pan y vino corto",
+   "resumen de la película marcelino pan y vino",
+   "resumen de la obra marcelino pan y vino",
+   "dame un resumen de marcelino pan y vino",
+   "resumen de la vida de marcelino pan y vino",
+   "marcelino pan y vino personajes",
+   "marcelino pan y vino personajes principales",
+   "marcelino pan y vino dibujos personajes",
+   "personajes secundarios de marcelino pan y vino",
+   "personajes de la pelicula marcelino pan y vino",
+   "personajes principales y secundarios de marcelino pan y vino",
+   "personajes secundarios de la obra marcelino pan y vino",
+   "marcelino pan y vino resumen por capitulos",
+   "marcelino pan y vino analisis"
+  ],
+  "dem_en": 8,
+  "busquedas_en": [
+   "marcelino pan y vino summary",
+   "marcelino pan y vino plot",
+   "marcelino pan y vino characters",
+   "marcelino pan y vino cartoon characters",
+   "story of marcelino pan y vino",
+   "marcelino pan y vino theme song",
+   "marcelino pan y vino episode 1"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "heidi": {
+  "t": "Heidi",
+  "t_en": "Heidi",
+  "a": "Johanna Spyri",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 21,
+  "busquedas": [
+   "resumen de heidi",
+   "resumen de heidi para niños",
+   "resumen de heidi en la montaña",
+   "resumen de heidi johanna spyri",
+   "resumen cuento de heidi",
+   "resumen de libro heidi",
+   "resumen corto de heidi",
+   "resumen de la película heidi",
+   "resumen de la caricatura heidi",
+   "heidi personajes",
+   "heidi personajes principales",
+   "heidi personajes nombres",
+   "heidi personajes reales",
+   "heidi personajes clara",
+   "heidi personajes caricatura",
+   "heidi personajes animales",
+   "heidi personajes perro",
+   "heidi personajes silla de ruedas",
+   "heidi personajes pedro",
+   "heidi resumen por capítulos"
+  ],
+  "dem_en": 37,
+  "busquedas_en": [
+   "heidi summary",
+   "heidi summary short",
+   "heidi summary book",
+   "heidi summary chapter 1",
+   "heidi story summary",
+   "heidi plot summary",
+   "heidi movie summary",
+   "heidi chronicles summary",
+   "heidi chapter summary",
+   "heidi book summary in 100 words",
+   "heidi characters",
+   "heidi characters names",
+   "heidi characters name list",
+   "heidi characters dog name",
+   "heidi characters cartoon",
+   "heidi characters clara",
+   "heidi characters in real life",
+   "heidi characters dog",
+   "heidi characters wiki",
+   "heidi characters drawing"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "corazon": {
+  "t": "Corazón",
+  "t_en": "Heart",
+  "a": "Edmondo De Amicis",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 37,
+  "busquedas": [
+   "resumen de corazón delator",
+   "resumen de corazón",
+   "resumen de corazón valiente",
+   "resumen de corazón de vidrio",
+   "resumen de corazon diario de un niño",
+   "resumen de corazón de vidrio por capítulos",
+   "resumen de corazón delator de edgar allan poe",
+   "resumen de corazón de vidrio la misa del sol",
+   "resumen de corazón salvaje",
+   "resumen de corazón herido en español",
+   "corazon personajes",
+   "personajes corazon de melon",
+   "personajes corazon valiente",
+   "personajes corazon salvaje",
+   "personajes corazon de oro",
+   "personajes corazon indomable",
+   "personajes corazon de melon instituto",
+   "personajes corazon salvaje 1993",
+   "personajes corazon de melon universidad",
+   "personajes corazon de melon new gen"
+  ],
+  "dem_en": 40,
+  "busquedas_en": [
+   "heart summary",
+   "summary heart of darkness",
+   "summary heart the lover",
+   "summary heart of darkness by joseph conrad",
+   "summary heart of the beast",
+   "summary heart failure",
+   "summary heart the lover lily king",
+   "summary heart of darkness part 1",
+   "heart lamp summary",
+   "telltale heart summary",
+   "heart characters",
+   "heart characters copy paste",
+   "heart characters text",
+   "characters heart of darkness",
+   "characters heart the lover",
+   "characters heart eyes",
+   "characters heart of dixie",
+   "characters heart of stone",
+   "atomic heart characters",
+   "kingdom heart characters"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-cuento-de-ferdinando": {
+  "t": "El cuento de Ferdinando",
+  "t_en": "The Story of Ferdinand",
+  "a": "Munro Leaf",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 0,
+  "busquedas": [],
+  "dem_en": 5,
+  "busquedas_en": [
+   "the story of ferdinand summary",
+   "the story of ferdinand synopsis",
+   "the story of ferdinand book summary",
+   "why was the story of ferdinand banned",
+   "the story of ferdinand theme"
+  ],
+  "dem_fecha": "2026-12-27"
+ },
+ "el-viento-en-los-sauces": {
+  "t": "El viento en los sauces",
+  "t_en": "The Wind in the Willows",
+  "a": "Kenneth Grahame",
+  "paises": [
+   "España"
+  ],
+  "cursos": [
+   "Primaria"
+  ],
+  "origen": "ia",
+  "dem": 4,
+  "busquedas": [
+   "resumen de el viento en los sauces",
+   "el viento en los sauces resumen por capítulos",
+   "el viento en los sauces personajes"
+  ],
+  "dem_en": 33,
+  "busquedas_en": [
+   "the wind in the willows summary",
+   "the wind in the willows summary in hindi",
+   "the wind in the willows summary pdf",
+   "the wind in the willows summary chapter 1",
+   "the wind in the willows summary for kids",
+   "the wind in the willows summary by chapter",
+   "the wind in the willows book summary",
+   "the wind in the willows plot summary",
+   "the wind in the willows short summary",
+   "the wind in the willows play summary",
+   "the wind in the willows characters",
+   "the wind in the willows characters personality",
+   "the wind in the willows characters names",
+   "the wind in the willows characters list",
+   "the wind in the willows character crossword",
+   "the wind in the willows character ratty",
+   "the wind in the willows character five letters",
+   "the wind in the willows character analysis",
+   "the wind in the willows main characters",
+   "the wind in the willows musical characters"
+  ],
+  "dem_fecha": "2026-12-27"
  }
 }
