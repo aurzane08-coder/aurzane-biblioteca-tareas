@@ -1,0 +1,23 @@
+name: "Biblioteca, jerarquía de categorías y subcategorías"
+on:
+  push:
+    paths: ['ai/parches/biblioteca_jerarquia.py', 'biblioteca/jerarquia.json', '.github/workflows/parche-biblioteca-jerarquia.yml']
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -c "import json;s=open('ai/parches/biblioteca_jerarquia.py',encoding='utf-8').read();j=json.load(open('biblioteca/jerarquia.json',encoding='utf-8'));open('/tmp/p.py','w',encoding='utf-8').write(s.replace('JERARQUIA = {}   # lo rellena el flujo','JERARQUIA = '+repr(j),1))"
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          SSH="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
+          $SSH 'python3 - www' < /tmp/p.py
+          $SSH "site-tools-client domain-all update id=aurzane.com flush_cache=1 >/dev/null 2>&1" || true
