@@ -38,7 +38,7 @@ U = 'https://images.unsplash.com/'
 P = [  # (título, texto, enlace, botón, foto, autor, colores)
     ('Libros gratis', f'{abajo(n_pdf)} libros abiertos y legales que se leen completos aquí, sin registrarte.', '#d=aqui', 'Leer gratis',
      'photo-1524995997946-a1c2e315a42f', 'Susan Q Yin', ('#A9C6F5', '#2457B0')),
-    ('Libros de pago', f'{abajo(n_ref + n_tienda)} libros actuales: te contamos de qué tratan, para quién son y dónde conseguirlos.', '#d=ficha', 'Ver recomendados',
+    ('Libros de pago', f'{abajo(n_ref)} libros actuales: te contamos de qué tratan, para quién son y dónde conseguirlos.', '#d=ficha', 'Ver recomendados',
      'photo-1680437523206-5d13fe676d0d', 'Paul Lichtblau', ('#F2D06B', '#7A5B00')),
     ('Lecturas escolares', f'{abajo(n_lec)} guías de las lecturas del colegio y del instituto: resumen, personajes y preguntas de examen.', '/biblioteca/lecturas/', 'Ver lecturas',
      'photo-1503676260728-1c00da094a0b', 'Element5 Digital', ('#C9B2F7', '#6A41C4')),
