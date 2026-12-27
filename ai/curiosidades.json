@@ -1,41 +1,66 @@
 [
  {
-  "id": "cur-0a14540995",
-  "tipo": "curiosidad",
-  "titulo": "¿Tu cerebro se limpia mientras duermes?",
-  "dato": "Durante el sueño profundo, el cerebro activa un sistema para eliminar residuos acumulados.",
-  "resumen": "Durante el sueño profundo, el cerebro activa un sistema para eliminar residuos acumulados. El sistema glinfático se activa principalmente al dormir. Las células gliales reducen su tamaño, permitiendo que el líquido cefalorraquídeo limpie toxinas, incluidas las proteínas asociadas al Alzheimer.",
-  "fuente": "Xie et al., 2013, Science",
-  "hashtags": [
-   "psicologia",
-   "neurociencia",
-   "sueño",
-   "aurzane"
-  ],
-  "fuente_id": "tema-361-0",
-  "url": "https://mind.aurzane.com/",
-  "fecha": "2026-12-27",
-  "auto": true,
-  "verificacion": "La afirmación está científicamente respaldada por el descubrimiento del sistema glinfático en estudios revisados por pares."
- },
- {
   "id": "cur-3ed45b96b9",
   "tipo": "curiosidad",
   "titulo": "¿Mejora la salud mental en plena guerra?",
   "dato": "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 2023.",
-  "resumen": "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 2023. La investigación analizó a más de 200 personas entre junio y noviembre. Se vio que la esperanza en la contraofensiva y la adaptación redujeron la ansiedad, la depresión y los síntomas físicos a pesar del peligro crónico.",
+  "resumen": "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 2023. La investigación analizó a más de 200 personas entre junio y noviembre de 2023. Sorprendentemente, los síntomas de ansiedad, depresión y malestar físico se redujeron cuando aumentó la esperanza en el éxito militar.",
   "fuente": "European Journal of Psychotraumatology",
   "hashtags": [
-   "aurzane",
    "psicologia",
-   "ucrania",
-   "divulgacion"
+   "aurzane",
+   "divulgacion",
+   "saludmental"
   ],
   "fuente_id": "pmc-PMC13644435",
   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13644435/",
   "fecha": "2026-12-27",
   "auto": true,
-  "verificacion": "El dato refleja fielmente los hallazgos documentados sobre resiliencia y esperanza en contextos de conflicto armado."
+  "verificacion": "El estudio en civiles ucranianos refleja hallazgos reales publicados en la citada revista científica sobre la esperanza y la reducción de síntomas."
+ },
+ {
+  "id": "cur-82390041df",
+  "tipo": "curiosidad",
+  "titulo": "¿El trauma emocional sin violencia también deja huella?",
+  "dato": "El maltrato emocional causa secuelas de estrés postraumático similares a las del abuso físico.",
+  "resumen": "El maltrato emocional causa secuelas de estrés postraumático similares a las del abuso físico. Un estudio revela que eventos adversos no violentos, como el abuso emocional, generan efectos tan profundos como los traumas físicos clásicos. No hace falta una agresión directa para alterar la regulación emocional.",
+  "fuente": "European Journal of Psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "trauma",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13390167",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13390167/",
+  "fecha": "2026-12-27",
+  "auto": true,
+  "verificacion": "El impacto neurobiológico del maltrato emocional está ampliamente respaldado por la literatura científica en psicotraumatología."
+ },
+ {
+  "id": "cur-1dfb4428c8",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que tu cara controla lo que sientes?",
+  "dato": "La hipótesis del feedback facial demuestra que mover tus músculos faciales puede alterar realmente tu estado emocional.",
+  "resumen": "La hipótesis del feedback facial demuestra que mover tus músculos faciales puede alterar realmente tu estado emocional. Estudios clásicos como el de Strack, Martin y Stepper en 1988 demostraron que adoptar una expresión de sonrisa facilita procesar estímulos alegres. El cerebro interpreta las señales de los músculos de la cara para calibrar la emoción.",
+  "fuente": "Strack, Martin y Stepper, 1988",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "emociones",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-361-1",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Strack, Martin y Stepper, 1988",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-27",
+  "fecha": "2026-12-27",
+  "auto": true,
+  "verificacion": "El texto es científicamente verificable y matiza adecuadamente con el estudio clásico de Strack et al."
  },
  {
   "id": "cur-18be43c93f",
