@@ -172,5 +172,161 @@
   "portada": "/en/library/covers/romeo-and-juliet.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1513",
   "alta": "2026-12-27"
+ },
+ "pg-37683": {
+  "descartado": "no consta dominio público en Europa"
+ },
+ "pg-345": {
+  "slug": "dracula",
+  "gid": "345",
+  "titulo": "Dracula",
+  "subtitulo": "",
+  "autores": [
+   "Stoker, Bram"
+  ],
+  "muerte": [
+   1912
+  ],
+  "anio": 1897,
+  "sub": 57,
+  "sub2": 51,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Bram Stoker’s timeless 1897 masterpiece unfolds through an intriguing mosaic of personal letters, diary entries, newspaper clippings, and telegrams. The tale begins when young English solicitor Jonathan Harker journeys deep into the mysterious Carpathian Mountains to assist the enigmatic Count Dracula with a real estate transaction. Harker soon realizes he is a captive in a sinister castle ruled by an ancient undead terror. When the Count secretly sails to Victorian England, a terrifying shadow descends upon the seaside town of Whitby and the bustling streets of London. As Dracula targets innocent souls, including Jonathan's beloved Mina and her friend Lucy, a small band of determined companions—guided by the learned Professor Abraham Van Helsing—unites in a desperate attempt to halt the creature's reign of terror. Atmospheric, eerie, and endlessly suspenseful, Dracula remains the quintessential Gothic novel, masterfully exploring themes of invasion, obsession, and the fight against ancient evil.",
+  "who": "Readers who relish eerie Gothic atmospheres, classic horror mysteries, and immersive stories told through intimate letters and diaries will find themselves utterly spellbound.",
+  "why": [
+   "Experience the foundational masterwork that defined modern vampire lore.",
+   "Enjoy an inventive, multi-layered epistolary narrative structure.",
+   "Immerse yourself in rich, chilling Victorian Gothic atmosphere."
+  ],
+  "palabras": 161321,
+  "capitulos": 34,
+  "portada": "/en/library/covers/dracula.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/345",
+  "alta": "2026-12-27"
+ },
+ "pg-145": {
+  "slug": "middlemarch",
+  "gid": "145",
+  "titulo": "Middlemarch",
+  "subtitulo": "",
+  "autores": [
+   "Eliot, George"
+  ],
+  "muerte": [
+   1880
+  ],
+  "anio": 1871,
+  "sub": 51,
+  "sub2": 56,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Widely celebrated as one of the greatest novels in the English language, Middlemarch by George Eliot is a sprawling, deeply compassionate portrait of provincial life in a fictional English town during the turbulent years leading up to the Reform Act of 1832. The story weaves together the lives of various townspeople as they navigate love, ambition, idealism, and profound social change. At its heart is the earnest and intelligent Dorothea Brooke, whose yearning for a meaningful life leads her into a mismatched marriage, alongside the idealistic young doctor Tertius Lydgate, whose professional ambitions clash with the rigid expectations of local society. With immense psychological insight and gentle humor, Eliot explores the complexities of human relationships, the limitations placed on women, and the quiet heroism of everyday lives striving for something greater.",
+  "who": "Readers who appreciate rich character-driven storytelling, profound psychological depth, and classic Victorian literature.",
+  "why": [
+   "It offers some of the most brilliantly drawn, deeply human characters in all of literature.",
+   "Eliot's insightful commentary on marriage, ambition, and society remains astonishingly relevant today.",
+   "The prose is luminous, wise, and brimming with unforgettable philosophical observations."
+  ],
+  "palabras": 316381,
+  "capitulos": 104,
+  "portada": "/en/library/covers/middlemarch.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/145",
+  "alta": "2026-12-27"
+ },
+ "pg-2680": {
+  "slug": "meditations",
+  "gid": "2680",
+  "titulo": "Meditations",
+  "subtitulo": "",
+  "autores": [
+   "Marcus Aurelius, Emperor of Rome"
+  ],
+  "muerte": [
+   180
+  ],
+  "anio": 180,
+  "sub": 80,
+  "sub2": 41,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "\"Meditations\" is a series of personal writings composed between 170-180 CE by the Roman Emperor Marcus Aurelius. Written in Greek as private notes to himself while on military campaigns, this timeless work captures his profound reflections on Stoic philosophy, self-improvement, and human duty. Never intended for publication, these intimate musings explore finding one's place in the universe, maintaining ethical principles, and achieving inner harmony through reason and self-awareness. Across twelve deeply personal books, one of history's most powerful rulers reminds himself how to guide his own character, handle adversity with grace, and remain steadfast in virtue despite the heavy burdens of leadership.",
+  "who": "Readers seeking wisdom, emotional resilience, and practical guidance on living a meaningful, ethical life.",
+  "why": [
+   "Discover timeless Stoic wisdom straight from a Roman Emperor's private journal.",
+   "Learn practical ways to cultivate inner peace amidst the chaos of daily life.",
+   "Gain profound insights into self-discipline, mortality, and personal responsibility."
+  ],
+  "palabras": 71957,
+  "capitulos": 12,
+  "portada": "/en/library/covers/meditations.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/2680",
+  "alta": "2026-12-27"
+ },
+ "pg-1184": {
+  "slug": "the-count-of-monte-cristo",
+  "gid": "1184",
+  "titulo": "The Count of Monte Cristo",
+  "subtitulo": "",
+  "autores": [
+   "Dumas, Alexandre",
+   "Maquet, Auguste"
+  ],
+  "muerte": [
+   1870,
+   1888
+  ],
+  "anio": 1844,
+  "sub": 51,
+  "sub2": 56,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "The Count of Monte Cristo is a timeless adventure novel written by Alexandre Dumas and Auguste Maquet. Set against the turbulent backdrop of 19th-century France, the story follows Edmond Dantès, a young and promising sailor whose life is shattered on his wedding day when he is wrongfully imprisoned for treason. Following fourteen agonizing years of solitary confinement in the Château d'If, Dantès executes a daring escape and uncovers a legendary hidden treasure. Rebranding himself as the wealthy and enigmatic Count of Monte Cristo, he returns to Paris to methodically infiltrate high society and exact a brilliant, carefully planned vengeance upon the three men responsible for his ruin. Rich in suspense, grand romance, and complex moral inquiry, it explores the profound depths of human justice, mercy, and forgiveness.",
+  "who": "Readers who love sprawling historical epics, tales of wrongful imprisonment, and masterfully crafted plots of revenge will thoroughly enjoy this classic.",
+  "why": [
+   "It is one of the greatest and most enduring tales of revenge and reinvention in world literature.",
+   "The intricate plotting and suspenseful pacing keep you hooked from the first page to the last.",
+   "It delves deeply into complex questions of justice, human suffering, and the true meaning of mercy."
+  ],
+  "palabras": 460955,
+  "capitulos": 136,
+  "portada": "/en/library/covers/the-count-of-monte-cristo.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/1184",
+  "alta": "2026-12-27"
+ },
+ "pg-2641": {
+  "descartado": "no consta dominio público en Europa"
+ },
+ "pg-65238": {
+  "descartado": "no consta dominio público en Europa"
+ },
+ "pg-1952": {
+  "slug": "the-yellow-wallpaper",
+  "gid": "1952",
+  "titulo": "The Yellow Wallpaper",
+  "subtitulo": "",
+  "autores": [
+   "Gilman, Charlotte Perkins"
+  ],
+  "muerte": [
+   1935
+  ],
+  "anio": 1892,
+  "sub": 51,
+  "sub2": 58,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "First published in January 1892, Charlotte Perkins Gilman's landmark short story is a powerful exploration of isolation and the fragile architecture of the mind. Written in the form of secret journal entries, it follows a woman confined to an upstairs nursery by her physician husband as a supposed cure for temporary nervous depression. Forbidden from working or writing, she finds her world shrinking to the dimensions of a single room decorated with unsettling, peeling yellow wallpaper. With nothing else to occupy her thoughts, she gradually becomes transfixed by the strange, sprawling patterns of the paper, sensing hidden shapes and figures moving behind the design. This haunting, intensely atmospheric masterpiece remains a vital pillar of feminist literature and psychological horror, brilliantly capturing the heavy cost of silencing women's voices and minds.",
+  "who": "Readers who appreciate atmospheric gothic fiction, psychological drama, and pioneering feminist classics will find this unforgettable.",
+  "why": [
+   "It stands as a brilliant, haunting milestone in early feminist literature.",
+   "The gripping psychological tension builds through exquisite, unsettling prose.",
+   "It offers a profound look at the historical treatment of mental health and autonomy."
+  ],
+  "palabras": 6085,
+  "capitulos": 2,
+  "portada": "/en/library/covers/the-yellow-wallpaper.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/1952",
+  "alta": "2026-12-27"
  }
 }
