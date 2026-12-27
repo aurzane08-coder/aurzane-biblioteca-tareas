@@ -1,0 +1,38 @@
+name: "AURZANE Library: libros en inglés"
+# 27/12/2026: entra sola cada noche una tanda de clásicos de dominio público en inglés (biblioteca_en/ingresar.py) y publica /en/library/.
+on:
+  schedule:
+    - cron: '41 1 * * *'
+  push:
+    paths: ['biblioteca_en/ingresar.py']
+  workflow_dispatch:
+    inputs:
+      max: { description: 'libros por pasada', default: '30' }
+permissions: { contents: write }
+concurrency: biblioteca-en
+jobs:
+  ingresar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MAX: ${{ inputs.max || (github.event_name == 'push' && '6' || '40') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u biblioteca_en/ingresar.py ingresar publicar
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add biblioteca_en/ingresados.json biblioteca_en/publicado.json 2>/dev/null; git commit -qm "AURZANE Library: libros en inglés" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
