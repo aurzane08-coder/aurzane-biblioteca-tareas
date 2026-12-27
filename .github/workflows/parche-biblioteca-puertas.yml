@@ -1,4 +1,4 @@
-name: Biblioteca: cuatro puertas (gratis, de pago, lecturas, inglés)
+name: "Biblioteca, cuatro puertas (gratis, de pago, lecturas, inglés)"
 on:
   push:
     paths: ['ai/parches/biblioteca_puertas.py', '.github/workflows/parche-biblioteca-puertas.yml']
