@@ -19548,76 +19548,6 @@
    "alta": "2026-10-26"
   },
   {
-   "id": "amazon-lecturas-escolares",
-   "tipo": "libro",
-   "mundo": "aurzane",
-   "origen": "amazon",
-   "url": "https://amzn.to/3VN3w70",
-   "titulo": "Lecturas escolares: la lista de AURZANE en Amazon",
-   "autor": "AURZANE",
-   "ganchos": [
-    "Las lecturas del cole, en una sola lista",
-    "¿Qué libros mandan leer en el instituto?",
-    "Lecturas escolares elegidas por un psicólogo"
-   ],
-   "texto": "Los libros que más se leen en el colegio y el instituto, reunidos en una lista. La guía de lectura de cada uno está gratis en aurzane.com.",
-   "hashtags": [
-    "LecturasEscolares",
-    "Libros",
-    "QueLeer"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-12-22"
-  },
-  {
-   "id": "amazon-estudiar-mejor",
-   "tipo": "libro",
-   "mundo": "learn",
-   "origen": "amazon",
-   "url": "https://www.amazon.es/shop/z5464099v/list/36G18K80VGAU9?tag=z5464099v-21",
-   "titulo": "Estudiar mejor: la lista de AURZANE en Amazon",
-   "autor": "AURZANE",
-   "ganchos": [
-    "Material para estudiar mejor, según la ciencia",
-    "Lo que de verdad ayuda a concentrarse",
-    "Tu escritorio de estudio, en una lista"
-   ],
-   "texto": "Libros y material para estudiar con técnicas que funcionan: concentración, organización y descanso. Más técnicas de estudio gratis en aurzane.com.",
-   "hashtags": [
-    "TecnicasDeEstudio",
-    "Estudiar",
-    "PAU"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📝",
-   "alta": "2026-12-22"
-  },
-  {
-   "id": "amazon-tienda",
-   "tipo": "libro",
-   "mundo": "aurzane",
-   "origen": "amazon",
-   "url": "https://www.amazon.es/shop/z5464099v?tag=z5464099v-21",
-   "titulo": "La tienda de AURZANE en Amazon",
-   "autor": "AURZANE",
-   "ganchos": [
-    "Lo que recomendamos, en un solo sitio",
-    "Libros y material elegidos por un psicólogo"
-   ],
-   "texto": "Lecturas escolares, material de estudio y libros de psicología y bienestar elegidos para AURZANE.",
-   "hashtags": [
-    "Libros",
-    "Recomendados"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "🛍️",
-   "alta": "2026-12-22"
-  },
-  {
    "id": "lectura-el-invierno-del-mundo-ken-follett",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24188,6 +24118,31 @@
    "alta": "2026-12-22"
   },
   {
+   "id": "guia-el-camino",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-camino/",
+   "titulo": "El camino",
+   "autor": "Miguel Delibes",
+   "ganchos": [
+    "El camino: resumen y personajes",
+    "¿Te mandaron leer El camino?",
+    "El camino, de Miguel Delibes: guía de lectura"
+   ],
+   "texto": "Daniel, el Mochuelo, un niño de once años, se prepara la noche antes de marchar a la ciudad para estudiar el bachillerato, obligado por su padre, un quesero que busca un futuro mejor para él.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-27"
+  },
+  {
    "id": "guia-el-coronel-no-tiene-quien-le-escriba",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24538,6 +24493,31 @@
    "alta": "2026-12-21"
   },
   {
+   "id": "guia-ensayo-sobre-la-ceguera",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/ensayo-sobre-la-ceguera/",
+   "titulo": "Ensayo sobre la ceguera",
+   "autor": "José Saramago",
+   "ganchos": [
+    "Ensayo sobre la ceguera: resumen y personajes",
+    "¿Te mandaron leer Ensayo sobre la ceguera?",
+    "Ensayo sobre la ceguera, de José Saramago: guía de lectura"
+   ],
+   "texto": "Un hombre se queda ciego de repente en un semáforo y comienza una epidemia fulminante de ceguera blanca que se propaga sin control por toda la ciudad.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-27"
+  },
+  {
    "id": "guia-ficciones",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24688,6 +24668,31 @@
    "alta": "2026-12-21"
   },
   {
+   "id": "guia-la-celestina",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/la-celestina/",
+   "titulo": "La Celestina",
+   "autor": "Fernando de Rojas",
+   "ganchos": [
+    "La Celestina: resumen y personajes",
+    "¿Te mandaron leer La Celestina?",
+    "La Celestina, de Fernando de Rojas: guía de lectura"
+   ],
+   "texto": "Calisto se enamora de Melibea, pero ella lo rechaza al principio. Desesperado, su criado Sempronio le sugiere contratar a Celestina, una vieja alcahueta experta en artes de magia y manipulación.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-27"
+  },
+  {
    "id": "guia-la-ciudad-de-las-bestias",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24711,6 +24716,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-22"
+  },
+  {
+   "id": "guia-la-ciudad-y-los-perros",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/la-ciudad-y-los-perros/",
+   "titulo": "La ciudad y los perros",
+   "autor": "Mario Vargas Llosa",
+   "ganchos": [
+    "La ciudad y los perros: resumen y personajes",
+    "¿Te mandaron leer La ciudad y los perros?",
+    "La ciudad y los perros, de Mario Vargas Llosa: guía de lectura"
+   ],
+   "texto": "La novela se desarrolla en el Colegio Militar Leoncio Prado de Lima, un internado donde los adolescentes de cuarto año viven bajo un régimen castrense estricto, lleno de violencia, rivalidades y códigos de honor machistas.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-27"
   },
   {
    "id": "guia-la-colmena",
@@ -25411,6 +25441,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-23"
+  },
+  {
+   "id": "guia-romeo-y-julieta",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/romeo-y-julieta/",
+   "titulo": "Romeo y Julieta",
+   "autor": "William Shakespeare",
+   "ganchos": [
+    "Romeo y Julieta: resumen y personajes",
+    "¿Te mandaron leer Romeo y Julieta?",
+    "Romeo y Julieta, de William Shakespeare: guía de lectura"
+   ],
+   "texto": "En la ciudad italiana de Verona, las familias Montesco y Capuleto mantienen un odio ancestral que ensangrienta las calles.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2026-12-27"
   },
   {
    "id": "guia-san-manuel-bueno-martir",
@@ -59046,6 +59101,145 @@
    "alta": "2026-11-17"
   },
   {
+   "id": "frase-558e0153",
+   "tipo": "frase",
+   "mundo": "aurzane",
+   "origen": "frases_web",
+   "url": "https://aurzane.com/frases/#fw-6ff637d35c",
+   "titulo": "Para prevenidos no hay acasos.",
+   "autor": "Baltasar Gracián",
+   "libro": "",
+   "ganchos": [
+    "Para prevenidos no hay acasos.",
+    "Para prevenidos no hay acasos.",
+    "Para prevenidos no hay acasos."
+   ],
+   "texto": "Para prevenidos no hay acasos.",
+   "hashtags": [
+    "FrasesCélebres",
+    "FrasesDelDía",
+    "Reflexión",
+    "Psicología",
+    "Motivación",
+    "Bienestar",
+    "CrecimientoPersonal",
+    "Frases"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "",
+   "foto_q": "wildflowers field",
+   "alta": "2026-12-27"
+  },
+  {
+   "id": "cur-387429792c",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que tu cerebro se limpia solo mientras duermes?",
+   "ganchos": [
+    "¿Sabías que tu cerebro se limpia solo mientras duermes?",
+    "¿Sabías que tu cerebro se limpia solo mientras duermes? 🧠",
+    "Durante el sueño profundo, el cerebro activa un sistema para eliminar toxinas acumuladas."
+   ],
+   "texto": "Durante el sueño profundo, el cerebro activa un sistema para eliminar toxinas acumuladas. Según estudios de Nedergaard en 2013, el sistema glinfático se activa al dormir. Esto permite que el líquido cefalorraquídeo limpie proteínas de residuo asociadas a enfermedades neurodegenerativas.\n\nFuente: Nedergaard et al., 2013, Science",
+   "hashtags": [
+    "psicologia",
+    "neurociencia",
+    "sueño",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Durante el sueño profundo, el cerebro activa un sistema para eliminar toxinas acumuladas.",
+   "alta": "2026-12-27"
+  },
+  {
+   "id": "cur-3ed45b96b9",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13644435/",
+   "titulo": "¿Mejora la salud mental en plena guerra?",
+   "ganchos": [
+    "¿Mejora la salud mental en plena guerra?",
+    "¿Mejora la salud mental en plena guerra? 🧠",
+    "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 202"
+   ],
+   "texto": "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 2023. La investigación analizó a más de 200 personas entre junio y noviembre de 2023. Sorprendentemente, los síntomas de ansiedad, depresión y malestar físico se redujeron cuando aumentó la esperanza en el éxito militar.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "psicologia",
+    "aurzane",
+    "divulgacion",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Un estudio en civiles ucranianos vio que la ansiedad bajó durante la contraofensiva de 2023.",
+   "alta": "2026-12-27"
+  },
+  {
+   "id": "cur-82390041df",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13390167/",
+   "titulo": "¿El trauma emocional sin violencia también deja huella?",
+   "ganchos": [
+    "¿El trauma emocional sin violencia también deja huella?",
+    "¿El trauma emocional sin violencia también deja huella? 🧠",
+    "El maltrato emocional causa secuelas de estrés postraumático similares a las del abuso fís"
+   ],
+   "texto": "El maltrato emocional causa secuelas de estrés postraumático similares a las del abuso físico. Un estudio revela que eventos adversos no violentos, como el abuso emocional, generan efectos tan profundos como los traumas físicos clásicos. No hace falta una agresión directa para alterar la regulación emocional.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "trauma",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El maltrato emocional causa secuelas de estrés postraumático similares a las del abuso físico.",
+   "alta": "2026-12-27"
+  },
+  {
+   "id": "cur-1dfb4428c8",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Sabías que tu cara controla lo que sientes?",
+   "ganchos": [
+    "¿Sabías que tu cara controla lo que sientes?",
+    "¿Sabías que tu cara controla lo que sientes? 🧠",
+    "La hipótesis del feedback facial demuestra que mover tus músculos faciales puede alterar r"
+   ],
+   "texto": "La hipótesis del feedback facial demuestra que mover tus músculos faciales puede alterar realmente tu estado emocional. Estudios clásicos como el de Strack, Martin y Stepper en 1988 demostraron que adoptar una expresión de sonrisa facilita procesar estímulos alegres. El cerebro interpreta las señales de los músculos de la cara para calibrar la emoción.\n\nFuente: Strack, Martin y Stepper, 1988",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "emociones",
+    "curiosidades",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "La hipótesis del feedback facial demuestra que mover tus músculos faciales puede alterar realmente tu estado emocional.",
+   "alta": "2026-12-27"
+  },
+  {
    "id": "cur-18be43c93f",
    "tipo": "curiosidad",
    "mundo": "mind",
@@ -62716,6 +62910,48 @@
    "emoji": "🧠",
    "dato": "La depresión y un tipo común de insuficiencia cardíaca comparten una raíz inflamatoria común.",
    "alta": "2026-11-03"
+  },
+  {
+   "id": "auto-aurzane-com-novedades",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/novedades/",
+   "titulo": "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+   "ganchos": [
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos",
+    "Novedades de AURZANE: tests, herramientas y contenidos nuevos"
+   ],
+   "texto": "Todo lo nuevo de AURZANE: tests, calculadoras, ejercicios guiados, cursos, libros y artículos, actualizado automáticamente.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-27"
+  },
+  {
+   "id": "auto-aurzane-com-mapa",
+   "tipo": "seccion",
+   "mundo": "aurzane",
+   "origen": "sitemap",
+   "url": "https://aurzane.com/mapa/",
+   "titulo": "Mapa de AURZANE: todas las páginas",
+   "ganchos": [
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas",
+    "Mapa de AURZANE: todas las páginas"
+   ],
+   "texto": "Todas las páginas de AURZANE en un solo lugar: tests, calculadoras, ejercicios, universidades, cursos y biblioteca.",
+   "hashtags": [
+    "AURZANE"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "✨",
+   "alta": "2026-12-27"
   }
  ]
 }
