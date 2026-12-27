@@ -118,13 +118,14 @@ def ingresar():
     cand = leer(CAND, {}); ing = leer(ING, {})
     gut = sorted([(k, v) for k, v in cand.items() if v.get('fuente') == 'Project Gutenberg' and k not in ing],
                  key=lambda kv: -(kv[1].get('descargas') or 0))
-    hechos = 0
+    hechos = 0; fallos = 0; fin = time.time() + int(os.environ.get('SEGUNDOS', '3000'))
     for k, c in gut:
-        if hechos >= MAX: break
+        if hechos >= MAX or fallos >= 8 or time.time() > fin: break
         gid = re.search(r'/ebooks/(\d+)', c.get('url', '')); gid = gid and gid.group(1)
         if not gid: ing[k] = {'descartado': 'sin id'}; continue
-        try: meta = json.loads(http(f'https://gutendex.com/books/{gid}/'))
-        except Exception as e: print('  gutendex', gid, str(e)[:60]); time.sleep(3); continue
+        try: meta = json.loads(http(f'https://gutendex.com/books/{gid}/', t=30))
+        except Exception as e: print('  gutendex', gid, str(e)[:60]); fallos += 1; time.sleep(3); continue
+        fallos = 0
         if 'en' not in (meta.get('languages') or []): ing[k] = {'descartado': 'no es inglés'}; continue
         aut = meta.get('authors') or []
         ok = bool(aut) and all((a.get('death_year') is not None and a['death_year'] <= LIMITE_MUERTE) or (a.get('death_year') is None and (a.get('birth_year') or 9999) < 1850) for a in aut)
