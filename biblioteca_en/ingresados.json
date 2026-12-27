@@ -5,7 +5,7 @@
   "titulo": "Pride and Prejudice",
   "subtitulo": "",
   "autores": [
-   "Austen, Jane"
+   "Jane Austen"
   ],
   "muerte": [
    1817
@@ -23,10 +23,11 @@
    "Timeless insights into human vulnerability, pride, and self-delusion"
   ],
   "palabras": 127360,
-  "capitulos": 70,
+  "capitulos": 62,
   "portada": "/en/library/covers/pride-and-prejudice.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1342",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-84": {
   "slug": "frankenstein",
@@ -34,7 +35,7 @@
   "titulo": "Frankenstein",
   "subtitulo": "or, The Modern Prometheus",
   "autores": [
-   "Shelley, Mary Wollstonecraft"
+   "Mary Wollstonecraft Shelley"
   ],
   "muerte": [
    1851
@@ -52,10 +53,11 @@
    "It raises timeless ethical questions about science, ambition, and empathy."
   ],
   "palabras": 75042,
-  "capitulos": 30,
+  "capitulos": 29,
   "portada": "/en/library/covers/frankenstein.jpg",
   "origen": "https://www.gutenberg.org/ebooks/84",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-2701": {
   "slug": "moby-dick-or-the-whale",
@@ -63,7 +65,7 @@
   "titulo": "Moby Dick; Or, The Whale",
   "subtitulo": "",
   "autores": [
-   "Melville, Herman"
+   "Herman Melville"
   ],
   "muerte": [
    1891
@@ -81,10 +83,11 @@
    "It tackles profound philosophical questions about human nature, fate, and morality that still resonate today."
   ],
   "palabras": 212785,
-  "capitulos": 153,
+  "capitulos": 145,
   "portada": "/en/library/covers/moby-dick-or-the-whale.jpg",
   "origen": "https://www.gutenberg.org/ebooks/2701",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-11": {
   "slug": "alice-s-adventures-in-wonderland",
@@ -92,7 +95,7 @@
   "titulo": "Alice's Adventures in Wonderland",
   "subtitulo": "",
   "autores": [
-   "Carroll, Lewis"
+   "Lewis Carroll"
   ],
   "muerte": [
    1898
@@ -110,10 +113,11 @@
    "Immerse yourself in a wonderfully surreal fantasy world populated by unforgettable characters."
   ],
   "palabras": 26525,
-  "capitulos": 12,
+  "capitulos": 13,
   "portada": "/en/library/covers/alice-s-adventures-in-wonderland.jpg",
   "origen": "https://www.gutenberg.org/ebooks/11",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-1661": {
   "slug": "the-adventures-of-sherlock-holmes",
@@ -121,7 +125,7 @@
   "titulo": "The Adventures of Sherlock Holmes",
   "subtitulo": "",
   "autores": [
-   "Doyle, Arthur Conan"
+   "Arthur Conan Doyle"
   ],
   "muerte": [
    1930
@@ -139,10 +143,11 @@
    "Savor the wonderful camaraderie between Sherlock Holmes and Dr. John Watson."
   ],
   "palabras": 104506,
-  "capitulos": 6,
+  "capitulos": 4,
   "portada": "/en/library/covers/the-adventures-of-sherlock-holmes.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1661",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-1513": {
   "slug": "romeo-and-juliet",
@@ -150,7 +155,7 @@
   "titulo": "Romeo and Juliet",
   "subtitulo": "",
   "autores": [
-   "Shakespeare, William"
+   "William Shakespeare"
   ],
   "muerte": [
    1616
@@ -171,7 +176,8 @@
   "capitulos": 26,
   "portada": "/en/library/covers/romeo-and-juliet.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1513",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-37683": {
   "descartado": "no consta dominio público en Europa"
@@ -182,7 +188,7 @@
   "titulo": "Dracula",
   "subtitulo": "",
   "autores": [
-   "Stoker, Bram"
+   "Bram Stoker"
   ],
   "muerte": [
    1912
@@ -200,10 +206,11 @@
    "Immerse yourself in rich, chilling Victorian Gothic atmosphere."
   ],
   "palabras": 161321,
-  "capitulos": 34,
+  "capitulos": 29,
   "portada": "/en/library/covers/dracula.jpg",
   "origen": "https://www.gutenberg.org/ebooks/345",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-145": {
   "slug": "middlemarch",
@@ -211,7 +218,7 @@
   "titulo": "Middlemarch",
   "subtitulo": "",
   "autores": [
-   "Eliot, George"
+   "George Eliot"
   ],
   "muerte": [
    1880
@@ -229,10 +236,11 @@
    "The prose is luminous, wise, and brimming with unforgettable philosophical observations."
   ],
   "palabras": 316381,
-  "capitulos": 104,
+  "capitulos": 87,
   "portada": "/en/library/covers/middlemarch.jpg",
   "origen": "https://www.gutenberg.org/ebooks/145",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-2680": {
   "slug": "meditations",
@@ -240,7 +248,7 @@
   "titulo": "Meditations",
   "subtitulo": "",
   "autores": [
-   "Marcus Aurelius, Emperor of Rome"
+   "Emperor of Rome Marcus Aurelius"
   ],
   "muerte": [
    180
@@ -258,10 +266,11 @@
    "Gain profound insights into self-discipline, mortality, and personal responsibility."
   ],
   "palabras": 71957,
-  "capitulos": 12,
+  "capitulos": 3,
   "portada": "/en/library/covers/meditations.jpg",
   "origen": "https://www.gutenberg.org/ebooks/2680",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-1184": {
   "slug": "the-count-of-monte-cristo",
@@ -269,8 +278,8 @@
   "titulo": "The Count of Monte Cristo",
   "subtitulo": "",
   "autores": [
-   "Dumas, Alexandre",
-   "Maquet, Auguste"
+   "Alexandre Dumas",
+   "Auguste Maquet"
   ],
   "muerte": [
    1870,
@@ -289,10 +298,11 @@
    "It delves deeply into complex questions of justice, human suffering, and the true meaning of mercy."
   ],
   "palabras": 460955,
-  "capitulos": 136,
+  "capitulos": 122,
   "portada": "/en/library/covers/the-count-of-monte-cristo.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1184",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-2641": {
   "descartado": "no consta dominio público en Europa"
@@ -306,7 +316,7 @@
   "titulo": "The Yellow Wallpaper",
   "subtitulo": "",
   "autores": [
-   "Gilman, Charlotte Perkins"
+   "Charlotte Perkins Gilman"
   ],
   "muerte": [
    1935
@@ -327,7 +337,8 @@
   "capitulos": 2,
   "portada": "/en/library/covers/the-yellow-wallpaper.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1952",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-100": {
   "slug": "the-complete-works-of-william-shakespeare",
@@ -356,7 +367,8 @@
   "capitulos": 241,
   "portada": "/en/library/covers/the-complete-works-of-william-shakespeare.jpg",
   "origen": "https://www.gutenberg.org/ebooks/100",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-43": {
   "slug": "the-strange-case-of-dr-jekyll-and-mr-hyde",
@@ -382,10 +394,11 @@
    "It's a quick, punchy novella that delivers profound philosophical questions."
   ],
   "palabras": 25631,
-  "capitulos": 4,
+  "capitulos": 7,
   "portada": "/en/library/covers/the-strange-case-of-dr-jekyll-and-mr-hyde.jpg",
   "origen": "https://www.gutenberg.org/ebooks/43",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-49297": {
   "slug": "the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9",
@@ -411,10 +424,11 @@
    "Discover timeless explorations of human nature, power, love, and ambition."
   ],
   "palabras": 220441,
-  "capitulos": 155,
+  "capitulos": 151,
   "portada": "/en/library/covers/the-works-of-william-shakespeare-cambridge-edition-vol-5-of-9.jpg",
   "origen": "https://www.gutenberg.org/ebooks/49297",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-67979": {
   "slug": "the-blue-castle",
@@ -443,7 +457,8 @@
   "capitulos": 46,
   "portada": "/en/library/covers/the-blue-castle.jpg",
   "origen": "https://www.gutenberg.org/ebooks/67979",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-2554": {
   "slug": "crime-and-punishment",
@@ -469,10 +484,11 @@
    "It dives deep into philosophy and morality, challenging how we think about right and wrong."
   ],
   "palabras": 203612,
-  "capitulos": 47,
+  "capitulos": 42,
   "portada": "/en/library/covers/crime-and-punishment.jpg",
   "origen": "https://www.gutenberg.org/ebooks/2554",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-1260": {
   "slug": "jane-eyre",
@@ -498,10 +514,11 @@
    "Explore profound themes of morality, self-worth, and personal freedom."
   ],
   "palabras": 185390,
-  "capitulos": 43,
+  "capitulos": 38,
   "portada": "/en/library/covers/jane-eyre.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1260",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-174": {
   "slug": "the-picture-of-dorian-gray",
@@ -527,10 +544,11 @@
    "A masterful fusion of Gothic supernatural terror and literary drama"
   ],
   "palabras": 78979,
-  "capitulos": 23,
+  "capitulos": 21,
   "portada": "/en/library/covers/the-picture-of-dorian-gray.jpg",
   "origen": "https://www.gutenberg.org/ebooks/174",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-37106": {
   "slug": "little-women",
@@ -556,10 +574,11 @@
    "A comforting, nostalgic cozy classic perfect for quiet afternoons"
   ],
   "palabras": 192510,
-  "capitulos": 58,
+  "capitulos": 52,
   "portada": "/en/library/covers/little-women.jpg",
   "origen": "https://www.gutenberg.org/ebooks/37106",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-98": {
   "slug": "a-tale-of-two-cities",
@@ -585,10 +604,11 @@
    "It offers a vivid, dramatic window into the turbulent era of the French Revolution."
   ],
   "palabras": 135886,
-  "capitulos": 47,
+  "capitulos": 48,
   "portada": "/en/library/covers/a-tale-of-two-cities.jpg",
   "origen": "https://www.gutenberg.org/ebooks/98",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-64317": {
   "slug": "the-great-gatsby",
@@ -614,10 +634,11 @@
    "It explores timeless themes of love, class, illusion, and the pursuit of the American Dream."
   ],
   "palabras": 48208,
-  "capitulos": 12,
+  "capitulos": 10,
   "portada": "/en/library/covers/the-great-gatsby.jpg",
   "origen": "https://www.gutenberg.org/ebooks/64317",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-2600": {
   "slug": "war-and-peace",
@@ -625,7 +646,7 @@
   "titulo": "War and Peace",
   "subtitulo": "",
   "autores": [
-   "Leo, graf Tolstoy"
+   "graf Tolstoy Leo"
   ],
   "muerte": [
    1910
@@ -643,10 +664,11 @@
    "Explore timeless philosophical questions about life, war, and history."
   ],
   "palabras": 563286,
-  "capitulos": 376,
+  "capitulos": 365,
   "portada": "/en/library/covers/war-and-peace.jpg",
   "origen": "https://www.gutenberg.org/ebooks/2600",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
  },
  "pg-1259": {
   "slug": "twenty-years-after",
@@ -674,9 +696,190 @@
    "Masterfully balances high-stakes political drama with witty banter and deep camaraderie."
   ],
   "palabras": 242039,
-  "capitulos": 97,
+  "capitulos": 92,
   "portada": "/en/library/covers/twenty-years-after.jpg",
   "origen": "https://www.gutenberg.org/ebooks/1259",
-  "alta": "2026-12-27"
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-1727": {
+  "slug": "the-odyssey",
+  "gid": "1727",
+  "titulo": "The Odyssey",
+  "subtitulo": "Rendered into English prose for the use of those who cannot read the original",
+  "autores": [
+   "Homer"
+  ],
+  "muerte": [
+   -1
+  ],
+  "anio": -700,
+  "sub": 51,
+  "sub2": 59,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Step into the timeless world of ancient Greece with Homer's legendary epic, beautifully rendered into accessible prose. The Odyssey follows the cunning hero Odysseus as he embarks on a perilous ten-year journey home to the island of Ithaca following the fall of Troy. Along the way, he must outwit mythical monsters, angry gods, and treacherous seas, losing all his crewmates before his trials come to an end. Meanwhile, back in Ithaca, his fiercely loyal wife Penelope and courageous son Telemachus fend off a host of arrogant suitors who have overrun their home under the assumption that Odysseus is dead. This foundational masterpiece of Western literature weaves an unforgettable tale of homecoming, wandering, perseverance, and the enduring power of human loyalty.",
+  "who": "Lovers of grand mythological adventures and foundational literary classics will find this journey deeply rewarding.",
+  "why": [
+   "Experience one of the greatest foundational adventure stories in human history.",
+   "Root for clever Odysseus as he overcomes mythical monsters and insurmountable odds.",
+   "Enjoy a warm, accessible prose translation crafted specifically for readers discovering the epic anew."
+  ],
+  "palabras": 129571,
+  "capitulos": 25,
+  "portada": "/en/library/covers/the-odyssey.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/1727",
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-1232": {
+  "slug": "the-prince",
+  "gid": "1232",
+  "titulo": "The Prince",
+  "subtitulo": "",
+  "autores": [
+   "Niccolò Machiavelli"
+  ],
+  "muerte": [
+   1527
+  ],
+  "anio": 1532,
+  "sub": 84,
+  "sub2": 80,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Written in 1513 by Niccolò Machiavelli, The Prince is a fiercely pragmatic political treatise that breaks dramatically from the idealistic philosophy of its era. Conceived as a direct guide for new rulers on how to acquire and maintain political power, it famously suggests that traditional morality must often be set aside in the harsh pursuit of stability and glory. Rather than imagining how society ought to be, Machiavelli examines the gritty realities of human nature and statecraft with clinical detachment. Composed in vernacular Italian to reach a broader audience, this controversial masterpiece challenged dominant doctrines of its time, permanently altering our understanding of leadership and giving birth to the modern concept of political realism.",
+  "who": "History enthusiasts, philosophy readers, and anyone fascinated by the intricate mechanics of power and leadership will find this endlessly compelling.",
+  "why": [
+   "It offers a timeless, unfiltered look at the hard realities of political strategy and human nature.",
+   "As one of the most influential and controversial texts in Western history, it shaped modern political thought.",
+   "It brilliantly challenges traditional notions of morality and effective leadership."
+  ],
+  "palabras": 49943,
+  "capitulos": 27,
+  "portada": "/en/library/covers/the-prince.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/1232",
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-394": {
+  "slug": "cranford",
+  "gid": "394",
+  "titulo": "Cranford",
+  "subtitulo": "",
+  "autores": [
+   "Elizabeth Cleghorn Gaskell"
+  ],
+  "muerte": [
+   1865
+  ],
+  "anio": 1853,
+  "sub": 51,
+  "sub2": null,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Welcome to Cranford, a charming English country town governed chiefly by a remarkable sisterhood of widows and spinsters. Through the warm and observant eyes of our narrator, Mary Smith, we are invited into a gentle world where gentlefolk of modest means maintain their dignity through 'elegant economy' and strict adherence to wonderfully eccentric social codes. As the industrial age begins to quietly creep beyond their borders, these resilient women navigate the tender ups and downs of daily life together. This beloved episodic chronicle offers a poignant, humorous, and deeply affectionate portrait of female friendship, community, and tradition in a society slowly changing around them.",
+  "who": "Readers who adore classic Victorian literature, gentle humor, and heartwarming stories of community and resilience will find a cozy home in Cranford.",
+  "why": [
+   "Delight in Elizabeth Gaskell's witty and affectionate observations of small-town Victorian life.",
+   "Meet some of the most charming, eccentric, and resilient female characters in English literature.",
+   "Experience a comforting and pastoral escape into a slower, deeply heartwarming bygone era."
+  ],
+  "palabras": 70985,
+  "capitulos": 18,
+  "portada": "/en/library/covers/cranford.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/394",
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-2160": {
+  "slug": "the-expedition-of-humphry-clinker",
+  "gid": "2160",
+  "titulo": "The Expedition of Humphry Clinker",
+  "subtitulo": "",
+  "autores": [
+   "T. (Tobias) Smollett"
+  ],
+  "muerte": [
+   1771
+  ],
+  "anio": 1771,
+  "sub": 51,
+  "sub2": 56,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "The Expedition of Humphry Clinker by Tobias Smollett is a charming epistolary novel published in 1771. Six distinct correspondents—including a delightfully gouty Welsh squire, his husband-hunting sister, and their sharp-tongued servants—chronicle a bumpy, hilarious journey through the fashionable spa towns, resorts, and bustling cities of England and Scotland. Through wildly contrasting letters describing the exact same events from completely different perspectives, Smollett offers a brilliant and enduring satire of eighteenth-century British society, class pretensions, and urban life. Along the way, the mysterious and earnest ostler Humphry Clinker joins their eccentric entourage, sparking a series of comic misadventures, romantic entanglements, and surprising revelations that change the course of their travels forever.",
+  "who": "Lovers of witty classic literature, epistolary storytelling, and historical satire will thoroughly enjoy this journey.",
+  "why": [
+   "Experience the brilliant humor of seeing the same events told through wildly contrasting letters.",
+   "Enjoy a vivid, satirical window into eighteenth-century British society and travel.",
+   "Travel alongside an unforgettable, eccentric cast of characters whose domestic squabbles are endlessly entertaining."
+  ],
+  "palabras": 148355,
+  "capitulos": 38,
+  "portada": "/en/library/covers/the-expedition-of-humphry-clinker.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/2160",
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-16389": {
+  "slug": "the-enchanted-april",
+  "gid": "16389",
+  "titulo": "The Enchanted April",
+  "subtitulo": "",
+  "autores": [
+   "Elizabeth Von Arnim"
+  ],
+  "muerte": [
+   1941
+  ],
+  "anio": 1922,
+  "sub": 51,
+  "sub2": 52,
+  "edad": "adult",
+  "nivel": "general",
+  "about": "Step away from the dreary grey of 1920s England and into the sun-drenched splendor of the Italian Mediterranean with Elizabeth von Arnim's beloved classic, The Enchanted April. The story follows four very different Englishwomen—Mrs. Arbuthnot, Mrs. Wilkins, Lady Caroline, and the formidable elderly Mrs. Fisher—who answer a mysterious newspaper advertisement to rent a medieval Italian castle for a month. Each woman is seeking refuge from her own particular burdens, whether it is an unhappy marriage, the exhaustion of shallow London society, or the heavy weight of a Victorian past. As they settle into the tranquil beauty of wisteria-draped walls and shimmering blue seas, the magical setting begins to soften their defenses. Tensions quickly melt away, making room for unexpected bonds of female friendship, personal transformation, and the quiet, miraculous promise of renewal under the warm Italian sun.",
+  "who": "Readers who adore cozy, character-driven escapes, witty social observations, and uplifting stories about personal reinvention.",
+  "why": [
+   "It offers the ultimate literary escape to a sun-drenched Italian paradise.",
+   "The witty, observant writing brilliantly captures the quirks of human nature.",
+   "It is a heartwarming celebration of female friendship and fresh beginnings."
+  ],
+  "palabras": 78258,
+  "capitulos": 23,
+  "portada": "/en/library/covers/the-enchanted-april.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/16389",
+  "alta": "2026-12-27",
+  "lv": 2
+ },
+ "pg-74": {
+  "slug": "the-adventures-of-tom-sawyer",
+  "gid": "74",
+  "titulo": "The Adventures of Tom Sawyer",
+  "subtitulo": "Complete",
+  "autores": [
+   "Mark Twain"
+  ],
+  "muerte": [
+   1910
+  ],
+  "anio": 1876,
+  "sub": 51,
+  "sub2": 65,
+  "edad": "children",
+  "nivel": "general",
+  "about": "Step back in time to the sun-drenched banks of the Mississippi River, where the irrepressible Tom Sawyer gets into one delightful scrape after another. Alongside his loyal friend Huckleberry Finn, Tom navigates the everyday trials of boyhood in a 19th-century Missouri town, from skipping school to elaborate backyard adventures. But their playful world takes a thrilling and dangerous turn when they happen to witness a dark crime in the local graveyard. Bound by a fearful oath of secrecy, the boys must grapple with their consciences as an innocent man stands trial and a vengeful killer lurks in the shadows. Mark Twain’s enduring masterpiece brilliantly captures the boundless imagination, mischief, and moral awakening of youth.",
+  "who": "Readers young and old who cherish nostalgic tales of mischief, loyalty, and classic American adventure.",
+  "why": [
+   "Experience the timeless, humorous charm of childhood mischief along the Mississippi.",
+   "Enjoy unforgettable characters like Tom Sawyer and Huckleberry Finn.",
+   "Discover a brilliant blend of lighthearted boyhood fun and thrilling mystery."
+  ],
+  "palabras": 70774,
+  "capitulos": 36,
+  "portada": "/en/library/covers/the-adventures-of-tom-sawyer.jpg",
+  "origen": "https://www.gutenberg.org/ebooks/74",
+  "alta": "2026-12-27",
+  "lv": 2
  }
 }
