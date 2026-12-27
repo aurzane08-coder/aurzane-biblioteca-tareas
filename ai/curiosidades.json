@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-387429792c",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías que tu cerebro se limpia solo mientras duermes?",
+  "dato": "Durante el sueño profundo, el cerebro activa un sistema para eliminar toxinas acumuladas.",
+  "resumen": "Durante el sueño profundo, el cerebro activa un sistema para eliminar toxinas acumuladas. Según estudios de Nedergaard en 2013, el sistema glinfático se activa al dormir. Esto permite que el líquido cefalorraquídeo limpie proteínas de residuo asociadas a enfermedades neurodegenerativas.",
+  "fuente": "Nedergaard et al., 2013, Science",
+  "hashtags": [
+   "psicologia",
+   "neurociencia",
+   "sueño",
+   "aurzane"
+  ],
+  "fuente_id": "tema-361-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Nedergaard et al., 2013, Science",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-27",
+  "fecha": "2026-12-27",
+  "auto": true,
+  "verificacion": "La afirmación es científicamente precisa, está respaldada por la investigación pionera de Maiken Nedergaard sobre el sistema glinfático y no incurre en exageraciones."
+ },
+ {
   "id": "cur-3ed45b96b9",
   "tipo": "curiosidad",
   "titulo": "¿Mejora la salud mental en plena guerra?",
