@@ -3059,7 +3059,7 @@ _PRIO = ['mexico', 'colombia', 'argentina', 'peru', 'chile', 'ecuador', 'venezue
 def _prio(x):
     # 23/12/2026: primero las mejorables que ya salen en Google (más impresiones antes), después las retenidas y luego el resto
     url, h = x; ps = url.split('/universidades/')[-1].split('/')[0]
-    return (-h['imp'], 0 if h.get('mejorable') and h['imp'] else 3 if h.get('ya_valiosa') else 1 if h.get('retenida') else 2,
+    return (-h['imp'], 0 if url in NUCLEO else 1, 0 if h.get('mejorable') and h['imp'] else 3 if h.get('ya_valiosa') else 1 if h.get('retenida') else 2,
             _PRIO.index(ps) if ps in _PRIO else 99, -len(h.get('datos') or '') - len(h.get('analisis') or ''))
 _pend = dict(sorted(HECHOS_PEND.items(), key=_prio)[:1500])
 json.dump(_pend, open(os.path.join(DATOS, 'fichas_hechos_pend.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
