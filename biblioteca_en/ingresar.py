@@ -228,7 +228,8 @@ html,body{overflow-x:clip}
 .lb-dos{padding:18px;border-radius:24px;background:color-mix(in srgb,var(--t) 26%,var(--lb-fondo))}
 .lb-subs{padding:14px;border-radius:18px;background:color-mix(in srgb,var(--t) 20%,var(--lb-tarj));border-left:5px solid var(--t2)}
 .lb-miga,.lb-miga2 a{display:inline-block;padding:10px 0;min-height:40px;box-sizing:border-box}
-html[data-tema="oscuro"] .lb-chips span{background:rgba(0,0,0,.32)}
+html[data-tema="oscuro"] .lb-chips span,html[data-tema="oscuro"] .lb-subs a{background:rgba(0,0,0,.32)}
+.lb-bimg{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block;margin:0 0 4px}.lb-bcred{font-size:.72rem;color:var(--lb-suave);margin:0 0 12px}
 footer.site{color:#E4E1D8}footer.site a{color:#F7F4EC!important;text-decoration:none}footer.site a:hover{text-decoration:underline}
 '''
 FOTOS = [('photo-1507842217343-583bb7270b66', 'Giammarco Boscaro'), ('photo-1481627834876-b7833e8f5570', 'Iñaki del Olmo'), ('photo-1512820790803-83ca734da794', 'Kimberly Farmer'),
@@ -298,7 +299,7 @@ def pagina_libro(r, todos):
     otros = [x for x in todos if x['sub'] == r['sub'] and x['slug'] != r['slug']][:8]
     ld = {'@context': 'https://schema.org', '@type': 'Book', 'name': r['titulo'], 'author': [{'@type': 'Person', 'name': a} for a in r['autores']], 'inLanguage': 'en',
           'isAccessibleForFree': True, 'url': url, 'genre': SUB_EN[r['sub']], **({'datePublished': str(r['anio'])} if r.get('anio') else {}), **({'image': 'https://aurzane.com' + r['portada']} if r.get('portada') else {})}
-    f, a = foto(r['sub'] + 3)
+    f, a = foto(r['sub'] + 3); f2, a2 = foto(r['sub'] + 1); f2 = f2.replace('&w=1600', '')
     return (cabeza(f'{r["titulo"]} by {", ".join(r["autores"])}: read free online | AURZANE Library', r['about'][:155], url, ('https://aurzane.com' + r['portada']) if r.get('portada') else '', ld)
             + f'<p class="lb-miga2"><a href="/en/library/">Library</a> › <a href="/en/library/{c["id"]}/">{E(c["en"])}</a> › <a href="/en/library/{c["id"]}/{slug(SUB_EN[r["sub"]])}/">{E(SUB_EN[r["sub"]])}</a></p>'
             + f'<section class="lb-ficha" style="{col(c["id"])}"><div class="lb-p">{img}</div><div><h1>{E(r["titulo"])}</h1>'
@@ -306,7 +307,7 @@ def pagina_libro(r, todos):
             + '<div class="lb-chips">' + ''.join(f'<span>{E(x)}</span>' for x in chips) + '</div>'
             + f'<a class="lb-btn" href="/en/library/book/{r["slug"]}/read/">Read now, free</a></div></section>'
             + f'<section class="lb-dos" style="{col(c["id"])}"><div class="lb-bloque"><h2>What it is about</h2><p>{E(r["about"])}</p></div>'
-            + f'<div class="lb-bloque"><h2>Who will enjoy it</h2><p>{E(r["who"])}</p><h2>Why read it today</h2><ul>' + ''.join(f'<li>{E(x)}</li>' for x in r['why'][:4]) + '</ul></div></section>'
+            + f'<div class="lb-bloque"><img class="lb-bimg" src="{f2}&w=900" alt="Reading a book" loading="lazy"><p class="lb-bcred">Photo: {E(a2)} / Unsplash</p><h2>Who will enjoy it</h2><p>{E(r["who"])}</p><h2>Why read it today</h2><ul>' + ''.join(f'<li>{E(x)}</li>' for x in r['why'][:4]) + '</ul></div></section>'
             + f'<section class="lb-banda" style="background-image:linear-gradient(100deg,rgba(15,36,29,.95),rgba(15,36,29,.45)),url(\'{f}\')"><h2>Start reading {E(r["titulo"])}</h2>'
             + f'<p>The complete text, {r["capitulos"]} {"chapter" if r["capitulos"] == 1 else "chapters"}, free and without signing up.</p><a class="lb-btn" href="/en/library/book/{r["slug"]}/read/">Read now, free</a><small>Photo: {E(a)} / Unsplash</small></section>'
             + (f'<h2>More in {E(SUB_EN[r["sub"]])}</h2><div class="lb-grid">' + ''.join(tarjeta(x) for x in otros) + '</div>' if otros else '')
