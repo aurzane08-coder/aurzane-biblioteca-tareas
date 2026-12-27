@@ -67,13 +67,15 @@ def limpiar_gutenberg(t):
     return t.strip()
 
 
-CAP = re.compile(r'^\s*((chapter|book|part|act|canto|letter|stave|scene)\s+([ivxlcdm]+|\d+|[a-z]+)\b.*|[IVXLC]{1,7}\.?\s*)$', re.I)
+NUM = r'(\d+|[ivxlcdm]+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty[a-z-]*|thirty[a-z-]*|forty[a-z-]*|fifty[a-z-]*|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|last|final)'
+CAP = re.compile(r'^\s*((chapter|book|part|act|canto|letter|stave|scene|volume)\s+' + NUM + r'\b\.?([\s:.\-]+.{0,60})?|[IVXLC]{1,7}\.?)\s*$', re.I)
+LECTOR_V = 2
 
 
 def capitulos(t):
     lineas = t.split('\n'); caps = []; tit = 'Beginning'; buf = []
-    for ln in lineas:
-        if CAP.match(ln) and len(ln.strip()) < 70:
+    for i, ln in enumerate(lineas):
+        if CAP.match(ln) and len(ln.strip()) < 70 and (i == 0 or not lineas[i - 1].strip()):
             if sum(len(x) for x in buf) > 200: caps.append((tit, '\n'.join(buf)))
             elif caps and buf: caps[-1] = (caps[-1][0], caps[-1][1] + '\n' + '\n'.join(buf))
             tit = ' '.join(w if re.fullmatch(r'[IVXLCDM]+\.?', w) else w.capitalize() for w in ln.split()) if ln.strip().isupper() else ln.strip(); buf = []
@@ -174,7 +176,7 @@ def ingresar():
         rec = {'slug': s, 'gid': gid, 'titulo': d.get('title') or c['t'], 'subtitulo': d.get('subtitle') or '', 'autores': [a['name'] for a in aut],
                'muerte': [a.get('death_year') for a in aut], 'anio': d.get('year'), 'sub': d['sub'], 'sub2': d.get('sub2'), 'edad': d.get('age'), 'nivel': d.get('level'),
                'about': d['about'], 'who': d.get('who', ''), 'why': d.get('why') or [], 'palabras': pal, 'capitulos': len(caps), 'portada': portada,
-               'origen': f'https://www.gutenberg.org/ebooks/{gid}', 'alta': HOY.isoformat()}
+               'origen': f'https://www.gutenberg.org/ebooks/{gid}', 'alta': HOY.isoformat(), 'lv': LECTOR_V}
         lector = pagina_lector(rec, caps)
         if SSH and 'OK' not in remoto(f'mkdir -p {DIR}/book/{s}/read && cat > {DIR}/book/{s}/read/index.html.tmp && mv {DIR}/book/{s}/read/index.html.tmp {DIR}/book/{s}/read/index.html && echo OK', lector):
             print('  no se pudo subir el lector de', s); continue
@@ -211,7 +213,7 @@ html[data-tema="oscuro"] [style*="--t:"]{--t2:var(--t)!important}
 .lb-btn{display:inline-block;margin:10px 10px 0 0;padding:11px 20px;border-radius:12px;font-weight:700;text-decoration:none!important;background:var(--lb-acc);color:var(--lb-fondo)}
 .lb-why{border-left:5px solid var(--t2);border-radius:14px;padding:14px 20px;background:color-mix(in srgb,var(--t) 16%,var(--lb-tarj))}
 .lb-lector{max-width:70ch;margin:0 auto;font-family:Georgia,"Bodoni Moda",serif;font-size:1.12rem;line-height:1.75}.lb-lector h2{margin-top:2.2em;font-family:"Bodoni Moda",serif}
-.lb-indice{columns:2 220px;margin:16px 0 30px;padding:18px 22px;border-radius:14px;background:color-mix(in srgb,#A9C6F5 16%,var(--lb-tarj))}.lb-indice a{text-decoration:none!important;display:block;padding:3px 0}
+.lb-indice{margin:16px 0 30px;padding:18px 22px;border-radius:14px;background:color-mix(in srgb,#A9C6F5 16%,var(--lb-tarj))}.lb-indice a{text-decoration:none!important;display:block;padding:3px 0;break-inside:avoid}.lb-indice summary{cursor:pointer;column-span:all;margin-bottom:8px}.lb-indice nav{columns:2 220px}
 .lb-cred{font-size:.82rem;opacity:.8;margin-top:30px}
 .lb-miga2{margin:18px 0 0;font-size:.9rem}.lb-miga2 a{text-decoration:none!important;font-weight:600}.lb-miga2 a:hover{text-decoration:underline!important}
 .lb-ficha{padding:26px;border-radius:22px;background:color-mix(in srgb,var(--t) 22%,var(--lb-tarj))}
@@ -277,7 +279,7 @@ def pagina_lector(r, caps):
     return (cabeza(f'Read {r["titulo"]} by {", ".join(r["autores"])} free online | AURZANE Library', f'Read the full text of {r["titulo"]} free, chapter by chapter.', url,
                    robots='<meta name="robots" content="noindex, follow">')   # el texto es de dominio público y está en muchas webs: el lector no se indexa, la ficha sí
             + f'<p class="lb-miga2"><a href="/en/library/book/{r["slug"]}/">&larr; {E(r["titulo"])}</a></p><article class="lb-lector"><h1>{E(r["titulo"])}</h1>'
-            + f'<p><i>{E(", ".join(r["autores"]))}</i></p><nav class="lb-indice" aria-label="Contents"><b>Contents</b>{ind}</nav>{cuerpo}'
+            + f'<p><i>{E(", ".join(r["autores"]))}</i></p><details class="lb-indice" open><summary><b>Contents ({len(caps)} {"chapter" if len(caps) == 1 else "chapters"})</b></summary><nav aria-label="Contents">{ind}</nav></details>{cuerpo}'
             + '<p class="lb-cred">This text is in the public domain. It has been prepared and formatted by AURZANE from a public-domain source.</p></article>' + PIE)
 
 
@@ -351,6 +353,15 @@ def nombre(a):
 def publicar():
     ing = leer(ING, {}); todos = [r for r in ing.values() if r.get('slug')]
     for r in todos: r['autores'] = [nombre(a) for a in r['autores']]
+    rehechos = 0
+    for k, r in ing.items():   # lectores de una versión anterior: se rehacen con el texto original
+        if not r.get('slug') or r.get('lv') == LECTOR_V or rehechos >= 60: continue
+        try: texto = limpiar_gutenberg(http(f'https://www.gutenberg.org/cache/epub/{r["gid"]}/pg{r["gid"]}.txt', t=90))
+        except Exception as e: print('  lector', r['slug'], str(e)[:60]); continue
+        caps = capitulos(texto); r['capitulos'] = len(caps)
+        if 'OK' in remoto(f'cat > {DIR}/book/{r["slug"]}/read/index.html.tmp && mv {DIR}/book/{r["slug"]}/read/index.html.tmp {DIR}/book/{r["slug"]}/read/index.html && echo OK', pagina_lector(r, caps)):
+            r['lv'] = LECTOR_V; rehechos += 1
+    if rehechos: json.dump(ing, open(ING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('lectores rehechos:', rehechos)
     if not todos: print('nada que publicar'); return
     est = leer(os.path.join(R, 'publicado.json'), {}); hu = est.setdefault('huellas', {}); n = 0
     n += subir(f'{DIR}/library.css', CSS, hu, 'css')
