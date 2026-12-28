@@ -8,11 +8,11 @@ Repetible (marcas data-az="mind-mejoras" y data-az="voz"). En mind.aurzane.com:
   3. Ejercicios: corrige la concordancia «deja la espalda relajados» y carga la voz grabada (ejercicios/audio/voz.js,
      de mind/audio/grabar.py) antes del guion; si el archivo no está, la página sigue con la voz del navegador.
 Copia previa en mind.aurzane.com/eliminar/mind-mejoras-FECHA/. Uso: python3 - www < mind_mejoras.py"""
-import os, re, sys, shutil, datetime, hashlib, glob
+import os, re, sys, shutil, datetime, hashlib, glob, json
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www'))
 WEB = os.path.join(base, 'mind.aurzane.com', 'public_html')
 hoy = datetime.datetime.now().strftime('%Y%m%d-%H%M')
-n = {'estilo': 0, 'guia': 0, 'voz': 0, 'erratas': 0}
+n = {'estilo': 0, 'guia': 0, 'voz': 0, 'erratas': 0, 'faq_unidas': 0}
 FOTO_CTA = 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1600&q=70'  # Unseen Studio, Unsplash (persona escribiendo)
 
 CSS = """<style data-az="mind-mejoras">
@@ -51,6 +51,32 @@ def concord(m):
     art = m.group(1); return f'deja {art} {m.group(2)} {RELAJ[art]}'
 
 
+def unir_faq(s):
+    """Google da error si una página tiene dos FAQPage: se unen sus preguntas en la primera y se quita la segunda."""
+    bloques = list(re.finditer(r'<script type="application/ld\+json">(.*?)</script>\n?', s, re.S))
+    faqs = []
+    for m in bloques:
+        try: d = json.loads(m.group(1))
+        except Exception: continue
+        nodos = d.get('@graph', [d]) if isinstance(d, dict) else []
+        for nd in nodos:
+            if isinstance(nd, dict) and nd.get('@type') == 'FAQPage': faqs.append((m, d, nd))
+    if len(faqs) < 2: return s
+    m0, d0, f0 = faqs[0]
+    vistos = {q.get('name') for q in f0.get('mainEntity', [])}
+    quitar = []
+    for m, d, nd in faqs[1:]:
+        for q in nd.get('mainEntity', []):
+            if q.get('name') not in vistos: f0.setdefault('mainEntity', []).append(q); vistos.add(q.get('name'))
+        if d is nd or d.get('@graph') == [nd]: quitar.append(m)
+        else: d['@graph'].remove(nd)   # (no ocurre hoy) FAQPage dentro de otro grafo
+    for m in sorted(quitar, key=lambda x: -x.start()): s = s[:m.start()] + s[m.end():]
+    nuevo = '<script type="application/ld+json">' + json.dumps(d0, ensure_ascii=False) + '</script>\n'
+    s = s.replace(m0.group(0), nuevo, 1)
+    n['faq_unidas'] += 1
+    return s
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -80,6 +106,7 @@ for ruta in paginas:
     if m and 'az-guia-leer' not in m.group(3):
         s = s[:m.start()] + m.group(1) + m.group(2) + '<details class="az-guia-leer"><summary>Leer la guía completa</summary>' + m.group(3) + '</details>' + m.group(4) + s[m.end():]
         n['guia'] += 1
+    if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s)
     # 3. ejercicios: concordancia y voz grabada
     if '/ejercicios/' in ruta and 'GUIA' in s:
         s2 = re.sub(r'deja (la|las|el|los) ([a-záéíóúñ]+) relajados', concord, s)
