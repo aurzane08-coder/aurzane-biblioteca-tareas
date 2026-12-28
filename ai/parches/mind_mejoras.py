@@ -78,6 +78,31 @@ div#guia.guia.panel{background:radial-gradient(120% 90% at 50% 0%,#DCEBE4 0%,#E4
 .az-ifuentes{font-size:.86rem;opacity:.85}.az-ifuentes h3{font-size:1rem!important}
 @media(max-width:760px){.az-iintro{grid-template-columns:1fr}.az-ig{grid-template-columns:1fr}}
 [data-tema="oscuro"] .az-ic h3{color:var(--cs)}[data-tema="oscuro"] .az-ic{background:color-mix(in srgb,var(--cs) 8%,var(--surface,#151a18))}
+body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
+.az-tt{max-width:1200px;margin:0 auto 5vh;padding:0 16px}
+.az-tt-cab h2{font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(1.7rem,3.2vw,2.3rem);margin:0 0 6px}
+.az-tt-cab p{color:var(--text-dim);margin:0 0 18px;max-width:70ch}
+.az-tt-dest{position:relative;display:block;padding:30px 30px 26px;border-radius:18px;color:#F7F4EC!important;text-decoration:none;background:#183D32 center/cover;margin-bottom:26px;min-height:190px}
+.az-tt-dest span{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(247,244,236,.16);border:1px solid rgba(247,244,236,.3)}
+.az-tt-dest b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.2rem);margin:10px 0 6px}
+.az-tt-dest p{max-width:52ch;margin:0 0 16px;font-size:.95rem;opacity:.92}
+.az-tt-dest em{font-style:normal;display:inline-flex;align-items:center;min-height:40px;padding:8px 20px;border-radius:999px;background:#F7F4EC;color:#0E1513;font-weight:700;font-size:.9rem}
+.az-tt-dest small{position:absolute;right:14px;bottom:10px;font-size:.68rem;opacity:.7}
+.az-tt-g{display:grid;grid-template-columns:230px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--border)}
+.az-tt-gc h3{margin:0 0 6px;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.35rem;color:var(--c)}
+.az-tt-gc h3::before{content:"";display:block;width:34px;height:4px;border-radius:2px;background:var(--c);margin-bottom:10px}
+.az-tt-gc p{margin:0;font-size:.9rem;color:var(--text-dim);line-height:1.5}
+.az-tt-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.az-tt-l a{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:color-mix(in srgb,var(--cs) 12%,var(--surface,#fff));border:1px solid color-mix(in srgb,var(--cs) 50%,transparent);transition:transform .2s ease,box-shadow .2s ease}
+.az-tt-l a:hover{transform:translateY(-3px);box-shadow:0 14px 28px -18px rgba(0,0,0,.45)}
+.az-tt-f{display:block;aspect-ratio:16/8;background:#cfd8d3 center/cover}
+.az-tt-t{display:block;padding:14px 16px 16px}
+.az-tt-t small{display:block;font-size:.74rem;font-weight:700;color:var(--c);margin-bottom:4px}
+.az-tt-t b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.2rem;margin-bottom:4px;color:var(--text)}
+.az-tt-t span{display:block;font-size:.88rem;line-height:1.45;color:var(--text-dim)}
+@media(max-width:760px){.az-tt-g{grid-template-columns:1fr;gap:12px}}
+[data-tema="oscuro"] .az-tt-gc h3,[data-tema="oscuro"] .az-tt-t small{color:var(--cs)}
+[data-tema="oscuro"] .az-tt-l a{background:color-mix(in srgb,var(--cs) 8%,var(--surface,#151a18))}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -187,6 +212,37 @@ def estructurar_guia(s):
     return s[:m.start()] + nuevo + s[m.end():]
 
 
+FOTOS_TESTS = {"ansiedad": [["photo-1557316655-8715fdecd2d1", "Neil Thomas"], ["photo-1533757879476-8f4a3cb1ae4b", "Emma Harper"], ["photo-1501597301489-8b75b675ba0a", "Emily Campbell"]], "depresion": [["photo-1503803548695-c2a7b4a5b875", "Sebastien Gabriel"], ["photo-1470252649378-9c29740c9fa8", "Dawid Zawiła"], ["photo-1500534623283-312aade485b7", "Ivana Cajina"]], "estres": [["photo-1522075782449-e45a34f1ddfb", "Sage Friedman"], ["YEc7WB6ASDydBTw6GDlF_antalya-beach-lulu.jpg", "Dingzeyu Li"], ["photo-1602192509154-0b900ee1f851", "Benjamin Child"]], "autoestima": [["photo-1581404717261-d2a6e9aa3b8a", "Adam Winger"], ["photo-1481931436684-61af4d3388c4", "Brooke Lark"], ["photo-1495490140452-5a226aef25d4", "Clarke Sanders"]], "autocompasion": [["photo-1721456795124-fd5b56ba682e", "Katelyn G"], ["photo-1646085556110-9ff68242bf34", "Roberto Pochetti"], ["photo-1615206295961-fd698fdd377a", "Natsumi"]], "autoeficacia": [["photo-1689014029824-3603ee80aa41", "Artem Shuba"], ["photo-1693423362454-7db6c8e07a5c", "Lucas Chizzali"], ["photo-1782216750867-7d1872af4a97", "Ashes Sitoula"]], "resiliencia": [["photo-1710831629055-a21e7ed5e122", "Zoshua Colah"], ["photo-1775806844656-e51c20664adf", "Marija Zaric"], ["photo-1710831629003-ec49c1fbeda6", "Zoshua Colah"]], "satisfaccion": [["photo-1484766280341-87861644c80d", "JOHN TOWNER"], ["photo-1492176273113-2d51f47b23b0", "Marc-Olivier Jodoin"], ["photo-1474524955719-b9f87c50ce47", "frank mckenna"]], "burnout": [["photo-1602829249794-819fbfcb3ac4", "Pascal Debrunner"], ["photo-1724019576112-08e9e0024a64", "Dylan Crawford"], ["photo-1534258690312-27d7966899e1", "Colter Olmstead"]], "soledad": [["photo-1530047139082-5435ca3c4614", "Omar Lopez"], ["photo-1539635278303-d4002c07eae3", "Felix Rostig"], ["photo-1511988617509-a57c8a288659", "Helena Lopes"]], "tdah": [["photo-1577344718665-3e7c0c1ecf6b", "Max"], ["photo-1695795910772-6336b0beba36", "Sumit Bisht"], ["photo-1600618528240-fb9fc964b853", "Jared Rice"]], "personalidad": [["photo-1508186658093-d192cb09cf14", "Zulmaury Saavedra"], ["photo-1610659128929-fa69328744e2", "Carlos Garcia Hansen"], ["photo-1724225619025-e140fb866dc5", "Aditya Sethia"]]}
+GRUPOS_TESTS = [["Ánimo y ansiedad", "Cómo estás estas semanas: nervios, ánimo y tensión.", "#2457B0", "#A9C6F5", [["test-de-ansiedad", "Test de ansiedad", "GAD-7", 7, 2, "Si tus nervios están en un nivel esperable o conviene atenderlos.", "ansiedad"], ["test-de-depresion", "Test de depresión", "PHQ-9", 9, 2, "Cómo está tu ánimo en las dos últimas semanas.", "depresion"], ["test-de-estres", "Test de estrés", "DASS-21", 7, 2, "Cuánta tensión acumulas y cómo te afecta en el día a día.", "estres"]]], ["Autoestima y bienestar", "Cómo te ves y cómo valoras tu vida.", "#7A5B00", "#F2D06B", [["test-de-autoestima", "Test de autoestima", "Rosenberg", 10, 3, "La escala de autoestima más usada del mundo.", "autoestima"], ["test-de-autocompasion", "Test de autocompasión", "Kristin Neff", 12, 3, "Cómo te tratas cuando las cosas van mal.", "autocompasion"], ["test-de-satisfaccion-con-la-vida", "Test de satisfacción con la vida", "SWLS, Diener", 5, 1, "Cuánto se parece tu vida a la que querrías.", "satisfaccion"]]], ["Fortalezas", "Lo que te ayuda a levantarte y a conseguir lo que te propones.", "#6A41C4", "#C9B2F7", [["test-de-resiliencia", "Test de resiliencia", "Brief Resilience Scale", 6, 2, "Cuánto te cuesta recuperarte después de un golpe.", "resiliencia"], ["test-de-autoeficacia", "Test de autoeficacia", "Schwarzer", 10, 3, "Cuánto confías en tu capacidad para resolver problemas.", "autoeficacia"]]], ["Trabajo, relaciones y atención", "El desgaste, la compañía y la concentración.", "#A84B0C", "#F5A05A", [["test-de-burnout", "Test de burnout", "Copenhagen (CBI)", 7, 2, "Si el trabajo te está quemando y en qué grado.", "burnout"], ["test-de-soledad", "Test de soledad", "Escala breve", 3, 1, "Cuánta soledad sientes, en solo tres preguntas.", "soledad"], ["test-de-tdah", "Test de TDAH en adultos", "ASRS v1.1 de la OMS", 6, 2, "Seis preguntas de cribado de la Organización Mundial de la Salud.", "tdah"]]]]
+
+
+def tests_inicio(s):
+    """Portada: la sección de tests, agrupada por tema, con foto distinta en cada tarjeta y el test de personalidad destacado."""
+    m = re.search(r'<section[^>]*data-az="mind-tests"[^>]*>.*?</section>', s, re.S) or re.search(r'<section class="az-herr"[^>]*aria-labelledby="azHerrT"[^>]*>.*?</section>', s, re.S)
+    if not m: return s
+    usadas = set(re.findall(r'photo-[\w-]+', s[:m.start()] + s[m.end():]))
+    def foto(clave):
+        for pid, autor in FOTOS_TESTS.get(clave, []):
+            if pid.startswith('photo-') and pid not in usadas:
+                usadas.add(pid); return f'https://images.unsplash.com/{pid}?auto=format&fit=crop&w=700&h=440&q=70', autor
+        return '', ''
+    pf, pa = foto('personalidad')
+    h = ('<section class="az-tt" id="tests" data-az="mind-tests"><div class="az-tt-cab"><div><h2>Tests psicológicos gratis</h2>'
+         '<p>Cuestionarios validados que usan psicólogos y médicos. Respondes en pocos minutos y ves tu resultado explicado al momento. Gratis y anónimo.</p></div></div>'
+         f'<a class="az-tt-dest" href="/test-de-personalidad/" style="background-image:linear-gradient(90deg,rgba(15,36,29,.94),rgba(15,36,29,.55)),url(\'{pf}\')">'
+         '<span>El más completo</span><b>Test de personalidad</b><p>Tu perfil de los Cinco Grandes: fortalezas, retos y carreras afines. Elige versión exprés, clásica o completa.</p>'
+         '<em>Hacer el test</em>' + (f'<small>Foto: {pa} / Unsplash</small>' if pa else '') + '</a>')
+    for nombre, desc, c, cs, tests in GRUPOS_TESTS:
+        h += f'<div class="az-tt-g" style="--c:{c};--cs:{cs}"><div class="az-tt-gc"><h3>{nombre}</h3><p>{desc}</p></div><div class="az-tt-l">'
+        for slug, tit, escala, n, mins, d, clave in tests:
+            f, a = foto(clave)
+            h += (f'<a href="/{slug}/"><span class="az-tt-f" style="background-image:url(\'{f}\')"></span><span class="az-tt-t"><small>{escala} · {n} preguntas · {mins} min</small>'
+                  f'<b>{tit}</b><span>{d}</span></span></a>')
+        h += '</div></div>'
+    h += '</section>'
+    return s[:m.start()] + h + s[m.end():]
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -205,7 +261,7 @@ for ruta in paginas:
     # 1. estilo (se reemplaza entero en cada pasada, así los cambios de este archivo llegan)
     s = re.sub(r'<style data-az="mind-mejoras">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1); n['estilo'] += 1
-    if ruta.endswith('public_html/index.html'): s = inicio_extra(s)
+    if ruta.endswith('public_html/index.html'): s = inicio_extra(tests_inicio(s))
     # banda con foto para «Comenzar gratis» (portada)
     if ruta.endswith('public_html/index.html') and 'class="az-cta-foto"' not in s:
         s = s.replace('<div style="text-align:center;margin-top:22px;"><a class="plan-cta principal"',
