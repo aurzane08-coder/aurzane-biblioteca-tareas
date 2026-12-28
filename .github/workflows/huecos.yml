@@ -1,0 +1,26 @@
+name: Buscador de huecos de búsqueda (nichos)
+# Cada mes: búsquedas reales en español (sugerencias de Google en ES, MX y CO), cuáles crecen y, con BRAVE_API_KEY,
+# qué tan floja es la competencia. Deja huecos/informe.md y huecos/datos/AAAA-MM.json.
+on:
+  schedule:
+    - cron: '23 4 2 * *'
+  workflow_dispatch:
+  push:
+    paths: ['huecos/huecos.py', '.github/workflows/huecos.yml']
+permissions:
+  contents: write
+concurrency: { group: huecos, cancel-in-progress: false }
+jobs:
+  huecos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 huecos/huecos.py
+      - name: Guardar el informe
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add huecos
+          git diff --cached --quiet || { git commit -qm "huecos de búsqueda: informe $(date +%Y-%m)"; for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done; }
