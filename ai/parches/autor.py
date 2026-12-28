@@ -211,3 +211,19 @@ for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzan
         if t != s: n['senescyt'] += guardar(web, ruta, t)
         if '1033-2023-2618464' in t: quedan += 1; print('  sigue el número en', ruta.replace(base, ''))
 print('autor:', n, '· páginas que aún muestran el número:', quedan)
+
+# 5. (29/12/2026, Adrian: «quita esos datos que no son importantes y puede ser riesgoso») el aviso legal ya no muestra
+#    el NIE ni la dirección exacta: queda el nombre, la ciudad y el correo.
+RX_NIE = re.compile(r'\s*<li><strong>NIE/NIF:</strong>[^<]*</li>')
+RX_DOM = re.compile(r'<li><strong>Domicilio:</strong>[^<]*</li>')
+n['datos_personales'] = 0
+for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com']:
+    raiz = os.path.join(base, web, 'public_html')
+    if not os.path.isdir(raiz): continue
+    for ruta in recorrer(raiz):
+        s = open(ruta, encoding='utf-8', errors='ignore').read()
+        if 'NIE/NIF' not in s and 'Avenida de Portugal' not in s: continue
+        t = RX_DOM.sub('<li><strong>Ciudad:</strong> Salamanca (España)</li>', RX_NIE.sub('', s))
+        if t != s: n['datos_personales'] += guardar(web, ruta, t)
+        if 'Z5464099V' in t or 'Avenida de Portugal' in t: print('  siguen datos personales en', ruta.replace(base, ''))
+print('datos personales quitados en', n['datos_personales'], 'páginas')
