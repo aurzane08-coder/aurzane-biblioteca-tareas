@@ -106,7 +106,7 @@
   function ordenar() {
     var q = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
     // guías largas al final de tests, calculadoras y ejercicios; guías de cada universidad
-    q('section.az-guia, section.guia-ia').forEach(function (s) { plegarTexto(s, 560); });
+    q('section.az-guia, section.guia-ia').forEach(function (s) { if (s.getAttribute('data-az') !== 'guia-v2') plegarTexto(s, 560); });   // 28/12/2026: las guías de MIND ya ordenadas en tarjetas se ven enteras
     // novedades: hoy y ayer abiertos; el resto, plegado bajo su fecha. Dentro de cada día, las 8 primeras
     if (HOST === 'aurzane.com' && /^\/novedades\/?$/.test(RUTA)) {
       q('.nv-g').forEach(function (g) { verMas(g, 8, 0); });   // antes de plegar: dentro de un día plegado no se ve nada que contar

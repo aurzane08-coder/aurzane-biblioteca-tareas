@@ -63,6 +63,21 @@ div#guia.guia.panel{background:radial-gradient(120% 90% at 50% 0%,#DCEBE4 0%,#E4
 .az-mi-ejs i{font-style:normal;font-size:1.6rem}
 .az-mi-ejs b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.25rem}
 .az-mi-ejs span{font-size:.86rem;line-height:1.45;opacity:.9}
+.az-guia[data-az="guia-v2"]>h2{font-size:clamp(1.6rem,3vw,2.2rem)!important;margin-bottom:.6em}
+.az-iintro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;margin:0 0 26px}
+.az-iintro figure{margin:0!important}.az-iintro figure img{border-radius:16px}
+.az-iintro-t p{font-size:1.02rem;line-height:1.7}
+.az-ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin:8px 0 26px}
+.az-ic{position:relative;padding:22px 22px 18px;border-radius:16px;background:color-mix(in srgb,var(--cs) 13%,var(--surface,#fff));border:1px solid color-mix(in srgb,var(--cs) 50%,transparent);border-top:5px solid var(--c)}
+.az-ic:nth-child(5n+1){--c:#2457B0;--cs:#A9C6F5}.az-ic:nth-child(5n+2){--c:#7A5B00;--cs:#F2D06B}.az-ic:nth-child(5n+3){--c:#6A41C4;--cs:#C9B2F7}.az-ic:nth-child(5n+4){--c:#A84B0C;--cs:#F5A05A}.az-ic:nth-child(5n+5){--c:#6B5E40;--cs:#E8DFC9}
+.az-ic .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font:600 .9rem 'Bodoni Moda',serif;margin-bottom:8px}
+.az-ic h3{margin:0 0 8px!important;font-size:1.15rem!important;line-height:1.3;color:var(--c)}
+.az-ic p,.az-ic li{font-size:.93rem!important;line-height:1.6!important}
+.az-ic ul{padding-left:1.1em!important}.az-ic li::marker{color:var(--c)}
+.az-ifaq{margin:10px 0 18px}.az-ifaq details{background:color-mix(in srgb,#A9C6F5 10%,var(--surface,#fff));border:1px solid color-mix(in srgb,#A9C6F5 40%,transparent)!important;border-left:5px solid #2457B0!important;border-radius:12px;padding:12px 16px!important;margin:8px 0}
+.az-ifuentes{font-size:.86rem;opacity:.85}.az-ifuentes h3{font-size:1rem!important}
+@media(max-width:760px){.az-iintro{grid-template-columns:1fr}.az-ig{grid-template-columns:1fr}}
+[data-tema="oscuro"] .az-ic h3{color:var(--cs)}[data-tema="oscuro"] .az-ic{background:color-mix(in srgb,var(--cs) 8%,var(--surface,#151a18))}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -146,6 +161,32 @@ def inicio_extra(s):
     return s.replace('<section id="featuredSection"', h + '      <section id="featuredSection"', 1)
 
 
+def estructurar_guia(s):
+    m = re.search(r'<section class="bloque az-guia"[^>]*>.*?</section>', s, re.S)
+    if not m or 'data-az="guia-v2"' in m.group(0): return s
+    sec = m.group(0)
+    sec = re.sub(r'<details class="az-guia-leer"><summary>[^<]*</summary>', '', sec).replace('</details></section>', '</section>') if 'az-guia-leer' in sec else sec
+    ini = re.match(r'(<section[^>]*>)((?:<style>.*?</style>)?)(<h2>.*?</h2>)(.*)(</section>)$', sec, re.S)
+    if not ini: return s
+    abre, estilo, h2, cuerpo, cierra = ini.groups()
+    scripts = ''.join(re.findall(r'<script[^>]*>.*?</script>', cuerpo, re.S))
+    cuerpo = re.sub(r'<script[^>]*>.*?</script>', '', cuerpo, flags=re.S)
+    trozos = re.split(r'(?=<h3>)', cuerpo)
+    pre, caps = trozos[0], trozos[1:]
+    fig = re.search(r'<figure>.*?</figure>', pre, re.S)
+    txt = re.sub(r'<figure>.*?</figure>', '', pre, flags=re.S)
+    intro = (f'<div class="az-iintro"><div class="az-iintro-t">{txt}</div>' + (fig.group(0) if fig else '') + '</div>') if fig else txt
+    tarjetas, resto = [], []
+    for k, c in enumerate(caps):
+        t = re.sub(r'<[^>]+>', '', re.match(r'<h3>(.*?)</h3>', c, re.S).group(1)).strip().lower()
+        if t.startswith('preguntas frecuentes'): resto.append(f'<div class="az-ifaq">{c}</div>')
+        elif t.startswith('para saber m'): resto.append(f'<div class="az-ifuentes">{c}</div>')
+        else: tarjetas.append(c)
+    grid = '<div class="az-ig">' + ''.join(f'<article class="az-ic"><span class="n">{i:02d}</span>{c}</article>' for i, c in enumerate(tarjetas, 1)) + '</div>' if tarjetas else ''
+    nuevo = abre.replace('<section ', '<section data-az="guia-v2" ', 1) + estilo + h2 + intro + grid + ''.join(resto) + scripts + cierra
+    return s[:m.start()] + nuevo + s[m.end():]
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -171,11 +212,9 @@ for ruta in paginas:
                       '<div class="az-cta-foto" style="text-align:center;margin-top:22px;"><b>Tu informe vocacional, gratis y en línea</b><a class="plan-cta principal"', 1)
         s = s.replace('<p class="planes-nota">Todo el proceso es gratuito. <a href="https://ovp.aurzane.com/">Ver el detalle en ovp.aurzane.com →</a></p>',
                       '<p class="planes-nota">Todo el proceso es gratuito. <a href="https://ovp.aurzane.com/">Ver el detalle en ovp.aurzane.com →</a> <small style="opacity:.7">Foto: Unseen Studio / Unsplash</small></p>', 1)
-    # 2. guía larga plegada (tests y ejercicios)
-    m = re.search(r'(<section class="bloque az-guia"[^>]*id="guia"[^>]*>(?:<style>.*?</style>)?<h2>.*?</h2>)(<p>.*?</p>)(.*?)(</section>)', s, re.S)
-    if m and 'az-guia-leer' not in m.group(3):
-        s = s[:m.start()] + m.group(1) + m.group(2) + '<details class="az-guia-leer"><summary>Leer la guía completa</summary>' + m.group(3) + '</details>' + m.group(4) + s[m.end():]
-        n['guia'] += 1
+    # 2. guía del final: visible y ordenada en tarjetas (28/12/2026, Adrian: «hay casi cero información»; plegada no se veía)
+    s = estructurar_guia(s)
+    if '/ejercicios/' in ruta: s = s.replace('Este test forma parte de las herramientas gratuitas de AURZANE.', 'Este ejercicio forma parte de las herramientas gratuitas de AURZANE.')
     if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s)
     # 3. ejercicios: concordancia y voz grabada
     if '/ejercicios/' in ruta and 'GUIA' in s:
