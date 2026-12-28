@@ -1,0 +1,48 @@
+name: MIND, diseño y voz grabada de los ejercicios
+on:
+  push:
+    paths: ['ai/parches/mind_mejoras.py', 'mind/audio/grabar.py']
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+    inputs:
+      motor: { description: 'gemini o kokoro', default: 'gemini' }
+permissions: { contents: write }
+concurrency: { group: mind-mejoras, cancel-in-progress: false }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MOTOR: ${{ inputs.motor || 'gemini' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conexión al servidor
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - name: Diseño y erratas (antes de grabar, para que se graben los textos corregidos)
+        run: $SSH 'python3 - www' < ai/parches/mind_mejoras.py
+      - name: Grabar las frases que falten
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg $( [ "$MOTOR" = kokoro ] && echo espeak-ng )
+          pip install -q numpy soundfile $( [ "$MOTOR" = kokoro ] && echo '"kokoro>=0.9"' )
+          python3 mind/audio/grabar.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add mind/audio
+          if ! git diff --cached --quiet; then git commit -qm "MIND: voz grabada de los ejercicios"; for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 15; done; fi
+      - name: Subir audios y activar la voz
+        run: |
+          $SSH 'mkdir -p www/mind.aurzane.com/public_html/ejercicios/audio/clips'
+          tar -C mind/audio -cf - clips voz.js | $SSH 'tar -C www/mind.aurzane.com/public_html/ejercicios/audio -xf -'
+          $SSH 'python3 - www' < ai/parches/mind_mejoras.py
+          $SSH "site-tools-client domain-all update id=mind.aurzane.com flush_cache=1 >/dev/null 2>&1" || true
