@@ -132,6 +132,7 @@ web_a = os.path.join(base, 'aurzane.com', 'public_html')
 n['paginas'] += guardar('aurzane.com', os.path.join(web_a, 'autor', 'index.html'), pagina(T['es']))
 n['paginas'] += guardar('aurzane.com', os.path.join(web_a, 'en', 'author', 'index.html'), pagina(T['en']))
 
+RX_IMG_FIRMA = re.compile(r'<img src="https://aurzane\.com/img/firma\.png"[^>]*>\s*')   # 28/12/2026 (Adrian): fuera las firmas manuscritas
 RX_FIRMA = re.compile(r'(<aside class="firma"[^>]*>.*?)(</aside>)', re.S)
 RX_NOMBRE = re.compile(r'((?:Revisado por|Reviewed by|Revisto por) )(Adrian Sánchez Samaniego)(?!</a>)')
 web_m = os.path.join(base, 'mind.aurzane.com', 'public_html')
@@ -144,10 +145,20 @@ def recorrer(raiz):
             if f.endswith('.html'): yield os.path.join(d, f)
 
 
-for web, raiz in (('mind.aurzane.com', web_m), ('aurzane.com', os.path.join(web_a, 'articulos'))):
+for _f in ('sobre-aurzane.html', 'en/about.html', 'en/sobre-aurzane.html'):
+    _r = os.path.join(web_a, _f)
+    if os.path.exists(_r):
+        _s = open(_r, encoding='utf-8').read()
+        if 'img/firma.png' in _s: n['sin_firma'] = n.get('sin_firma', 0) + guardar('aurzane.com', _r, RX_IMG_FIRMA.sub('', _s))
+for web, raiz in (('mind.aurzane.com', web_m), ('aurzane.com', os.path.join(web_a, 'articulos')),
+                  ('live.aurzane.com', os.path.join(base, 'live.aurzane.com', 'public_html')), ('learn.aurzane.com', os.path.join(base, 'learn.aurzane.com', 'public_html'))):
     if not os.path.isdir(raiz): continue
     for ruta in recorrer(raiz):
         s = open(ruta, encoding='utf-8').read(); t = s
+        if 'img/firma.png' in t: t = RX_IMG_FIRMA.sub('', t); n['sin_firma'] = n.get('sin_firma', 0) + 1
+        if web in ('live.aurzane.com', 'learn.aurzane.com'):
+            if t != s: n['enlaces'] += guardar(web, ruta, t)
+            continue
         en = '/en/' in ruta.replace(raiz, '') or '<html lang="en"' in s
         url_a = URL_EN if en else URL_ES
         t = RX_NOMBRE.sub(lambda m: f'{m.group(1)}<a href="{url_a}" data-az="autor" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">{m.group(2)}</a>', t)
