@@ -51,7 +51,7 @@ def html(s, en):
     s = s.replace('<div class="perfiles-grid" id="perfilesGrid">', '<div class="perfiles-grid" id="perfilesGrid" data-foto-fija>')
     s = s.replace('<div class="radar-hero" aria-hidden="true">', '<div class="radar-hero" aria-hidden="true" data-foto-fija>')
     s = s.replace('<img class="avatar-perfil" id="resImg"', '<img class="avatar-perfil" data-foto-fija id="resImg"')
-    s = re.sub(r'(test-de-personalidad/test\.js\?v=)[^"\']*', lambda m: m.group(1) + 'pf' + V, s)
+    s = re.sub(r'(/test\.js\?v=)[^"\']*', lambda m: m.group(1) + 'pf' + V, s)
     s = re.sub(r'<style data-az="perfiles-fotos">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1)
     s = re.sub(r'\s*<p class="az-pf-cred">.*?</p>', '', s, flags=re.S)
