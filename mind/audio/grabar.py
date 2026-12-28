@@ -19,7 +19,8 @@ SLUGS = ['atencion-a-la-respiracion', 'coherencia-cardiaca', 'escaneo-corporal',
 FINAL = 'Has terminado. Tómate unos segundos antes de volver a lo que estabas haciendo.'
 NOM = {'inhala': 'Inhala', 'exhala': 'Exhala', 'manten': 'Mantén', 'pausa': 'Pausa'}
 VOZ = os.environ.get('VOZ', 'Achernar')
-MODELOS = os.environ.get('GEMINI_TTS_MODELOS', 'gemini-2.5-flash-preview-tts,gemini-2.5-pro-preview-tts').split(',')
+MODELOS = os.environ.get('GEMINI_TTS_MODELOS', 'gemini-2.5-flash-preview-tts').split(',')   # un solo modelo: la voz no cambia
+TEMPO = 0.9   # un 10 % más despacio, sin cambiar el tono: ritmo de relajación
 SR = 24000
 h = lambda t: hashlib.sha1(t.encode('utf-8')).hexdigest()[:12]
 meta = json.load(open(META, encoding='utf-8')) if os.path.exists(META) else {}
@@ -43,7 +44,7 @@ def gemini(texto):
     body = {'contents': [{'parts': [{'text': texto}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': VOZ}}}}}
-    for intento in range(6):
+    for intento in range(9):
         m = MODELOS[min(intento // 3, len(MODELOS) - 1)]
         req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',
                                      json.dumps(body).encode(), {'x-goog-api-key': key, 'Content-Type': 'application/json'})
@@ -53,10 +54,10 @@ def gemini(texto):
             return np.frombuffer(base64.b64decode(p['data']), dtype='<i2').astype(np.float32) / 32768
         except urllib.error.HTTPError as e:
             print('Gemini', m, 'HTTP', e.code, flush=True)
-            if e.code == 429 and intento >= 2: return None
-            time.sleep(30 if e.code == 429 else 8)
+            if e.code == 429 and intento >= 7: return None   # cupo diario agotado: se sigue mañana
+            time.sleep(65 if e.code == 429 else 8)   # cupo por minuto: se espera y se repite
         except Exception as e:
-            print('Gemini', m, repr(e)[:160], flush=True); time.sleep(8)
+            print('Gemini', m, repr(e)[:160], flush=True); time.sleep(20)
     return None
 
 
@@ -82,10 +83,16 @@ def plausible(pcm, texto):
 def mp3(pcm, ruta):
     tmp = ruta + '.wav'; sf.write(tmp, pcm, SR)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-af',
-                    'afade=t=in:d=0.04,loudnorm=I=-19:TP=-2:LRA=7,aresample=44100', '-ac', '1', '-b:a', '64k', ruta], check=True)
+                    f'atempo={TEMPO},afade=t=in:d=0.04,loudnorm=I=-19:TP=-2:LRA=7,aresample=44100', '-ac', '1', '-b:a', '64k', ruta], check=True)
     os.remove(tmp)
 
 
+for k, x in list(meta.items()):   # clips grabados antes del cambio de ritmo: se ralentizan una vez
+    f = os.path.join(CLIPS, k + '.mp3')
+    if 'tempo' not in x and os.path.exists(f):
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-af', f'atempo={TEMPO}', '-ac', '1', '-b:a', '64k', f + '.tmp.mp3'], check=True)
+        os.replace(f + '.tmp.mp3', f); x['tempo'] = TEMPO; x['seg'] = round(x['seg'] / TEMPO, 1)
+json.dump(meta, open(META, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 MOTOR = os.environ.get('MOTOR', 'gemini')   # un solo motor para todo, para que la voz sea siempre la misma
 mapa, por_ej, sin_cupo = {}, {}, False
 for slug in SLUGS:
@@ -107,7 +114,7 @@ for slug in SLUGS:
         else:
             pcm = recortar(kokoro(t))
         mp3(pcm, os.path.join(CLIPS, h(t) + '.mp3'))
-        meta[h(t)] = {'texto': t, 'motor': MOTOR, 'voz': VOZ if MOTOR == 'gemini' else 'ef_dora', 'seg': round(len(pcm) / SR, 1)}
+        meta[h(t)] = {'texto': t, 'motor': MOTOR, 'voz': VOZ if MOTOR == 'gemini' else 'ef_dora', 'seg': round(len(pcm) / SR / TEMPO, 1), 'tempo': TEMPO}
         json.dump(meta, open(META, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     completo = all(h(t) in meta and meta[h(t)]['motor'] == MOTOR for t in textos)
     por_ej[slug] = {'frases': len(textos), 'completo': completo}
