@@ -100,10 +100,10 @@ for k, x in list(meta.items()):   # clips grabados antes del cambio de ritmo: se
         os.replace(f + '.tmp.mp3', f); x['tempo'] = TEMPO; x['seg'] = round(x['seg'] / TEMPO, 1)
 json.dump(meta, open(META, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 MOTOR = os.environ.get('MOTOR', 'gemini')   # un solo motor para todo, para que la voz sea siempre la misma
-mapa, por_ej, sin_cupo, GUIAS = {}, {}, False, {}
+mapa, por_ej, sin_cupo, GUIAS, SALTADOS = {}, {}, False, {}, []
 for slug in SLUGS:
     g, textos = guion(slug)
-    if g is None: continue
+    if g is None: SALTADOS.append(slug); continue
     GUIAS[slug] = g
     falta = [t for t in textos if h(t) not in meta]
     print(f'{slug}: {len(textos)} frases, faltan {len(falta)}', flush=True)
@@ -129,26 +129,30 @@ for slug in SLUGS:
     if completo:   # solo se publica la voz grabada de un ejercicio si tiene TODAS sus frases (nunca mezcla de voces)
         for t in textos: mapa[t] = h(t)
 
-# voz.js: mapa + sustituto de speechSynthesis (pausa, sigue y cancela también el MP3)
-v = hashlib.sha1(json.dumps(mapa, sort_keys=True).encode()).hexdigest()[:8]
-js = ("/* AURZANE MIND: voz grabada de los ejercicios guiados. Generado por mind/audio/grabar.py */\n(function(){"
-      f"var M={json.dumps(mapa, ensure_ascii=False)},D='https://mind.aurzane.com/ejercicios/audio/clips/',V='{v}';"
-      "var real=window.speechSynthesis,a=null;function au(){if(!a){a=new Audio();a.preload='auto';}return a;}"
-      "function norm(t){return String(t||'').trim();}"
-      "var S={speak:function(u){var k=M[norm(u.text)];if(!k){if(real)real.speak(u);return;}"
-      "if(real)real.cancel();var x=au();try{x.pause();}catch(e){}x.src=D+k+'.mp3?v='+V;x.currentTime=0;"
-      "var p=x.play();if(p&&p.catch)p.catch(function(){if(real)real.speak(u);});},"
-      "cancel:function(){if(a){try{a.pause();}catch(e){}}if(real)real.cancel();},"
-      "pause:function(){if(a)a.pause();if(real)real.pause();},"
-      "resume:function(){if(a&&a.src&&!a.ended&&a.currentTime>0){var p=a.play();if(p&&p.catch)p.catch(function(){});}if(real)real.resume();},"
-      "getVoices:function(){return real?real.getVoices():[];},get speaking(){return !!(a&&!a.paused)||!!(real&&real.speaking);},"
-      "get paused(){return !!(real&&real.paused);},get pending(){return !!(real&&real.pending);},addEventListener:function(){if(real)real.addEventListener.apply(real,arguments);}};"
-      "try{Object.defineProperty(window,'speechSynthesis',{value:S,configurable:true});}catch(e){}"
-      "if(!window.SpeechSynthesisUtterance)window.SpeechSynthesisUtterance=function(t){this.text=t;};"
-      "window.AZ_VOZ_GRABADA=true;})();\n")
-open(os.path.join(AQUI, 'voz.js'), 'w', encoding='utf-8').write(js)
-json.dump(por_ej, open(os.path.join(AQUI, 'ejercicios.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('frases con audio:', len(mapa), '· versión', v, '· ejercicios completos:', sum(x['completo'] for x in por_ej.values()), 'de', len(por_ej))
+if SALTADOS:   # sin el guion de algún ejercicio no se reescribe voz.js (se perdería su voz grabada)
+    print('voz.js sin cambios: faltó el guion de', SALTADOS)
+    mapa = None
+if mapa is not None:
+    # voz.js: mapa + sustituto de speechSynthesis (pausa, sigue y cancela también el MP3)
+    v = hashlib.sha1(json.dumps(mapa, sort_keys=True).encode()).hexdigest()[:8]
+    js = ("/* AURZANE MIND: voz grabada de los ejercicios guiados. Generado por mind/audio/grabar.py */\n(function(){"
+          f"var M={json.dumps(mapa, ensure_ascii=False)},D='https://mind.aurzane.com/ejercicios/audio/clips/',V='{v}';"
+          "var real=window.speechSynthesis,a=null;function au(){if(!a){a=new Audio();a.preload='auto';}return a;}"
+          "function norm(t){return String(t||'').trim();}"
+          "var S={speak:function(u){var k=M[norm(u.text)];if(!k){if(real)real.speak(u);return;}"
+          "if(real)real.cancel();var x=au();try{x.pause();}catch(e){}x.src=D+k+'.mp3?v='+V;x.currentTime=0;"
+          "var p=x.play();if(p&&p.catch)p.catch(function(){if(real)real.speak(u);});},"
+          "cancel:function(){if(a){try{a.pause();}catch(e){}}if(real)real.cancel();},"
+          "pause:function(){if(a)a.pause();if(real)real.pause();},"
+          "resume:function(){if(a&&a.src&&!a.ended&&a.currentTime>0){var p=a.play();if(p&&p.catch)p.catch(function(){});}if(real)real.resume();},"
+          "getVoices:function(){return real?real.getVoices():[];},get speaking(){return !!(a&&!a.paused)||!!(real&&real.speaking);},"
+          "get paused(){return !!(real&&real.paused);},get pending(){return !!(real&&real.pending);},addEventListener:function(){if(real)real.addEventListener.apply(real,arguments);}};"
+          "try{Object.defineProperty(window,'speechSynthesis',{value:S,configurable:true});}catch(e){}"
+          "if(!window.SpeechSynthesisUtterance)window.SpeechSynthesisUtterance=function(t){this.text=t;};"
+          "window.AZ_VOZ_GRABADA=true;})();\n")
+    open(os.path.join(AQUI, 'voz.js'), 'w', encoding='utf-8').write(js)
+    json.dump(por_ej, open(os.path.join(AQUI, 'ejercicios.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('frases con audio:', len(mapa), '· versión', v, '· ejercicios completos:', sum(x['completo'] for x in por_ej.values()), 'de', len(por_ej))
 
 
 # MP3 completo de cada ejercicio (28/12/2026, Adrian): la sesión entera con sus pausas, para escuchar sin pantalla.
