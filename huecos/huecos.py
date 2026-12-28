@@ -15,6 +15,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); DAT = os.path.join(AQUI, 'dat
 MES = datetime.date.today().strftime('%Y-%m')
 PAISES = os.environ.get('PAISES', 'es,mx,co').split(',')
 BRAVE = os.environ.get('BRAVE_API_KEY', '')
+SERPER = os.environ.get('SERPER_API_KEY', '')   # resultados de Google; 2500 consultas gratis sin tarjeta
 MAXC = int(os.environ.get('MAX_COMPETENCIA', '180'))   # el plan gratis de Brave da unas 2000 consultas al mes
 
 ARRANQUES = ['calculadora de', 'calcular', 'convertir', 'generador de', 'plantilla de', 'simulador de', 'comparador de',
@@ -76,27 +77,37 @@ filas.sort(key=lambda f: -f['demanda'])
 # 2. competencia (Brave Search), solo para las más buscadas
 GRANDES = re.compile(r'(wikipedia|youtube|amazon|mercadolibre|facebook|instagram|tiktok|pinterest|gob\.|gov\.|\.gob|elpais|elmundo|bbc|xataka|infobae|clarin)')
 FOROS = re.compile(r'(reddit|quora|forocoches|taringa|answers|foro|forum|stackexchange)')
+def resultados(f):
+    """Los 10 primeros resultados: Serper (Google) si hay clave, si no Brave. Devuelve [(url, título, idioma)] o None."""
+    pais = 'es' if 'es' in f['paises'] else 'mx'
+    if SERPER:
+        r = urllib.request.Request('https://google.serper.dev/search', data=json.dumps({'q': f['q'], 'gl': pais, 'hl': 'es', 'num': 10}).encode(),
+                                   headers={'X-API-KEY': SERPER, 'Content-Type': 'application/json'})
+        d = json.loads(urllib.request.urlopen(r, timeout=30).read())
+        return [(x.get('link', ''), x.get('title', ''), 'es') for x in d.get('organic', [])[:10]]
+    u = 'https://api.search.brave.com/res/v1/web/search?' + urllib.parse.urlencode({'q': f['q'], 'count': 10, 'country': pais.upper(), 'search_lang': 'es'})
+    d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'Accept': 'application/json', 'X-Subscription-Token': BRAVE}), timeout=30).read())
+    return [(x.get('url', ''), x.get('title', ''), (x.get('language') or 'es')[:2]) for x in (d.get('web') or {}).get('results', [])[:10]]
+
+
+INGLES = re.compile(r'\b(the|how|to|free|online|best|and|for|with)\b')
 usadas = 0
 for f in filas:
-    if not BRAVE or usadas >= MAXC: break
-    if f['demanda'] < 20: break
-    u = 'https://api.search.brave.com/res/v1/web/search?' + urllib.parse.urlencode({'q': f['q'], 'count': 10, 'country': 'ES' if 'es' in f['paises'] else 'MX', 'search_lang': 'es'})
-    try:
-        d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'Accept': 'application/json', 'X-Subscription-Token': BRAVE}), timeout=30).read())
+    if not (SERPER or BRAVE) or usadas >= MAXC or f['demanda'] < 20: break
+    try: res = resultados(f)
     except Exception as e:
-        print('brave', e); 
-        if '429' in str(e) or '401' in str(e) or '403' in str(e): break
+        print('competencia', e)
+        if any(c in str(e) for c in ('429', '401', '403', '402')): break
         continue
     usadas += 1; time.sleep(1.1)
-    res = (d.get('web') or {}).get('results', [])[:10]
     pal = [w for w in f['q'].split() if len(w) > 3]
-    exactas = sum(1 for r in res if pal and sum(w in norm(r.get('title', '')) for w in pal) >= max(1, len(pal) - 1))
-    foros = sum(1 for r in res if FOROS.search(r.get('url', '')))
-    grandes = sum(1 for r in res if GRANDES.search(r.get('url', '')))
-    ingles = sum(1 for r in res if (r.get('language') or 'es')[:2] == 'en')
-    debil = round(min(1, (10 - exactas) / 10 * .6 + foros / 10 * .25 + ingles / 10 * .15 - grandes / 10 * .2 + .2), 2)
-    f.update({'exactas': exactas, 'foros': foros, 'grandes': grandes, 'ingles': ingles, 'debilidad': max(0, debil),
-              'top': [r.get('url', '') for r in res[:3]]})
+    exactas = sum(1 for u, t, l in res if pal and sum(w in norm(t) for w in pal) >= max(1, len(pal) - 1))
+    foros = sum(1 for u, t, l in res if FOROS.search(u))
+    grandes = sum(1 for u, t, l in res if GRANDES.search(u))
+    ingles = sum(1 for u, t, l in res if l == 'en' or len(INGLES.findall(t.lower())) >= 2)
+    debil = .2 + (10 - exactas) / 10 * .6 + foros / 10 * .25 + ingles / 10 * .15 - grandes / 10 * .2
+    f.update({'exactas': exactas, 'foros': foros, 'grandes': grandes, 'ingles': ingles, 'debilidad': round(max(0, min(1, debil)), 2),
+              'top': [u for u, t, l in res[:3]]})
 for f in filas: f['oportunidad'] = round(f['demanda'] * f.get('debilidad', .5), 1)
 
 json.dump({'mes': MES, 'paises': PAISES, 'busquedas': [f['q'] for f in filas], 'filas': filas}, open(os.path.join(DAT, MES + '.json'), 'w'), ensure_ascii=False)
@@ -112,7 +123,7 @@ if medidas:
     for f in sorted(medidas, key=lambda f: -f['oportunidad'])[:40]:
         L.append(f"| {f['q']} | {f['tipo']} | {' '.join(f['paises'])} | {f['demanda']} | {f['exactas']} de 10 | {f['foros']} | {f['ingles']} | {f['oportunidad']} |")
 else:
-    L += ['> Competencia sin medir: falta la clave BRAVE_API_KEY en GitHub (Settings > Secrets). Sin ella solo se mide la demanda.', '']
+    L += ['> Competencia sin medir: falta la clave SERPER_API_KEY (o BRAVE_API_KEY) en GitHub (Settings > Secrets). Sin ella solo se mide la demanda.', '']
 L += ['', '## Lo más buscado por tipo', '']
 por = collections.defaultdict(list)
 for f in filas: por[f['tipo']].append(f)

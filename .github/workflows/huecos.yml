@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 60
     env:
       BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+      SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - run: python3 huecos/huecos.py
