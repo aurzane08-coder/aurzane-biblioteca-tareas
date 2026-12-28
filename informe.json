@@ -1,0 +1,6572 @@
+[
+ {
+  "id": "aurzane_com__escritorio_claro",
+  "u": "https://aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 11539,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 43,
+  "solapes": [],
+  "anchoUtil": 1200,
+  "anchoUtilPct": 83,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 236)",
+  "contraste": {
+   "revisados": 359,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "h2: Hoy en AURZANE · lunes, 28 de diciembre",
+    "span: lunes, 28 de diciembre",
+    "blockquote: La naturaleza tiene perfecciones para de",
+    "p: Blaise Pascal · Más frases",
+    "a: Más frases",
+    "span: Música: «Splendor In The Grass - Lenny W",
+    "span: Curiosidad del día",
+    "span: ¿Tu cerebro aprende mejor cuando descans"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com__escritorio_oscuro",
+  "u": "https://aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 11533,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 43,
+  "solapes": [],
+  "anchoUtil": 1200,
+  "anchoUtilPct": 83,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 359,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "h2: Hoy en AURZANE · lunes, 28 de diciembre",
+    "span: lunes, 28 de diciembre",
+    "blockquote: La naturaleza tiene perfecciones para de",
+    "p: Blaise Pascal · Más frases",
+    "a: Más frases",
+    "span: Música: «Splendor In The Grass - Lenny W",
+    "span: Curiosidad del día",
+    "span: ¿Tu cerebro aprende mejor cuando descans"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com__movil_claro",
+  "u": "https://aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 17142,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 43,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 236)",
+  "contraste": {
+   "revisados": 288,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "h2: Hoy en AURZANE · lunes, 28 de diciembre",
+    "span: lunes, 28 de diciembre",
+    "blockquote: La naturaleza tiene perfecciones para de",
+    "p: Blaise Pascal · Más frases",
+    "a: Más frases",
+    "span: Música: «Splendor In The Grass - Lenny W",
+    "span: Curiosidad del día",
+    "span: ¿Tu cerebro aprende mejor cuando descans"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com__movil_oscuro",
+  "u": "https://aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 17136,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 43,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 288,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "h2: Hoy en AURZANE · lunes, 28 de diciembre",
+    "span: lunes, 28 de diciembre",
+    "blockquote: La naturaleza tiene perfecciones para de",
+    "p: Blaise Pascal · Más frases",
+    "a: Más frases",
+    "span: Música: «Splendor In The Grass - Lenny W",
+    "span: Curiosidad del día",
+    "span: ¿Tu cerebro aprende mejor cuando descans"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html__escritorio_claro",
+  "u": "https://aurzane.com/research.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 8554,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 450,
+   "bajos": 30,
+   "ej": [
+    "1.09 b: Mind",
+    "1.31 small: Psicología y mente · 5.000+ papers",
+    "1.09 b: Nexus",
+    "1.31 small: Universidades y sociedad · 5.000+ papers",
+    "1.09 b: Live",
+    "1.31 small: Vida, salud y bienestar · 5.000+ papers",
+    "1.09 b: Learn",
+    "1.31 small: Educación y aprendizaje · 5.000+ papers",
+    "1.09 b: Build",
+    "1.31 small: Tecnología y ciudades · 5.000+ papers",
+    "1.26 a: A Prospective Comparative Study for the Evaluation",
+    "1.26 a: IQ-TREE 3: phylogenomic inference software using c",
+    "1.26 a: A systematic review and network meta-analysis of r",
+    "1.26 a: Active learning meets metadynamics: automated work",
+    "1.26 a: On the Bioethical Thought of the Yangming School i"
+   ],
+   "sobreImagen": 9,
+   "ejImg": [
+    "h1: Un solo buscador para toda la investigac",
+    "span: toda la investigación de AURZANE",
+    "p: Las cinco bibliotecas académicas de AURZ",
+    "div: 25.000+ papers indexados en los 5 mundos",
+    "p: Los papers están en su idioma original, ",
+    "span: Búsquedas populares:",
+    "summary: Consejos para buscar mejor",
+    "span: Foto de cabecera: Unsplash"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html__escritorio_oscuro",
+  "u": "https://aurzane.com/research.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 8554,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 450,
+   "bajos": 20,
+   "ej": [
+    "1.19 a: A Prospective Comparative Study for the Evaluation",
+    "1.19 a: IQ-TREE 3: phylogenomic inference software using c",
+    "1.19 a: A systematic review and network meta-analysis of r",
+    "1.19 a: Active learning meets metadynamics: automated work",
+    "1.19 a: On the Bioethical Thought of the Yangming School i",
+    "1.19 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.19 a: Genome modelling and design across all domains of ",
+    "1.19 a: Interventions to Teacher Well-Being and Burnout A ",
+    "1.19 a: Reactive oxygen species/hypoxia dual-responsive po",
+    "1.19 a: Ancient Egyptian Women's Database",
+    "1.19 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.19 a: Atomically accurate de novo design of antibodies w",
+    "1.19 a: Nurses retention: the impact of transformational l",
+    "1.19 a: Wisdom across interfaces: Adhesion mechanism and a",
+    "1.19 a: Ancient Greek Tyranny: A Reappraisal"
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html__movil_claro",
+  "u": "https://aurzane.com/research.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 98997,
+  "ancho": 568,
+  "W": 390,
+  "fuera": [
+   "button.mundo-card",
+   "img",
+   "span",
+   "b",
+   "small"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 384,
+   "bajos": 32,
+   "ej": [
+    "1.09 b: Mind",
+    "1.31 small: Psicología y mente · 5.000+ papers",
+    "1.09 b: Nexus",
+    "1.31 small: Universidades y sociedad · 5.000+ papers",
+    "1.09 b: Live",
+    "1.31 small: Vida, salud y bienestar · 5.000+ papers",
+    "1.09 b: Learn",
+    "1.31 small: Educación y aprendizaje · 5.000+ papers",
+    "1.09 b: Build",
+    "1.31 small: Tecnología y ciudades · 5.000+ papers",
+    "1.88 p.nota: Hoy todos los papers del índice son de acceso abie",
+    "1.00 b: todos",
+    "1.26 a: A Prospective Comparative Study for the Evaluation",
+    "1.26 a: IQ-TREE 3: phylogenomic inference software using c",
+    "1.26 a: A systematic review and network meta-analysis of r"
+   ],
+   "sobreImagen": 9,
+   "ejImg": [
+    "h1: Un solo buscador para toda la investigac",
+    "span: toda la investigación de AURZANE",
+    "p: Las cinco bibliotecas académicas de AURZ",
+    "div: 25.000+ papers indexados en los 5 mundos",
+    "p: Los papers están en su idioma original, ",
+    "span: Búsquedas populares:",
+    "summary: Consejos para buscar mejor",
+    "span: Foto de cabecera: Unsplash"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html__movil_oscuro",
+  "u": "https://aurzane.com/research.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 98997,
+  "ancho": 568,
+  "W": 390,
+  "fuera": [
+   "button.mundo-card",
+   "img",
+   "span",
+   "b",
+   "small"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 384,
+   "bajos": 21,
+   "ej": [
+    "3.83 p.nota: Hoy todos los papers del índice son de acceso abie",
+    "1.19 a: A Prospective Comparative Study for the Evaluation",
+    "1.19 a: IQ-TREE 3: phylogenomic inference software using c",
+    "1.19 a: A systematic review and network meta-analysis of r",
+    "1.19 a: Active learning meets metadynamics: automated work",
+    "1.19 a: On the Bioethical Thought of the Yangming School i",
+    "1.19 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.19 a: Genome modelling and design across all domains of ",
+    "1.19 a: Interventions to Teacher Well-Being and Burnout A ",
+    "1.19 a: Reactive oxygen species/hypoxia dual-responsive po",
+    "1.19 a: Ancient Egyptian Women's Database",
+    "1.19 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.19 a: Atomically accurate de novo design of antibodies w",
+    "1.19 a: Nurses retention: the impact of transformational l",
+    "1.19 a: Wisdom across interfaces: Adhesion mechanism and a"
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca__escritorio_claro",
+  "u": "https://aurzane.com/biblioteca/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 12163,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 245,
+  "solapes": [
+   "TDAH: funciones ejecutivas y d ⟷ Educación y discapacidades. Ed",
+   "Educación y discapacidades. Ed ⟷ Aplicación del paradigma de ca",
+   "Monzani, María Inés ⟷ Verdugo Alonso, Miguel Ángel; ",
+   "Aplicación del paradigma de ca ⟷ Emociones bailadas: Programa d",
+   "Verdugo Alonso, Miguel Ángel;  ⟷ Hernaiz Borsten, Yaiza",
+   "Emociones bailadas: Programa d ⟷ Análisis de la teoría de Vygot",
+   "Hernaiz Borsten, Yaiza ⟷ Ledesma-Ayora, Marco"
+  ],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 1513,
+   "bajos": 352,
+   "ej": [
+    "1.00 h1: Biblioteca AURZANE",
+    "1.20 p.lead: Libros gratis que se leen completos aquí, libros a",
+    "2.40 a.tipo-c: Títulos que se leen hoy",
+    "2.40 a.tipo-c: Autoestima y superación personal",
+    "2.40 a.tipo-c: Relatos de vida",
+    "2.40 a.tipo-c: Duelo y pérdidas",
+    "2.40 a.tipo-c: Emociones",
+    "2.40 a.tipo-c: Resiliencia y trauma",
+    "2.40 a.tipo-c: Mindfulness y calma",
+    "2.40 a.tipo-c: Ansiedad, estrés y bienestar",
+    "1.00 a.btn: Explorar por tema",
+    "1.09 span.pt-tit: Aplicación del paradigma de calidad de vida a la i",
+    "1.21 span.pt-aut: Verdugo Alonso, Miguel Ángel; Canal Bedia, Ricardo",
+    "1.09 span.pt-tit: Emociones bailadas: Programa de Educación Emociona",
+    "1.21 span.pt-aut: Hernaiz Borsten, Yaiza"
+   ],
+   "sobreImagen": 10,
+   "ejImg": [
+    "h2: ¿Estás eligiendo carrera?",
+    "p: La orientación vocacional de AURZANE com",
+    "small: Foto: Robert Bye / Unsplash",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca__escritorio_oscuro",
+  "u": "https://aurzane.com/biblioteca/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 12163,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 245,
+  "solapes": [
+   "TDAH: funciones ejecutivas y d ⟷ Educación y discapacidades. Ed",
+   "Educación y discapacidades. Ed ⟷ Aplicación del paradigma de ca",
+   "Monzani, María Inés ⟷ Verdugo Alonso, Miguel Ángel; ",
+   "Aplicación del paradigma de ca ⟷ Emociones bailadas: Programa d",
+   "Verdugo Alonso, Miguel Ángel;  ⟷ Hernaiz Borsten, Yaiza",
+   "Emociones bailadas: Programa d ⟷ Análisis de la teoría de Vygot",
+   "Hernaiz Borsten, Yaiza ⟷ Ledesma-Ayora, Marco"
+  ],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 1513,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 10,
+   "ejImg": [
+    "h2: ¿Estás eligiendo carrera?",
+    "p: La orientación vocacional de AURZANE com",
+    "small: Foto: Robert Bye / Unsplash",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca__movil_claro",
+  "u": "https://aurzane.com/biblioteca/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 15577,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button.depto",
+   "button.depto",
+   "button.depto",
+   "button.depto",
+   "button.depto"
+  ],
+  "rotas": [],
+  "imgs": 245,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 1423,
+   "bajos": 348,
+   "ej": [
+    "1.00 h1: Biblioteca AURZANE",
+    "1.20 p.lead: Libros gratis que se leen completos aquí, libros a",
+    "2.40 a.tipo-c: Títulos que se leen hoy",
+    "2.40 a.tipo-c: Autoestima y superación personal",
+    "2.40 a.tipo-c: Relatos de vida",
+    "2.40 a.tipo-c: Duelo y pérdidas",
+    "2.40 a.tipo-c: Emociones",
+    "2.40 a.tipo-c: Resiliencia y trauma",
+    "2.40 a.tipo-c: Mindfulness y calma",
+    "2.40 a.tipo-c: Ansiedad, estrés y bienestar",
+    "1.00 a.btn: Explorar por tema",
+    "1.44 p.cifras-peq: 700+ libros para leer aquí y 500+ fichas de libros",
+    "1.09 span.pt-tit: Intemperie",
+    "1.21 span.pt-aut: Jesús Carrasco",
+    "1.09 span.pt-tit: Momo"
+   ],
+   "sobreImagen": 10,
+   "ejImg": [
+    "h2: ¿Estás eligiendo carrera?",
+    "p: La orientación vocacional de AURZANE com",
+    "small: Foto: Robert Bye / Unsplash",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca__movil_oscuro",
+  "u": "https://aurzane.com/biblioteca/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 15577,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button.depto",
+   "button.depto",
+   "button.depto",
+   "button.depto",
+   "button.depto"
+  ],
+  "rotas": [],
+  "imgs": 245,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 1423,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 10,
+   "ejImg": [
+    "h2: ¿Estás eligiendo carrera?",
+    "p: La orientación vocacional de AURZANE com",
+    "small: Foto: Robert Bye / Unsplash",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes__escritorio_claro",
+  "u": "https://aurzane.com/biblioteca/recientes/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 4957,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 156,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 175,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Biblioteca AURZANE",
+    "h1: Libros abiertos y estudios recientes",
+    "p: Psicología en acceso abierto: libros con",
+    "a: Ver todas las novedades",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes__escritorio_oscuro",
+  "u": "https://aurzane.com/biblioteca/recientes/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 4999,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 156,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 176,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Biblioteca AURZANE",
+    "h1: Libros abiertos y estudios recientes",
+    "p: Psicología en acceso abierto: libros con",
+    "a: Ver todas las novedades",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes__movil_claro",
+  "u": "https://aurzane.com/biblioteca/recientes/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 11213,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 156,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 156,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Biblioteca AURZANE",
+    "h1: Libros abiertos y estudios recientes",
+    "p: Psicología en acceso abierto: libros con",
+    "a: Ver todas las novedades",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes__movil_oscuro",
+  "u": "https://aurzane.com/biblioteca/recientes/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 11213,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 156,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 156,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Biblioteca AURZANE",
+    "h1: Libros abiertos y estudios recientes",
+    "p: Psicología en acceso abierto: libros con",
+    "a: Ver todas las novedades",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_libros__escritorio_claro",
+  "u": "https://aurzane.com/libros/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6069,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 45,
+  "solapes": [],
+  "anchoUtil": 1160,
+  "anchoUtilPct": 81,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 329,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 23,
+   "ejImg": [
+    "small: Ansiedad grave",
+    "b: Cuando la ansiedad lo ocupa todo",
+    "small: Síntomas graves",
+    "b: Hay salida, y empieza por pedir ayuda",
+    "small: Estrés alto",
+    "b: Baja el volumen antes de agotarte",
+    "small: Autoestima alta",
+    "b: Confía en ti sin perder el rumbo"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_libros__escritorio_oscuro",
+  "u": "https://aurzane.com/libros/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6067,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 45,
+  "solapes": [],
+  "anchoUtil": 1160,
+  "anchoUtilPct": 81,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 31, 27)",
+  "contraste": {
+   "revisados": 329,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 23,
+   "ejImg": [
+    "small: Ansiedad grave",
+    "b: Cuando la ansiedad lo ocupa todo",
+    "small: Síntomas graves",
+    "b: Hay salida, y empieza por pedir ayuda",
+    "small: Estrés alto",
+    "b: Baja el volumen antes de agotarte",
+    "small: Autoestima alta",
+    "b: Confía en ti sin perder el rumbo"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_libros__movil_claro",
+  "u": "https://aurzane.com/libros/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 18512,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button",
+   "button",
+   "button",
+   "button",
+   "button"
+  ],
+  "rotas": [],
+  "imgs": 45,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 304,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 23,
+   "ejImg": [
+    "small: Ansiedad grave",
+    "b: Cuando la ansiedad lo ocupa todo",
+    "small: Síntomas graves",
+    "b: Hay salida, y empieza por pedir ayuda",
+    "small: Estrés alto",
+    "b: Baja el volumen antes de agotarte",
+    "small: Autoestima alta",
+    "b: Confía en ti sin perder el rumbo"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_libros__movil_oscuro",
+  "u": "https://aurzane.com/libros/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 18510,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button",
+   "button",
+   "button",
+   "button",
+   "button"
+  ],
+  "rotas": [],
+  "imgs": 45,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 31, 27)",
+  "contraste": {
+   "revisados": 304,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 23,
+   "ejImg": [
+    "small: Ansiedad grave",
+    "b: Cuando la ansiedad lo ocupa todo",
+    "small: Síntomas graves",
+    "b: Hay salida, y empieza por pedir ayuda",
+    "small: Estrés alto",
+    "b: Baja el volumen antes de agotarte",
+    "small: Autoestima alta",
+    "b: Confía en ti sin perder el rumbo"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_libro_tormento_html__escritorio_claro",
+  "u": "https://aurzane.com/biblioteca/libro/tormento.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 153662,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 8,
+  "solapes": [],
+  "anchoUtil": 1216,
+  "anchoUtilPct": 84,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 172,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 7,
+   "ejImg": [
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche",
+    "button: ¿Los libros gratis son legales?",
+    "button: ¿Algo no funciona? Avísanos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_libro_tormento_html__escritorio_oscuro",
+  "u": "https://aurzane.com/biblioteca/libro/tormento.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 153662,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 8,
+  "solapes": [],
+  "anchoUtil": 1216,
+  "anchoUtilPct": 84,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 172,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 7,
+   "ejImg": [
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche",
+    "button: ¿Los libros gratis son legales?",
+    "button: ¿Algo no funciona? Avísanos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_libro_tormento_html__movil_claro",
+  "u": "https://aurzane.com/biblioteca/libro/tormento.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 67582,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 8,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 152,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 7,
+   "ejImg": [
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche",
+    "button: ¿Los libros gratis son legales?",
+    "button: ¿Algo no funciona? Avísanos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_libro_tormento_html__movil_oscuro",
+  "u": "https://aurzane.com/biblioteca/libro/tormento.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 67582,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 8,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 152,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 7,
+   "ejImg": [
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre",
+    "button: Una novela que enganche",
+    "button: ¿Los libros gratis son legales?",
+    "button: ¿Algo no funciona? Avísanos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos__escritorio_claro",
+  "u": "https://aurzane.com/articulos/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7492,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 97,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 191,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 4,
+   "ejImg": [
+    "span: AURZANE · Artículos",
+    "h1: Artículos",
+    "p: Guías basadas en investigación, ordenada",
+    "div: 96 artículos publicados"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos__escritorio_oscuro",
+  "u": "https://aurzane.com/articulos/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7456,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 97,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 191,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 4,
+   "ejImg": [
+    "span: AURZANE · Artículos",
+    "h1: Artículos",
+    "p: Guías basadas en investigación, ordenada",
+    "div: 96 artículos publicados"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos__movil_claro",
+  "u": "https://aurzane.com/articulos/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 16673,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 97,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 171,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 4,
+   "ejImg": [
+    "span: AURZANE · Artículos",
+    "h1: Artículos",
+    "p: Guías basadas en investigación, ordenada",
+    "div: 96 artículos publicados"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos__movil_oscuro",
+  "u": "https://aurzane.com/articulos/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 16562,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 97,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 171,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 4,
+   "ejImg": [
+    "span: AURZANE · Artículos",
+    "h1: Artículos",
+    "p: Guías basadas en investigación, ordenada",
+    "div: 96 artículos publicados"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_minimalismo_huella_ecologica_bienestar__escritorio_claro",
+  "u": "https://aurzane.com/articulos/minimalismo-huella-ecologica-bienestar/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 3394,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 4,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 120,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 2,
+   "ejImg": [
+    "p: PONLO A PRUEBA",
+    "p: Haz el Test de bienestar: gratis, anónim"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_minimalismo_huella_ecologica_bienestar__escritorio_oscuro",
+  "u": "https://aurzane.com/articulos/minimalismo-huella-ecologica-bienestar/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 3394,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 4,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 120,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 2,
+   "ejImg": [
+    "p: PONLO A PRUEBA",
+    "p: Haz el Test de bienestar: gratis, anónim"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_minimalismo_huella_ecologica_bienestar__movil_claro",
+  "u": "https://aurzane.com/articulos/minimalismo-huella-ecologica-bienestar/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 5693,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 4,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 100,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 2,
+   "ejImg": [
+    "p: PONLO A PRUEBA",
+    "p: Haz el Test de bienestar: gratis, anónim"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_minimalismo_huella_ecologica_bienestar__movil_oscuro",
+  "u": "https://aurzane.com/articulos/minimalismo-huella-ecologica-bienestar/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 5693,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 4,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 100,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 2,
+   "ejImg": [
+    "p: PONLO A PRUEBA",
+    "p: Haz el Test de bienestar: gratis, anónim"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_novedades__escritorio_claro",
+  "u": "https://aurzane.com/novedades/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 4305,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 90,
+  "solapes": [],
+  "anchoUtil": 1192,
+  "anchoUtilPct": 83,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 129,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Novedades",
+    "a: AURZANE",
+    "h1: Novedades",
+    "p: Todo lo nuevo del ecosistema, en cuanto ",
+    "a: Suscríbete por RSS",
+    "a: Mapa del sitio"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_novedades__escritorio_oscuro",
+  "u": "https://aurzane.com/novedades/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 4305,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 90,
+  "solapes": [],
+  "anchoUtil": 1192,
+  "anchoUtilPct": 83,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 129,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Novedades",
+    "a: AURZANE",
+    "h1: Novedades",
+    "p: Todo lo nuevo del ecosistema, en cuanto ",
+    "a: Suscríbete por RSS",
+    "a: Mapa del sitio"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_novedades__movil_claro",
+  "u": "https://aurzane.com/novedades/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4677,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 90,
+  "solapes": [
+   "Suscríbete por RSS ⟷ Mapa del sitio"
+  ],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 109,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Novedades",
+    "a: AURZANE",
+    "h1: Novedades",
+    "p: Todo lo nuevo del ecosistema, en cuanto ",
+    "a: Suscríbete por RSS",
+    "a: Mapa del sitio"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_novedades__movil_oscuro",
+  "u": "https://aurzane.com/novedades/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4677,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 90,
+  "solapes": [
+   "Suscríbete por RSS ⟷ Mapa del sitio"
+  ],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 109,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Novedades",
+    "a: AURZANE",
+    "h1: Novedades",
+    "p: Todo lo nuevo del ecosistema, en cuanto ",
+    "a: Suscríbete por RSS",
+    "a: Mapa del sitio"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_frases__escritorio_claro",
+  "u": "https://aurzane.com/frases/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 8928,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 451,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 382,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: AURZANE / Frases",
+    "a: AURZANE",
+    "h1: Frases célebres",
+    "p: Palabras de autores clásicos para pensar",
+    "a: Ver la frase de hoy",
+    "a: Biblioteca",
+    "p: 400+frases de 200+ autores",
+    "b: 400+"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_frases__escritorio_oscuro",
+  "u": "https://aurzane.com/frases/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 8886,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 451,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 381,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: AURZANE / Frases",
+    "a: AURZANE",
+    "h1: Frases célebres",
+    "p: Palabras de autores clásicos para pensar",
+    "a: Ver la frase de hoy",
+    "a: Biblioteca",
+    "p: 400+frases de 200+ autores",
+    "b: 400+"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_frases__movil_claro",
+  "u": "https://aurzane.com/frases/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 14793,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button",
+   "button",
+   "button",
+   "button",
+   "button"
+  ],
+  "rotas": [],
+  "imgs": 451,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 361,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: AURZANE / Frases",
+    "a: AURZANE",
+    "h1: Frases célebres",
+    "p: Palabras de autores clásicos para pensar",
+    "a: Ver la frase de hoy",
+    "a: Biblioteca",
+    "p: 400+frases de 200+ autores",
+    "b: 400+"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_frases__movil_oscuro",
+  "u": "https://aurzane.com/frases/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 14836,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "button",
+   "button",
+   "button",
+   "button",
+   "button"
+  ],
+  "rotas": [],
+  "imgs": 451,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 362,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: AURZANE / Frases",
+    "a: AURZANE",
+    "h1: Frases célebres",
+    "p: Palabras de autores clásicos para pensar",
+    "a: Ver la frase de hoy",
+    "a: Biblioteca",
+    "p: 400+frases de 200+ autores",
+    "b: 400+"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com__escritorio_claro",
+  "u": "https://mind.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 8530,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 296,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Investigación",
+    "1.08 span.cat-badge: Orientación vocacional",
+    "2.10 h3: ¿Realmente funciona la orientación vocacional? Lo ",
+    "1.81 p: Un metaanálisis que reunió décadas de estudios enc",
+    "1.51 span: 1 sept 2026",
+    "1.51 span: 1 min de lectura",
+    "1.51 span: 1 fuentes"
+   ],
+   "sobreImagen": 23,
+   "ejImg": [
+    "span: Psicología aplicada a tu día a día",
+    "h1: Entiende tu mente y cuídala",
+    "span: y cuídala",
+    "p: Tests validados con el resultado explica",
+    "b: ¿Eres Fogata, Faro o Telescopio?",
+    "span: Descubre tu perfil de personalidad con e",
+    "span: Programa guiado",
+    "b: Ansiedad ante los exámenes"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 8530,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 296,
+   "bajos": 25,
+   "ej": [
+    "3.82 b: Respiración 4-7-8",
+    "3.82 span: Inhala 4, mantén 7, exhala 8. La técnica más busca",
+    "2.83 b: Relajación muscular progresiva",
+    "2.83 span: Tensar y soltar 11 grupos musculares (método Jacob",
+    "3.70 b: Escaneo corporal",
+    "3.70 span: Recorre tu cuerpo con la atención, de los pies a l",
+    "3.19 b: Técnica 5-4-3-2-1",
+    "3.19 span: Usa tus 5 sentidos para volver al presente en un a",
+    "3.48 b: Visualización del lugar seguro",
+    "3.48 span: Imagina con detalle un lugar donde te sientas en c",
+    "1.08 span.tipo-tag: Investigación",
+    "1.08 span.cat-badge: Orientación vocacional",
+    "4.12 p: Gratis, en un minuto, con tu cuenta AURZANE.",
+    "4.05 p: De una a seis. Puedes añadir más cuando quieras de",
+    "4.29 p: En línea; puedes pausar y continuar, tu avance se "
+   ],
+   "sobreImagen": 23,
+   "ejImg": [
+    "span: Psicología aplicada a tu día a día",
+    "h1: Entiende tu mente y cuídala",
+    "span: y cuídala",
+    "p: Tests validados con el resultado explica",
+    "b: ¿Eres Fogata, Faro o Telescopio?",
+    "span: Descubre tu perfil de personalidad con e",
+    "span: Programa guiado",
+    "b: Ansiedad ante los exámenes"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com__movil_claro",
+  "u": "https://mind.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 15566,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 243,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Investigación",
+    "1.08 span.cat-badge: Orientación vocacional",
+    "2.10 h3: ¿Realmente funciona la orientación vocacional? Lo ",
+    "1.81 p: Un metaanálisis que reunió décadas de estudios enc",
+    "1.51 span: 1 sept 2026",
+    "1.51 span: 1 min de lectura",
+    "1.51 span: 1 fuentes"
+   ],
+   "sobreImagen": 23,
+   "ejImg": [
+    "span: Psicología aplicada a tu día a día",
+    "h1: Entiende tu mente y cuídala",
+    "span: y cuídala",
+    "p: Tests validados con el resultado explica",
+    "b: ¿Eres Fogata, Faro o Telescopio?",
+    "span: Descubre tu perfil de personalidad con e",
+    "span: Programa guiado",
+    "b: Ansiedad ante los exámenes"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com__movil_oscuro",
+  "u": "https://mind.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 15566,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 243,
+   "bajos": 25,
+   "ej": [
+    "3.82 b: Respiración 4-7-8",
+    "3.82 span: Inhala 4, mantén 7, exhala 8. La técnica más busca",
+    "2.83 b: Relajación muscular progresiva",
+    "2.83 span: Tensar y soltar 11 grupos musculares (método Jacob",
+    "3.70 b: Escaneo corporal",
+    "3.70 span: Recorre tu cuerpo con la atención, de los pies a l",
+    "3.19 b: Técnica 5-4-3-2-1",
+    "3.19 span: Usa tus 5 sentidos para volver al presente en un a",
+    "3.48 b: Visualización del lugar seguro",
+    "3.48 span: Imagina con detalle un lugar donde te sientas en c",
+    "1.08 span.tipo-tag: Investigación",
+    "1.08 span.cat-badge: Orientación vocacional",
+    "4.12 p: Gratis, en un minuto, con tu cuenta AURZANE.",
+    "4.05 p: De una a seis. Puedes añadir más cuando quieras de",
+    "4.29 p: En línea; puedes pausar y continuar, tu avance se "
+   ],
+   "sobreImagen": 23,
+   "ejImg": [
+    "span: Psicología aplicada a tu día a día",
+    "h1: Entiende tu mente y cuídala",
+    "span: y cuídala",
+    "p: Tests validados con el resultado explica",
+    "b: ¿Eres Fogata, Faro o Telescopio?",
+    "span: Descubre tu perfil de personalidad con e",
+    "span: Programa guiado",
+    "b: Ansiedad ante los exámenes"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html_mundo_mind__escritorio_claro",
+  "u": "https://aurzane.com/research.html?mundo=mind",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7651,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 447,
+   "bajos": 20,
+   "ej": [
+    "1.26 a: From Self-Esteem and Academic Performance to Anxie",
+    "1.26 a: How and When Employees’ Growth Mindset Promotes Pr",
+    "1.26 a: Longitudinal Effects of Academic Performance on De",
+    "1.26 a: Supportive University Climate and AI Dependence Am",
+    "1.26 a: Feature Selection and Machine Learning Strategies ",
+    "1.26 a: A Prospective Comparative Study for the Evaluation",
+    "1.26 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.26 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.26 a: Efficacy of Early Exposure Medical Programs for Un",
+    "1.26 a: Supporting Self-Regulated Learning in Medical Scho",
+    "1.26 a: Impact of Attendance at Flipped Classroom Sessions",
+    "1.26 a: Developing Healthcare Leaders: Perspectives on Cri",
+    "1.26 a: Impact of Social Media Use on Mental Health, Acade",
+    "1.26 a: Exploring Perspectives on a Women in Medicine and ",
+    "1.26 a: Impact of Sleep Quality, Sleep Disturbances on Qua"
+   ],
+   "sobreImagen": 6,
+   "ejImg": [
+    "h1: Biblioteca científica de MIND",
+    "span: MIND",
+    "div: 25.000+ papers indexados en los 5 mundos",
+    "span: Búsquedas populares:",
+    "span: Foto de cabecera: Unsplash",
+    "a: Unsplash"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html_mundo_mind__escritorio_oscuro",
+  "u": "https://aurzane.com/research.html?mundo=mind",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7651,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 447,
+   "bajos": 20,
+   "ej": [
+    "1.19 a: From Self-Esteem and Academic Performance to Anxie",
+    "1.19 a: How and When Employees’ Growth Mindset Promotes Pr",
+    "1.19 a: Longitudinal Effects of Academic Performance on De",
+    "1.19 a: Supportive University Climate and AI Dependence Am",
+    "1.19 a: Feature Selection and Machine Learning Strategies ",
+    "1.19 a: A Prospective Comparative Study for the Evaluation",
+    "1.19 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.19 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.19 a: Efficacy of Early Exposure Medical Programs for Un",
+    "1.19 a: Supporting Self-Regulated Learning in Medical Scho",
+    "1.19 a: Impact of Attendance at Flipped Classroom Sessions",
+    "1.19 a: Developing Healthcare Leaders: Perspectives on Cri",
+    "1.19 a: Impact of Social Media Use on Mental Health, Acade",
+    "1.19 a: Exploring Perspectives on a Women in Medicine and ",
+    "1.19 a: Impact of Sleep Quality, Sleep Disturbances on Qua"
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html_mundo_mind__movil_claro",
+  "u": "https://aurzane.com/research.html?mundo=mind",
+  "v": "movil",
+  "t": "claro",
+  "alto": 109178,
+  "ancho": 594,
+  "W": 390,
+  "fuera": [
+   "div.barra-izq",
+   "div.result-count",
+   "button.link-btn",
+   "div.barra-der",
+   "button.btn-filtros"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 375,
+   "bajos": 22,
+   "ej": [
+    "1.88 p.nota: Hoy todos los papers del índice son de acceso abie",
+    "1.00 b: todos",
+    "1.26 a: From Self-Esteem and Academic Performance to Anxie",
+    "1.26 a: How and When Employees’ Growth Mindset Promotes Pr",
+    "1.26 a: Longitudinal Effects of Academic Performance on De",
+    "1.26 a: Supportive University Climate and AI Dependence Am",
+    "1.26 a: Feature Selection and Machine Learning Strategies ",
+    "1.26 a: A Prospective Comparative Study for the Evaluation",
+    "1.26 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.26 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.26 a: Efficacy of Early Exposure Medical Programs for Un",
+    "1.26 a: Supporting Self-Regulated Learning in Medical Scho",
+    "1.26 a: Impact of Attendance at Flipped Classroom Sessions",
+    "1.26 a: Developing Healthcare Leaders: Perspectives on Cri",
+    "1.26 a: Impact of Social Media Use on Mental Health, Acade"
+   ],
+   "sobreImagen": 6,
+   "ejImg": [
+    "h1: Biblioteca científica de MIND",
+    "span: MIND",
+    "div: 25.000+ papers indexados en los 5 mundos",
+    "span: Búsquedas populares:",
+    "span: Foto de cabecera: Unsplash",
+    "a: Unsplash"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_research_html_mundo_mind__movil_oscuro",
+  "u": "https://aurzane.com/research.html?mundo=mind",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 109178,
+  "ancho": 594,
+  "W": 390,
+  "fuera": [
+   "div.barra-izq",
+   "div.result-count",
+   "button.link-btn",
+   "div.barra-der",
+   "button.btn-filtros"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 375,
+   "bajos": 21,
+   "ej": [
+    "3.83 p.nota: Hoy todos los papers del índice son de acceso abie",
+    "1.19 a: From Self-Esteem and Academic Performance to Anxie",
+    "1.19 a: How and When Employees’ Growth Mindset Promotes Pr",
+    "1.19 a: Longitudinal Effects of Academic Performance on De",
+    "1.19 a: Supportive University Climate and AI Dependence Am",
+    "1.19 a: Feature Selection and Machine Learning Strategies ",
+    "1.19 a: A Prospective Comparative Study for the Evaluation",
+    "1.19 a: Impact of Stress on the Oral Cavity: A Cross-Secti",
+    "1.19 a: A Systematic Review Evaluating the Use of Mixed Re",
+    "1.19 a: Efficacy of Early Exposure Medical Programs for Un",
+    "1.19 a: Supporting Self-Regulated Learning in Medical Scho",
+    "1.19 a: Impact of Attendance at Flipped Classroom Sessions",
+    "1.19 a: Developing Healthcare Leaders: Perspectives on Cri",
+    "1.19 a: Impact of Social Media Use on Mental Health, Acade",
+    "1.19 a: Exploring Perspectives on a Women in Medicine and "
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_ansiedad__escritorio_claro",
+  "u": "https://mind.aurzane.com/test-de-ansiedad/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6687,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 6,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 278,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 33,
+   "ejImg": [
+    "p: MIND/Test de ansiedad",
+    "a: MIND",
+    "span: 😮‍💨 Cuestionario GAD-7",
+    "h1: ¿Lo que sientes es ansiedad?",
+    "span: ansiedad",
+    "p: El GAD-7 es el cuestionario breve de ans",
+    "li: ⏱️ 2 minutos",
+    "li: 🩺 Usado en atención primaria"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_ansiedad__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/test-de-ansiedad/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6687,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 6,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 278,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 33,
+   "ejImg": [
+    "p: MIND/Test de ansiedad",
+    "a: MIND",
+    "span: 😮‍💨 Cuestionario GAD-7",
+    "h1: ¿Lo que sientes es ansiedad?",
+    "span: ansiedad",
+    "p: El GAD-7 es el cuestionario breve de ans",
+    "li: ⏱️ 2 minutos",
+    "li: 🩺 Usado en atención primaria"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_ansiedad__movil_claro",
+  "u": "https://mind.aurzane.com/test-de-ansiedad/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 10944,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 6,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 252,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 24,
+   "ejImg": [
+    "p: MIND/Test de ansiedad",
+    "a: MIND",
+    "span: 😮‍💨 Cuestionario GAD-7",
+    "h1: ¿Lo que sientes es ansiedad?",
+    "span: ansiedad",
+    "p: El GAD-7 es el cuestionario breve de ans",
+    "li: ⏱️ 2 minutos",
+    "li: 🩺 Usado en atención primaria"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_ansiedad__movil_oscuro",
+  "u": "https://mind.aurzane.com/test-de-ansiedad/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 10944,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 6,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 252,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 24,
+   "ejImg": [
+    "p: MIND/Test de ansiedad",
+    "a: MIND",
+    "span: 😮‍💨 Cuestionario GAD-7",
+    "h1: ¿Lo que sientes es ansiedad?",
+    "span: ansiedad",
+    "p: El GAD-7 es el cuestionario breve de ans",
+    "li: ⏱️ 2 minutos",
+    "li: 🩺 Usado en atención primaria"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com__escritorio_claro",
+  "u": "https://nexus.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 4589,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [
+   "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+  ],
+  "imgs": 16,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 149,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 12,
+   "ejImg": [
+    "div: Mundo 02 · AURZANE NEXUS",
+    "h1: Decide qué y dónde estudiar",
+    "span: estudiar",
+    "p: 26.000+ universidades de 55 países con s",
+    "span: 26.000+ universidades e institutos",
+    "b: 26.000+",
+    "span: 24 artículos originales",
+    "b: 24"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 4589,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [
+   "https://images.unsplash.com/photo-1554473675-d0904f3cbf38?w=800&h=450&q=70&fit=crop&auto=format"
+  ],
+  "imgs": 16,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 149,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 12,
+   "ejImg": [
+    "div: Mundo 02 · AURZANE NEXUS",
+    "h1: Decide qué y dónde estudiar",
+    "span: estudiar",
+    "p: 26.000+ universidades de 55 países con s",
+    "span: 26.000+ universidades e institutos",
+    "b: 26.000+",
+    "span: 24 artículos originales",
+    "b: 24"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com__movil_claro",
+  "u": "https://nexus.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 10267,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 16,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 123,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 12,
+   "ejImg": [
+    "div: Mundo 02 · AURZANE NEXUS",
+    "h1: Decide qué y dónde estudiar",
+    "span: estudiar",
+    "p: 26.000+ universidades de 55 países con s",
+    "span: 26.000+ universidades e institutos",
+    "b: 26.000+",
+    "span: 24 artículos originales",
+    "b: 24"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com__movil_oscuro",
+  "u": "https://nexus.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 10267,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 16,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 123,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 12,
+   "ejImg": [
+    "div: Mundo 02 · AURZANE NEXUS",
+    "h1: Decide qué y dónde estudiar",
+    "span: estudiar",
+    "p: 26.000+ universidades de 55 países con s",
+    "span: 26.000+ universidades e institutos",
+    "b: 26.000+",
+    "span: 24 artículos originales",
+    "b: 24"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades__escritorio_claro",
+  "u": "https://nexus.aurzane.com/universidades/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7538,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 205,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 514,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 22,
+   "ejImg": [
+    "p: NEXUS/Universidades",
+    "a: NEXUS",
+    "h1: Encuentra tu universidad y tu carrera",
+    "em: universidad",
+    "p: Más de 26.000+ universidades e instituto",
+    "a: España",
+    "a: Ecuador",
+    "a: México"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7538,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 205,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 514,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 22,
+   "ejImg": [
+    "p: NEXUS/Universidades",
+    "a: NEXUS",
+    "h1: Encuentra tu universidad y tu carrera",
+    "em: universidad",
+    "p: Más de 26.000+ universidades e instituto",
+    "a: España",
+    "a: Ecuador",
+    "a: México"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades__movil_claro",
+  "u": "https://nexus.aurzane.com/universidades/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 20798,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 205,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 496,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 22,
+   "ejImg": [
+    "p: NEXUS/Universidades",
+    "a: NEXUS",
+    "h1: Encuentra tu universidad y tu carrera",
+    "em: universidad",
+    "p: Más de 26.000+ universidades e instituto",
+    "a: España",
+    "a: Ecuador",
+    "a: México"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades__movil_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 20920,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 206,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 496,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 22,
+   "ejImg": [
+    "p: NEXUS/Universidades",
+    "a: NEXUS",
+    "h1: Encuentra tu universidad y tu carrera",
+    "em: universidad",
+    "p: Más de 26.000+ universidades e instituto",
+    "a: España",
+    "a: Ecuador",
+    "a: México"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com__escritorio_claro",
+  "u": "https://live.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7512,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 25,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 250,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Guide",
+    "1.08 span.cat-badge: Bienestar",
+    "2.38 h3: Por qué \"saber sobre bienestar\" no es lo mismo que",
+    "1.81 p: Un estudio con 1.030 universitarios encontró que l",
+    "1.51 span: 1 sept 2026",
+    "1.51 span: 1 min de lectura",
+    "1.51 span: 1 fuentes"
+   ],
+   "sobreImagen": 12,
+   "ejImg": [
+    "span: Salud, cuerpo y día a día",
+    "h1: Cuida tu salud cada día",
+    "span: cada día",
+    "p: Calcula tus días fértiles, tu peso salud",
+    "div: 12",
+    "div: Artículos publicados",
+    "div: 12",
+    "div: Fuentes citadas"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com__escritorio_oscuro",
+  "u": "https://live.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7512,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 25,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 250,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Guide",
+    "1.08 span.cat-badge: Bienestar"
+   ],
+   "sobreImagen": 12,
+   "ejImg": [
+    "span: Salud, cuerpo y día a día",
+    "h1: Cuida tu salud cada día",
+    "span: cada día",
+    "p: Calcula tus días fértiles, tu peso salud",
+    "div: 12",
+    "div: Artículos publicados",
+    "div: 12",
+    "div: Fuentes citadas"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com__movil_claro",
+  "u": "https://live.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 10416,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 25,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 187,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Guide",
+    "1.08 span.cat-badge: Bienestar",
+    "2.38 h3: Por qué \"saber sobre bienestar\" no es lo mismo que",
+    "1.81 p: Un estudio con 1.030 universitarios encontró que l",
+    "1.51 span: 1 sept 2026",
+    "1.51 span: 1 min de lectura",
+    "1.51 span: 1 fuentes"
+   ],
+   "sobreImagen": 12,
+   "ejImg": [
+    "span: Salud, cuerpo y día a día",
+    "h1: Cuida tu salud cada día",
+    "span: cada día",
+    "p: Calcula tus días fértiles, tu peso salud",
+    "div: 12",
+    "div: Artículos publicados",
+    "div: 12",
+    "div: Fuentes citadas"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com__movil_oscuro",
+  "u": "https://live.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 10416,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 25,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 187,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Guide",
+    "1.08 span.cat-badge: Bienestar"
+   ],
+   "sobreImagen": 12,
+   "ejImg": [
+    "span: Salud, cuerpo y día a día",
+    "h1: Cuida tu salud cada día",
+    "span: cada día",
+    "p: Calcula tus días fértiles, tu peso salud",
+    "div: 12",
+    "div: Artículos publicados",
+    "div: 12",
+    "div: Fuentes citadas"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com__escritorio_claro",
+  "u": "https://learn.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 8086,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 243,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Dominio y experticia",
+    "2.38 h3: Práctica deliberada: cuánto explica realmente el d",
+    "1.81 p: Un metaanálisis que reanalizó la evidencia detrás ",
+    "1.51 span: 3 sept 2026",
+    "1.51 span: 2 min de lectura",
+    "1.51 span: 1 fuente"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Cursos con certificado",
+    "h1: Aprende con cursos completos, a tu ritmo",
+    "span: a tu ritmo",
+    "p: Cada curso tiene programa, lecciones bre",
+    "div: 6 cursos gratis con certificado y biblio",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 7"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com__escritorio_oscuro",
+  "u": "https://learn.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 8086,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 243,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Dominio y experticia"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Cursos con certificado",
+    "h1: Aprende con cursos completos, a tu ritmo",
+    "span: a tu ritmo",
+    "p: Cada curso tiene programa, lecciones bre",
+    "div: 6 cursos gratis con certificado y biblio",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 7"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com__movil_claro",
+  "u": "https://learn.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 12218,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 193,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Dominio y experticia",
+    "2.38 h3: Práctica deliberada: cuánto explica realmente el d",
+    "1.81 p: Un metaanálisis que reanalizó la evidencia detrás ",
+    "1.51 span: 3 sept 2026",
+    "1.51 span: 2 min de lectura",
+    "1.51 span: 1 fuente"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Cursos con certificado",
+    "h1: Aprende con cursos completos, a tu ritmo",
+    "span: a tu ritmo",
+    "p: Cada curso tiene programa, lecciones bre",
+    "div: 6 cursos gratis con certificado y biblio",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 7"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com__movil_oscuro",
+  "u": "https://learn.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 12218,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 29,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 193,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Dominio y experticia"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Cursos con certificado",
+    "h1: Aprende con cursos completos, a tu ritmo",
+    "span: a tu ritmo",
+    "p: Cada curso tiene programa, lecciones bre",
+    "div: 6 cursos gratis con certificado y biblio",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 7"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_cursos__escritorio_claro",
+  "u": "https://learn.aurzane.com/cursos/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2394,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "claro",
+  "fondo": "rgb(247, 243, 234)",
+  "contraste": {
+   "revisados": 123,
+   "bajos": 2,
+   "ej": [
+    "1.01 h1: Cursos gratis, a tu ritmo",
+    "1.19 p.lead: Cursos completos en español con lecciones, mapas, "
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_cursos__escritorio_oscuro",
+  "u": "https://learn.aurzane.com/cursos/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2394,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 1232,
+  "anchoUtilPct": 86,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 33, 29)",
+  "contraste": {
+   "revisados": 123,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_cursos__movil_claro",
+  "u": "https://learn.aurzane.com/cursos/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 5180,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "claro",
+  "fondo": "rgb(247, 243, 234)",
+  "contraste": {
+   "revisados": 99,
+   "bajos": 2,
+   "ej": [
+    "1.01 h1: Cursos gratis, a tu ritmo",
+    "1.19 p.lead: Cursos completos en español con lecciones, mapas, "
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_cursos__movil_oscuro",
+  "u": "https://learn.aurzane.com/cursos/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 5180,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 33, 29)",
+  "contraste": {
+   "revisados": 99,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_curso_autoestima_dia_a_dia__escritorio_claro",
+  "u": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2731,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1088,
+  "anchoUtilPct": 76,
+  "tema": "claro",
+  "fondo": "rgb(247, 243, 234)",
+  "contraste": {
+   "revisados": 122,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_curso_autoestima_dia_a_dia__escritorio_oscuro",
+  "u": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2731,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1088,
+  "anchoUtilPct": 76,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 33, 29)",
+  "contraste": {
+   "revisados": 122,
+   "bajos": 1,
+   "ej": [
+    "1.76 a: Iniciar sesión"
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_curso_autoestima_dia_a_dia__movil_claro",
+  "u": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4874,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [
+   "Imagen de portada: ⟷ Wikimedia Commons"
+  ],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(247, 243, 234)",
+  "contraste": {
+   "revisados": 103,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_curso_autoestima_dia_a_dia__movil_oscuro",
+  "u": "https://learn.aurzane.com/curso/autoestima-dia-a-dia/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4874,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [
+   "Imagen de portada: ⟷ Wikimedia Commons"
+  ],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(21, 33, 29)",
+  "contraste": {
+   "revisados": 103,
+   "bajos": 1,
+   "ej": [
+    "1.76 a: Iniciar sesión"
+   ],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com__escritorio_claro",
+  "u": "https://build.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7519,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 24,
+  "solapes": [
+   "American Economic Review (NBER ⟷ National Bureau of Economic Re",
+   "CEOs for Cities ⟷ National Bureau of Economic Re",
+   "Journal of Environmental Econo ⟷ National Bureau of Economic Re",
+   "National Bureau of Economic Re ⟷ Academy of Management Perspect"
+  ],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 237,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Construcción sostenible",
+    "2.38 h3: La certificación LEED no ahorra energía en promedi",
+    "1.81 p: Un estudio que analizó tres décadas de consumo ene",
+    "1.51 span: 3 sept 2026",
+    "1.51 span: 2 min de lectura",
+    "1.51 span: 2 fuentes"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Dinero, ingresos y vivienda",
+    "h1: Haz crecer tu dinero con números claros",
+    "span: con números claros",
+    "p: BUILD te ayuda a decidir sobre tu dinero",
+    "div: 10 calculadoras gratis con la normativa ",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 9"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com__escritorio_oscuro",
+  "u": "https://build.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7519,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 24,
+  "solapes": [
+   "American Economic Review (NBER ⟷ National Bureau of Economic Re",
+   "CEOs for Cities ⟷ National Bureau of Economic Re",
+   "Journal of Environmental Econo ⟷ National Bureau of Economic Re",
+   "National Bureau of Economic Re ⟷ Academy of Management Perspect"
+  ],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 237,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Construcción sostenible"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Dinero, ingresos y vivienda",
+    "h1: Haz crecer tu dinero con números claros",
+    "span: con números claros",
+    "p: BUILD te ayuda a decidir sobre tu dinero",
+    "div: 10 calculadoras gratis con la normativa ",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 9"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com__movil_claro",
+  "u": "https://build.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 11764,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 24,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 185,
+   "bajos": 7,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Construcción sostenible",
+    "2.38 h3: La certificación LEED no ahorra energía en promedi",
+    "1.81 p: Un estudio que analizó tres décadas de consumo ene",
+    "1.51 span: 3 sept 2026",
+    "1.51 span: 2 min de lectura",
+    "1.51 span: 2 fuentes"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Dinero, ingresos y vivienda",
+    "h1: Haz crecer tu dinero con números claros",
+    "span: con números claros",
+    "p: BUILD te ayuda a decidir sobre tu dinero",
+    "div: 10 calculadoras gratis con la normativa ",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 9"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com__movil_oscuro",
+  "u": "https://build.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 11764,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 24,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 185,
+   "bajos": 2,
+   "ej": [
+    "1.08 span.tipo-tag: Research",
+    "1.08 span.cat-badge: Construcción sostenible"
+   ],
+   "sobreImagen": 13,
+   "ejImg": [
+    "span: Dinero, ingresos y vivienda",
+    "h1: Haz crecer tu dinero con números claros",
+    "span: con números claros",
+    "p: BUILD te ayuda a decidir sobre tu dinero",
+    "div: 10 calculadoras gratis con la normativa ",
+    "div: 7",
+    "div: Guías publicadas",
+    "div: 9"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_calculadora_hipoteca__escritorio_claro",
+  "u": "https://build.aurzane.com/calculadora-hipoteca/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 5831,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 414,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 14,
+   "ejImg": [
+    "p: BUILD/Calculadora de hipoteca",
+    "a: BUILD",
+    "span: 🏠 Datos actualizados a noviembre de 202",
+    "h1: Tu hipoteca, con todos los gastos a la v",
+    "span: todos los gastos",
+    "p: Cuota fija o variable con el euríbor act",
+    "li: 📈 Euríbor 3,314%",
+    "li: 🗺️ Impuestos de las 17 comunidades"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_calculadora_hipoteca__escritorio_oscuro",
+  "u": "https://build.aurzane.com/calculadora-hipoteca/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 5831,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 414,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 14,
+   "ejImg": [
+    "p: BUILD/Calculadora de hipoteca",
+    "a: BUILD",
+    "span: 🏠 Datos actualizados a noviembre de 202",
+    "h1: Tu hipoteca, con todos los gastos a la v",
+    "span: todos los gastos",
+    "p: Cuota fija o variable con el euríbor act",
+    "li: 📈 Euríbor 3,314%",
+    "li: 🗺️ Impuestos de las 17 comunidades"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_calculadora_hipoteca__movil_claro",
+  "u": "https://build.aurzane.com/calculadora-hipoteca/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 9265,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 391,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 10,
+   "ejImg": [
+    "p: BUILD/Calculadora de hipoteca",
+    "a: BUILD",
+    "span: 🏠 Datos actualizados a noviembre de 202",
+    "h1: Tu hipoteca, con todos los gastos a la v",
+    "span: todos los gastos",
+    "p: Cuota fija o variable con el euríbor act",
+    "li: 📈 Euríbor 3,314%",
+    "li: 🗺️ Impuestos de las 17 comunidades"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_calculadora_hipoteca__movil_oscuro",
+  "u": "https://build.aurzane.com/calculadora-hipoteca/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 9261,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 7,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 391,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 10,
+   "ejImg": [
+    "p: BUILD/Calculadora de hipoteca",
+    "a: BUILD",
+    "span: 🏠 Datos actualizados a noviembre de 202",
+    "h1: Tu hipoteca, con todos los gastos a la v",
+    "span: todos los gastos",
+    "p: Cuota fija o variable con el euríbor act",
+    "li: 📈 Euríbor 3,314%",
+    "li: 🗺️ Impuestos de las 17 comunidades"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com__escritorio_claro",
+  "u": "https://ovp.aurzane.com/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6879,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 14,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 179,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "span: Test de orientación vocacional gratis",
+    "h1: Elegir qué estudiar no debería ser una c",
+    "span: Debería tener evidencia detrás.",
+    "p: OVP es el sistema de orientación vocacio",
+    "a: Qué incluye",
+    "p: Por lanzamiento, todo el proceso es grat",
+    "h2: ¿Listo para tener claridad antes de deci",
+    "p: Crea tu cuenta y haz tu evaluación compl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com__escritorio_oscuro",
+  "u": "https://ovp.aurzane.com/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6879,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 14,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 179,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "span: Test de orientación vocacional gratis",
+    "h1: Elegir qué estudiar no debería ser una c",
+    "span: Debería tener evidencia detrás.",
+    "p: OVP es el sistema de orientación vocacio",
+    "a: Qué incluye",
+    "p: Por lanzamiento, todo el proceso es grat",
+    "h2: ¿Listo para tener claridad antes de deci",
+    "p: Crea tu cuenta y haz tu evaluación compl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com__movil_claro",
+  "u": "https://ovp.aurzane.com/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 11860,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 14,
+  "solapes": [],
+  "anchoUtil": 343,
+  "anchoUtilPct": 88,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 163,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "span: Test de orientación vocacional gratis",
+    "h1: Elegir qué estudiar no debería ser una c",
+    "span: Debería tener evidencia detrás.",
+    "p: OVP es el sistema de orientación vocacio",
+    "a: Qué incluye",
+    "p: Por lanzamiento, todo el proceso es grat",
+    "h2: ¿Listo para tener claridad antes de deci",
+    "p: Crea tu cuenta y haz tu evaluación compl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com__movil_oscuro",
+  "u": "https://ovp.aurzane.com/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 11860,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 14,
+  "solapes": [],
+  "anchoUtil": 343,
+  "anchoUtilPct": 88,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 163,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "span: Test de orientación vocacional gratis",
+    "h1: Elegir qué estudiar no debería ser una c",
+    "span: Debería tener evidencia detrás.",
+    "p: OVP es el sistema de orientación vocacio",
+    "a: Qué incluye",
+    "p: Por lanzamiento, todo el proceso es grat",
+    "h2: ¿Listo para tener claridad antes de deci",
+    "p: Crea tu cuenta y haz tu evaluación compl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_contacto_html__escritorio_claro",
+  "u": "https://aurzane.com/contacto.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2117,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 88,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Contacto",
+    "p: Escríbenos: respondemos personalmente a "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_contacto_html__escritorio_oscuro",
+  "u": "https://aurzane.com/contacto.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2117,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 88,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Contacto",
+    "p: Escríbenos: respondemos personalmente a "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_contacto_html__movil_claro",
+  "u": "https://aurzane.com/contacto.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 3166,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Privacidad ⟷ Condiciones de uso",
+   "Cookies ⟷ Condiciones de uso",
+   "Aviso legal ⟷ Condiciones de uso"
+  ],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 77,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Contacto",
+    "p: Escríbenos: respondemos personalmente a "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_contacto_html__movil_oscuro",
+  "u": "https://aurzane.com/contacto.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 3123,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Privacidad ⟷ Condiciones de uso",
+   "Cookies ⟷ Condiciones de uso",
+   "Aviso legal ⟷ Condiciones de uso"
+  ],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 76,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Contacto",
+    "p: Escríbenos: respondemos personalmente a "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_mapa__escritorio_claro",
+  "u": "https://aurzane.com/mapa/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 4109,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 385,
+  "anchoUtilPct": 27,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 223,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Mapa del sitio",
+    "a: AURZANE",
+    "h1: Mapa del sitio",
+    "p: Todas las páginas del ecosistema, por mu",
+    "a: Ver novedades",
+    "a: Biblioteca"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_mapa__escritorio_oscuro",
+  "u": "https://aurzane.com/mapa/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 4109,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 385,
+  "anchoUtilPct": 27,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 223,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Mapa del sitio",
+    "a: AURZANE",
+    "h1: Mapa del sitio",
+    "p: Todas las páginas del ecosistema, por mu",
+    "a: Ver novedades",
+    "a: Biblioteca"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_mapa__movil_claro",
+  "u": "https://aurzane.com/mapa/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 9748,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 203,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Mapa del sitio",
+    "a: AURZANE",
+    "h1: Mapa del sitio",
+    "p: Todas las páginas del ecosistema, por mu",
+    "a: Ver novedades",
+    "a: Biblioteca"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_mapa__movil_oscuro",
+  "u": "https://aurzane.com/mapa/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 9748,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 203,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 6,
+   "ejImg": [
+    "p: AURZANE / Mapa del sitio",
+    "a: AURZANE",
+    "h1: Mapa del sitio",
+    "p: Todas las páginas del ecosistema, por mu",
+    "a: Ver novedades",
+    "a: Biblioteca"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_recientes__escritorio_claro",
+  "u": "https://aurzane.com/articulos/recientes/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 3172,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 38,
+  "solapes": [
+   "Todos los artículos ⟷ Novedades"
+  ],
+  "anchoUtil": 1192,
+  "anchoUtilPct": 83,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 126,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: AURZANE / Artículos / Recientes",
+    "a: AURZANE",
+    "a: Artículos",
+    "h1: Artículos recientes",
+    "p: Psicología, bienestar y aprendizaje expl",
+    "a: Todos los artículos",
+    "a: Novedades",
+    "a: Frases"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_recientes__escritorio_oscuro",
+  "u": "https://aurzane.com/articulos/recientes/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 3396,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 38,
+  "solapes": [
+   "Todos los artículos ⟷ Novedades"
+  ],
+  "anchoUtil": 1192,
+  "anchoUtilPct": 83,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 132,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: AURZANE / Artículos / Recientes",
+    "a: AURZANE",
+    "a: Artículos",
+    "h1: Artículos recientes",
+    "p: Psicología, bienestar y aprendizaje expl",
+    "a: Todos los artículos",
+    "a: Novedades",
+    "a: Frases"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_recientes__movil_claro",
+  "u": "https://aurzane.com/articulos/recientes/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 7923,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 38,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 107,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: AURZANE / Artículos / Recientes",
+    "a: AURZANE",
+    "a: Artículos",
+    "h1: Artículos recientes",
+    "p: Psicología, bienestar y aprendizaje expl",
+    "a: Todos los artículos",
+    "a: Novedades",
+    "a: Frases"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_articulos_recientes__movil_oscuro",
+  "u": "https://aurzane.com/articulos/recientes/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 7923,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 38,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 107,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: AURZANE / Artículos / Recientes",
+    "a: AURZANE",
+    "a: Artículos",
+    "h1: Artículos recientes",
+    "p: Psicología, bienestar y aprendizaje expl",
+    "a: Todos los artículos",
+    "a: Novedades",
+    "a: Frases"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en_anxiety_test_gad_7__escritorio_claro",
+  "u": "https://mind.aurzane.com/en/anxiety-test-gad-7/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2864,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 133,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 5,
+   "ejImg": [
+    "p: All tests / GAD-7",
+    "a: All tests",
+    "span: Validated questionnaire · GAD-7",
+    "h1: Anxiety test (GAD-7)",
+    "p: Take the GAD-7, the most widely used anx"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en_anxiety_test_gad_7__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/en/anxiety-test-gad-7/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2864,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 133,
+   "bajos": 1,
+   "ej": [
+    "1.59 a: Versión en español"
+   ],
+   "sobreImagen": 5,
+   "ejImg": [
+    "p: All tests / GAD-7",
+    "a: All tests",
+    "span: Validated questionnaire · GAD-7",
+    "h1: Anxiety test (GAD-7)",
+    "p: Take the GAD-7, the most widely used anx"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en_anxiety_test_gad_7__movil_claro",
+  "u": "https://mind.aurzane.com/en/anxiety-test-gad-7/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4684,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 119,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 5,
+   "ejImg": [
+    "p: All tests / GAD-7",
+    "a: All tests",
+    "span: Validated questionnaire · GAD-7",
+    "h1: Anxiety test (GAD-7)",
+    "p: Take the GAD-7, the most widely used anx"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en_anxiety_test_gad_7__movil_oscuro",
+  "u": "https://mind.aurzane.com/en/anxiety-test-gad-7/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4684,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 119,
+   "bajos": 1,
+   "ej": [
+    "1.59 a: Versión en español"
+   ],
+   "sobreImagen": 5,
+   "ejImg": [
+    "p: All tests / GAD-7",
+    "a: All tests",
+    "span: Validated questionnaire · GAD-7",
+    "h1: Anxiety test (GAD-7)",
+    "p: Take the GAD-7, the most widely used anx"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios_escaneo_corporal__escritorio_claro",
+  "u": "https://mind.aurzane.com/ejercicios/escaneo-corporal/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 3873,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 175,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados/Escaneo corporal",
+    "a: MIND",
+    "a: Ejercicios guiados",
+    "span: 🧘 Mindfulness · ejercicio guiado",
+    "h1: Escaneo corporal guiado",
+    "span: corporal",
+    "p: Una práctica básica de mindfulness: llev",
+    "li: 🌙 Dormir"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios_escaneo_corporal__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/ejercicios/escaneo-corporal/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 3873,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 175,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados/Escaneo corporal",
+    "a: MIND",
+    "a: Ejercicios guiados",
+    "span: 🧘 Mindfulness · ejercicio guiado",
+    "h1: Escaneo corporal guiado",
+    "span: corporal",
+    "p: Una práctica básica de mindfulness: llev",
+    "li: 🌙 Dormir"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios_escaneo_corporal__movil_claro",
+  "u": "https://mind.aurzane.com/ejercicios/escaneo-corporal/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 5575,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 158,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados/Escaneo corporal",
+    "a: MIND",
+    "a: Ejercicios guiados",
+    "span: 🧘 Mindfulness · ejercicio guiado",
+    "h1: Escaneo corporal guiado",
+    "span: corporal",
+    "p: Una práctica básica de mindfulness: llev",
+    "li: 🌙 Dormir"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios_escaneo_corporal__movil_oscuro",
+  "u": "https://mind.aurzane.com/ejercicios/escaneo-corporal/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 5575,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 158,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados/Escaneo corporal",
+    "a: MIND",
+    "a: Ejercicios guiados",
+    "span: 🧘 Mindfulness · ejercicio guiado",
+    "h1: Escaneo corporal guiado",
+    "span: corporal",
+    "p: Una práctica básica de mindfulness: llev",
+    "li: 🌙 Dormir"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com_calculadora_imc__escritorio_claro",
+  "u": "https://live.aurzane.com/calculadora-imc/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 3958,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 196,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 13,
+   "ejImg": [
+    "p: LIVE/Calculadora de IMC",
+    "a: LIVE",
+    "span: ⚖️ Índice de masa corporal",
+    "h1: ¿Cuál es tu IMC?",
+    "span: IMC",
+    "p: El índice de masa corporal relaciona tu ",
+    "li: 📏 Clasificación de la OMS",
+    "li: ⚡ Al instante"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com_calculadora_imc__escritorio_oscuro",
+  "u": "https://live.aurzane.com/calculadora-imc/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 3956,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 196,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 13,
+   "ejImg": [
+    "p: LIVE/Calculadora de IMC",
+    "a: LIVE",
+    "span: ⚖️ Índice de masa corporal",
+    "h1: ¿Cuál es tu IMC?",
+    "span: IMC",
+    "p: El índice de masa corporal relaciona tu ",
+    "li: 📏 Clasificación de la OMS",
+    "li: ⚡ Al instante"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com_calculadora_imc__movil_claro",
+  "u": "https://live.aurzane.com/calculadora-imc/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 6117,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 5,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 172,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: LIVE/Calculadora de IMC",
+    "a: LIVE",
+    "span: ⚖️ Índice de masa corporal",
+    "h1: ¿Cuál es tu IMC?",
+    "span: IMC",
+    "p: El índice de masa corporal relaciona tu ",
+    "li: 📏 Clasificación de la OMS",
+    "li: ⚡ Al instante"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "live_aurzane_com_calculadora_imc__movil_oscuro",
+  "u": "https://live.aurzane.com/calculadora-imc/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 6490,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 8,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 172,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: LIVE/Calculadora de IMC",
+    "a: LIVE",
+    "span: ⚖️ Índice de masa corporal",
+    "h1: ¿Cuál es tu IMC?",
+    "span: IMC",
+    "p: El índice de masa corporal relaciona tu ",
+    "li: 📏 Clasificación de la OMS",
+    "li: ⚡ Al instante"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana__escritorio_claro",
+  "u": "https://nexus.aurzane.com/universidades/espana/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7735,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 17,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 540,
+   "bajos": 28,
+   "ej": [
+    "1.35 span: UC",
+    "1.35 span: UB",
+    "1.35 span: UA",
+    "1.35 span: UI",
+    "1.35 span: UV",
+    "1.35 span: US",
+    "1.35 span: US",
+    "1.35 span: UE",
+    "1.35 span: UP",
+    "1.35 span: UA",
+    "1.35 span: UP",
+    "1.35 span: US",
+    "1.35 span: UZ",
+    "1.35 span: UR",
+    "1.35 span: UM"
+   ],
+   "sobreImagen": 39,
+   "ejImg": [
+    "p: NEXUS/Universidades/España",
+    "a: NEXUS",
+    "a: Universidades",
+    "h1: Universidades de España",
+    "em: España",
+    "p: Las 99 universidades del sistema univers",
+    "b: 99",
+    "span: instituciones"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/espana/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 7731,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 17,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 541,
+   "bajos": 28,
+   "ej": [
+    "1.66 span: UB",
+    "1.66 span: UA",
+    "1.66 span: UI",
+    "1.66 span: UV",
+    "1.66 span: UG",
+    "1.66 span: US",
+    "1.66 span: US",
+    "1.66 span: UE",
+    "1.66 span: UP",
+    "1.66 span: UA",
+    "1.66 span: UP",
+    "1.66 span: US",
+    "1.66 span: UZ",
+    "1.66 span: UR",
+    "1.66 span: UM"
+   ],
+   "sobreImagen": 39,
+   "ejImg": [
+    "p: NEXUS/Universidades/España",
+    "a: NEXUS",
+    "a: Universidades",
+    "h1: Universidades de España",
+    "em: España",
+    "p: Las 99 universidades del sistema univers",
+    "b: 99",
+    "span: instituciones"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana__movil_claro",
+  "u": "https://nexus.aurzane.com/universidades/espana/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 17577,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 33,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 416,
+   "bajos": 24,
+   "ej": [
+    "1.35 span: UA",
+    "1.35 span: US",
+    "1.35 span: US",
+    "1.35 span: UE",
+    "1.09 span.mono: UE",
+    "1.09 span.mono: UA",
+    "1.35 span: US",
+    "1.35 span: UZ",
+    "1.35 span: UR",
+    "1.35 span: UM",
+    "1.35 span: UV",
+    "1.35 span: UC",
+    "1.35 span: UC",
+    "1.35 span: UO",
+    "1.35 span: UA"
+   ],
+   "sobreImagen": 39,
+   "ejImg": [
+    "p: NEXUS/Universidades/España",
+    "a: NEXUS",
+    "a: Universidades",
+    "h1: Universidades de España",
+    "em: España",
+    "p: Las 99 universidades del sistema univers",
+    "b: 99",
+    "span: instituciones"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana__movil_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/espana/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 17573,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 37,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 413,
+   "bajos": 20,
+   "ej": [
+    "1.66 span: UA",
+    "1.66 span: UE",
+    "1.09 span.mono: UE",
+    "1.09 span.mono: UA",
+    "1.09 span.mono: UP",
+    "1.66 span: UZ",
+    "1.66 span: UR",
+    "1.66 span: UM",
+    "1.66 span: UV",
+    "1.66 span: UC",
+    "1.66 span: UC",
+    "1.66 span: UO",
+    "1.66 span: UA",
+    "1.66 span: UC",
+    "1.09 span.mono: UC"
+   ],
+   "sobreImagen": 39,
+   "ejImg": [
+    "p: NEXUS/Universidades/España",
+    "a: NEXUS",
+    "a: Universidades",
+    "h1: Universidades de España",
+    "em: España",
+    "p: Las 99 universidades del sistema univers",
+    "b: 99",
+    "span: instituciones"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_estados_unidos_harvard_university__escritorio_claro",
+  "u": "https://nexus.aurzane.com/universidades/estados-unidos/harvard-university/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6496,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 534,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: Universidades/Estados Unidos/Harvard Uni",
+    "a: Universidades",
+    "a: Estados Unidos",
+    "span: HU",
+    "h1: Harvard University",
+    "li: 📍 Cambridge, Massachusetts",
+    "li: 🏢 Privada",
+    "li: 🎓 Universidad"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_estados_unidos_harvard_university__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/estados-unidos/harvard-university/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6496,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 534,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: Universidades/Estados Unidos/Harvard Uni",
+    "a: Universidades",
+    "a: Estados Unidos",
+    "span: HU",
+    "h1: Harvard University",
+    "li: 📍 Cambridge, Massachusetts",
+    "li: 🏢 Privada",
+    "li: 🎓 Universidad"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_estados_unidos_harvard_university__movil_claro",
+  "u": "https://nexus.aurzane.com/universidades/estados-unidos/harvard-university/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 12122,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "table.inv-anos",
+   "thead",
+   "tr",
+   "th",
+   "th"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 516,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: Universidades/Estados Unidos/Harvard Uni",
+    "a: Universidades",
+    "a: Estados Unidos",
+    "span: HU",
+    "h1: Harvard University",
+    "li: 📍 Cambridge, Massachusetts",
+    "li: 🏢 Privada",
+    "li: 🎓 Universidad"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_estados_unidos_harvard_university__movil_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/estados-unidos/harvard-university/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 12122,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "table.inv-anos",
+   "thead",
+   "tr",
+   "th",
+   "th"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 516,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: Universidades/Estados Unidos/Harvard Uni",
+    "a: Universidades",
+    "a: Estados Unidos",
+    "span: HU",
+    "h1: Harvard University",
+    "li: 📍 Cambridge, Massachusetts",
+    "li: 🏢 Privada",
+    "li: 🎓 Universidad"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_informe_ejemplo_html__escritorio_claro",
+  "u": "https://ovp.aurzane.com/informe-ejemplo.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 14510,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 940,
+  "anchoUtilPct": 65,
+  "tema": "claro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 495,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_informe_ejemplo_html__escritorio_oscuro",
+  "u": "https://ovp.aurzane.com/informe-ejemplo.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 14553,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 940,
+  "anchoUtilPct": 65,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 496,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_informe_ejemplo_html__movil_claro",
+  "u": "https://ovp.aurzane.com/informe-ejemplo.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 21237,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "thead",
+   "tr",
+   "th",
+   "tbody",
+   "tr"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 478,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_informe_ejemplo_html__movil_oscuro",
+  "u": "https://ovp.aurzane.com/informe-ejemplo.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 21194,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "thead",
+   "tr",
+   "th",
+   "tbody",
+   "tr"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 351,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 28, 25)",
+  "contraste": {
+   "revisados": 477,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios__escritorio_claro",
+  "u": "https://mind.aurzane.com/ejercicios/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 3523,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 129,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados",
+    "a: MIND",
+    "span: 🧘 Respiración, relajación y mindfulness",
+    "h1: Ejercicios guiados para calmar la mente",
+    "span: guiados",
+    "p: 13 técnicas de las más usadas en psicolo",
+    "li: 🔊 Guiados por voz",
+    "li: ⏱️ De 1 a 10 minutos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/ejercicios/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 3523,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 129,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados",
+    "a: MIND",
+    "span: 🧘 Respiración, relajación y mindfulness",
+    "h1: Ejercicios guiados para calmar la mente",
+    "span: guiados",
+    "p: 13 técnicas de las más usadas en psicolo",
+    "li: 🔊 Guiados por voz",
+    "li: ⏱️ De 1 a 10 minutos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios__movil_claro",
+  "u": "https://mind.aurzane.com/ejercicios/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 5245,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [
+   "Adrian Sánchez Samaniego ⟷ Sobre el autor",
+   "Sobre el autor ⟷ ORCID"
+  ],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 112,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados",
+    "a: MIND",
+    "span: 🧘 Respiración, relajación y mindfulness",
+    "h1: Ejercicios guiados para calmar la mente",
+    "span: guiados",
+    "p: 13 técnicas de las más usadas en psicolo",
+    "li: 🔊 Guiados por voz",
+    "li: ⏱️ De 1 a 10 minutos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_ejercicios__movil_oscuro",
+  "u": "https://mind.aurzane.com/ejercicios/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 5245,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [
+   "Adrian Sánchez Samaniego ⟷ Sobre el autor",
+   "Sobre el autor ⟷ ORCID"
+  ],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 112,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 15,
+   "ejImg": [
+    "p: MIND/Ejercicios guiados",
+    "a: MIND",
+    "span: 🧘 Respiración, relajación y mindfulness",
+    "h1: Ejercicios guiados para calmar la mente",
+    "span: guiados",
+    "p: 13 técnicas de las más usadas en psicolo",
+    "li: 🔊 Guiados por voz",
+    "li: ⏱️ De 1 a 10 minutos"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_privacidad_html__escritorio_claro",
+  "u": "https://aurzane.com/privacidad.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 7979,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Contacto para privacidad ⟷ formulario de contacto",
+   "hola@aurzane.com ⟷ formulario de contacto"
+  ],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 232,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Política de privacidad",
+    "p: Qué datos tratamos, para qué y cómo los "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_privacidad_html__escritorio_oscuro",
+  "u": "https://aurzane.com/privacidad.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 8021,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Contacto para privacidad ⟷ formulario de contacto",
+   "hola@aurzane.com ⟷ formulario de contacto"
+  ],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 233,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Política de privacidad",
+    "p: Qué datos tratamos, para qué y cómo los "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_privacidad_html__movil_claro",
+  "u": "https://aurzane.com/privacidad.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 14320,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 221,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Política de privacidad",
+    "p: Qué datos tratamos, para qué y cómo los "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_privacidad_html__movil_oscuro",
+  "u": "https://aurzane.com/privacidad.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 14320,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 221,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Política de privacidad",
+    "p: Qué datos tratamos, para qué y cómo los "
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_sobre_aurzane_html__escritorio_claro",
+  "u": "https://aurzane.com/sobre-aurzane.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2587,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 102,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Sobre AURZANE",
+    "p: Psicología, bienestar y aprendizaje expl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_sobre_aurzane_html__escritorio_oscuro",
+  "u": "https://aurzane.com/sobre-aurzane.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2587,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1328,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 102,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Sobre AURZANE",
+    "p: Psicología, bienestar y aprendizaje expl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_sobre_aurzane_html__movil_claro",
+  "u": "https://aurzane.com/sobre-aurzane.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4239,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Privacidad ⟷ Condiciones de uso",
+   "Cookies ⟷ Condiciones de uso",
+   "Aviso legal ⟷ Condiciones de uso"
+  ],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 90,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Sobre AURZANE",
+    "p: Psicología, bienestar y aprendizaje expl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_sobre_aurzane_html__movil_oscuro",
+  "u": "https://aurzane.com/sobre-aurzane.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4197,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [
+   "Privacidad ⟷ Condiciones de uso",
+   "Cookies ⟷ Condiciones de uso",
+   "Aviso legal ⟷ Condiciones de uso"
+  ],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 89,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "a: AURZANE",
+    "h1: Sobre AURZANE",
+    "p: Psicología, bienestar y aprendizaje expl"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_personalidad__escritorio_claro",
+  "u": "https://mind.aurzane.com/test-de-personalidad/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6237,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 19,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 294,
+   "bajos": 19,
+   "ej": [
+    "3.30 b: Fogata",
+    "3.30 span: Reúnes a la gente y la haces sentir en casa.",
+    "4.35 b: Timón",
+    "4.35 span: Pones rumbo y mueves al grupo.",
+    "3.60 b: Sol",
+    "3.60 span: Energía estable que contagia optimismo.",
+    "4.35 b: Cometa",
+    "4.35 span: Curiosidad en movimiento.",
+    "4.29 b: Raíz",
+    "4.29 span: Fiable y cuidadoso, sostienes a los demás.",
+    "3.60 b: Remanso",
+    "3.60 span: Calma y cercanía.",
+    "4.29 b: Puente",
+    "4.29 span: Unes ideas y personas con empatía.",
+    "3.60 b: Faro"
+   ],
+   "sobreImagen": 24,
+   "ejImg": [
+    "span: 🧠 Test de personalidad gratis · Cinco G",
+    "h1: ¿Cómo es tu personalidad de verdad?",
+    "span: tu personalidad",
+    "p: Descubre cuál de los 11 perfiles eres, t",
+    "button: Empezar el test gratis",
+    "li: ⏱ Desde 4 minutos",
+    "li: 🔓 Sin registro",
+    "li: 🔒 Tus respuestas no salen de tu disposi"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_personalidad__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/test-de-personalidad/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6237,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 19,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 294,
+   "bajos": 19,
+   "ej": [
+    "4.46 span: Cómo reaccionas al estrés y a las emociones difíci",
+    "3.30 b: Fogata",
+    "3.30 span: Reúnes a la gente y la haces sentir en casa.",
+    "4.35 b: Timón",
+    "4.35 span: Pones rumbo y mueves al grupo.",
+    "3.60 b: Sol",
+    "3.60 span: Energía estable que contagia optimismo.",
+    "4.35 b: Cometa",
+    "4.35 span: Curiosidad en movimiento.",
+    "4.29 b: Raíz",
+    "4.29 span: Fiable y cuidadoso, sostienes a los demás.",
+    "3.60 b: Remanso",
+    "3.60 span: Calma y cercanía.",
+    "4.29 b: Puente",
+    "4.29 span: Unes ideas y personas con empatía."
+   ],
+   "sobreImagen": 24,
+   "ejImg": [
+    "span: 🧠 Test de personalidad gratis · Cinco G",
+    "h1: ¿Cómo es tu personalidad de verdad?",
+    "span: tu personalidad",
+    "p: Descubre cuál de los 11 perfiles eres, t",
+    "button: Empezar el test gratis",
+    "li: ⏱ Desde 4 minutos",
+    "li: 🔓 Sin registro",
+    "li: 🔒 Tus respuestas no salen de tu disposi"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_personalidad__movil_claro",
+  "u": "https://mind.aurzane.com/test-de-personalidad/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 12538,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "span.blob"
+  ],
+  "rotas": [],
+  "imgs": 19,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(246, 245, 240)",
+  "contraste": {
+   "revisados": 277,
+   "bajos": 19,
+   "ej": [
+    "3.30 b: Fogata",
+    "3.30 span: Reúnes a la gente y la haces sentir en casa.",
+    "4.35 b: Timón",
+    "4.35 span: Pones rumbo y mueves al grupo.",
+    "3.60 b: Sol",
+    "3.60 span: Energía estable que contagia optimismo.",
+    "4.35 b: Cometa",
+    "4.35 span: Curiosidad en movimiento.",
+    "4.29 b: Raíz",
+    "4.29 span: Fiable y cuidadoso, sostienes a los demás.",
+    "3.60 b: Remanso",
+    "3.60 span: Calma y cercanía.",
+    "4.29 b: Puente",
+    "4.29 span: Unes ideas y personas con empatía.",
+    "3.60 b: Faro"
+   ],
+   "sobreImagen": 24,
+   "ejImg": [
+    "span: 🧠 Test de personalidad gratis · Cinco G",
+    "h1: ¿Cómo es tu personalidad de verdad?",
+    "span: tu personalidad",
+    "p: Descubre cuál de los 11 perfiles eres, t",
+    "button: Empezar el test gratis",
+    "li: ⏱ Desde 4 minutos",
+    "li: 🔓 Sin registro",
+    "li: 🔒 Tus respuestas no salen de tu disposi"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_test_de_personalidad__movil_oscuro",
+  "u": "https://mind.aurzane.com/test-de-personalidad/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 12538,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "span.blob"
+  ],
+  "rotas": [],
+  "imgs": 19,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 277,
+   "bajos": 19,
+   "ej": [
+    "4.46 span: Cómo reaccionas al estrés y a las emociones difíci",
+    "3.30 b: Fogata",
+    "3.30 span: Reúnes a la gente y la haces sentir en casa.",
+    "4.35 b: Timón",
+    "4.35 span: Pones rumbo y mueves al grupo.",
+    "3.60 b: Sol",
+    "3.60 span: Energía estable que contagia optimismo.",
+    "4.35 b: Cometa",
+    "4.35 span: Curiosidad en movimiento.",
+    "4.29 b: Raíz",
+    "4.29 span: Fiable y cuidadoso, sostienes a los demás.",
+    "3.60 b: Remanso",
+    "3.60 span: Calma y cercanía.",
+    "4.29 b: Puente",
+    "4.29 span: Unes ideas y personas con empatía."
+   ],
+   "sobreImagen": 24,
+   "ejImg": [
+    "span: 🧠 Test de personalidad gratis · Cinco G",
+    "h1: ¿Cómo es tu personalidad de verdad?",
+    "span: tu personalidad",
+    "p: Descubre cuál de los 11 perfiles eres, t",
+    "button: Empezar el test gratis",
+    "li: ⏱ Desde 4 minutos",
+    "li: 🔓 Sin registro",
+    "li: 🔒 Tus respuestas no salen de tu disposi"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en__escritorio_claro",
+  "u": "https://mind.aurzane.com/en/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 1812,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 13,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 90,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · English",
+    "h1: Free psychological tests",
+    "p: Validated questionnaires in their origin"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/en/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 1812,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 13,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 90,
+   "bajos": 1,
+   "ej": [
+    "1.59 a: 13 guided breathing, relaxation and mindfulness ex"
+   ],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · English",
+    "h1: Free psychological tests",
+    "p: Validated questionnaires in their origin"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en__movil_claro",
+  "u": "https://mind.aurzane.com/en/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4960,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 13,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 76,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · English",
+    "h1: Free psychological tests",
+    "p: Validated questionnaires in their origin"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_en__movil_oscuro",
+  "u": "https://mind.aurzane.com/en/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4960,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 13,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 76,
+   "bajos": 1,
+   "ej": [
+    "1.59 a: 13 guided breathing, relaxation and mindfulness ex"
+   ],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · English",
+    "h1: Free psychological tests",
+    "p: Validated questionnaires in their origin"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_pt__escritorio_claro",
+  "u": "https://mind.aurzane.com/pt/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 1223,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 3,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 71,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · Português",
+    "h1: Testes psicológicos grátis",
+    "p: Questionários validados na versão oficia"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_pt__escritorio_oscuro",
+  "u": "https://mind.aurzane.com/pt/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 1223,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 3,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 71,
+   "bajos": 2,
+   "ej": [
+    "1.59 a: inglês",
+    "1.59 a: espanhol"
+   ],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · Português",
+    "h1: Testes psicológicos grátis",
+    "p: Questionários validados na versão oficia"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_pt__movil_claro",
+  "u": "https://mind.aurzane.com/pt/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 2518,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 3,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "claro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 57,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · Português",
+    "h1: Testes psicológicos grátis",
+    "p: Questionários validados na versão oficia"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "mind_aurzane_com_pt__movil_oscuro",
+  "u": "https://mind.aurzane.com/pt/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 2518,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 3,
+  "solapes": [],
+  "anchoUtil": 350,
+  "anchoUtilPct": 90,
+  "tema": "oscuro",
+  "fondo": "rgb(246, 241, 234)",
+  "contraste": {
+   "revisados": 57,
+   "bajos": 2,
+   "ej": [
+    "1.59 a: inglês",
+    "1.59 a: espanhol"
+   ],
+   "sobreImagen": 3,
+   "ejImg": [
+    "span: MIND · Português",
+    "h1: Testes psicológicos grátis",
+    "p: Questionários validados na versão oficia"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_portal_html__escritorio_claro",
+  "u": "https://ovp.aurzane.com/portal.html",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 1682,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 93,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_portal_html__escritorio_oscuro",
+  "u": "https://ovp.aurzane.com/portal.html",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 1682,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 93,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_portal_html__movil_claro",
+  "u": "https://ovp.aurzane.com/portal.html",
+  "v": "movil",
+  "t": "claro",
+  "alto": 3801,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 81,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "ovp_aurzane_com_portal_html__movil_oscuro",
+  "u": "https://ovp.aurzane.com/portal.html",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 3801,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 342,
+  "anchoUtilPct": 88,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 81,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_certificado__escritorio_claro",
+  "u": "https://learn.aurzane.com/certificado/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 1484,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 573,
+  "anchoUtilPct": 40,
+  "tema": "claro",
+  "fondo": "rgb(242, 239, 230)",
+  "contraste": {
+   "revisados": 73,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_certificado__escritorio_oscuro",
+  "u": "https://learn.aurzane.com/certificado/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 1484,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 573,
+  "anchoUtilPct": 40,
+  "tema": "oscuro",
+  "fondo": "rgb(14, 26, 22)",
+  "contraste": {
+   "revisados": 73,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_certificado__movil_claro",
+  "u": "https://learn.aurzane.com/certificado/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 2584,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 239, 230)",
+  "contraste": {
+   "revisados": 54,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "learn_aurzane_com_certificado__movil_oscuro",
+  "u": "https://learn.aurzane.com/certificado/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 2584,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(14, 26, 22)",
+  "contraste": {
+   "revisados": 54,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 0,
+   "ejImg": []
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_calculadora_nota_pau__escritorio_claro",
+  "u": "https://nexus.aurzane.com/calculadora-nota-pau/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 4926,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 9,
+  "solapes": [],
+  "anchoUtil": 1140,
+  "anchoUtilPct": 79,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 235,
+   "bajos": 1,
+   "ej": [
+    "1.04 span: Rellena tu media y las notas de la fase de acceso"
+   ],
+   "sobreImagen": 11,
+   "ejImg": [
+    "span: 🎓 PAU 2026 · selectividad, EBAU o EvAU",
+    "h1: Calcula tu nota de la PAU y descubre si ",
+    "span: si te llega para tu carrera",
+    "p: Nota de acceso, nota de admisión sobre 1",
+    "li: 📐 Fórmula oficial actualizada",
+    "li: 🎯 Te dice qué nota necesitas",
+    "li: 🛠️ También para FP de Grado Superior",
+    "span: PAU 2026 · selectividad, EBAU o EvAU"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_calculadora_nota_pau__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/calculadora-nota-pau/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 4926,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 9,
+  "solapes": [],
+  "anchoUtil": 1140,
+  "anchoUtilPct": 79,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 235,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "span: 🎓 PAU 2026 · selectividad, EBAU o EvAU",
+    "h1: Calcula tu nota de la PAU y descubre si ",
+    "span: si te llega para tu carrera",
+    "p: Nota de acceso, nota de admisión sobre 1",
+    "li: 📐 Fórmula oficial actualizada",
+    "li: 🎯 Te dice qué nota necesitas",
+    "li: 🛠️ También para FP de Grado Superior",
+    "span: PAU 2026 · selectividad, EBAU o EvAU"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_calculadora_nota_pau__movil_claro",
+  "u": "https://nexus.aurzane.com/calculadora-nota-pau/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 9483,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 9,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 215,
+   "bajos": 1,
+   "ej": [
+    "1.04 span: Rellena tu media y las notas de la fase de acceso"
+   ],
+   "sobreImagen": 7,
+   "ejImg": [
+    "span: 🎓 PAU 2026 · selectividad, EBAU o EvAU",
+    "h1: Calcula tu nota de la PAU y descubre si ",
+    "span: si te llega para tu carrera",
+    "p: Nota de acceso, nota de admisión sobre 1",
+    "li: 📐 Fórmula oficial actualizada",
+    "li: 🎯 Te dice qué nota necesitas",
+    "li: 🛠️ También para FP de Grado Superior"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_calculadora_nota_pau__movil_oscuro",
+  "u": "https://nexus.aurzane.com/calculadora-nota-pau/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 9479,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 9,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 215,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 7,
+   "ejImg": [
+    "span: 🎓 PAU 2026 · selectividad, EBAU o EvAU",
+    "h1: Calcula tu nota de la PAU y descubre si ",
+    "span: si te llega para tu carrera",
+    "p: Nota de acceso, nota de admisión sobre 1",
+    "li: 📐 Fórmula oficial actualizada",
+    "li: 🎯 Te dice qué nota necesitas",
+    "li: 🛠️ También para FP de Grado Superior"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana_universidad_de_salamanca__escritorio_claro",
+  "u": "https://nexus.aurzane.com/universidades/espana/universidad-de-salamanca/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 6008,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 628,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "p: Universidades/España/Salamanca/Universid",
+    "a: Universidades",
+    "a: España",
+    "a: Salamanca",
+    "span: USAL",
+    "h1: Universidad de Salamanca",
+    "li: 📍 Salamanca, Castilla y León",
+    "li: 🏛️ Pública"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana_universidad_de_salamanca__escritorio_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/espana/universidad-de-salamanca/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 6008,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 1180,
+  "anchoUtilPct": 82,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 628,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "p: Universidades/España/Salamanca/Universid",
+    "a: Universidades",
+    "a: España",
+    "a: Salamanca",
+    "span: USAL",
+    "h1: Universidad de Salamanca",
+    "li: 📍 Salamanca, Castilla y León",
+    "li: 🏛️ Pública"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana_universidad_de_salamanca__movil_claro",
+  "u": "https://nexus.aurzane.com/universidades/espana/universidad-de-salamanca/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 10831,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "table.inv-anos",
+   "thead",
+   "tr",
+   "th",
+   "tbody"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 610,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "p: Universidades/España/Salamanca/Universid",
+    "a: Universidades",
+    "a: España",
+    "a: Salamanca",
+    "span: USAL",
+    "h1: Universidad de Salamanca",
+    "li: 📍 Salamanca, Castilla y León",
+    "li: 🏛️ Pública"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "nexus_aurzane_com_universidades_espana_universidad_de_salamanca__movil_oscuro",
+  "u": "https://nexus.aurzane.com/universidades/espana/universidad-de-salamanca/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 10831,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [
+   "table.inv-anos",
+   "thead",
+   "tr",
+   "th",
+   "tbody"
+  ],
+  "rotas": [],
+  "imgs": 2,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(20, 27, 24)",
+  "contraste": {
+   "revisados": 610,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 18,
+   "ejImg": [
+    "p: Universidades/España/Salamanca/Universid",
+    "a: Universidades",
+    "a: España",
+    "a: Salamanca",
+    "span: USAL",
+    "h1: Universidad de Salamanca",
+    "li: 📍 Salamanca, Castilla y León",
+    "li: 🏛️ Pública"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_alquiler_por_municipio__escritorio_claro",
+  "u": "https://build.aurzane.com/alquiler-por-municipio/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2930,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 158,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: BUILD/Precio del alquiler por municipio",
+    "a: BUILD",
+    "span: 🔑 Datos oficiales del INE",
+    "h1: ¿Cuánto ha subido el alquiler en tu muni",
+    "span: en tu municipio?",
+    "p: Escribe tu municipio y te mostramos cuán",
+    "li: 🏙️ Más de 700 municipios",
+    "li: 📈 Último año, 5 años y desde 2015"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_alquiler_por_municipio__escritorio_oscuro",
+  "u": "https://build.aurzane.com/alquiler-por-municipio/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2928,
+  "ancho": 1510,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "a.az-btn",
+   "svg",
+   "circle",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 1120,
+  "anchoUtilPct": 78,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 158,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: BUILD/Precio del alquiler por municipio",
+    "a: BUILD",
+    "span: 🔑 Datos oficiales del INE",
+    "h1: ¿Cuánto ha subido el alquiler en tu muni",
+    "span: en tu municipio?",
+    "p: Escribe tu municipio y te mostramos cuán",
+    "li: 🏙️ Más de 700 municipios",
+    "li: 📈 Último año, 5 años y desde 2015"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_alquiler_por_municipio__movil_claro",
+  "u": "https://build.aurzane.com/alquiler-por-municipio/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 4781,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 140,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: BUILD/Precio del alquiler por municipio",
+    "a: BUILD",
+    "span: 🔑 Datos oficiales del INE",
+    "h1: ¿Cuánto ha subido el alquiler en tu muni",
+    "span: en tu municipio?",
+    "p: Escribe tu municipio y te mostramos cuán",
+    "li: 🏙️ Más de 700 municipios",
+    "li: 📈 Último año, 5 años y desde 2015"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "build_aurzane_com_alquiler_por_municipio__movil_oscuro",
+  "u": "https://build.aurzane.com/alquiler-por-municipio/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 4777,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 0,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(24, 28, 27)",
+  "contraste": {
+   "revisados": 140,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 9,
+   "ejImg": [
+    "p: BUILD/Precio del alquiler por municipio",
+    "a: BUILD",
+    "span: 🔑 Datos oficiales del INE",
+    "h1: ¿Cuánto ha subido el alquiler en tu muni",
+    "span: en tu municipio?",
+    "p: Escribe tu municipio y te mostramos cuán",
+    "li: 🏙️ Más de 700 municipios",
+    "li: 📈 Último año, 5 años y desde 2015"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes_oa_W7134041508__escritorio_claro",
+  "u": "https://aurzane.com/biblioteca/recientes/oa-W7134041508/",
+  "v": "escritorio",
+  "t": "claro",
+  "alto": 2011,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 84,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Libros abiertos y estudios recientes",
+    "div: Libro abierto · CC BY-NC · 100+ páginas",
+    "h1: Manual de detección y actuación ante la ",
+    "p: Beatriz Benavente, Noemí Pereda, 2026",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes_oa_W7134041508__escritorio_oscuro",
+  "u": "https://aurzane.com/biblioteca/recientes/oa-W7134041508/",
+  "v": "escritorio",
+  "t": "oscuro",
+  "alto": 2011,
+  "ancho": 1554,
+  "W": 1440,
+  "fuera": [
+   "div.az-acc",
+   "button.az-btn",
+   "svg",
+   "path",
+   "path"
+  ],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 1280,
+  "anchoUtilPct": 89,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 84,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Libros abiertos y estudios recientes",
+    "div: Libro abierto · CC BY-NC · 100+ páginas",
+    "h1: Manual de detección y actuación ante la ",
+    "p: Beatriz Benavente, Noemí Pereda, 2026",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes_oa_W7134041508__movil_claro",
+  "u": "https://aurzane.com/biblioteca/recientes/oa-W7134041508/",
+  "v": "movil",
+  "t": "claro",
+  "alto": 3675,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "claro",
+  "fondo": "rgb(242, 241, 237)",
+  "contraste": {
+   "revisados": 64,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Libros abiertos y estudios recientes",
+    "div: Libro abierto · CC BY-NC · 100+ páginas",
+    "h1: Manual de detección y actuación ante la ",
+    "p: Beatriz Benavente, Noemí Pereda, 2026",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ },
+ {
+  "id": "aurzane_com_biblioteca_recientes_oa_W7134041508__movil_oscuro",
+  "u": "https://aurzane.com/biblioteca/recientes/oa-W7134041508/",
+  "v": "movil",
+  "t": "oscuro",
+  "alto": 3633,
+  "ancho": 390,
+  "W": 390,
+  "fuera": [],
+  "rotas": [],
+  "imgs": 1,
+  "solapes": [],
+  "anchoUtil": 358,
+  "anchoUtilPct": 92,
+  "tema": "oscuro",
+  "fondo": "rgb(18, 37, 31)",
+  "contraste": {
+   "revisados": 63,
+   "bajos": 0,
+   "ej": [],
+   "sobreImagen": 11,
+   "ejImg": [
+    "a: Libros abiertos y estudios recientes",
+    "div: Libro abierto · CC BY-NC · 100+ páginas",
+    "h1: Manual de detección y actuación ante la ",
+    "p: Beatriz Benavente, Noemí Pereda, 2026",
+    "h2: ¿No sabes qué leer? Pregúntale al librer",
+    "p: Cuéntale qué te pasa, qué te gusta o par",
+    "button: Algo para la ansiedad",
+    "button: Un regalo para mi madre"
+   ]
+  },
+  "err": []
+ }
+]
