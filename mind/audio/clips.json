@@ -187,5 +187,12 @@
   "voz": "Achernar",
   "seg": 7.9,
   "tempo": 0.9
+ },
+ "addaa3cc4b9c": {
+  "texto": "Imagina un lugar donde te sientas en calma y a salvo. Puede ser real o inventado: una playa, un bosque, una habitación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 11.3,
+  "tempo": 0.9
  }
 }
