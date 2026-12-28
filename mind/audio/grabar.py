@@ -29,11 +29,11 @@ meta = json.load(open(META, encoding='utf-8')) if os.path.exists(META) else {}
 def guion(slug):
     req = urllib.request.Request(BASE + slug + '/', headers={'User-Agent': 'AURZANE-audio/1.0'})
     for _ in range(4):   # la página puede estar a medio escribir si el parche la está tocando: se reintenta
-        s = urllib.request.urlopen(urllib.request.Request(BASE + slug + '/?r=' + str(time.time()), headers={'User-Agent': 'AURZANE-audio/1.0'}), timeout=60).read().decode('utf-8')
+        s = urllib.request.urlopen(urllib.request.Request(BASE + slug + '/', headers={'User-Agent': 'Mozilla/5.0 (AURZANE-audio)'}), timeout=60).read().decode('utf-8')
         mg = re.search(r'GUIA\s*=\s*(\{.*?\});', s, re.S)
         if mg: break
         time.sleep(20)
-    if not mg: raise RuntimeError('sin GUIA en ' + slug)
+    if not mg: print('  sin GUIA en', slug, '(la web no respondió bien); se salta en esta pasada', flush=True); return None, []
     g = json.loads(mg.group(1))
     tx = []
     if g.get('inicio'): tx.append(g['inicio'])
@@ -103,6 +103,7 @@ MOTOR = os.environ.get('MOTOR', 'gemini')   # un solo motor para todo, para que 
 mapa, por_ej, sin_cupo, GUIAS = {}, {}, False, {}
 for slug in SLUGS:
     g, textos = guion(slug)
+    if g is None: continue
     GUIAS[slug] = g
     falta = [t for t in textos if h(t) not in meta]
     print(f'{slug}: {len(textos)} frases, faltan {len(falta)}', flush=True)
