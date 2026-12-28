@@ -23,6 +23,21 @@ def html_tecnica(t):
 
 
 CSS_EXTRA = '''
+/* 28/12/2026: más ancho y cada parte de la técnica con su color (antes era texto plano) */
+.tc-cap{max-width:980px!important}
+.tc-cap .dentro h4{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:.85rem;margin:20px 0 8px}
+.tc-cap .dentro h4:nth-of-type(3n+1){background:#A9C6F5;color:#16356b}
+.tc-cap .dentro h4:nth-of-type(3n+2){background:#F2D06B;color:#4d3900}
+.tc-cap .dentro h4:nth-of-type(3n+3){background:#F5A05A;color:#5a2806}
+.tc-cap .dentro h4+ul,.tc-cap .dentro h4+ol,.tc-cap .dentro h4+p{margin:0 0 6px;padding:12px 16px 12px 34px;border-radius:12px}
+.tc-cap .dentro h4:nth-of-type(3n+1)+*{background:color-mix(in srgb,#A9C6F5 18%,transparent);border-left:4px solid #2457B0}
+.tc-cap .dentro h4:nth-of-type(3n+2)+*{background:color-mix(in srgb,#F2D06B 20%,transparent);border-left:4px solid #7A5B00}
+.tc-cap .dentro h4:nth-of-type(3n+3)+*{background:color-mix(in srgb,#F5A05A 18%,transparent);border-left:4px solid #A84B0C}
+.tc-cap .dentro h4+p{padding-left:16px}
+.tc-cap:nth-of-type(4n+1)>summary .n{background:#2457B0}.tc-cap:nth-of-type(4n+2)>summary .n{background:#7A5B00}
+.tc-cap:nth-of-type(4n+3)>summary .n{background:#A84B0C}.tc-cap:nth-of-type(4n+4)>summary .n{background:#6A41C4}
+.gw-idx{max-width:1320px}
+
 .tc-aviso{max-width:760px;margin:22px auto 0;padding:16px 20px;border-radius:14px;background:var(--cl);border-left:5px solid var(--ac);font:500 .95rem/1.55 Manrope,sans-serif;color:var(--ti)}
 .tc-cap{max-width:760px;margin:14px auto;border:1px solid color-mix(in srgb,var(--ac) 25%,transparent);border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--cl) 45%,transparent)}
 .tc-cap>summary{cursor:pointer;list-style:none;display:flex;gap:16px;align-items:center;padding:16px 20px;font:500 1.35rem/1.25 Newsreader,serif;color:var(--ti)}
