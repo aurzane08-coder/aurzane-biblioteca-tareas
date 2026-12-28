@@ -128,7 +128,7 @@ def redactar_es(titulo, tema, nota):
     intro = ia_json(REGLAS + f'\nGuía «{titulo}». Capítulos: {[c["titulo"] for c in caps]}. Devuelve JSON con "introduccion" (3 párrafos que expliquen para quién es, qué va a conseguir y cómo usarla) '
                     'y "conclusion" (8 ideas clave, una frase cada una).') or {}
     g = {'slug': sl, 'idioma': 'es', 'par': '', 'tema': tema, 'tipo': 'Guía práctica', 'publico': 'Para todos', 'titulo': titulo,
-         'subtitulo': p.get('subtitulo', ''), 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'fecha': time.strftime('%Y-%m-%d'),
+         'subtitulo': p.get('subtitulo', ''), 'autor': {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'fecha': time.strftime('%Y-%m-%d'),
          'introduccion': intro.get('introduccion', []), 'capitulos': caps, 'conclusion': intro.get('conclusion', []), 'contra': p.get('contra', ''),
          'pausas': p.get('pausas', []), 'ayuda': bool(p.get('ayuda')), 'fuentes': fuentes, 'palabras_clave': p.get('palabras_clave', []), 'borrador_ia': True}
     txt = json.dumps(g, ensure_ascii=False, indent=1).replace('—', ', ').replace('–', ', ')
@@ -160,7 +160,7 @@ def adaptar_en(g):
                     'use the well-known English wording of real quotes; Spanish sayings become an equivalent English saying with autor_frase "Proverb").\n'
                     + json.dumps({'introduccion': g['introduccion'], 'conclusion': g['conclusion'], 'pausas': g['pausas']}, ensure_ascii=False)) or {}
     e = dict(g); e.update({'slug': sl, 'idioma': 'en', 'par': g['slug'], 'titulo': t['titulo'], 'subtitulo': t.get('subtitulo', ''), 'contra': t.get('contra', ''),
-                           'publico': 'For everyone', 'tipo': 'Practical guide', 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Clinical psychologist'},
+                           'publico': 'For everyone', 'tipo': 'Practical guide', 'autor': {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Clinical psychologist'},
                            'capitulos': caps, 'introduccion': resto.get('introduccion', []), 'conclusion': resto.get('conclusion', []),
                            'pausas': resto.get('pausas', []), 'palabras_clave': t.get('palabras_clave', []), 'borrador_ia': True})
     open(ruta, 'w', encoding='utf-8').write(json.dumps(e, ensure_ascii=False, indent=1).replace('—', ', ').replace('–', ', '))

@@ -1013,7 +1013,7 @@ def pagina_articulo(a):
                      'mainEntityOfPage': {'@type': 'WebPage', '@id': url}}, ensure_ascii=False)
     pend_rev = revision_pendiente(a)
     if a.get('revision') == 'aprobada':
-        jl = jl[:-1] + ', "reviewedBy": {"@type": "Person", "name": "Adrián Sánchez Samaniego", "jobTitle": "Psicólogo clínico"}}'
+        jl = jl[:-1] + ', "reviewedBy": {"@type": "Person", "name": "Adrian Sánchez Samaniego", "jobTitle": "Psicólogo clínico"}}'
     rep = {'{{TITULO}}': html.escape(a['titulo']), '{{RESUMEN}}': html.escape(a['resumen']), '{{URL}}': url, '{{IMAGEN}}': html.escape(a.get('imagen') or 'https://aurzane.com/og-portada.jpg'),
            '{{JSONLD}}': jl.replace('</', '<\\/'), '{{HOST}}': host, '{{MUNDO}}': nombre, '{{TITULO_CORTO}}': html.escape(a['titulo'][:60] + ('…' if len(a['titulo']) > 60 else '')),
            '{{CATEGORIA}}': html.escape(a.get('categoria') or 'Divulgación'), '{{MINUTOS}}': str(max(2, round(len(cuerpo.split()) / 200))), '{{FECHA}}': html.escape(a['fecha']),
@@ -1026,7 +1026,7 @@ def pagina_articulo(a):
         h_ = h_.replace('<title>', '<meta name="robots" content="noindex, follow">\n<title>', 1)
         h_ = h_.replace(_aviso_ia, 'Artículo de divulgación redactado con ayuda de inteligencia artificial a partir de la fuente citada. Pendiente de revisión por el psicólogo clínico de AURZANE.')
     elif a.get('revision') == 'aprobada':
-        h_ = h_.replace(_aviso_ia, 'Artículo de divulgación redactado con ayuda de inteligencia artificial a partir de la fuente citada y revisado por Adrián Sánchez Samaniego' + ('.' if a.get('mundo') == 'build' else ', psicólogo clínico.'))
+        h_ = h_.replace(_aviso_ia, 'Artículo de divulgación redactado con ayuda de inteligencia artificial a partir de la fuente citada y revisado por Adrian Sánchez Samaniego' + ('.' if a.get('mundo') == 'build' else ', psicólogo clínico.'))
     os.makedirs(f'{OUT}/articulos-ai/{a["slug"]}', exist_ok=True)
     open(f'{OUT}/articulos-ai/{a["slug"]}/index.html', 'w', encoding='utf-8').write(h_)
 _ah = ESTADO.get('art_dia', {}) if isinstance(ESTADO.get('art_dia'), dict) else {}

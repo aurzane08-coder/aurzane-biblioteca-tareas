@@ -1,5 +1,5 @@
 """Versión web de las guías de autor (30/11/2026): mind.aurzane.com/guias/<slug>/ y la portada mind.aurzane.com/guias/.
-Mismo texto maestro que el PDF (guias-autor/textos/*.json), con la franja «Revisado por Adrián Sánchez Samaniego, psicólogo
+Mismo texto maestro que el PDF (guias-autor/textos/*.json), con la franja «Revisado por Adrian Sánchez Samaniego, psicólogo
 clínico», fotos reales citadas, recuadro de ayuda por países, fuentes, botón de descarga del PDF y enlace al test.
 Uso: python3 guias-autor/web.py  → guias-autor/web/ (se sube a mind.aurzane.com/public_html/guias/)"""
 import html, json, os, re, sys, datetime
@@ -142,7 +142,7 @@ def cabeza(titulo, desc, url, foto, extra=''):
 '''
 
 
-PIE = '''<footer><div class="wrap"><span>© 2026 Adrián Sánchez Samaniego y AURZANE · Todos los derechos reservados</span><span><a href="https://mind.aurzane.com/guias/">Guías</a><a href="https://mind.aurzane.com/">MIND</a><a href="https://aurzane.com/privacidad.html">Privacidad</a></span></div></footer>
+PIE = '''<footer><div class="wrap"><span>© 2026 Adrian Sánchez Samaniego y AURZANE · Todos los derechos reservados</span><span><a href="https://mind.aurzane.com/guias/">Guías</a><a href="https://mind.aurzane.com/">MIND</a><a href="https://aurzane.com/privacidad.html">Privacidad</a></span></div></footer>
 </body></html>'''
 
 
@@ -231,7 +231,7 @@ def indice(todas):
     h = [cabeza('Guías prácticas de psicología', desc, BASE, portada),
          f'<main class="gw"><style>{CSS % {"acento": "#41779E", "tinta": "#13243A", "claro": "#E3EDF5", "pizarra": "#4A6075", "portada": "#0F2533", "luz": "#DCEBF5"}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Colección de guías</span><h1>Guías prácticas de psicología</h1>'
-         f'<p class="sub">Una guía para cada resultado de nuestros tests: qué significa, qué puedes notar, qué hacer esta semana y cuándo pedir ayuda. Escritas y revisadas por Adrián Sánchez Samaniego, psicólogo clínico.</p></div></section>',
+         f'<p class="sub">Una guía para cada resultado de nuestros tests: qué significa, qué puedes notar, qué hacer esta semana y cuándo pedir ayuda. Escritas y revisadas por Adrian Sánchez Samaniego, psicólogo clínico.</p></div></section>',
          '<div class="gw-idx">']
     for tema, nombre in GRUPOS:
         xs = [x for x in todas if x['tema'] == tema]

@@ -52,7 +52,7 @@ def cabeza(titulo, desc, url, url_es, foto, extra=''):
 '''
 
 
-PIE = '''<footer><div class="wrap"><span>© 2026 Adrián Sánchez Samaniego and AURZANE · All rights reserved</span><span><a href="https://mind.aurzane.com/en/guides/">Guides</a><a href="https://mind.aurzane.com/en/">MIND</a><a href="https://aurzane.com/privacidad.html">Privacy</a></span></div></footer>
+PIE = '''<footer><div class="wrap"><span>© 2026 Adrian Sánchez Samaniego and AURZANE · All rights reserved</span><span><a href="https://mind.aurzane.com/en/guides/">Guides</a><a href="https://mind.aurzane.com/en/">MIND</a><a href="https://aurzane.com/privacidad.html">Privacy</a></span></div></footer>
 </body></html>'''
 
 
@@ -125,7 +125,7 @@ def indice(todas):
     h = [cabeza('Practical psychology guides', desc, BASE, BASE_ES, portada),
          f'<main class="gw"><style>{W.CSS % {"acento": "#41779E", "tinta": "#13243A", "claro": "#E3EDF5", "pizarra": "#4A6075", "portada": "#0F2533", "luz": "#DCEBF5"}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Guide collection</span><h1>Practical psychology guides</h1>'
-         f'<p class="sub">A guide for each result of our tests: what it means, what you may notice, what to do this week and when to ask for help. Written and reviewed by Adrián Sánchez Samaniego, clinical psychologist.</p></div></section>',
+         f'<p class="sub">A guide for each result of our tests: what it means, what you may notice, what to do this week and when to ask for help. Written and reviewed by Adrian Sánchez Samaniego, clinical psychologist.</p></div></section>',
          '<div class="gw-idx">']
     for tema, nombre in GRUPOS:
         xs = [x for x in todas if x['tema'] == tema]

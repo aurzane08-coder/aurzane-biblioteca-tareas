@@ -46,13 +46,13 @@ def pagina(g, todos):
     css = Wb.CSS % {"acento": "#3F6E8C", "tinta": "#13243A", "claro": "#E6EEF4", "pizarra": "#4A6075", "portada": velo, "luz": luz}
     url = BASE + g['slug'] + '/'
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['titulo'] + ': técnicas clínicas', 'description': g['entrada'][:158], 'image': foto, 'inLanguage': 'es',
-          'author': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego', 'jobTitle': 'Psicólogo clínico'}, 'audience': {'@type': 'Audience', 'audienceType': 'Profesionales de la psicología'},
+          'author': {'@type': 'Person', 'name': 'Adrian Sánchez Samaniego', 'jobTitle': 'Psicólogo clínico'}, 'audience': {'@type': 'Audience', 'audienceType': 'Profesionales de la psicología'},
           'publisher': {'@type': 'Organization', 'name': 'AURZANE', 'url': 'https://aurzane.com/'}, 'mainEntityOfPage': url}
     h = [Wb.cabeza(g['titulo'], g['entrada'][:158], url, foto, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>').replace('| AURZANE MIND', '| Técnicas clínicas · AURZANE MIND'),
          f'<main class="gw"><style>{css}{CSS_EXTRA}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(foto)}\')"><div class="in"><span class="tipo">Técnicas clínicas · Para profesionales</span>'
          f'<h1>{e(g["titulo"])}</h1><p class="sub">{e(g["entrada"])}</p></div>' + (f'<span class="credito">Foto: {e(cred)}</span>' if cred else '') + '</section>',
-         '<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Redactado por Adrián Sánchez Samaniego, psicólogo clínico</b>'
+         '<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Redactado por Adrian Sánchez Samaniego, psicólogo clínico</b>'
          '<small>Edición 2026 · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
          '<div class="tc-aviso"><b>Material de consulta para profesionales de la psicología.</b> Resume técnicas con eficacia estudiada para orientar la práctica; '
          'no sustituye la formación reglada ni la supervisión clínica, y cada técnica debe adaptarse a la evaluación de cada caso.</div>']
@@ -63,7 +63,7 @@ def pagina(g, todos):
     h.append('<section class="gw-rel"><h2>Otros grupos de técnicas</h2><div class="gw-tarjetas">'
              + ''.join(f'<a class="gw-tarjeta" href="/tecnicas-clinicas/{x["slug"]}/" style="background-image:url(\'{e(x["_foto"])}\')"><div><small>{len(x["tecnicas"])} técnicas</small><b>{e(x["titulo"])}</b></div></a>' for x in otros)
              + '</div></section>'
-             '<p class="gw-der" style="max-width:760px;margin:10px auto 40px;padding:0 20px">Texto de Adrián Sánchez Samaniego, psicólogo clínico. © 2026 Adrián Sánchez Samaniego y AURZANE. Todos los derechos reservados.</p></main>' + Wb.PIE)
+             '<p class="gw-der" style="max-width:760px;margin:10px auto 40px;padding:0 20px">Texto de Adrian Sánchez Samaniego, psicólogo clínico. © 2026 Adrian Sánchez Samaniego y AURZANE. Todos los derechos reservados.</p></main>' + Wb.PIE)
     return '\n'.join(h)
 
 
@@ -73,7 +73,7 @@ def indice(todos, portada, cred):
     n = sum(len(g['tecnicas']) for g in todos)
     h = [Wb.cabeza('Técnicas clínicas para profesionales', desc, BASE, portada), f'<main class="gw"><style>{css}{CSS_EXTRA}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Para profesionales de la psicología</span>'
-         f'<h1>Técnicas clínicas</h1><p class="sub">{(n // 10) * 10}+ técnicas con eficacia estudiada, explicadas para aplicarlas en consulta: qué son, cuándo se usan, cómo se hacen paso a paso y de dónde vienen. Redactadas por Adrián Sánchez Samaniego, psicólogo clínico.</p></div>'
+         f'<h1>Técnicas clínicas</h1><p class="sub">{(n // 10) * 10}+ técnicas con eficacia estudiada, explicadas para aplicarlas en consulta: qué son, cuándo se usan, cómo se hacen paso a paso y de dónde vienen. Redactadas por Adrian Sánchez Samaniego, psicólogo clínico.</p></div>'
          + (f'<span class="credito">Foto: {e(cred)}</span>' if cred else '') + '</section>',
          '<div class="tc-aviso">Material de consulta gratuito para profesionales. No sustituye la formación reglada ni la supervisión clínica.</div>',
          '<div class="gw-idx"><div class="gw-tarjetas" style="margin-top:26px">']

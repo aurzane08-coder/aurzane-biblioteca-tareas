@@ -4,7 +4,7 @@ Los usa legal/gen.py. Actualizados el 16/11/2026 con AURZANE ID, Guardados, bibl
 Si cambia una función que trate datos, actualiza aquí el apartado y la fecha."""
 
 FECHA = '16 de noviembre de 2026'
-TITULAR = 'Adrián Mauricio Sánchez Samaniego'
+TITULAR = 'Adrian Mauricio Sánchez Samaniego'
 DOMICILIO = 'Avenida de Portugal, 173, 37006 Salamanca (España)'
 NIF = 'Z5464099V'
 CORREO = '<a href="mailto:hola@aurzane.com">hola@aurzane.com</a>'

@@ -2,7 +2,7 @@
 
 Última actualización: 1 de diciembre de 2026
 
-**Responsable:** Adrián Sánchez Samaniego (AURZANE). Domicilio: Avenida de Portugal 173, piso 3.º A, 37006 Salamanca (España). NIE: Z5464099V. Contacto: hola@aurzane.com.
+**Responsable:** Adrian Sánchez Samaniego (AURZANE). Domicilio: Avenida de Portugal 173, piso 3.º A, 37006 Salamanca (España). NIE: Z5464099V. Contacto: hola@aurzane.com.
 
 ## Qué datos tratamos y para qué
 

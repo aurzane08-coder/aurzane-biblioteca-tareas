@@ -1,6 +1,6 @@
 # Encargo: guías temáticas AURZANE (español e inglés)
 
-Escribes guías para AURZANE MIND, firmadas por Adrián Sánchez Samaniego, psicólogo clínico. Son guías largas, rigurosas y prácticas para todo el público: alguien sin formación en psicología tiene que entenderlas y poder aplicarlas desde el primer día, y un profesional no tiene que encontrar nada incorrecto.
+Escribes guías para AURZANE MIND, firmadas por Adrian Sánchez Samaniego, psicólogo clínico. Son guías largas, rigurosas y prácticas para todo el público: alguien sin formación en psicología tiene que entenderlas y poder aplicarlas desde el primer día, y un profesional no tiene que encontrar nada incorrecto.
 
 ## Qué entregar por cada guía
 1. `guias-autor/tematicas/es/<slug>.json` (español de España, comprensible en Latinoamérica).
@@ -19,7 +19,7 @@ Ruta absoluta del repositorio: /home/claude/aurzane-biblioteca-tareas. No hagas 
   "publico": "Para todos",
   "titulo": "Calma la ansiedad en 4 semanas",
   "subtitulo": "Una frase de 15 a 25 palabras que diga qué consigue quien la lea.",
-  "autor": {"nombre": "Adrián Sánchez Samaniego", "rol": "Psicólogo clínico"},
+  "autor": {"nombre": "Adrian Sánchez Samaniego", "rol": "Psicólogo clínico"},
   "fecha": "2026-12-22",
   "introduccion": ["párrafo", "párrafo", "párrafo"],
   "capitulos": [

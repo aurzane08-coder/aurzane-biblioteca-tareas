@@ -8,7 +8,7 @@ import generar as G
 AQUI = G.AQUI
 SAL = os.path.join(G.SAL, 'ebooks')
 ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI']
-AUTOR = {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}
+AUTOR = {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Psicólogo clínico'}
 
 # paleta propia de los ebooks de cuidadores: verde azulado sereno; solo paisajes (a Adrian no le gustan los retratos)
 G.TEMAS.setdefault('cuidadores', {'acento': '#2F7A6E', 'tinta': '#10292A', 'claro': '#E3F1EE', 'pizarra': '#46605B',

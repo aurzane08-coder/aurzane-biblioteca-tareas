@@ -71,7 +71,7 @@ def importar(docx, slug, tema):
         h = re.sub(r'<colgroup>.*?</colgroup>', '', h, flags=re.S); h = re.sub(r'(<table[^>]*?) style="width:[^"]*"', r'\1', h)
         tit = re.sub(r'^(Módulo\s+[IVXLC]+|[IVXLC]+|[A-H]|\d+)\.\s+', '', c['titulo'])   # el número del capítulo ya lo pone la plantilla
         if re.sub(r'<[^>]+>', '', h).strip(): capitulos.append({'titulo': tit[:1].upper() + tit[1:], 'html': h})
-    return {'slug': slug, 'titulo': titulo, 'subtitulo': subt, 'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'},
+    return {'slug': slug, 'titulo': titulo, 'subtitulo': subt, 'autor': {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Psicólogo clínico'},
             'tipo': 'Compendio clínico para profesionales', 'coleccion': 'Compendios clínicos AURZANE', 'tema': tema, 'mundo': 'mind',
             'fecha': os.environ.get('FECHA_CUADERNO', '2027-01-01'), 'fotos_capitulos': True, 'pausas': [{'tras': 3}, {'tras': 7}],
             'introduccion': intro[:4] or [f'{titulo}: compendio de técnicas para profesionales de la psicología clínica.'],

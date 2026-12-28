@@ -34,7 +34,7 @@ def bloque(guias, titulo):
     tarjetas = ''.join(
         f'<a class="azg-t" href="https://mind.aurzane.com/guias/{E(g["slug"])}/" style="background-image:url(\'{E(g["foto"])}\')" data-e="{E(g.get("etiqueta"))}" data-t="{E(g["titulo"])}">'
         f'<div><small>{E(g.get("nivel"))}</small><b>{E(g["titulo"])}</b></div></a>' for g in guias)
-    return (ABRE + f'<section class="azg wrap" id="azg"><h2>{E(titulo)}</h2><p>Escritas y revisadas por Adrián Sánchez Samaniego, psicólogo clínico. '
+    return (ABRE + f'<section class="azg wrap" id="azg"><h2>{E(titulo)}</h2><p>Escritas y revisadas por Adrian Sánchez Samaniego, psicólogo clínico. '
             'Qué significa cada resultado, qué hacer esta semana y cuándo pedir ayuda. También en PDF.</p>'
             f'<div class="azg-g">{tarjetas}</div></section>' + CSS + JS + CIERRA)
 

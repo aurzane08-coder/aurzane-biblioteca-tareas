@@ -363,7 +363,7 @@ def guias_propias():
     el = (el + [g for g in gs if g not in el])[:8]
     n = len(gs) // 10 * 10
     tarj = ''.join(f'<a class="guia-p" href="https://mind.aurzane.com/guias/{E(g["slug"])}/" style="background-image:url(\'{E(g["foto"])}\')"><span><small>{E(g.get("nivel") or "Guía práctica")}</small><b>{E(g["titulo"])}</b></span></a>' for g in el)
-    return (f'<section class="sec guias-propias"><h2>Guías de AURZANE</h2><p class="nota">Escritas y revisadas por Adrián Sánchez Samaniego, psicólogo clínico. '
+    return (f'<section class="sec guias-propias"><h2>Guías de AURZANE</h2><p class="nota">Escritas y revisadas por Adrian Sánchez Samaniego, psicólogo clínico. '
             f'Qué significa tu resultado en cada test, qué hacer esta semana y cuándo pedir ayuda. Gratis y en PDF.</p><div class="guias-rej">{tarj}</div>'
             f'<p><a class="mas" style="display:inline-block" href="https://mind.aurzane.com/guias/">Ver las {n}+ guías</a></p></section>')
 

@@ -136,7 +136,7 @@ if '<main class="article wrap">' in plantilla:
     leg = ''.join(f'<li><a href="https://aurzane.com/en/{en}">{E(hechas[en].split("|")[0].strip())}</a></li>' for es, en in PAGS if en in hechas)
     main = ('\n  <div class="tema-hero az-con-foto" style="--foto:url(&quot;https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop&quot;)">'
             '<span class="art-eyebrow">AURZANE</span><h1 class="art-title">Psychology, learning and wellbeing, backed by science</h1>'
-            '<p class="art-resumen">Free tests, guides, articles and tools, created and reviewed by Adrián Sánchez Samaniego, clinical psychologist. '
+            '<p class="art-resumen">Free tests, guides, articles and tools, created and reviewed by Adrian Sánchez Samaniego, clinical psychologist. '
             'Most of AURZANE is in Spanish; this page brings together everything that is available in English.</p>'
             '<small class="az-credito">Photo: Unsplash</small></div>\n'
             f'  <div class="related" style="margin-top:28px">\n    <div class="related-grid">{tarjetas}</div>\n  </div>\n'
@@ -156,7 +156,7 @@ if '<main class="article wrap">' in plantilla:
     n = n.replace('</title>', '</title><link rel="canonical" href="https://aurzane.com/en/">' + alt('https://aurzane.com/', 'https://aurzane.com/en/'), 1)
     _ld = '<script type="application/ld+json">' + json.dumps(
         {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'AURZANE', 'url': 'https://aurzane.com/en/', 'inLanguage': 'en',
-         'publisher': {'@type': 'Person', 'name': 'Adrián Sánchez Samaniego', 'jobTitle': 'Clinical psychologist'}}, ensure_ascii=False) + '</script>'
+         'publisher': {'@type': 'Person', 'name': 'Adrian Sánchez Samaniego', 'jobTitle': 'Clinical psychologist'}}, ensure_ascii=False) + '</script>'
     n = re.sub(r'<script type="application/ld\+json">[\s\S]*?</script>', lambda x: _ld, n, count=1)
     if escribir(f'{WEB}/en/index.html', n): print('Portada en inglés publicada')
     t = remoto(f'cat {WEB}/index.html')

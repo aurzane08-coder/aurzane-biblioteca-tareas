@@ -4,13 +4,13 @@ En salud mental Google da mucho peso a quién firma el contenido (YMYL). Este pa
      y enlace al aviso legal; con datos estructurados de persona (sameAs ORCID);
   2. en cada página de mind.aurzane.com con la firma del psicólogo (tests, ejercicios…) añade el nombre enlazado a la página de
      autor y a ORCID, y un JSON-LD con reviewedBy;
-  3. en las guías de MIND y los artículos de aurzane.com, enlaza «Revisado por Adrián Sánchez Samaniego» a la página de autor.
+  3. en las guías de MIND y los artículos de aurzane.com, enlaza «Revisado por Adrian Sánchez Samaniego» a la página de autor.
 Copia previa de cada archivo cambiado en <web>/eliminar/autor-FECHA/. Uso: python3 - www < autor.py"""
 import os, re, sys, json, shutil, datetime
 base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www'))
 hoy = datetime.datetime.now().strftime('%Y%m%d-%H%M')
 ORCID = 'https://orcid.org/0009-0003-1626-8749'
-NOMBRE = 'Adrián Sánchez Samaniego'
+NOMBRE = 'Adrian Sánchez Samaniego'
 URL_ES, URL_EN = 'https://aurzane.com/autor/', 'https://aurzane.com/en/author/'
 PERSONA = {'@type': 'Person', '@id': URL_ES + '#persona', 'name': NOMBRE, 'jobTitle': 'Psicólogo clínico', 'url': URL_ES,
            'sameAs': [ORCID], 'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad del Azuay'},
@@ -133,7 +133,7 @@ n['paginas'] += guardar('aurzane.com', os.path.join(web_a, 'autor', 'index.html'
 n['paginas'] += guardar('aurzane.com', os.path.join(web_a, 'en', 'author', 'index.html'), pagina(T['en']))
 
 RX_FIRMA = re.compile(r'(<aside class="firma"[^>]*>.*?)(</aside>)', re.S)
-RX_NOMBRE = re.compile(r'((?:Revisado por|Reviewed by|Revisto por) )(Adrián Sánchez Samaniego)(?!</a>)')
+RX_NOMBRE = re.compile(r'((?:Revisado por|Reviewed by|Revisto por) )(Adrian Sánchez Samaniego)(?!</a>)')
 web_m = os.path.join(base, 'mind.aurzane.com', 'public_html')
 
 
@@ -190,8 +190,9 @@ for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzan
     if not os.path.isdir(raiz): continue
     for ruta in recorrer(raiz):
         s = open(ruta, encoding='utf-8', errors='ignore').read()
-        if '1033-2023-2618464' not in s: continue
-        t = s.replace('Registro SENESCYT 1033-2023-2618464', 'ORCID 0009-0003-1626-8749')   # certificados de LEARN
+        if '1033-2023-2618464' not in s and 'Adrián' not in s: continue
+        t = s.replace('Adrián Sánchez', 'Adrian Sánchez').replace('Adrián Mauricio', 'Adrian Mauricio')   # 28/12/2026: su nombre va sin tilde
+        t = t.replace('Registro SENESCYT 1033-2023-2618464', 'ORCID 0009-0003-1626-8749')   # certificados de LEARN
         t = RX_SEN.sub('', t)
         if ruta.endswith('sobre-aurzane.html') and 'data-az="autor-orcid"' not in t:
             t = t.replace('es el responsable de AURZANE.</p>', 'es el responsable de AURZANE. <span data-az="autor-orcid">Perfil verificable en '

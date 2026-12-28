@@ -146,7 +146,7 @@ def main(docx):
         previo = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
         d = dict(previo)
         d.update({'slug': g[1].split('/')[-1], 'tema': g[2], 'nivel': g[3], 'rango': g[4], 'test': g[5], 'titulo_original': titulo,
-                  'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico',
+                  'autor': {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Psicólogo clínico',
                             'bio': 'Psicólogo clínico con experiencia en adolescentes, adultos y personas mayores, en evaluación psicológica y en orientación. Creador de AURZANE, un proyecto de psicología y aprendizaje con base científica.'},
                   'capitulos': [{'titulo': APARTADOS[k - 1], 'html': a_html(ap[k])} for k in sorted(ap) if 1 <= k <= 6]})
         d.setdefault('titulo', g[3]); d.setdefault('fecha', '2026-11-30')
@@ -177,7 +177,7 @@ def ejercicios(docx):
         f = os.path.join(TXT, slug + '.json')
         d = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
         d.update({'slug': slug, 'tema': tema, 'nivel': nivel, 'rango': '', 'test': 'Ejercicios', 'tipo': 'Ejercicios prácticos', 'compacta': True, 'ayuda': True,
-                  'autor': {'nombre': 'Adrián Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'capitulos': caps})
+                  'autor': {'nombre': 'Adrian Sánchez Samaniego', 'rol': 'Psicólogo clínico'}, 'capitulos': caps})
         d.setdefault('titulo', nivel); d.setdefault('fecha', '2026-11-30')
         json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('ejercicios:', slug, len(caps), 'técnicas')

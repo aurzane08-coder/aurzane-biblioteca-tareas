@@ -7,7 +7,7 @@
 3. **Tests.** Son orientativos. No son un diagnóstico.
 4. **Cuenta.** Eres responsable de tu contraseña. Puedes borrar tu cuenta cuando quieras.
 5. **Uso correcto.** No está permitido copiar el catálogo de forma masiva, usar la app para fines ilegales ni intentar dañar el servicio.
-6. **Contenido de AURZANE.** Textos, guías, tests propios y diseño son de Adrián Sánchez Samaniego y AURZANE. Las fotos son de terceros con su licencia y se citan en la app.
+6. **Contenido de AURZANE.** Textos, guías, tests propios y diseño son de Adrian Sánchez Samaniego y AURZANE. Las fotos son de terceros con su licencia y se citan en la app.
 7. **IA.** Las respuestas del asistente las genera una inteligencia artificial y pueden equivocarse.
 8. **Cambios.** Si cambiamos estos términos te avisaremos en la app.
 9. **Ley y jurisdicción.** Ley española. Si eres consumidor, también te protegen las leyes de tu país.
