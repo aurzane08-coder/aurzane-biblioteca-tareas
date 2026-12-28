@@ -1,14 +1,14 @@
 # Huecos de búsqueda en español · 2026-12
 
-Búsquedas reales sugeridas por Google en ES, MX, CO: 9672 distintas a partir de 25 arranques.
+Búsquedas reales sugeridas por Google en ES, MX, CO: 9671 distintas a partir de 25 arranques.
 Demanda: cuanto más arriba y en más países la sugiere Google, más gente la escribe (no es un número de búsquedas exacto).
 
-> Competencia sin medir: falta la clave BRAVE_API_KEY en GitHub (Settings > Secrets). Sin ella solo se mide la demanda.
+> Competencia sin medir: falta la clave SERPER_API_KEY (o BRAVE_API_KEY) en GitHub (Settings > Secrets). Sin ella solo se mide la demanda.
 
 
 ## Lo más buscado por tipo
 
-### App o herramienta (2607 búsquedas)
+### App o herramienta (2605 búsquedas)
 
 - app para notas · co es mx · demanda 42
 - app para transcribir audio a texto gratis · co es mx · demanda 42
@@ -26,7 +26,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - aplicacion para grabar pantalla · co es mx · demanda 41
 - pagina para leer libros gratis · co es mx · demanda 41
 
-### Conversor (591 búsquedas)
+### Conversor (589 búsquedas)
 
 - convertir jpg a pdf · co es mx · demanda 42
 - convertir a pdf · co es mx · demanda 42
@@ -39,12 +39,12 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - traductor de espanol a ingles · co es mx · demanda 42
 - traductor de frances a espanol · co es mx · demanda 42
 - traductor de japones a espanol · co es mx · demanda 42
+- traductor de portugues a espanol · co es mx · demanda 42
 - convertir numeros a letras · co es mx · demanda 41
 - traductor de documentos · co es mx · demanda 41
 - traductor de ruso a espanol · co es mx · demanda 41
-- traductor de ucraniano a espanol · co es mx · demanda 41
 
-### Calculadora (1740 búsquedas)
+### Calculadora (1741 búsquedas)
 
 - calculadora de dias · co es mx · demanda 42
 - calculadora de tiempo · co es mx · demanda 42
@@ -62,7 +62,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - cuanto cuesta gta 6 · co es mx · demanda 41
 - cuanto cuesta hbo · co es mx · demanda 41
 
-### Simulador o test (812 búsquedas)
+### Simulador o test (813 búsquedas)
 
 - simulador de vuelo · co es mx · demanda 42
 - test de velocidad · co es mx · demanda 42
@@ -80,7 +80,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - test de mecanografia · co es mx · demanda 41
 - test de ovulacion · co es mx · demanda 41
 
-### Generador o plantilla (954 búsquedas)
+### Generador o plantilla (956 búsquedas)
 
 - generador de videos ia gratis · co es mx · demanda 42
 - generador de musica con ia gratis · co es mx · demanda 42
@@ -98,7 +98,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - generador de referencias apa · co es mx · demanda 40
 - plantilla de ahorro · co es mx · demanda 40
 
-### Comparador (323 búsquedas)
+### Comparador (324 búsquedas)
 
 - comparador de vuelos · co es mx · demanda 42
 - comparador de redstone · co es mx · demanda 42
@@ -116,7 +116,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - comparador de ofertas · co es mx · demanda 40
 - comparador de moviles · co es mx · demanda 39
 
-### Curso (288 búsquedas)
+### Curso (287 búsquedas)
 
 - curso gratis de japones · co es mx · demanda 42
 - curso gratis de unas · co es mx · demanda 42
@@ -134,7 +134,7 @@ Demanda: cuanto más arriba y en más países la sugiere Google, más gente la e
 - curso gratis de aleman · co es mx · demanda 38
 - curso gratis de barberia · co es mx · demanda 38
 
-### Trámite o guía (2357 búsquedas)
+### Trámite o guía (2356 búsquedas)
 
 - como hacer guacamole · co es mx · demanda 42
 - requisitos para donar sangre · co es mx · demanda 42
