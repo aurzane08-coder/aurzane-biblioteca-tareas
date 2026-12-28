@@ -178,8 +178,7 @@ def pagina(g, todas):
          + (f' · {e(g["nivel"])}' if not g.get('compacta') and g.get('nivel') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Revisado por {e(a["nombre"])}, {e(a.get("rol", "").lower())}</b>'
-         f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a>'
-         + (f' · DOI: <a href="https://doi.org/{e(ZEN[g["slug"]]["doi"])}">{e(ZEN[g["slug"]]["doi"])}</a>' if g['slug'] in ZEN else '') + '</small></span></div></div>',
+         f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
          '<article class="gw-cuerpo">',
          f'<div class="gw-acciones"><a class="gw-btn lleno" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a>'
          f'<a class="gw-btn" href="{url_test}">{"Ver los ejercicios" if g.get("compacta") else "Hacer el test"}</a></div>',
@@ -209,10 +208,14 @@ def pagina(g, todas):
         h.append('<section class="gw-cap" id="llevar"><h2>Para llevarte</h2><ul class="gw-llevar">' + ''.join(f'<li>{e(x)}</li>' for x in g['conclusion']) + '</ul></section>')
     fuentes = g.get('fuentes') or G.FUENTES.get(g.get('tema'), []) + G.FUENTES.get('_comun', [])
     _n = a['nombre'].split()
-    cita = f'{" ".join(_n[1:])}, {_n[0][0]}. ({fecha[:4]}). {g["titulo"]}. AURZANE. {url}'
+    doi = (ZEN.get(g['slug']) or {}).get('doi')   # 28/12/2026 (Adrian): el DOI va al final, en «Cómo citarla»
+    cita = f'{" ".join(_n[1:])}, {_n[0][0]}. ({fecha[:4]}). {g["titulo"]}. AURZANE. ' + (f'https://doi.org/{doi}' if doi else url)
+    derechos = ('Publicada con licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license">CC BY-NC-ND 4.0</a>. ' if doi
+                else 'Todos los derechos reservados. ')
     h.append(f'<section class="gw-cap" id="fuentes"><h2>Fuentes</h2><ol class="gw-fuentes">' + ''.join(f'<li>{e(x)}</li>' for x in fuentes) + '</ol>'
-             f'<p class="gw-der">Texto de {e(a["nombre"])}, {e(a.get("rol", "").lower())}. © {fecha[:4]} {e(a["nombre"])} y AURZANE. Todos los derechos reservados. '
-             f'Esta guía es informativa y no sustituye una evaluación ni un tratamiento profesional.<br>Cómo citarla: {e(cita)}</p></section></article>')
+             f'<p class="gw-der">Texto de {e(a["nombre"])}, {e(a.get("rol", "").lower())}. © {fecha[:4]} {e(a["nombre"])} y AURZANE. {derechos}'
+             f'Esta guía es informativa y no sustituye una evaluación ni un tratamiento profesional.<br>Cómo citarla: {e(cita)}'
+             + (f'<br>DOI: <a href="https://doi.org/{e(doi)}">{e(doi)}</a>' if doi else '') + '</p></section></article>')
     rel = [x for x in todas if x['tema'] == g['tema'] and x['slug'] != g['slug']][:6]
     if rel:
         h.append('<section class="gw-rel"><h2>Otras guías del mismo tema</h2><div class="gw-tarjetas">'
