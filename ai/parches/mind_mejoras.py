@@ -103,6 +103,20 @@ body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
 @media(max-width:760px){.az-tt-g{grid-template-columns:1fr;gap:12px}}
 [data-tema="oscuro"] .az-tt-gc h3,[data-tema="oscuro"] .az-tt-t small{color:var(--cs)}
 [data-tema="oscuro"] .az-tt-l a{background:color-mix(in srgb,var(--cs) 8%,var(--surface,#151a18))}
+.az-rf-l{display:grid;gap:12px}
+.az-rf{border-radius:16px;background:color-mix(in srgb,var(--cs) 16%,var(--surface,#fff));border:1px solid color-mix(in srgb,var(--cs) 55%,transparent);border-left:6px solid var(--c)!important;overflow:hidden}
+.az-rf>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:16px 20px;min-height:40px}
+.az-rf>summary::-webkit-details-marker{display:none}
+.az-rf>summary b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.3rem;color:var(--c)}
+.az-rf>summary span{font-size:.92rem;color:var(--text-dim)}
+.az-rf>summary::after{content:"Ver más";margin-left:auto;font-size:.82rem;font-weight:700;color:var(--c)}
+.az-rf[open]>summary::after{content:"Cerrar"}
+.az-rf-d{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px 18px}
+.az-rf-d>div{background:var(--surface,#fff);border-radius:12px;padding:14px 16px}
+.az-rf-d h4{margin:0 0 6px;font-size:.86rem;color:var(--c)}
+.az-rf-d p{margin:0;font-size:.92rem;line-height:1.55}
+@media(max-width:700px){.az-rf-d{grid-template-columns:1fr}}
+[data-tema="oscuro"] .az-rf>summary b,[data-tema="oscuro"] .az-rf-d h4,[data-tema="oscuro"] .az-rf>summary::after{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -243,6 +257,52 @@ def tests_inicio(s):
     return s[:m.start()] + h + s[m.end():]
 
 
+RASGOS = [
+ ('Extraversión', '#A84B0C', '#F5A05A', 'Cuánta energía sacas del contacto con la gente y de la actividad.',
+  'Buscas compañía, hablas con facilidad, te animan los planes con gente y sueles sentir entusiasmo.',
+  'Prefieres grupos pequeños, recargas energía a solas y piensas antes de hablar. No es lo mismo que timidez.',
+  'Cordialidad, gusto por estar con gente, asertividad, nivel de actividad, búsqueda de emociones y emociones positivas.',
+  'Encaja con trabajos de trato con personas y de liderazgo; quienes puntúan bajo suelen rendir muy bien en tareas que piden concentración larga.'),
+ ('Amabilidad', '#2f6b5a', '#9FD3C0', 'Tu tendencia a cooperar, confiar y preocuparte por los demás.',
+  'Cooperas, confías, te pones en el lugar del otro y evitas los conflictos innecesarios.',
+  'Eres más directo, competitivo y escéptico. Ayuda a negociar, a poner límites y a defender una postura.',
+  'Confianza, franqueza, altruismo, actitud conciliadora, modestia y sensibilidad hacia los demás.',
+  'Facilita el trabajo en equipo y las relaciones estables; muy alta, puede costar decir que no.'),
+ ('Responsabilidad', '#2457B0', '#A9C6F5', 'Orden, constancia y autodisciplina para cumplir lo que te propones.',
+  'Planificas, eres constante, cumples plazos y terminas lo que empiezas.',
+  'Eres más flexible y espontáneo; te cuestan las rutinas y dejar todo para el final es más probable.',
+  'Competencia, orden, sentido del deber, necesidad de logro, autodisciplina y reflexión antes de actuar.',
+  'De los cinco rasgos, es el que mejor predice el rendimiento en los estudios y en el trabajo (Poropat, 2009; Barrick y Mount, 1991).'),
+ ('Estabilidad emocional', '#6B5E40', '#E8DFC9', 'Cómo reaccionas al estrés y a las emociones difíciles.',
+  'Mantienes la calma bajo presión y te recuperas rápido de los contratiempos.',
+  'Sientes con más intensidad la preocupación, la tristeza o la irritación, y el estrés te afecta más.',
+  'Es el polo opuesto del neuroticismo, que incluye ansiedad, irritabilidad, tristeza, timidez social, impulsividad y vulnerabilidad al estrés.',
+  'Puntuar bajo no es un trastorno; la regulación emocional se puede entrenar, y los ejercicios guiados de MIND ayudan.'),
+ ('Apertura a la experiencia', '#6A41C4', '#C9B2F7', 'Curiosidad, imaginación y gusto por las ideas nuevas.',
+  'Te atraen el arte, las ideas, los viajes y probar cosas distintas; piensas de forma imaginativa.',
+  'Prefieres lo práctico, lo conocido y las formas de hacer que ya funcionan.',
+  'Imaginación, sensibilidad estética, atención a las emociones, gusto por lo nuevo, curiosidad intelectual y apertura en los valores.',
+  'Se relaciona con la creatividad y con carreras artísticas, de investigación y de innovación.'),
+]
+
+
+def rasgos_personalidad(s):
+    if 'data-az="rasgos-a-fondo"' in s: s = re.sub(r'\n  <section class="bloque" data-az="rasgos-a-fondo".*?</section>\n', '', s, flags=re.S)
+    i = s.find('Los cinco rasgos que vas a descubrir')
+    if i < 0: return s
+    k = s.find('</section>', i)
+    if k < 0: return s
+    tarj = ''.join(
+        f'<details class="az-rf" style="--c:{c};--cs:{cs}"><summary><b>{n}</b><span>{q}</span></summary>'
+        f'<div class="az-rf-d"><div><h4>Si puntúas alto</h4><p>{a}</p></div><div><h4>Si puntúas bajo</h4><p>{b}</p></div>'
+        f'<div class="az-rf-x"><h4>Qué incluye</h4><p>{fa}</p></div><div class="az-rf-x"><h4>Lo que dice la investigación</h4><p>{d}</p></div></div></details>'
+        for n, c, cs, q, a, b, fa, d in RASGOS)
+    sec = ('\n  <section class="bloque" data-az="rasgos-a-fondo" style="padding-top:0"><div class="wrap"><h2>Los cinco rasgos, a fondo</h2>'
+           '<p class="sub">Abre cada rasgo para ver qué significa puntuar alto o bajo, qué incluye y qué se sabe de él. Ningún extremo es mejor: los dos tienen ventajas.</p>'
+           f'<div class="az-rf-l">{tarj}</div></div></section>\n')
+    return s[:k + 10] + sec + s[k + 10:]
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -271,6 +331,7 @@ for ruta in paginas:
     # 2. guía del final: visible y ordenada en tarjetas (28/12/2026, Adrian: «hay casi cero información»; plegada no se veía)
     s = estructurar_guia(s)
     if '/ejercicios/' in ruta: s = s.replace('Este test forma parte de las herramientas gratuitas de AURZANE.', 'Este ejercicio forma parte de las herramientas gratuitas de AURZANE.')
+    if ruta.endswith('test-de-personalidad/index.html'): s = rasgos_personalidad(s)
     if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s)
     # 3. ejercicios: concordancia y voz grabada
     if '/ejercicios/' in ruta and 'GUIA' in s:
