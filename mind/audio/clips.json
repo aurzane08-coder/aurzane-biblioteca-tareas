@@ -173,5 +173,19 @@
   "voz": "Achernar",
   "seg": 8.5,
   "tempo": 0.9
+ },
+ "a99e6ef71907": {
+  "texto": "Siéntate o túmbate cómodo y cierra los ojos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 4.1,
+  "tempo": 0.9
+ },
+ "0c93b9451abc": {
+  "texto": "Respira despacio unas cuantas veces. Con cada espiración, suelta un poco más el cuerpo.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.9,
+  "tempo": 0.9
  }
 }
