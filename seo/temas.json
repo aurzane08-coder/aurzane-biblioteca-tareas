@@ -1,81 +1,5 @@
 [
  {
-  "consulta": "instituto tecnologico",
-  "titulo": "Elegir un instituto tecnológico: Carreras técnicas y salidas laborales",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "universidades en medellin",
-  "titulo": "Universidades en Medellín: guía definitiva para elegir carrera en Colombia",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "el cerebro y el mito del yo",
-  "titulo": "Neurociencia y psicología: cómo funciona el cerebro según la ciencia",
-  "mundo": "mind",
-  "test": "personalidad",
-  "oferta": "libros",
-  "pais": "COL",
-  "pais_nombre": "Colombia",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "volar sobre el pantano",
-  "titulo": "Reseña de Volar sobre el pantano: análisis y lecciones en Perú",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "PER",
-  "pais_nombre": "Perú",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 113, opción 5 (Perú). ",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "carreras universitarias en costa rica",
-  "titulo": "Cómo elegir carrera universitaria en Costa Rica: Guía y test vocacional",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "el camino de las lagrimas",
-  "titulo": "El duelo y el camino de las lágrimas: entender la pérdida y la resiliencia",
-  "mundo": "mind",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "CRI",
-  "pais_nombre": "Costa Rica",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-05"
- },
- {
-  "consulta": "los medios de comunicación y la familia",
-  "titulo": "Influencia de los medios de comunicación en la dinámica familiar",
-  "mundo": "mind",
-  "test": "",
-  "fecha": "2026-12-06"
- },
- {
-  "consulta": "licenciaturas en puebla",
-  "titulo": "Guía completa de licenciaturas en Puebla: oferta y orientación",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-06"
- },
- {
   "consulta": "licenciaturas lisboa",
   "titulo": "Estudiar en Portugal: guía de licenciaturas en Lisboa",
   "mundo": "nexus",
@@ -1854,5 +1778,85 @@
   "pais_nombre": "República Dominicana",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-27"
+ },
+ {
+  "consulta": "el niño el topo el zorro y el caballo libro",
+  "titulo": "Enseñanzas de El niño, el topo, el zorro y el caballo",
+  "mundo": "mind",
+  "test": "autocompasion",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "calculador de reformas",
+  "titulo": "Calculador de reformas: ¿Cómo planificar tu hogar?",
+  "mundo": "build",
+  "test": "",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "volar sobre el pantano resumen",
+  "titulo": "Resumen de Volar sobre el Pantano y Guía de Resiliencia Juvenil en USA",
+  "mundo": "learn",
+  "test": "resiliencia",
+  "oferta": "libros",
+  "pais": "USA",
+  "pais_nombre": "Estados Unidos (hispanohablantes)",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "la tregua mario benedetti resumen",
+  "titulo": "La Tregua de Mario Benedetti: Resumen Completo y Análisis Literario",
+  "mundo": "learn",
+  "test": "autoestima",
+  "oferta": "libros",
+  "pais": "USA",
+  "pais_nombre": "Estados Unidos (hispanohablantes)",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar o escribir al 988 (Estados Unidos, también en español). ",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "libros sobre duelo gratis",
+  "titulo": "Cómo afrontar el duelo en Argentina: lectura y guía de apoyo emocional",
+  "mundo": "mind",
+  "test": "depresion",
+  "oferta": "libros",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia temprana",
+  "titulo": "Manejo de emociones en adolescentes: herramientas prácticas para Argentina",
+  "mundo": "live",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "ARG",
+  "pais_nombre": "Argentina",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 135 (Argentina, Centro de Asistencia al Suicida). ",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "carreras en la utp panamá",
+  "titulo": "Carreras en la UTP: Guía completa para elegir tu ingeniería en Panamá",
+  "mundo": "nexus",
+  "test": "vocacional",
+  "oferta": "universidades",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-28"
+ },
+ {
+  "consulta": "habitos atómicos que es",
+  "titulo": "Hábitos atómicos: cómo aplicarlos para mejorar tu estudio y bienestar",
+  "mundo": "learn",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "PAN",
+  "pais_nombre": "Panamá",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2026-12-28"
  }
 ]
