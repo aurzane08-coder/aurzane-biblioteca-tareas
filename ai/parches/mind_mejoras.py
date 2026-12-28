@@ -152,6 +152,17 @@ details.az-desp>summary:focus-visible{outline:3px solid #A9C6F5;outline-offset:-
 .az-mp3-b{display:inline-flex;align-items:center;min-height:42px;padding:9px 18px;border-radius:999px;border:1px solid rgba(247,244,236,.4);color:#F7F4EC!important;font-weight:700;font-size:.86rem;text-decoration:none;white-space:nowrap}
 .az-mp3-b:hover{background:rgba(247,244,236,.1)}
 @media(max-width:860px){.az-mp3-c{grid-template-columns:1fr}}
+.az-cr-cab p{margin:-4px 0 14px;color:var(--text-dim);font-size:.93rem}
+.az-cr-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.az-cr-l a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;min-height:190px;padding:18px;border-radius:20px;text-decoration:none;color:#F7F4EC!important;overflow:hidden;box-shadow:0 20px 40px -30px rgba(10,20,40,.9);transition:transform .25s ease}
+.az-cr-l a:hover{transform:translateY(-3px)}
+.az-cr-g{background:#183D32 center/cover}
+.az-cr-t{background:radial-gradient(80% 100% at 100% 0%,rgba(169,198,245,.35),transparent 60%),linear-gradient(135deg,#12251F,#1b2f4a)}
+.az-cr-l small{font-size:.72rem;font-weight:700;opacity:.85}
+.az-cr-l b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.25rem;line-height:1.25}
+.az-cr-l span{font-size:.86rem;opacity:.85;line-height:1.4}
+#lista>a.scard:first-child{display:flex!important;flex-direction:column}
+#lista>a.scard:first-child .v4-foto{flex:1 1 auto;height:auto!important;min-height:280px;object-fit:cover}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -460,6 +471,68 @@ var p=document.querySelector('details[data-az="pleg-programas"]');if(p)document.
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mover);else mover();})();</script>"""
 
 
+# Enlaces cruzados (28/12/2026): ejercicio -> guías y test de su tema; test -> ejercicios recomendados
+OBJ_TEMA = {'dormir': 'sueno', 'ansiedad': 'ansiedad', 'estres': 'estres', 'concentracion': 'tdah', 'animo': 'depresion'}
+TEMA_TEST = {'ansiedad': ('test-de-ansiedad', 'Test de ansiedad'), 'estres': ('test-de-estres', 'Test de estrés'), 'depresion': ('test-de-depresion', 'Test de depresión'),
+             'tdah': ('test-de-tdah', 'Test de TDAH en adultos'), 'sueno': ('https://live.aurzane.com/test-de-sueno', 'Test de sueño')}
+TEST_OBJ = {'ansiedad': 'ansiedad', 'depresion': 'animo', 'estres': 'estres', 'burnout': 'estres', 'soledad': 'animo', 'tdah': 'concentracion',
+            'autocompasion': 'animo', 'autoestima': 'animo', 'resiliencia': 'estres', 'satisfaccion-con-la-vida': 'animo', 'autoeficacia': 'concentracion'}
+PAL_EJ = ['linear-gradient(150deg,#2457B0,#142e5e)', 'linear-gradient(150deg,#6A41C4,#2f1a63)', 'linear-gradient(150deg,#2f6b5a,#12302a)']
+
+
+def _datos_cruce():
+    gi = os.path.join(WEB, 'guias', 'indice.json'); ei = os.path.join(WEB, 'ejercicios', 'index.html')
+    guias = json.load(open(gi, encoding='utf-8')) if os.path.exists(gi) else []
+    ejs = []
+    if os.path.exists(ei):
+        t = open(ei, encoding='utf-8').read()
+        ejs = [{'href': h_, 'obj': o.split(), 'tit': ti, 'd': d} for h_, o, ti, d in
+               re.findall(r'<a class="scard"[^>]*href="(/ejercicios/[^"]+)"[^>]*data-obj="([^"]*)"[^>]*>(?:<[^>]+>)*?<span class="e">[^<]*</span><b>([^<]+)</b><span>([^<]+)</span>', t)]
+    return guias, ejs
+
+
+GUIAS_IDX, EJS_IDX = _datos_cruce()
+
+
+def cruce(s, ruta):
+    s = re.sub(r'<section class="bloque az-cruce" data-az="cruce">.*?</section>\n?', '', s, flags=re.S)
+    ma = re.search(r'<section[^>]*class="bloque az-guia"', s)
+    if not ma: return s
+    ancla = ma.start()
+    usadas = set(re.findall(r'photo-[\w-]+', s))
+    h = ''
+    if '/ejercicios/' in ruta:
+        slug = os.path.basename(os.path.dirname(ruta))
+        ej = next((e for e in EJS_IDX if e['href'].strip('/').endswith(slug)), None)
+        if not ej: return s
+        tema = OBJ_TEMA.get(ej['obj'][0] if ej['obj'] else '', 'ansiedad')
+        gs = []
+        for g in GUIAS_IDX:
+            pid = re.search(r'photo-[\w-]+', g.get('foto') or '')
+            if g.get('tema') != tema or (pid and pid.group(0) in usadas): continue
+            gs.append(g)
+            if pid: usadas.add(pid.group(0))
+            if len(gs) == 3: break
+        test = TEMA_TEST.get(tema)
+        if not gs and not test: return s
+        h = ('<section class="bloque az-cruce" data-az="cruce"><div class="az-cr-cab"><h2 class="t">Para seguir</h2><p>Guías escritas por el psicólogo sobre este tema'
+             + (f' y el test para ver cómo estás.</p></div>' if test else '.</p></div>') + '<div class="az-cr-l">'
+             + ''.join(f'<a class="az-cr-g" href="/guias/{g["slug"]}/" style="background-image:linear-gradient(180deg,rgba(15,36,29,0) 25%,rgba(15,36,29,.92)),url(\'{g["foto"]}\')"><small>{g.get("nivel") or "Guía"}</small><b>{g["titulo"]}</b></a>' for g in gs)
+             + (f'<a class="az-cr-t" href="{test[0] if test[0].startswith("http") else "/" + test[0]}/"><small>Test gratis</small><b>{test[1]}</b><span>Mira cómo estás en dos minutos</span></a>' if test else '')
+             + '</div></section>\n')
+    elif '/test-de-' in ruta:
+        clave = os.path.basename(os.path.dirname(ruta))[len('test-de-'):]
+        obj = TEST_OBJ.get(clave)
+        if not obj: return s
+        es = [e for e in EJS_IDX if obj in e['obj']][:3]
+        if not es: return s
+        h = ('<section class="bloque az-cruce" data-az="cruce"><div class="az-cr-cab"><h2 class="t">Ejercicios que te pueden ayudar</h2><p>Guiados con voz y temporizador, de 2 a 10 minutos. Gratis.</p></div><div class="az-cr-l">'
+             + ''.join(f'<a class="az-cr-e" href="{e["href"]}" style="background:{PAL_EJ[k % 3]}"><small>Ejercicio guiado</small><b>{e["tit"]}</b><span>{e["d"]}</span></a>' for k, e in enumerate(es))
+             + '</div></section>\n')
+    if not h: return s
+    return s[:ancla] + h + s[ancla:]
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -502,9 +575,10 @@ for ruta in paginas:
                       '<p class="planes-nota">Todo el proceso es gratuito. <a href="https://ovp.aurzane.com/">Ver el detalle en ovp.aurzane.com →</a> <small style="opacity:.7">Foto: Unseen Studio / Unsplash</small></p>', 1)
     # 2. guía del final: visible y ordenada en tarjetas (28/12/2026, Adrian: «hay casi cero información»; plegada no se veía)
     s = estructurar_guia(s)
+    if '/ejercicios/' in ruta: s = s.replace('La voz usa la del navegador; si no la oyes, sube el volumen o sigue el texto y el círculo.', 'Si no oyes la voz, sube el volumen o sigue el texto y el círculo.')
     if '/ejercicios/' in ruta: s = s.replace('Este test forma parte de las herramientas gratuitas de AURZANE.', 'Este ejercicio forma parte de las herramientas gratuitas de AURZANE.')
     if ruta.endswith('test-de-personalidad/index.html'): s = rasgos_personalidad(s)
-    if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s)
+    if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s); s = cruce(s, ruta)
     # MP3 de la sesión completa (mind/audio/grabar.py), para escuchar sin pantalla
     if '/ejercicios/' in ruta and 'GUIA' in s:
         s = re.sub(r'<section class="bloque az-mp3" data-az="mp3">.*?</section>\n?', '', s, flags=re.S)
