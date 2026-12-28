@@ -118,7 +118,7 @@ def pagina(g, todas):
             + ('Guided exercises, 2 to 10 minutes.' if g.get('compacta') else 'Free, anonymous, with your result right away.')
             + f'</p><a class="gw-btn lleno" href="{url_test}">' + ('See the exercises' if g.get('compacta') else 'Take the test') + '</a>'
             + f'<a class="gw-btn" href="{url_es}" hreflang="es" lang="es">Leer en español</a></div>')
-    mini = ''.join(f'<a href="/en/guides/{x["slug"]}/"><span style="background-image:url(\'{e(re.sub(r"w=\d+", "w=160", (x.get("portada") or {}).get("foto") or ""))}\')"></span>{e(x["titulo"])}</a>' for x in rel[:3])
+    mini = ''.join(f'<a href="/en/guides/{x["slug"]}/"><span>{k}</span>{e(x["titulo"])}</a>' for k, x in enumerate(rel[:3], 1))   # sin fotos: ya salen abajo en «Otras guías»
     h.append('<aside class="gw-lado" aria-label="Related"><div>' + caja + (f'<div class="gw-caja"><b>On this topic</b><div class="gw-mini">{mini}</div></div>' if mini else '') + '</div></aside></div>')
     if rel:
         h.append('<section class="gw-rel"><h2>More guides on this topic</h2><div class="gw-tarjetas">'
@@ -142,7 +142,7 @@ def indice(todas):
     h.append('<nav class="gw-temas" aria-label="Topics">' + ''.join(
         f'<a href="#topic-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
     for k, (tema, nombre, xs) in enumerate(grupos):
-        h.append(f'<section class="gw-tema" id="topic-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><h3>{e(nombre)}</h3><small>{len(xs)} guide{"s" if len(xs) != 1 else ""}</small></div><div class="gw-tarjetas">' + ''.join(
+        h.append(f'<section class="gw-tema" id="topic-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><div><h3>{e(nombre)}</h3><small>{len(xs)} guide{"s" if len(xs) != 1 else ""}</small></div></div><div class="gw-tarjetas">' + ''.join(
             f'<a class="gw-tarjeta" href="/en/guides/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div></section>')
     h.append(f'<p style="margin-top:30px">More guides in Spanish: <a href="{BASE_ES}" hreflang="es" lang="es">Guías prácticas de psicología</a>.</p></div></main>' + PIE)
     return '\n'.join(h)

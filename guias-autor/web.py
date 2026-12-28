@@ -135,7 +135,7 @@ body{margin:0;background:#FBFAF7}
 .gw-tema{margin-top:38px;scroll-margin-top:80px}
 .gw-tema-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 14px;padding:12px 18px;border-radius:0 14px 14px 0;border-left:5px solid var(--t2);background:color-mix(in srgb,var(--t) 22%%,#fff)}
 .gw-tema-cab h3{margin:0!important;font:500 1.5rem/1.2 Newsreader,serif!important;color:var(--t2)}
-.gw-tema-cab small{font:500 .85rem Manrope,sans-serif;color:var(--pz)}
+.gw-tema-cab small{display:block;font:500 .85rem Manrope,sans-serif;color:var(--pz);margin-top:2px}
 .gw-tema-cab a{font:700 .86rem Manrope,sans-serif;color:var(--t2);text-decoration:none}
 .gw-tema-cab a:hover{text-decoration:underline}
 .gw-destacadas{margin:30px 0 6px}
@@ -166,7 +166,7 @@ body{margin:0;background:#FBFAF7}
  .gw-mini{display:grid;gap:8px}
  .gw-mini a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ti);font:600 .86rem/1.3 Manrope,sans-serif;padding:6px;border-radius:10px}
  .gw-mini a:hover{background:var(--cl)}
- .gw-mini span{flex:none;width:54px;height:54px;border-radius:9px;background:#223 center/cover}
+ .gw-mini span{flex:none;width:30px;height:30px;border-radius:50%%;display:grid;place-items:center;background:var(--ac);color:#fff;font:800 .8rem Manrope,sans-serif}
  .gw-pausa{margin:54px 0}
 }
 @media (max-width:640px){.gw-cuerpo p,.gw-cuerpo li{text-align:left!important;hyphens:manual}}
@@ -271,7 +271,7 @@ def pagina(g, todas):
                  + ('Ejercicios guiados con voz, de 2 a 10 minutos.' if g.get('compacta') else 'Gratis, anónimo y con tu resultado al momento.')
                  + f'</p><a class="gw-btn lleno" href="{url_test}">' + ('Ver los ejercicios' if g.get('compacta') else 'Hacer el test') + '</a>'
                  + f'<a class="gw-btn" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a></div>')
-    mini = ''.join(f'<a href="/guias/{x["slug"]}/"><span style="background-image:url(\'{e(re.sub(r"w=\d+", "w=160", (x.get("portada") or {}).get("foto") or ""))}\')"></span>{e(x["titulo"])}</a>' for x in rel[:3])
+    mini = ''.join(f'<a href="/guias/{x["slug"]}/"><span>{k}</span>{e(x["titulo"])}</a>' for k, x in enumerate(rel[:3], 1))   # sin fotos: ya salen abajo en «Otras guías»
     h.append('<aside class="gw-lado" aria-label="Relacionado"><div>' + caja_test + (f'<div class="gw-caja"><b>Del mismo tema</b><div class="gw-mini">{mini}</div></div>' if mini else '') + '</div></aside></div>')
     if rel:
         h.append('<section class="gw-rel"><h2>Otras guías del mismo tema</h2><div class="gw-tarjetas">'
@@ -289,14 +289,19 @@ GRUPOS = [('ansiedad', 'Ansiedad'), ('depresion', 'Depresión'), ('estres', 'Est
 
 def indice(todas):
     desc = 'Guías prácticas de psicología escritas por un psicólogo clínico: qué significa tu resultado en cada test, qué hacer esta semana y cuándo pedir ayuda. Gratis y en PDF.'
-    portada = (todas[0].get('portada') or {}).get('foto') or ''
+    # 28/12/2026: la portada del índice usa una foto que no lleva ninguna tarjeta (antes repetía la de la primera guía)
+    _us = {re.sub(r'\?.*', '', (x.get('portada') or {}).get('foto') or '') for x in todas}
+    try: portada, _ = G._fotos(['calma', 'meditacion', 'esperanza'], 'portada-indice-guias', _us, solo_paisaje=True)
+    except Exception: portada = ''
+    portada = portada or (todas[0].get('portada') or {}).get('foto') or ''
     h = [cabeza('Guías prácticas de psicología', desc, BASE, portada),
          f'<main class="gw"><style>{CSS % {"acento": "#41779E", "tinta": "#13243A", "claro": "#E3EDF5", "pizarra": "#4A6075", "portada": "#0F2533", "luz": "#DCEBF5"}}</style>',
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Colección de guías</span><h1>Guías prácticas de psicología</h1>'
          f'<p class="sub">Una guía para cada resultado de nuestros tests: qué significa, qué puedes notar, qué hacer esta semana y cuándo pedir ayuda. Escritas y revisadas por Adrian Sánchez Samaniego, psicólogo clínico.</p></div></section>',
          '<div class="gw-idx">']
     COL = [('#A9C6F5', '#2457B0'), ('#F2D06B', '#7A5B00'), ('#C9B2F7', '#6A41C4'), ('#F5A05A', '#A84B0C'), ('#E8DFC9', '#6B5E40')]
-    grupos = [(t, n, [x for x in todas if x['tema'] == t]) for t, n in GRUPOS]
+    dest = [x for x in todas if x['slug'] in ZEN]   # las guías completas van arriba y no se repiten en su tema (misma foto dos veces)
+    grupos = [(t, n, [x for x in todas if x['tema'] == t and x['slug'] not in ZEN]) for t, n in GRUPOS]
     grupos = [gr for gr in grupos if gr[2]]
     h.append('<nav class="gw-temas" aria-label="Temas">' + ''.join(
         f'<a href="#tema-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
@@ -308,7 +313,7 @@ def indice(todas):
     for k, (tema, nombre, xs) in enumerate(grupos):
         mundo, test, nt = TEST.get(tema, ('mind', '', ''))
         enl = f'<a href="https://{mundo}.aurzane.com/{test}/">Hacer el {e(nt[0].lower() + nt[1:])} →</a>' if test and nt else ''
-        h.append(f'<section class="gw-tema" id="tema-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><h3>{e(nombre)}</h3><small>{len(xs)} guía{"s" if len(xs) != 1 else ""}</small>{enl}</div><div class="gw-tarjetas">' + ''.join(
+        h.append(f'<section class="gw-tema" id="tema-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><div><h3>{e(nombre)}</h3><small>{len(xs)} guía{"s" if len(xs) != 1 else ""}</small></div>{enl}</div><div class="gw-tarjetas">' + ''.join(
             f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div></section>')
     # 14/12/2026: enlace a los compendios para profesionales, con una foto que no usa ninguna guía de esta página
     usadas = {re.sub(r'\?.*', '', (x.get('portada') or {}).get('foto') or '') for x in todas} | {re.sub(r'\?.*', '', portada)}
