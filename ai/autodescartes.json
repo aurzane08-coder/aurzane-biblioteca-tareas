@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-28",
+  "id": "ia-onezone-counter-manipulation-guide-es",
+  "tipo": "libro",
+  "titulo": "Contra-manipulación: Poder, cognición y el juego de las emociones",
+  "url": "https://archive.org/details/onezone-counter-manipulation-guide-es",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/onezone-counter-manipulation-guide-es/counter-manipulation-es.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-28",
   "id": "oa-W7250004320",
   "tipo": "libro",
   "titulo": "PEER-REVIEWED PROCEEDINGS: EDUCATION AND MENTAL HEALTH – IT’S ABOUT PEOPLE 2026: Answering Current Challenges in Society, Health and Technology",
@@ -3240,17 +3251,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-dinamica-familiar-adolescentes-trastornos-conducta-alimentar/dinamica"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-subjetividades-emociones-politicas-maestros-maestras",
-  "tipo": "libro",
-  "titulo": "Subjetividades y emociones políticas en maestros y maestras",
-  "url": "https://archive.org/details/aurzane-bib-subjetividades-emociones-politicas-maestros-maestras",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 45 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-subjetividades-emociones-politicas-maestros-maestras/subjetividades-e"
   ]
  }
 ]
