@@ -82,5 +82,47 @@
   "voz": "Achernar",
   "seg": 0.9,
   "tempo": 0.9
+ },
+ "ef15c8faf334": {
+  "texto": "Vamos a empezar. Túmbate o siéntate cómodo y cierra los ojos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.8,
+  "tempo": 0.9
+ },
+ "30eaf33aa8c8": {
+  "texto": "Nota el contacto de tu cuerpo con la cama, la silla o el suelo. Deja que te sostenga.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.9,
+  "tempo": 0.9
+ },
+ "41028bec37ab": {
+  "texto": "Lleva la atención a la respiración. No hace falta cambiarla, solo observa cómo entra y sale el aire.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.7,
+  "tempo": 0.9
+ },
+ "ad84c9db7df3": {
+  "texto": "Ahora lleva la atención a los pies. Nota los dedos, las plantas, el calor o el frío. Lo que haya está bien.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 10.2,
+  "tempo": 0.9
+ },
+ "22f4d61c9216": {
+  "texto": "Sube a las piernas: los tobillos, las pantorrillas, las rodillas y los muslos. Si notas tensión, déjala ir al soltar el aire.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 12.2,
+  "tempo": 0.9
+ },
+ "7564d720bdb0": {
+  "texto": "Siente la pelvis y la parte baja de la espalda. Respira hacia esa zona.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.5,
+  "tempo": 0.9
  }
 }
