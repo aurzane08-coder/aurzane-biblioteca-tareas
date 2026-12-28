@@ -19,6 +19,66 @@
   "porque": "Es una novela ideal para quienes disfrutan de las historias ambientadas en el Perú contemporáneo y las tramas de intriga familiar. Aporta una mirada lúcida sobre la dignidad y la resistencia cotidiana frente a la extorsión y el chantaje."
  },
  {
+  "id": "el-mito-del-emprendedor-michael-e-gerber",
+  "titulo": "El mito del emprendedor",
+  "autor": "Michael E. Gerber",
+  "temas": [
+   "productividad",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-28",
+  "isbn": "9786077473312",
+  "portada": "",
+  "anio": "2017",
+  "editorial": "Paidós",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Ideal para quienes buscan redirigir su faceta empresarial con el inicio de año.",
+  "tendencia_fecha": "2026-12-28",
+  "porque": "Es para quienes gestionan su propio negocio y sienten que este depende exclusivamente de ellos. Aporta una perspectiva práctica para transformar un autoempleo caótico en una empresa organizada y funcional."
+ },
+ {
+  "id": "la-riqueza-de-las-naciones-adam-smith",
+  "titulo": "La riqueza de las naciones",
+  "autor": "Adam Smith",
+  "temas": [
+   "finanzas",
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-11",
+  "isbn": "9789506391492",
+  "portada": "",
+  "anio": "1998",
+  "editorial": "Perfil",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Un clásico atemporal para entender la economía global y empresarial.",
+  "tendencia_fecha": "2026-12-28",
+  "porque": "Es para quienes desean comprender los cimientos de la economía moderna y el funcionamiento del mercado. Aporta una visión clara sobre cómo la división del trabajo y el interés propio impulsan la prosperidad de las naciones."
+ },
+ {
+  "id": "inteligencia-emocional-daniel-goleman",
+  "titulo": "Inteligencia emocional",
+  "autor": "Daniel Goleman",
+  "temas": [
+   "emociones",
+   "personalidad"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "",
+  "portada": "https://covers.openlibrary.org/b/id/14532869-M.jpg",
+  "anio": "2012",
+  "editorial": "Objetiva",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Es para quienes desean mejorar su bienestar comprendiendo y gestionando mejor sus propias emociones y las de su entorno. Aporta claves científicas y prácticas para desarrollar la empatía y la madurez emocional en el día a día.",
+  "tendencia": "Una guía esencial para afrontar los propósitos personales del nuevo año.",
+  "tendencia_fecha": "2026-12-28"
+ },
+ {
   "id": "la-ridicula-idea-de-no-volver-a-verte-rosa-montero",
   "titulo": "La ridícula idea de no volver a verte",
   "autor": "Rosa Montero",
@@ -1436,7 +1496,7 @@
   "origen": "tendencia",
   "fecha": "2026-11-19",
   "isbn": "9788424105037",
-  "portada": "https://covers.openlibrary.org/b/id/14939671-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788424105037-M.jpg?default=false",
   "anio": "1987",
   "editorial": "Editorial Gente Nueva",
   "idioma": "spa",
@@ -1636,26 +1696,6 @@
   "tendencia": "Aprovecha la atención mediática sobre actrices británicas icónicas como Keira Knightley.",
   "tendencia_fecha": "2026-11-13",
   "porque": "Es para quienes disfrutan de las novelas de romances clasicos y de la ironia fina sobre la sociedad britanica del siglo XIX. Aporta una historia de amor inolvidable y unos personajes femeninos muy adelantados a su tiempo."
- },
- {
-  "id": "la-riqueza-de-las-naciones-adam-smith",
-  "titulo": "La riqueza de las naciones",
-  "autor": "Adam Smith",
-  "temas": [
-   "finanzas",
-   "ensayo"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-11-11",
-  "isbn": "9789506391492",
-  "portada": "",
-  "anio": "1998",
-  "editorial": "Perfil",
-  "idioma": "spa",
-  "resumen": "",
-  "tendencia": "Aprovecha el interés actual en economía para entender los fundamentos de los mercados.",
-  "tendencia_fecha": "2026-11-11",
-  "porque": "Es para quienes desean comprender los cimientos de la economía moderna y el funcionamiento del mercado. Aporta una visión clara sobre cómo la división del trabajo y el interés propio impulsan la prosperidad de las naciones."
  },
  {
   "id": "breve-historia-de-espana-fernando-garcia-de-cortazar",
@@ -1903,7 +1943,7 @@
   "origen": "tendencia",
   "fecha": "2026-11-09",
   "isbn": "9788417678081",
-  "portada": "https://covers.openlibrary.org/b/id/10511916-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788417678081-M.jpg?default=false",
   "anio": "2019",
   "editorial": "Libros del K.O.",
   "idioma": "spa",
@@ -2157,7 +2197,7 @@
   "origen": "crecer",
   "fecha": "2026-12-12",
   "isbn": "9788433026439",
-  "portada": "https://covers.openlibrary.org/b/id/12374606-M.jpg?default=false",
+  "portada": "https://covers.openlibrary.org/b/isbn/9788433026439-M.jpg?default=false",
   "anio": "2013",
   "editorial": "",
   "idioma": "",
@@ -3014,24 +3054,6 @@
   "idioma": "spa",
   "resumen": "",
   "porque": "Este libro es ideal para introvertidos que quieren entender su propia naturaleza y para quienes viven o trabajan con ellos. Aporta herramientas para valorar la reflexión y la calma en un mundo que premia constantemente la extroversión."
- },
- {
-  "id": "inteligencia-emocional-daniel-goleman",
-  "titulo": "Inteligencia emocional",
-  "autor": "Daniel Goleman",
-  "temas": [
-   "emociones",
-   "personalidad"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "",
-  "portada": "https://covers.openlibrary.org/b/id/14532869-M.jpg",
-  "anio": "2012",
-  "editorial": "Objetiva",
-  "idioma": "",
-  "resumen": "",
-  "porque": "Es para quienes desean mejorar su bienestar comprendiendo y gestionando mejor sus propias emociones y las de su entorno. Aporta claves científicas y prácticas para desarrollar la empatía y la madurez emocional en el día a día."
  },
  {
   "id": "la-conquista-de-la-felicidad-bertrand-russell",
