@@ -24,7 +24,7 @@ CSS = """<style data-az="mind-mejoras">
 .proceso-step,.plan-card,.tarjetas>.tcard{background:color-mix(in srgb,var(--cs) 15%,var(--surface))!important;border:1px solid color-mix(in srgb,var(--cs) 55%,transparent)!important;border-top:5px solid var(--c)!important}
 .proceso-step .num,.tarjetas>.tcard .big,.plan-card h3{color:var(--c)}
 .plan-card.destacado{background:color-mix(in srgb,var(--cs) 30%,var(--surface))!important;box-shadow:0 14px 34px -18px color-mix(in srgb,var(--c) 70%,transparent)}
-@media(min-width:900px){.plan-card.destacado{transform:scale(1.04)}}
+@media(min-width:900px){.plan-card.destacado{transform:scale(1.04)}.tarjetas{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important}}
 .g-pasos{list-style:none;padding-left:0!important;counter-reset:azp;display:grid;gap:10px;max-width:none!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .g-pasos>li{counter-increment:azp;position:relative;margin:0!important;padding:14px 16px 14px 56px;border-radius:14px;background:color-mix(in srgb,var(--cs) 16%,var(--surface));border-left:5px solid var(--c)}
 .g-pasos>li::before{content:counter(azp);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:'Bodoni Moda',serif;font-size:1.05rem;color:#fff;background:var(--c)}
