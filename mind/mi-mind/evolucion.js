@@ -1,0 +1,147 @@
+/* AURZANE MIND · «Mi evolución» y panel «Mi MIND» (28/12/2026).
+   Guarda cada resultado de los tests SOLO en este navegador (localStorage, clave az-mind-hist), dibuja la evolución
+   debajo del resultado y rellena la página /mi-mind/ (o /en/my-mind/). No envía nada a ningún servidor. */
+(function (w, d) {
+  var K = 'az-mind-hist';
+  var EN = (d.documentElement.lang || '').slice(0, 2) === 'en';
+  var T = EN ? {
+    evo: 'My progress', una: 'This is your first result for this test. Take it again in two weeks to see how it changes.',
+    ver: 'See all my results in My MIND', prev: 'since last time', igual: 'Same score as last time',
+    vacio: 'You have no saved results yet.', vacioP: 'Take any test: your result is saved only on this device and appears here, with a chart of how it changes.',
+    repetir: 'Take it again', ultimo: 'Last result', veces: function (n) { return n === 1 ? 'Done once' : 'Done ' + n + ' times'; },
+    ejs: 'Guided exercises you have done', ejsN: function (n) { return n === 1 ? 'once' : n + ' times'; },
+    borrar: 'Delete my results', borrarQ: 'This deletes every saved result on this device. It cannot be undone.', si: 'Yes, delete', no: 'Cancel',
+    borrado: 'Your results have been deleted.', bajar: 'Download my results', consejo: 'Tip: repeat each test every two to four weeks, at a similar time of day. Changes of one or two points are normal.',
+    mi: 'My MIND', mipath: '/en/my-mind/', tests: 'Tests you can take', dia: 'en-GB'
+  } : {
+    evo: 'Mi evolución', una: 'Es tu primer resultado en este test. Repítelo dentro de dos semanas para ver cómo cambia.',
+    ver: 'Ver todos mis resultados en Mi MIND', prev: 'desde la vez anterior', igual: 'Misma puntuación que la vez anterior',
+    vacio: 'Todavía no tienes resultados guardados.', vacioP: 'Haz cualquier test: tu resultado se guarda solo en este dispositivo y aparece aquí, con una gráfica de cómo cambia.',
+    repetir: 'Repetir el test', ultimo: 'Último resultado', veces: function (n) { return n === 1 ? 'Hecho una vez' : 'Hecho ' + n + ' veces'; },
+    ejs: 'Ejercicios guiados que has hecho', ejsN: function (n) { return n === 1 ? 'una vez' : n + ' veces'; },
+    borrar: 'Borrar mis resultados', borrarQ: 'Se borrarán todos los resultados guardados en este dispositivo. No se puede deshacer.', si: 'Sí, borrar', no: 'Cancelar',
+    borrado: 'Tus resultados se han borrado.', bajar: 'Descargar mis resultados', consejo: 'Consejo: repite cada test cada dos a cuatro semanas, a una hora parecida del día. Cambios de uno o dos puntos son normales.',
+    mi: 'Mi MIND', mipath: '/mi-mind/', tests: 'Tests que puedes hacer', dia: 'es-ES'
+  };
+  var EJ = { 'atencion-a-la-respiracion': 'Meditación de la respiración', 'coherencia-cardiaca': 'Coherencia cardiaca', 'escaneo-corporal': 'Escaneo corporal',
+    'lugar-seguro': 'Visualización del lugar seguro', 'pausa-de-autocompasion': 'Pausa de autocompasión', 'relajacion-muscular-progresiva': 'Relajación muscular progresiva',
+    'respiracion-4-7-8': 'Respiración 4-7-8', 'respiracion-alterna': 'Respiración alterna', 'respiracion-cuadrada': 'Respiración cuadrada',
+    'respiracion-diafragmatica': 'Respiración diafragmática', 'suspiro-ciclico': 'Suspiro cíclico', 'tecnica-5-4-3-2-1': 'Técnica 5-4-3-2-1', 'tecnica-stop': 'Técnica STOP' };
+  var COL = { ok: '#2457B0', medio: '#7A5B00', mal: '#A84B0C' }, TIN = { ok: '#A9C6F5', medio: '#F2D06B', mal: '#F5A05A' };
+  function cargar() { try { return JSON.parse(localStorage.getItem(K) || '{}') || {}; } catch (e) { return {}; } }
+  function guardarT(h) { try { localStorage.setItem(K, JSON.stringify(h)); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function num(v) { return parseFloat(String(v).replace(',', '.')); }
+  function fecha(iso, corta) { var f = new Date(iso); return f.toLocaleDateString(T.dia, corta ? { day: '2-digit', month: '2-digit' } : { day: 'numeric', month: 'long', year: 'numeric' }); }
+  function fmt(v) { return (Math.round(v * 10) / 10).toLocaleString(T.dia); }
+
+  // Gráfica SVG: bandas de cada nivel, línea y puntos con su valor
+  function grafica(t, alto) {
+    var r = t.r.slice(-12), W = 640, H = alto || 190, ml = 34, mr = 14, mt = 14, mb = 26, min = t.min, max = t.max;
+    var X = function (i) { return r.length === 1 ? (ml + (W - ml - mr) / 2) : ml + i * (W - ml - mr) / (r.length - 1); };
+    var Y = function (v) { return mt + (1 - (v - min) / ((max - min) || 1)) * (H - mt - mb); };
+    var s = '<svg class="az-evo-g" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T.evo + ': ' + t.titulo) + '">';
+    (t.niveles || []).forEach(function (n) {
+      var y1 = Y(Math.min(max, n[1] + (n[1] < max ? 0.5 : 0))), y0 = Y(Math.max(min, n[0] - (n[0] > min ? 0.5 : 0)));
+      s += '<rect x="' + ml + '" y="' + y1 + '" width="' + (W - ml - mr) + '" height="' + Math.max(0, y0 - y1) + '" fill="' + (TIN[n[2]] || '#E8DFC9') + '" opacity=".28"/>';
+      s += '<text x="' + (W - mr - 4) + '" y="' + (y1 + 12) + '" text-anchor="end" font-size="10" fill="' + (COL[n[2]] || '#6B5E40') + '">' + esc(n[3]) + '</text>';
+    });
+    s += '<text x="' + (ml - 6) + '" y="' + (Y(max) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".6">' + fmt(max) + '</text>';
+    s += '<text x="' + (ml - 6) + '" y="' + (Y(min) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".6">' + fmt(min) + '</text>';
+    if (r.length > 1) s += '<polyline fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" points="' + r.map(function (p, i) { return X(i) + ',' + Y(p.v); }).join(' ') + '"/>';
+    r.forEach(function (p, i) {
+      var c = COL[p.c] || '#2457B0';
+      s += '<circle cx="' + X(i) + '" cy="' + Y(p.v) + '" r="6" fill="' + c + '" stroke="#fff" stroke-width="2"/>';
+      s += '<text x="' + X(i) + '" y="' + (Y(p.v) - 11) + '" text-anchor="middle" font-size="12" font-weight="700" fill="' + c + '">' + fmt(p.v) + '</text>';
+      s += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="10" fill="currentColor" opacity=".65">' + fecha(p.f, true) + '</text>';
+    });
+    return s + '</svg>';
+  }
+  function cambio(t) {
+    var r = t.r; if (r.length < 2) return '';
+    var dlt = r[r.length - 1].v - r[r.length - 2].v;
+    return dlt === 0 ? T.igual : (dlt > 0 ? '+' : '') + fmt(dlt) + ' ' + T.prev;
+  }
+
+  // 1. En las páginas de test: guarda el resultado y muestra «Mi evolución»
+  function enTest() {
+    if (!w.CFG || !d.getElementById('resultado')) return;
+    var C = w.CFG, ult = '';
+    function registrar() {
+      if (!w.__res || !d.body.classList.contains('hecho')) return;
+      var v = num(w.__res.valor); if (isNaN(v)) return;
+      var nv = d.getElementById('nivel'), c = nv ? ((nv.className.match(/\b(ok|medio|mal)\b/) || [])[1] || '') : '';
+      if (!c) { var m = (C.niveles || []).filter(function (x) { return v >= x[0] && v <= x[1] + 0.0001; })[0]; c = m ? m[2] : ''; }
+      var firma = v + '|' + c; if (firma === ult) return; ult = firma;
+      var h = cargar(), k = C.clave || location.pathname, ahora = new Date().toISOString();
+      var t = h[k] || { r: [] };
+      t.titulo = C.titulo || d.title; t.url = location.pathname; t.min = C.min || 0; t.max = C.max; t.niveles = (C.niveles || []).map(function (n) { return [n[0], n[1], n[2], n[3]]; });
+      var u = t.r[t.r.length - 1];
+      var rec = { f: ahora, v: v, n: w.__res.nivel || '', c: c };
+      if (u && (Date.now() - new Date(u.f).getTime()) < 30 * 60 * 1000) t.r[t.r.length - 1] = rec; else t.r.push(rec);   // la misma sesión cuenta una vez
+      t.r = t.r.slice(-60); h[k] = t; guardarT(h);
+      pintar(t);
+    }
+    function pintar(t) {
+      var caja = d.getElementById('az-evo');
+      if (!caja) {
+        caja = d.createElement('div'); caja.id = 'az-evo'; caja.className = 'az-evo';
+        var det = d.getElementById('detalle'); (det && det.parentNode ? det.parentNode : d.getElementById('resultado')).insertBefore(caja, det ? det.nextSibling : null);
+      }
+      caja.innerHTML = '<h3>' + T.evo + '</h3>' + (t.r.length < 2 ? '<p>' + T.una + '</p>' : '<p><b>' + esc(cambio(t)) + '</b></p>') +
+        (t.r.length ? grafica(t, 170) : '') + '<a class="az-evo-btn" href="' + T.mipath + '">' + T.ver + '</a>';
+    }
+    new MutationObserver(registrar).observe(d.body, { attributes: true, attributeFilter: ['class'] });
+    var btn = d.getElementById('calcular'); if (btn) btn.addEventListener('click', function () { setTimeout(registrar, 50); });
+  }
+
+  // 2. Página Mi MIND
+  function panel() {
+    var el = d.getElementById('az-mimind'); if (!el) return;
+    var h = cargar(), ks = Object.keys(h).filter(function (k) { return h[k] && h[k].r && h[k].r.length; });
+    ks.sort(function (a, b) { return h[b].r[h[b].r.length - 1].f.localeCompare(h[a].r[h[a].r.length - 1].f); });
+    var html = '';
+    if (!ks.length) html += '<div class="az-mm-vacio"><b>' + T.vacio + '</b><p>' + T.vacioP + '</p></div>';
+    else {
+      html += '<p class="az-mm-consejo">' + T.consejo + '</p><div class="az-mm-l">';
+      ks.forEach(function (k, i) {
+        var t = h[k], u = t.r[t.r.length - 1], c = COL[u.c] || '#2457B0';
+        html += '<article class="az-mm-t" style="--c:' + c + ';--cs:' + (TIN[u.c] || '#A9C6F5') + '"><div class="az-mm-cab"><div><h3>' + esc(t.titulo) + '</h3><small>' + T.veces(t.r.length) + ' · ' + T.ultimo + ': ' + fecha(u.f) + '</small></div>' +
+          '<div class="az-mm-v"><b>' + fmt(u.v) + '</b><span>/ ' + fmt(t.max) + '</span><i>' + esc(u.n) + '</i></div></div>' +
+          (cambio(t) ? '<p class="az-mm-d">' + esc(cambio(t)) + '</p>' : '') + grafica(t, 170) +
+          '<a class="az-evo-btn" href="' + esc(t.url) + '">' + T.repetir + '</a></article>';
+      });
+      html += '</div>';
+    }
+    // ejercicios guiados (los cuenta cada ejercicio en az-guia-<clave>)
+    var ej = [];
+    try { for (var i = 0; i < localStorage.length; i++) { var kk = localStorage.key(i); if (/^az-guia-/.test(kk) && !/^az-guia-(voz|son)$/.test(kk)) { var n = parseInt(localStorage.getItem(kk), 10); if (n > 0) ej.push([kk.slice(8), n]); } } } catch (e) {}
+    if (ej.length) {
+      html += '<h2 class="az-mm-h2">' + T.ejs + '</h2><div class="az-mm-ej">' + ej.map(function (x) {
+        var nom = EJ[x[0]]; if (!nom) { nom = x[0].replace(/-/g, ' '); nom = nom.charAt(0).toUpperCase() + nom.slice(1); }
+        return '<a href="/ejercicios/' + esc(x[0]) + '/"><b>' + esc(nom) + '</b><span>' + T.ejsN(x[1]) + '</span></a>';
+      }).join('') + '</div>';
+    }
+    if (ks.length) html += '<div class="az-mm-acc"><button type="button" id="azMmBajar">' + T.bajar + '</button><button type="button" id="azMmBorrar" class="sec">' + T.borrar + '</button><div id="azMmConf" hidden><p>' + T.borrarQ + '</p><button type="button" id="azMmSi">' + T.si + '</button><button type="button" id="azMmNo" class="sec">' + T.no + '</button></div><p id="azMmMsg" role="status"></p></div>';
+    el.innerHTML = html;
+    var $ = function (id) { return d.getElementById(id); };
+    if ($('azMmBajar')) $('azMmBajar').onclick = function () {
+      var b = new Blob([JSON.stringify(cargar(), null, 1)], { type: 'application/json' }), a = d.createElement('a');
+      a.href = URL.createObjectURL(b); a.download = 'mis-resultados-aurzane-mind.json'; a.click();
+    };
+    if ($('azMmBorrar')) $('azMmBorrar').onclick = function () { $('azMmConf').hidden = false; };
+    if ($('azMmNo')) $('azMmNo').onclick = function () { $('azMmConf').hidden = true; };
+    if ($('azMmSi')) $('azMmSi').onclick = function () { try { localStorage.removeItem(K); } catch (e) {} panel(); var m = $('azMmMsg'); if (m) m.textContent = T.borrado; };
+  }
+  function estilo() {
+    if (d.getElementById('az-evo-css')) return;
+    var st = d.createElement('style'); st.id = 'az-evo-css';
+    st.textContent = '.az-evo{margin:18px 0 22px;padding:18px;border-radius:16px;background:rgba(169,198,245,.18);border:1px solid rgba(169,198,245,.6);color:#2457B0}' +
+      '.az-evo h3{margin:0 0 4px;font-size:1.2rem}.az-evo p{margin:0;font-size:.9rem;opacity:.85}.az-evo-g{width:100%;height:auto;display:block;margin:10px 0 8px}' +
+      '.az-evo-btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;background:#2457B0;color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none}' +
+      '[data-tema="oscuro"] .az-evo{color:#A9C6F5}';
+    d.head.appendChild(st);
+  }
+  function iniciar() { estilo(); enTest(); panel(); }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})(window, document);

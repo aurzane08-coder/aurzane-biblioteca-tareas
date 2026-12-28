@@ -117,6 +117,12 @@ body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
 .az-rf-d p{margin:0;font-size:.92rem;line-height:1.55}
 @media(max-width:700px){.az-rf-d{grid-template-columns:1fr}}
 [data-tema="oscuro"] .az-rf>summary b,[data-tema="oscuro"] .az-rf-d h4,[data-tema="oscuro"] .az-rf>summary::after{color:var(--cs)}
+.az-evo{margin:18px 22px 22px;padding:18px 18px 16px;border-radius:16px;background:color-mix(in srgb,#A9C6F5 16%,var(--surface,#fff));border:1px solid color-mix(in srgb,#A9C6F5 50%,transparent);color:#2457B0}
+.az-evo h3{margin:0 0 4px;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.25rem;color:var(--text)}
+.az-evo p{margin:0;font-size:.9rem;color:var(--text-dim)}.az-evo p b{color:#2457B0}
+.az-evo-g{width:100%;height:auto;display:block;margin:10px 0 8px}
+.az-evo-btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;background:#2457B0;color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none}
+[data-tema="oscuro"] .az-evo{background:color-mix(in srgb,#A9C6F5 8%,#151a18);color:#A9C6F5}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -307,6 +313,85 @@ def rasgos_personalidad(s):
     return s[:k + 10] + sec + s[k + 10:]
 
 
+FOTO_MM = 'https://images.unsplash.com/photo-1474524955719-b9f87c50ce47?auto=format&fit=crop&w=1600&q=70'   # frank mckenna, Unsplash
+
+
+def pagina_mi_mind(en=False):
+    """Crea /mi-mind/ (y /en/my-mind/) con la cabecera y el pie de una página que ya existe: el panel se rellena en el navegador."""
+    plant = os.path.join(WEB, 'en', 'index.html') if en else os.path.join(WEB, 'ejercicios', 'index.html')
+    if not os.path.exists(plant): return 0
+    t = open(plant, encoding='utf-8').read()
+    corte = t.find('<main') if en else t.find('<section class="hero"')
+    pie = t.find('<footer')
+    if corte < 0 or pie < 0: return 0
+    cab, fin = t[:corte], t[pie:]
+    fin = re.sub(r'<script>(?:(?!</script>).)*?getElementById\(\'(?:filtro|lista)\'\).*?</script>\s*', '', fin, flags=re.S)   # guiones propios de la plantilla
+    url = 'https://mind.aurzane.com/' + ('en/my-mind/' if en else 'mi-mind/')
+    tit = 'My MIND: your test results and progress | AURZANE MIND' if en else 'Mi MIND: tus resultados y tu evolución | AURZANE MIND'
+    des = ('Your AURZANE MIND test results and a chart of how they change. Saved only on this device.' if en else
+           'Tus resultados de los tests de AURZANE MIND y una gráfica de cómo cambian. Se guardan solo en este dispositivo.')
+    cab = re.sub(r'<title>.*?</title>', f'<title>{tit}</title>', cab, count=1, flags=re.S)
+    cab = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{des}">', cab, count=1)
+    cab = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', cab, count=1)
+    cab = re.sub(r'<script type="application/ld\+json".*?</script>\s*', '', cab, flags=re.S)
+    cab = re.sub(r'<link rel="alternate" hreflang[^>]*>\s*', '', cab)
+    cab = cab.replace('</head>', '<meta name="robots" content="noindex,follow">\n</head>', 1)
+    if en:
+        cuerpo = ('<main class="w" id="az-contenido"><section class="az-mm-hero" style="background-image:linear-gradient(90deg,rgba(15,36,29,.94),rgba(15,36,29,.45)),url(\'' + FOTO_MM + '\')">'
+                  '<h1>My MIND</h1><p>Your test results and how they change over time. They are saved only on this device: nothing is sent anywhere.</p>'
+                  '<small>Photo: frank mckenna / Unsplash</small></section><div id="az-mimind"></div>'
+                  '<h2 class="az-mm-h2">Tests you can take</h2><div class="grid">' + ''.join(re.findall(r'<a class="card" href="https://mind\.aurzane\.com/en/[^"]+">.*?</a>', t, re.S)) + '</div></main>\n')
+    else:
+        tarj = ''.join(f'<a href="/{sl}/"><b>{ti}</b><span>{es} · {n} preguntas</span></a>' for _, _, _, _, ts in GRUPOS_TESTS for sl, ti, es, n, _, _, _ in ts)
+        cuerpo = ('<main id="az-contenido"><div class="wrap"><section class="az-mm-hero" style="background-image:linear-gradient(90deg,rgba(15,36,29,.94),rgba(15,36,29,.45)),url(\'' + FOTO_MM + '\')">'
+                  '<p class="migas"><a href="https://mind.aurzane.com/">MIND</a> / Mi MIND</p><h1>Mi MIND</h1>'
+                  '<p>Tus resultados de los tests y cómo cambian con el tiempo. Se guardan solo en este dispositivo: no se envían a ningún sitio.</p>'
+                  '<small>Foto: frank mckenna / Unsplash</small></section><div id="az-mimind"></div>'
+                  '<h2 class="az-mm-h2">Tests que puedes hacer</h2><div class="az-mm-tests"><a href="/test-de-personalidad/"><b>Test de personalidad</b><span>Cinco Grandes · de 20 a 100+ preguntas</span></a>' + tarj + '</div></div></main>\n')
+    css = '<style data-az="mi-mind">' + CSS_MM + '</style>'
+    html = cab.replace('</head>', css + '\n</head>', 1) + cuerpo + fin.replace('</body>', f'<script src="https://mind.aurzane.com/mi-mind/evolucion.js?v={v_evo}" defer></script>\n</body>', 1)
+    ruta = os.path.join(WEB, 'en', 'my-mind', 'index.html') if en else os.path.join(WEB, 'mi-mind', 'index.html')
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    viejo = open(ruta, encoding='utf-8').read() if os.path.exists(ruta) else None
+    if viejo == html: return 0
+    if viejo is not None: guardar(ruta, html, viejo); return 1
+    open(ruta, 'w', encoding='utf-8').write(html); return 1
+
+
+CSS_MM = """
+.az-mm-hero{position:relative;margin:24px 0 22px;padding:46px 30px 40px;border-radius:20px;color:#F7F4EC;background:#183D32 center/cover}
+.az-mm-hero h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);margin:4px 0 8px;color:#F7F4EC}
+.az-mm-hero p{max-width:60ch;margin:0;font-size:1rem;opacity:.94}
+.az-mm-hero .migas a,.az-mm-hero .migas{color:#F7F4EC;opacity:.85;text-decoration:none;font-size:.85rem}
+.az-mm-hero small{position:absolute;right:14px;bottom:10px;font-size:.68rem;opacity:.7}
+.az-mm-consejo{margin:0 0 16px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,#F2D06B 22%,var(--surface,#fff));border-left:5px solid #7A5B00;font-size:.92rem}
+.az-mm-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px}
+.az-mm-t{padding:20px 20px 18px;border-radius:16px;background:color-mix(in srgb,var(--cs) 12%,var(--surface,#fff));border:1px solid color-mix(in srgb,var(--cs) 50%,transparent);border-top:5px solid var(--c);color:var(--c)}
+.az-mm-cab{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.az-mm-cab h3{margin:0 0 4px;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.3rem;color:var(--text,#1f2421)}
+.az-mm-cab small{font-size:.8rem;color:var(--text-dim,#5b615d)}
+.az-mm-v{text-align:right;flex:none}.az-mm-v b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:2.2rem;line-height:1}.az-mm-v span{font-size:.85rem;opacity:.75;margin-left:3px}
+.az-mm-v i{display:block;font-style:normal;font-size:.78rem;font-weight:700;margin-top:4px}
+.az-mm-d{margin:8px 0 0;font-size:.88rem;font-weight:700}
+.az-evo-g{width:100%;height:auto;display:block;margin:10px 0 6px}
+.az-evo-btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;background:var(--c,#2457B0);color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none}
+.az-mm-vacio{padding:34px 24px;border-radius:16px;text-align:center;background:color-mix(in srgb,#A9C6F5 20%,var(--surface,#fff));border:1px solid color-mix(in srgb,#A9C6F5 55%,transparent)}
+.az-mm-vacio b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.5rem;margin-bottom:6px}
+.az-mm-h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.6rem;margin:34px 0 12px}
+.az-mm-ej,.az-mm-tests{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.az-mm-ej a,.az-mm-tests a{display:flex;flex-direction:column;gap:3px;min-height:40px;padding:14px 16px;border-radius:14px;text-decoration:none;color:inherit;background:var(--surface,#fff);border:1px solid var(--border,#ddd);border-left:5px solid #6A41C4}
+.az-mm-tests a:nth-child(4n+2){border-left-color:#2457B0}.az-mm-tests a:nth-child(4n+3){border-left-color:#7A5B00}.az-mm-tests a:nth-child(4n+4){border-left-color:#A84B0C}
+.az-mm-ej a b,.az-mm-tests a b{font-weight:700}.az-mm-ej a span,.az-mm-tests a span{font-size:.82rem;opacity:.75}
+.az-mm-acc{margin:30px 0 10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.az-mm-acc button{min-height:40px;padding:8px 18px;border-radius:999px;border:1px solid #2457B0;background:#2457B0;color:#fff;font-weight:700;cursor:pointer}
+.az-mm-acc button.sec{background:transparent;color:#A84B0C;border-color:#A84B0C}
+.az-mm-acc #azMmConf{flex-basis:100%;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,#F5A05A 16%,var(--surface,#fff))}
+.az-mm-acc #azMmConf p{margin:0 0 10px}
+@media(max-width:560px){.az-mm-l{grid-template-columns:1fr}.az-mm-hero{padding:34px 20px}}
+[data-tema="oscuro"] .az-mm-t{background:color-mix(in srgb,var(--cs) 8%,#151a18)}[data-tema="oscuro"] .az-mm-t{color:var(--cs)}
+"""
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -314,14 +399,22 @@ def guardar(ruta, nuevo, viejo):
     shutil.copy2(ruta, c); open(ruta, 'w', encoding='utf-8').write(nuevo); return True
 
 
+evo = os.path.join(WEB, 'mi-mind', 'evolucion.js')
+v_evo = hashlib.sha1(open(evo, 'rb').read()).hexdigest()[:8] if os.path.exists(evo) else ''
 voz = os.path.join(WEB, 'ejercicios', 'audio', 'voz.js')
 v = hashlib.sha1(open(voz, 'rb').read()).hexdigest()[:8] if os.path.exists(voz) else ''
 cambios = 0
-paginas = [os.path.join(WEB, 'index.html')] + glob.glob(os.path.join(WEB, 'test-de-*', 'index.html')) + \
+paginas = [os.path.join(WEB, 'index.html')] + glob.glob(os.path.join(WEB, 'test-de-*', 'index.html')) + glob.glob(os.path.join(WEB, 'en', '*-test-*', 'index.html')) + \
           glob.glob(os.path.join(WEB, 'ejercicios', 'index.html')) + glob.glob(os.path.join(WEB, 'ejercicios', '*', 'index.html'))
 for ruta in paginas:
     if '/audio/' in ruta: continue
     s0 = s = open(ruta, encoding='utf-8').read()
+    if '/en/' in ruta:   # tests en inglés: solo «My progress», sin el diseño español
+        s = re.sub(r'<script data-az="evo"[^>]*></script>\n?', '', s)
+        if v_evo and 'var CFG' in s and 'window.__res' in s:
+            s = s.replace('</body>', f'<script data-az="evo" src="https://mind.aurzane.com/mi-mind/evolucion.js?v={v_evo}" defer></script>\n</body>', 1); n['evo'] = n.get('evo', 0) + 1
+        if guardar(ruta, s, s0): cambios += 1
+        continue
     # 1. estilo (se reemplaza entero en cada pasada, así los cambios de este archivo llegan)
     s = re.sub(r'<style data-az="mind-mejoras">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1); n['estilo'] += 1
@@ -347,5 +440,11 @@ for ruta in paginas:
             if j > 0:
                 s = s[:j] + f'<script data-az="voz" src="https://mind.aurzane.com/ejercicios/audio/voz.js?v={v}"></script>\n' + s[j:]
                 n['voz'] += 1
+    # «Mi evolución»: en cada test que guarda su resultado en window.__res
+    s = re.sub(r'<script data-az="evo"[^>]*></script>\n?', '', s)
+    if v_evo and 'var CFG' in s and 'window.__res' in s:
+        s = s.replace('</body>', f'<script data-az="evo" src="https://mind.aurzane.com/mi-mind/evolucion.js?v={v_evo}" defer></script>\n</body>', 1); n['evo'] = n.get('evo', 0) + 1
     if guardar(ruta, s, s0): cambios += 1
+if v_evo:
+    n['mi_mind'] = pagina_mi_mind() + pagina_mi_mind(en=True)
 print('mind_mejoras:', n, '· archivos cambiados:', cambios, '· voz', v or 'sin voz.js todavía')
