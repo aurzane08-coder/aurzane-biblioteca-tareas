@@ -180,4 +180,22 @@ for web, raiz in (('mind.aurzane.com', web_m), ('aurzane.com', os.path.join(web_
         if t != s:
             if 'data-az="autor"' in t and t.count('data-az="autor"') > s.count('data-az="autor"'): n['enlaces'] += 1
             guardar(web, ruta, t)
-print('autor:', n)
+
+# 4. (28/12/2026, Adrian: «quítalo, deja solo el ORCID») sin número de registro SENESCYT en las páginas públicas; en
+#    «Sobre AURZANE» se pone el ORCID y el enlace a la página de autor. Los informes de OVP (archivos .js) no se tocan.
+RX_SEN = re.compile(r'\s*\((?:[Rr]egistro )?SENESCYT[^)]{0,12}1033-2023-2618464\)|,?\s*(?:[Rr]egistro )?SENESCYT N\.?\s?º?\s?1033-2023-2618464')
+n['senescyt'] = 0; quedan = 0
+for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com']:
+    raiz = os.path.join(base, web, 'public_html')
+    if not os.path.isdir(raiz): continue
+    for ruta in recorrer(raiz):
+        s = open(ruta, encoding='utf-8', errors='ignore').read()
+        if '1033-2023-2618464' not in s: continue
+        t = s.replace('Registro SENESCYT 1033-2023-2618464', 'ORCID 0009-0003-1626-8749')   # certificados de LEARN
+        t = RX_SEN.sub('', t)
+        if ruta.endswith('sobre-aurzane.html') and 'data-az="autor-orcid"' not in t:
+            t = t.replace('es el responsable de AURZANE.</p>', 'es el responsable de AURZANE. <span data-az="autor-orcid">Perfil verificable en '
+                          f'<a href="{ORCID}" rel="me noopener" target="_blank">ORCID</a> · <a href="{URL_ES}">Sobre el autor</a></span></p>', 1)
+        if t != s: n['senescyt'] += guardar(web, ruta, t)
+        if '1033-2023-2618464' in t: quedan += 1; print('  sigue el número en', ruta.replace(base, ''))
+print('autor:', n, '· páginas que aún muestran el número:', quedan)
