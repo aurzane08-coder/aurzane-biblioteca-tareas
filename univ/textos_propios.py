@@ -38,8 +38,8 @@ def cifras(t):
     return {re.sub(r'[.,\s]', '', n) for n in re.findall(r'\d[\d.,]*\d|\d', t or '')}
 
 
-ESCRIBE = """Eres orientador vocacional y escribes en español de España, claro y cercano, para estudiantes y familias que
-están decidiendo dónde estudiar. Escribe una guía corta y ÚNICA sobre esta institución usando SOLO los datos de abajo.
+ESCRIBE = """Eres orientador vocacional y escribes en español neutro, claro y cercano, para estudiantes y familias de cualquier país
+hispanohablante que están decidiendo dónde estudiar (nada de palabras solo de España: vale, tío, móvil, ordenador, piso, coger). Escribe una guía corta y ÚNICA sobre esta institución usando SOLO los datos de abajo.
 
 Reglas obligatorias:
 - 3 párrafos, entre 170 y 260 palabras en total. Escribe con todas las tildes y la ñ.
@@ -52,6 +52,9 @@ Reglas obligatorias:
   fuente tal como aparece en los datos («según …»). Usa también la comparación con su ciudad, su región y su país si está en los datos.
 - NO inventes nada: ni cifras, ni rankings, ni premios, ni precios, ni fechas que no estén en los datos. Si un dato no está, no lo menciones.
 - No uses rayas largas (—), ni frases de relleno («en conclusión», «sin duda», «en el mundo actual»), ni mayúsculas para destacar.
+- Las «vecinas» pueden incluir instituciones de otra ciudad con el mismo nombre en otro estado o región: si una no encaja con la
+  ubicación de esta institución, no la nombres y compara solo con las de su mismo estado o región.
+- Cada guía tiene que ser específica de esta institución: no uses frases hechas que valdrían para cualquier otra.
 - Añade 2 preguntas frecuentes útiles y específicas de esta institución, con respuestas breves basadas en los datos.
 
 Datos:
@@ -62,7 +65,8 @@ Responde solo con JSON: {{"titulo": "Guía para elegir {nombre}", "parrafos": ["
 REVISA = """Revisa esta guía sobre una institución educativa comparándola con sus datos. Puntúa de 1 a 10:
 10 = todo lo que afirma está en los datos, es útil, específica de esta institución, bien escrita en español con tildes.
 Resta mucho si inventa cifras, hechos, rankings, precios o carreras que no están en los datos, si es genérica (valdría para
-cualquier otra institución cambiando el nombre) o si tiene errores de lengua.
+cualquier otra institución cambiando el nombre), si tiene errores de lengua, si usa palabras solo de España o si compara con
+instituciones que por los datos están en otra ciudad u otro estado.
 
 Datos:
 {datos}
@@ -100,11 +104,26 @@ def valida(g, h, dt):
     if not re.search(r'[áéíóúñ]', t): return 'sin tildes'
     extra = cifras(t + ' ' + faq) - cifras(dt)
     if extra: return 'cifras inventadas ' + ' '.join(sorted(extra)[:5])
+    rep = [f for f in frases(t) if f in VISTAS]
+    if rep: return 'frase repetida de otra guía: ' + rep[0][:60]
     return None
+
+
+def frases(t):
+    """28/12/2026: frases largas normalizadas (sin el nombre ni cifras) para no repetir la misma frase en guías distintas."""
+    out = []
+    for f in re.split(r'(?<=[.!?])\s+', t):
+        f = re.sub(r'\d+', '#', f.lower()).strip()
+        if len(f.split()) >= 12 and '#' not in f: out.append(f)   # las frases con cifras oficiales citadas se parecen por fuerza
+    return out
 
 
 pend = leer(PEND, {})
 sal = leer(SAL, {})
+VISTAS = set()
+for _u, _g in sal.items():
+    if isinstance(_g, dict):
+        for _f in frases(' '.join(_g.get('parrafos') or [])): VISTAS.add(_f)
 hechas = rech = 0
 
 
@@ -137,6 +156,7 @@ for url, h in pend.items():
     if nota < 8: print('nota baja', nota, url, '; '.join(r.get('problemas') or [])[:160]); rech += 1; continue
     sal[url] = {'titulo': g.get('titulo') or f'Guía para elegir {h["nombre"]}', 'parrafos': g['parrafos'][:3],
                 'faq': [f for f in (g.get('faq') or []) if isinstance(f, dict) and f.get('p') and f.get('r')][:3], 'nota': nota, 'fecha': HOY}
+    for _f in frases(' '.join(g['parrafos'][:3])): VISTAS.add(_f)
     hechas += 1
     if hechas % 10 == 0: json.dump(sal, open(SAL, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('ok', nota, url)
