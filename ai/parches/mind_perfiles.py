@@ -11,7 +11,8 @@ hoy = datetime.datetime.now().strftime('%Y%m%d-%H%M')
 cred = {}
 if len(sys.argv) > 2 and os.path.exists(sys.argv[2]): cred = json.load(open(sys.argv[2], encoding='utf-8'))
 elif os.path.exists(os.path.join(IMGD, 'fotos.json')): cred = json.load(open(os.path.join(IMGD, 'fotos.json'), encoding='utf-8'))
-con_foto = {k.lower() for k in cred if os.path.exists(os.path.join(IMGD, k.lower() + '.jpg'))}
+FOTO = {k.lower(): v['src'] for k, v in cred.items() if v.get('src')}
+con_foto = set(FOTO)
 V = '2'
 
 CSS = ('<style data-az="perfiles-fotos">'
@@ -30,7 +31,11 @@ def guardar(ruta, viejo, nuevo):
 
 def js(s):
     # la ruta de la imagen: .svg -> .jpg (solo si están las 11 fotos, para no dejar ningún perfil sin imagen)
-    s = re.sub(r"k\.toLowerCase\(\) \+ '\.(svg|jpg\?v=\d+)'", f"k.toLowerCase() + '.jpg?v={V}'", s)
+    mapa = 'var AZ_PF = ' + json.dumps(FOTO, separators=(',', ':')) + ';'
+    s = re.sub(r"var AZ_PF = \{.*?\};\n?", '', s)
+    s = re.sub(r"(  function imgPerfil\(k\) \{)", lambda m: mapa + '\n' + m.group(1), s, count=1)
+    s = re.sub(r"function imgPerfil\(k\) \{ return (?:AZ_PF\[k\.toLowerCase\(\)\] \|\| )?", "function imgPerfil(k) { return AZ_PF[k.toLowerCase()] || ", s, count=1)
+    s = s.replace("var im = new Image(); im.onload", "var im = new Image(); im.crossOrigin = 'anonymous'; im.onload")
     viejo = "x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore();"
     nuevo = ("x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.fillStyle = 'rgba(0,0,0,.2)'; x.fill(); x.restore(); x.save(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.clip(); "
              "x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.lineWidth = 8; x.strokeStyle = 'rgba(255,255,255,.88)'; x.stroke();")
@@ -40,19 +45,21 @@ def js(s):
 
 
 def html(s, en):
-    s = re.sub(r'(/test-de-personalidad/img/)([a-z]+)\.(?:svg|jpg\?v=\d+)', lambda m: f'{m.group(1)}{m.group(2)}.jpg?v={V}' if m.group(2) in con_foto else m.group(0), s)
+    s = re.sub(r'src="[^"]*?/test-de-personalidad/img/([a-z]+)\.svg"', lambda m: f'src="{FOTO[m.group(1)]}" data-pf="{m.group(1)}"' if m.group(1) in FOTO else m.group(0), s)
+    s = re.sub(r'src="[^"]*" data-pf="([a-z]+)"', lambda m: f'src="{FOTO.get(m.group(1), "")}" data-pf="{m.group(1)}"' if m.group(1) in FOTO else m.group(0), s)
     s = re.sub(r'<style data-az="perfiles-fotos">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1)
     s = re.sub(r'\s*<p class="az-pf-cred">.*?</p>', '', s, flags=re.S)
     autores = ', '.join(f'{v["autor"]} ({v["perfil"]})' for v in cred.values() if v.get('autor'))
     if autores:
-        t = ('Profile photos: ' if en else 'Fotos de los perfiles: ') + autores + ' / Pexels.'
+        fu = ' y '.join(sorted({v.get('fuente', 'Unsplash') for v in cred.values()}))
+        t = ('Profile photos: ' if en else 'Fotos de los perfiles: ') + autores + ' / ' + fu + '.'
         s = s.replace('<div class="perfiles-grid" id="perfilesGrid"></div>', '<div class="perfiles-grid" id="perfilesGrid"></div>\n      <p class="az-pf-cred">' + t + '</p>', 1)
     return s
 
 
 n = 0
-if len(con_foto) < 11:
+if len(con_foto) < 11:  # todas o ninguna, para que ningún perfil quede sin imagen
     print('perfiles: faltan fotos (' + str(len(con_foto)) + ' de 11), no se cambia nada')
 else:
     for carpeta, en in (('test-de-personalidad', False), (os.path.join('en', 'personality-test-big-five'), True)):

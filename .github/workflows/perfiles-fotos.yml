@@ -17,6 +17,7 @@ jobs:
       - name: Elegir y recortar las fotos
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: |
           pip install -q pillow
           python3 mind/perfiles/fotos.py
