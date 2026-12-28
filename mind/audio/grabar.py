@@ -41,6 +41,7 @@ def guion(slug):
 def gemini(texto):
     key = os.environ.get('GEMINI_API_KEY')
     if not key: return None
+    if texto[-1:] not in '.!?…': texto += '.'   # con frases de una palabra («Inhala») Gemini a veces no devuelve audio
     body = {'contents': [{'parts': [{'text': texto}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': VOZ}}}}}
@@ -54,7 +55,7 @@ def gemini(texto):
             return np.frombuffer(base64.b64decode(p['data']), dtype='<i2').astype(np.float32) / 32768
         except urllib.error.HTTPError as e:
             print('Gemini', m, 'HTTP', e.code, flush=True)
-            if e.code == 429 and intento >= 7: return None   # cupo diario agotado: se sigue mañana
+            if e.code == 429 and intento >= 3: return None   # cupo diario agotado: se sigue mañana
             time.sleep(65 if e.code == 429 else 8)   # cupo por minuto: se espera y se repite
         except Exception as e:
             print('Gemini', m, repr(e)[:160], flush=True); time.sleep(20)
