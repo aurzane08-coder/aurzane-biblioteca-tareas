@@ -183,7 +183,7 @@ for web, raiz in (('mind.aurzane.com', web_m), ('aurzane.com', os.path.join(web_
 
 # 4. (28/12/2026, Adrian: «quítalo, deja solo el ORCID») sin número de registro SENESCYT en las páginas públicas; en
 #    «Sobre AURZANE» se pone el ORCID y el enlace a la página de autor. Los informes de OVP (archivos .js) no se tocan.
-RX_SEN = re.compile(r'\s*\((?:[Rr]egistro )?SENESCYT[^)]{0,12}1033-2023-2618464\)|,?\s*(?:[Rr]egistro )?SENESCYT N\.?\s?º?\s?1033-2023-2618464')
+RX_SEN = re.compile(r'\s*\((?:[Rr]egistr(?:o|ation) )?SENESCYT[^)]{0,16}1033-2023-2618464\)|,?\s*(?:[Rr]egistro )?SENESCYT N\.?\s?º?\s?1033-2023-2618464')
 n['senescyt'] = 0; quedan = 0
 for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com']:
     raiz = os.path.join(base, web, 'public_html')
