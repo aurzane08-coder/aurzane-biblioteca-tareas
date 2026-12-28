@@ -1,5 +1,14 @@
 [
  {
+  "fecha": "2026-12-28",
+  "id": "oa-W7250004320",
+  "tipo": "libro",
+  "titulo": "PEER-REVIEWED PROCEEDINGS: EDUCATION AND MENTAL HEALTH – IT’S ABOUT PEOPLE 2026: Answering Current Challenges in Society, Health and Technology",
+  "url": "https://doi.org/10.33700/8rhbq910",
+  "motivo": "el título indica actas, resúmenes o material que no es un libro",
+  "probados": []
+ },
+ {
   "fecha": "2026-12-26",
   "id": "ia-btt-guia-clinica-tcc-dbt-espanol-2027",
   "tipo": "libro",
@@ -3242,17 +3251,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 45 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-subjetividades-emociones-politicas-maestros-maestras/subjetividades-e"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-mediacion-familiar-marco-transformador",
-  "tipo": "libro",
-  "titulo": "La mediación familiar en un marco transformador",
-  "url": "https://archive.org/details/aurzane-bib-mediacion-familiar-marco-transformador",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mediacion-familiar-marco-transformador/mediacion-familiar-marco-trans"
   ]
  }
 ]
