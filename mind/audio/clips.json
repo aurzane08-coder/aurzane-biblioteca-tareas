@@ -159,5 +159,19 @@
   "voz": "Achernar",
   "seg": 9.0,
   "tempo": 0.9
+ },
+ "0ffcc95331ba": {
+  "texto": "Siente ahora el cuerpo entero, de los pies a la cabeza, respirando tranquilo.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.4,
+  "tempo": 0.9
+ },
+ "486094542a82": {
+  "texto": "Poco a poco, mueve los dedos y estírate. Abre los ojos cuando quieras.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.5,
+  "tempo": 0.9
  }
 }
