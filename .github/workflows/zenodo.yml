@@ -34,5 +34,5 @@ jobs:
       - if: always()
         run: |
           git config user.name aurzane-bot; git config user.email bot@aurzane.com
-          git add zenodo/publicados.json 2>/dev/null; git commit -qm "Zenodo: guías publicadas" || exit 0
+          git add zenodo/publicados.json zenodo/borradores.json 2>/dev/null; git commit -qm "Zenodo: guías publicadas" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done

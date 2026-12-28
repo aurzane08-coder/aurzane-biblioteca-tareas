@@ -33,9 +33,20 @@ def texto(x):
     return re.sub(r'<[^>]+>', ' ', str(x or ''))
 
 
+BORR = os.path.join(R, 'zenodo', 'borradores.json')
+borr = json.load(open(BORR)) if os.path.exists(BORR) else {}
+# 28/12/2026: los borradores de la primera pasada (revisados por Adrian) se publican tal cual, sin crear otros nuevos
+if PUBLICAR:
+    for slug, did in list(borr.items()):
+        if slug in est: continue
+        d = pedir('POST', f'{API}/deposit/depositions/{did}/actions/publish')
+        est[slug] = {'doi': d.get('doi'), 'id': d['id'], 'url': d['links'].get('record_html') or d['links'].get('html')}
+        print('publicada', slug, d.get('doi')); borr.pop(slug)
+        json.dump(est, open(EST, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(borr, open(BORR, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 hechas = 0
 for slug in lista:
-    if slug in est or hechas >= MAX: continue
+    if slug in est or slug in borr or hechas >= MAX: continue
     g = json.load(open(os.path.join(R, 'guias-autor', 'textos', slug + '.json'), encoding='utf-8'))
     pdf = subprocess.run(SSH.split() + [DEST, f'cat www/mind.aurzane.com/public_html/guias/pdf/{slug}.pdf'], capture_output=True, timeout=180).stdout
     if not pdf.startswith(b'%PDF'): print('sin PDF en el servidor:', slug); continue
@@ -61,6 +72,7 @@ for slug in lista:
         est[slug] = {'doi': d.get('doi'), 'id': d['id'], 'url': d['links'].get('record_html') or d['links'].get('html')}
         print('publicada', slug, d.get('doi'))
     else:
+        borr[slug] = d['id']; json.dump(borr, open(BORR, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('borrador', slug, d['links'].get('html'))
     hechas += 1
     json.dump(est, open(EST, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
