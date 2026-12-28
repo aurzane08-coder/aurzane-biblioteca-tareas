@@ -1,0 +1,128 @@
+{
+ "anio": "1905",
+ "genero": "novela",
+ "movimiento": "Literatura japonesa moderna",
+ "breve": "La historia se cuenta desde el punto de vista de un gato sin nombre que vive en la casa de un profesor de secundaria llamado Sneaze. A través de los ojos de este felino inteligente y crítico, observamos las extrañas costumbres de los humanos que lo rodean, especialmente los amigos intelectuales, pedantes y vanidosos del profesor. El gato asiste a reuniones donde se debate sobre arte, ciencia y sociedad, mostrando siempre su desprecio por la hipocresía burguesa. Con el tiempo, el protagonista se vuelve más osado y experimenta con el alcohol y el vecindario. La novela termina de manera absurda e inevitable cuando el gato, en un descuido tras beber cerveza, cae a un tonel de agua y, incapaz de salir, se ahoga plácidamente mientras reflexiona sobre la paz última de la muerte.",
+ "partes": [
+  {
+   "titulo": "La llegada y observación inicial",
+   "texto": "El gato llega por azar a casa del profesor Sneaze tras ser rechazado en otros hogares. Desde su posición en el estudio, analiza la mediocridad de su dueño y las visitas de personajes excéntricos. Se nos presenta la dinámica doméstica y el tono satírico que domina toda la narración, donde el felino juzga sin filtros las debilidades humanas."
+  },
+  {
+   "titulo": "Las tertulias y la crítica social",
+   "texto": "La trama avanza a través de largas conversaciones entre intelectuales, artistas y estudiantes que visitan al profesor. Estos encuentros sirven para exponer las inseguridades, la vanidad y la falsa erudición de la clase alta japonesa de la época. El gato escucha y emite juicios ácidos sobre la modernización superficial del país."
+  },
+  {
+   "titulo": "Las pequeñas aventuras callejeras",
+   "texto": "El protagonista comienza a explorar el exterior y a relacionarse con otros animales del vecindario, como el arrogante gato negro de un empresario rico. Estas experiencias amplían su visión del mundo más allá del estudio del profesor y le permiten contrastar la vida burguesa con la supervivencia callejera."
+  },
+  {
+   "titulo": "El trágico y irónico final",
+   "texto": "En la última parte, el comportamiento del gato se vuelve más temerario debido a su curiosidad por las bebidas alcohólicas de los humanos. Tras un tropiezo desafortunado, cae en un recipiente con agua y acepta su destino final con una mezcla de ironía y serenidad, cerrando su crónica con una reflexión sobre la igualdad ante la muerte."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "El gato",
+   "texto": "Es el narrador y protagonista de la obra. Un felino observador, cínico y muy inteligente que desprecia las costumbres humanas. A lo largo del libro no cambia su postura crítica, sino que profundiza en su sentimiento de superioridad intelectual hasta el momento de su muerte accidental."
+  },
+  {
+   "nombre": "El profesor Sneaze",
+   "texto": "Dueño del gato, es un profesor de inglés aburrido, indeciso y con pretensiones artísticas fallidas. Representa al intelectual mediocre que se siente abrumado por los cambios de la sociedad moderna. No experimenta una gran evolución, manteniéndose atrapado en su rutina y sus pequeños dolores estomacales."
+  },
+  {
+   "nombre": "Meitei",
+   "texto": "Amigo del profesor, es un esteta excéntrico, bromista y mentiroso compulsivo. Le encanta burlarse de los demás y lanzar teorías absurdas sobre el arte. Su actitud permanece igual de frívola y divertida durante toda la novela, sirviendo como catalizador para el humor."
+  },
+  {
+   "nombre": "Vanguardia",
+   "texto": "Es el gato negro del vecindario, fuerte, combativo y líder de los animales de la zona. Representa la fuerza bruta y el pragmatismo frente al intelectualismo del protagonista. Su destino trágico en una pelea callejera marca el contraste con la vida protegida del narrador."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La sátira de la burguesía intelectual",
+   "texto": "La obra expone con humor la vanidad, la pedantería y las inseguridades de los intelectuales japoneses que intentan adoptar la cultura occidental sin comprenderla del todo. A través de los diálogos vacíos, se critica una educación formalista y desconectada de la realidad emocional."
+  },
+  {
+   "tema": "La modernización y la identidad",
+   "texto": "Refleja el impacto de la apertura de Japón a Occidente a finales del siglo XIX y principios del XX. La sociedad sufre una crisis de identidad entre mantener sus raíces tradicionales o imitar ciegamente modas extranjeras, generando frustración y alienación en los ciudadanos."
+  },
+  {
+   "tema": "La perspectiva no humana",
+   "texto": "El uso de un animal como narrador permite desfamiliarizar la realidad cotidiana. Al mirar el mundo humano desde fuera, las normas sociales, las jerarquías y las preocupaciones cotidianas pierden su sentido aparente, revelando su carácter absurdo y artificial."
+  }
+ ],
+ "contexto": "Natsume Sōseki es considerado uno de los escritores más importantes de la literatura japonesa moderna. Vivió durante la era Meiji, un periodo de rápida e intensa occidentalización e industrialización en Japón. Esta obra se publicó inicialmente por entregas a partir de 1905, cosechando un éxito rotundo. Para entender el libro, es fundamental comprender este clima de cambio cultural, donde muchos intelectuales experimentaban una profunda desorientación al intentar compaginar la tradición asiática con la modernidad occidental, un conflicto que Sōseki retrata con fina ironía.",
+ "estilo": "La novela destaca por su uso de un narrador heterodiegético interno, un gato que cuenta en primera persona sin revelar nunca su nombre. La estructura es episódica, carente de una trama lineal fuerte, organizándose en torno a conversaciones y anécdotas cotidianas. El lenguaje combina el tono ensayístico con un humor absurdo, lleno de juegos de palabras, referencias filosóficas occidentales y orientales, y una aguda ironía que caracteriza el estilo único del autor.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra conceptos como la disonancia cognitiva y los mecanismos de defensa, especialmente la intelectualización y el desplazamiento. Los personajes humanos utilizan debates abstractos y erudición vacía para enmascarar sus propias inseguridades, la falta de propósito vital y el miedo al juicio social. El distanciamiento emocional del gato actúa como un espejo implacable que refleja cómo las personas racionalizan su infelicidad en lugar de conectar de forma genuina con sus emociones y necesidades psicológicas.",
+ "examen": [
+  [
+   "¿Quién es el narrador de la novela y qué particularidad tiene?",
+   "El narrador es un gato sin nombre que observa y juzga el comportamiento de los humanos. Su particularidad radica en que ofrece una perspectiva externa, irónica y desprovista de los prejuicios sociales de la época, permitiendo una crítica incisiva de la sociedad burguesa."
+  ],
+  [
+   "¿Cómo es la estructura de la obra?",
+   "La obra tiene una estructura episódica y carece de un argumento lineal tradicional. Se compone de escenas cotidianas, reflexiones del felino y largas conversaciones entre intelectuales que visitan al profesor Sneaze."
+  ],
+  [
+   "¿Qué movimiento o época histórica refleja el trasfondo de la novela?",
+   "Refleja la era Meiji en Japón, un periodo marcado por una rápida y profunda occidentalización. La obra muestra las tensiones y contradicciones de una sociedad que intenta adaptarse precipitadamente a los modelos culturales extranjeros."
+  ],
+  [
+   "¿Cuál es el destino final del protagonista felino?",
+   "El gato muere de forma accidental y absurda tras caer en un tonel de agua al estar bajo los efectos del alcohol que había probado por curiosidad. Acepta su muerte con total serenidad y una última reflexión irónica."
+  ],
+  [
+   "¿Qué representan los amigos del profesor Sneaze en la novela?",
+   "Representan diferentes facetas de la intelectualidad burguesa de la época, como la pedantería, la falsa erudición, el esnobismo y la vanidad. Sus charlas interminables sirven como blanco de la sátira del autor."
+  ],
+  [
+   "¿Qué papel juega la sátira en el estilo de Natsume Sōseki?",
+   "La sátira es el recurso principal para desmitificar las costumbres humanas y la modernización superficial. Permite al autor exponer las debilidades psicológicas y sociales mediante el humor y la distancia crítica."
+  ]
+ ],
+ "actividades": [
+  "Redacta un párrafo corto describiendo una situación cotidiana de tu instituto desde el punto de vista de tu mascota.",
+  "Busca información sobre la era Meiji en Japón y explica en tres líneas cómo afectó a la vida diaria de sus habitantes.",
+  "Compara la actitud del profesor Sneaze con la de su amigo Meitei en un breve esquema de semejanzas y diferencias.",
+  "Inventa un diálogo absurdo entre dos intelectuales sobre un tema banal, imitando el estilo humorístico de la novela."
+ ],
+ "hoja": [
+  "¿Crees que la mirada del gato sobre los humanos es justa o exagerada? Justifica tu respuesta con ejemplos de la vida actual.",
+  "Analiza cómo la necesidad de aparentar ante los demás afecta el bienestar psicológico de los personajes de la novela.",
+  "¿De qué manera refleja la obra el conflicto entre la tradición local y la influencia cultural extranjera?",
+  "Si tuvieras que elegir a uno de los personajes humanos para mantener una conversación, ¿a quién elegirías y qué le preguntarías?",
+  "Explica el significado simbólico del final de la novela y cómo encaja con la personalidad del narrador.",
+  "¿Consideras que la crítica que hace Sōseki a la sociedad de su época sigue siendo válida en el mundo de hoy?"
+ ],
+ "faq": [
+  [
+   "resumen de soy un gato",
+   "La novela narra las vivencias y reflexiones de un gato doméstico sin nombre que observa la vida cotidiana de su dueño, un profesor mediocre, y las tertulias de sus amigos intelectuales, criticando con ironía la vanidad y la hipocresía de la sociedad japonesa moderna hasta su accidental y plácido final."
+  ],
+  [
+   "resumen del libro soy un gato",
+   "Escrita por Natsume Sōseki en 1905, la obra utiliza la perspectiva felina para satirizar la occidentalización y la pedantería de la clase media japonesa. A través de episodios sin una trama lineal estricta, expone las debilidades humanas mediante un humor inteligente y remata con la muerte absurda del narrador."
+  ],
+  [
+   "soy un gato personajes",
+   "Los personajes principales son el gato narrador, un felino cínico y observador; el profesor Sneaze, su dueño indeciso y aburrido; Meitei, un amigo esteta y bromista; y otros visitantes recurrentes que representan los defectos y pretensiones de la intelectualidad burguesa de la era Meiji."
+  ],
+  [
+   "¿Cómo termina el libro Soy un gato?",
+   "El libro termina de forma irónica cuando el gato, tras probar la cerveza de los humanos y sentirse mareado, cae por accidente en un tonel lleno de agua. Incapaz de salir, acepta su destino con serenidad y se ahoga mientras reflexiona sobre la paz de la muerte."
+  ]
+ ],
+ "t": "Soy un gato",
+ "t_en": "I Am a Cat",
+ "a": "Natsume Sōseki",
+ "paises": [
+  "Japón y Corea"
+ ],
+ "cursos": [
+  "secundaria"
+ ],
+ "nota": 9,
+ "fecha": "2026-12-28"
+}
