@@ -1,0 +1,43 @@
+name: Test de personalidad, fotos reales de los perfiles
+# Busca en Pexels una foto real para cada uno de los 11 perfiles (sin personas, sin rosa, sin repetir), la guarda en
+# mind/perfiles/img y la sube a mind.aurzane.com/test-de-personalidad/img. Después aplica mind_perfiles.py (ES y EN).
+on:
+  push:
+    paths: ['mind/perfiles/**', 'ai/parches/mind_perfiles.py', '.github/workflows/perfiles-fotos.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: perfiles-fotos, cancel-in-progress: false }
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir y recortar las fotos
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          pip install -q pillow
+          python3 mind/perfiles/fotos.py
+      - name: Guardar las fotos en el repositorio
+        run: |
+          git config user.name "aurzane-bot"; git config user.email "bot@aurzane.com"
+          git add mind/perfiles
+          git diff --cached --quiet || { git commit -qm "perfiles del test de personalidad: fotos reales"; for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done; }
+      - name: Subir al servidor y aplicar
+        env:
+          SG_KEY: ${{ secrets.SG_KEY }}
+          SG_HOST: ${{ secrets.SG_HOST }}
+          SG_USER: ${{ secrets.SG_USER }}
+          SG_PORT: ${{ secrets.SG_PORT }}
+          SG_PASS: ${{ secrets.SG_PASS }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          S="ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectionAttempts=6 -o ConnectTimeout=40 $SG_USER@$SG_HOST"
+          $S 'mkdir -p www/mind.aurzane.com/public_html/test-de-personalidad/img'
+          tar -C mind/perfiles/img -cf - . | $S 'tar -C www/mind.aurzane.com/public_html/test-de-personalidad/img -xf -'
+          $S 'cat > www/mind.aurzane.com/public_html/test-de-personalidad/img/fotos.json' < mind/perfiles/fotos.json
+          $S 'python3 - www' < ai/parches/mind_perfiles.py
+          for k in ea co prisma; do echo "$k: $(curl -s -o /dev/null -w '%{http_code}' https://mind.aurzane.com/test-de-personalidad/img/$k.jpg)"; done

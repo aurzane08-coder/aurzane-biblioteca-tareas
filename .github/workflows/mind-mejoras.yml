@@ -36,6 +36,7 @@ jobs:
           tar -C mind/mi-mind -cf - evolucion.js | $SSH 'tar -C www/mind.aurzane.com/public_html/mi-mind -xf -'
           $SSH 'python3 - www' < ai/parches/mind_mejoras.py
           $SSH 'python3 - www' < ai/parches/mind_rutas.py
+          $SSH 'python3 - www' < ai/parches/mind_perfiles.py
       - name: Grabar las frases que falten
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg $( [ "$MOTOR" = kokoro ] && echo espeak-ng )
@@ -52,4 +53,5 @@ jobs:
           mkdir -p mind/audio/completo; tar -C mind/audio -cf - clips voz.js completo | $SSH 'tar -C www/mind.aurzane.com/public_html/ejercicios/audio -xf -'
           $SSH 'python3 - www' < ai/parches/mind_mejoras.py
           $SSH 'python3 - www' < ai/parches/mind_rutas.py
+          $SSH 'python3 - www' < ai/parches/mind_perfiles.py
           $SSH "site-tools-client domain-all update id=mind.aurzane.com flush_cache=1 >/dev/null 2>&1" || true

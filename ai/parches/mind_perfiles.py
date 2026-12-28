@@ -1,0 +1,65 @@
+"""Test de personalidad (ES y EN): las ilustraciones de los 11 perfiles pasan a fotos reales (28/12/2026, Adrian dio el sí).
+Las fotos están en test-de-personalidad/img/<clave>.jpg (las sube perfiles-fotos.yml, de mind/perfiles). Las .svg antiguas se quedan
+en el servidor sin uso, no se borran. Cambia la ruta de la imagen en test.js e index.html, recorta la foto en círculo en la imagen
+para compartir, da a las fotos forma redonda y añade el crédito de los autores. Repetible. Uso: python3 - www < mind_perfiles.py
+(lee fotos.json por la entrada estándar del segundo argumento: python3 - www creditos.json)"""
+import os, re, sys, json, shutil, datetime
+base = os.path.expanduser('~/' + (sys.argv[1] if len(sys.argv) > 1 else 'www'))
+WEB = os.path.join(base, 'mind.aurzane.com', 'public_html')
+IMGD = os.path.join(WEB, 'test-de-personalidad', 'img')
+hoy = datetime.datetime.now().strftime('%Y%m%d-%H%M')
+cred = {}
+if len(sys.argv) > 2 and os.path.exists(sys.argv[2]): cred = json.load(open(sys.argv[2], encoding='utf-8'))
+elif os.path.exists(os.path.join(IMGD, 'fotos.json')): cred = json.load(open(os.path.join(IMGD, 'fotos.json'), encoding='utf-8'))
+con_foto = {k.lower() for k in cred if os.path.exists(os.path.join(IMGD, k.lower() + '.jpg'))}
+V = '2'
+
+CSS = ('<style data-az="perfiles-fotos">'
+       '.pf .pfi{width:96px!important;height:96px!important;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85);filter:none!important;box-shadow:0 10px 22px -10px rgba(0,0,0,.55)}'
+       '.avatar-perfil{object-fit:cover;border:5px solid rgba(255,255,255,.9);box-shadow:0 24px 50px -20px rgba(0,0,0,.6);filter:none!important}'
+       '.badge-f{border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.9);filter:none!important;box-shadow:0 12px 24px -10px rgba(0,0,0,.55)}'
+       '.az-pf-cred{margin:14px 0 0;font-size:.78rem;opacity:.7;line-height:1.5}'
+       '</style>')
+
+
+def guardar(ruta, viejo, nuevo):
+    if viejo == nuevo: return 0
+    c = os.path.join(base, 'mind.aurzane.com', 'eliminar', 'perfiles-' + hoy, os.path.relpath(os.path.dirname(ruta), WEB)); os.makedirs(c, exist_ok=True)
+    shutil.copy2(ruta, c); open(ruta, 'w', encoding='utf-8').write(nuevo); return 1
+
+
+def js(s):
+    # la ruta de la imagen: .svg -> .jpg (solo si están las 11 fotos, para no dejar ningún perfil sin imagen)
+    s = re.sub(r"k\.toLowerCase\(\) \+ '\.(svg|jpg\?v=\d+)'", f"k.toLowerCase() + '.jpg?v={V}'", s)
+    viejo = "x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore();"
+    nuevo = ("x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.fillStyle = 'rgba(0,0,0,.2)'; x.fill(); x.restore(); x.save(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.clip(); "
+             "x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.lineWidth = 8; x.strokeStyle = 'rgba(255,255,255,.88)'; x.stroke();")
+    if viejo in s and 'x.clip(); x.drawImage(im' not in s: s = s.replace(viejo, nuevo)
+    s = s.replace("'Ilustración del perfil ' + P.nombre", "'Foto del perfil ' + P.nombre")
+    return s
+
+
+def html(s, en):
+    s = re.sub(r'(/test-de-personalidad/img/)([a-z]+)\.(?:svg|jpg\?v=\d+)', lambda m: f'{m.group(1)}{m.group(2)}.jpg?v={V}' if m.group(2) in con_foto else m.group(0), s)
+    s = re.sub(r'<style data-az="perfiles-fotos">.*?</style>\n?', '', s, flags=re.S)
+    s = s.replace('</head>', CSS + '\n</head>', 1)
+    s = re.sub(r'\s*<p class="az-pf-cred">.*?</p>', '', s, flags=re.S)
+    autores = ', '.join(f'{v["autor"]} ({v["perfil"]})' for v in cred.values() if v.get('autor'))
+    if autores:
+        t = ('Profile photos: ' if en else 'Fotos de los perfiles: ') + autores + ' / Pexels.'
+        s = s.replace('<div class="perfiles-grid" id="perfilesGrid"></div>', '<div class="perfiles-grid" id="perfilesGrid"></div>\n      <p class="az-pf-cred">' + t + '</p>', 1)
+    return s
+
+
+n = 0
+if len(con_foto) < 11:
+    print('perfiles: faltan fotos (' + str(len(con_foto)) + ' de 11), no se cambia nada')
+else:
+    for carpeta, en in (('test-de-personalidad', False), (os.path.join('en', 'personality-test-big-five'), True)):
+        d = os.path.join(WEB, carpeta)
+        for nom, f in (('test.js', js), ('index.html', lambda s, en=en: html(s, en))):
+            r = os.path.join(d, nom)
+            if not os.path.exists(r): continue
+            v = open(r, encoding='utf-8').read()
+            n += guardar(r, v, f(v))
+    print('perfiles: archivos cambiados', n)
