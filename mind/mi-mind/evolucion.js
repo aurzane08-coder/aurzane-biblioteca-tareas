@@ -85,12 +85,27 @@
   }
 
   // 1. En las páginas de test: guarda el resultado y muestra «Mi evolución»
+  // TDAH (ASRS v1.1): no usa CFG; se leen del resultado las respuestas en zona sombreada (atención de 4 e impulso de 2)
+  function cfgTdah() {
+    if (!/test-de-tdah/.test(location.pathname)) return null;
+    return { clave: 'tdah', titulo: 'Test de TDAH en adultos · ASRS v1.1', min: 0, max: 6,
+      niveles: [[0, 3, 'ok', 'Poco compatible'], [4, 6, 'mal', 'Compatible con TDAH']],
+      leer: function () {
+        var t = (d.getElementById('detalle') || {}).textContent || '';
+        var a = t.match(/(\d+)\s*de\s*4/), b = t.match(/(\d+)\s*de\s*2/);
+        if (!a || !b) return null;
+        var v = +a[1] + +b[1];
+        return { valor: v, nivel: v >= 4 ? 'Compatible con TDAH' : 'Poco compatible' };
+      } };
+  }
   function enTest() {
-    if (!w.CFG || !d.getElementById('resultado')) return;
-    var C = w.CFG, ult = '';
+    var C = w.CFG || cfgTdah();
+    if (!C || !d.getElementById('resultado')) return;
+    var ult = '';
     function registrar() {
-      if (!w.__res || !d.body.classList.contains('hecho')) return;
-      var v = num(w.__res.valor); if (isNaN(v)) return;
+      if (!d.body.classList.contains('hecho')) return;
+      var res = C.leer ? C.leer() : w.__res; if (!res) return;
+      var v = num(res.valor); if (isNaN(v)) return;
       var nv = d.getElementById('nivel'), c = nv ? ((nv.className.match(/\b(ok|medio|mal)\b/) || [])[1] || '') : '';
       if (!c) { var m = (C.niveles || []).filter(function (x) { return v >= x[0] && v <= x[1] + 0.0001; })[0]; c = m ? m[2] : ''; }
       var firma = v + '|' + c; if (firma === ult) return; ult = firma;
@@ -98,7 +113,7 @@
       var t = h[k] || { r: [] };
       t.titulo = C.titulo || d.title; t.url = location.pathname; t.min = C.min || 0; t.max = C.max; t.niveles = (C.niveles || []).map(function (n) { return [n[0], n[1], n[2], n[3]]; });
       var u = t.r[t.r.length - 1];
-      var rec = { f: ahora, v: v, n: w.__res.nivel || '', c: c };
+      var rec = { f: ahora, v: v, n: res.nivel || '', c: c };
       if (u && (Date.now() - new Date(u.f).getTime()) < 30 * 60 * 1000) t.r[t.r.length - 1] = rec; else t.r.push(rec);   // la misma sesión cuenta una vez
       t.r = t.r.slice(-60); h[k] = t; guardarT(h);
       pintar(t);
@@ -131,6 +146,11 @@
       html += '<p class="az-mm-consejo">' + T.consejo + '</p><div class="az-mm-l">';
       ks.forEach(function (k, i) {
         var t = h[k], u = t.r[t.r.length - 1], c = COL[u.c] || '#2457B0';
+        if (t.tipo === 'big5') {
+          html += '<article class="az-mm-t az-mm-b5" style="--c:#6A41C4;--cs:#C9B2F7"><div class="az-mm-cab"><div><h3>' + esc(t.titulo) + '</h3><small>' + T.veces(t.r.length) + ' · ' + T.ultimo + ': ' + fecha(u.f) + '</small></div>' +
+            '<div class="az-mm-v"><b>' + esc(u.p) + '</b><i>' + (EN ? 'your profile' : 'tu perfil') + '</i></div></div>' + big5Graf(t) + '<a class="az-evo-btn" href="' + esc(t.url) + '">' + T.repetir + '</a></article>';
+          return;
+        }
         html += '<article class="az-mm-t" style="--c:' + c + ';--cs:' + (TIN[u.c] || '#A9C6F5') + '"><div class="az-mm-cab"><div><h3>' + esc(t.titulo) + '</h3><small>' + T.veces(t.r.length) + ' · ' + T.ultimo + ': ' + fecha(u.f) + '</small></div>' +
           '<div class="az-mm-v"><b>' + fmt(u.v) + '</b><span>/ ' + fmt(t.max) + '</span><i>' + esc(u.n) + '</i></div></div>' +
           (cambio(t) ? '<p class="az-mm-d">' + esc(cambio(t)) + '</p>' : '') + grafica(t, 170) +
@@ -158,15 +178,73 @@
     if ($('azMmNo')) $('azMmNo').onclick = function () { $('azMmConf').hidden = true; };
     if ($('azMmSi')) $('azMmSi').onclick = function () { try { localStorage.removeItem(K); } catch (e) {} panel(); var m = $('azMmMsg'); if (m) m.textContent = T.borrado; };
   }
+
+  // 3. Test de personalidad: guarda cada resultado (aurzane-big5-ultimo) con sus cinco rasgos
+  var RAS = [['E', EN ? 'Extraversion' : 'Extraversión', '#A84B0C'], ['A', EN ? 'Agreeableness' : 'Amabilidad', '#2f6b5a'], ['C', EN ? 'Conscientiousness' : 'Responsabilidad', '#2457B0'],
+    ['S', EN ? 'Stability' : 'Estabilidad', '#6B5E40'], ['O', EN ? 'Openness' : 'Apertura', '#6A41C4']];
+  function big5Guardar() {
+    if (!w.__big5) return;
+    var hs; try { hs = JSON.parse(localStorage.getItem('aurzane-big5-ultimo') || 'null'); } catch (e) { hs = null; }
+    if (!hs) return;
+    var res = w.__big5.deHash(hs); if (!res) return;
+    var h = cargar(), t = h.personalidad || { tipo: 'big5', r: [] };
+    t.tipo = 'big5'; t.titulo = EN ? 'Personality test · Big Five' : 'Test de personalidad · Cinco Grandes'; t.url = '/test-de-personalidad/'; t.min = 0; t.max = 100;
+    var u = t.r[t.r.length - 1];
+    if (u && u.h === hs) return;
+    var PF = { EA: 'Fogata', EC: 'Timón', ES: 'Sol', EO: 'Cometa', AC: 'Raíz', AS: 'Remanso', AO: 'Puente', CS: 'Faro', CO: 'Telescopio', SO: 'Horizonte', PRISMA: 'Prisma' };
+    var nom = PF[res.perfil] || res.perfil;
+    t.r.push({ f: new Date().toISOString(), h: hs, ras: res.rasgos, p: nom, ver: res.v });
+    t.r = t.r.slice(-30); h.personalidad = t; guardarT(h);
+    var caja = d.getElementById('az-evo'), dest = d.getElementById('listaRasgos');
+    if (dest && dest.parentNode) {
+      if (!caja) { caja = d.createElement('div'); caja.id = 'az-evo'; caja.className = 'az-evo'; dest.parentNode.insertBefore(caja, dest.nextSibling); }
+      caja.innerHTML = '<h3>' + T.evo + '</h3><p>' + (t.r.length < 2 ? T.una : (EN ? 'How your five traits have changed.' : 'Cómo han cambiado tus cinco rasgos.')) + '</p>' + big5Graf(t) + '<a class="az-evo-btn" href="' + T.mipath + '">' + T.ver + '</a>';
+    }
+  }
+  function big5Graf(t) {
+    var r = t.r.slice(-8), u = r[r.length - 1];
+    if (r.length < 2) {   // un solo resultado: barras de los cinco rasgos
+      return '<div class="az-b5">' + RAS.map(function (x) {
+        var v = u.ras[x[0]] || 0;
+        return '<div><span>' + x[1] + '</span><i><b style="width:' + v + '%;background:' + x[2] + '"></b></i><em style="color:' + x[2] + '">' + v + '</em></div>';
+      }).join('') + '</div>';
+    }
+    var W = 640, H = 200, ml = 30, mr = 130, mt = 14, mb = 26;
+    var X = function (i) { return ml + i * (W - ml - mr) / (r.length - 1); }, Y = function (v) { return mt + (1 - v / 100) * (H - mt - mb); };
+    var s = '<svg class="az-evo-g" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(t.titulo) + '">';
+    [0, 50, 100].forEach(function (g) { s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(g) + '" y2="' + Y(g) + '" stroke="currentColor" stroke-opacity=".12" stroke-dasharray="3 5"/><text x="' + (ml - 8) + '" y="' + (Y(g) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".5">' + g + '</text>'; });
+    var et = [];
+    RAS.forEach(function (x) {
+      var pts = r.map(function (p, i) { return X(i) + ',' + Y(p.ras[x[0]] || 0); });
+      s += '<polyline fill="none" stroke="' + x[2] + '" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="' + pts.join(' ') + '"/>';
+      var lv = u.ras[x[0]] || 0;
+      s += '<circle cx="' + X(r.length - 1) + '" cy="' + Y(lv) + '" r="4.5" fill="#fff" stroke="' + x[2] + '" stroke-width="2.5"/>';
+      et.push({ y: Y(lv) + 4, t: lv + ' ' + x[1], c: x[2] });
+    });
+    et.sort(function (a, b) { return a.y - b.y; });   // etiquetas sin pisarse: al menos 14 px entre una y otra
+    for (var q = 1; q < et.length; q++) if (et[q].y - et[q - 1].y < 14) et[q].y = et[q - 1].y + 14;
+    var exc = et.length ? et[et.length - 1].y - (H - mb + 4) : 0;
+    if (exc > 0) et.forEach(function (e2) { e2.y -= exc; });
+    et.forEach(function (e2) { s += '<text x="' + (W - mr + 10) + '" y="' + e2.y + '" font-size="11" font-weight="700" fill="' + e2.c + '">' + esc(e2.t) + '</text>'; });
+    r.forEach(function (p, i) { s += '<text x="' + X(i) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="10" fill="currentColor" opacity=".55">' + fecha(p.f, true) + '</text>'; });
+    return s + '</svg>';
+  }
+  function enBig5() {
+    if (!/test-de-personalidad/.test(location.pathname)) return;
+    big5Guardar(); setInterval(big5Guardar, 2000);
+  }
   function estilo() {
     if (d.getElementById('az-evo-css')) return;
     var st = d.createElement('style'); st.id = 'az-evo-css';
     st.textContent = '.az-evo{margin:18px 0 22px;padding:18px;border-radius:16px;background:rgba(169,198,245,.18);border:1px solid rgba(169,198,245,.6);color:#2457B0}' +
       '.az-evo h3{margin:0 0 4px;font-size:1.2rem}.az-evo p{margin:0;font-size:.9rem;opacity:.85}.az-evo-g{width:100%;height:auto;display:block;margin:10px 0 8px}' +
       '.az-evo-btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;background:#2457B0;color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none}' +
-      '[data-tema="oscuro"] .az-evo{color:#A9C6F5}';
+      '[data-tema="oscuro"] .az-evo{color:#A9C6F5}' +
+      '.az-b5{display:grid;gap:10px;margin:14px 0 12px}.az-b5 div{display:grid;grid-template-columns:150px 1fr 40px;align-items:center;gap:10px}.az-b5 span{font-size:.85rem;font-weight:700;color:var(--text,#1f2421)}' +
+      '.az-b5 i{display:block;height:10px;border-radius:99px;background:rgba(127,127,127,.15);overflow:hidden}.az-b5 i b{display:block;height:100%;border-radius:99px}.az-b5 em{font-style:normal;font-weight:700;text-align:right}' +
+      '.az-mm-b5 .az-mm-v b{font-size:1.9rem}';
     d.head.appendChild(st);
   }
-  function iniciar() { estilo(); enTest(); panel(); }
+  function iniciar() { estilo(); enTest(); enBig5(); panel(); }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })(window, document);

@@ -468,7 +468,7 @@ for ruta in paginas:
                 n['voz'] += 1
     # «Mi evolución»: en cada test que guarda su resultado en window.__res
     s = re.sub(r'<script data-az="evo"[^>]*></script>\n?', '', s)
-    if v_evo and 'var CFG' in s and 'window.__res' in s:
+    if v_evo and (('var CFG' in s and 'window.__res' in s) or ruta.endswith('test-de-tdah/index.html') or ruta.endswith('test-de-personalidad/index.html')):
         s = s.replace('</body>', f'<script data-az="evo" src="https://mind.aurzane.com/mi-mind/evolucion.js?v={v_evo}" defer></script>\n</body>', 1); n['evo'] = n.get('evo', 0) + 1
     if guardar(ruta, s, s0): cambios += 1
 if v_evo:
