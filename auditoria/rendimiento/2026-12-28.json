@@ -1,0 +1,1398 @@
+{
+ "https://aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.49:1798464554.649": {
+  "nota": 91,
+  "lcp": 1653,
+  "fcp": 756,
+  "tbt": 47,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://aurzane.com/",
+    442,
+    0
+   ],
+   [
+    "https://aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.49:1798464554.649",
+    5005,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ],
+   [
+    "blob:https://aurzane.com/ec4fb716-0419-4d4a-ad9d-91efe694e36a",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.49:1798464575.845": {
+  "nota": 91,
+  "lcp": 1845,
+  "fcp": 943,
+  "tbt": 0,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://mind.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipr:3.42.157.49:1798464575.845",
+    4982,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/2cd6bfed-6235-449a-af24-5e6f9e3beda8",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://mind.aurzane.com/": {
+  "nota": 85,
+  "lcp": 2718,
+  "fcp": 2201,
+  "tbt": 27,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://mind.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464587.058",
+    4985,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/9c584e63-58d8-46ef-a9e0-1e57eaa170c9",
+    -1,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2F&sol=MjE6MTc5ODQ2NDU4NzozNTFkODA3Njox",
+    694,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/",
+    22775,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-paleta.js",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-ds.css?v=h9e6e4636",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010",
+    58937,
+    0
+   ],
+   [
+    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js",
+    49653,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/aurzane-id.js",
+    2855,
+    0
+   ],
+   [
+    "https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/mind_biblioteca?select=id",
+    0,
+    0
+   ],
+   [
+    "https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/mind_biblioteca?select=id",
+    750,
+    0
+   ],
+   [
+    "https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/mind_articulos?select=slug%2Ccategoria%2C",
+    8240,
+    0
+   ],
+   [
+    "https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/mind_articulos?select=slug%2Ccategoria%2C",
+    0,
+    0
+   ]
+  ]
+ },
+ "https://nexus.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464609.782": {
+  "nota": 91,
+  "lcp": 1817,
+  "fcp": 917,
+  "tbt": 57,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://nexus.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://nexus.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464609.782",
+    4971,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/75dcdbd3-5cf0-4065-84fd-a4f52ccb6ba0",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://nexus.aurzane.com/": {
+  "nota": 87,
+  "lcp": 2330,
+  "fcp": 2178,
+  "tbt": 14,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://nexus.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://nexus.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464621.064",
+    4977,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "blob:https://nexus.aurzane.com/569a3300-4b58-4f22-ad27-a396be8f69b9",
+    -1,
+    0
+   ],
+   [
+    "https://nexus.aurzane.com/.well-known/sgcaptcha/?r=%2F&sol=MjE6MTc5ODQ2NDYyMTo2NGQwNWRlNTo",
+    694,
+    0
+   ],
+   [
+    "https://nexus.aurzane.com/",
+    9979,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-paleta.js",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-ds.css?v=h9e6e4636",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js",
+    49652,
+    0
+   ],
+   [
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010",
+    58936,
+    0
+   ],
+   [
+    "https://nexus.aurzane.com/aurzane-id.js",
+    2855,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-italic.woff2",
+    0,
+    0
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/University%20Students%20Studying%20bef",
+    1474,
+    0
+   ],
+   [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Bookshelves%20at%20the%20library.jpg?w",
+    1459,
+    0
+   ],
+   [
+    "https://chtfpqwrrarfdjcivlad.supabase.co/rest/v1/nexus_articulos?select=id",
+    0,
+    0
+   ]
+  ]
+ },
+ "https://live.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464637.683": {
+  "nota": 91,
+  "lcp": 1661,
+  "fcp": 909,
+  "tbt": 1,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://live.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://live.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464637.683",
+    4981,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1289,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/5004822e-2a29-4b9a-9a22-6d2d483ac301",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://live.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464648.996": {
+  "nota": 91,
+  "lcp": 1807,
+  "fcp": 907,
+  "tbt": 0,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://live.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://live.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464648.996",
+    4984,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ],
+   [
+    "blob:https://live.aurzane.com/a3da9946-c1f7-46fd-ac56-fd42c5c12eb3",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://learn.aurzane.com/": {
+  "nota": 85,
+  "lcp": 2715,
+  "fcp": 2177,
+  "tbt": 6,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://learn.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464665.221",
+    4979,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://learn.aurzane.com/55be64ea-0669-4e26-ac9c-20e293b9646e",
+    -1,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/.well-known/sgcaptcha/?r=%2F&sol=MjE6MTc5ODQ2NDY2NTo1NTZhMzA2ZDo",
+    695,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/",
+    22056,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-paleta.js",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-ds.css?v=h9e6e4636",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js",
+    49657,
+    0
+   ],
+   [
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010",
+    58936,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/aurzane-id.js",
+    2855,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-italic.woff2",
+    0,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/cursos/portada-psicologia.webp",
+    76630,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/cursos/portada-ansiedad.webp",
+    77833,
+    0
+   ],
+   [
+    "https://learn.aurzane.com/cursos/portada-neuro.webp",
+    212986,
+    0
+   ]
+  ]
+ },
+ "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464693.551": {
+  "nota": 91,
+  "lcp": 1813,
+  "fcp": 912,
+  "tbt": 0,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://build.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464693.551",
+    4981,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/88909770-cde0-4dee-955f-640a946cf639",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464704.718": {
+  "nota": 91,
+  "lcp": 1657,
+  "fcp": 905,
+  "tbt": 1,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://build.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464704.718",
+    4983,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1309,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/eebb8729-ee47-4d2f-a979-c3839c99f4ec",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://ovp.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464721.004": {
+  "nota": 88,
+  "lcp": 1662,
+  "fcp": 910,
+  "tbt": 171,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://ovp.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://ovp.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464721.004",
+    4972,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1309,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/73af83c6-9ee7-4955-99a8-de282e18965e",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://ovp.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464732.372": {
+  "nota": 91,
+  "lcp": 1809,
+  "fcp": 909,
+  "tbt": 26,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://ovp.aurzane.com/",
+    416,
+    0
+   ],
+   [
+    "https://ovp.aurzane.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.49:1798464732.372",
+    4983,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ],
+   [
+    "blob:https://ovp.aurzane.com/f52d7c42-f052-4664-8c9a-73ab6cef3a46",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2Fcalculadora-finiquito%2F&y=ipc:3.42.157.49:1798464748.769": {
+  "nota": 91,
+  "lcp": 1810,
+  "fcp": 909,
+  "tbt": 22,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://build.aurzane.com/calculadora-finiquito/",
+    440,
+    0
+   ],
+   [
+    "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2Fcalculadora-finiquito%2F&y=ipc:3.42.",
+    5004,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/829258d8-de22-4d52-a456-d78e6c70b338",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2Fcalculadora-finiquito%2F&y=ipc:3.42.157.49:1798464760.189": {
+  "nota": 90,
+  "lcp": 1810,
+  "fcp": 909,
+  "tbt": 84,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://build.aurzane.com/calculadora-finiquito/",
+    440,
+    0
+   ],
+   [
+    "https://build.aurzane.com/.well-known/sgcaptcha/?r=%2Fcalculadora-finiquito%2F&y=ipc:3.42.",
+    5007,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5838,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1060,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ],
+   [
+    "blob:https://build.aurzane.com/d1826ac2-3dac-463e-8540-f9428af77210",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2Ftest-de-ansiedad%2F&y=ipc:3.42.157.49:1798464776.470": {
+  "nota": 91,
+  "lcp": 1807,
+  "fcp": 906,
+  "tbt": 0,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://mind.aurzane.com/test-de-ansiedad/",
+    435,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2Ftest-de-ansiedad%2F&y=ipc:3.42.157.49",
+    5007,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/eee36c46-8d60-4fbc-9770-25b340ffaddf",
+    -1,
+    0
+   ]
+  ]
+ },
+ "https://mind.aurzane.com/test-de-ansiedad/": {
+  "nota": 87,
+  "lcp": 2559,
+  "fcp": 1708,
+  "tbt": 12,
+  "cls": 0.193,
+  "bloqueantes": [],
+  "lcp_elemento": "[None]",
+  "peticiones": [
+   [
+    "https://mind.aurzane.com/test-de-ansiedad/",
+    435,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2Ftest-de-ansiedad%2F&y=ipc:3.42.157.49",
+    5007,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/robot-suspicion.svg",
+    5608,
+    0
+   ],
+   [
+    "https://captcha.mysitearea.com/loader.svg",
+    1290,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "blob:https://mind.aurzane.com/ad281c7a-22ae-45e5-8631-cd470d93c774",
+    -1,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/.well-known/sgcaptcha/?r=%2Ftest-de-ansiedad%2F&sol=MjE6MTc5ODQ2N",
+    733,
+    0
+   ],
+   [
+    "https://mind.aurzane.com/test-de-ansiedad/",
+    18553,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-paleta.js",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/aurzane-ds.css?v=h9e6e4636",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/manrope-latin-wght-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://aurzane.com/fuentes/instrument-serif-latin-400-normal.woff2",
+    0,
+    0
+   ],
+   [
+    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8763758728010",
+    58937,
+    0
+   ],
+   [
+    "https://images.unsplash.com/photo-1782458447470-6b8d5d573d0f?w=600&q=60&fit=crop&auto=form",
+    10099,
+    0
+   ],
+   [
+    "https://images.unsplash.com/photo-1779469828066-b49f05288219?w=600&q=60&fit=crop&auto=form",
+    18921,
+    0
+   ],
+   [
+    "https://images.unsplash.com/photo-1768320859041-2ec882c9430a?w=600&q=60&fit=crop&auto=form",
+    17703,
+    0
+   ],
+   [
+    "https://images.unsplash.com/photo-1791841944619-09e83897238e?w=600&q=60&fit=crop&auto=form",
+    51982,
+    0
+   ],
+   [
+    "https://images.unsplash.com/photo-1764345916690-4f1e4366ec77?w=600&q=60&fit=crop&auto=form",
+    45733,
+    0
+   ],
+   [
+    "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_imp",
+    177312,
+    0
+   ]
+  ]
+ }
+}
