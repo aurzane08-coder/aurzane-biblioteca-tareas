@@ -13,7 +13,7 @@ if len(sys.argv) > 2 and os.path.exists(sys.argv[2]): cred = json.load(open(sys.
 elif os.path.exists(os.path.join(IMGD, 'fotos.json')): cred = json.load(open(os.path.join(IMGD, 'fotos.json'), encoding='utf-8'))
 FOTO = {k.lower(): v['src'] for k, v in cred.items() if v.get('src')}
 con_foto = set(FOTO)
-V = '2'
+V = '3'
 
 CSS = ('<style data-az="perfiles-fotos">'
        '.pf .pfi{width:96px!important;height:96px!important;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85);filter:none!important;box-shadow:0 10px 22px -10px rgba(0,0,0,.55)}'
@@ -47,6 +47,11 @@ def js(s):
 def html(s, en):
     s = re.sub(r'src="[^"]*?/test-de-personalidad/img/([a-z]+)\.svg"', lambda m: f'src="{FOTO[m.group(1)]}" data-pf="{m.group(1)}"' if m.group(1) in FOTO else m.group(0), s)
     s = re.sub(r'src="[^"]*" data-pf="([a-z]+)"', lambda m: f'src="{FOTO.get(m.group(1), "")}" data-pf="{m.group(1)}"' if m.group(1) in FOTO else m.group(0), s)
+    # las fotos de los perfiles salen dos veces a propósito (arriba y en la lista): que aurzane-ds.js no las cambie por otras
+    s = s.replace('<div class="perfiles-grid" id="perfilesGrid">', '<div class="perfiles-grid" id="perfilesGrid" data-foto-fija>')
+    s = s.replace('<div class="radar-hero" aria-hidden="true">', '<div class="radar-hero" aria-hidden="true" data-foto-fija>')
+    s = s.replace('<img class="avatar-perfil" id="resImg"', '<img class="avatar-perfil" data-foto-fija id="resImg"')
+    s = re.sub(r'(test-de-personalidad/test\.js\?v=)[^"\']*', lambda m: m.group(1) + 'pf' + V, s)
     s = re.sub(r'<style data-az="perfiles-fotos">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1)
     s = re.sub(r'\s*<p class="az-pf-cred">.*?</p>', '', s, flags=re.S)
