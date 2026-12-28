@@ -80,6 +80,7 @@ div#guia.guia.panel{background:radial-gradient(120% 90% at 50% 0%,#DCEBE4 0%,#E4
 [data-tema="oscuro"] .az-ic h3{color:var(--cs)}[data-tema="oscuro"] .az-ic{background:color-mix(in srgb,var(--cs) 8%,var(--surface,#151a18))}
 body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
 .az-tt{max-width:1200px;margin:0 auto 5vh;padding:0 16px}
+.az-tt-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:6px}
 .az-tt-cab h2{font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(1.7rem,3.2vw,2.3rem);margin:0 0 6px}
 .az-tt-cab p{color:var(--text-dim);margin:0 0 18px;max-width:70ch}
 .az-tt-dest{position:relative;display:block;padding:30px 30px 26px;border-radius:18px;color:#F7F4EC!important;text-decoration:none;background:#183D32 center/cover;margin-bottom:26px;min-height:190px}
@@ -252,7 +253,8 @@ def tests_inicio(s):
         return '', ''
     pf, pa = foto('personalidad')
     h = ('<section class="az-tt" id="tests" data-az="mind-tests"><div class="az-tt-cab"><div><h2>Tests psicológicos gratis</h2>'
-         '<p>Cuestionarios validados que usan psicólogos y médicos. Respondes en pocos minutos y ves tu resultado explicado al momento. Gratis y anónimo.</p></div></div>'
+         '<p>Cuestionarios validados que usan psicólogos y médicos. Respondes en pocos minutos y ves tu resultado explicado al momento. Gratis y anónimo.</p></div>'
+         '<a class="az-mi-mas" href="/mi-mind/">Mi MIND: mis resultados</a></div>'
          f'<a class="az-tt-dest" href="/test-de-personalidad/" style="background-image:linear-gradient(90deg,rgba(15,36,29,.94),rgba(15,36,29,.55)),url(\'{pf}\')">'
          '<span>El más completo</span><b>Test de personalidad</b><p>Tu perfil de los Cinco Grandes: fortalezas, retos y carreras afines. Elige versión exprés, clásica o completa.</p>'
          '<em>Hacer el test</em>' + (f'<small>Foto: {pa} / Unsplash</small>' if pa else '') + '</a>')
