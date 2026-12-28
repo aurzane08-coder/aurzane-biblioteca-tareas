@@ -1,7 +1,7 @@
 name: MIND, diseño y voz grabada de los ejercicios
 on:
   push:
-    paths: ['ai/parches/mind_mejoras.py', 'mind/audio/grabar.py', 'mind/mi-mind/**']
+    paths: ['ai/parches/mind_mejoras.py', 'ai/parches/mind_rutas.py', 'mind/audio/grabar.py', 'mind/mi-mind/**']
   schedule:
     - cron: '17 5 * * *'
   workflow_dispatch:
@@ -35,6 +35,7 @@ jobs:
           $SSH 'mkdir -p www/mind.aurzane.com/public_html/mi-mind'
           tar -C mind/mi-mind -cf - evolucion.js | $SSH 'tar -C www/mind.aurzane.com/public_html/mi-mind -xf -'
           $SSH 'python3 - www' < ai/parches/mind_mejoras.py
+          $SSH 'python3 - www' < ai/parches/mind_rutas.py
       - name: Grabar las frases que falten
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg $( [ "$MOTOR" = kokoro ] && echo espeak-ng )
@@ -50,4 +51,5 @@ jobs:
           $SSH 'mkdir -p www/mind.aurzane.com/public_html/ejercicios/audio/clips'
           mkdir -p mind/audio/completo; tar -C mind/audio -cf - clips voz.js completo | $SSH 'tar -C www/mind.aurzane.com/public_html/ejercicios/audio -xf -'
           $SSH 'python3 - www' < ai/parches/mind_mejoras.py
+          $SSH 'python3 - www' < ai/parches/mind_rutas.py
           $SSH "site-tools-client domain-all update id=mind.aurzane.com flush_cache=1 >/dev/null 2>&1" || true

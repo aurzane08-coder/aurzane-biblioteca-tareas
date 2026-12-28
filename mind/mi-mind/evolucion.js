@@ -167,6 +167,16 @@
         return '<a href="/ejercicios/' + esc(x[0]) + '/"><b>' + esc(nom) + '</b><span>' + T.ejsN(x[1]) + '</span></a>';
       }).join('') + '</div>';
     }
+    // rutas de 7 días (las guarda cada ruta en az-rutas)
+    var ru = {}; try { ru = JSON.parse(localStorage.getItem('az-rutas') || '{}') || {}; } catch (e) {}
+    var RN = { ansiedad: EN ? 'Anxiety' : 'Ansiedad', sueno: EN ? 'Sleep' : 'Sueño', estres: EN ? 'Stress' : 'Estrés' };
+    var rl = Object.keys(ru).filter(function (k) { return RN[k] && Object.keys(ru[k]).filter(function (x) { return /^d\d$/.test(x); }).length; });
+    if (rl.length) {
+      html += '<h2 class="az-mm-h2">' + (EN ? '7-day routes' : 'Rutas de 7 días') + '</h2><div class="az-mm-ej">' + rl.map(function (k) {
+        var n = Object.keys(ru[k]).filter(function (x) { return /^d\d$/.test(x); }).length;
+        return '<a href="/rutas/' + k + '/"><b>' + RN[k] + '</b><span>' + n + (EN ? ' of 7 days' : ' de 7 días') + (n >= 7 ? (EN ? ', completed' : ', completada') : '') + '</span></a>';
+      }).join('') + '</div>';
+    }
     if (ks.length) html += '<div class="az-mm-acc"><button type="button" id="azMmBajar">' + T.bajar + '</button><button type="button" id="azMmBorrar" class="sec">' + T.borrar + '</button><div id="azMmConf" hidden><p>' + T.borrarQ + '</p><button type="button" id="azMmSi">' + T.si + '</button><button type="button" id="azMmNo" class="sec">' + T.no + '</button></div><p id="azMmMsg" role="status"></p></div>';
     el.innerHTML = html;
     var $ = function (id) { return d.getElementById(id); };
