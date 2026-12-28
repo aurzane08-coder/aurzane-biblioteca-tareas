@@ -1,6 +1,28 @@
 [
  {
   "fecha": "2026-12-28",
+  "id": "ia-nasser-ibn-dawood-book-041-en",
+  "tipo": "libro",
+  "titulo": "YUSUF WITHIN US - From Conspiracy and Corruption to Empowerment",
+  "url": "https://archive.org/details/nasser-ibn-dawood-book-041-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/nasser-ibn-dawood-book-041-en/41-youssef-en.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "ia-nasser-ibn-dawood-book-039-en",
+  "tipo": "libro",
+  "titulo": "The Comprehensive Conceptual Adaptation: Shadows of Heaven, Hell, and Jahannam",
+  "url": "https://archive.org/details/nasser-ibn-dawood-book-039-en",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 12 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/nasser-ibn-dawood-book-039-en/39-shadaows-of-heaving-en.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-28",
   "id": "ia-onezone-counter-manipulation-guide-es",
   "tipo": "libro",
   "titulo": "Contra-manipulación: Poder, cognición y el juego de las emociones",
@@ -3229,28 +3251,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-juridica-septiembre-2014/psicologia-juridica-septiembre-20"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-aprender-a-comunicar",
-  "tipo": "libro",
-  "titulo": "Aprender a comunicar: cómo practicar la comprensión y la expresión en lengua española",
-  "url": "https://archive.org/details/aurzane-bib-aprender-a-comunicar",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-dinamica-familiar-adolescentes-trastornos-conducta-alimentar/dinamica"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-dinamica-familiar-adolescentes-trastornos-conducta-alimentar",
-  "tipo": "libro",
-  "titulo": "Dinámica familiar en adolescentes con trastornos de la conducta alimentaria: una revisión bibliográfica",
-  "url": "https://archive.org/details/aurzane-bib-dinamica-familiar-adolescentes-trastornos-conducta-alimentar",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-dinamica-familiar-adolescentes-trastornos-conducta-alimentar/dinamica"
   ]
  }
 ]
