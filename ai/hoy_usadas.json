@@ -49,38 +49,10 @@
   "fw-62421ee74c",
   "fw-2d2089cbaf",
   "cita-8f83d66dac",
-  "fw-6b1b1fad29"
+  "fw-6b1b1fad29",
+  "fw-db72b97940"
  ],
  "dias": {
-  "2026-11-27": {
-   "fecha": "2026-11-27",
-   "frase": {
-    "texto": "El dolor tiene un gran poder educativo; nos hace mejores, más misericordiosos, nos vuelve hacia nosotros mismos y nos persuade de que esta vida no es un juego, sino un deber.",
-    "autor": "Cesare Cantù",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-c9f4921bbe",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Cuántos estudiantes sanitarios tienen ansiedad?",
-    "texto": "Casi la mitad de los estudiantes de medicina, odontología y enfermería en los Balcanes sufre ansiedad. Una revisión científica reciente ha analizado la salud mental en esta región. Los resultados muestran que la presión de estas carreras afecta profundamente a quienes se forman en ciencias de la salud.",
-    "fuente": "Journal of Clinical Medicine",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13764040/"
-   },
-   "ejercicio": {
-    "titulo": "Visualización guiada del lugar seguro (5 min)",
-    "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/"
-   },
-   "test": {
-    "titulo": "Test de satisfacción con la vida (felicidad) gratis",
-    "url": "https://mind.aurzane.com/test-de-satisfaccion-con-la-vida/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/489246.mp3",
-    "credito": "«Back 2 UR», Keffy Kay (Jamendo), CC BY"
-   }
-  },
   "2026-11-28": {
    "fecha": "2026-11-28",
    "frase": {
@@ -949,6 +921,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2283005.mp3",
     "credito": "«Capricerie No. 5 (Bach, Paganini)», Daniel Bautista (Jamendo), CC BY"
+   }
+  },
+  "2026-12-28": {
+   "fecha": "2026-12-28",
+   "frase": {
+    "texto": "La naturaleza tiene perfecciones para demostrar que es imagen de Dios e imperfecciones para probar que sólo es una imagen.",
+    "autor": "Blaise Pascal",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-db72b97940",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Tu cerebro aprende mejor cuando descansas?",
+    "texto": "Dormir tras estudiar consolida la memoria de trabajo y pasa la información a almacenamiento a largo plazo. Durante el sueño, el cerebro reactiva los patrones neuronales de lo aprendido. Este proceso, estudiado en la investigación sobre consolidación de memoria, es clave para retener información compleja.",
+    "fuente": "Diekelborn y Born, 2010",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Meditación guiada de 5 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
+   },
+   "test": {
+    "titulo": "Test de soledad gratis",
+    "url": "https://mind.aurzane.com/test-de-soledad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1721196.mp3",
+    "credito": "«Splendor In The Grass - Lenny Wiles Lionstar», Lenny Wiles Lionstar GALAXY BANDSTAND (Jamendo), CC BY-SA"
    }
   }
  }

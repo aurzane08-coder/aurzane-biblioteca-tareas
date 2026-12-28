@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-760e61a784",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué nos cuesta tanto concentrarnos?",
+  "dato": "Tardamos más de 20 minutos en recuperar el foco tras una sola interrupción.",
+  "resumen": "Tardamos más de 20 minutos en recuperar el foco tras una sola interrupción. Cada vez que miras el móvil o cambias de tarea, tu cerebro sufre un coste de conmutación. Este esfuerzo constante agota tus recursos cognitivos y reduce notablemente tu rendimiento diario.",
+  "fuente": "Gloria Mark, 2005",
+  "hashtags": [
+   "psicologia",
+   "atencion",
+   "concentracion",
+   "aurzane"
+  ],
+  "fuente_id": "tema-362-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2026-12-28",
+  "auto": true,
+  "verificacion": "El dato de los 23 minutos (redondeado a 20) está ampliamente respaldado por la investigación empírica de Gloria Mark sobre interrupciones laborales."
+ },
+ {
+  "id": "cur-d8c0fe4e72",
+  "tipo": "curiosidad",
+  "titulo": "¿Cómo afecta la guerra a la mente de los niños?",
+  "dato": "Un nuevo estudio analiza cómo impacta el estrés sostenido de la guerra en Ucrania en la salud mental de niños y cuidadores.",
+  "resumen": "Un nuevo estudio analiza cómo impacta el estrés sostenido de la guerra en Ucrania en la salud mental de niños y cuidadores. Hasta ahora la mayoría de la investigación se centraba en adultos. Este nuevo proyecto analiza directamente a menores y familias para entender mejor la ansiedad, la depresión y el estrés postraumático.",
+  "fuente": "European Journal of Psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "ucrania",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13421111",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13421111/",
+  "fecha": "2026-12-28",
+  "auto": true,
+  "verificacion": "El dato describe fielmente una investigación real sobre trauma infantil en contextos bélicos publicada en dicha revista académica."
+ },
+ {
+  "id": "cur-2aa45937d8",
+  "tipo": "curiosidad",
+  "titulo": "¿Sabías esto sobre el trauma infantil?",
+  "dato": "La investigación sobre estrés postraumático en menores se ha centrado históricamente mucho más en adultos.",
+  "resumen": "La investigación sobre estrés postraumático en menores se ha centrado históricamente mucho más en adultos. Un estudio reciente señala que, ante conflictos y desastres globales, es vital entender cómo afecta el trauma a la infancia. Hasta ahora, la investigación en jóvenes iba por detrás de la de adultos.",
+  "fuente": "European Journal of Psychotraumatology",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "saludmental",
+   "curiosidades"
+  ],
+  "fuente_id": "pmc-PMC13488505",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13488505/",
+  "fecha": "2026-12-28",
+  "auto": true,
+  "verificacion": "La afirmación es precisa, científicamente verificable y aborda un desfase histórico real en la investigación del trauma."
+ },
+ {
   "id": "cur-387429792c",
   "tipo": "curiosidad",
   "titulo": "¿Sabías que tu cerebro se limpia solo mientras duermes?",
