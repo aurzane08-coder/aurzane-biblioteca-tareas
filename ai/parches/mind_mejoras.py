@@ -16,7 +16,7 @@ n = {'estilo': 0, 'guia': 0, 'voz': 0, 'erratas': 0, 'faq_unidas': 0}
 FOTO_CTA = 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1600&q=70'  # Unseen Studio, Unsplash (persona escribiendo)
 
 CSS = """<style data-az="mind-mejoras">
-.sh-eyebrow,.eyebrow{text-transform:none!important;letter-spacing:.01em!important;font-size:.9rem!important}
+html.az-ds body .sh-eyebrow,html.az-ds body .eyebrow,html body .sh-eyebrow,html body .eyebrow{text-transform:none!important;letter-spacing:.01em!important;font-size:.88rem!important}
 .proceso-steps>.proceso-step:nth-child(4n+1),.tarjetas>.tcard:nth-child(4n+1),.g-pasos>li:nth-child(4n+1),details.faq:nth-of-type(4n+1),.planes-grid>.plan-card:nth-child(3n+1){--c:#2457B0;--cs:#A9C6F5}
 .proceso-steps>.proceso-step:nth-child(4n+2),.tarjetas>.tcard:nth-child(4n+2),.g-pasos>li:nth-child(4n+2),details.faq:nth-of-type(4n+2),.planes-grid>.plan-card:nth-child(3n+2){--c:#7A5B00;--cs:#F2D06B}
 .proceso-steps>.proceso-step:nth-child(4n+3),.tarjetas>.tcard:nth-child(4n+3),.g-pasos>li:nth-child(4n+3),details.faq:nth-of-type(4n+3),.planes-grid>.plan-card:nth-child(3n+3){--c:#A84B0C;--cs:#F5A05A}
@@ -47,6 +47,22 @@ div#guia.guia.panel{background:radial-gradient(120% 90% at 50% 0%,#DCEBE4 0%,#E4
 .angosto>details:nth-of-type(4n+3){border-left-color:#A84B0C!important;background:color-mix(in srgb,#F5A05A 11%,var(--surface,#fff))}
 .angosto>details:nth-of-type(4n+4){border-left-color:#6A41C4!important;background:color-mix(in srgb,#C9B2F7 12%,var(--surface,#fff))}
 .az-guia>p,.az-guia details.az-guia-leer>p,.az-guia details.az-guia-leer>h3,.az-guia details.az-guia-leer>ul{margin-left:auto!important;margin-right:auto!important}
+.az-mi .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.az-mi-mas{display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;font-weight:600;font-size:.88rem;text-decoration:none;color:var(--text,inherit);border:1px solid var(--border)}
+.az-mi-mas:hover{border-color:currentColor}
+.az-mi-guias{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.az-mi-guias a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:280px;padding:18px;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:#1b2a26 center/cover}
+.az-mi-guias a::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,36,29,0) 30%,rgba(15,36,29,.92))}
+.az-mi-guias a>*{position:relative}
+.az-mi-guias span{font-size:.72rem;font-weight:700;opacity:.9;margin-bottom:4px}
+.az-mi-guias b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.35rem;line-height:1.2}
+.az-mi-guias a:hover,.az-mi-ejs a:hover{transform:translateY(-3px)}
+.az-mi-guias a,.az-mi-ejs a{transition:transform .2s ease}
+.az-mi-ejs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.az-mi-ejs a{display:flex;flex-direction:column;gap:6px;min-height:150px;padding:18px;border-radius:16px;text-decoration:none;color:#fff}
+.az-mi-ejs i{font-style:normal;font-size:1.6rem}
+.az-mi-ejs b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.25rem}
+.az-mi-ejs span{font-size:.86rem;line-height:1.45;opacity:.9}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -85,6 +101,51 @@ def unir_faq(s):
     return s
 
 
+TIPO_ES = "const TIPO_ES={Research:'Investigación',Analysis:'Análisis',Guide:'Guía',AURZANE:'AURZANE'};"
+
+
+def inicio_extra(s):
+    """Portada: tipos de artículo en español, categorías sin «(1)» y dos secciones nuevas (guías completas y ejercicios guiados)."""
+    if 'const TIPO_ES=' not in s and 'const TIPO_OVERRIDE' in s:
+        s = s.replace('const TIPO_OVERRIDE', TIPO_ES + '\nconst TIPO_OVERRIDE', 1)
+    s = s.replace('">${tipoArticulo(main)}</span>', '">${TIPO_ES[tipoArticulo(main)]||tipoArticulo(main)}</span>')
+    s = s.replace('">${tipoArticulo(a)}</span>', '">${TIPO_ES[tipoArticulo(a)]||tipoArticulo(a)}</span>')
+    s = s.replace(' (${presentes[key]})</span>', '${presentes[key]>2?\' (\'+presentes[key]+\')\':\'\'}</span>')
+    s = re.sub(r'<section data-az="mind-inicio".*?</section>\n {0,6}', '', s, flags=re.S)
+    usadas = set(re.findall(r'photo-[\w-]+', s))
+    gi = os.path.join(WEB, 'guias', 'index.html'); ei = os.path.join(WEB, 'ejercicios', 'index.html')
+    guias, ejs = [], []
+    if os.path.exists(gi):
+        t = open(gi, encoding='utf-8').read()
+        m = re.search(r'<section class="gw-destacadas">(.*?)</section>', t, re.S)
+        for a in re.findall(r'<a class="gw-tarjeta" href="([^"]+)" style="background-image:url\(\'([^\']+)\'\)"><div><small>[^<]*</small><b>([^<]+)</b>', m.group(1) if m else ''):
+            pid = re.search(r'photo-[\w-]+', a[1])
+            if pid and pid.group(0) in usadas: continue
+            guias.append(a)
+            if pid: usadas.add(pid.group(0))
+            if len(guias) == 4: break
+    if os.path.exists(ei):
+        t = open(ei, encoding='utf-8').read()
+        todos = re.findall(r'<a class="scard" style="background:(linear-gradient\([^"]+\))" href="([^"]+)"[^>]*><span class="e">([^<]*)</span><b>([^<]+)</b><span>([^<]+)</span></a>', t)
+        ELEGIDOS = ['respiracion-4-7-8', 'relajacion-muscular-progresiva', 'escaneo-corporal', 'tecnica-5-4-3-2-1', 'lugar-seguro']
+        PAL = ['linear-gradient(150deg,#2457B0,#142e5e)', 'linear-gradient(150deg,#8a6a08,#3f3000)', 'linear-gradient(150deg,#6A41C4,#2f1a63)',
+               'linear-gradient(150deg,#A84B0C,#4f2205)', 'linear-gradient(150deg,#2f6b5a,#12302a)']
+        por = {x[1].strip('/').split('/')[-1]: x for x in todos}
+        ejs = [(PAL[k],) + por[sl][1:] for k, sl in enumerate([x for x in ELEGIDOS if x in por])]
+    if not guias and not ejs: return s
+    h = '<section data-az="mind-inicio" class="az-mi" style="margin-bottom:60px;">'
+    if guias:
+        h += ('<div class="section-head"><div><span class="sh-eyebrow">Guías del psicólogo</span><h2>Guías completas para ponerte en marcha</h2></div>'
+              '<a class="az-mi-mas" href="/guias/">Ver las 90+ guías</a></div><div class="az-mi-guias">'
+              + ''.join(f'<a href="{h_}" style="background-image:url(\'{f}\')"><span>Programa guiado</span><b>{tt}</b></a>' for h_, f, tt in guias) + '</div>')
+    if ejs:
+        h += ('<div class="section-head" style="margin-top:40px"><div><span class="sh-eyebrow">Con voz y temporizador</span><h2>Ejercicios guiados de 2 a 10 minutos</h2></div>'
+              '<a class="az-mi-mas" href="/ejercicios/">Ver los 13 ejercicios</a></div><div class="az-mi-ejs">'
+              + ''.join(f'<a href="{hr}" style="background:{g}"><i>{em}</i><b>{tt}</b><span>{d}</span></a>' for g, hr, em, tt, d in ejs) + '</div>')
+    h += '</section>\n'
+    return s.replace('<section id="featuredSection"', h + '      <section id="featuredSection"', 1)
+
+
 def guardar(ruta, nuevo, viejo):
     if nuevo == viejo: return False
     rel = os.path.relpath(ruta, WEB)
@@ -103,6 +164,7 @@ for ruta in paginas:
     # 1. estilo (se reemplaza entero en cada pasada, así los cambios de este archivo llegan)
     s = re.sub(r'<style data-az="mind-mejoras">.*?</style>\n?', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '\n</head>', 1); n['estilo'] += 1
+    if ruta.endswith('public_html/index.html'): s = inicio_extra(s)
     # banda con foto para «Comenzar gratis» (portada)
     if ruta.endswith('public_html/index.html') and 'class="az-cta-foto"' not in s:
         s = s.replace('<div style="text-align:center;margin-top:22px;"><a class="plan-cta principal"',
