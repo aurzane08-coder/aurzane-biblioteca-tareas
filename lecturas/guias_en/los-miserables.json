@@ -1,0 +1,165 @@
+{
+ "genero": "novel",
+ "movimiento": "Romanticism",
+ "breve": "The story follows the life of Jean Valjean, a man unjustly condemned to prison for stealing a loaf of bread. After serving his harsh sentence, society's lack of understanding turns him into an outcast, until a bishop shows him compassion and changes his destiny. Valjean adopts a new identity, becomes an honest businessman and mayor, and cares for Cosette, a mistreated orphan girl. However, the relentless Inspector Javert pursues him for years to return him to prison. Amid student revolts in Paris, Valjean saves the life of Marius, the young man with whom Cosette falls in love. In the end, after revealing his past and forgiving his enemies, Valjean dies in peace, surrounded by the love of Cosette and Marius, having proven that kindness redeems the human soul.",
+ "partes": [
+  {
+   "titulo": "Redemption and the Bishop",
+   "texto": "Jean Valjean leaves prison after nineteen years of hard labor. No one takes him in due to his criminal past, except for a kind bishop who not only gives him dinner and a bed, but also protects him when the police arrest him for stealing silver. This act of unconditional forgiveness profoundly transforms Valjean's conscience, leading him to decide to change his life, destroy his ex-convict papers, and seek goodness."
+  },
+  {
+   "titulo": "The Fall and the Promise",
+   "texto": "Years later, Valjean is a respected businessman and mayor under a false identity. A former worker from his factory, Fantine, falls into misery and dies after leaving her daughter Cosette in the hands of cruel innkeepers. Valjean fulfills the promise made to Fantine: he rescues the girl from abuse and flees with her to Paris to raise her as if she were his own daughter, while Javert remains on his trail."
+  },
+  {
+   "titulo": "The Streets of Paris and the Revolution",
+   "texto": "Cosette grows up and falls in love with Marius, an idealistic young man participating in the revolutionary uprisings in Paris. Valjean discovers this love and, though it pains him to part with his adopted daughter, decides to join the riots to protect the life of the young man for whom Cosette would give her life. At the barricades, political tension and everyday heroism blend with the destiny of the characters."
+  },
+  {
+   "titulo": "Final Forgiveness and Rest",
+   "texto": "Valjean rescues a wounded Marius through the sewers of Paris and crosses paths with Javert, whose life he spares instead of killing him. This act of clemency shatters the inspector's rigid beliefs about justice and absolute evil, driving him to suicide. Finally, Valjean confesses his past to Marius and Cosette, dies peacefully after receiving their affection, and leaves a legacy of unshakable love."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Jean Valjean",
+   "texto": "He is the protagonist. He begins as a man filled with bitterness and resentment due to a disproportionate punishment, but the bishop's kindness transforms him. Throughout the novel, he evolves into a figure of selflessness and sacrificial love, proving that no person is condemned forever."
+  },
+  {
+   "nombre": "Javert",
+   "texto": "An inflexible police inspector, obsessed with the strict enforcement of the law and moral order. To him, a criminal will always be a criminal. His evolution is tragic, as Valjean's constant forgiveness destroys his rigid worldview, causing an insurmountable psychological crisis."
+  },
+  {
+   "nombre": "Cosette",
+   "texto": "Fantine's daughter, she spends a childhood marked by abuse at the Thénardiers' inn. Valjean's protective love rescues her from suffering and turns her into a sweet, hopeful young woman whose affection illuminates the final years of her adoptive father's life."
+  },
+  {
+   "nombre": "Fantine",
+   "texto": "A single mother who struggles desperately to support her daughter. She represents the most vulnerable and unprotected sectors of industrial society. Her tragic story of sacrifice and marginalization illustrates the harshness with which the world judges without knowing the real circumstances."
+  },
+  {
+   "nombre": "Marius Pontmercy",
+   "texto": "A young law student with liberal and romantic political ideals. At first, he lives distanced from his family past, but he matures through his love for Cosette and his experience at the barricades, where he understands the true value of social justice and sacrifice."
+  },
+  {
+   "nombre": "Thénardier",
+   "texto": "An innkeeper and the symbol of pettiness, greed, and manipulation. Alongside his wife, he exploits young Cosette without any remorse. Unlike Valjean, he does not seek redemption and uses constant deception to survive at the expense of others."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Redemption and Forgiveness",
+   "texto": "The work defends that no human being is beyond recovery. Through Jean Valjean's transformation following the bishop's gesture of clemency, it shows that love and understanding can heal a soul wounded by injustice much better than severe punishment."
+  },
+  {
+   "tema": "Social Justice and Misery",
+   "texto": "Victor Hugo denounces how extreme poverty, lack of opportunities, and a punitive legal system push people toward crime. The novel focuses on the most forgotten sectors, demanding institutional empathy and profound reforms to protect the most vulnerable."
+  },
+  {
+   "tema": "Law Versus Conscience",
+   "texto": "The internal conflict between the blind obedience to written rules, represented by Inspector Javert, and ethics based on human compassion, embodied by Valjean, runs throughout the entire story and questions what is truly right."
+  },
+  {
+   "tema": "Filial Love and Sacrifice",
+   "texto": "The selfless affection that arises between adoptive parents and children, as well as romantic love and commitment to friends, act as engines of change. The characters are willing to give up their own happiness or safety to protect those they love."
+  }
+ ],
+ "contexto": "Victor Hugo wrote this work in the 19th century, an era marked by profound social inequalities, political revolutions, and the impact of industrialization in France. As a key figure of Romanticism, he defended freedom, human rights, and the dignity of the marginalized. This work matters because it reflects the tensions of a divided society and uses fiction to criticize unjust laws, seeking to awaken the reader's social conscience and demonstrate that literature can transform reality.",
+ "estilo": "The novel employs an omniscient narrator that combines fast-paced action with long moral, historical, and philosophical reflections by the author. Its structure is broad and detailed, alternating subplots with moments of great dramatic tension. The language is elevated, emotional, and full of lighting and symbolic contrasts, typical of Romanticism, using powerful metaphors to reflect the darkness of suffering and the clarity of goodness.",
+ "psico": "From evidence-based psychology, the work illustrates how trauma and social rejection generate defensive behaviors and isolation, as seen at the beginning of Jean Valjean. Likewise, it demonstrates the therapeutic power of emotional validation and forgiveness: when the bishop treats Valjean with dignity instead of stigmatizing him, he activates his capacity for resilience and rewrites his moral identity. The contrast with Javert shows how mental rigidity and the inability to process emotional ambiguity lead to psychological collapse.",
+ "examen": [
+  [
+   "What event marks the turning point in Jean Valjean's life upon leaving prison?",
+   "The turning point occurs when the bishop not only welcomes him into his home giving him food and shelter, but also protects him from the police when Valjean steals the silver. This selfless act of forgiveness and compassion touches his conscience and drives him to change his life forever."
+  ],
+  [
+   "What is the main ethical conflict between Inspector Javert and Jean Valjean?",
+   "The conflict is based on the opposition between blind law and the ethics of care. Javert firmly believes that strict compliance with rules and punishment define justice, while Valjean demonstrates that compassion, mercy, and human kindness are above written laws."
+  ],
+  [
+   "What role does Fantine play in the novel's social critique?",
+   "Fantine represents the most vulnerable sectors of industrial society. Her story of abandonment, loss of employment, and desperation exposes the cruelty with which the system judges the poor and the urgent need for social reforms to protect mothers and orphans."
+  ],
+  [
+   "Why does Jean Valjean decide to care for Cosette?",
+   "Valjean takes on the care of Cosette mainly to fulfill the promise he made to her mother, Fantine, on her deathbed. In doing so, he finds a path to personal redemption and genuine filial love that fills his new life as an honest man with meaning."
+  ],
+  [
+   "How does Javert's view evolve toward the end of his life?",
+   "Javert undergoes a deep psychological crisis when Valjean spares his life at the barricades. Upon realizing that a criminal can act with infinite kindness and nobility, his rigid frameworks about absolute good and evil crumble, leading him into an emotional dead end."
+  ],
+  [
+   "What do the barricades symbolize in the work's structure?",
+   "The barricades symbolize the yearning for freedom, justice, and political equality of the youth and the working classes. They are the stage where the personal stories of the protagonists and the collective struggles to build a fairer society converge."
+  ]
+ ],
+ "actividades": [
+  "Write a letter from Jean Valjean's perspective addressed to the bishop, reflecting on how his gesture changed his destiny.",
+  "Compare Javert's and Valjean's concepts of justice in a chart, providing examples from the novel.",
+  "Design the ideal cinematic or theatrical poster for the work, highlighting the main symbols such as light and shadow.",
+  "Write a short argumentative essay on whether the end justifies the means based on the decisions made by the characters."
+ ],
+ "hoja": [
+  "In what ways did society's initial rejection influence Jean Valjean's early behavior, and what does this teach us about social reintegration?",
+  "Analyze why the bishop's forgiveness had such a strong psychological impact on Valjean compared to the years in prison.",
+  "Do you think laws should always be inflexible as Javert defended, or should they take personal circumstances into account?",
+  "Explain how the relationship between Jean Valjean and Cosette evolves and what filial love contributes to the protagonist's redemption.",
+  "What criticisms does Victor Hugo make of the situation of childhood and working women in the 19th century through the characters of Cosette and Fantine?",
+  "Reflect on Javert's end: why can an act of kindness be so destabilizing for someone with such rigid beliefs?"
+ ],
+ "faq": [
+  [
+   "les misérables summary",
+   "The story follows Jean Valjean, an ex-convict seeking redemption after an act of compassion. While fleeing a relentless inspector named Javert, he raises an orphaned girl named Cosette in 19th-century Paris, a time marked by revolts and social inequalities."
+  ],
+  [
+   "les misérables characters",
+   "The main characters are Jean Valjean, the redeemed protagonist; Inspector Javert, his inflexible pursuer; Fantine, the desperate mother; her daughter Cosette; the young revolutionary Marius; and the villains Thénardier."
+  ],
+  [
+   "les misérables summary by chapter",
+   "The novel was written by the French author Victor Hugo and published in 1862, quickly becoming one of the pinnacle works of universal literature and Romanticism."
+  ],
+  [
+   "les misérables summary pdf",
+   "Yes, although it is extensive, its themes on justice, empathy, bullying, self-improvement, and morality connect deeply with teenagers, helping them develop critical thinking and emotional sensitivity."
+  ],
+  [
+   "les misérables summary musical",
+   "The story follows Jean Valjean, an ex-convict seeking redemption after an act of compassion. While fleeing a relentless inspector named Javert, he raises an orphaned girl named Cosette in 19th-century Paris, a time marked by revolts and social inequalities."
+  ],
+  [
+   "les misérables summary movie",
+   "The main characters are Jean Valjean, the redeemed protagonist; Inspector Javert, his inflexible pursuer; Fantine, the desperate mother; her daughter Cosette; the young revolutionary Marius; and the villains Thénardier."
+  ],
+  [
+   "les misérables summary sparknotes",
+   "The novel was written by the French author Victor Hugo and published in 1862, quickly becoming one of the pinnacle works of universal literature and Romanticism."
+  ],
+  [
+   "les misérables summary for kids",
+   "Yes, although it is extensive, its themes on justice, empathy, bullying, self-improvement, and morality connect deeply with teenagers, helping them develop critical thinking and emotional sensitivity."
+  ],
+  [
+   "les misérables summary no spoilers",
+   "The story follows Jean Valjean, an ex-convict seeking redemption after an act of compassion. While fleeing a relentless inspector named Javert, he raises an orphaned girl named Cosette in 19th-century Paris, a time marked by revolts and social inequalities."
+  ],
+  [
+   "les misérables summary essay",
+   "The main characters are Jean Valjean, the redeemed protagonist; Inspector Javert, his inflexible pursuer; Fantine, the desperate mother; her daughter Cosette; the young revolutionary Marius; and the villains Thénardier."
+  ],
+  [
+   "les misérables characters and their characteristics",
+   "The novel was written by the French author Victor Hugo and published in 1862, quickly becoming one of the pinnacle works of universal literature and Romanticism."
+  ]
+ ],
+ "t": "Les Misérables",
+ "a": "Victor Hugo",
+ "anio": "1862",
+ "paises": [
+  "Japón y Corea"
+ ],
+ "cursos": [],
+ "nota": 9.5,
+ "fecha": "2026-12-28"
+}

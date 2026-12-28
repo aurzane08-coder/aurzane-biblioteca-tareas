@@ -1,0 +1,136 @@
+{
+ "anio": "1886",
+ "genero": "novela",
+ "movimiento": "Realismo",
+ "breve": "La obra narra un curso escolar completo en una escuela municipal de Turín a través del diario de Enrique Bottini, un niño de clase media. A lo largo de los meses, Enrique relata su convivencia diaria con compañeros de muy diversa procedencia social y económica, desde el generoso Derossi hasta el sufrido Coretti o el humilde Precossi. El libro se intercala con cartas mensuales que los padres y la hermana mayor escriben a Enrique para inculcarle valores morales y con los famosos cuentos mensuales que el maestro lee en clase para inspirar el patriotismo, el heroísmo y el amor al prójimo en sus alumnos. Hacia el final del curso, tras superar rivalidades, tristezas y alegrías colectivas, los niños se despiden emocionados al terminar Primaria, conscientes de que la amistad y las lecciones aprendidas marcarán sus vidas para siempre.",
+ "partes": [
+  {
+   "titulo": "Octubre y noviembre",
+   "texto": "El curso escolar comienza en Turín. Enrique conoce a sus nuevos compañeros de clase y a su maestro, el señor Perboni. Desde el primer día se observa la mezcla de clases sociales y las primeras dificultades de adaptación, mientras los padres de Enrique le aconsejan aprovechar esta etapa para aprender a valorar el esfuerzo y la bondad humana hacia los demás."
+  },
+  {
+   "titulo": "Diciembre y enero",
+   "texto": "Las bajas temperaturas del invierno traen nuevas historias de sacrificio y superación personal. En clase se leen relatos emotivos sobre jóvenes patriotas y heroicos. Los niños comparten sus pequeños problemas cotidianos, las tensiones entre amigos se resuelven mediante el perdón y la comprensión, y el maestro fomenta la empatía ante las dificultades económicas de algunas familias."
+  },
+  {
+   "titulo": "Febrero y marzo",
+   "texto": "Avanza el curso y la convivencia en el aula se consolida a pesar de las diferencias de carácter. Se suceden episodios donde la generosidad y el deber cívico son los protagonistas. Los cuentos mensuales siguen alimentando el sentido del honor, el amor a la patria y el respeto absoluto hacia los padres, los profesores y los trabajadores humildes."
+  },
+  {
+   "titulo": "Abril, mayo y junio",
+   "texto": "Llegan los meses finales del año escolar con la llegada de la primavera y el aumento de las actividades al aire libre. Los exámenes se acercan y la tensión académica crece, pero también los momentos de afecto sincero entre compañeros. El libro culmina con la emotiva despedida en el aula, los abrazos finales y la dolorosa separación al concluir la escuela primaria."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Enrique Bottini",
+   "texto": "Es el protagonista y narrador de la historia a través de su diario. Un niño sensible, observador y de buena familia que aprende valiosas lecciones de vida gracias a sus compañeros y a las cartas de sus padres. A lo largo del curso madura emocionalmente y desarrolla una gran empatía."
+  },
+  {
+   "nombre": "El maestro Perboni",
+   "texto": "Es el profesor del aula, un hombre paciente, bondadoso y firme que dedica su vida a la enseñanza. Ejerce una enorme influencia moral sobre los niños, guiándolos no solo en lo académico sino en la formación de su carácter, y apenas muestra enfado, priorizando siempre el diálogo."
+  },
+  {
+   "nombre": "Derossi",
+   "texto": "Es el alumno más brillante de la clase, inteligente, de gran atractivo natural y generoso con todos. A pesar de ser el primer puesto indiscutible en los estudios, nunca muestra soberbia, lo que le gana la admiración sincera y el cariño incondicional de Enrique y del resto de sus compañeros."
+  },
+  {
+   "nombre": "Coretti",
+   "texto": "Hijo de un veterano de guerra, es un niño alegre, trabajador y muy vital que ayuda a su familia vendiendo leña mientras estudia. Su actitud positiva ante la adversidad enseña a Enrique el valor del esfuerzo cotidiano, la resiliencia y la alegría a pesar de las estrecheces."
+  },
+  {
+   "nombre": "Robur",
+   "texto": "Un niño con una discapacidad física que sufre las burlas iniciales de algunos compañeros pero que demuestra una gran fortaleza interior. Su evolución refleja la integración escolar y la necesidad de educar en el respeto a la diversidad y en la protección de los más vulnerables."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La fraternidad y la solidaridad social",
+   "texto": "La obra promueve la convivencia armónica entre niños de distintas clases sociales, desde los más acomodados hasta los más pobres. El aula funciona como un microcosmos donde las diferencias económicas deben diluirse ante la dignidad humana, fomentando la ayuda mutua y la comprensión hacia las dificultades de las familias menos favorecidas."
+  },
+  {
+   "tema": "El patriotismo y el deber cívico",
+   "texto": "En el contexto de la Italia unificada del siglo XIX, el libro exalta el amor a la patria, el respeto a los símbolos nacionales y el orgullo por la historia común. Los cuentos mensuales refuerzan este compromiso ciudadano mediante figuras de jóvenes que sacrifican su bienestar por el bien de la comunidad."
+  },
+  {
+   "tema": "El respeto a la familia y a los mayores",
+   "texto": "La figura de los padres y de los profesores ocupa un lugar central en la educación moral de los menores. A través de las cartas familiares y las reflexiones del protagonista, se transmite la obligación de honrar el esfuerzo paterno, obedecer con afecto y valorar la autoridad pedagógica como guía de crecimiento."
+  },
+  {
+   "tema": "El esfuerzo y el trabajo como valores morales",
+   "texto": "El estudio y la dedicación diaria no se presentan meramente como obligaciones académicas, sino como herramientas de superación personal y moral. Cada niño que trabaja duro o ayuda en su casa encarna un modelo de virtud cívica que ennoblece al individuo y fortalece a la sociedad."
+  }
+ ],
+ "contexto": "Edmondo De Amicis escribió esta obra en 1886, durante el periodo posterior a la unificación italiana, conocido como el Risorgimento. En esos momentos, el nuevo Estado necesitaba cohesionar a una población dividida por profundas diferencias regionales y de clase, utilizando la escuela pública como el principal instrumento de integración y construcción de una identidad nacional común. El libro refleja perfectamente los valores burgueses de la época, donde la moral, el orden, el patriotismo y el respeto al trabajo eran considerados los pilares indispensables para el progreso social y la estabilidad del país.",
+ "estilo": "La novela adopta la forma de un diario personal redactado por un niño, lo que aporta una gran cercanía y aparente naturalidad, aunque con un tono marcadamente moralizante y adulto. La estructura alterna las anotaciones cotidianas de Enrique con cartas aleccionadoras de sus padres y relatos breves de carácter edificante introducidos por el maestro. El lenguaje es emotivo, directo y busca la conmovida complicidad del lector juvenil mediante el uso frecuente de recursos sentimentales y patéticos.",
+ "psico": "Desde la perspectiva de la psicología del desarrollo y la teoría del apego, la obra ilustra cómo la internalización de normas morales se produce a través de figuras de autoridad afectuosas y consistentes, como los padres y el maestro. Los relatos promueven la empatía y la conducta prosocial, demostrando que ayudar a los demás activa circuitos de recompensa emocional. Asimismo, el diario funciona como una herramienta metacognitiva de autorregulación emocional, permitiendo al niño procesar sus vivencias, frustraciones y actos de generosidad mediante la escritura reflexiva.",
+ "examen": [
+  [
+   "¿Qué formato narrativo utiliza Edmondo De Amicis para estructurar la obra?",
+   "La novela está estructurada en forma de diario personal redactado por el protagonista, Enrique Bottini, a lo largo de un curso escolar, intercalado con cartas de su familia y relatos mensuales de su profesor."
+  ],
+  [
+   "¿Cuál es el propósito principal de las cartas que los padres escriben a Enrique?",
+   "Las cartas tienen una finalidad estrictamente moral y educativa. Buscan hacer reflexionar al niño sobre lo que vive en clase, fomentar su empatía hacia los compañeros desfavorecidos y reforzar los valores del esfuerzo, el respeto y el amor familiar."
+  ],
+  [
+   "¿Qué función cumplen los cuentos mensuales dentro de la estructura del libro?",
+   "Son relatos breves leídos por el maestro en el aula que sirven para inspirar en los alumnos ideales elevados como el patriotismo, el heroísmo, el sacrificio personal y la solidaridad con los más débiles mediante ejemplos conmovedores de jóvenes."
+  ],
+  [
+   "¿Cómo se refleja la diferencia de clases sociales en el aula de Enrique?",
+   "El aula reúne a niños de procedencias muy variadas, desde hijos de profesionales acomodados hasta hijos de obreros y albañiles. La convivencia busca demostrar que la dignidad humana y el valor moral no dependen de la riqueza material."
+  ],
+  [
+   "¿Qué valores representa el personaje del maestro Perboni?",
+   "Representa la paciencia, la vocación docente, la justicia y la bondad inquebrantable. Es una figura de autoridad respetada que guía a los alumnos con afecto y firmeza, sin recurrir a la violencia ni al autoritarismo excesivo."
+  ],
+  [
+   "¿Por qué se considera que esta obra tiene un fuerte componente nacionalista?",
+   "Porque fue escrita tras la unificación de Italia y busca fomentar la cohesión nacional, el orgullo por la historia patria y el sentido del deber cívico en las nuevas generaciones a través de la educación escolar pública."
+  ]
+ ],
+ "actividades": [
+  "Redacta una página de diario narrando un día especialmente significativo en tu propio instituto.",
+  "Compara en un breve texto la educación escolar que se muestra en el libro con la actual.",
+  "Investiga el contexto histórico de la unificación italiana y explica su relación con los cuentos mensuales.",
+  "Elige uno de los personajes secundarios y escribe una carta dirigida a él desde el punto de vista de Enrique."
+ ],
+ "hoja": [
+  "¿Crees que los valores morales que transmite el libro siguen siendo útiles para los jóvenes de hoy en día? Justifica tu respuesta.",
+  "Analiza el papel de la familia en la educación emocional del protagonista según las cartas que recibe.",
+  "¿De qué manera influye la diversidad social del aula en el desarrollo personal y la mentalidad de Enrique?",
+  "Explica la importancia de la empatía a partir de las relaciones que se establecen entre los alumnos del maestro Perboni.",
+  "Reflexiona sobre el concepto de heroísmo que se presenta en los cuentos mensuales y compáralo con el heroísmo cotidiano.",
+  "Valora la utilidad de llevar un diario personal como herramienta para el autoconocimiento y la gestión de las emociones."
+ ],
+ "faq": [
+  [
+   "resumen de corazón diario de un niño",
+   "Corazón, diario de un niño narra el año escolar de Enrique Bottini en Turín. A través de sus anotaciones diarias, el libro muestra las alegrías, tristezas y lecciones morales sobre la amistad, la familia y el esfuerzo junto a sus compañeros de clase."
+  ],
+  [
+   "corazon personajes",
+   "Los personajes principales son Enrique Bottini como narrador, el bondadoso maestro Perboni, el brillante y generoso alumno Derossi, el esforzado Coretti y los padres de Enrique, quienes guían su educación moral mediante cartas y consejos constantes."
+  ],
+  [
+   "resumen de corazón",
+   "Es una novela realista que relata un curso completo en una escuela italiana del siglo XIX mediante el diario de un estudiante. La obra combina las vivencias cotidianas del aula con cartas familiares y cuentos ejemplares para fomentar valores cívicos y humanos."
+  ],
+  [
+   "resumen de corazón valiente",
+   "A veces se confunde el título de la novela Corazón de Edmondo De Amicis con la película Braveheart o con obras de temática similar, pero el libro clásico italiano trata sobre la bondad, la escuela y la convivencia social en la infancia."
+  ]
+ ],
+ "t": "Corazón",
+ "t_en": "Heart",
+ "a": "Edmondo De Amicis",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Primaria"
+ ],
+ "nota": 9.5,
+ "fecha": "2026-12-28"
+}

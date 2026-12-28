@@ -1,0 +1,136 @@
+{
+ "anio": "1906",
+ "genero": "novela",
+ "movimiento": "naturalismo",
+ "breve": "La historia comienza en el frío territorio del Yukón, donde un lobo y una loba sobreviven a duras penas. De esa pareja nace Colmillo Blanco, un cachorro fuerte y salvaje que aprende pronto las duras leyes del norte. Tras perder a su madre, el animal cae en manos de hombres crueles, como el indio Castor Gris y el violento Beauty Smith, quien lo convierte en una fiera agresiva a base de maltratos. Su vida cambia por completo cuando el bondadoso ingeniero Weedon Scott lo rescata y le demuestra paciencia y afecto. Aunque al principio le cuesta confiar, Colmillo Blanco experimenta una profunda transformación emocional. Al final, el lobo aprende a amar a los humanos y defiende con valentía el hogar de su nuevo dueño frente a un peligroso intruso, encontrando por fin la paz y la seguridad que tanto necesitaba.",
+ "partes": [
+  {
+   "titulo": "La naturaleza salvaje",
+   "texto": "La novela arranca antes del nacimiento del protagonista, mostrando el invierno implacable del norte y la lucha constante de los animales por la supervivencia. Se presenta a los padres de Colmillo Blanco y cómo este cachorro medio lobo y medio perro crece en medio de la hostilidad del bosque, aprendiendo las reglas estrictas de que los fuertes viven y los débiles mueren."
+  },
+  {
+   "titulo": "El cautiverio humano",
+   "texto": "Colmillo Blanco entra en contacto con el mundo de los hombres cuando se une a la tribu de Castor Gris. Allí aprende la sumisión y el miedo, adaptándose a una nueva jerarquía donde los humanos son dioses crueles. Su vida se vuelve aún más oscura cuando es vendido a Beauty Smith, un hombre malvado que lo explota en peleas de perros y alimenta su agresividad."
+  },
+  {
+   "titulo": "La redención y el afecto",
+   "texto": "El punto de inflexión ocurre cuando Weedon Scott rescata al animal de una muerte segura en el foso de apuestas. A base de tiempo, caricias y respeto, este nuevo dueño rompe la coraza de desconfianza del lobo. Colmillo Blanco descubre que los humanos también pueden ofrecer bondad y protección, cambiando radicalmente su comportamiento hacia una entrega total."
+  },
+  {
+   "titulo": "La integración y el hogar",
+   "texto": "En la última parte, el protagonista se traslada al soleado sur, un entorno completamente ajeno a su clima natal. A pesar de los desafíos y las burlas iniciales, logra adaptarse a la vida civilizada y protege a su nueva familia con una lealtad inquebrantable, culminando su evolución desde la bestia salvaje hasta el compañero fiel."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Colmillo Blanco",
+   "texto": "Es el protagonista indiscutible de la obra. Un cruce de lobo y perro, dotado de una gran inteligencia y resistencia física. Al principio es feroz e impulsivo, guiado solo por el instinto de supervivencia, pero su contacto con el afecto humano transforma su agresividad en una lealtad profunda y conmovedora."
+  },
+  {
+   "nombre": "Weedon Scott",
+   "texto": "Un ingeniero bondadoso, justo y paciente que llega al norte por trabajo. Es el primer humano que trata al protagonista con respeto y amor verdadero. Su papel es fundamental porque actúa como una figura de apego seguro que permite la rehabilitación psicológica del animal."
+  },
+  {
+   "nombre": "Beauty Smith",
+   "texto": "Representa la crueldad humana en su máxima expresión. Es un hombre cobarde, avaricioso y sádico que explota a los animales en peleas clandestinas. Su influencia sobre Colmillo Blanco potencia su lado más oscuro y destructivo antes del rescate."
+  },
+  {
+   "nombre": "Castor Gris",
+   "texto": "Un jefe indio que representa la relación utilitaria que las poblaciones nativas tenían con los animales. No es un maltratador sádico como Beauty Smith, pero ve a Colmillo Blanco meramente como una herramienta de trabajo y transporte, enseñándole la primera forma de subordinación."
+  },
+  {
+   "nombre": "Kiche",
+   "texto": "La madre de Colmillo Blanco, una loba con sangre de perro doméstico. Es una madre protectora y astuta que enseña a su cachorro las primeras lecciones de supervivencia en el bosque, antes de que las circunstancias de la vida humana los separen para siempre."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La adaptación y la supervivencia",
+   "texto": "La obra examina cómo los seres vivos deben moldear su conducta para encajar en su entorno. Tanto en la naturaleza salvaje como en la sociedad humana, la capacidad de aprender de los errores y adaptarse a las reglas del medio determina quién sobrevive y quién perece."
+  },
+  {
+   "tema": "La influencia del entorno en la conducta",
+   "texto": "Jack London plantea que el comportamiento no es fijo, sino el resultado directo de las experiencias y el trato recibido. El maltrato genera violencia y desconfianza, mientras que el refuerzo positivo, el cariño y el respeto logran domesticar la agresividad más extrema."
+  },
+  {
+   "tema": "La lealtad y el afecto",
+   "texto": "El vínculo entre el animal y su dueño demuestra que la necesidad de pertenencia y afecto es transversal a distintas especies. La transformación del protagonista evidencia cómo el amor desinteresado puede redimir el pasado más traumático y construir una convivencia pacífica."
+  },
+  {
+   "tema": "Civilización frente a naturaleza",
+   "texto": "Se contrasta la ley de la selva, basada en la fuerza bruta y el instinto, con las normas de la sociedad humana. La novela reflexiona sobre los costes y beneficios de integrarse en una civilización que, aunque protege, también puede corromper o resultar asfixiante."
+  }
+ ],
+ "contexto": "Jack London vivió a finales del siglo XIX y principios del XX, una época marcada por la industrialización, las teorías de la evolución de Charles Darwin y la fiebre del oro en Norteamérica. Estas experiencias personales en el territorio del Yukón influyeron decisivamente en su literatura. El autor retrata con crudeza la lucha darwiniana por la existencia, donde el entorno determina al individuo. Para entender la obra, es vital saber que el naturalismo literario buscaba explicar la conducta humana y animal mediante la ciencia, la herencia genética y el peso del ambiente, alejándose del idealismo romántico anterior.",
+ "estilo": "El relato utiliza un narrador omnisciente que a menudo adopta el punto de vista del animal, interpretando el mundo desde una perspectiva instintiva y sensorial. El lenguaje es directo, ágil y descriptivo, destacando por su habilidad para recrear la dureza de los paisajes nevados. London emplea un estilo realista y dinámico, con un ritmo que acelera en las escenas de acción y combate, y se detiene en profundas reflexiones sobre la psicología de la supervivencia.",
+ "psico": "Desde la psicología basada en la evidencia, Colmillo Blanco ilustra de manera brillante la teoría del apego y los efectos del trauma complejo. El comportamiento inicial del protagonista refleja cómo el abuso crónico y el maltrato generan hipervigilancia, respuestas de defensa agresiva y una profunda incapacidad para confiar en los demás. La posterior intervención de Weedon Scott demuestra los principios del condicionamiento operante positivo y la habituación: un entorno seguro, previsible y basado en el refuerzo afectivo es capaz de remodelar circuitos neuronales asociados al miedo, permitiendo la recuperación emocional y la creación de vínculos seguros incluso tras experiencias muy adversas.",
+ "examen": [
+  [
+   "¿Cuál es el origen de Colmillo Blanco?",
+   "Colmillo Blanco es el resultado del cruce entre una loba, Kiche, y un lobo de su misma manada en el inhóspito territorio del Yukón."
+  ],
+  [
+   "¿Qué papel desempeña Beauty Smith en la novela?",
+   "Beauty Smith representa la crueldad humana más extrema. Compra al animal para explotarlo en peleas ilegales de perros, potenciando su agresividad y desconfianza hacia las personas."
+  ],
+  [
+   "¿Cómo cambia la vida del protagonista gracias a Weedon Scott?",
+   "Weedon Scott lo rescata de una muerte segura y le ofrece paciencia, afecto y protección. Gracias a este trato respetuoso, el animal aprende a confiar y transforma su agresividad en una lealtad absoluta."
+  ],
+  [
+   "¿Qué diferencias existen entre Castor Gris y Weedon Scott en su relación con el animal?",
+   "Castor Gris trataba al animal como una herramienta de utilidad dentro de una cultura de supervivencia, mientras que Weedon Scott establece un vínculo emocional basado en el cariño, el respeto y la convivencia hogareña."
+  ],
+  [
+   "¿Por qué es importante el entorno natural al inicio de la historia?",
+   "El entorno salvaje del norte establece las reglas básicas de la supervivencia, modelando el carácter duro, instintivo y resistente del protagonista antes de su contacto con la sociedad humana."
+  ],
+  [
+   "¿Qué mensaje principal transmite la obra sobre la conducta?",
+   "La obra transmite que la agresividad no es puramente innata, sino que está muy influenciada por el trato y el entorno, demostrando que el afecto puede curar las secuelas del maltrato."
+  ]
+ ],
+ "actividades": [
+  "Redacta un breve diario imaginario desde la perspectiva de Colmillo Blanco el día que llega a la casa del sur.",
+  "Compara en un cuadro las diferencias en el trato que recibe el protagonista por parte de Castor Gris y de Beauty Smith.",
+  "Investiga sobre la fiebre del oro en Klondike y explica cómo influyó en la vida y obra de Jack London.",
+  "Debate en clase sobre si es ético domesticar animales salvajes basándote en los cambios psicológicos que sufre el protagonista."
+ ],
+ "hoja": [
+  "¿De qué manera crees que las experiencias de maltrato de Beauty Smith marcaron la capacidad del protagonista para relacionarse con los demás?",
+  "Analiza cómo evoluciona el concepto de autoridad y respeto a lo largo de las distintas etapas de la vida del animal.",
+  "¿Crees que el final feliz en el sur borra por completo el sufrimiento vivido en el norte o el pasado siempre deja huella?",
+  "Compara la adaptación del protagonista a la naturaleza con su posterior adaptación a la civilización humana.",
+  "¿Qué nos enseña esta novela sobre la responsabilidad que tenemos los seres humanos en el cuidado de los animales?",
+  "Reflexiona sobre la frase de que el entorno moldea la conducta y busca un ejemplo de la vida real que se le parezca."
+ ],
+ "faq": [
+  [
+   "¿De qué trata Colmillo Blanco?",
+   "Es la historia de un cachorro cruce de lobo y perro que sobrevive en la naturaleza salvaje, sufre el maltrato humano en cautiverio y finalmente encuentra el amor y la redención gracias a un dueño bondadoso."
+  ],
+  [
+   "¿Quién es el autor de Colmillo Blanco?",
+   "La novela fue escrita por el famoso autor estadounidense Jack London y publicada en el año 1906."
+  ],
+  [
+   "¿Cuáles son los personajes principales de Colmillo Blanco?",
+   "Los principales son el propio Colmillo Blanco, su madre Kiche, los diferentes dueños humanos como Castor Gris, Beauty Smith y, de forma muy relevante, su salvador Weedon Scott."
+  ],
+  [
+   "¿Cómo es el final de Colmillo Blanco?",
+   "La novela termina bien, con el protagonista adaptado a la vida en el sur junto a la familia de Weedon Scott, a quienes defiende con valentía tras haber sanado sus traumas."
+  ]
+ ],
+ "t": "Colmillo Blanco",
+ "t_en": "White Fang",
+ "a": "Jack London",
+ "paises": [
+  "cualquier país"
+ ],
+ "cursos": [
+  "clásicos juveniles y literatura infantil más leída"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-28"
+}

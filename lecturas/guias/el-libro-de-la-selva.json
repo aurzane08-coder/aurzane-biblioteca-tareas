@@ -1,0 +1,144 @@
+{
+ "anio": "1894",
+ "genero": "cuento",
+ "movimiento": "Literatura victoriana",
+ "breve": "El libro de la selva es una recopilación de relatos protagonizados por Mowgli, un niño humano criado por una manada de lobos en la India. A lo largo de su crecimiento, Mowgli aprende las leyes de la naturaleza gracias a las enseñanzas de la pantera Bagheera y el oso Baloo, mientras se enfrenta al peligro del tigre Shere Khan. Además de las aventuras de Mowgli, la obra incluye historias independientes sobre otros animales y hombres, como la mangosta Rikki-tikki-tavi. En el desenlace, tras vencer a sus enemigos y comprender que ya no pertenece plenamente ni al mundo animal ni al humano, Mowgli toma la decisión de regresar a la aldea de los hombres para integrarse en su propia especie, cerrando así una etapa crucial de su vida en libertad.",
+ "partes": [
+  {
+   "titulo": "Los hermanos de Mowgli",
+   "texto": "Este relato inicial presenta cómo el cachorro humano llega a la cueva de los lobos tras escapar del tigre Shere Khan. La madre loba lo adopta y la manada lo acepta formalmente gracias a la defensa de Baloo y Bagheera. Aquí se establece la importancia de la Ley de la Selva como norma de convivencia y supervivencia, marcando el inicio del aprendizaje de Mowgli en un entorno salvaje."
+  },
+  {
+   "titulo": "La caza de Kaa",
+   "texto": "Mowgli comete una imprudencia al relacionarse con los Bandar-log, los monos sin ley ni memoria, quienes lo secuestran y lo llevan a las ruinas de una ciudad abandonada. Para rescatarlo, Baloo y Bagheera recurren a Kaa, la serpiente pitón. Este episodio enseña al protagonista la necesidad de respetar las jerarquías y los peligros de actuar con soberbia y desobediencia."
+  },
+  {
+   "titulo": "¡Tiger! ¡Tiger!",
+   "texto": "Tras ser expulsado de la manada de lobos por las intrigas de Shere Khan, Mowgli llega a una aldea humana donde es acogido por una mujer que cree que es su hijo perdido. Allí aprende a vivir entre personas y a pastorear ganado. Sin embargo, su conexión con la naturaleza sigue intacta, lo que le permite planear y ejecutar la venganza definitiva contra el tigre con la ayuda de los lobos."
+  },
+  {
+   "titulo": "Los perros de la selva",
+   "texto": "Ya convertido en un joven fuerte, Mowgli debe enfrentarse a una grave amenaza cuando una manada de perros salvajes invade el territorio de sus hermanos lobos. Con la astucia aprendida durante toda su infancia y la ayuda decisiva de la serpiente Kaa, idea una estrategia brillante para diezmar al enemigo, demostrando su lealtad inquebrantable hacia la comunidad que lo crió."
+  },
+  {
+   "titulo": "La carrera primaveral",
+   "texto": "Este último relato sobre Mowgli muestra el conflicto interno definitivo del protagonista, quien experimenta sensaciones extrañas y una inquietud física y emocional que no comprende. Tras un largo recorrido por la selva en primavera, asume que ha llegado el momento de abandonar definitivamente la vida animal y regresar con los suyos, aceptando su madurez y su condición humana."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Mowgli",
+   "texto": "Es el protagonista indiscutible de la obra. Un niño humano criado por lobos, valiente, curioso y dotado de una gran inteligencia. A lo largo de los relatos evoluciona desde la infancia hasta la madurez, experimentando un profundo conflicto de identidad entre su lealtad a la selva y su pertenencia al mundo humano."
+  },
+  {
+   "nombre": "Baloo",
+   "texto": "Un viejo oso pardo, sabio y paciente, encargado de enseñar la Ley de la Selva a los cachorros de la manada. Es cariñoso pero firme con Mowgli. Su figura representa el maestro comprensivo que guía a los jóvenes con afecto, aunque a veces sus métodos deban ser corregidos por la realidad."
+  },
+  {
+   "nombre": "Bagheera",
+   "texto": "Pantera negra astuta, sigilosa, fuerte y profundamente leal a Mowgli. Pagó un rescate para que la manada aceptara al niño. Representa la protección feroz y el realismo práctico, ayudando al protagonista a entender los peligros ocultos y la necesidad de valerse por sí mismo."
+  },
+  {
+   "nombre": "Shere Khan",
+   "texto": "Un tigre cojo de nacimiento, soberbio, rencoroso y principal antagonista de Mowgli. Desprecia las normas de la selva y busca cazar al muchacho por puro orgullo y odio hacia los hombres. Su figura simboliza la amenaza constante y el peligro de la crueldad desmedida en el entorno natural."
+  },
+  {
+   "nombre": "Kaa",
+   "texto": "Una enorme serpiente pitón de roca, muy anciana, astuta e hipnótica. Aunque causa temor en el resto de los animales por su aspecto y su capacidad para paralizar a sus presas con la mirada, se convierte en una aliada fiel y sabia para Mowgli en momentos críticos."
+  },
+  {
+   "nombre": "Akela",
+   "texto": "El viejo lobo gris que lidera la manada gracias a su experiencia y justicia. Su figura encarna la autoridad moral y el respeto a las normas. Su decadencia física pone en riesgo la estabilidad del grupo, reflejando cómo el paso del tiempo afecta incluso a los líderes más respetados."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La identidad y la pertenencia",
+   "texto": "El dilema central de Mowgli gira en torno a su doble naturaleza: criado como un animal, pero dotado de mente humana. La obra explora el doloroso proceso de madurar aceptando que no pertenece por completo a ninguno de los dos mundos, lo que le obliga a buscar su propio camino y a definir quién es realmente más allá de las etiquetas."
+  },
+  {
+   "tema": "La ley y el orden social",
+   "texto": "La supervivencia en la naturaleza depende estrictamente del cumplimiento de la Ley de la Selva, un conjunto de normas antiguas que regulan la convivencia, el respeto mutuo y los límites de cada especie. Kipling utiliza este marco para reflexionar sobre la importancia del orden social, la cooperación y las consecuencias negativas de quebrantar las reglas comunitarias."
+  },
+  {
+   "tema": "El paso del tiempo y la madurez",
+   "texto": "A través de las diferentes etapas de la vida de Mowgli, la obra muestra el tránsito inevitable desde la infancia protegida hasta la juventud independiente. La madurez implica asumir responsabilidades, tomar decisiones difíciles, afrontar la pérdida y aceptar los cambios físicos y emocionales propios del crecimiento personal."
+  },
+  {
+   "tema": "La relación entre el ser humano y la naturaleza",
+   "texto": "Kipling plantea una visión de la naturaleza donde los animales poseen un código moral estricto, a menudo más noble que el de los propios hombres. La obra contrasta la armonía instintiva del entorno salvaje con la codicia, la violencia y la hipocresía que a menudo caracterizan a las sociedades humanas organizadas."
+  }
+ ],
+ "contexto": "Rudyard Kipling nació en Bombay en 1865 y pasó sus primeros años en la India colonial antes de ser enviado a estudiar a Inglaterra, una experiencia infantil traumática que marcó su obra. Trabajó como periodista y viajó extensamente, convirtiéndose en un cronista destacado del Imperio británico. Publicó El libro de la selva en plena época victoriana, un periodo fascinado por la aventura, la exploración geográfica y el control colonial. Para entender la obra, es clave tener en cuenta la fascinación de Kipling por la India, su profundo conocimiento de la fauna y los mitos locales, y su preocupación por la educación y la disciplina moral en la formación de los jóvenes.",
+ "estilo": "La obra combina de forma magistral la narración realista con elementos fabulosos, utilizando un narrador omnisciente que guía al lector con tono firme y descriptivo. La estructura se basa en relatos independientes, cada uno precedido y seguido por composiciones poéticas que refuerzan el sentido temático. El lenguaje es preciso, rico en vocabulario sobre la flora y la fauna, y destaca por el uso de diálogos ágiles que dotan a los animales de una psicología compleja sin perder su esencia salvaje. Kipling emplea recursos como el símil y la personificación con gran maestría.",
+ "psico": "Desde la perspectiva de la psicología del desarrollo y el apego, la historia de Mowgli ilustra de forma metafórica la importancia de las figuras de cuidado primario en la infancia. Baloo y Bagheera actúan como figuras de apego seguro que proporcionan contención emocional, límites claros y apoyo para explorar el mundo. Asimismo, el conflicto de identidad de Mowgli refleja el proceso psicológico de individuación en la adolescencia, donde el individuo debe separarse de sus grupos de referencia iniciales para construir una identidad autónoma y coherente con sus propias necesidades emocionales.",
+ "examen": [
+  [
+   "¿Quiénes son los principales protectores de Mowgli en la selva?",
+   "Los principales protectores de Mowgli durante su infancia son el oso Baloo, encargado de enseñarle la ley, y la pantera Bagheera, quien lo defiende de los peligros y le ayuda a sobrevivir gracias a su astucia."
+  ],
+  [
+   "¿Qué representa la Ley de la Selva en la obra?",
+   "La Ley de la Selva representa un código normativo estricto que regula la convivencia entre las diferentes especies, garantizando el orden, el respeto mutuo y la supervivencia colectiva frente al caos y el egoísmo."
+  ],
+  [
+   "¿Por qué debe abandonar Mowgli la manada de lobos inicialmente?",
+   "Mowgli debe abandonar la manada porque el tigre Shere Khan manipula a los lobos jóvenes para debilitar la autoridad del líder Akela, logrando que el muchacho sea rechazado al ser considerado un peligro para el grupo."
+  ],
+  [
+   "¿Qué papel desempeña la serpiente Kaa en la historia?",
+   "Kaa desempeña un papel de aliada sabia y poderosa. Aunque al principio asusta a otros animales con su capacidad hipnótica, ayuda a Mowgli a rescatarlo de los monos y resulta decisiva en la batalla final contra los perros salvajes."
+  ],
+  [
+   "¿Cómo se resuelve el conflicto de identidad de Mowgli al final?",
+   "Mowgli resuelve su conflicto de identidad al aceptar que ha madurado y que ya no encaja plenamente ni en el mundo animal ni en su estancia en la aldea, decidiendo marchar para integrarse definitivamente en la sociedad humana."
+  ],
+  [
+   "¿Qué diferencia principal existe entre la selva y la aldea humana según el libro?",
+   "La selva se rige por unas leyes naturales estrictas pero justas basadas en la supervivencia y el honor, mientras que la aldea humana muestra comportamientos basados en la codicia, la incomprensión y los prejuicios."
+  ]
+ ],
+ "actividades": [
+  "Redacta un breve texto imaginando cómo sería el primer día de Mowgli en la aldea humana desde su propia perspectiva.",
+  "Dibuja un mapa esquemático de los escenarios principales de la selva mencionados en los relatos y explica su función narrativa.",
+  "Compara en un cuadro las características morales de Shere Khan frente a las de Akela.",
+  "Escribe un diálogo entre Baloo y Bagheera debatiendo sobre si deben dejar marchar a Mowgli."
+ ],
+ "hoja": [
+  "¿Crees que Mowgli toma la decisión correcta al regresar con los hombres? Justifica tu respuesta basándote en su evolución.",
+  "¿Qué enseñanza sobre la convivencia aporta la Ley de la Selva que pueda aplicarse a un instituto actual?",
+  "Analiza cómo influyen Baloo y Bagheera en la autoestima y la seguridad emocional de Mowgli durante su infancia.",
+  "¿Por qué el personaje de Shere Khan no puede integrarse en ninguna comunidad y qué nos dice esto sobre el orgullo?",
+  "Explica el significado simbólico de la llegada de la primavera en el último relato sobre la madurez de Mowgli.",
+  "¿De qué manera refleja la obra el miedo a lo desconocido a través de la reacción de los aldeanos hacia Mowgli?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata El libro de la selva de Rudyard Kipling?",
+   "Es una recopilación de relatos centrados en Mowgli, un niño criado por lobos en la India, que aprende las leyes de la naturaleza y se enfrenta a diversos peligros antes de decidir regresar a su propia especie humana."
+  ],
+  [
+   "¿Cuáles son los personajes principales de El libro de la selva?",
+   "Los personajes principales son Mowgli, el niño humano; el oso Baloo; la pantera Bagheera; el tigre Shere Khan; la serpiente Kaa; y el líder de los lobos, Akela."
+  ],
+  [
+   "¿Cómo termina la historia de Mowgli en el libro?",
+   "En el desenlace, Mowgli experimenta un profundo cambio al llegar la primavera y comprende que debe dejar atrás su vida salvaje para integrarse definitivamente en el mundo de los seres humanos."
+  ],
+  [
+   "¿Es El libro de la selva un libro solo para niños?",
+   "Aunque sus protagonistas son animales y sus historias tienen apariencia de fábula, la obra contiene temas profundos sobre la madurez, la identidad y la moralidad, siendo de gran interés también para jóvenes y adultos."
+  ]
+ ],
+ "t": "El libro de la selva",
+ "t_en": "The Jungle Book",
+ "a": "Rudyard Kipling",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Primaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-28"
+}

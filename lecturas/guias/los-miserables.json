@@ -1,0 +1,140 @@
+{
+ "anio": "1862",
+ "genero": "novela",
+ "movimiento": "Romanticismo",
+ "breve": "La historia sigue la vida de Jean Valjean, un hombre condenado injustamente a prisión por robar un trozo de pan. Tras cumplir su dura condena, la incomprensión de la sociedad lo convierte en un proscrito, hasta que un obispo le muestra la compasión y le cambia el destino. Valjean adopta una nueva identidad, se convierte en empresario honrado y alcalde, y cuida de Cosette, una niña huérfana maltratada. Sin embargo, el implacable inspector Javert lo persigue durante años para devolverlo a la cárcel. En medio de revueltas estudiantiles en París, Valjean salva la vida de Marius, el joven del que se enamora Cosette. Al final, tras revelar su pasado y perdonar a sus enemigos, Valjean muere en paz, rodeado del amor de Cosette y Marius, habiendo demostrado que la bondad redime el alma humana.",
+ "partes": [
+  {
+   "titulo": "La redención y el obispo",
+   "texto": "Jean Valjean sale de la cárcel tras diecinueve años de trabajos forzados. Nadie lo acoge debido a su pasado criminal, salvo un bondadoso obispo que no solo le da de cenar y una cama, sino que lo protege cuando la policía lo detiene por robar plata. Este acto de perdón incondicional transforma profundamente la conciencia de Valjean, quien decide cambiar de vida, romper sus documentos de expresidiario y buscar el bien."
+  },
+  {
+   "titulo": "La caída y la promesa",
+   "texto": "Años después, Valjean es un respetado empresario y alcalde bajo una identidad falsa. Una antigua trabajadora de su fábrica, Fantine, cae en la miseria y muere tras dejar a su hija Cosette en manos de unos mesoneros crueles. Valjean cumple la promesa hecha a Fantine: rescata a la niña de los abusos y huye con ella a París para criarla como si fuera su propia hija, mientras Javert sigue tras su pista."
+  },
+  {
+   "titulo": "Las calles de París y la revolución",
+   "texto": "Cosette crece y se enamora de Marius, un joven idealista que participa en los levantamientos revolucionarios de París. Valjean descubre este amor y, aunque le duele separarse de su hija adoptiva, decide unirse a los disturbios para proteger la vida del joven por el que Cosette daría la vida. En las barricadas, la tensión política y el heroísmo cotidiano se mezclan con el destino de los personajes."
+  },
+  {
+   "titulo": "El perdón final y el descanso",
+   "texto": "Valjean rescata a Marius herido a través de las alcantarillas de París y se cruza con Javert, a quien perdona la vida en lugar de matarlo. Este acto de clemencia quiebra las rígidas creencias del inspector sobre la justicia y el mal absoluto, llevándolo al suicidio. Finalmente, Valjean confiesa su pasado a Marius y Cosette, muere tranquilo tras recibir su afecto y deja un legado de amor inquebrantable."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Jean Valjean",
+   "texto": "Es el protagonista. Comienza como un hombre lleno de amargura y rencor por culpa de un castigo desproporcionado, pero la bondad del obispo lo transforma. A lo largo de la novela evoluciona hacia una figura de abnegación y amor sacrificial, demostrando que ninguna persona está condenada para siempre."
+  },
+  {
+   "nombre": "Javert",
+   "texto": "Inspector de policía inflexible, obsesionado con el cumplimiento estricto de la ley y el orden moral. Para él, el criminal siempre lo será. Su evolución es trágica, ya que el perdón constante de Valjean destruye su visión rígida del mundo, provocándole una crisis psicológica insuperable."
+  },
+  {
+   "nombre": "Cosette",
+   "texto": "Hija de Fantine, pasa una infancia marcada por el maltrato en el mesón de los Thénardier. El amor protector de Valjean la rescata del sufrimiento y la convierte en una joven dulce y esperanzada, cuyo afecto ilumina los últimos años de la vida de su padre adoptivo."
+  },
+  {
+   "nombre": "Fantine",
+   "texto": "Madre soltera que lucha desesperadamente para mantener a su hija. Representa a los sectores más vulnerables y desprotegidos de la sociedad industrial. Su trágica historia de sacrificio y marginación ilustra la dureza con la que el mundo juzga sin conocer las circunstancias reales."
+  },
+  {
+   "nombre": "Marius Pontmercy",
+   "texto": "Joven estudiante de leyes con ideales políticos liberales y románticos. Al principio vive distanciado de su pasado familiar, pero madura a través del amor hacia Cosette y su experiencia en las barricadas, donde comprende el valor real de la justicia social y el sacrificio."
+  },
+  {
+   "nombre": "Thénardier",
+   "texto": "Dueño de un mesón y símbolo de la mezquindad, la avaricia y la manipulación. Junto a su esposa, explota a la pequeña Cosette sin ningún remordimiento. A diferencia de Valjean, no busca la redención y utiliza el engaño constante para sobrevivir a costa de los demás."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La redención y el perdón",
+   "texto": "La obra defiende que ningún ser humano es irreecuperable. A través de la transformación de Jean Valjean tras el gesto de clemencia del obispo, se muestra que el amor y la comprensión pueden sanar un alma herida por la injusticia mucho mejor que el castigo severo."
+  },
+  {
+   "tema": "La justicia social y la miseria",
+   "texto": "Victor Hugo denuncia cómo la pobreza extrema, la falta de oportunidades y un sistema legal punitivo empujan a las personas hacia el delito. La novela pone el foco en los sectores más olvidados, exigiendo empatía institucional y reformas profundas para proteger a los más débiles."
+  },
+  {
+   "tema": "La ley frente a la conciencia",
+   "texto": "El conflicto interno entre el cumplimiento ciego de las normas escritas, representado por el inspector Javert, y la ética basada en la compasión humana, encarnada por Valjean, atraviesa toda la historia y cuestiona qué es lo verdaderamente correcto."
+  },
+  {
+   "tema": "El amor filial y el sacrificio",
+   "texto": "El afecto desinteresado que surge entre padres e hijos adoptivos, así como el amor romántico y el compromiso con los amigos, actúan como motores de cambio. Los personajes están dispuestos a renunciar a su propia felicidad o seguridad para proteger a quienes aman."
+  }
+ ],
+ "contexto": "Victor Hugo escribió esta obra en el siglo XIX, una época marcada por profundas desigualdades sociales, revoluciones políticas y el impacto de la industrialización en Francia. Como figura clave del Romanticismo, defendió la libertad, los derechos humanos y la dignidad de los marginados. Esta obra importa porque refleja las tensiones de una sociedad dividida y utiliza la ficción para criticar las leyes injustas, buscando despertar la conciencia social del lector y demostrar que la literatura puede transformar la realidad.",
+ "estilo": "La novela emplea un narrador omnisciente que combina la acción trepidante con largas reflexiones morales, históricas y filosóficas del autor. Su estructura es amplia y detallada, alternando subtramas con momentos de gran tensión dramática. El lenguaje es elevado, emotivo y lleno de contrastes lumínicos y simbólicos, propio del Romanticismo, utilizando metáforas poderosas para reflejar la oscuridad del sufrimiento y la claridad de la bondad.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra cómo el trauma y el rechazo social generan conductas defensivas y aislamiento, tal como se ve en el inicio de Jean Valjean. Asimismo, demuestra el poder terapéutico de la validación emocional y el perdón: cuando el obispo trata a Valjean con dignidad en lugar de estigmatizarlo, activa su capacidad de resiliencia y reescribe su identidad moral. El contraste con Javert muestra cómo la rigidez mental y la incapacidad de procesar la ambigüedad emocional conducen al colapso psicológico.",
+ "examen": [
+  [
+   "¿Qué evento marca el punto de inflexión en la vida de Jean Valjean al salir de prisión?",
+   "El punto de inflexión ocurre cuando el obispo no solo lo acoge en su casa dándole comida y refugio, sino que además lo protege ante la policía cuando Valjean le roba la plata. Este acto desinteresado de perdón y compasión conmueve su conciencia y lo impulsa a cambiar de vida para siempre."
+  ],
+  [
+   "¿Cuál es el principal conflicto ético entre el inspector Javert y Jean Valjean?",
+   "El conflicto se basa en la oposición entre la ley ciega y la ética del cuidado. Javert cree firmemente que el cumplimiento estricto de las normas y el castigo definen la justicia, mientras que Valjean demuestra que la compasión, la misericordia y la bondad humana están por encima de las leyes escritas."
+  ],
+  [
+   "¿Qué papel juega Fantine en la denuncia social de la novela?",
+   "Fantine representa a los sectores más vulnerables de la sociedad industrial. Su historia de abandono, pérdida de empleo y desesperación expone la crueldad con la que el sistema juzga a los pobres y la necesidad urgente de reformas sociales que protejan a las madres y a los huérfanos."
+  ],
+  [
+   "¿Por qué decide Jean Valjean cuidar de Cosette?",
+   "Valjean asume el cuidado de Cosette principalmente para cumplir la promesa que le hizo a su madre, Fantine, en su lecho de muerte. Al hacerlo, encuentra una vía de redención personal y un amor filial genuino que llena de sentido su nueva vida como hombre honrado."
+  ],
+  [
+   "¿Cómo evoluciona la visión de Javert hacia el final de su vida?",
+   "Javert sufre una crisis psicológica profunda cuando Valjeana le perdona la vida en las barricadas. Al comprobar que un criminal puede actuar con una bondad y una nobleza infinitas, sus esquemas rígidos sobre el bien y el mal absoluto se desmoronan, llevándolo a un callejón sin salida emocional."
+  ],
+  [
+   "¿Qué simbolizan las barricadas en la estructura de la obra?",
+   "Las barricadas simbolizan el anhelo de libertad, justicia e igualdad política de la juventud y de las clases populares. Son el escenario donde convergen las historias personales de los protagonistas y las luchas colectivas por construir una sociedad más justa."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta desde la perspectiva de Jean Valjean dirigida al obispo, reflexionando sobre cómo su gesto cambió su destino.",
+  "Compara en un cuadro los conceptos de justicia de Javert y de Valjean, aportando ejemplos de la novela.",
+  "Diseña el cartel cinematográfico o teatral ideal para la obra, destacando los símbolos principales como la luz y la sombra.",
+  "Escribe un breve ensayo argumentativo sobre si el fin justifica los medios a partir de las decisiones tomadas por los personajes."
+ ],
+ "hoja": [
+  "¿De qué manera el rechazo inicial de la sociedad influyó en el comportamiento inicial de Jean Valjean y qué nos enseña esto sobre la reinserción social?",
+  "Analiza por qué el perdón del obispo tuvo un impacto psicológico tan fuerte en Valjean en comparación con los años de cárcel.",
+  "¿Crees que las leyes deben ser siempre inflexibles como defendía Javert o deben tener en cuenta las circunstancias personales?",
+  "Explica cómo evoluciona la relación entre Jean Valjean y Cosette y qué aporta el amor filial a la redención del protagonista.",
+  "¿Qué críticas realiza Victor Hugo a la situación de la infancia y de las mujeres trabajadoras en el siglo XIX a través de los personajes de Cosette y Fantine?",
+  "Reflexiona sobre el final de Javert: ¿por qué un acto de bondad puede resultar tan desestabilizador para alguien con creencias tan rígidas?"
+ ],
+ "faq": [
+  [
+   "¿De qué trata el resumen de Los miserables?",
+   "La obra narra la historia de Jean Valjean, un expresidiario que busca la redención tras un acto de compasión. Mientras huye de un implacable inspector llamado Javert, cría a una niña huérfana llamada Cosette en el París del siglo XIX, atravesado por revueltas y desigualdades sociales."
+  ],
+  [
+   "¿Cuáles son los personajes principales de Los miserables?",
+   "Los personajes principales son Jean Valjean, el protagonista redimido; el inspector Javert, su perseguidor inflexible; Fantine, la madre desesperada; su hija Cosette; el joven revolucionario Marius; y los villanos Thénardier."
+  ],
+  [
+   "¿Quién escribió Los miserables y en qué año se publicó?",
+   "La novela fue escrita por el autor francés Victor Hugo y se publicó en el año 1862, convirtiéndose rápidamente en una de las obras cumbres de la literatura universal y del Romanticismo."
+  ],
+  [
+   "¿Es Los miserables una novela adecuada para estudiantes de secundaria?",
+   "Sí, aunque es extensa, sus temas sobre la justicia, la empatía, el acoso, la superación personal y la moralidad conectan profundamente con los adolescentes, ayudándoles a desarrollar pensamiento crítico y sensibilidad emocional."
+  ]
+ ],
+ "t": "Los miserables",
+ "t_en": "Les Misérables",
+ "a": "Victor Hugo",
+ "paises": [
+  "Japón y Corea"
+ ],
+ "cursos": [
+  "secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-28"
+}

@@ -440,11 +440,18 @@
    "personajes de don juan tenorio y sus características",
    "cuantos personajes tiene don juan tenorio"
   ],
-  "dem_fecha": "2026-12-21",
+  "dem_fecha": "2026-12-28",
   "saltar_hasta": "2026-12-30",
   "wd": "Q76859633",
   "anio": "1844",
-  "t_en": "Don Juan Tenorio"
+  "t_en": "Don Juan Tenorio",
+  "dem_en": 5,
+  "busquedas_en": [
+   "don juan tenorio summary",
+   "don juan tenorio plot",
+   "don juan tenorio analysis",
+   "don juan tenorio characters"
+  ]
  },
  "rimas-y-leyendas": {
   "t": "Rimas y leyendas",
@@ -871,9 +878,9 @@
   "t": "La casa de Bernarda Alba",
   "a": "Federico García Lorca",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -932,9 +939,9 @@
   "t": "Bodas de sangre",
   "a": "Federico García Lorca",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -1878,9 +1885,9 @@
   "t": "Crónica de una muerte anunciada",
   "a": "Gabriel García Márquez",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -1945,10 +1952,10 @@
   "t": "Cien años de soledad",
   "a": "Gabriel García Márquez",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
    "Japón y Corea",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -2010,9 +2017,9 @@
   "t": "El coronel no tiene quien le escriba",
   "a": "Gabriel García Márquez",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -2172,8 +2179,8 @@
   "a": "William Shakespeare",
   "paises": [
    "España",
-   "Latinoamérica",
    "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -2237,10 +2244,10 @@
   "t": "Hamlet",
   "a": "William Shakespeare",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
    "Japón y Corea",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -2302,9 +2309,9 @@
   "t": "Macbeth",
   "a": "William Shakespeare",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -2366,10 +2373,10 @@
   "t": "La metamorfosis",
   "a": "Franz Kafka",
   "paises": [
-   "España",
-   "Latinoamérica",
-   "Japón y Corea",
    "Bachillerato Internacional (IB)",
+   "España",
+   "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -2434,8 +2441,8 @@
   "a": "Antoine de Saint-Exupéry",
   "paises": [
    "España",
-   "Latinoamérica",
    "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -2499,9 +2506,9 @@
   "t": "1984",
   "a": "George Orwell",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -2564,9 +2571,9 @@
   "t": "Rebelión en la granja",
   "a": "George Orwell",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -2694,9 +2701,9 @@
   "t": "Un mundo feliz",
   "a": "Aldous Huxley",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -2824,9 +2831,9 @@
   "t": "Frankenstein",
   "a": "Mary Shelley",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -3177,10 +3184,10 @@
   "t": "Matar a un ruiseñor",
   "a": "Harper Lee",
   "paises": [
-   "España",
-   "Latinoamérica",
-   "Japón y Corea",
    "Bachillerato Internacional (IB)",
+   "España",
+   "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -3242,10 +3249,10 @@
   "t": "El guardián entre el centeno",
   "a": "J. D. Salinger",
   "paises": [
-   "España",
-   "Latinoamérica",
-   "Japón y Corea",
    "Bachillerato Internacional (IB)",
+   "España",
+   "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -3302,9 +3309,9 @@
   "t": "Orgullo y prejuicio",
   "a": "Jane Austen",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
    "Latinoamérica",
-   "Bachillerato Internacional (IB)",
    "cualquier país"
   ],
   "cursos": [
@@ -3737,10 +3744,10 @@
   "t": "El viejo y el mar",
   "a": "Ernest Hemingway",
   "paises": [
-   "España",
-   "Latinoamérica",
-   "Japón y Corea",
    "Bachillerato Internacional (IB)",
+   "España",
+   "Japón y Corea",
+   "Latinoamérica",
    "cualquier país"
   ],
   "cursos": [
@@ -3803,9 +3810,9 @@
   "t": "De ratones y hombres",
   "a": "John Steinbeck",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "ESO",
@@ -3848,7 +3855,7 @@
    "of mice and men themes",
    "of mice and men themes and quotes"
   ],
-  "saltar_hasta": "2026-12-28"
+  "saltar_hasta": "2026-12-31"
  },
  "las-aventuras-de-tom-sawyer": {
   "t": "Las aventuras de Tom Sawyer",
@@ -4107,9 +4114,9 @@
   "t": "Pedro Páramo",
   "a": "Juan Rulfo",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "Latinoamérica",
-   "México",
-   "Bachillerato Internacional (IB)"
+   "México"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -4320,9 +4327,9 @@
   "t": "Como agua para chocolate",
   "a": "Laura Esquivel",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "Latinoamérica",
-   "México",
-   "Bachillerato Internacional (IB)"
+   "México"
   ],
   "cursos": [
    "Preparatoria y bachillerato",
@@ -4690,9 +4697,9 @@
   "t": "La ciudad y los perros",
   "a": "Mario Vargas Llosa",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "Latinoamérica",
-   "Perú",
-   "Bachillerato Internacional (IB)"
+   "Perú"
   ],
   "cursos": [
    "Preparatoria y bachillerato",
@@ -5437,8 +5444,8 @@
   "a": "Jorge Luis Borges",
   "paises": [
    "Argentina",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Bachillerato Internacional (IB)",
+   "Latinoamérica"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5527,8 +5534,8 @@
   "a": "Horacio Quiroga",
   "paises": [
    "Argentina",
-   "Latinoamérica",
-   "España"
+   "España",
+   "Latinoamérica"
   ],
   "cursos": [
    "Primaria"
@@ -5723,9 +5730,9 @@
   "t": "La casa de los espíritus",
   "a": "Isabel Allende",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "Chile",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5896,8 +5903,8 @@
   "t": "La tregua",
   "a": "Mario Benedetti",
   "paises": [
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Bachillerato Internacional (IB)",
+   "Latinoamérica"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -5953,8 +5960,8 @@
   "a": "Julio Cortázar",
   "paises": [
    "Argentina",
-   "Latinoamérica",
-   "Bachillerato Internacional (IB)"
+   "Bachillerato Internacional (IB)",
+   "Latinoamérica"
   ],
   "cursos": [
    "Preparatoria y bachillerato"
@@ -6008,7 +6015,7 @@
    "hopscotch chapter 1",
    "hopscotch how to play"
   ],
-  "saltar_hasta": "2026-12-28"
+  "saltar_hasta": "2026-12-31"
  },
  "bestiario": {
   "t": "Bestiario",
@@ -6114,10 +6121,10 @@
   "t": "Crimen y castigo",
   "a": "Fiódor Dostoievski",
   "paises": [
+   "Bachillerato Internacional (IB)",
    "España",
-   "Latinoamérica",
    "Japón y Corea",
-   "Bachillerato Internacional (IB)"
+   "Latinoamérica"
   ],
   "cursos": [
    "Bachillerato",
@@ -6479,7 +6486,10 @@
    "kokoro anime characters",
    "kokoro cartoon characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2623003",
+  "anio": "1914",
+  "saltar_hasta": "2026-12-31"
  },
  "soy-un-gato": {
   "t": "Soy un gato",
@@ -6521,7 +6531,9 @@
    "i am cat wiki characters",
    "list of characters in cats"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q35690",
+  "anio": "1905"
  },
  "rashomon": {
   "t": "Rashōmon",
@@ -6563,7 +6575,9 @@
    "rashomon themes",
    "rashomon story themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1076912",
+  "anio": "1915"
  },
  "el-pabellon-de-oro": {
   "t": "El pabellón de oro",
@@ -6594,7 +6608,9 @@
    "the temple of the golden pavilion main character",
    "the temple of the golden pavilion themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2518946",
+  "anio": "1956"
  },
  "nieve-de-primavera": {
   "t": "Nieve de primavera",
@@ -6629,7 +6645,9 @@
    "spring snow theme song",
    "spring snow mishima themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2557709",
+  "anio": "1969"
  },
  "la-casa-de-las-bellas-durmientes": {
   "t": "La casa de las bellas durmientes",
@@ -6654,7 +6672,9 @@
    "the house of sleeping beauties summary",
    "house of the sleeping beauties analysis"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q588686",
+  "anio": "1961"
  },
  "el-grano-de-trigo": {
   "t": "El grano de trigo",
@@ -6677,7 +6697,8 @@
    "a grain of wheat themes",
    "what are the parts of a wheat grain"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "nuestra-tierra": {
   "t": "Nuestra tierra",
@@ -6711,7 +6732,8 @@
    "bharat our land themes and messages",
    "bharat our land chapter summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "por-favor-cuida-de-mama": {
   "t": "Por favor, cuida de mamá",
@@ -6748,7 +6770,9 @@
    "please look after mom chapter 4 summary",
    "please look after mom chapter 1 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q7204229",
+  "anio": "2008"
  },
  "la-vegetariana": {
   "t": "La vegetariana",
@@ -6801,7 +6825,9 @@
    "the vegetarian themes",
    "the vegetarian book themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q24082770",
+  "anio": "2007"
  },
  "el-pato-salvaje": {
   "t": "El pato salvaje",
@@ -6837,7 +6863,9 @@
    "the wild duck themes",
    "the wild duck by henrik ibsen themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1217608",
+  "anio": "1884"
  },
  "diario-de-ana-frank": {
   "t": "Diario de Ana Frank",
@@ -6877,7 +6905,9 @@
   "busquedas_en": [
    "the diary of a young by anne frank themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q6911",
+  "anio": "1947"
  },
  "las-nieves-del-kilimanjaro": {
   "t": "Las nieves del Kilimanjaro",
@@ -6914,7 +6944,9 @@
    "what happens at the end of the snows of kilimanjaro",
    "the snows of kilimanjaro plot summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q15587387",
+  "anio": "1936"
  },
  "el-extranjero": {
   "t": "El extranjero",
@@ -6974,7 +7006,10 @@
    "the characters stranger things",
    "the stranger themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q163297",
+  "anio": "1942",
+  "saltar_hasta": "2026-12-31"
  },
  "los-miserables": {
   "t": "Los miserables",
@@ -7033,7 +7068,9 @@
    "les miserables characters names",
    "les miserables characters eponine"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q180736",
+  "anio": "1862"
  },
  "un-viejo-que-leia-novelas-de-amor": {
   "t": "Un viejo que leía novelas de amor",
@@ -7068,7 +7105,9 @@
    "the old man who read love stories analysis",
    "the old man who read love stories chapter 1 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3228123",
+  "anio": "1992"
  },
  "tokio-blues": {
   "t": "Tokio blues",
@@ -7116,7 +7155,9 @@
    "norwegian wood female characters",
    "norwegian wood main characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q751348",
+  "anio": "1987"
  },
  "kitchen": {
   "t": "Kitchen",
@@ -7170,7 +7211,10 @@
    "toca kitchen characters",
    "kitchen soldier characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2246971",
+  "anio": "1988",
+  "saltar_hasta": "2026-12-31"
  },
  "el-fin-del-mundo-y-un-despiadado-pais-de-las-maravillas": {
   "t": "El fin del mundo y un despiadado país de las maravillas",
@@ -7206,7 +7250,9 @@
    "hard boiled wonderland and the end of the world explained",
    "hard-boiled wonderland and the end of the world chapter summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q594439",
+  "anio": "1985"
  },
  "luna-de-miel": {
   "t": "Luna de miel",
@@ -7252,7 +7298,8 @@
    "nagendran honeymoon characters",
    "honeymoon in vegas characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "las-alas": {
   "t": "Las alas",
@@ -7305,7 +7352,8 @@
    "serpent and the wings of night chapter summary",
    "summary of the chapter wings of change"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "sangre-de-fuego": {
   "t": "Sangre de fuego",
@@ -7326,7 +7374,8 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "la-muerte-de-ivan-ilich": {
   "t": "La muerte de Iván Ilich",
@@ -7375,7 +7424,9 @@
    "the death of ivan ilyich main themes",
    "the death of ivan ilyich essay topics"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q396602",
+  "anio": "1886"
  },
  "mi-querido-sputnik": {
   "t": "Mi querido Sputnik",
@@ -7406,7 +7457,8 @@
    "sputnik sweetheart what happened to miu",
    "sputnik sweetheart themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "todo-se-desmorona": {
   "t": "Todo se desmorona",
@@ -7450,7 +7502,10 @@
    "things fall apart characters and characterization",
    "things fall apart characters ikemefuna"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q622400",
+  "anio": "1958",
+  "saltar_hasta": "2026-12-31"
  },
  "hambre-de-ot": {
   "t": "Hambre de ôt",
@@ -7488,7 +7543,8 @@
    "no longer at ease chapter 1",
    "no longer at ease chapter 1 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "la-flecha-de-dios": {
   "t": "La flecha de Dios",
@@ -7526,7 +7582,8 @@
    "arrow of god themes",
    "arrow of god by chinua achebe themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-leon-y-la-joya": {
   "t": "El león y la joya",
@@ -7564,7 +7621,8 @@
    "who are the major characters of the lion and the jewel discuss",
    "the lion and the jewel themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "la-muerte-y-el-jinete-del-rey": {
   "t": "La muerte y el jinete del rey",
@@ -7602,7 +7660,8 @@
    "wole soyinka death and the king's horseman analysis",
    "death and the king's horseman summary and analysis"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "mi-vida": {
   "t": "Mi vida",
@@ -7642,7 +7701,8 @@
   "busquedas_en": [
    "ake the years of childhood summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "llora-la-querida-patria": {
   "t": "Llora, la querida patria",
@@ -7680,7 +7740,8 @@
    "cry the beloved country all characters",
    "cry the beloved country 1995 characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "guerra-de-la-guarda": {
   "t": "Guerra de la guarda",
@@ -7718,7 +7779,8 @@
    "what happens at the end of waiting for the barbarians",
    "waiting for the barbarians what is it about"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "desgracia": {
   "t": "Desgracia",
@@ -7761,7 +7823,9 @@
    "disgrace chapter 1",
    "disgrace chapter 6 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q958560",
+  "anio": "1999"
  },
  "vida-y-epoca-de-michael-k": {
   "t": "Vida y época de Michael K.",
@@ -7788,7 +7852,9 @@
    "life and times of michael k themes",
    "life and times of michael k summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q761474",
+  "anio": "1983"
  },
  "nacido-en-una-familia-libre": {
   "t": "Nacido en una familia libre",
@@ -7811,7 +7877,8 @@
    "burger's daughter characters",
    "burger's daughter sparknotes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "la-hija-de-burger": {
   "t": "La hija de Burger",
@@ -7849,7 +7916,9 @@
    "july's people chapter 1 pdf",
    "july's people chapter analysis"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q4998526",
+  "anio": "1979"
  },
  "el-conservador": {
   "t": "El conservador",
@@ -7875,7 +7944,9 @@
    "the conservationist characters",
    "the conservationist by nadine gordimer characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3793576",
+  "anio": "1974"
  },
  "el-cuento-de-la-criada-no-aplica-cambiar-por-mariposa-de-bronce": {
   "t": "El cuento de la criada (no aplica, cambiar por: Mariposa de bronce)",
@@ -7899,7 +7970,8 @@
    "efuru characters",
    "efuru themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "italo-no-aplica-cambiar-por-el-granjero-de-tcheou": {
   "t": "Ítalo (no aplica, cambiar por: El granjero de Tcheou)",
@@ -7937,7 +8009,8 @@
    "the joys of motherhood chapter 4 summary",
    "the joys of motherhood chapter 1 summary sparknotes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "ciudadela-de-sol": {
   "t": "Ciudadela de sol",
@@ -7975,7 +8048,8 @@
    "second class citizen themes",
    "themes in second class citizen by buchi emecheta"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-precio-de-la-novia": {
   "t": "El precio de la novia",
@@ -7997,7 +8071,8 @@
    "the bride price characters",
    "who pays the bride price"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "hierba-canta": {
   "t": "Hierba canta",
@@ -8034,7 +8109,8 @@
    "the grass is singing chapter wise summary",
    "the grass is singing plot summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "tres-dias-y-un-ano": {
   "t": "Tres días y un año",
@@ -8072,7 +8148,8 @@
    "butcher tsotsi characters",
    "boston tsotsi characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-camino-de-sizwe-bansi": {
   "t": "El camino de Sizwe Bansi",
@@ -8096,7 +8173,8 @@
    "sizwe banzi is dead play script",
    "sizwe banzi is dead characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "las-cartas-de-la-senorita-amy": {
   "t": "Las cartas de la señorita Amy",
@@ -8134,7 +8212,8 @@
    "the play master harold and the boys has five characters",
    "master harold and the boys themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-viaje-del-africano-blanco": {
   "t": "El viaje del africano blanco",
@@ -8163,7 +8242,8 @@
    "an african thunderstorm poem themes",
    "an african thunderstorm by david rubadiri themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "sonando-con-la-libertad": {
   "t": "Soñando con la libertad",
@@ -8192,7 +8272,8 @@
    "kaffir boy quotes",
    "kaffir boy characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-tamborin": {
   "t": "El tamborín",
@@ -8223,7 +8304,8 @@
    "the famished road themes",
    "the famished road book review"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "puro-cuento": {
   "t": "Puro cuento",
@@ -8263,7 +8345,8 @@
    "purple hibiscus book characters",
    "purple hibiscus main characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "medio-sol-amarillo": {
   "t": "Medio sol amarillo",
@@ -8303,7 +8386,9 @@
    "what does half of a yellow sun mean",
    "half of a yellow sun author"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3235393",
+  "anio": "2006"
  },
  "algo-alrededor-de-tu-cuello": {
   "t": "Algo alrededor de tu cuello",
@@ -8344,7 +8429,9 @@
    "what is the thing around your neck about",
    "what is the thing that goes around your neck"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q7768727",
+  "anio": "2009"
  },
  "madiba-mi-larga-marcha-hacia-la-libertad": {
   "t": "Madiba: Mi larga marcha hacia la libertad",
@@ -8382,7 +8469,8 @@
    "nelson mandela long walk to freedom characteristics",
    "nelson mandela long walk to freedom main characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-dia-en-que-murio-el-presidente": {
   "t": "El día en que murió el presidente",
@@ -8412,7 +8500,8 @@
    "the suitcase kid characters",
    "the suitcase book characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "canciones-de-inocencia": {
   "t": "Canciones de inocencia",
@@ -8440,7 +8529,8 @@
    "houseboy novel themes",
    "summary of houseboy"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-viejo-negro-y-la-medalla": {
   "t": "El viejo negro y la medalla",
@@ -8474,7 +8564,8 @@
    "the old man and the medal chapter 1 summary",
    "the old man and the medal analysis chapter by chapter"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "monzon-negro": {
   "t": "Monzón negro",
@@ -8499,7 +8590,8 @@
    "mission to kala characters",
    "mission to kala themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-pobre-cristo-de-bomba": {
   "t": "El pobre Cristo de Bomba",
@@ -8522,7 +8614,8 @@
    "poor christ of bomba themes",
    "themes in the novel the poor christ of bomba"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-asesinato-de-nagat": {
   "t": "El asesinato de Nagat",
@@ -8560,7 +8653,8 @@
    "so long a letter themes",
    "so long a letter themes pdf"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "mi-vida-sin-mi": {
   "t": "Mi vida sin mí",
@@ -8585,7 +8679,8 @@
    "plot summary of the african child by camara laye",
    "themes in the african child by camara laye"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-dolor-de-la-piel": {
   "t": "El dolor de la piel",
@@ -8623,7 +8718,8 @@
    "skins characters season 3",
    "skins characters age"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "madres-y-hijas": {
   "t": "Madres y hijas",
@@ -8661,7 +8757,8 @@
    "mother to mother chapter 1 summary",
    "mother to mother chapter 2 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "antigona": {
   "t": "Antígona",
@@ -8721,7 +8818,9 @@
    "antigone play characters",
    "symbols in antigone"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q107353281",
+  "anio": "1921"
  },
  "un-tranvia-llamado-deseo": {
   "t": "Un tranvía llamado Deseo",
@@ -8771,7 +8870,10 @@
    "a streetcar named desire character relationships",
    "a streetcar named desire themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q842106",
+  "anio": "1947",
+  "saltar_hasta": "2026-12-31"
  },
  "casa-de-munecas": {
   "t": "Casa de muñecas",
@@ -8830,7 +8932,10 @@
    "a doll's house character breakdown",
    "a doll's house character map"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q669694",
+  "anio": "1879",
+  "saltar_hasta": "2026-12-31"
  },
  "el-gran-gatsby": {
   "t": "El gran Gatsby",
@@ -8889,7 +8994,10 @@
    "the great gatsby characters female",
    "what are the main characters in the great gatsby"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q214371",
+  "anio": "1925",
+  "saltar_hasta": "2026-12-31"
  },
  "las-uvas-de-la-ira": {
   "t": "Las uvas de la ira",
@@ -8937,7 +9045,10 @@
    "the grapes of wrath play characters",
    "the grapes of wrath book characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q215983",
+  "anio": "1939",
+  "saltar_hasta": "2026-12-31"
  },
  "jane-eyre": {
   "t": "Jane Eyre",
@@ -8990,7 +9101,10 @@
    "jane eyre characters and descriptions",
    "jane eyre characters family tree"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q182961",
+  "anio": "1847",
+  "saltar_hasta": "2026-12-31"
  },
  "cumbres-borrascosas": {
   "t": "Cumbres borrascosas",
@@ -9049,7 +9163,10 @@
    "wuthering heights characters explained",
    "wuthering heights characters description"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q202975",
+  "anio": "1847",
+  "saltar_hasta": "2026-12-31"
  },
  "el-corazon-de-las-tinieblas": {
   "t": "El corazón de las tinieblas",
@@ -9097,7 +9214,9 @@
    "heart of darkness character descriptions",
    "heart of darkness main characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q129778",
+  "anio": "1899"
  },
  "retrato-del-artista-adolescente": {
   "t": "Retrato del artista adolescente",
@@ -9140,7 +9259,9 @@
    "the main character of a portrait of the artist as a young man is named after",
    "a portrait of the artist as a young man short summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q465360",
+  "anio": "1918"
  },
  "ulises": {
   "t": "Ulises",
@@ -9199,7 +9320,10 @@
    "ulysses main characters",
    "ulysses book characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q6511",
+  "anio": "1922",
+  "saltar_hasta": "2026-12-31"
  },
  "madame-bovary": {
   "t": "Madame Bovary",
@@ -9258,7 +9382,10 @@
    "madame bovary main characters",
    "madame bovary themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q193417",
+  "anio": "1857",
+  "saltar_hasta": "2026-12-31"
  },
  "la-nausea": {
   "t": "La náusea",
@@ -9307,7 +9434,9 @@
    "nausea book themes",
    "nausea description"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q658288",
+  "anio": "1938"
  },
  "pedro-y-el-capitan": {
   "t": "Pedro y el capitán",
@@ -9330,7 +9459,8 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3898730"
  },
  "los-pasos-perdidos": {
   "t": "Los pasos perdidos",
@@ -9359,7 +9489,9 @@
    "the lost steps alejo carpentier summary",
    "the lost steps characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3066891",
+  "anio": "1953"
  },
  "el-hobbit": {
   "t": "El hobbit",
@@ -9418,7 +9550,10 @@
    "the hobbit characters female",
    "the hobbit characters book"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q74287",
+  "anio": "1937",
+  "saltar_hasta": "2026-12-31"
  },
  "harry-potter-y-la-piedra-filosofal": {
   "t": "Harry Potter y la piedra filosofal",
@@ -9477,7 +9612,10 @@
    "harry potter and the philosopher's stone characters images",
    "harry potter and the sorcerer's stone characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q43361",
+  "anio": "1997",
+  "saltar_hasta": "2026-12-31"
  },
  "las-aventuras-de-huckleberry-finn": {
   "t": "Las aventuras de Huckleberry Finn",
@@ -9525,7 +9663,10 @@
    "characters in the novel the adventures of huckleberry finn",
    "the adventures of huckleberry finn themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q215410",
+  "anio": "1884",
+  "saltar_hasta": "2026-12-31"
  },
  "cuento-de-navidad": {
   "t": "Cuento de Navidad",
@@ -9584,7 +9725,9 @@
    "a christmas carol characters jim carrey",
    "a christmas carol characters analysis"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q62879",
+  "anio": "1843"
  },
  "oliver-twist": {
   "t": "Oliver Twist",
@@ -9643,7 +9786,10 @@
    "oliver twist characters musical",
    "oliver twist characters female"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q164974",
+  "anio": "1839",
+  "saltar_hasta": "2026-12-31"
  },
  "peter-pan": {
   "t": "Peter Pan",
@@ -9703,7 +9849,10 @@
    "peter pan characters niche",
    "peter pan characters halloween costumes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q19032697",
+  "anio": "1928",
+  "saltar_hasta": "2026-12-31"
  },
  "alicia-en-el-pais-de-las-maravillas": {
   "t": "Alicia en el país de las maravillas",
@@ -9763,7 +9912,10 @@
    "alice's adventures in wonderland character the mock",
    "alice's adventures in wonderland cast"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q92640",
+  "anio": "1865",
+  "saltar_hasta": "2026-12-31"
  },
  "la-llamada-de-lo-salvaje": {
   "t": "La llamada de lo salvaje",
@@ -9813,7 +9965,9 @@
    "the call of the wild movie characters",
    "the call of the wild all characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q116211152",
+  "anio": "2018"
  },
  "colmillo-blanco": {
   "t": "Colmillo Blanco",
@@ -9872,7 +10026,9 @@
    "white fang 1991 characters",
    "white fang main characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q152267",
+  "anio": "1906"
  },
  "viaje-al-centro-de-la-tierra": {
   "t": "Viaje al centro de la tierra",
@@ -9931,7 +10087,8 @@
    "journey to the center of the earth character list",
    "journey to the center of the earth jules verne characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q59783174"
  },
  "el-conde-de-montecristo": {
   "t": "El conde de Montecristo",
@@ -9990,7 +10147,10 @@
    "the count of monte cristo characters explained",
    "the count of monte cristo characters and their roles"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q191838",
+  "anio": "1845",
+  "saltar_hasta": "2026-12-31"
  },
  "los-tres-mosqueteros": {
   "t": "Los tres mosqueteros",
@@ -10049,7 +10209,10 @@
    "the three musketeers characteristics",
    "the three musketeers character map"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q140527",
+  "anio": "1844",
+  "saltar_hasta": "2026-12-31"
  },
  "moby-dick": {
   "t": "Moby Dick",
@@ -10071,7 +10234,9 @@
    "moby-dick characters ishmael",
    "moby-dick themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q174596",
+  "anio": "1851"
  },
  "las-brujas": {
   "t": "Las brujas",
@@ -10131,7 +10296,10 @@
    "the manningtree witches chapter summary",
    "the witches chapter 4 summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1422745",
+  "anio": "6777",
+  "saltar_hasta": "2026-12-31"
  },
  "charlie-y-la-fabrica-de-chocolate": {
   "t": "Charlie y la fábrica de chocolate",
@@ -10191,7 +10359,10 @@
    "charlie and the chocolate factory characters violet",
    "charlie and the chocolate factory characters pictures"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q466605",
+  "anio": "1964",
+  "saltar_hasta": "2026-12-31"
  },
  "cartas-marruecas": {
   "t": "Cartas marruecas",
@@ -10217,7 +10388,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1045762",
+  "anio": "1789"
  },
  "fortunata-y-jacinta": {
   "t": "Fortunata y Jacinta",
@@ -10255,7 +10428,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3815979",
+  "anio": "1887"
  },
  "miau": {
   "t": "Miau",
@@ -10282,7 +10457,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q6827778",
+  "anio": "1888"
  },
  "soledades": {
   "t": "Soledades",
@@ -10309,7 +10486,8 @@
    "two solitudes summary",
    "two solitudes characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1617230"
  },
  "poeta-en-nueva-york": {
   "t": "Poeta en Nueva York",
@@ -10335,7 +10513,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q3106961",
+  "anio": "1936"
  },
  "tres-sombreros-de-copa": {
   "t": "Tres sombreros de copa",
@@ -10368,7 +10548,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q9089737",
+  "anio": "1947"
  },
  "cronica-del-rey-pasmado": {
   "t": "Crónica del rey pasmado",
@@ -10390,7 +10572,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q5391592",
+  "anio": "1989"
  },
  "el-conde-lucanor": {
   "t": "El conde Lucanor",
@@ -10421,7 +10605,9 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1324033",
+  "anio": "1335"
  },
  "cantar-de-mio-cid": {
   "t": "Cantar de mio Cid",
@@ -10460,7 +10646,8 @@
   "busquedas_en": [
    "the lay of the cid summary"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q320713"
  },
  "matilda": {
   "t": "Matilda",
@@ -10519,7 +10706,9 @@
    "matilda characters names",
    "matilda characters costumes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28",
+  "saltar_hasta": "2026-12-31"
  },
  "fray-perico-y-su-borrico": {
   "t": "Fray Perico y su borrico",
@@ -10546,7 +10735,8 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q125891845"
  },
  "el-pirata-garrapata": {
   "t": "El pirata Garrapata",
@@ -10568,7 +10758,8 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q125894410"
  },
  "el-pequeno-nicolas": {
   "t": "El pequeño Nicolás",
@@ -10607,7 +10798,9 @@
    "little nicholas cast",
    "little's theme nicholas britell"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q932591",
+  "anio": "1959"
  },
  "pippi-calzaslargas": {
   "t": "Pippi Calzaslargas",
@@ -10653,7 +10846,9 @@
    "pippi longstocking cartoon characters",
    "pippi longstocking themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2446285",
+  "anio": "1945"
  },
  "el-monstruo-de-colores": {
   "t": "El monstruo de colores",
@@ -10684,7 +10879,9 @@
    "the color monster book characters",
    "the color monster theme"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q108865580",
+  "anio": "2012"
  },
  "a-que-sabe-la-luna": {
   "t": "¿A qué sabe la luna?",
@@ -10710,7 +10907,8 @@
   ],
   "dem_en": 0,
   "busquedas_en": [],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "donde-viven-los-monstruos": {
   "t": "Donde viven los monstruos",
@@ -10759,7 +10957,8 @@
    "where the wild things are characters carol",
    "where the wild things are characters max"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-grufalo": {
   "t": "El Grúfalo",
@@ -10799,7 +10998,9 @@
    "the gruffalo characters costumes",
    "the gruffalo characters names"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q775917",
+  "anio": "2000"
  },
  "adivina-cuanto-te-quiero": {
   "t": "Adivina cuánto te quiero",
@@ -10840,7 +11041,9 @@
    "guess how much i love you theme song",
    "guess how much i love you theme song lyrics"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q278995",
+  "anio": "1994"
  },
  "el-pequeno-vampiro": {
   "t": "El pequeño vampiro",
@@ -10896,7 +11099,9 @@
    "the little vampire theme song",
    "the little vampire theme"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q186314",
+  "anio": "1979"
  },
  "la-maravillosa-medicina-de-jorge": {
   "t": "La maravillosa medicina de Jorge",
@@ -10943,7 +11148,9 @@
    "summary of george's marvellous medicine",
    "george's marvellous medicine chapter 1"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q643203",
+  "anio": "1981"
  },
  "el-superzorro": {
   "t": "El Superzorro",
@@ -10990,7 +11197,10 @@
    "fantastic mr fox characters movie",
    "fantastic mr fox characters book"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q2320903",
+  "anio": "1970",
+  "saltar_hasta": "2026-12-31"
  },
  "el-gran-gigante-bonachon": {
   "t": "El Gran Gigante Bonachón",
@@ -11036,7 +11246,9 @@
    "the bfg book themes",
    "the bfg roald dahl themes"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1476462",
+  "anio": "1982"
  },
  "james-y-el-melocoton-gigante": {
   "t": "James y el melocotón gigante",
@@ -11083,7 +11295,10 @@
    "james and the giant peach characters drawing",
    "james and the giant peach characters play"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q1426258",
+  "anio": "1961",
+  "saltar_hasta": "2026-12-31"
  },
  "el-libro-de-la-selva": {
   "t": "El libro de la selva",
@@ -11142,7 +11357,8 @@
    "the jungle book characters in real life",
    "the jungle book characters voice in hindi"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-mago-de-oz": {
   "t": "El mago de Oz",
@@ -11201,7 +11417,9 @@
    "the wonderful wizard of oz 1900 characters",
    "the wonderful wizard of oz movie characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28",
+  "saltar_en": "2026-12-31"
  },
  "la-telarana-de-charlotte": {
   "t": "La telaraña de Charlotte",
@@ -11253,7 +11471,10 @@
    "charlotte's web characters printable",
    "charlotte's web characters book"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q45735",
+  "anio": "1952",
+  "saltar_hasta": "2026-12-31"
  },
  "el-jardin-secreto": {
   "t": "El jardín secreto",
@@ -11312,7 +11533,10 @@
    "the secret garden characters analysis",
    "the secret garden character breakdown"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q472194",
+  "anio": "1912",
+  "saltar_hasta": "2026-12-31"
  },
  "el-lugar-mas-bonito-del-mundo": {
   "t": "El lugar más bonito del mundo",
@@ -11371,7 +11595,8 @@
    "the most beautiful death in the world cast",
    "the most beautiful roof in the world chapter 1"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "kika-superbruja-y-el-libro-de-hechizos": {
   "t": "Kika Superbruja y el libro de hechizos",
@@ -11392,7 +11617,8 @@
   "busquedas_en": [
    "lilly the witch the dragon and the magic book characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "marcelino-pan-y-vino": {
   "t": "Marcelino pan y vino",
@@ -11437,7 +11663,9 @@
    "marcelino pan y vino theme song",
    "marcelino pan y vino episode 1"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q125942000",
+  "anio": "1999"
  },
  "heidi": {
   "t": "Heidi",
@@ -11496,7 +11724,10 @@
    "heidi characters wiki",
    "heidi characters drawing"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd": "Q30139730",
+  "anio": "1922",
+  "saltar_hasta": "2026-12-31"
  },
  "corazon": {
   "t": "Corazón",
@@ -11555,7 +11786,8 @@
    "atomic heart characters",
    "kingdom heart characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-cuento-de-ferdinando": {
   "t": "El cuento de Ferdinando",
@@ -11578,7 +11810,8 @@
    "why was the story of ferdinand banned",
    "the story of ferdinand theme"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  },
  "el-viento-en-los-sauces": {
   "t": "El viento en los sauces",
@@ -11620,6 +11853,7 @@
    "the wind in the willows main characters",
    "the wind in the willows musical characters"
   ],
-  "dem_fecha": "2026-12-27"
+  "dem_fecha": "2026-12-27",
+  "wd_no": "2026-12-28"
  }
 }

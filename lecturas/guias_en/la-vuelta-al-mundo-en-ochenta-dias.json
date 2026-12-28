@@ -1,0 +1,159 @@
+{
+ "genero": "novel",
+ "movimiento": "19th century adventure and science fiction literature",
+ "breve": "Phileas Fogg, a rich and very methodical English gentleman, wagers half his fortune with his club members that he can travel around the world in exactly eighty days. He sets off immediately, accompanied only by his new French servant, Jean Passepartout. Throughout the journey, they face numerous unexpected events, transportation delays, hostile nature, and the constant pursuit of Inspector Fix, a policeman convinced that Fogg is the thief who just robbed the Bank of England. Despite losing everything materially and seemingly running out of time upon arriving in London, Fogg discovers they have won the wager thanks to the time difference caused by crossing the meridian eastward. Furthermore, on a personal level, the journey transforms his rigid solitude into deep affection and marriage with Auda.",
+ "partes": [
+  {
+   "titulo": "The Wager in London",
+   "texto": "Phileas Fogg leads a perfectly ordered life at his London club. After reading a news item about new rail and shipping lines that make it possible to travel across the globe in eighty days, he argues with his colleagues and accepts the challenge, risking twenty thousand pounds. He hires Passepartout, a dynamic and loyal young man, and both set off that very night with barely any luggage, just a large amount of cash for travel expenses."
+  },
+  {
+   "titulo": "The Journey Through Asia",
+   "texto": "The first complications arise on the trip toward Suez and Bombay. Inspector Fix begins to track them, mistakenly suspecting Fogg is the bank thief. In India, the group interrupts their journey to rescue young Auda from a funeral pyre where she was about to be forcibly sacrificed. Auda decides to accompany them. They cross over to Calcutta, where they face harassment from British authorities due to Fix's false accusations."
+  },
+  {
+   "titulo": "Across the Pacific and America",
+   "texto": "After various incidents on ships and trains that test everyone's patience, they arrive in Hong Kong and Yokohama. In San Francisco, they catch the transcontinental train to New York. The convoy is attacked by Native Americans, and Passepartout proves his bravery by rescuing several passengers at the cost of being temporarily captured. Fogg manages to free him, and they continue their race against the clock using unusual means so as not to miss the ocean liner."
+  },
+  {
+   "titulo": "The Return and Resolution",
+   "texto": "On the final leg toward Liverpool, Inspector Fix finally arrests Fogg, although the real thief had already been caught earlier. This administrative error delays the protagonist, causing him to miss the last express train. Fogg returns to London believing the wager is lost and that he is completely ruined. However, upon calculating the days, he realizes that by always traveling eastward he has gained twenty-four hours in his favor, successfully culminating his adventure."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Phileas Fogg",
+   "texto": "An enigmatic, punctual, polite, and extremely rational English gentleman. He controls every minute of his existence while barely showing any emotions. Throughout the journey, his pragmatism gives way to generosity and love, proving he is capable of risking his money and his vital goal to save others."
+  },
+  {
+   "nombre": "Jean Passepartout",
+   "texto": "Fogg's French servant, lively, optimistic, impulsive, and deeply loyal. He represents the emotional and amusing counterpart to his master's British rigidity. Although he makes mistakes that complicate the journey, his courage proves decisive in resolving critical situations."
+  },
+  {
+   "nombre": "Inspector Fix",
+   "texto": "A British police officer obsessed with arresting Fogg by mistaking him for a bank thief. His motivation is professional ambition and the desire for a reward. His evolution shows how prejudices and fixed ideas can cloud judgment and generate absurd errors."
+  },
+  {
+   "nombre": "Auda",
+   "texto": "A polite and noble young Indian woman rescued by Fogg from certain death. Grateful and brave, she joins the group, bringing sensitivity and affection. Her presence is the main catalyst that humanizes Phileas Fogg and transforms his cold routine into a shared life project."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Time and Modernity",
+   "texto": "The work reflects the late 19th-century obsession with punctuality, speed, and the conquest of space thanks to technological advancements such as the railroad and the steamship. Time ceases to be a natural measure and becomes a mercantile resource and a social norm governing urban life and business."
+  },
+  {
+   "tema": "Overcoming Cultural Prejudices",
+   "texto": "Through their journey across different continents, the protagonists come into contact with societies very different from their own. The novel portrays a colonial landscape where the characters learn to value other customs, overcoming their initial ethnocentric view and building bonds of respect beyond differences in origin."
+  },
+  {
+   "tema": "Friendship and Personal Transformation",
+   "texto": "Although the journey begins driven by a financial wager and purely rational pride, the true core of the plot is the psychological change of the characters. Fogg's initial emotional isolation dissolves upon verifying that affective bonds, his servant's loyalty, and love surpass any material victory in value."
+  }
+ ],
+ "contexto": "Jules Verne wrote this novel in 1872, right in the middle of the Industrial Revolution. Europe was living an era of great scientific optimism, where the expansion of colonial empires, the opening of the Suez Canal, and the railway network made the planet seem smaller and more accessible. This context is fundamental because Fogg's feat is not magic, but the direct result of blind faith in technology, engineering, and the globalization of transportation that characterized his century.",
+ "estilo": "The novel is written in the third person by an omniscient and very dynamic narrator who combines suspense intrigue with detailed geographical and schedule descriptions. The structure is episodic, progressing through a constant succession of obstacles and quick solutions. The language is clear, accessible, and sprinkled with notes of ironic humor, using scientific and technical data to give an appearance of absolute reality to a fictional adventure.",
+ "psico": "From cognitive and behavioral psychology, the work illustrates how excessive mental rigidity and emotional isolation protect against uncertainty, but impoverish the vital experience. Fogg's character shows an evolution toward psychological flexibility and openness to experience. By connecting with others and accepting the unpredictable, he discovers genuine emotional well-being, demonstrating that interpersonal relationships are indispensable for a full life, even for the most rigid minds.",
+ "examen": [
+  [
+   "What is the main reason Phileas Fogg undertakes the journey around the world?",
+   "Phileas Fogg undertakes the journey due to a twenty-thousand-pound wager made with his club members in London, after holding a discussion over a newspaper article proving it was technically possible to travel across the entire planet within exactly eighty days."
+  ],
+  [
+   "What role does Inspector Fix play throughout the novel and why does he pursue the protagonist?",
+   "Inspector Fix pursues Fogg because he is convinced he is the perpetrator of a million-dollar robbery at the Bank of England. His goal is to arrest him on British territory to collect the reward, which leads him to constantly hinder the journey through false delays and unfounded suspicions."
+  ],
+  [
+   "How does Phileas Fogg manage to win the wager if he believed he had arrived late in London?",
+   "Fogg wins the wager because, by always traveling in an eastward direction throughout his global voyage, he accumulated solar time offset hours, which meant that for him the journey had lasted seventy-nine days instead of eighty, gaining a full day without knowing it."
+  ],
+  [
+   "In what way does Phileas Fogg's personality change from the beginning to the end of the story?",
+   "At the beginning, Fogg is a solitary man, extremely methodical and cold, guided only by routine and numbers. Throughout the journey, his relationship with Passepartout and the rescue of Auda teach him to value affection, generosity, and love, transforming him into someone capable of risking everything for others."
+  ],
+  [
+   "What importance do 19th-century technological advancements have in the development of the plot?",
+   "Technological advancements are the plot foundation of the novel. Steam trains, ocean liners, and the opening of new international routes make traveling around the world in eighty days physically possible, reflecting the optimistic spirit of the Industrial Revolution regarding human mastery over space."
+  ],
+  [
+   "What does the character of Passepartout symbolize in contrast to his master Phileas Fogg?",
+   "Passepartout symbolizes spontaneity, vitality, human loyalty, and the emotional side against the rational calculation, coldness, and methodical rigor represented by Fogg. Together they form a complementary pair where each contributes what the other lacks to overcome difficulties."
+  ]
+ ],
+ "actividades": [
+  "Investigate what means of transportation the protagonists used in the 19th century and compare their speed with that of a modern commercial airplane.",
+  "Write a short letter from Inspector Fix's point of view justifying why he suspected Phileas Fogg.",
+  "Design a visual map or infographic indicating the main cities the expedition passes through on its route.",
+  "Debate in class whether it would still be a challenge today to travel around the world in eighty days and what current difficulties might arise."
+ ],
+ "hoja": [
+  "Do you think money and wagers are a good reason to live important experiences? Reason your answer.",
+  "In what way do you think culture shock in other countries affects the mindset of Passepartout and Fogg?",
+  "If you had to travel around the world with a single suitcase and a companion, whom would you choose and why?",
+  "Analyze how obsession with time and punctuality can affect personal relationships in modern society.",
+  "What do you think of Inspector Fix's attitude in pursuing an innocent person based solely on prejudices and appearances?",
+  "Explain in your own words what the end of the novel means in relation to the value of time and life."
+ ],
+ "faq": [
+  [
+   "around the world in eighty days summary",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in eighty days summary in hindi",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in eighty days summary class 12",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary by chapter",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary class 12 hsc",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary class 7",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary for kids",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary chapter 1",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in 80 days summary short",
+   "The novel narrates how Phileas Fogg wagers that he can travel around the planet in eighty days. Alongside his servant Passepartout, he overcomes countless obstacles and police pursuits, managing to return to London on time thanks to a day gained from the time zone and finding love along the way."
+  ],
+  [
+   "around the world in eighty days characters",
+   "The main characters are Phileas Fogg, the methodical gentleman who makes the wager; Jean Passepartout, his loyal and amusing French servant; Inspector Fix, the police officer who pursues them by mistake; and Auda, the young Indian noblewoman who is saved and accompanies the group until the end."
+  ],
+  [
+   "around the world in 80 days characters",
+   "The main characters are Phileas Fogg, the methodical gentleman who makes the wager; Jean Passepartout, his loyal and amusing French servant; Inspector Fix, the police officer who pursues them by mistake; and Auda, the young Indian noblewoman who is saved and accompanies the group until the end."
+  ]
+ ],
+ "t": "Around the World in Eighty Days",
+ "a": "Julio Verne",
+ "anio": "1872",
+ "paises": [
+  "España",
+  "Latinoamérica",
+  "cualquier país"
+ ],
+ "cursos": [],
+ "nota": 10,
+ "fecha": "2026-12-28"
+}

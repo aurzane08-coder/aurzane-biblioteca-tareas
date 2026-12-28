@@ -1,0 +1,131 @@
+{
+ "anio": "1872",
+ "genero": "novela",
+ "movimiento": "Literatura de aventuras y ciencia ficción del siglo XIX",
+ "breve": "Phileas Fogg, un caballero inglés rico y muy metódico, apuesta la mitad de su fortuna con los miembros de su club a que es capaz de dar la vuelta al mundo en ochenta días exactos. Inicia el viaje de inmediato acompañado únicamente por su nuevo criado francés, Jean Passepartout. A lo largo del trayecto se enfrentan a numerosos imprevistos, retrasos en los medios de transporte, la naturaleza hostil y la persecución constante del inspector Fix, un policía convencido de que Fogg es el ladrón que acaba de robar el Banco de Inglaterra. Pese a perderlo todo materialmente y quedarse aparentemente sin tiempo al llegar a Londres, Fogg descubre que han ganado la apuesta gracias al desfase horario provocado por cruzar el meridiano en dirección este. Además, en el plano personal, el viaje transforma su rígida soledad en un profundo afecto y matrimonio con Auda.",
+ "partes": [
+  {
+   "titulo": "La apuesta en Londres",
+   "texto": "Phileas Fogg lleva una vida perfectamente ordenada en su club de Londres. Tras leer una noticia sobre las nuevas líneas ferroviarias y marítimas que permiten recorrer el planeta en ochenta días, discute con sus compañeros y acepta el reto arriesgando veinte mil libras. Contrata a Passepartout, un joven dinámico y leal, y ambos parten esa misma noche sin apenas equipaje, solo con una gran cantidad de dinero en efectivo para los gastos del viaje."
+  },
+  {
+   "titulo": "El viaje por Asia",
+   "texto": "Las primeras complicaciones surgen en el trayecto hacia Suez y Bombay. El inspector Fix empieza a seguirles la pista al sospechar erróneamente que Fogg es el ladrón del banco. En la India, el grupo interrumpe su camino para rescatar a la joven Auda de una pira funeraria donde iba a ser sacrificada a la fuerza. Auda decide acompañarles. Cruzan hacia Calcuta, donde sufren el acoso de las autoridades británicas debido a las falsas acusaciones de Fix."
+  },
+  {
+   "titulo": "A través del Pacífico y América",
+   "texto": "Tras diversos incidentes en barcos y trenes que ponen a prueba la paciencia de todos, llegan a Hong Kong y Yokohama. En San Francisco toman el tren transcontinental hacia Nueva York. El convoy sufre un ataque de nativos americanos y Passepartout demuestra su valor al rescatar a varios pasajeros a costa de ser capturado temporalmente. Fogg logra liberarle y continúan su marcha contrarreloj utilizando medios insólitos para no perder el transatlántico."
+  },
+  {
+   "titulo": "El regreso y desenlace",
+   "texto": "En el tramo final hacia Liverpool, el inspector Fix detiene finalmente a Fogg, aunque el verdadero ladrón ya había sido atrapado antes. Este error administrativo retrasa al protagonista, haciéndole perder el último tren rápido. Fogg regresa a Londres creyendo que la apuesta está perdida y que se ha arruinado por completo. Sin embargo, al calcular los días, comprende que al viajar siempre hacia el este ha ganado veinticuatro horas a favor, culminando su aventura con éxito."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Phileas Fogg",
+   "texto": "Caballero inglés enigmático, puntual, educado y extremadamente racional. Controla cada minuto de su existencia sin mostrar apenas emociones. A lo largo del viaje, su pragmatismo cede espacio a la generosidad y al amor, demostrando que es capaz de arriesgar su dinero y su objetivo vital por salvar a otros."
+  },
+  {
+   "nombre": "Jean Passepartout",
+   "texto": "Criado francés de Fogg, vital, optimista, impulsivo y con un gran fondo de lealtad. Representa el contrapunto emocional y divertido frente a la rigidez británica de su amo. Aunque comete errores que complican el viaje, su valentía resulta decisiva para resolver situaciones límite."
+  },
+  {
+   "nombre": "Inspector Fix",
+   "texto": "Agente de policía británico obsesionado con detener a Fogg al confundirlo con un ladrón de bancos. Su motivación es la ambición profesional y el deseo de recompensa. Su evolución muestra cómo los prejuicios y las ideas fijas pueden nublar el juicio y generar errores absurdos."
+  },
+  {
+   "nombre": "Auda",
+   "texto": "Joven india educada y noble rescatada por Fogg de una muerte segura. Agradecida y valiente, se integra en el grupo aportando sensibilidad y afecto. Su presencia es el catalizador principal que humaniza a Phileas Fogg y transforma su fría rutina en un proyecto de vida compartido."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El tiempo y la modernidad",
+   "texto": "La obra refleja la obsesión de finales del siglo XIX por la puntualidad, la velocidad y la conquista del espacio gracias a los avances tecnológicos como el ferrocarril y el barco de vapor. El tiempo deja de ser una medida natural para convertirse en un recurso mercantil y una norma social que rige la vida urbana y los negocios."
+  },
+  {
+   "tema": "La superación de los prejuicios culturales",
+   "texto": "A través del recorrido por diferentes continentes, los protagonistas entran en contacto con sociedades muy distintas a la suya. La novela muestra un panorama colonial donde los personajes aprenden a valorar otras costumbres, superando la visión etnocéntrica inicial y construyendo lazos de respeto más allá de las diferencias de origen."
+  },
+  {
+   "tema": "La amistad y la transformación personal",
+   "texto": "Aunque el viaje comienza impulsado por una apuesta económica y un orgullo puramente racional, el verdadero núcleo del argumento es el cambio psicológico de los personajes. El aislamiento emocional inicial de Fogg se disuelve al comprobar que los vínculos afectivos, la lealtad de su criado y el amor superan en valor a cualquier victoria material."
+  }
+ ],
+ "contexto": "Julio Verne escribió esta novela en 1872, en plena Revolución Industrial. Europa vivía una época de gran optimismo científico, donde la expansión de los imperios coloniales, la apertura del canal de Suez y la red de ferrocarriles hacían que el planeta pareciera más pequeño y accesible. Este contexto es fundamental porque la hazaña de Fogg no es magia, sino el resultado directo de la confianza ciega en la técnica, la ingeniería y la globalización de los transportes que caracterizaba a su siglo.",
+ "estilo": "La novela está escrita en tercera persona por un narrador omnisciente y muy dinámico que combina la intriga de suspense con detalladas descripciones geográficas y horarias. La estructura es episódica, avanzando mediante una sucesión constante de obstáculos y soluciones rápidas. El lenguaje es claro, accesible y está salpicado de notas de humor irónico, utilizando datos científicos y técnicos para dar una apariencia de absoluta realidad a una aventura de ficción.",
+ "psico": "Desde la psicología cognitiva y conductual, la obra ilustra cómo la rigidez mental excesiva y el aislamiento emocional protegen frente a la incertidumbre, pero empobrecen la experiencia vital. El personaje de Fogg muestra una evolución hacia la flexibilidad psicológica y la apertura a la experiencia. Al conectar con los demás y aceptar lo imprevisible, descubre el bienestar emocional genuino, lo que demuestra que las relaciones interpersonales son indispensables para una vida plena, incluso para las mentes más cuadriculadas.",
+ "examen": [
+  [
+   "¿Cuál es el motivo principal por el que Phileas Fogg emprende el viaje alrededor del mundo?",
+   "Phileas Fogg emprende el viaje debido a una apuesta de veinte mil libras realizada con los miembros de su club en Londres, tras sostener una discusión sobre un artículo periodístico que demostraba que era técnicamente posible recorrer todo el planeta en un plazo de ochenta días exactos."
+  ],
+  [
+   "¿Qué papel desempeña el inspector Fix a lo largo de la novela y por qué persigue al protagonista?",
+   "El inspector Fix persigue a Fogg porque está convencido de que es el autor de un robo millonario en el Banco de Inglaterra. Su objetivo es detenerle en territorio británico para cobrar la recompensa, lo que le lleva a entorpecer constantemente el viaje mediante falsos retrasos y sospechas infundadas."
+  ],
+  [
+   "¿Cómo logra Phileas Fogg ganar la apuesta si creía que había llegado tarde a Londres?",
+   "Fogg gana la apuesta porque, al viajar siempre en dirección hacia el este a lo largo de su travesía global, fue ganando horas de desfase solar acumuladas, lo que significaba que para él el viaje había durado setenta y nueve días en lugar de ochenta, ganando un día completo sin saberlo."
+  ],
+  [
+   "¿De qué manera cambia la personalidad de Phileas Fogg desde el inicio hasta el final del relato?",
+   "Al principio, Fogg es un hombre solitario, extremadamente metódico y frío, guiado solo por la rutina y los números. A lo largo del viaje, su relación con Passepartout y el rescate de Auda le enseñan a valorar el afecto, la generosidad y el amor, transformándose en alguien capaz de arriesgarlo todo por los demás."
+  ],
+  [
+   "¿Qué importancia tienen los avances tecnológicos del siglo XIX en el desarrollo de la trama?",
+   "Los avances tecnológicos son la base argumental de la novela. Los trenes de vapor, los transatlánticos y la apertura de nuevas rutas internacionales permiten que la vuelta al mundo en ochenta días sea físicamente posible, reflejando el espíritu optimista de la Revolución Industrial respecto al dominio humano sobre el espacio."
+  ],
+  [
+   "¿Qué simboliza el personaje de Passepartout en contraste con su amo Phileas Fogg?",
+   "Passepartout simboliza la espontaneidad, la vitalidad, la lealtad humana y el lado emocional frente al cálculo racional, la frialdad y el rigor metódico que representa Fogg. Juntos forman una pareja complementaria donde cada uno aporta lo que le falta al otro para superar las dificultades."
+  ]
+ ],
+ "actividades": [
+  "Investiga qué medios de transporte utilizaban los protagonistas en el siglo XIX y compara su velocidad con la de un avión comercial actual.",
+  "Redacta una breve carta desde el punto de vista del inspector Fix justificando por qué sospechaba de Phileas Fogg.",
+  "Diseña un mapa visual o infografía que señale las principales ciudades por las que pasa la expedición en su ruta.",
+  "Debate en clase si hoy en día seguiría siendo un reto dar la vuelta al mundo en ochenta días y qué dificultades actuales podrían surgir."
+ ],
+ "hoja": [
+  "¿Crees que el dinero y las apuestas son un buen motivo para vivir experiencias importantes? Razona tu respuesta.",
+  "¿De qué manera piensas que el choque cultural en otros países afecta la forma de pensar de Passepartout y Fogg?",
+  "Si tuvieras que viajar alrededor del mundo con una sola maleta y un acompañante, ¿a quién elegirías y por qué?",
+  "Analiza cómo la obsesión por el tiempo y la puntualidad puede afectar a las relaciones personales en la sociedad actual.",
+  "¿Qué opinas de la actitud del inspector Fix al perseguir a un inocente basándose únicamente en prejuicios y apariencias?",
+  "Explica con tus propias palabras qué significa el final de la novela en relación con el valor del tiempo y de la vida."
+ ],
+ "faq": [
+  [
+   "resumen de la vuelta al mundo en ochenta dias",
+   "La novela narra cómo Phileas Fogg apuesta que puede dar la vuelta al planeta en ochenta días. Junto a su criado Passepartout, supera innumerables obstáculos y persecuciones policiales, logrando regresar a tiempo a Londres gracias a un día ganado por el huso horario y encontrando el amor en el camino."
+  ],
+  [
+   "personajes de la vuelta al mundo en ochenta días",
+   "Los personajes principales son Phileas Fogg, el caballero metódico que realiza la apuesta; Jean Passepartout, su leal y divertido criado francés; el inspector Fix, el policía que los persigue por error; y Auda, la joven noble india a la que salvan y que acompaña al grupo hasta el final."
+  ],
+  [
+   "la vuelta al mundo en ochenta días julio verne resumen",
+   "Escrita por Julio Verne en 1872, la obra cuenta la aventura de un caballero inglés que cruza continentes y océanos en trenes y barcos de vapor para ganar una apuesta contra reloj, demostrando el poder de la tecnología y descubriendo la importancia de los afectos humanos frente al aislamiento."
+  ],
+  [
+   "personajes de la vuelta al mundo en ochenta días libro",
+   "Además de Fogg, Passepartout y Fix, el libro incluye a los miembros del Reform Club de Londres y a diversos guías, capitanes de barco y pasajeros que participan de manera puntual en los distintos episodios del viaje a través de Suez, Bombay, Hong Kong, San Francisco y Nueva York."
+  ]
+ ],
+ "t": "La vuelta al mundo en ochenta días",
+ "t_en": "Around the World in Eighty Days",
+ "a": "Julio Verne",
+ "paises": [
+  "España",
+  "Latinoamérica",
+  "cualquier país"
+ ],
+ "cursos": [
+  "ESO",
+  "Primaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-28"
+}
