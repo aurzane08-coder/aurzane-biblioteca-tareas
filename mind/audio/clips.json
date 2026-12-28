@@ -124,5 +124,40 @@
   "voz": "Achernar",
   "seg": 6.5,
   "tempo": 0.9
+ },
+ "5289df31ec06": {
+  "texto": "Ahora el abdomen y el pecho. Nota cómo suben y bajan con cada respiración.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.5,
+  "tempo": 0.9
+ },
+ "4bfeb5b391d6": {
+  "texto": "Lleva la atención a la espalda y a los hombros. Deja que los hombros caigan un poco más.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.3,
+  "tempo": 0.9
+ },
+ "be58954a8332": {
+  "texto": "Recorre los brazos hasta las manos. Nota los dedos, quizá un hormigueo o el pulso.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.6,
+  "tempo": 0.9
+ },
+ "63d8273636a3": {
+  "texto": "Ahora el cuello, la mandíbula, la boca y los ojos. Suelta la frente.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.8,
+  "tempo": 0.9
+ },
+ "32c59d345a25": {
+  "texto": "Si tu mente se ha ido a otros pensamientos, es normal. Vuelve con amabilidad a la sensación del cuerpo.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.0,
+  "tempo": 0.9
  }
 }
