@@ -35,25 +35,46 @@
   function fecha(iso, corta) { var f = new Date(iso); return f.toLocaleDateString(T.dia, corta ? { day: '2-digit', month: '2-digit' } : { day: 'numeric', month: 'long', year: 'numeric' }); }
   function fmt(v) { return (Math.round(v * 10) / 10).toLocaleString(T.dia); }
 
-  // Gráfica SVG: bandas de cada nivel, línea y puntos con su valor
+  // Gráfica SVG: umbrales de cada nivel en línea discontinua, área con degradado y curva suave con brillo
+  var GID = 0;
   function grafica(t, alto) {
-    var r = t.r.slice(-12), W = 640, H = alto || 190, ml = 34, mr = 14, mt = 14, mb = 26, min = t.min, max = t.max;
+    var r = t.r.slice(-12), W = 640, H = alto || 190, ml = 30, mr = 16, mt = 20, mb = 26, min = t.min, max = t.max, id = 'azg' + (++GID);
+    var u = r[r.length - 1], c = COL[u.c] || '#2457B0';
     var X = function (i) { return r.length === 1 ? (ml + (W - ml - mr) / 2) : ml + i * (W - ml - mr) / (r.length - 1); };
     var Y = function (v) { return mt + (1 - (v - min) / ((max - min) || 1)) * (H - mt - mb); };
-    var s = '<svg class="az-evo-g" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T.evo + ': ' + t.titulo) + '">';
-    (t.niveles || []).forEach(function (n) {
-      var y1 = Y(Math.min(max, n[1] + (n[1] < max ? 0.5 : 0))), y0 = Y(Math.max(min, n[0] - (n[0] > min ? 0.5 : 0)));
-      s += '<rect x="' + ml + '" y="' + y1 + '" width="' + (W - ml - mr) + '" height="' + Math.max(0, y0 - y1) + '" fill="' + (TIN[n[2]] || '#E8DFC9') + '" opacity=".28"/>';
-      s += '<text x="' + (W - mr - 4) + '" y="' + (y1 + 12) + '" text-anchor="end" font-size="10" fill="' + (COL[n[2]] || '#6B5E40') + '">' + esc(n[3]) + '</text>';
+    var P = r.map(function (p, i) { return [X(i), Y(p.v)]; });
+    function curva(pts) {
+      if (pts.length < 2) return '';
+      var dd = 'M' + pts[0][0] + ',' + pts[0][1];
+      for (var i = 0; i < pts.length - 1; i++) {
+        var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+        dd += ' C' + (p1[0] + (p2[0] - p0[0]) / 6) + ',' + (p1[1] + (p2[1] - p0[1]) / 6) + ' ' + (p2[0] - (p3[0] - p1[0]) / 6) + ',' + (p2[1] - (p3[1] - p1[1]) / 6) + ' ' + p2[0] + ',' + p2[1];
+      }
+      return dd;
+    }
+    var s = '<svg class="az-evo-g" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T.evo + ': ' + t.titulo) + '"><defs>' +
+      '<linearGradient id="' + id + 'a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + c + '" stop-opacity=".32"/><stop offset="1" stop-color="' + c + '" stop-opacity="0"/></linearGradient>' +
+      '<filter id="' + id + 'b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs>';
+    (t.niveles || []).forEach(function (n, k) {
+      if (k === 0) return;
+      var y = Y(n[0] - 0.5);
+      s += '<line x1="' + ml + '" x2="' + (W - mr) + '" y1="' + y + '" y2="' + y + '" stroke="' + (COL[n[2]] || '#6B5E40') + '" stroke-opacity=".35" stroke-dasharray="3 5"/>' +
+        '<text x="' + (W - mr) + '" y="' + (y - 5) + '" text-anchor="end" font-size="10" letter-spacing=".02em" fill="' + (COL[n[2]] || '#6B5E40') + '" opacity=".85">' + esc(n[3]) + '</text>';
     });
-    s += '<text x="' + (ml - 6) + '" y="' + (Y(max) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".6">' + fmt(max) + '</text>';
-    s += '<text x="' + (ml - 6) + '" y="' + (Y(min) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".6">' + fmt(min) + '</text>';
-    if (r.length > 1) s += '<polyline fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" points="' + r.map(function (p, i) { return X(i) + ',' + Y(p.v); }).join(' ') + '"/>';
+    s += '<text x="' + (ml - 8) + '" y="' + (Y(max) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".5">' + fmt(max) + '</text>';
+    s += '<text x="' + (ml - 8) + '" y="' + (Y(min) + 4) + '" text-anchor="end" font-size="10" fill="currentColor" opacity=".5">' + fmt(min) + '</text>';
+    if (P.length > 1) {
+      var cv = curva(P);
+      s += '<path d="' + cv + ' L' + P[P.length - 1][0] + ',' + Y(min) + ' L' + P[0][0] + ',' + Y(min) + ' Z" fill="url(#' + id + 'a)"/>';
+      s += '<path d="' + cv + '" fill="none" stroke="' + c + '" stroke-width="6" stroke-opacity=".35" filter="url(#' + id + 'b)"/>';
+      s += '<path d="' + cv + '" fill="none" stroke="' + c + '" stroke-width="2.6" stroke-linecap="round"/>';
+    }
     r.forEach(function (p, i) {
-      var c = COL[p.c] || '#2457B0';
-      s += '<circle cx="' + X(i) + '" cy="' + Y(p.v) + '" r="6" fill="' + c + '" stroke="#fff" stroke-width="2"/>';
-      s += '<text x="' + X(i) + '" y="' + (Y(p.v) - 11) + '" text-anchor="middle" font-size="12" font-weight="700" fill="' + c + '">' + fmt(p.v) + '</text>';
-      s += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="10" fill="currentColor" opacity=".65">' + fecha(p.f, true) + '</text>';
+      var cc = COL[p.c] || '#2457B0', ul = i === r.length - 1;
+      if (ul) s += '<circle cx="' + P[i][0] + '" cy="' + P[i][1] + '" r="13" fill="' + cc + '" opacity=".16"/>';
+      s += '<circle cx="' + P[i][0] + '" cy="' + P[i][1] + '" r="' + (ul ? 6.5 : 5) + '" fill="#fff" stroke="' + cc + '" stroke-width="3"/>';
+      s += '<text x="' + P[i][0] + '" y="' + (P[i][1] - 14) + '" text-anchor="middle" font-size="' + (ul ? 13 : 11) + '" font-weight="700" fill="' + cc + '">' + fmt(p.v) + '</text>';
+      s += '<text x="' + P[i][0] + '" y="' + (H - 6) + '" text-anchor="middle" font-size="10" fill="currentColor" opacity=".55">' + fecha(p.f, true) + '</text>';
     });
     return s + '</svg>';
   }
@@ -103,6 +124,10 @@
     var html = '';
     if (!ks.length) html += '<div class="az-mm-vacio"><b>' + T.vacio + '</b><p>' + T.vacioP + '</p></div>';
     else {
+      var tot = ks.reduce(function (a, k) { return a + h[k].r.length; }, 0), ul = h[ks[0]].r[h[ks[0]].r.length - 1].f;
+      var dias = Math.max(0, Math.round((Date.now() - new Date(ul).getTime()) / 864e5));
+      html += '<div class="az-mm-res"><div><b>' + ks.length + '</b><span>' + (EN ? 'tests done' : 'tests hechos') + '</span></div><div><b>' + tot + '</b><span>' + (EN ? 'saved results' : 'resultados guardados') + '</span></div>' +
+        '<div><b>' + (dias === 0 ? (EN ? 'Today' : 'Hoy') : dias) + '</b><span>' + (dias === 0 ? (EN ? 'last result' : 'último resultado') : (EN ? 'days since the last one' : 'días desde el último')) + '</span></div></div>';
       html += '<p class="az-mm-consejo">' + T.consejo + '</p><div class="az-mm-l">';
       ks.forEach(function (k, i) {
         var t = h[k], u = t.r[t.r.length - 1], c = COL[u.c] || '#2457B0';
