@@ -139,8 +139,8 @@ def indice(todas):
     COL = [('#A9C6F5', '#2457B0'), ('#F2D06B', '#7A5B00'), ('#C9B2F7', '#6A41C4'), ('#F5A05A', '#A84B0C'), ('#E8DFC9', '#6B5E40')]
     grupos = [(t, n, [x for x in todas if x['tema'] == t]) for t, n in GRUPOS]
     grupos = [gr for gr in grupos if gr[2]]
-    h.append('<nav class="gw-temas" aria-label="Topics">' + ''.join(
-        f'<a href="#topic-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
+    h.append('<details class="gw-temas-menu"><summary><span>Choose a topic</span><small>' + str(len(grupos)) + ' topics</small></summary><nav class="gw-temas-lista" aria-label="Topics">' + ''.join(
+        f'<a href="#topic-{t}" style="--t2:{COL[k % 5][1]}"><i></i>{e(n)}<span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav></details>')
     for k, (tema, nombre, xs) in enumerate(grupos):
         h.append(f'<section class="gw-tema" id="topic-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><div><h3>{e(nombre)}</h3><small>{len(xs)} guide{"s" if len(xs) != 1 else ""}</small></div></div><div class="gw-tarjetas">' + ''.join(
             f'<a class="gw-tarjeta" href="/en/guides/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div></section>')

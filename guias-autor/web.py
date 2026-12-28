@@ -132,6 +132,18 @@ body{margin:0;background:#FBFAF7}
 .gw-temas{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px;font-family:Manrope,sans-serif}
 .gw-temas a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;text-decoration:none;font:700 .86rem Manrope,sans-serif;color:var(--t2);background:color-mix(in srgb,var(--t) 30%%,#fff);border:1px solid color-mix(in srgb,var(--t) 70%%,transparent)}
 .gw-temas a span{font-weight:500;opacity:.75}
+.gw-temas-menu{margin:26px 0 6px;border:1px solid color-mix(in srgb,var(--ac) 28%%,transparent);border-radius:14px;background:#fff;font-family:Manrope,sans-serif}
+.gw-temas-menu>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 18px;font:500 1.15rem Newsreader,serif;color:var(--ti)}
+.gw-temas-menu>summary::-webkit-details-marker{display:none}
+.gw-temas-menu>summary small{font:600 .8rem Manrope,sans-serif;color:var(--pz)}
+.gw-temas-menu>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--ac);border-bottom:2px solid var(--ac);transform:rotate(45deg);transition:transform .2s}
+.gw-temas-menu[open]>summary::after{transform:rotate(-135deg)}
+.gw-temas-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 18px;padding:6px 18px 16px;border-top:1px solid color-mix(in srgb,var(--ac) 15%%,transparent)}
+.gw-temas-lista a{display:flex;align-items:center;gap:10px;min-height:40px;padding:4px 6px;border-radius:8px;text-decoration:none;color:var(--ti);font:600 .9rem Manrope,sans-serif}
+.gw-temas-lista a:hover{background:var(--cl)}
+.gw-temas-lista i{flex:none;width:9px;height:9px;border-radius:50%%;background:var(--t2)}
+.gw-temas-lista span{margin-left:auto;font-weight:500;color:var(--pz);font-size:.82rem}
+[data-tema="oscuro"] .gw-temas-menu{background:#161C27}
 .gw-tema{margin-top:38px;scroll-margin-top:80px}
 .gw-tema-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 14px;padding:12px 18px;border-radius:0 14px 14px 0;border-left:5px solid var(--t2);background:color-mix(in srgb,var(--t) 22%%,#fff)}
 .gw-tema-cab h3{margin:0!important;font:500 1.5rem/1.2 Newsreader,serif!important;color:var(--t2)}
@@ -303,8 +315,8 @@ def indice(todas):
     dest = [x for x in todas if x['slug'] in ZEN]   # las guías completas van arriba y no se repiten en su tema (misma foto dos veces)
     grupos = [(t, n, [x for x in todas if x['tema'] == t and x['slug'] not in ZEN]) for t, n in GRUPOS]
     grupos = [gr for gr in grupos if gr[2]]
-    h.append('<nav class="gw-temas" aria-label="Temas">' + ''.join(
-        f'<a href="#tema-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
+    h.append('<details class="gw-temas-menu"><summary><span>Elige un tema</span><small>' + str(len(grupos)) + ' temas</small></summary><nav class="gw-temas-lista" aria-label="Temas">' + ''.join(
+        f'<a href="#tema-{t}" style="--t2:{COL[k % 5][1]}"><i></i>{e(n)}<span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav></details>')
     # guías completas con DOI, primero y más grandes
     dest = [x for x in todas if x['slug'] in ZEN]
     if dest:
