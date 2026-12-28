@@ -1,17 +1,17 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-28",
  "periodo": [
-  "2026-09-19",
-  "2026-12-18"
+  "2026-09-26",
+  "2026-12-25"
  ],
  "total": {
   "es": [
    2,
-   1235
+   1302
   ],
   "en": [
    1,
-   4838
+   4950
   ]
  },
  "consultas": [
@@ -58,6 +58,12 @@
    "en"
   ],
   [
+   "volar sobre el pantano",
+   0,
+   32,
+   "es"
+  ],
+  [
    "river parishes community college",
    0,
    31,
@@ -68,12 +74,6 @@
    0,
    30,
    "en"
-  ],
-  [
-   "volar sobre el pantano",
-   0,
-   30,
-   "es"
   ],
   [
    "wheeling university",
@@ -136,12 +136,6 @@
    "en"
   ],
   [
-   "cuantas universidades hay en colombia",
-   0,
-   22,
-   "es"
-  ],
-  [
    "hendrix college",
    0,
    22,
@@ -160,6 +154,18 @@
    "en"
   ],
   [
+   "cuantas universidades hay en colombia",
+   0,
+   20,
+   "es"
+  ],
+  [
+   "volar sobre el pantano de que trata",
+   0,
+   20,
+   "es"
+  ],
+  [
    "career college business in chattanooga tn",
    0,
    18,
@@ -170,12 +176,6 @@
    0,
    18,
    "en"
-  ],
-  [
-   "volar sobre el pantano de que trata",
-   0,
-   18,
-   "es"
   ],
   [
    "felbry",
@@ -364,12 +364,6 @@
    "en"
   ],
   [
-   "buscador de carreras",
-   0,
-   10,
-   "es"
-  ],
-  [
    "carreras que ofrece la nacional",
    0,
    10,
@@ -388,12 +382,6 @@
    "es"
   ],
   [
-   "listado de universidades en colombia",
-   0,
-   10,
-   "es"
-  ],
-  [
    "miller monte",
    0,
    10,
@@ -401,6 +389,12 @@
   ],
   [
    "para tener éxito en una competencia, es importante __________. a. pagar la inscripción b. entrenarse mucho c. emocionarse d. obtener un trofeo",
+   0,
+   10,
+   "es"
+  ],
+  [
+   "paula isabel allende de que trata",
    0,
    10,
    "es"
@@ -415,6 +409,12 @@
    "tecnológico de monterrey",
    0,
    10,
+   "es"
+  ],
+  [
+   "buscador de carreras",
+   0,
+   9,
    "es"
   ],
   [
@@ -460,18 +460,6 @@
    "en"
   ],
   [
-   "nombres de universidades de colombia",
-   0,
-   9,
-   "es"
-  ],
-  [
-   "paula isabel allende de que trata",
-   0,
-   9,
-   "es"
-  ],
-  [
    "piedmont virginia community college",
    0,
    9,
@@ -494,6 +482,18 @@
    0,
    9,
    "es"
+  ],
+  [
+   "university of minnesota crookston degrees",
+   0,
+   9,
+   "en"
+  ],
+  [
+   "aims community college",
+   0,
+   8,
+   "en"
   ]
  ],
  "paginas": [
@@ -518,6 +518,11 @@
    70
   ],
   [
+   "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
+   0,
+   68
+  ],
+  [
    "https://nexus.aurzane.com/universidades/estados-unidos/los-angeles-trade-technical-college/",
    0,
    67
@@ -531,11 +536,6 @@
    "https://nexus.aurzane.com/universidades/estados-unidos/community-college-of-denver/",
    0,
    65
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-volar-sobre-pantano.html",
-   0,
-   60
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/chattanooga-state-community-college/",
@@ -561,6 +561,11 @@
    "https://nexus.aurzane.com/universidades/estados-unidos/academy-college/",
    0,
    46
+  ],
+  [
+   "https://aurzane.com/en/reading-guides/macbeth/",
+   0,
+   42
   ],
   [
    "https://nexus.aurzane.com/universidades/estados-unidos/river-parishes-community-college/",
@@ -638,6 +643,11 @@
    25
   ],
   [
+   "https://aurzane.com/biblioteca/libro/ref-paula.html",
+   0,
+   25
+  ],
+  [
    "https://nexus.aurzane.com/universidades/estados-unidos/emerson-college/",
    0,
    25
@@ -673,6 +683,11 @@
    23
   ],
   [
+   "https://aurzane.com/en/reading-guides/1984/",
+   0,
+   22
+  ],
+  [
    "https://nexus.aurzane.com/universidades/estados-unidos/gurnick-academy-of-medical-arts/",
    0,
    22
@@ -693,7 +708,7 @@
    22
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-paula.html",
+   "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
    0,
    21
   ],
@@ -731,36 +746,28 @@
    "https://nexus.aurzane.com/universidades/estados-unidos/ursinus-college/",
    0,
    19
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/houston-christian-university/",
-   0,
-   18
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/pasadena-city-college/",
-   0,
-   18
-  ],
-  [
-   "https://nexus.aurzane.com/universidades/estados-unidos/dallas-institute-of-funeral-service/",
-   0,
-   18
   ]
  ],
  "por_seccion": [
   [
    "nexus/universidades",
-   906,
+   893,
    1,
-   4733,
+   4731,
    1
   ],
   [
    "www/biblioteca",
-   308,
+   379,
    1,
-   71,
+   96,
+   0
+  ],
+  [
+   "www/en",
+   9,
+   0,
+   93,
    0
   ],
   [
@@ -782,13 +789,6 @@
    4,
    0,
    2,
-   0
-  ],
-  [
-   "www/en",
-   0,
-   0,
-   4,
    0
   ],
   [
