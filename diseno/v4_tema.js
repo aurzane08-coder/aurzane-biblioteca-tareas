@@ -204,6 +204,8 @@
     [].forEach.call(d.querySelectorAll('a.scard:not(.az-cf):not([data-v4f])'), function (a) {
       var cm = (d.documentElement.className.match(/az-ds-(mind|nexus|live|learn|build|ovp)/) || [])[1] || 'general';   // el mundo de la página decide el banco
       var t = (a.textContent || '') + ' ' + (a.getAttribute('data-obj') || '') + (cm === 'mind' ? ' meditación calma' : '');
+      // 28/12/2026 (Adrian): los ejercicios de relajación no llevan fotos de gente angustiada (salían por «ansiedad»): paisajes y calma
+      if (/\/ejercicios\//.test(a.getAttribute('href') || '')) t = 'meditación calma';
       var u = window.AurzaneBanco.foto(cm, t, 640); if (!u) return;
       var im = d.createElement('img'); im.className = 'v4-foto'; im.src = u; im.alt = ''; im.loading = 'lazy'; im.width = 640; im.height = 400;
       a.insertBefore(im, a.firstChild); a.setAttribute('data-v4f', '1');
