@@ -11,7 +11,8 @@
   var LIBRO = 'https://aurzane.com/biblioteca/libro/';
   var BASE = '/test-de-personalidad/';
   var SLUG = { EA: 'fogata', EC: 'timon', ES: 'sol', EO: 'cometa', AC: 'raiz', AS: 'remanso', AO: 'puente', CS: 'faro', CO: 'telescopio', SO: 'horizonte', PRISMA: 'prisma' };
-  function imgPerfil(k) { return BASE + 'img/' + k.toLowerCase() + '.svg'; }
+var AZ_PF = {"ea":"https://images.unsplash.com/photo-1511138536578-d0ebc5578d7d?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","ec":"https://images.unsplash.com/photo-1715622880523-f423caeeca47?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","es":"https://images.unsplash.com/photo-1774290431304-f83823dbfe80?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","eo":"https://images.unsplash.com/photo-1639959019385-7ed4c7f421a8?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","ac":"https://images.unsplash.com/photo-1792886753182-aa80b3289463?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","ao":"https://images.unsplash.com/photo-1606277354356-e8b73c62082c?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","co":"https://images.unsplash.com/photo-1447433693259-c8549e937d62?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","so":"https://images.unsplash.com/photo-1591827205058-9ffc033010fe?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","prisma":"https://images.unsplash.com/photo-1742400517284-14a4ec01560a?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","as":"https://images.unsplash.com/photo-1761618527384-c9f8da3a5c8e?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75","cs":"https://images.unsplash.com/photo-1696104641867-0459fb2de1b3?auto=format&fit=crop&crop=entropy&w=480&h=480&q=75"};
+  function imgPerfil(k) { return AZ_PF[k.toLowerCase()] || BASE + 'img/' + k.toLowerCase() + '.svg'; }
   var $ = function (id) { return document.getElementById(id); };
 
   function ls(k, v) {
@@ -268,7 +269,7 @@
     var P = B.PERFILES[res.perfil];
     var hero = $('resHero');
     hero.style.setProperty('--g1', P.g[0]); hero.style.setProperty('--g2', P.g[1]);
-    $('resImg').src = imgPerfil(res.perfil); $('resImg').alt = 'Ilustración del perfil ' + P.nombre;
+    $('resImg').src = imgPerfil(res.perfil); $('resImg').alt = 'Foto del perfil ' + P.nombre;
     $('resK').textContent = propio ? 'Tu perfil es' : 'Su perfil es';
     $('resNombre').textContent = P.nombre;
     $('resLema').textContent = P.lema;
@@ -342,7 +343,7 @@
     }, function () { window.prompt('Copia este enlace:', urlRes()); });
   }
   function cargarImg(src) {
-    return new Promise(function (ok, ko) { var im = new Image(); im.onload = function () { ok(im); }; im.onerror = ko; im.src = src; });
+    return new Promise(function (ok, ko) { var im = new Image(); im.crossOrigin = 'anonymous'; im.onload = function () { ok(im); }; im.onerror = ko; im.src = src; });
   }
   function envolver(x, txt, maxW) {
     var pal = txt.split(' '), lineas = [], l = '';
@@ -361,7 +362,7 @@
       x.fillStyle = rg; x.fillRect(0, 0, W, H);
       x.fillStyle = 'rgba(14,35,29,.55)'; rr(x, 60, 650, W - 120, 640, 40);
       x.save(); x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = 50; x.shadowOffsetY = 20;
-      x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore();
+      x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.fillStyle = 'rgba(0,0,0,.2)'; x.fill(); x.restore(); x.save(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.clip(); x.drawImage(im, W / 2 - 190, 60, 380, 380); x.restore(); x.beginPath(); x.arc(W / 2, 250, 190, 0, Math.PI * 2); x.lineWidth = 8; x.strokeStyle = 'rgba(255,255,255,.88)'; x.stroke();
       x.textAlign = 'center'; x.fillStyle = '#fff';
       x.font = '600 38px "Instrument Sans",sans-serif'; x.fillText('Mi perfil de personalidad es', W / 2, 500);
       x.font = '700 112px "Bodoni Moda",Georgia,serif'; x.fillText(P.nombre, W / 2, 610);
