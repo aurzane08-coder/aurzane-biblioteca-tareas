@@ -1,5 +1,24 @@
 [
  {
+  "id": "el-heroe-discreto-mario-vargas-llosa",
+  "titulo": "El héroe discreto",
+  "autor": "Mario Vargas Llosa",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-28",
+  "isbn": "9789601427553",
+  "portada": "https://covers.openlibrary.org/b/id/7263554-M.jpg?default=false",
+  "anio": "2013",
+  "editorial": "Farrar, Straus & Giroux",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Conecta con la actualidad política y social de liderazgo y poder.",
+  "tendencia_fecha": "2026-12-28",
+  "porque": "Es una novela ideal para quienes disfrutan de las historias ambientadas en el Perú contemporáneo y las tramas de intriga familiar. Aporta una mirada lúcida sobre la dignidad y la resistencia cotidiana frente a la extorsión y el chantaje."
+ },
+ {
   "id": "la-ridicula-idea-de-no-volver-a-verte-rosa-montero",
   "titulo": "La ridícula idea de no volver a verte",
   "autor": "Rosa Montero",
