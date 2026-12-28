@@ -16,6 +16,8 @@ TEST = {'ansiedad': ('mind', 'test-de-ansiedad', 'Test de ansiedad (GAD-7)'), 'd
         'autoeficacia': ('mind', 'test-de-autoeficacia', 'Test de autoeficacia'), 'habitos': ('live', 'test-de-habitos', 'Test de hábitos saludables'),
         'tdah': ('mind', 'test-de-tdah', 'Test de TDAH en adultos (ASRS)')}
 MESES = G.MESES
+try: ZEN = json.load(open(os.path.join(os.path.dirname(AQUI), 'zenodo', 'publicados.json'), encoding='utf-8'))   # 28/12/2026: DOI de Zenodo
+except Exception: ZEN = {}
 e = lambda s: html.escape(str(s or ''), quote=True)
 
 
@@ -176,7 +178,8 @@ def pagina(g, todas):
          + (f' · {e(g["nivel"])}' if not g.get('compacta') and g.get('nivel') else '') + f'</span><h1>{e(g["titulo"])}</h1><p class="sub">{e(g.get("subtitulo"))}</p></div>'
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Revisado por {e(a["nombre"])}, {e(a.get("rol", "").lower())}</b>'
-         f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
+         f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a>'
+         + (f' · DOI: <a href="https://doi.org/{e(ZEN[g["slug"]]["doi"])}">{e(ZEN[g["slug"]]["doi"])}</a>' if g['slug'] in ZEN else '') + '</small></span></div></div>',
          '<article class="gw-cuerpo">',
          f'<div class="gw-acciones"><a class="gw-btn lleno" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a>'
          f'<a class="gw-btn" href="{url_test}">{"Ver los ejercicios" if g.get("compacta") else "Hacer el test"}</a></div>',
