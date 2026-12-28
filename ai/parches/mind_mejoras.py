@@ -127,6 +127,7 @@ body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
 .az-evo-btn{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:9px 20px;border-radius:999px;background:linear-gradient(120deg,#2457B0,#5a4ac2);color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none;box-shadow:0 12px 24px -14px #2457B0}
 .az-evo-btn::after{content:"";width:7px;height:7px;border-top:2px solid #fff;border-right:2px solid #fff;transform:rotate(45deg)}
 [data-tema="oscuro"] .az-evo{background:linear-gradient(160deg,rgba(28,40,37,.95),rgba(36,87,176,.14));color:#A9C6F5}
+details.az-pleg,details.az-pleg:not([open]){-webkit-mask-image:none!important;mask-image:none!important;max-height:none!important}
 details.az-pleg{max-width:1200px;margin:0 auto 26px;border-radius:22px;background:linear-gradient(150deg,rgba(255,255,255,.92),rgba(169,198,245,.16));border:1px solid rgba(36,87,176,.14);box-shadow:0 24px 50px -38px rgba(20,50,110,.7);overflow:hidden}
 details.az-pleg>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:18px 26px;position:relative}
 details.az-pleg>summary::-webkit-details-marker{display:none}
