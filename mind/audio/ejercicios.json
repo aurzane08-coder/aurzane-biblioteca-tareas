@@ -1,0 +1,54 @@
+{
+ "atencion-a-la-respiracion": {
+  "frases": 10,
+  "completo": true
+ },
+ "coherencia-cardiaca": {
+  "frases": 3,
+  "completo": false
+ },
+ "escaneo-corporal": {
+  "frases": 14,
+  "completo": false
+ },
+ "lugar-seguro": {
+  "frases": 11,
+  "completo": false
+ },
+ "pausa-de-autocompasion": {
+  "frases": 8,
+  "completo": false
+ },
+ "relajacion-muscular-progresiva": {
+  "frases": 27,
+  "completo": false
+ },
+ "respiracion-4-7-8": {
+  "frases": 4,
+  "completo": false
+ },
+ "respiracion-alterna": {
+  "frases": 5,
+  "completo": false
+ },
+ "respiracion-cuadrada": {
+  "frases": 5,
+  "completo": false
+ },
+ "respiracion-diafragmatica": {
+  "frases": 3,
+  "completo": false
+ },
+ "suspiro-ciclico": {
+  "frases": 4,
+  "completo": false
+ },
+ "tecnica-5-4-3-2-1": {
+  "frases": 9,
+  "completo": false
+ },
+ "tecnica-stop": {
+  "frases": 5,
+  "completo": false
+ }
+}
