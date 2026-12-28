@@ -124,6 +124,52 @@ body{margin:0;background:#FBFAF7}
 [data-tema="oscuro"] .gw-cuerpo strong,[data-tema="oscuro"] .gw-cap .num,[data-tema="oscuro"] .gw-btn:not(.lleno){color:color-mix(in srgb,var(--ac) 45%%,#fff)}
 [data-tema="oscuro"] .gw-cuerpo a:not([class]){color:#9FC3FF}
 [data-tema="oscuro"] .gw-ayuda{background:#0E131C}
+/* 28/12/2026 (Adrian: «todo el diseño de MIND mejor»): índice más ancho, temas con color y guías con columnas laterales en pantallas anchas */
+.gw-idx{max-width:1320px!important}
+.gw-tarjetas{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.gw-tarjeta{transition:transform .2s ease,box-shadow .2s ease}
+.gw-tarjeta:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(10,16,24,.6)}
+.gw-temas{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px;font-family:Manrope,sans-serif}
+.gw-temas a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:999px;text-decoration:none;font:700 .86rem Manrope,sans-serif;color:var(--t2);background:color-mix(in srgb,var(--t) 30%%,#fff);border:1px solid color-mix(in srgb,var(--t) 70%%,transparent)}
+.gw-temas a span{font-weight:500;opacity:.75}
+.gw-tema{margin-top:38px;scroll-margin-top:80px}
+.gw-tema-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 14px;padding:12px 18px;border-radius:0 14px 14px 0;border-left:5px solid var(--t2);background:color-mix(in srgb,var(--t) 22%%,#fff)}
+.gw-tema-cab h3{margin:0!important;font:500 1.5rem/1.2 Newsreader,serif!important;color:var(--t2)}
+.gw-tema-cab small{font:500 .85rem Manrope,sans-serif;color:var(--pz)}
+.gw-tema-cab a{font:700 .86rem Manrope,sans-serif;color:var(--t2);text-decoration:none}
+.gw-tema-cab a:hover{text-decoration:underline}
+.gw-destacadas{margin:30px 0 6px}
+.gw-destacadas h2{margin-bottom:4px!important}
+.gw-destacadas>p{font:500 .95rem/1.5 Manrope,sans-serif;color:var(--pz);margin:0 0 14px}
+.gw-destacadas .gw-tarjetas{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.gw-destacadas .gw-tarjeta{min-height:300px}
+.gw-destacadas .gw-tarjeta b{font-size:1.45rem}
+.gw-destacadas .gw-tarjeta i{display:inline-block;margin-top:8px;font:700 .7rem Manrope,sans-serif;font-style:normal;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 9px;border-radius:999px}
+[data-tema="oscuro"] .gw-temas a{background:color-mix(in srgb,var(--t) 14%%,#11161F);color:var(--t)}
+[data-tema="oscuro"] .gw-tema-cab{background:color-mix(in srgb,var(--t) 10%%,#11161F)}
+[data-tema="oscuro"] .gw-tema-cab h3,[data-tema="oscuro"] .gw-tema-cab a{color:var(--t)}
+.gw-marco{display:block}
+.gw-lado{display:none}
+@media (min-width:1240px){
+ .gw-marco{display:grid;grid-template-columns:250px minmax(0,740px) 250px;gap:44px;justify-content:center;max-width:1380px;margin:0 auto;padding:0 20px}
+ .gw-marco>.gw-cuerpo{margin:0;max-width:none}
+ .gw-lado{display:block;padding-top:34px}
+ .gw-lado>div{position:sticky;top:84px;font-family:Manrope,sans-serif}
+ .gw-lado .gw-indice{margin:0;columns:1}
+ .gw-lado .gw-indice ol{columns:1;font-size:.88rem;line-height:1.55}
+ .gw-lado .gw-indice li{margin-bottom:6px}
+ .gw-marco>.gw-cuerpo>.gw-indice{display:none}
+ .gw-caja{border-radius:14px;padding:18px;background:var(--cl);border-top:5px solid var(--ac);margin-bottom:14px}
+ .gw-caja b{display:block;font:500 1.15rem/1.25 Newsreader,serif;color:var(--ti);margin-bottom:6px}
+ .gw-caja p{font-size:.86rem;line-height:1.5;color:var(--pz);margin:0 0 12px}
+ .gw-caja .gw-btn{width:100%%;justify-content:center;box-sizing:border-box;margin-top:6px;min-height:40px}
+ .gw-mini{display:grid;gap:8px}
+ .gw-mini a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ti);font:600 .86rem/1.3 Manrope,sans-serif;padding:6px;border-radius:10px}
+ .gw-mini a:hover{background:var(--cl)}
+ .gw-mini span{flex:none;width:54px;height:54px;border-radius:9px;background:#223 center/cover}
+ .gw-pausa{margin:54px 0}
+}
+@media (max-width:640px){.gw-cuerpo p,.gw-cuerpo li{text-align:left!important;hyphens:manual}}
 '''
 
 
@@ -179,6 +225,9 @@ def pagina(g, todas):
          + (f'<span class="credito">Foto: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Revisado por {e(a["nombre"])}, {e(a.get("rol", "").lower())}</b>'
          f'<small>Edición {str(fecha)[:4]} · <a href="https://aurzane.com/politica-editorial.html">Cómo revisamos el contenido</a></small></span></div></div>',
+         '<div class="gw-marco"><aside class="gw-lado" aria-label="Contenido de la guía"><div><nav class="gw-indice"><b>En esta guía</b><ol><li><a href="#introduccion">Antes de empezar</a></li>'
+         + ''.join(f'<li><a href="#c{i}">{e(c["titulo"])}</a></li>' for i, c in enumerate(caps, 1))
+         + ('<li><a href="#llevar">Para llevarte</a></li>' if g.get('conclusion') else '') + '<li><a href="#fuentes">Fuentes</a></li></ol></nav></div></aside>',
          '<article class="gw-cuerpo">',
          f'<div class="gw-acciones"><a class="gw-btn lleno" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a>'
          f'<a class="gw-btn" href="{url_test}">{"Ver los ejercicios" if g.get("compacta") else "Hacer el test"}</a></div>',
@@ -217,6 +266,13 @@ def pagina(g, todas):
              f'Esta guía es informativa y no sustituye una evaluación ni un tratamiento profesional.<br>Cómo citarla: {e(cita)}'
              + (f'<br>DOI: <a href="https://doi.org/{e(doi)}">{e(doi)}</a>' if doi else '') + '</p></section></article>')
     rel = [x for x in todas if x['tema'] == g['tema'] and x['slug'] != g['slug']][:6]
+    # columna derecha (solo en pantallas anchas): hacer el test, descargar y tres guías del tema con miniatura
+    caja_test = ('<div class="gw-caja"><b>' + ('Practica los ejercicios' if g.get('compacta') else e(nombre_test)) + '</b><p>'
+                 + ('Ejercicios guiados con voz, de 2 a 10 minutos.' if g.get('compacta') else 'Gratis, anónimo y con tu resultado al momento.')
+                 + f'</p><a class="gw-btn lleno" href="{url_test}">' + ('Ver los ejercicios' if g.get('compacta') else 'Hacer el test') + '</a>'
+                 + f'<a class="gw-btn" href="/guias/pdf/{g["slug"]}.pdf" download>Descargar en PDF</a></div>')
+    mini = ''.join(f'<a href="/guias/{x["slug"]}/"><span style="background-image:url(\'{e(re.sub(r"w=\d+", "w=160", (x.get("portada") or {}).get("foto") or ""))}\')"></span>{e(x["titulo"])}</a>' for x in rel[:3])
+    h.append('<aside class="gw-lado" aria-label="Relacionado"><div>' + caja_test + (f'<div class="gw-caja"><b>Del mismo tema</b><div class="gw-mini">{mini}</div></div>' if mini else '') + '</div></aside></div>')
     if rel:
         h.append('<section class="gw-rel"><h2>Otras guías del mismo tema</h2><div class="gw-tarjetas">'
                  + ''.join(f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in rel)
@@ -239,16 +295,26 @@ def indice(todas):
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Colección de guías</span><h1>Guías prácticas de psicología</h1>'
          f'<p class="sub">Una guía para cada resultado de nuestros tests: qué significa, qué puedes notar, qué hacer esta semana y cuándo pedir ayuda. Escritas y revisadas por Adrian Sánchez Samaniego, psicólogo clínico.</p></div></section>',
          '<div class="gw-idx">']
-    for tema, nombre in GRUPOS:
-        xs = [x for x in todas if x['tema'] == tema]
-        if not xs: continue
-        h.append(f'<h3>{e(nombre)}</h3><div class="gw-tarjetas">' + ''.join(
-            f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div>')
+    COL = [('#A9C6F5', '#2457B0'), ('#F2D06B', '#7A5B00'), ('#C9B2F7', '#6A41C4'), ('#F5A05A', '#A84B0C'), ('#E8DFC9', '#6B5E40')]
+    grupos = [(t, n, [x for x in todas if x['tema'] == t]) for t, n in GRUPOS]
+    grupos = [gr for gr in grupos if gr[2]]
+    h.append('<nav class="gw-temas" aria-label="Temas">' + ''.join(
+        f'<a href="#tema-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
+    # guías completas con DOI, primero y más grandes
+    dest = [x for x in todas if x['slug'] in ZEN]
+    if dest:
+        h.append('<section class="gw-destacadas"><h2>Guías completas</h2><p>Programas de varias semanas, con ejercicios, fuentes y DOI para citarlas.</p><div class="gw-tarjetas">' + ''.join(
+            f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("tipo") or "Guía completa")}</small><b>{e(x["titulo"])}</b><br><i>DOI</i></div></a>' for x in dest) + '</div></section>')
+    for k, (tema, nombre, xs) in enumerate(grupos):
+        mundo, test, nt = TEST.get(tema, ('mind', '', ''))
+        enl = f'<a href="https://{mundo}.aurzane.com/{test}/">Hacer el {e(nt[0].lower() + nt[1:])} →</a>' if test and nt else ''
+        h.append(f'<section class="gw-tema" id="tema-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><h3>{e(nombre)}</h3><small>{len(xs)} guía{"s" if len(xs) != 1 else ""}</small>{enl}</div><div class="gw-tarjetas">' + ''.join(
+            f'<a class="gw-tarjeta" href="/guias/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div></section>')
     # 14/12/2026: enlace a los compendios para profesionales, con una foto que no usa ninguna guía de esta página
     usadas = {re.sub(r'\?.*', '', (x.get('portada') or {}).get('foto') or '') for x in todas} | {re.sub(r'\?.*', '', portada)}
     f_tc, _ = G._fotos(['calma', 'meditacion', 'esperanza'], 'enlace-tecnicas-clinicas', usadas, solo_paisaje=True)
-    h.append('<h3>Para profesionales</h3><div class="gw-tarjetas">'
-             f'<a class="gw-tarjeta" href="/tecnicas-clinicas/" style="background-image:url(\'{e(f_tc)}\')"><div><small>Compendios de técnicas</small><b>Técnicas clínicas para psicólogos</b></div></a></div>')
+    h.append('<section class="gw-tema" id="tema-profesionales" style="--t:#E8DFC9;--t2:#6B5E40"><div class="gw-tema-cab"><h3>Para profesionales</h3><small>Compendios de técnicas</small></div><div class="gw-tarjetas">'
+             f'<a class="gw-tarjeta" href="/tecnicas-clinicas/" style="background-image:url(\'{e(f_tc)}\')"><div><small>Compendios de técnicas</small><b>Técnicas clínicas para psicólogos</b></div></a></div></section>')
     h.append('</div></main>' + PIE)
     return '\n'.join(h)
 

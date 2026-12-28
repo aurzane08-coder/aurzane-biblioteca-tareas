@@ -76,6 +76,9 @@ def pagina(g, todas):
          + (f'<span class="credito">Photo: {e(po.get("credito"))}</span>' if po.get('credito') else '') + '</section>',
          f'<div class="gw-franja"><div class="in"><span class="ini">AS</span><span><b>Reviewed by {e(a["nombre"])}, {e(rol.lower())}</b>'
          f'<small>{str(fecha)[:4]} edition · <a href="https://aurzane.com/politica-editorial.html">How we review our content</a></small></span></div></div>',
+         '<div class="gw-marco"><aside class="gw-lado" aria-label="Guide contents"><div><nav class="gw-indice"><b>In this guide</b><ol><li><a href="#introduction">Before you start</a></li>'
+         + ''.join(f'<li><a href="#c{i}">{e(c["titulo"])}</a></li>' for i, c in enumerate(caps, 1))
+         + ('<li><a href="#takeaways">Key takeaways</a></li>' if g.get('conclusion') else '') + '<li><a href="#sources">Sources</a></li></ol></nav></div></aside>',
          '<article class="gw-cuerpo">',
          f'<div class="gw-acciones"><a class="gw-btn lleno" href="{url_test}">{"See the exercises" if g.get("compacta") else "Take the " + e(nombre_test)}</a>'
          f'<a class="gw-btn" href="{url_es}" hreflang="es" lang="es">Leer en español</a></div>',
@@ -111,6 +114,12 @@ def pagina(g, todas):
              f'<p class="gw-der">Written by {e(a["nombre"])}, {e(rol.lower())}{nota_tr}© {fecha[:4]} {e(a["nombre"])} and AURZANE. All rights reserved. '
              f'This guide is for information only and does not replace a professional assessment or treatment.<br>How to cite it: {e(cita)}</p></section></article>')
     rel = [x for x in todas if x['tema'] == g['tema'] and x['slug'] != g['slug']][:6]
+    caja = ('<div class="gw-caja"><b>' + ('Practise the exercises' if g.get('compacta') else e(nombre_test)) + '</b><p>'
+            + ('Guided exercises, 2 to 10 minutes.' if g.get('compacta') else 'Free, anonymous, with your result right away.')
+            + f'</p><a class="gw-btn lleno" href="{url_test}">' + ('See the exercises' if g.get('compacta') else 'Take the test') + '</a>'
+            + f'<a class="gw-btn" href="{url_es}" hreflang="es" lang="es">Leer en español</a></div>')
+    mini = ''.join(f'<a href="/en/guides/{x["slug"]}/"><span style="background-image:url(\'{e(re.sub(r"w=\d+", "w=160", (x.get("portada") or {}).get("foto") or ""))}\')"></span>{e(x["titulo"])}</a>' for x in rel[:3])
+    h.append('<aside class="gw-lado" aria-label="Related"><div>' + caja + (f'<div class="gw-caja"><b>On this topic</b><div class="gw-mini">{mini}</div></div>' if mini else '') + '</div></aside></div>')
     if rel:
         h.append('<section class="gw-rel"><h2>More guides on this topic</h2><div class="gw-tarjetas">'
                  + ''.join(f'<a class="gw-tarjeta" href="/en/guides/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in rel)
@@ -127,11 +136,14 @@ def indice(todas):
          f'<section class="gw-hero" style="background-image:url(\'{e(portada)}\');min-height:420px"><div class="in"><span class="tipo">Guide collection</span><h1>Practical psychology guides</h1>'
          f'<p class="sub">A guide for each result of our tests: what it means, what you may notice, what to do this week and when to ask for help. Written and reviewed by Adrian Sánchez Samaniego, clinical psychologist.</p></div></section>',
          '<div class="gw-idx">']
-    for tema, nombre in GRUPOS:
-        xs = [x for x in todas if x['tema'] == tema]
-        if not xs: continue
-        h.append(f'<h3>{e(nombre)}</h3><div class="gw-tarjetas">' + ''.join(
-            f'<a class="gw-tarjeta" href="/en/guides/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div>')
+    COL = [('#A9C6F5', '#2457B0'), ('#F2D06B', '#7A5B00'), ('#C9B2F7', '#6A41C4'), ('#F5A05A', '#A84B0C'), ('#E8DFC9', '#6B5E40')]
+    grupos = [(t, n, [x for x in todas if x['tema'] == t]) for t, n in GRUPOS]
+    grupos = [gr for gr in grupos if gr[2]]
+    h.append('<nav class="gw-temas" aria-label="Topics">' + ''.join(
+        f'<a href="#topic-{t}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}">{e(n)} <span>{len(xs)}</span></a>' for k, (t, n, xs) in enumerate(grupos)) + '</nav>')
+    for k, (tema, nombre, xs) in enumerate(grupos):
+        h.append(f'<section class="gw-tema" id="topic-{tema}" style="--t:{COL[k % 5][0]};--t2:{COL[k % 5][1]}"><div class="gw-tema-cab"><h3>{e(nombre)}</h3><small>{len(xs)} guide{"s" if len(xs) != 1 else ""}</small></div><div class="gw-tarjetas">' + ''.join(
+            f'<a class="gw-tarjeta" href="/en/guides/{x["slug"]}/" style="background-image:url(\'{e((x.get("portada") or {}).get("foto"))}\')"><div><small>{e(x.get("nivel"))}</small><b>{e(x["titulo"])}</b></div></a>' for x in xs) + '</div></section>')
     h.append(f'<p style="margin-top:30px">More guides in Spanish: <a href="{BASE_ES}" hreflang="es" lang="es">Guías prácticas de psicología</a>.</p></div></main>' + PIE)
     return '\n'.join(h)
 
