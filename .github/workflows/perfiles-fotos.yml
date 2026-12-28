@@ -41,4 +41,3 @@ jobs:
           tar -C mind/perfiles/img -cf - . | $S 'tar -C www/mind.aurzane.com/public_html/test-de-personalidad/img -xf -'
           $S 'cat > www/mind.aurzane.com/public_html/test-de-personalidad/img/fotos.json' < mind/perfiles/fotos.json
           $S 'python3 - www' < ai/parches/mind_perfiles.py
-          for k in ea co prisma; do echo "$k: $(curl -s -o /dev/null -w '%{http_code}' https://mind.aurzane.com/test-de-personalidad/img/$k.jpg)"; done

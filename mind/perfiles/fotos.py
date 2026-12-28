@@ -10,10 +10,10 @@ RUTA = os.path.join(AQUI, 'fotos.json')
 PK = os.environ.get('PEXELS_API_KEY', '')
 UK = os.environ.get('UNSPLASH_ACCESS_KEY', '')
 PERFILES = {'EA': ('Fogata', 'campfire night'), 'EC': ('Timón', 'ship steering wheel'), 'ES': ('Sol', 'sun rays sky'),
-            'EO': ('Cometa', 'comet night sky'), 'AC': ('Raíz', 'tree roots forest'), 'AS': ('Remanso', 'calm river stream'),
-            'AO': ('Puente', 'bridge fog'), 'CS': ('Faro', 'lighthouse'), 'CO': ('Telescopio', 'telescope stars'),
+            'EO': ('Cometa', 'comet night sky'), 'AC': ('Raíz', 'tree roots forest'), 'AS': ('Remanso', 'calm forest stream green'),
+            'AO': ('Puente', 'bridge fog'), 'CS': ('Faro', 'lighthouse coast sea'), 'CO': ('Telescopio', 'telescope stars'),
             'SO': ('Horizonte', 'horizon sea sunrise'), 'PRISMA': ('Prisma', 'prism light rainbow')}
-GENTE = re.compile(r'\b(man|men|woman|women|person|people|girl|boy|child|kid|couple|guy|lady|family|friends|hand|hands|face|selfie|portrait|tent|text|sign|logo)\b', re.I)
+GENTE = re.compile(r'\b(man|men|woman|women|person|people|girl|boy|child|kid|couple|guy|lady|family|friends|hand|hands|face|selfie|portrait|tent|text|sign|logo|stair|staircase|leafless)\b', re.I)
 
 
 def rosa(hexc):
