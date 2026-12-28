@@ -142,6 +142,16 @@ details.az-pleg>section:first-of-type{margin-top:22px!important}
 details.az-pleg>summary:focus-visible{outline:3px solid #A9C6F5;outline-offset:-3px}
 [data-tema="oscuro"] details.az-pleg{background:linear-gradient(150deg,rgba(28,40,37,.95),rgba(36,87,176,.12));border-color:rgba(255,255,255,.08)}
 @media(prefers-reduced-motion:reduce){.az-pleg-i{transition:none}}
+.az-mp3-c{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:18px;align-items:center;padding:22px 24px;border-radius:22px;color:#F2F5F3;background:radial-gradient(70% 120% at 100% 0%,rgba(169,198,245,.28),transparent 60%),radial-gradient(60% 120% at 0% 100%,rgba(201,178,247,.22),transparent 60%),linear-gradient(135deg,#12251F,#1b2f4a);box-shadow:0 26px 50px -34px rgba(10,20,40,.9)}
+.az-mp3-t{display:flex;gap:14px;align-items:center}
+.az-mp3-t h2{margin:0 0 4px!important;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.4rem!important;color:#F7F4EC!important}
+.az-mp3-t p{margin:0;font-size:.9rem;opacity:.85}
+.az-mp3-ico{flex:none;width:48px;height:48px;border-radius:50%;background:linear-gradient(130deg,#A9C6F5,#C9B2F7);box-shadow:0 0 0 6px rgba(169,198,245,.15),0 10px 24px -10px #A9C6F5;position:relative}
+.az-mp3-ico::after{content:"";position:absolute;left:19px;top:15px;border-left:14px solid #12251F;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.az-mp3-c audio{width:100%;min-width:0;height:42px;border-radius:999px}
+.az-mp3-b{display:inline-flex;align-items:center;min-height:42px;padding:9px 18px;border-radius:999px;border:1px solid rgba(247,244,236,.4);color:#F7F4EC!important;font-weight:700;font-size:.86rem;text-decoration:none;white-space:nowrap}
+.az-mp3-b:hover{background:rgba(247,244,236,.1)}
+@media(max-width:860px){.az-mp3-c{grid-template-columns:1fr}}
 [data-tema="oscuro"] .proceso-step .num,[data-tema="oscuro"] .tarjetas>.tcard .big,[data-tema="oscuro"] .plan-card h3{color:var(--cs)}
 [data-tema="oscuro"] .proceso-step,[data-tema="oscuro"] .plan-card,[data-tema="oscuro"] .tarjetas>.tcard,[data-tema="oscuro"] .g-pasos>li,[data-tema="oscuro"] details.faq{background:color-mix(in srgb,var(--cs) 10%,var(--surface))!important}
 [data-tema="oscuro"] .g-pasos>li::before{background:var(--cs);color:#0E1513}
@@ -494,6 +504,20 @@ for ruta in paginas:
     if '/ejercicios/' in ruta: s = s.replace('Este test forma parte de las herramientas gratuitas de AURZANE.', 'Este ejercicio forma parte de las herramientas gratuitas de AURZANE.')
     if ruta.endswith('test-de-personalidad/index.html'): s = rasgos_personalidad(s)
     if '/test-de-' in ruta or '/ejercicios/' in ruta: s = unir_faq(s)
+    # MP3 de la sesión completa (mind/audio/grabar.py), para escuchar sin pantalla
+    if '/ejercicios/' in ruta and 'GUIA' in s:
+        s = re.sub(r'<section class="bloque az-mp3" data-az="mp3">.*?</section>\n?', '', s, flags=re.S)
+        slug = os.path.basename(os.path.dirname(ruta))
+        mp3 = os.path.join(WEB, 'ejercicios', 'audio', 'completo', slug + '.mp3')
+        if os.path.exists(mp3):
+            vm = hashlib.sha1(open(mp3, 'rb').read()).hexdigest()[:8]
+            url = f'https://mind.aurzane.com/ejercicios/audio/completo/{slug}.mp3?v={vm}'
+            mins = max(1, round(os.path.getsize(mp3) * 8 / 80000 / 60))
+            bloque = ('<section class="bloque az-mp3" data-az="mp3"><div class="az-mp3-c"><div class="az-mp3-t"><span class="az-mp3-ico" aria-hidden="true"></span>'
+                      f'<div><h2>Escúchalo sin mirar la pantalla</h2><p>La sesión completa con voz y pausas, unos {mins} minutos. Bloquea el móvil, cierra los ojos y sigue la voz.</p></div></div>'
+                      f'<audio controls preload="none" src="{url}"></audio><a class="az-mp3-b" href="{url}" download="{slug}-aurzane.mp3">Descargar el MP3</a></div></section>\n')
+            k = s.find('<section class="bloque">\n  <h2 class="t">Cómo se hace</h2>')
+            if k > 0: s = s[:k] + bloque + s[k:]; n['mp3'] = n.get('mp3', 0) + 1
     # 3. ejercicios: concordancia y voz grabada
     if '/ejercicios/' in ruta and 'GUIA' in s:
         s2 = re.sub(r'deja (la|las|el|los) ([a-záéíóúñ]+) relajados', concord, s)

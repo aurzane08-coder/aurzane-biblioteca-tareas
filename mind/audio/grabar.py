@@ -100,9 +100,10 @@ for k, x in list(meta.items()):   # clips grabados antes del cambio de ritmo: se
         os.replace(f + '.tmp.mp3', f); x['tempo'] = TEMPO; x['seg'] = round(x['seg'] / TEMPO, 1)
 json.dump(meta, open(META, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 MOTOR = os.environ.get('MOTOR', 'gemini')   # un solo motor para todo, para que la voz sea siempre la misma
-mapa, por_ej, sin_cupo = {}, {}, False
+mapa, por_ej, sin_cupo, GUIAS = {}, {}, False, {}
 for slug in SLUGS:
     g, textos = guion(slug)
+    GUIAS[slug] = g
     falta = [t for t in textos if h(t) not in meta]
     print(f'{slug}: {len(textos)} frases, faltan {len(falta)}', flush=True)
     for t in falta:
@@ -147,3 +148,62 @@ js = ("/* AURZANE MIND: voz grabada de los ejercicios guiados. Generado por mind
 open(os.path.join(AQUI, 'voz.js'), 'w', encoding='utf-8').write(js)
 json.dump(por_ej, open(os.path.join(AQUI, 'ejercicios.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('frases con audio:', len(mapa), '· versión', v, '· ejercicios completos:', sum(x['completo'] for x in por_ej.values()), 'de', len(por_ej))
+
+
+# MP3 completo de cada ejercicio (28/12/2026, Adrian): la sesión entera con sus pausas, para escuchar sin pantalla.
+# Mismo ritmo que la página: inicio, 4,5 s; cada paso dura lo que dice el guion; en respiración, las fases durante los minutos por defecto.
+COMPLETO = os.path.join(AQUI, 'completo'); os.makedirs(COMPLETO, exist_ok=True)
+CMETA = os.path.join(AQUI, 'completo.json')
+cmeta = json.load(open(CMETA, encoding='utf-8')) if os.path.exists(CMETA) else {}
+SR2 = 44100
+
+
+def leer_mp3(f):
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', f, '-f', 's16le', '-ac', '1', '-ar', str(SR2), '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, dtype='<i2').astype(np.float32) / 32768
+
+
+def campana(frec=528, dur=1.2):
+    t = np.arange(int(SR2 * dur)) / SR2
+    return (0.10 * np.sin(2 * np.pi * frec * t) * np.exp(-t * 3.2) + 0.04 * np.sin(2 * np.pi * frec * 2 * t) * np.exp(-t * 5)).astype(np.float32)
+
+
+for slug, g in GUIAS.items():
+    if not por_ej.get(slug, {}).get('completo'): continue
+    final = g.get('final') or FINAL
+    seq = []
+    if g.get('inicio'): seq.append((g['inicio'], 4.5, None))
+    if g.get('tipo') == 'resp':
+        obj, tot = (g.get('defecto') or 3) * 60, 0
+        while tot < obj:
+            for f in g.get('fases', []):
+                tx = f[2] if len(f) > 2 and f[2] else NOM.get(f[0], f[0])
+                seq.append((tx, f[1], {'inhala': 528, 'exhala': 396}.get(f[0], 440))); tot += f[1]
+    else:
+        for pz in g.get('pasos', []): seq.append((pz[1], pz[0], 440))
+    seq.append((final, 0, 660))
+    firma = hashlib.sha1(json.dumps([(t, d) for t, d, _ in seq]).encode()).hexdigest()[:10]
+    out = os.path.join(COMPLETO, slug + '.mp3')
+    if cmeta.get(slug, {}).get('firma') == firma and os.path.exists(out): continue
+    partes, cache = [], {}
+    for tx, d, fr in seq:
+        k = h(tx)
+        if k not in cache: cache[k] = leer_mp3(os.path.join(CLIPS, k + '.mp3'))
+        voz = cache[k]
+        n = max(len(voz), int(SR2 * d)) if d else len(voz) + int(SR2 * 2.5)
+        seg = np.zeros(n, dtype=np.float32)
+        if fr:
+            c = campana(fr); seg[:len(c)] += c[:n]
+            off = int(SR2 * 0.35)
+        else:
+            off = 0
+        fin = min(n, off + len(voz)); seg[off:fin] += voz[:fin - off]
+        partes.append(seg)
+    pista = np.concatenate([np.zeros(int(SR2 * 1.0), dtype=np.float32)] + partes)
+    tmp = out + '.wav'; sf.write(tmp, np.clip(pista, -1, 1), SR2)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-af', 'loudnorm=I=-18:TP=-2:LRA=9', '-ac', '1', '-b:a', '80k',
+                    '-metadata', f'title={g.get("titulo") or slug}', '-metadata', 'artist=AURZANE MIND', out], check=True)
+    os.remove(tmp)
+    cmeta[slug] = {'firma': firma, 'seg': round(len(pista) / SR2)}
+    json.dump(cmeta, open(CMETA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('MP3 completo:', slug, cmeta[slug]['seg'], 's')

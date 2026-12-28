@@ -48,6 +48,6 @@ jobs:
       - name: Subir audios y activar la voz
         run: |
           $SSH 'mkdir -p www/mind.aurzane.com/public_html/ejercicios/audio/clips'
-          tar -C mind/audio -cf - clips voz.js | $SSH 'tar -C www/mind.aurzane.com/public_html/ejercicios/audio -xf -'
+          mkdir -p mind/audio/completo; tar -C mind/audio -cf - clips voz.js completo | $SSH 'tar -C www/mind.aurzane.com/public_html/ejercicios/audio -xf -'
           $SSH 'python3 - www' < ai/parches/mind_mejoras.py
           $SSH "site-tools-client domain-all update id=mind.aurzane.com flush_cache=1 >/dev/null 2>&1" || true
