@@ -194,5 +194,12 @@
   "voz": "Achernar",
   "seg": 11.3,
   "tempo": 0.9
+ },
+ "736dfd20e185": {
+  "texto": "Mira a tu alrededor en ese lugar. ¿Qué colores hay? ¿Qué luz? Fíjate en los detalles.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.4,
+  "tempo": 0.9
  }
 }
