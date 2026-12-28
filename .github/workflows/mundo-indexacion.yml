@@ -1,0 +1,40 @@
+name: "Mundos: qué páginas tiene Google"
+# 28/12/2026: la misma inspección de URL que NEXUS (univ/indexacion.py) para otro mundo, a mano. Solo lectura.
+on:
+  workflow_dispatch:
+    inputs:
+      host: { description: 'subdominio', default: 'mind.aurzane.com' }
+      limite: { description: 'URL a inspeccionar', default: '250' }
+permissions: { contents: write }
+concurrency: univ-indexacion
+jobs:
+  inspeccionar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SG_KEY: ${{ secrets.SG_KEY }}
+      SG_HOST: ${{ secrets.SG_HOST }}
+      SG_USER: ${{ secrets.SG_USER }}
+      SG_PORT: ${{ secrets.SG_PORT }}
+      SG_PASS: ${{ secrets.SG_PASS }}
+      HOST: ${{ inputs.host }}
+      LIMITE: ${{ inputs.limite }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
+          if [ -n "$SG_PASS" ]; then ssh-keygen -p -P "$SG_PASS" -N "" -f ~/.ssh/id >/dev/null; fi
+          echo "SSH=ssh -i $HOME/.ssh/id -p ${SG_PORT:-18765} -o StrictHostKeyChecking=accept-new -o ConnectTimeout=40" >> $GITHUB_ENV
+          echo "SG_DEST=$SG_USER@$SG_HOST" >> $GITHUB_ENV
+      - run: python3 -u univ/indexacion.py
+      - name: Inventario del mundo en el servidor
+        run: |
+          N=$(echo "$HOST" | cut -d. -f1)
+          $SSH $SG_DEST "cd www/$HOST/public_html && find . -name 'index.html' -not -path './eliminar/*' | sed 's#/index.html##' | awk -F/ '{print \$2}' | sort | uniq -c | sort -rn; echo TOTAL \$(find . -name '*.html' -not -path './eliminar/*' | wc -l)" > calidad/inventario_$N.txt || true
+          cat calidad/inventario_$N.txt | head -60
+      - if: always()
+        run: |
+          git config user.name aurzane-bot; git config user.email bot@aurzane.com
+          git add calidad/indexacion_* calidad/gsc_* calidad/inventario_* 2>/dev/null; git commit -qm "Mundos: estado en Google" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
