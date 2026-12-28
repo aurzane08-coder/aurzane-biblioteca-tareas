@@ -23,6 +23,8 @@ jobs:
       MOTOR: ${{ inputs.motor || 'gemini' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Última versión (otra pasada pudo guardar audios mientras esta esperaba)
+        run: git pull -q --rebase origin main
       - name: Conexión al servidor
         run: |
           mkdir -p ~/.ssh && printf '%s\n' "$SG_KEY" | tr -d '\r' > ~/.ssh/id && chmod 600 ~/.ssh/id
