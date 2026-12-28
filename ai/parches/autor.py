@@ -212,18 +212,22 @@ for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzan
         if '1033-2023-2618464' in t: quedan += 1; print('  sigue el número en', ruta.replace(base, ''))
 print('autor:', n, '· páginas que aún muestran el número:', quedan)
 
-# 5. (29/12/2026, Adrian: «quita esos datos que no son importantes y puede ser riesgoso») el aviso legal ya no muestra
-#    el NIE ni la dirección exacta: queda el nombre, la ciudad y el correo.
-RX_NIE = re.compile(r'\s*<li><strong>NIE/NIF:</strong>[^<]*</li>')
-RX_DOM = re.compile(r'<li><strong>Domicilio:</strong>[^<]*</li>')
+# 5. (29/12/2026, Adrian: «quita esos datos que no son importantes y puede ser riesgoso») el aviso legal y la privacidad ya no
+#    muestran el NIE ni la dirección exacta: queda el nombre, la ciudad y el correo. Sin copiar aquí ningún dato personal.
+RX_NIE_TOK = re.compile(r'\b[XYZ]\d{7}[A-HJ-NP-TV-Z]\b')
+RX_LI = re.compile(r'\s*<li>(?:(?!</li>).){0,200}?(?:NIE/NIF|NIE:|NIF:|ID number)(?:(?!</li>).){0,200}?</li>', re.S | re.I)
+RX_ETQ = re.compile(r',?\s*(?:con\s+|with\s+)?(?:NIE/NIF|NIE|NIF)\s*(?:n\.?\s?º\s*)?:?\s*(?:<[^>]+>\s*)*(?=[XYZ]\d{7})', re.I)
+RX_DOM = re.compile(r'(<strong>(?:Domicilio|Dirección|Address):</strong>)[^<]*', re.I)
+RX_CALLE = re.compile(r'(?:Avenida|Avda\.?|Calle|C/)\s[^,<]{2,40},\s*\d{1,4}[^,<]{0,12},\s*(?:\d{5}\s+)?(?=Salamanca)')
 n['datos_personales'] = 0
 for web in ['aurzane.com', 'mind.aurzane.com', 'nexus.aurzane.com', 'live.aurzane.com', 'learn.aurzane.com', 'build.aurzane.com', 'ovp.aurzane.com']:
     raiz = os.path.join(base, web, 'public_html')
     if not os.path.isdir(raiz): continue
     for ruta in recorrer(raiz):
         s = open(ruta, encoding='utf-8', errors='ignore').read()
-        if 'NIE/NIF' not in s and 'Avenida de Portugal' not in s: continue
-        t = RX_DOM.sub('<li><strong>Ciudad:</strong> Salamanca (España)</li>', RX_NIE.sub('', s))
-        if t != s: n['datos_personales'] += guardar(web, ruta, t)
-        if 'Z5464099V' in t or 'Avenida de Portugal' in t: print('  siguen datos personales en', ruta.replace(base, ''))
+        if not RX_NIE_TOK.search(s) and not RX_CALLE.search(s): continue
+        t = RX_LI.sub('', s); t = RX_ETQ.sub('', t); t = RX_NIE_TOK.sub('', t); t = RX_CALLE.sub('', t)
+        t = RX_DOM.sub(lambda m: m.group(1) + ' Salamanca (España)', t)
+        if t != s: n['datos_personales'] += 1; guardar(web, ruta, t)
+        if RX_NIE_TOK.search(t) or RX_CALLE.search(t): print('  siguen datos personales en', ruta.replace(base, ''))
 print('datos personales quitados en', n['datos_personales'], 'páginas')
