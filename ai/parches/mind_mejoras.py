@@ -127,22 +127,21 @@ body:has(section[data-az="mind-tests"]) a.pz-promo{display:none!important}
 .az-evo-btn{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:9px 20px;border-radius:999px;background:linear-gradient(120deg,#2457B0,#5a4ac2);color:#fff!important;font-weight:700;font-size:.88rem;text-decoration:none;box-shadow:0 12px 24px -14px #2457B0}
 .az-evo-btn::after{content:"";width:7px;height:7px;border-top:2px solid #fff;border-right:2px solid #fff;transform:rotate(45deg)}
 [data-tema="oscuro"] .az-evo{background:linear-gradient(160deg,rgba(28,40,37,.95),rgba(36,87,176,.14));color:#A9C6F5}
-details.az-pleg,details.az-pleg:not([open]){-webkit-mask-image:none!important;mask-image:none!important;max-height:none!important}
-details.az-pleg{max-width:1200px;margin:0 auto 26px;border-radius:22px;background:linear-gradient(150deg,rgba(255,255,255,.92),rgba(169,198,245,.16));border:1px solid rgba(36,87,176,.14);box-shadow:0 24px 50px -38px rgba(20,50,110,.7);overflow:hidden}
-details.az-pleg>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:18px 26px;position:relative}
-details.az-pleg>summary::-webkit-details-marker{display:none}
-details.az-pleg>summary::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,#2457B0,#6A41C4)}
-.az-pleg-t b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.45rem;color:var(--text)}
-.az-pleg-t small{display:block;margin-top:2px;font-size:.88rem;color:var(--text-dim)}
-.az-pleg-i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(130deg,#2457B0,#6A41C4);box-shadow:0 10px 20px -12px #2457B0;transition:transform .25s ease}
-.az-pleg-i::after{content:"";width:9px;height:9px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:translateY(-2px) rotate(45deg)}
-details.az-pleg[open]>summary .az-pleg-i{transform:rotate(180deg)}
-details.az-pleg[open]>summary{border-bottom:1px solid rgba(36,87,176,.1)}
-details.az-pleg>section,details.az-pleg>.filter-bar{margin-left:22px!important;margin-right:22px!important}
-details.az-pleg>section:first-of-type{margin-top:22px!important}
-details.az-pleg>summary:focus-visible{outline:3px solid #A9C6F5;outline-offset:-3px}
-[data-tema="oscuro"] details.az-pleg{background:linear-gradient(150deg,rgba(28,40,37,.95),rgba(36,87,176,.12));border-color:rgba(255,255,255,.08)}
-@media(prefers-reduced-motion:reduce){.az-pleg-i{transition:none}}
+details.az-desp{max-width:1200px;margin:0 auto 26px;border-radius:22px;background:linear-gradient(150deg,rgba(255,255,255,.92),rgba(169,198,245,.16));border:1px solid rgba(36,87,176,.14);box-shadow:0 24px 50px -38px rgba(20,50,110,.7);overflow:hidden}
+details.az-desp>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:18px 26px;position:relative}
+details.az-desp>summary::-webkit-details-marker{display:none}
+details.az-desp>summary::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,#2457B0,#6A41C4)}
+.az-desp-t b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.45rem;color:var(--text)}
+.az-desp-t small{display:block;margin-top:2px;font-size:.88rem;color:var(--text-dim)}
+.az-desp-i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(130deg,#2457B0,#6A41C4);box-shadow:0 10px 20px -12px #2457B0;transition:transform .25s ease}
+.az-desp-i::after{content:"";width:9px;height:9px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:translateY(-2px) rotate(45deg)}
+details.az-desp[open]>summary .az-desp-i{transform:rotate(180deg)}
+details.az-desp[open]>summary{border-bottom:1px solid rgba(36,87,176,.1)}
+details.az-desp>section,details.az-desp>.filter-bar{margin-left:22px!important;margin-right:22px!important}
+details.az-desp>section:first-of-type{margin-top:22px!important}
+details.az-desp>summary:focus-visible{outline:3px solid #A9C6F5;outline-offset:-3px}
+[data-tema="oscuro"] details.az-desp{background:linear-gradient(150deg,rgba(28,40,37,.95),rgba(36,87,176,.12));border-color:rgba(255,255,255,.08)}
+@media(prefers-reduced-motion:reduce){.az-desp-i{transition:none}}
 .az-mp3-c{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:18px;align-items:center;padding:22px 24px;border-radius:22px;color:#F2F5F3;background:radial-gradient(70% 120% at 100% 0%,rgba(169,198,245,.28),transparent 60%),radial-gradient(60% 120% at 0% 100%,rgba(201,178,247,.22),transparent 60%),linear-gradient(135deg,#12251F,#1b2f4a);box-shadow:0 26px 50px -34px rgba(10,20,40,.9)}
 .az-mp3-t{display:flex;gap:14px;align-items:center}
 .az-mp3-t h2{margin:0 0 4px!important;font-family:'Bodoni Moda',serif;font-weight:400;font-size:1.4rem!important;color:#F7F4EC!important}
@@ -449,7 +448,7 @@ def plegar(s, ini_id, fin_id, clave, titulo, sub):
     if f'data-az="pleg-{clave}"' in s: return s
     a = s.find(f'<section id="{ini_id}"'); b = s.find(f'<section id="{fin_id}"')
     if a < 0 or b < 0 or b < a: return s
-    return (s[:a] + f'<details class="az-pleg" data-az="pleg-{clave}"><summary><span class="az-pleg-t"><b>{titulo}</b><small>{sub}</small></span><span class="az-pleg-i" aria-hidden="true"></span></summary>\n'
+    return (s[:a] + f'<details class="az-desp" data-az="pleg-{clave}"><summary><span class="az-desp-t"><b>{titulo}</b><small>{sub}</small></span><span class="az-desp-i" aria-hidden="true"></span></summary>\n'
             + s[a:b] + '</details>\n\n      ' + s[b:])
 
 
@@ -490,6 +489,7 @@ for ruta in paginas:
     if ruta.endswith('public_html/index.html'):
         s = inicio_extra(tests_inicio(s))
         # 28/12/2026 (Adrian): portada más corta; artículos y programas para colegios en desplegables
+        s = s.replace('<details class="az-pleg" data-az="pleg-', '<details class="az-desp" data-az="pleg-').replace('class="az-pleg-t"', 'class="az-desp-t"').replace('class="az-pleg-i"', 'class="az-desp-i"')   # antes se llamaba como el plegado común
         s = plegar(s, 'topicsSection', 'toolSection', 'articulos', 'Artículos e investigación', 'Categorías, artículos recientes y fuentes científicas, con buscador')
         s = plegar(s, 'programasSection', 'crossWorldSection', 'programas', 'Orientación vocacional para colegios', 'Programas para cursos completos, con informe por estudiante')
         s = re.sub(r'<script data-az="pleg-js">.*?</script>\n?', '', s, flags=re.S)
