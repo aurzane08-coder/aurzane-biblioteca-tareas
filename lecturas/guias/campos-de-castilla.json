@@ -1,0 +1,136 @@
+{
+ "anio": "1912",
+ "genero": "poesía",
+ "movimiento": "Generación del 98",
+ "breve": "Campos de Castilla es una obra poética fundamental que retrata la meseta española desde la mirada profunda y melancólica de Antonio Machado. El poemario comienza describiendo los paisajes áridos, duros y austeros de Soria, donde el autor vivió una etapa vital muy significativa. A través de la contemplación de la tierra castellana, el poeta reflexiona sobre el pasado glorioso de España, su decadencia actual y la necesidad de un despertar moral y cultural. Con el paso de los textos, la obra evoluciona y refleja el dolor personal tras la enfermedad y muerte de su joven esposa Leonor, mostrando una profunda transformación emocional. El libro finaliza con una mirada hacia el futuro y hacia otras tierras como Andalucía, dejando una sensación agridulce de pérdida, pero también de esperanza en la renovación de las personas y de la sociedad.",
+ "partes": [
+  {
+   "titulo": "Los paisajes de Soria",
+   "texto": "Esta primera sección inicial de la obra muestra la llegada del autor a tierras castellanas y su fascinación por el paisaje sobrio. A través de descripciones detalladas de los campos, los montes y el río Duero, Machado vincula el territorio físico con el alma de sus habitantes. No hay una idealización romántica, sino una visión realista de la dureza de la vida rural, marcada por la pobreza, el silencio y el paso inexorable del tiempo en una región olvidada."
+  },
+  {
+   "titulo": "Reflexiones sobre España",
+   "texto": "Aquí el poeta adopta una postura crítica y dolorida frente a la situación histórica del país. Analiza los contrastes entre la España vieja, aferrada a tradiciones muertas y anclada en el pasado, y la necesidad urgente de una transformación profunda. Machado plantea que el verdadero problema nacional es moral y cultural, exigiendo un esfuerzo colectivo para superar la ignorancia y construir un futuro más próspero y consciente de su propia identidad."
+  },
+  {
+   "titulo": "Elegías a Leonor",
+   "texto": "Esta parte central agrupa los poemas más íntimos y desgarradores escritos a raíz de la enfermedad y fallecimiento de su esposa Leonor en Soria. El tono cambia radicalmente hacia la tragedia personal, el dolor por la ausencia y la conciencia de la propia mortalidad. El paisaje soriano, que antes era solo motivo de contemplación estética, se convierte ahora en el escenario del duelo, impregnado de un recuerdo constante y doloroso que marca para siempre la sensibilidad del poeta."
+  },
+  {
+   "titulo": "Proverbios y cantares",
+   "texto": "Consiste en una serie de composiciones breves, de estructura casi proverbial o popular, que funcionan como pequeñas píldoras de sabiduría reflexiva. En estos textos, Machado aborda cuestiones universales como el sentido de la vida, la fugacidad del tiempo, la importancia del autoconocimiento y la falsedad de las apariencias. Son poemas muy recordados por su capacidad de resumir en pocos versos dilemas éticos y existenciales profundos que invitan al lector a pensar."
+  },
+  {
+   "titulo": "Lejanías y el Ebro",
+   "texto": "La sección final muestra el abandono definitivo de Soria tras la tragedia y el traslado del poeta hacia otras tierras, en concreto hacia Baeza, en Andalucía. En estos poemas se observa una reconciliación parcial con el paisaje andaluz, aunque persiste la melancolía por lo perdido. La obra concluye con reflexiones sobre el destino personal, la vejez y la persistencia de la memoria, cerrando un ciclo vital marcado por el sufrimiento y la madurez interior."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "El propio poeta",
+   "texto": "Es la voz lírica central y el observador de todo lo que ocurre en el poemario. Evoluciona desde un viajero curioso que contempla el paisaje exterior hasta un hombre profundamente marcado por el dolor del luto y la madurez existencial."
+  },
+  {
+   "nombre": "Leonor Izquierdo",
+   "texto": "Esposa joven del autor, cuya presencia física ilumina los poemas de Soria y cuya ausencia posterior genera el núcleo más trágico y emotivo de la obra. Representa la juventud, el amor puro y la dolorosa fragilidad de la vida."
+  },
+  {
+   "nombre": "El hombre castellano",
+   "texto": "Figura colectiva que representa al habitante rural de la meseta. Se caracteriza por su silencio, su estoicismo ante la dureza del clima y la tierra, y una mezcla de resignación y dignidad ancestral que el autor analiza con respeto."
+  },
+  {
+   "nombre": "La España de la época",
+   "texto": "Personificación abstracta pero central en los análisis del autor. Es una entidad dual que oscila entre el orgullo de un pasado histórico heroico y la triste realidad presente de atraso, egoísmo y decadencia intelectual."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El paisaje como reflejo del alma",
+   "texto": "Para el autor, la naturaleza no es un simple decorado estético, sino un espejo donde se proyectan los sentimientos, la historia y la psicología de los habitantes de la tierra. Los campos áridos de Castilla simbolizan tanto la dureza del territorio como la sequía espiritual de sus gentes, conectando lo geográfico con lo emocional."
+  },
+  {
+   "tema": "La crisis de España y el patriotismo crítico",
+   "texto": "Influenciado por su pertenencia a la Generación del 98, el poeta analiza con dolor y preocupación la decadencia del país tras el desastre colonial. Su postura rechaza el nacionalismo hueco y aboga por un examen de conciencia nacional, valorando el esfuerzo, la cultura y la autenticidad frente a la retórica vacía."
+  },
+  {
+   "tema": "El tiempo y la memoria",
+   "texto": "El paso inexorable del tiempo es una constante obsesión existencial en los versos. La memoria funciona como el único refugio posible para recuperar lo perdido, especialmente el recuerdo de los seres queridos y los momentos felices, confrontando al ser humano con su propia finitud."
+  },
+  {
+   "tema": "El dolor y la pérdida personal",
+   "texto": "La enfermedad y muerte temprana de su esposa marcan un punto de inflexión radical en la obra. El sufrimiento deja de ser una reflexión teórica sobre el país para convertirse en una experiencia íntima y desgarradora que transforma la visión del mundo del poeta."
+  }
+ ],
+ "contexto": "La obra se publica en 1912, en un momento convulsivo para España tras la pérdida de las últimas colonias en 1898. Este trauma histórico generó en los intelectuales de la época una profunda necesidad de replantearse la identidad nacional, la educación y el futuro del país. Antonio Machado, como profesor y poeta, vivió de cerca esta realidad intelectual, combinando su estancia en Soria con su contacto con la Institución Libre de Enseñanza. Comprender este trasfondo de crisis social y desorientación colectiva es fundamental para entender por qué el poemario oscila constantemente entre la crítica sociopolítica y la introspección melancólica más absoluta.",
+ "estilo": "El estilo de la obra destaca por su sobriedad, sencillez formal y rechazo del exceso retórico modernista inicial. Machado utiliza formas métricas tradicionales como romances y silvas, empleando un lenguaje claro, directo y cargado de símbolos recurrentes como el camino, el agua, la tarde o la noria. El tono predominante es la elegía y la reflexión filosófica, donde el poeta dialoga consigo mismo y con el lector mediante un estilo reflexivo, musical y profundamente humano que busca la emoción sincera.",
+ "psico": "Desde la perspectiva de la psicología basada en la evidencia, la obra ilustra con gran precisión el proceso de duelo adaptativo frente a una pérdida traumática, como la muerte de un ser querido. El autor transita por las diferentes fases del dolor emocional, desde la negación y la tristeza profunda hasta la aceptación y la integración del recuerdo en su narrativa vital. Asimismo, muestra cómo la conexión con la naturaleza y la expresión creativa actúan como mecanismos eficaces de regulación emocional y resiliencia ante situaciones de crisis existencial.",
+ "examen": [
+  [
+   "¿Qué importancia tiene el paisaje de Soria en el poemario?",
+   "El paisaje no es un simple elemento decorativo, sino un reflejo del alma castellana y del estado anímico del poeta. Simboliza la dureza, la austeridad y la decadencia, pero también sirve como espacio para la introspección y el diálogo íntimo con sus propios recuerdos y dolores."
+  ],
+  [
+   "Explica cómo se refleja la crisis de la Generación del 98 en la obra.",
+   "Se manifiesta a través de una mirada crítica hacia el atraso histórico y cultural de España. El autor rechaza el patriotismo vanidoso y analiza las causas de la decadencia nacional, abogando por un despertar moral y educativo que recupere la autenticidad del pueblo."
+  ],
+  [
+   "¿Qué supuso la muerte de Leonor para la temática de los poemas?",
+   "Marcó un punto de inflexión radical, desplazando el peso de la obra desde la preocupación sociopolítica hacia el dolor íntimo, la elegía y la conciencia de la mortalidad. El recuerdo de su esposa se convierte en el núcleo emocional de las composiciones posteriores."
+  ],
+  [
+   "¿Qué características formales definen el estilo de Antonio Machado en este libro?",
+   "Destaca por su sencillez formal, el uso de la sobriedad expresiva frente al exceso decorativo, el empleo de símbolos universales como el camino o la tarde, y la utilización de formas tradicionales como el romance y composiciones breves de carácter proverbial."
+  ],
+  [
+   "¿Qué representan los poemas agrupados bajo el título Proverbios y cantares?",
+   "Son composiciones breves y reflexivas que condensan la filosofía vital del autor. En ellos se abordan temas universales como el paso del tiempo, la falsedad de las apariencias, la búsqueda de la verdad y la ética personal ante la existencia."
+  ],
+  [
+   "¿Cómo evoluciona el autor a lo largo de las diferentes secciones del libro?",
+   "Evoluciona desde la contemplación exterior de los paisajes castellanos y la crítica social hasta la tragedia personal del luto, finalizando con una etapa de madurez melancólica y distanciamiento geográfico hacia tierras andaluzas tras el dolor vivido en Soria."
+  ]
+ ],
+ "actividades": [
+  "Elige uno de los poemas breves de Proverbios y cantares y redacta un párrafo explicando qué lección vital intenta transmitir el autor.",
+  "Compara las descripciones iniciales de los campos de Soria con la visión que el poeta ofrece del ser humano castellano en los mismos textos.",
+  "Investiga el contexto histórico del año 1898 en España y redacta tres líneas conectándolo con la actitud crítica de la Generación del 98.",
+  "Busca los símbolos más frecuentes utilizados por Machado en sus versos, como el camino o la tarde, y explica qué significan para él."
+ ],
+ "hoja": [
+  "¿De qué manera crees que el entorno físico en el que vivimos puede influir en nuestro estado de ánimo y en nuestra forma de ver la vida, tal como le ocurre al autor con Castilla?",
+  "Reflexiona sobre el concepto del dolor y la pérdida en tu propia experiencia. ¿Consideras que recordar lo que ya no está ayuda a superar el sufrimiento o prolonga la tristeza?",
+  "¿Qué opinas de la crítica que hace la Generación del 98 a la sociedad de su época? ¿Crees que hoy en día seguimos cometiendo errores similares como país?",
+  "Analiza el papel de la poesía como herramienta psicológica para expresar emociones complejas que a menudo nos cuesta verbalizar en la vida cotidiana.",
+  "¿Qué significa para ti la idea del camino como metáfora de la vida humana, un tema tan recurrente en la obra de este poeta?",
+  "Valora la importancia de conservar la memoria histórica y personal frente al olvido y la prisa de la sociedad moderna actual."
+ ],
+ "faq": [
+  [
+   "resumen de campos de castilla",
+   "Es una obra poética que retrata la meseta española y combina la crítica sobre la decadencia histórica del país con la expresión del dolor personal tras la muerte de su esposa Leonor, mostrando una evolución desde la descripción paisajística hasta la profunda reflexión existencial."
+  ],
+  [
+   "retrato campos de castilla analisis",
+   "El poema Retrato es una composición autobiográfica donde el autor hace balance de su vida, su formación espiritual, sus influencias literarias y su rechazo a la vanidad, presentándose como un hombre sencillo, melancólico y profundamente vinculado a su tierra y a su tiempo."
+  ],
+  [
+   "poema xxix de campos de castilla analisis",
+   "El poema XXIX, conocido popularmente como A orillas del Duero, contrasta la grandeza histórica del pasado castellano con la pobreza, la apatía y la tristeza del presente, criticando duramente la situación social de España mientras describe con realismo el paisaje soriano."
+  ],
+  [
+   "campos de castilla poema xv analisis",
+   "El poema XV, titulado A un olmo seco, utiliza la imagen de un árbol viejo, medio podrido por el tiempo y al que le brota una última rama verde, como una metáfora esperanzadora sobre la posibilidad de regeneración ante la enfermedad y la cercanía de la muerte."
+  ]
+ ],
+ "t": "Campos de Castilla",
+ "t_en": "Campos de Castilla",
+ "a": "Antonio Machado",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-29"
+}
