@@ -2196,3 +2196,5 @@
 2026-12-29,1,mastodon,test-bienestar,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
 2026-12-29,1,instagram,calc-reforma,ok,18150201883613309
 2026-12-29,1,facebook,test-autoestima,ok,1993318638476024
+2026-12-29,1,telegram,calc-sueldo,ok,353
+2026-12-29,1,mastodon,test-bienestar,ok,https://mastodon.social/@auzane/117869105136661407
