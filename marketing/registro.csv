@@ -2191,3 +2191,8 @@
 2026-12-28,2,pinterest,crea-l06-16,feed,
 2026-12-28,9,tiktok,frase-802419d2,ok,v_inbox_file~v2.7724462948571285505 (borrador en la bandeja de TikTok: la app aún no está auditada; publícalo desde la app)
 2026-12-28,9,youtube,frase-db9083d5,ok,https://youtu.be/wkCeEorJx5A
+2026-12-29,1,telegram,calc-sueldo,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2026-12-29,1,bluesky,curso-neuro,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n5sdggsa252l
+2026-12-29,1,mastodon,test-bienestar,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2026-12-29,1,instagram,calc-reforma,ok,18150201883613309
+2026-12-29,1,facebook,test-autoestima,ok,1993318638476024
