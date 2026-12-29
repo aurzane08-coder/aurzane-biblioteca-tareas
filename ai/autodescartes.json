@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-29",
+  "id": "oa-W7239415169",
+  "tipo": "libro",
+  "titulo": "Psicología, educación y sostenibilidad: Aportes para la Agenda 2030",
+  "url": "https://doi.org/10.36677/psicologia.sostenibilidad",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 application/pdf https://ri.uaemex.mx/bitstream/20.500.11799/144916/3/Psicologia_final_17_12_26_ok.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
   "id": "ia-behavioral-therapy-techniques-2027-clinician-practice-catalog",
   "tipo": "libro",
   "titulo": "2027 Evidence-Based Behavioral Therapy Clinical Reference & Group Practice Toolkit Catalog (CBT, DBT, ACT, MI, SFBT)",
@@ -3235,17 +3246,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion/psicologia-aprendizaje-motivacion.p"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "pmc-PMC13814353",
-  "tipo": "estudio",
-  "titulo": "Beyond Anti-aging: A Resilience-Centered Framework for Skin Longevity and the Emerging Role of Topical Adaptogens",
-  "url": "https://europepmc.org/article/PMC/PMC13814353",
-  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13814353.1/PMC13814353.1.pdf"
   ]
  }
 ]
