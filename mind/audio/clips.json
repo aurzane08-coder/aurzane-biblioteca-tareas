@@ -201,5 +201,82 @@
   "voz": "Achernar",
   "seg": 7.4,
   "tempo": 0.9
+ },
+ "2d092dd9bcda": {
+  "texto": "¿Qué sonidos hay? Quizá el mar, el viento, silencio. Escúchalos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.1,
+  "tempo": 0.9
+ },
+ "6fe0fb97fd92": {
+  "texto": "¿A qué huele? ¿Qué temperatura hace? Nota el aire en la piel.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 4.7,
+  "tempo": 0.9
+ },
+ "e63236078029": {
+  "texto": "Nota lo que tocan tus manos y tus pies. Siente el suelo de ese lugar.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.1,
+  "tempo": 0.9
+ },
+ "a5848d503467": {
+  "texto": "Fíjate en cómo se siente tu cuerpo aquí: tranquilo, seguro. Quédate con esa sensación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.5,
+  "tempo": 0.9
+ },
+ "0dca717daf3f": {
+  "texto": "Ponle un nombre a este lugar, una palabra. Esa palabra te ayudará a volver cuando lo necesites.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.2,
+  "tempo": 0.9
+ },
+ "5e0bc289e4ce": {
+  "texto": "Despídete por ahora del lugar, sabiendo que puedes volver. Respira hondo, mueve los dedos y abre los ojos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.9,
+  "tempo": 0.9
+ },
+ "f027c32fc97b": {
+  "texto": "Piensa en una situación que te esté haciendo sufrir ahora, no la más grave.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.5,
+  "tempo": 0.9
+ },
+ "ecae1a57cf5f": {
+  "texto": "Trae a la mente esa situación. Nota dónde la sientes en el cuerpo.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.2,
+  "tempo": 0.9
+ },
+ "7fcf1232a81a": {
+  "texto": "Di por dentro: esto es un momento difícil. Esto duele. Reconocerlo ya es amable.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.1,
+  "tempo": 0.9
+ },
+ "25f3786f8fc5": {
+  "texto": "Ahora recuerda: el sufrimiento forma parte de la vida. No estoy solo, a otras personas les pasa lo mismo.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 10.0,
+  "tempo": 0.9
+ },
+ "b4ec5cecd797": {
+  "texto": "Pon una mano en el pecho o en otra parte que te resulte reconfortante. Nota el calor de la mano.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.5,
+  "tempo": 0.9
  }
 }
