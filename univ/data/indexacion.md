@@ -1,21 +1,21 @@
-# NEXUS en Google: qué páginas están indexadas (28/12/2026)
+# NEXUS en Google: qué páginas están indexadas (29/12/2026)
 
-9678 páginas en los sitemaps. Revisadas una a una con la inspección de URL de Search Console: 752 (hoy 574).
+10138 páginas en los sitemaps. Revisadas una a una con la inspección de URL de Search Console: 1330 (hoy 574).
 
 | Tipo | Páginas | Revisadas | Indexadas | Rastreadas sin indexar | Descubiertas sin rastrear | Otras |
 |---|---|---|---|---|---|---|
-| Fichas en español | 5366 | 85 | 8 (9 %) | 13 (15 %) | 7 (8 %) | 57 |
-| Ciudades | 1892 | 115 | 6 (5 %) | 11 (9 %) | 72 (62 %) | 26 |
-| Fichas en inglés | 1288 | 93 | 0 (0 %) | 0 (0 %) | 78 (83 %) | 15 |
-| Páginas en portugués | 542 | 93 | 0 (0 %) | 0 (0 %) | 75 (80 %) | 18 |
-| Notas de corte | 276 | 126 | 1 (0 %) | 108 (85 %) | 12 (9 %) | 5 |
-| Países | 201 | 127 | 4 (3 %) | 24 (18 %) | 75 (59 %) | 24 |
+| Fichas en español | 5751 | 187 | 19 (10 %) | 25 (13 %) | 11 (5 %) | 132 |
+| Ciudades | 1950 | 217 | 7 (3 %) | 23 (10 %) | 116 (53 %) | 71 |
+| Fichas en inglés | 1305 | 196 | 0 (0 %) | 0 (0 %) | 145 (73 %) | 51 |
+| Páginas en portugués | 542 | 191 | 0 (0 %) | 0 (0 %) | 140 (73 %) | 51 |
+| Notas de corte | 276 | 225 | 2 (0 %) | 191 (84 %) | 23 (10 %) | 9 |
+| Países | 201 | 201 | 8 (3 %) | 39 (19 %) | 114 (56 %) | 40 |
 | Otras | 110 | 110 | 0 (0 %) | 5 (4 %) | 13 (11 %) | 92 |
 | Carreras y guías | 3 | 3 | 0 (0 %) | 0 (0 %) | 0 (0 %) | 3 |
 
 ## Estados tal como los da Google
 
-- Discovered - currently not indexed: 332
-- URL is unknown to Google: 240
-- Crawled - currently not indexed: 161
-- Submitted and indexed: 19
+- Discovered - currently not indexed: 562
+- URL is unknown to Google: 449
+- Crawled - currently not indexed: 283
+- Submitted and indexed: 36
