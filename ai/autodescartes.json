@@ -1,5 +1,24 @@
 [
  {
+  "fecha": "2026-12-29",
+  "id": "cur-2d802fa22a",
+  "tipo": "curiosidad",
+  "titulo": "¿El estrés es malo para ti o depende de cómo lo mires?",
+  "url": "https://mind.aurzane.com/",
+  "motivo": "La verificación encontró un error: El estudio original de Keller (2012) halló un aumento del riesgo de muerte solo en quienes combinaban estrés alto *y* la creencia de que era perjudicial, no solo por tener esa creencia."
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-10.-estudios-de-victimologia-infantojuvenil-una-entrevista-a-noemi-pereda",
+  "tipo": "libro",
+  "titulo": "Estudios De Victimología Infantojuvenil, Una Entrevista A Noemí Pereda",
+  "url": "https://archive.org/details/10.-estudios-de-victimologia-infantojuvenil-una-entrevista-a-noemi-pereda",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/10.-estudios-de-victimologia-infantojuvenil-una-entrevista-a-noemi-pereda/10.%20%"
+  ]
+ },
+ {
   "fecha": "2026-12-28",
   "id": "ia-nasser-ibn-dawood-book-041-en",
   "tipo": "libro",
@@ -3229,28 +3248,6 @@
   "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13814353.1/PMC13814353.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-learn-trading-hisham-ramadan",
-  "tipo": "libro",
-  "titulo": "Learn Trading",
-  "url": "https://archive.org/details/learn-trading-hisham-ramadan",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/learn-trading-hisham-ramadan/Learn%20Trading.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-conductismo-cognitivismo-constructivismo-conectivismo-educac",
-  "tipo": "libro",
-  "titulo": "Del conductismo, cognitivismo y constructivismo al conectivismo para la educación",
-  "url": "https://archive.org/details/aurzane-bib-conductismo-cognitivismo-constructivismo-conectivismo-educac",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-juridica-septiembre-2014/psicologia-juridica-septiembre-20"
   ]
  }
 ]

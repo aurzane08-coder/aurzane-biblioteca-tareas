@@ -50,38 +50,10 @@
   "fw-2d2089cbaf",
   "cita-8f83d66dac",
   "fw-6b1b1fad29",
-  "fw-db72b97940"
+  "fw-db72b97940",
+  "fw-ea2e48448f"
  ],
  "dias": {
-  "2026-11-28": {
-   "fecha": "2026-11-28",
-   "frase": {
-    "texto": "No hay nada más raro en el mundo que una persona a la que siempre podamos tolerar.",
-    "autor": "Giacomo Leopardi",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-d61ef67e58",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Funciona la realidad virtual contra la ansiedad?",
-    "texto": "La terapia de exposición con realidad virtual ayuda a tratar trastornos de ansiedad y trauma. Este estudio analiza cómo la tecnología permite recrear situaciones temidas en un entorno controlado. Así, el cerebro puede procesar el miedo de forma gradual sin riesgos reales.",
-    "fuente": "Frontiers in Digital Health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13793872/"
-   },
-   "ejercicio": {
-    "titulo": "Visualización guiada del lugar seguro (5 min)",
-    "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/"
-   },
-   "test": {
-    "titulo": "Test de hábitos saludables gratis (SLIQ)",
-    "url": "https://live.aurzane.com/test-de-habitos/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/1490790.mp3",
-    "credito": "«.tape», olimposunrise (Jamendo), CC BY"
-   }
-  },
   "2026-11-29": {
    "fecha": "2026-11-29",
    "frase": {
@@ -950,6 +922,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/1721196.mp3",
     "credito": "«Splendor In The Grass - Lenny Wiles Lionstar», Lenny Wiles Lionstar GALAXY BANDSTAND (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-29": {
+   "fecha": "2026-12-29",
+   "frase": {
+    "texto": "El tiempo no duerme los grandes dolores, pero sí los adormece.",
+    "autor": "George Sand",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-ea2e48448f",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Repasas lo que estudias antes de dormir?",
+    "texto": "Dormir consolida lo que aprendes pasando la información de la memoria a corto plazo a la de largo plazo. Durante el sueño, el cerebro repasa de forma inconsciente los conocimientos adquiridos. Este proceso de consolidación nocturna afianza los recuerdos para que no se olviden fácilmente.",
+    "fuente": "Stickgold, 2005",
+    "url": "https://mind.aurzane.com/"
+   },
+   "ejercicio": {
+    "titulo": "Visualización guiada del lugar seguro (5 min)",
+    "url": "https://mind.aurzane.com/ejercicios/lugar-seguro/"
+   },
+   "test": {
+    "titulo": "Test de bienestar emocional WHO-5 gratis",
+    "url": "https://live.aurzane.com/test-de-bienestar/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/1613588.mp3",
+    "credito": "«VolexTagamine - Violin (StepOne, music2000, ps1)», VolexOne (Jamendo), CC BY"
    }
   }
  }
