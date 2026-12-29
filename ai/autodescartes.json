@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-29",
+  "id": "ia-kabad-ebook-english",
+  "tipo": "libro",
+  "titulo": "The Kabad (English)",
+  "url": "https://archive.org/details/kabad-ebook-english",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 41 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/kabad-ebook-english/Kabad%20ebook%20-%20English.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
   "id": "oa-W7239415169",
   "tipo": "libro",
   "titulo": "Psicología, educación y sostenibilidad: Aportes para la Agenda 2030",
@@ -3235,17 +3246,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021/psicologia-aprendiz"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-psicologia-aprendizaje-motivacion",
-  "tipo": "libro",
-  "titulo": "Los procesos de aprendizaje y motivación",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-aprendizaje-motivacion",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion/psicologia-aprendizaje-motivacion.p"
   ]
  }
 ]
