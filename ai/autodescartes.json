@@ -1,6 +1,72 @@
 [
  {
   "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v14-n1-2025-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 14 No. 1 (2025) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v14-n1-2025-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 14 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v14-n1-2025-20261229/RoP_2025_v14n1_article97.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v13-n1-2024-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 13 No. 1 (2024) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v13-n1-2024-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v13-n1-2024-20261229/RoP_2024_v13n1_article78.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v12-n1-2023-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 12 No. 1 (2023) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v12-n1-2023-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v12-n1-2023-20261229/RoP_2023_v12n1_article61.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v11-n1-2022-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 11 No. 1 (2022) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v11-n1-2022-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 10 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v11-n1-2022-20261229/RoP_2022_v11n1_article45.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v10-n1-2021-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 10 No. 1 (2021) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v10-n1-2021-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 13 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v10-n1-2021-20261229/RoP_2021_v10n1_article22.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "ia-review-of-psychopedagogy-v15-n1-2026-20261229",
+  "tipo": "libro",
+  "titulo": "Review of Psychopedagogy, Vol. 15 No. 1 (2026) (archival copy, 29 December 2026)",
+  "url": "https://archive.org/details/review-of-psychopedagogy-v15-n1-2026-20261229",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/review-of-psychopedagogy-v15-n1-2026-20261229/RoP_2026_v15n1_article120.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
   "id": "ia-kabad-ebook-english",
   "tipo": "libro",
   "titulo": "The Kabad (English)",
@@ -3180,72 +3246,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion",
-  "tipo": "libro",
-  "titulo": "La salud mental en el Perú: progresos hacia la desinstitucionalización",
-  "url": "https://archive.org/details/aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 30 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-peru-progresos-hacia-desinstitucionalizacion/salud-menta"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-tiempo-elegir-sin-miedo-memorias-astrobiologa",
-  "tipo": "libro",
-  "titulo": "Tiempo de elegir sin miedo. Memorias de una astrobióloga",
-  "url": "https://archive.org/details/aurzane-bib-tiempo-elegir-sin-miedo-memorias-astrobiologa",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13587543.1/PMC13587543.1.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-cuestion-sexo-que-dice-biologia-acerca",
-  "tipo": "libro",
-  "titulo": "Cuestión de sexo. Qué dice la biología acerca de la determinación sexual en humanos. Lección Inaugural del Aula de la Experiencia de la Universidad de Sevilla. ",
-  "url": "https://archive.org/details/aurzane-bib-cuestion-sexo-que-dice-biologia-acerca",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 35 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-cuestion-sexo-que-dice-biologia-acerca/cuestion-sexo-que-dice-biologi"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-album-ilustrado-desarrollo-lenguaje-educacion-literaria",
-  "tipo": "libro",
-  "titulo": "Álbum ilustrado: desarrollo del lenguaje y educación literaria en la primera infancia",
-  "url": "https://archive.org/details/aurzane-bib-album-ilustrado-desarrollo-lenguaje-educacion-literaria",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-deporte-valores-comportamientos-filosofia-psicologia-sociolo/deporte-"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-muerte-perinatal-ciclon-devastador",
-  "tipo": "libro",
-  "titulo": "La muerte perinatal, un ciclón devastador",
-  "url": "https://archive.org/details/aurzane-bib-muerte-perinatal-ciclon-devastador",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 4 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-muerte-perinatal-ciclon-devastador/muerte-perinatal-ciclon-devastador"
-  ]
- },
- {
-  "fecha": "2026-11-28",
-  "id": "ia-aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021",
-  "tipo": "libro",
-  "titulo": "Psicología del aprendizaje y la motivación, septiembre 2021",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 36 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-aprendizaje-motivacion-septiembre-2021/psicologia-aprendiz"
   ]
  }
 ]
