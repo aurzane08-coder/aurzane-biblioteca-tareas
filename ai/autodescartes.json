@@ -1,6 +1,83 @@
 [
  {
   "fecha": "2026-12-29",
+  "id": "pmc-PMC13914414",
+  "tipo": "estudio",
+  "titulo": "35 years of Brazil's Unified Health System (SUS): building resilience in an age of crises",
+  "url": "https://europepmc.org/article/PMC/PMC13914414",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13913124.1/PMC13913124.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13913587",
+  "tipo": "estudio",
+  "titulo": "The Neuroimmune Axis in the Comorbidity of Sleep Disorders and Anxiety-Depression: Mechanisms and Therapeutic Perspectives",
+  "url": "https://europepmc.org/article/PMC/PMC13913587",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13913124.1/PMC13913124.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13913648",
+  "tipo": "estudio",
+  "titulo": "Conceptual proximity, bibliometric fragmentation: a systematic mapping review and comparative science-mapping analysis of religious coping, meaning in life, and",
+  "url": "https://europepmc.org/article/PMC/PMC13913648",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13913124.1/PMC13913124.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13899754",
+  "tipo": "estudio",
+  "titulo": "Brain-body multi-omics across depression and cognitive ageing spectrum",
+  "url": "https://europepmc.org/article/PMC/PMC13899754",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13914414.1/PMC13914414.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13899398",
+  "tipo": "estudio",
+  "titulo": "Loneliness and the human brain: insights from neuroimaging and priorities for future research",
+  "url": "https://europepmc.org/article/PMC/PMC13899398",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13914414.1/PMC13914414.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13912088",
+  "tipo": "estudio",
+  "titulo": "Repetitive transcranial magnetic stimulation for sustaining the antidepressant effects of sleep deprivation and preventing symptom rebound in depression: a syst",
+  "url": "https://europepmc.org/article/PMC/PMC13912088",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13914414.1/PMC13914414.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13899802",
+  "tipo": "estudio",
+  "titulo": "Pathophysiological basis and brain-computer interface standardization of depression and anxiety",
+  "url": "https://europepmc.org/article/PMC/PMC13899802",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13914414.1/PMC13914414.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
   "id": "ia-review-of-psychopedagogy-v14-n1-2025-20261229",
   "tipo": "libro",
   "titulo": "Review of Psychopedagogy, Vol. 14 No. 1 (2025) (archival copy, 29 December 2026)",
@@ -3169,83 +3246,6 @@
   "probados": [
    "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13812938.1/PMC13812938.1.pdf",
    "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/ia-aurzane-bib-inteligencia-emocional-entornos-educativos-evidenc"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-psicologia-genetica",
-  "tipo": "libro",
-  "titulo": "Psicología Genética",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-genetica",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 16 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-genetica/psicologia-genetica.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso",
-  "tipo": "libro",
-  "titulo": "Bienestar subjetivo a los 15 años y repetición de curso",
-  "url": "https://archive.org/details/aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 40 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-bienestar-subjetivo-15-anos-repeticion-curso/bienestar-subjetivo-15-a"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "oa-W7239758941",
-  "tipo": "libro",
-  "titulo": "Inteligencia emocional para la investigación",
-  "url": "https://pablosancheznunez.com/inteligencia-emocional/",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 44 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://pablosancheznunez.com/inteligencia-emocional/pdf/inteligencia-emocional.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia",
-  "tipo": "libro",
-  "titulo": "La demencia en América Latina y el Caribe: prevalencia, incidencia, repercusiones y tendencias a lo largo del tiempo",
-  "url": "https://archive.org/details/aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 46 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-demencia-america-latina-caribe-prevalencia-incidencia/demencia-americ"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-metodologias-narrativas-educacion",
-  "tipo": "libro",
-  "titulo": "Metodologías narrativas en educación",
-  "url": "https://archive.org/details/aurzane-bib-metodologias-narrativas-educacion",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-justicia-intercultural-bienestar-emocional-restableciendo-vi",
-  "tipo": "libro",
-  "titulo": "Justicia intercultural y bienestar emocional : restableciendo vínculos",
-  "url": "https://archive.org/details/aurzane-bib-justicia-intercultural-bienestar-emocional-restableciendo-vi",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-jornada-comunicacion-pragmatica-neurodiversidad-evidencia-in",
-  "tipo": "libro",
-  "titulo": "Jornada de Comunicación, Pragmática y Neurodiversidad. Evidencia informada para la atención psicoeducativa. Libro de textos completos de las comunicaciones oral",
-  "url": "https://archive.org/details/aurzane-bib-jornada-comunicacion-pragmatica-neurodiversidad-evidencia-in",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-inteligencia-emocional-entornos-educativos-evidencias-cienti/intelige"
   ]
  }
 ]
