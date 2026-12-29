@@ -5,8 +5,7 @@ Si cambia una función que trate datos, actualiza aquí el apartado y la fecha."
 
 FECHA = '16 de noviembre de 2026'
 TITULAR = 'Adrian Mauricio Sánchez Samaniego'
-DOMICILIO = 'Avenida de Portugal, 173, 37006 Salamanca (España)'
-NIF = 'Z5464099V'
+DOMICILIO = 'Salamanca (España)'  # 29/12/2026: sin dirección exacta (Adrian)
 CORREO = '<a href="mailto:hola@aurzane.com">hola@aurzane.com</a>'
 
 INDICE = lambda pares: '<nav aria-label="En esta página" style="background:rgba(15,21,48,.05);border-radius:14px;padding:16px 20px;margin:18px 0"><strong>En esta página</strong><ol style="margin:8px 0 0">' + \
@@ -26,7 +25,7 @@ PRIVACIDAD = f'''  <p class="firma" style="border:0;margin-top:0">Última actual
   <h2 id="responsable">1. Quién es el responsable</h2>
   <ul>
     <li><strong>Responsable del tratamiento</strong>: {TITULAR}, psicólogo clínico, titular de AURZANE.</li>
-    <li><strong>Domicilio</strong>: {DOMICILIO}.</li>
+    <li><strong>Ciudad</strong>: {DOMICILIO}.</li>
     <li><strong>Contacto para privacidad</strong>: {CORREO} (indica «Privacidad» en el asunto) o el <a href="/contacto.html">formulario de contacto</a>.</li>
   </ul>
 
@@ -212,8 +211,7 @@ AVISO = f'''  <p class="firma" style="border:0;margin-top:0">Última actualizaci
   <p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI), se informa de que aurzane.com y sus subdominios (mind, nexus, live, learn, build y ovp.aurzane.com) son un proyecto de:</p>
   <ul>
     <li><strong>Titular</strong>: {TITULAR}, psicólogo clínico (registro SENESCYT N.º 1033-2023-2618464).</li>
-    <li><strong>NIE/NIF</strong>: {NIF}</li>
-    <li><strong>Domicilio</strong>: {DOMICILIO}</li>
+    <li><strong>Ciudad</strong>: {DOMICILIO}</li>
     <li><strong>Correo</strong>: {CORREO}</li>
   </ul>
   <h2>Finalidad</h2>
