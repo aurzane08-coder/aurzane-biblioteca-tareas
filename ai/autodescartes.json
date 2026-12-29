@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2026-12-29",
+  "id": "pmc-PMC13900227",
+  "tipo": "estudio",
+  "titulo": "Natural products and ethnomedicines for gut-brain axis-related insomnia: from central neural regulation to gut microbial-metabolic remodeling",
+  "url": "https://europepmc.org/article/PMC/PMC13900227",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13913137.1/PMC13913137.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13911187",
+  "tipo": "estudio",
+  "titulo": "Transcutaneous auricular vagus nerve stimulation for functional dyspepsia comorbid with insomnia: a narrative review",
+  "url": "https://europepmc.org/article/PMC/PMC13911187",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13913137.1/PMC13913137.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "id": "pmc-PMC13900327",
+  "tipo": "estudio",
+  "titulo": "Electroacupuncture for post-stroke insomnia: evidence-stratified neurobiological mechanisms and translational gaps",
+  "url": "https://europepmc.org/article/PMC/PMC13900327",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13911566.1/PMC13911566.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-29",
   "id": "pmc-PMC13914414",
   "tipo": "estudio",
   "titulo": "35 years of Brazil's Unified Health System (SUS): building resilience in an age of crises",
@@ -3212,40 +3245,6 @@
   "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "oa-W7238782039",
-  "tipo": "libro",
-  "titulo": "Desata tu imaginación GAMER",
-  "url": "https://doi.org/10.33324/d9c4s718",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "oa-W7240208705",
-  "tipo": "libro",
-  "titulo": "Raíces del Saber: Explorando el mundo mágico de la inteligencia naturalista",
-  "url": "https://doi.org/10.63803/prismalibrary.book004",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-psicologia-odontologos-parte-iv-v-personalidad",
-  "tipo": "libro",
-  "titulo": "Psicología para odontólogos. Parte IV y V: personalidad y enfermedad",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-odontologos-parte-iv-v-personalidad",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13812938.1/PMC13812938.1.pdf",
-   "200 application/pdf https://aurzane.com/biblioteca/recientes/pdf/ia-aurzane-bib-inteligencia-emocional-entornos-educativos-evidenc"
   ]
  }
 ]
