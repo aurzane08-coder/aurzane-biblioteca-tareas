@@ -1,5 +1,24 @@
 [
  {
+  "id": "el-arte-de-la-prudencia-baltasar-gracian",
+  "titulo": "El arte de la prudencia",
+  "autor": "Baltasar Gracián",
+  "temas": [
+   "ensayo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-30",
+  "isbn": "9788478803460",
+  "portada": "https://covers.openlibrary.org/b/id/10863198-M.jpg?default=false",
+  "anio": "1994",
+  "editorial": "Temas de Hoy",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Un clásico atemporal muy buscado para reflexionar y regalar en estas fechas.",
+  "tendencia_fecha": "2026-12-30",
+  "porque": "Este libro es para quienes buscan navegar con acierto por las relaciones humanas y el ámbito profesional. Aporta máximas atemporales de sabiduría práctica para actuar con cautela y discernimiento en la vida diaria."
+ },
+ {
   "id": "el-heroe-discreto-mario-vargas-llosa",
   "titulo": "El héroe discreto",
   "autor": "Mario Vargas Llosa",
