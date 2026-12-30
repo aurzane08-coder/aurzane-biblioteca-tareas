@@ -4,11 +4,11 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 267 | 95 |
-| bluesky | 176 | 995 |
-| mastodon | 176 | 951 |
+| telegram | 266 | 95 |
+| bluesky | 176 | 999 |
+| mastodon | 175 | 962 |
 | instagram | 242 | 0 |
-| facebook | 241 | 343 |
+| facebook | 241 | 344 |
 | threads | 0 | 0 |
 | pinterest | 117 | 2 |
 
@@ -39,5 +39,5 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 | crea-l05-02 | 17 |
 | test-depresion | 17 |
 | frase-30698848 | 16 |
+| nc-enfermeria | 16 |
 | promo-mind | 16 |
-| frase-81d54602 | 15 |
