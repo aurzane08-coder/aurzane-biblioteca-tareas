@@ -1,0 +1,144 @@
+{
+ "anio": "1924",
+ "genero": "Teatro",
+ "movimiento": "Esperpento (Generación del 98)",
+ "breve": "Max Estrella, un poeta ciego y empobrecido, inicia un recorrido nocturno por las calles de Madrid acompañado por su amigo don Latino de Híspalis tras perder su trabajo en un periódico. Su objetivo inicial es reclamar un pago justo por unos libros malvendidos, pero el periplo se transforma en un descenso a la miseria y a la corrupción de la España de su tiempo. A lo largo de la noche, Max presencia la brutalidad policial, la agitación obrera y la frivolidad de la política oficial. En medio de esta degradación, formula su teoría del esperpento, que define a España como una deformación grotesca de la civilización europea. Agotado, ebrio y aterido de frío, el poeta muere abandonado en el portal de su casa por don Latino, quien aprovecha para robarle la cartera. La obra concluye de forma trágica con el velatorio de Max y el posterior suicidio de su esposa y de su hija.",
+ "partes": [
+  {
+   "titulo": "Escenas I a IV: Inicio del viaje y contacto con la picaresca",
+   "texto": "Max Estrella malvive en una buhardilla junto a su mujer y su hija. Desesperado por la miseria, sale a la calle con don Latino para exigir que el librero Zaratustra le pague más por unos libros. El librero lo engaña con la complicidad de Latino. La búsqueda de dinero conduce a los protagonistas a la taberna de Pica Lagartos y a las calles madrileñas, donde se mezclan con personajes marginales, compran un décimo de lotería y Max acaba detenido por provocar a unos jóvenes modernistas y a la policía nocturna."
+  },
+  {
+   "titulo": "Escenas V a VII: Calabozo, represión obrera y redacción",
+   "texto": "Max es encerrado en los sótanos del ministerio. En el calabozo coincide con un obrero catalán encarcelado por sus ideas políticas. Ambos conversan sobre la injusticia del sistema social y la inevitable violencia de la lucha de clases, forjando una profunda empatía antes de que el preso sea conducido a una muerte segura bajo la ley de fugas. Paralelamente, don Latino acude a la redacción del periódico El Popular para pedir ayuda, mostrando la hipocresía de los medios de comunicación ante las arbitrariedades gubernamentales."
+  },
+  {
+   "titulo": "Escenas VIII a XI: Las altas esferas y la violencia en la calle",
+   "texto": "Max es liberado y recibido por el ministro de la Gobernación, un antiguo compañero de juventud. En lugar de ofrecerle un trabajo digno, el ministro le entrega una pensión de los fondos reservados, dinero sucio que Max acepta con amargura. Posteriormente, Max y Latino cenan con el poeta Rubén Darío en un café elegante. Al regresar a las calles, la ilusión estética se derrumba al presenciar el dolor de una madre que llora a su hijo muerto por una bala perdida durante una protesta."
+  },
+  {
+   "titulo": "Escena XII: Teoría del esperpento y muerte del poeta",
+   "texto": "En las escaleras del portal de su propia casa, Max, congelado y delirante, expone a don Latino la esencia del esperpento: la tragedia clásica no sirve para España, cuya realidad deformada solo puede reflejarse en los espejos cóncavos del Callejón del Gato. Ante la creciente debilidad del poeta, don Latino cree que solo está borracho, le sustrae la cartera con el décimo de lotería y lo abandona a su suerte en la calle fría, donde Max finalmente fallece."
+  },
+  {
+   "titulo": "Escenas XIII a XV: Velatorio, cinismo final y catástrofe",
+   "texto": "El cadáver de Max es velado en su mísera buhardilla por su familia y vecinos, en medio de discusiones grotescas sobre si realmente está muerto. Tras el entierro, don Latino celebra en la taberna que el décimo robado ha sido premiado con el gordo de la lotería. La noticia se ve ensombrecida por el aviso de que Madame Collet y Claudinita, sumidas en la indigencia absoluta tras el fallecimiento de Max, se han suicidado asfixiándose con gas en su vivienda."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Max Estrella",
+   "texto": "Poeta ciego, anciano y arruinado, trasunto de la bohemia heroica. Conserva una gran lucidez crítica y dignidad artística frente a la miseria exterior. Acepta con dolor su decadencia y muere marginado, reconociendo el fracaso de sus ideales en una sociedad hostil."
+  },
+  {
+   "nombre": "Don Latino de Híspalis",
+   "texto": "Acompañante de Max, parásito y cínico. Actúa como falso amigo que adula al poeta mientras se aprovecha de su talento y dinero. No experimenta ningún cambio moral: su ruindad culmina al robarle la cartera cuando agoniza y enriquecerse con su décimo."
+  },
+  {
+   "nombre": "Madame Collet",
+   "texto": "Esposa francesa de Max. Es una mujer paciente y abnegada que cuida del poeta y sufre en silencio la penuria económica de la casa. Su desesperación tras la muerte de su marido la empuja al suicidio junto a su hija."
+  },
+  {
+   "nombre": "Claudinita",
+   "texto": "Hija de Max Estrella. Es enérgica y la única que desconfía abiertamente de don Latino, a quien desprecia por su falsedad. El amor filial y el dolor insoportable por el fallecimiento de su padre la arrastran a quitarse la vida."
+  },
+  {
+   "nombre": "Mateo (El preso catalán)",
+   "texto": "Obrero anarquista preso por huelguista. Representa la conciencia social revolucionaria y la lucidez frente a la opresión. Conoce el destino trágico que le aguarda y despierta en Max un sentimiento de hermandad genuino antes de ser ejecutado."
+  },
+  {
+   "nombre": "El Ministro de la Gobernación",
+   "texto": "Antiguo amigo de bohemia de Max, acomodado en el poder estatal. Aunque muestra cierta nostalgia sentimental, encarna la corrupción política al silenciar y humillar al poeta ofreciéndole una paga ilegal procedente de los fondos reservados del Estado."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El esperpento como estética crítica",
+   "texto": "Valle-Inclán deforma la realidad para mostrar la verdadera faz grotesca de España. Utiliza una mirada distorsionadora, semejante a un espejo cóncavo, para revelar que las instituciones, los héroes y las costumbres han perdido su grandeza y solo son una degradación caricaturesca de los mitos europeos."
+  },
+  {
+   "tema": "La degradación moral y política",
+   "texto": "La obra expone la corrupción endémica de la Restauración: represión policial brutal, políticos cínicos, periodistas serviles y un pueblo alienado por la miseria o la lotería. El poder prefiere sobornar antes que resolver la injusticia, criminalizando la disidencia obrera y condenando a los ciudadanos a la indefensión."
+  },
+  {
+   "tema": "El fracaso de la bohemia literaria",
+   "texto": "Se desmonta la visión romántica del artista rebelde. La bohemia madrileña queda retratada como un espacio de pobreza sórdida, alcoholismo y desamparo. El creador sin recursos económicos ni apoyos clientelares carece de valor en el mercado y está abocado a la indigencia y al olvido social."
+  },
+  {
+   "tema": "La muerte y la soledad humana",
+   "texto": "La muerte atraviesa toda la pieza teatral, desde el niño asesinado en la protesta hasta el fusilamiento del obrero y la agonía solitaria de Max. Culmina con el suicidio familiar, mostrando que la miseria prolongada destruye los vínculos protectores y conduce al aislamiento y a la desesperanza extrema."
+  }
+ ],
+ "contexto": "Ramón María del Valle-Inclán escribe esta pieza durante la crisis del sistema de la Restauración borbónica en España, marcada por huelgas generales, la inestabilidad política, el desastre colonial previo y la posterior antesala de la dictadura de Primo de Rivera. El autor abandona el refinamiento estético de su primera etapa modernista para comprometerse con una crítica mordaz de la sociedad española. Conocer este entorno de represión obrera, censura y decadencia institucional es imprescindible para comprender por qué el esperpento surge no como un juego formal, sino como una denuncia lúcida y radical contra la degradación histórica del país.",
+ "estilo": "Destaca la técnica del esperpento mediante la animalización de personajes, la cosificación y el uso simultáneo de registros cultos y jergas castizas o marginales. Las acotaciones son profundamente literarias, pensadas no solo para la puesta en escena sino para la lectura evocadora. La estructura episódica e itinerante refuerza la sensación de viaje caótico y pesadillesco.",
+ "psico": "La obra ilustra con agudeza el desgaste psicológico que produce la exclusión económica crónica y la pérdida de estatus social. Max Estrella sufre un proceso de agotamiento físico y mental que distorsiona su juicio y reduce su capacidad para protegerse de abusos, como muestra su vulnerabilidad ante el oportunismo psicopático de Don Latino. Desde el punto de vista conductual y emocional, el desenlace retrata el fenómeno de la desesperanza aprendida: cuando el individuo y su entorno familiar perciben que cualquier esfuerzo por sobrevivir resulta estéril frente a un sistema hostil, el colapso emocional puede desembocar en conductas autodestructivas severas.",
+ "examen": [
+  [
+   "¿Qué define la teoría del esperpento formulada en la escena XII?",
+   "Es la propuesta estética de Valle-Inclán que sostiene que la tragedia clásica ya no es aplicable a la degradada realidad española. Al mirarse en espejos cóncavos, la realidad se deforma de modo grotesco, revelando su verdadera naturaleza mediante el contraste entre lo trágico y lo ridículo."
+  ],
+  [
+   "¿Qué simboliza el personaje de don Latino de Híspalis?",
+   "Encarna la mezquindad, el parasitismo social y la traición. Actúa como el contrapunto degradado de Max Estrella: carece de talento y ética, explota la brillantez ajena para medrar y representa la bajeza moral que premia a los deshonestos frente a los íntegros."
+  ],
+  [
+   "¿Cuál es el significado del encuentro de Max con el preso catalán?",
+   "Simboliza la unión fraternal entre dos marginados del sistema: el intelectual lúcido y el proletario revolucionario. Representa la denuncia de la brutal violencia institucional contra el movimiento obrero y el dolor que provoca la ausencia total de justicia social en España."
+  ],
+  [
+   "¿Cómo se refleja la crítica a las instituciones en la escena del Ministerio?",
+   "Se muestra a través de la relación entre Max y el ministro. Este último utiliza fondos públicos reservados para acallar la miseria de su amigo en vez de ofrecerle una solución digna, retratando el clientelismo, el despilfarro y la frivolidad de los gobernantes ante el sufrimiento popular."
+  ],
+  [
+   "¿Por qué es importante el décimo de lotería en la trama?",
+   "Funciona como motor trágico e irónico del argumento. Max lo compra con el dinero que no tiene; don Latino se lo roba tras su muerte y resulta premiado. Esto subraya la ironía de un destino cruel donde los corruptos prosperan y las víctimas inocentes quedan desamparadas."
+  ],
+  [
+   "¿Qué función cumplen las acotaciones teatrales en esta obra?",
+   "Poseen un alto valor poético y narrativo que trasciende las indicaciones escénicas convencionales. Enriquecen la lectura con descripciones plásticas, juicios críticos, metáforas expresionistas, animalizaciones y un detallado dibujo del ambiente nocturno y claustrofóbico del Madrid de la época."
+  ]
+ ],
+ "actividades": [
+  "Dramatizar por parejas el diálogo de la escena XII entre Max Estrella y don Latino, prestando atención a los cambios de tono entre lo filosófico y lo grotesco.",
+  "Elaborar un mapa visual o cronológico del recorrido nocturno de Max por las calles y tabernas del Madrid histórico reflejado en la obra.",
+  "Debatir en grupos si los mecanismos de crítica deformante del esperpento siguen vigentes en el humor o la sátira política y audiovisual actual.",
+  "Analizar y comentar tres acotaciones de Valle-Inclán identificando los recursos de animalización, cosificación y lenguaje sensorial utilizados."
+ ],
+ "hoja": [
+  "¿En qué medida la ceguera física de Max Estrella contrasta con su capacidad para percibir la realidad de España?",
+  "¿Qué diferencias morales y de actitud vital existen entre Max Estrella y don Latino a lo largo de su periplo?",
+  "¿Cómo describe la obra la situación de las clases populares y obreras frente a las fuerzas del orden?",
+  "¿Por qué motivo Valle-Inclán sostiene que el sentido trágico de la vida española solo puede expresarse mediante el esperpento?",
+  "¿Qué impacto psicológico provoca en Madame Collet y en Claudinita el entorno de miseria y la pérdida de Max?",
+  "¿Consideras que el final de la obra deja abierta alguna esperanza de redención social para los personajes?"
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen breve de Luces de bohemia?",
+   "Narra la última noche del poeta ciego Max Estrella por Madrid junto a don Latino. Tras vagar por tabernas, cárceles y ministerios viendo la miseria nacional, Max muere abandonado en su portal y su familia se suicida, exponiendo la deformación grotesca de España."
+  ],
+  [
+   "¿Quiénes son los personajes principales de la obra?",
+   "Los dos protagonistas son Max Estrella, poeta ciego arruinado y lúcido, y don Latino de Híspalis, su cínico acompañante y parásito. También destacan Madame Collet, Claudinita, el obrero catalán Mateo y el ministro de la Gobernación."
+  ],
+  [
+   "¿De qué trata la teoría del esperpento en Luces de bohemia?",
+   "Es la estética creada por Valle-Inclán que deforma la realidad como un espejo cóncavo. Plantea que la historia española es una caricatura dolorosa de la tragedia europea, por lo que solo puede reflejarse mediante lo grotesco, el absurdo y la sátira."
+  ],
+  [
+   "¿Cómo termina Luces de bohemia?",
+   "Max Estrella fallece de frío y abandono en la calle. Don Latino le roba un décimo de lotería que resulta premiado con el gordo. Finalmente, Madame Collet y su hija Claudinita se quitan la vida asfixiadas con gas debido a la absoluta indigencia."
+  ]
+ ],
+ "t": "Luces de bohemia",
+ "t_en": "Bohemian Lights",
+ "a": "Ramón María del Valle-Inclán",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 9.5,
+ "fecha": "2026-12-30"
+}
