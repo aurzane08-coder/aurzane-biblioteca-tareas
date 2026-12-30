@@ -4,13 +4,13 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 264 | 95 |
-| bluesky | 174 | 979 |
-| mastodon | 174 | 948 |
-| instagram | 239 | 0 |
-| facebook | 238 | 340 |
+| telegram | 267 | 95 |
+| bluesky | 176 | 995 |
+| mastodon | 176 | 951 |
+| instagram | 242 | 0 |
+| facebook | 241 | 343 |
 | threads | 0 | 0 |
-| pinterest | 116 | 2 |
+| pinterest | 117 | 2 |
 
 ## Productos con más clics
 
@@ -18,18 +18,18 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 |---|---|
 | test-tdah | 31 |
 | calc-hipoteca | 31 |
+| calc-sueldo | 30 |
 | test-personalidad | 30 |
 | test-habitos | 30 |
 | calc-calorias | 30 |
 | test-ansiedad | 29 |
-| calc-sueldo | 28 |
 | test-sueno | 28 |
 | curso-neuro | 28 |
+| test-autocompasion | 28 |
 | calc-pau | 28 |
-| test-autocompasion | 27 |
 | curso-metod | 26 |
+| calc-embarazo | 26 |
 | calc-reforma | 25 |
-| calc-embarazo | 25 |
 | test-autoestima | 24 |
 | ovp | 24 |
 | test-satisfaccion | 24 |
@@ -37,7 +37,7 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 | frase-fe3fa4a3 | 18 |
 | test-bienestar | 18 |
 | crea-l05-02 | 17 |
+| test-depresion | 17 |
 | frase-30698848 | 16 |
 | promo-mind | 16 |
 | frase-81d54602 | 15 |
-| nc-enfermeria | 15 |
