@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-30",
+  "id": "ia-the-sovereign-intj-ledger-personal",
+  "tipo": "libro",
+  "titulo": "The Sovereign INTJ Ledger Personal",
+  "url": "https://archive.org/details/the-sovereign-intj-ledger-personal",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 18 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-sovereign-intj-ledger-personal/The_Sovereign_INTJ_Ledger_Personal.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
   "id": "pmc-PMC13916222",
   "tipo": "estudio",
   "titulo": "Burden of Depression and Predictors Among Prison Inmates in Ethiopia: A Systematic Review and Meta-Analysis",
@@ -3232,17 +3243,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-sexualidad/sexualidad.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada",
-  "tipo": "libro",
-  "titulo": "Salud mental comunitaria : una forma de trabajo basada en el reconocimiento",
-  "url": "https://archive.org/details/aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 29 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada/salud-mental-comunitari"
   ]
  }
 ]
