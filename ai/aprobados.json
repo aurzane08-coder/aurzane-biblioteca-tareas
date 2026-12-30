@@ -1,5 +1,56 @@
 [
  {
+  "id": "pmc-PMC13913321",
+  "tipo": "estudio",
+  "titulo": "Depression in osteoarthritis: outcome-specific evidence for coordinated care",
+  "autores": "Xu H, Zhang H, Zheng Y y otros",
+  "anio": "2026",
+  "editorial": "Frontiers in medicine",
+  "doi": "10.3389/fmed.2026.2036387",
+  "url": "https://europepmc.org/article/PMC/PMC13913321",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.3389/fmed.2026.2036387"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Depression adds to the burden of osteoarthritis. Its links with pain, joint damage and recovery have different implications for care. This narrative review integrates longitudinal, mechanistic and intervention evidence through an outcome-specific clinical framework. Three distinctions organize the synthesis: persistent symptom burden versus structural progression, achieved postoperative status versus improvement, and prognosis versus differential treatment benefit. Persistent depressive symptoms most consistently accompany enduring pain and functional needs. Arthroplasty evidence shows that substantial improvement can coexist with residual symptoms or dissatisfaction, supporting assessment of both recovery gains and the postoperative state. Depression-focused cognitive behavioral therapy in knee osteoarthritis with major depressive disorder improved mood and secondary musculoskeletal out",
+  "motivo": "Revisión científica en acceso abierto publicado en Frontiers in medicine hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913321.1/PMC13913321.1.pdf",
+  "paginas": 13,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13913321.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13913321.pdf",
+  "publicado": "2026-12-30",
+  "nota": 8,
+  "auto": true
+ },
+ {
+  "id": "pmc-PMC13913618",
+  "tipo": "estudio",
+  "titulo": "Clinical Decision-Making for Anhedonia in Depression: A Narrative Review",
+  "autores": "Zhang G, Song R, Zhou X y otros",
+  "anio": "2026",
+  "editorial": "Neuropsychiatric disease and treatment",
+  "doi": "10.2147/ndt.s675065",
+  "url": "https://europepmc.org/article/PMC/PMC13913618",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.2147/NDT.S675065"
+  ],
+  "lic": "cc-by-nc",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Background Anhedonia may persist even when other depressive symptoms have improved, resulting in an inability to experience pleasure and participate in everyday activities. This review addresses how clinicians can organize assessments and select treatments when recovery in these areas occurs at different rates. Methods This narrative review searched the PubMed and Web of Science databases since inception through October 31, 2026, and it was structured according to the SANRA criteria. We selected sources relevant to specific assessment or treatment decisions, prioritizing instrument-development studies, randomized trials, systematic reviews, and clinical guidance. We categorized evidence by study population, outcome definitions, endpoint priority, control groups, and follow-up. Results The current evidence base supports distinguishing between reward-related targets and fatigue, emotional ",
+  "motivo": "Revisión científica en acceso abierto publicado en Neuropsychiatric disease and treatment hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13913618.1/PMC13913618.1.pdf",
+  "paginas": 17,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13913618.jpg",
+  "publicado": "2026-12-30",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13913137",
   "tipo": "estudio",
   "titulo": "Systematic review on the feasibility and efficacy of VR therapy for social anxiety treatment in children and adolescents",
