@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-30",
+  "id": "pmc-PMC13916222",
+  "tipo": "estudio",
+  "titulo": "Burden of Depression and Predictors Among Prison Inmates in Ethiopia: A Systematic Review and Meta-Analysis",
+  "url": "https://europepmc.org/article/PMC/PMC13916222",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13916222.1/PMC13916222.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
   "id": "pmc-PMC13917701",
   "tipo": "estudio",
   "titulo": "Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases",
@@ -3232,17 +3243,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 29 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-salud-mental-comunitaria-forma-trabajo-basada/salud-mental-comunitari"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes",
-  "tipo": "libro",
-  "titulo": "El impacto de lo digital en la comunicación y las relaciones de los adolescentes",
-  "url": "https://archive.org/details/aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes/impacto-lo-di"
   ]
  }
 ]
