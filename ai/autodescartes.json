@@ -1,5 +1,14 @@
 [
  {
+  "fecha": "2026-12-30",
+  "id": "oa-W7254799031",
+  "tipo": "libro",
+  "titulo": "THE ONTOLOGICAL SIGNATURE",
+  "url": "https://philarchive.org/rec/NIATOS",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
   "fecha": "2026-12-29",
   "id": "pmc-PMC13900227",
   "tipo": "estudio",
@@ -3232,17 +3241,6 @@
   "titulo": "Digital Mindfulness as a Pedagogical Strategy for Student Engagement in Hybrid Learning: A Systematic Review",
   "url": "https://europepmc.org/article/PMC/PMC13797298",
   "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "pmc-PMC13815750",
-  "tipo": "estudio",
-  "titulo": "Effectiveness of Conversational Agents for Depression and Anxiety: Systematic Review and Network Dose-Response Meta-Analysis of Agent Types, Dose, and Human Sup",
-  "url": "https://europepmc.org/article/PMC/PMC13815750",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
   ]
