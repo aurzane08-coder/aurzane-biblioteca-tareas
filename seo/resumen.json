@@ -1,35 +1,35 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "conectado": true,
  "periodo": [
-  "2026-11-29",
-  "2026-12-26"
+  "2026-11-30",
+  "2026-12-27"
  ],
  "clics": 52,
- "impresiones": 9350,
+ "impresiones": 9527,
  "consultas": [
   [
    "volar sobre el pantano",
    0,
-   304,
+   289,
    10.3
-  ],
-  [
-   "marianela pdf",
-   0,
-   189,
-   9.2
   ],
   [
    "presupuesto reforma",
    1,
-   176,
+   175,
    50.4
+  ],
+  [
+   "marianela pdf",
+   0,
+   167,
+   9.3
   ],
   [
    "influencia la psicología de la persuasión",
    3,
-   154,
+   155,
    10.4
   ],
   [
@@ -41,56 +41,62 @@
   [
    "presupuesto reformas",
    0,
-   137,
-   52.3
+   135,
+   51.6
   ],
   [
    "romancero gitano pdf",
    0,
-   128,
+   133,
    10.0
   ],
   [
    "los dones de la imperfeccion",
    0,
-   123,
-   11.2
+   121,
+   11.3
   ],
   [
    "presupuesto de reforma",
    0,
-   114,
-   58.0
+   113,
+   57.8
   ],
   [
    "el niño explosivo",
    0,
-   84,
+   85,
    9.6
   ],
   [
    "razones para seguir viviendo",
    0,
-   81,
-   10.8
+   77,
+   10.9
+  ],
+  [
+   "macbeth resumo",
+   0,
+   71,
+   3.9
   ],
   [
    "presupuesto de reforma online",
    0,
-   72,
-   54.4
-  ],
-  [
-   "el arbol de la ciencia pdf completo",
-   1,
-   70,
-   9.2
+   71,
+   54.0
   ],
   [
    "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
    0,
    67,
    10.6
+  ],
+  [
+   "el arbol de la ciencia pdf completo",
+   1,
+   65,
+   9.2
   ],
   [
    "reformas presupuesto",
@@ -101,14 +107,8 @@
   [
    "azul ruben dario pdf",
    0,
-   59,
-   7.1
-  ],
-  [
-   "macbeth resumo",
-   0,
-   57,
-   2.6
+   58,
+   7.3
   ],
   [
    "el hombre que confundió a su mujer con un sombrero",
@@ -117,76 +117,76 @@
    11.3
   ],
   [
-   "recuerda que vas a morir",
-   0,
-   55,
-   10.2
-  ],
-  [
    "mejor la ausencia",
    0,
-   54,
+   53,
    11.8
   ],
   [
    "volar sobre el pantano resumen",
    0,
-   54,
+   53,
    9.5
-  ],
-  [
-   "el cerebro nuestra historia",
-   0,
-   49,
-   8.4
-  ],
-  [
-   "paula isabel allende de que trata",
-   0,
-   48,
-   8.7
-  ],
-  [
-   "el cerebro y el mito del yo",
-   0,
-   47,
-   11.9
   ],
   [
    "presupuesto reforma casa",
    0,
-   47,
-   53.3
+   49,
+   53.2
+  ],
+  [
+   "volar sobre el pantano de que trata",
+   0,
+   48,
+   8.2
   ],
   [
    "el cerebro emocional",
    0,
+   47,
+   12.1
+  ],
+  [
+   "recuerda que vas a morir",
+   0,
+   47,
+   10.4
+  ],
+  [
+   "paula isabel allende de que trata",
+   0,
    46,
-   12.2
+   8.8
+  ],
+  [
+   "el cerebro nuestra historia",
+   0,
+   45,
+   8.2
+  ],
+  [
+   "el cerebro y el mito del yo",
+   0,
+   45,
+   11.9
   ],
   [
    "presupuesto reforma online",
    0,
-   46,
-   43.7
+   45,
+   42.7
   ],
   [
    "presupuesto reforma piso",
    0,
-   46,
-   58.8
+   45,
+   58.3
   ],
   [
    "presupuestos de reformas",
    0,
    45,
    42.6
-  ],
-  [
-   "volar sobre el pantano de que trata",
-   0,
-   45,
-   8.1
   ]
  ],
  "paginas": [
@@ -199,50 +199,50 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-club-5-manana.html",
    3,
-   63,
+   67,
    9.4
   ],
   [
    "https://build.aurzane.com/calculadora-reforma/",
    1,
-   1589,
-   46.9
+   1580,
+   46.6
   ],
   [
    "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
    2,
-   101,
-   9.4
+   92,
+   9.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    2,
-   46,
+   44,
    10.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/psicologia-del-pensamiento.html",
    2,
-   38,
-   6.7
+   39,
+   6.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    1,
-   278,
-   9.2
+   254,
+   9.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   180,
-   10.0
+   182,
+   10.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
    1,
-   119,
-   10.7
+   116,
+   10.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/manejo-emociones-adolescencia.html",
@@ -251,16 +251,10 @@
    10.1
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-grito-desesperado.html",
-   1,
-   99,
-   10.5
-  ],
-  [
    "https://aurzane.com/biblioteca/pdf/romancero-gitano.pdf",
    1,
-   75,
-   8.8
+   80,
+   8.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
@@ -271,74 +265,68 @@
   [
    "https://aurzane.com/biblioteca/libro/ref-permiso-para-sentir.html",
    1,
-   64,
+   66,
    10.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/la-tia-tula.html",
    1,
-   63,
-   9.0
+   62,
+   8.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mindset.html",
    1,
-   55,
-   11.9
+   56,
+   11.8
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-sexualidad",
    1,
-   46,
-   7.6
+   48,
+   7.5
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    1,
-   41,
-   7.6
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
-   1,
-   38,
-   8.9
+   42,
+   7.5
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-mente-inquieta",
    1,
-   36,
-   10.5
+   34,
+   10.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-libro-mi-madre.html",
    1,
-   31,
+   32,
    10.2
   ],
   [
-   "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
+   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
    1,
-   25,
-   6.2
+   31,
+   8.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/niebla.html",
    1,
-   25,
-   16.6
+   27,
+   16.7
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
+   1,
+   24,
+   6.2
   ],
   [
    "https://aurzane.com/biblioteca/pdf/poesias-completas-machado.pdf",
    1,
-   21,
-   39.9
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/ref-brujula-navegantes.html",
-   1,
-   17,
-   11.8
+   20,
+   38.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-muerte-intima.html",
@@ -347,10 +335,16 @@
    7.0
   ],
   [
-   "https://aurzane.com/biblioteca/libro/ref-tu-cerebro-musica.html",
+   "https://aurzane.com/biblioteca/libro/ref-brujula-navegantes.html",
    1,
    15,
-   9.3
+   12.0
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/terapia-pareja-principios-basicos-e-intervencion.html",
+   1,
+   15,
+   11.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-sabiduria-emociones.html",
@@ -359,249 +353,255 @@
    11.3
   ],
   [
-   "https://aurzane.com/biblioteca/libro/terapia-pareja-principios-basicos-e-intervencion.html",
-   1,
-   14,
-   11.9
-  ],
-  [
    "https://aurzane.com/biblioteca/pdf/la-personalidad.pdf",
    1,
    14,
    30.6
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/ref-tu-cerebro-musica.html",
+   1,
+   14,
+   9.4
+  ],
+  [
+   "https://aurzane.com/en/reading-guides/no-one-writes-to-the-colonel/",
+   1,
+   12,
+   7.1
   ]
  ],
  "paises": [
   [
    "ESP",
-   125,
-   9830,
-   16.9
+   122,
+   9827,
+   16.8
   ],
   [
    "MEX",
-   58,
-   2978,
+   56,
+   2969,
    10.9
   ],
   [
    "USA",
-   12,
-   2171,
-   16.3
+   10,
+   2425,
+   19.1
   ],
   [
    "PER",
-   32,
-   1672,
-   10.1
+   31,
+   1701,
+   10.2
   ],
   [
    "ARG",
-   20,
-   1346,
-   12.1
-  ],
-  [
-   "COL",
-   23,
-   1179,
-   11.9
-  ],
-  [
-   "CHL",
-   13,
-   918,
+   19,
+   1369,
    11.7
   ],
   [
+   "COL",
+   22,
+   1204,
+   11.6
+  ],
+  [
+   "CHL",
+   14,
+   923,
+   11.3
+  ],
+  [
    "ECU",
-   20,
-   814,
-   8.9
+   21,
+   815,
+   8.8
   ],
   [
    "VEN",
-   14,
+   16,
    585,
-   9.7
+   9.6
   ],
   [
    "BRA",
    5,
-   569,
-   15.8
+   548,
+   15.4
   ],
   [
    "BOL",
    8,
-   384,
-   10.1
+   385,
+   9.8
   ],
   [
    "DOM",
    4,
-   356,
-   8.5
-  ],
-  [
-   "URY",
-   5,
-   257,
-   9.2
+   350,
+   8.4
   ],
   [
    "GBR",
    1,
-   226,
-   22.6
+   266,
+   22.7
+  ],
+  [
+   "URY",
+   6,
+   262,
+   8.9
   ],
   [
    "CRI",
    4,
-   207,
-   8.5
+   206,
+   8.9
   ],
   [
    "GTM",
-   6,
-   203,
+   5,
+   204,
    9.0
-  ],
-  [
-   "RUS",
-   1,
-   189,
-   8.5
   ],
   [
    "CAN",
    1,
-   173,
-   19
+   186,
+   18.2
   ],
   [
    "ITA",
    3,
-   165,
-   10.0
+   177,
+   10.2
+  ],
+  [
+   "RUS",
+   1,
+   174,
+   8.3
   ],
   [
    "DEU",
    3,
-   154,
-   9.1
+   157,
+   9.2
   ],
   [
    "PRY",
-   3,
-   151,
+   2,
+   155,
    9.7
   ],
   [
    "FRA",
    2,
-   151,
-   10.7
-  ],
-  [
-   "CUB",
-   9,
-   138,
-   9.4
+   148,
+   9.7
   ],
   [
    "PAN",
    2,
-   138,
+   145,
    8.2
+  ],
+  [
+   "CUB",
+   9,
+   141,
+   9.3
+  ],
+  [
+   "IND",
+   1,
+   138,
+   15.3
   ],
   [
    "SLV",
    3,
-   136,
-   10.5
+   135,
+   10.0
   ],
   [
    "HND",
    3,
-   114,
-   9.4
+   116,
+   9.6
   ],
   [
    "PRI",
-   5,
+   6,
    111,
    7.9
   ],
   [
-   "NIC",
-   2,
-   84,
-   10.7
+   "SGP",
+   1,
+   104,
+   5.9
   ],
   [
    "AUS",
    1,
-   78,
-   33.4
-  ],
-  [
-   "BGD",
-   0,
-   54,
-   13.1
+   93,
+   31.9
   ]
  ],
  "canales": {
   "web": {
-   "clics": 406,
-   "impresiones": 27514,
+   "clics": 404,
+   "impresiones": 28017,
    "secciones": [
     [
      "aurzane.com/biblioteca",
-     398,
-     23505
+     392,
+     23552
+    ],
+    [
+     "aurzane.com/en",
+     5,
+     1677
     ],
     [
      "aurzane.com/",
      4,
-     60
+     62
     ],
     [
      "build.aurzane.com/calculadora-reforma",
      2,
-     1722
-    ],
-    [
-     "aurzane.com/en",
-     1,
-     1188
+     1713
     ],
     [
      "aurzane.com/ir",
      1,
-     229
+     245
     ],
     [
      "nexus.aurzane.com/universidades",
      0,
-     329
+     276
     ],
     [
      "aurzane.com/libros",
      0,
-     175
+     177
     ],
     [
      "aurzane.com/articulos",
      0,
-     84
+     81
     ],
     [
      "build.aurzane.com/calculadora-sueldo-neto",
      0,
-     72
+     73
     ],
     [
      "learn.aurzane.com/",
@@ -611,7 +611,12 @@
     [
      "aurzane.com/frases",
      0,
-     22
+     25
+    ],
+    [
+     "learn.aurzane.com/ingles",
+     0,
+     23
     ],
     [
      "aurzane.com/temas",
@@ -621,28 +626,23 @@
     [
      "build.aurzane.com/",
      0,
-     15
-    ],
-    [
-     "mind.aurzane.com/ejercicios",
-     0,
      14
     ],
     [
      "aurzane.com/insertar",
      0,
-     10
+     12
     ]
    ]
   },
   "image": {
    "clics": 0,
-   "impresiones": 541,
+   "impresiones": 542,
    "secciones": [
     [
      "aurzane.com/biblioteca",
      0,
-     520
+     521
     ],
     [
      "aurzane.com/libros",
@@ -699,6 +699,36 @@
  },
  "paises_trabajados": [
   [
+   "2026-12-30",
+   "El Salvador",
+   "Mindset y éxito académico en estudiantes de secundaria y universidad"
+  ],
+  [
+   "2026-12-30",
+   "El Salvador",
+   "Cómo sanar el trauma en El Salvador: claves de El cuerpo lleva la cuenta"
+  ],
+  [
+   "2026-12-30",
+   "Venezuela",
+   "Manejo de emociones en adolescentes: herramientas para el estudio en Venezuela"
+  ],
+  [
+   "2026-12-30",
+   "Venezuela",
+   "Cómo gestionar las emociones intensas: guía práctica para jóvenes en Venezuela"
+  ],
+  [
+   "2026-12-30",
+   "Chile",
+   "Habilidades de regulación emocional en la adolescencia: Guía en Chile"
+  ],
+  [
+   "2026-12-30",
+   "Chile",
+   "Cómo saber qué estudiar en la universidad: Guía vocacional en Chile"
+  ],
+  [
    "2026-12-29",
    "Costa Rica",
    "El camino de las lágrimas: guía de duelo en Costa Rica"
@@ -727,36 +757,6 @@
    "2026-12-29",
    "Perú",
    "Cómo afrontar la depresión y encontrar motivos para vivir en Perú"
-  ],
-  [
-   "2026-12-28",
-   "Panamá",
-   "Hábitos atómicos: cómo aplicarlos para mejorar tu estudio y bienestar"
-  ],
-  [
-   "2026-12-28",
-   "Panamá",
-   "Carreras en la UTP: Guía completa para elegir tu ingeniería en Panamá"
-  ],
-  [
-   "2026-12-28",
-   "Argentina",
-   "Manejo de emociones en adolescentes: herramientas prácticas para Argentina"
-  ],
-  [
-   "2026-12-28",
-   "Argentina",
-   "Cómo afrontar el duelo en Argentina: lectura y guía de apoyo emocional"
-  ],
-  [
-   "2026-12-28",
-   "Estados Unidos (hispanohablantes)",
-   "La Tregua de Mario Benedetti: Resumen Completo y Análisis Literario"
-  ],
-  [
-   "2026-12-28",
-   "Estados Unidos (hispanohablantes)",
-   "Resumen de Volar sobre el Pantano y Guía de Resiliencia Juvenil en USA"
   ]
  ],
  "fichas_ampliadas": 170,
@@ -884,6 +884,41 @@
  ],
  "temas_nuevos": [
   [
+   "2026-12-30",
+   "mindset la actitud del éxito",
+   "Mindset y éxito académico en estudiantes de secundaria y universidad"
+  ],
+  [
+   "2026-12-30",
+   "el cuerpo lleva la cuenta",
+   "Cómo sanar el trauma en El Salvador: claves de El cuerpo lleva la cuenta"
+  ],
+  [
+   "2026-12-30",
+   "habilidades para el manejo de emociones",
+   "Manejo de emociones en adolescentes: herramientas para el estudio en Venezuela"
+  ],
+  [
+   "2026-12-30",
+   "el cerebro emocional",
+   "Cómo gestionar las emociones intensas: guía práctica para jóvenes en Venezuela"
+  ],
+  [
+   "2026-12-30",
+   "habilidades emocionales en la adolescencia chile",
+   "Habilidades de regulación emocional en la adolescencia: Guía en Chile"
+  ],
+  [
+   "2026-12-30",
+   "como saber que estudiar en la universidad chile",
+   "Cómo saber qué estudiar en la universidad: Guía vocacional en Chile"
+  ],
+  [
+   "2026-12-30",
+   "mejores universidades para periodismo",
+   "Mejores universidades para estudiar periodismo: guía y claves de elección"
+  ],
+  [
    "2026-12-29",
    "el camino de las lagrimas jorge bucay",
    "El camino de las lágrimas: guía de duelo en Costa Rica"
@@ -897,41 +932,6 @@
    "2026-12-29",
    "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
    "Manejo de emociones en la adolescencia: guía para colegios en Colombia"
-  ],
-  [
-   "2026-12-29",
-   "volar sobre el pantano de que trata",
-   "Volar sobre el pantano: análisis y claves de lectura para Colombia"
-  ],
-  [
-   "2026-12-29",
-   "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
-   "Manejo de emociones en adolescentes: guía práctica para colegios en Perú"
-  ],
-  [
-   "2026-12-29",
-   "razones para seguir viviendo",
-   "Cómo afrontar la depresión y encontrar motivos para vivir en Perú"
-  ],
-  [
-   "2026-12-29",
-   "universo de emociones",
-   "Universo de emociones: guía para identificar y gestionar lo que sientes"
-  ],
-  [
-   "2026-12-29",
-   "los medios de comunicación y la familia",
-   "Influencia de los medios de comunicación en la familia y la convivencia"
-  ],
-  [
-   "2026-12-28",
-   "habitos atómicos que es",
-   "Hábitos atómicos: cómo aplicarlos para mejorar tu estudio y bienestar"
-  ],
-  [
-   "2026-12-28",
-   "carreras en la utp panamá",
-   "Carreras en la UTP: Guía completa para elegir tu ingeniería en Panamá"
   ]
  ]
 }
