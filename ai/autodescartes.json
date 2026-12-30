@@ -1,6 +1,50 @@
 [
  {
   "fecha": "2026-12-30",
+  "id": "pmc-PMC13917701",
+  "tipo": "estudio",
+  "titulo": "Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases",
+  "url": "https://europepmc.org/article/PMC/PMC13917701",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917701.1/PMC13917701.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "id": "pmc-PMC13917457",
+  "tipo": "estudio",
+  "titulo": "Age-related hearing loss, social isolation, and loneliness in older adults: mechanisms and environmental influences",
+  "url": "https://europepmc.org/article/PMC/PMC13917457",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917701.1/PMC13917701.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "id": "pmc-PMC13918430",
+  "tipo": "estudio",
+  "titulo": "Regulation of HCN Channels by Region and Subtype in Depression and Anxiety With Mechanisms and Precision Therapy",
+  "url": "https://europepmc.org/article/PMC/PMC13918430",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917701.1/PMC13917701.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "id": "pmc-PMC13918498",
+  "tipo": "estudio",
+  "titulo": "Intermittent Theta Burst Stimulation for Bipolar Depression: A Systematic Review",
+  "url": "https://europepmc.org/article/PMC/PMC13918498",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917701.1/PMC13917701.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-30",
   "id": "oa-W7254799031",
   "tipo": "libro",
   "titulo": "THE ONTOLOGICAL SIGNATURE",
@@ -3199,50 +3243,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 9 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-impacto-lo-digital-comunicacion-relaciones-adolescentes/impacto-lo-di"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque",
-  "tipo": "libro",
-  "titulo": "Niñez y adolescencia: Prácticas institucionales desde el enfoque de derechos",
-  "url": "https://archive.org/details/aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 25 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-ninez-adolescencia-practicas-institucionales-desde-enfoque/ninez-adol"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad",
-  "tipo": "libro",
-  "titulo": "Redes de apoyo socio familiar en personas con enfermedad crónica",
-  "url": "https://archive.org/details/aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 8 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-redes-apoyo-socio-familiar-personas-enfermedad/redes-apoyo-socio-fami"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-generalidades-cuidados-paliativos-pediatricos",
-  "tipo": "libro",
-  "titulo": "Generalidades de los cuidados paliativos pediátricos",
-  "url": "https://archive.org/details/aurzane-bib-generalidades-cuidados-paliativos-pediatricos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-generalidades-cuidados-paliativos-pediatricos/generalidades-cuidados-"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "pmc-PMC13797298",
-  "tipo": "estudio",
-  "titulo": "Digital Mindfulness as a Pedagogical Strategy for Student Engagement in Hybrid Learning: A Systematic Review",
-  "url": "https://europepmc.org/article/PMC/PMC13797298",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-prescripcion-dialogo-manual-facilitadores-as-grupos/prescripcion-dial"
   ]
  }
 ]
