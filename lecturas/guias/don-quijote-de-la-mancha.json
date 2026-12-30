@@ -1,0 +1,136 @@
+{
+ "anio": "1605",
+ "genero": "Novela",
+ "movimiento": "Barroco y transición al Renacimiento",
+ "breve": "Un hidalgo manchego llamado Alonso Quijano lee tantos libros de caballerías que pierde el juicio y cree ser un caballero errante de otra época. Decide llamarse Don Quijote de la Mancha y sale a buscar aventuras para desfacer agravios y proteger a los débiles. Convence a un vecino humilde, Sancho Panza, para que sea su escudero a cambio de prometerle una ínsula. Juntos recorren caminos donde confunden molinos con gigantes, ventas con castillos y rebaños con ejércitos, sufriendo palizas y malentendidos cómicos. En la segunda parte, los personajes ya conocen las aventuras del libro anterior y les gastan bromas pesadas. Finalmente, tras ser derrotado en Barcelona por el Caballero de la Blanca Luna, Don Quijote regresa a su hogar, recupera la cordura en su lecho de muerte y fallece en paz tras pedir perdón por sus locuras.",
+ "partes": [
+  {
+   "titulo": "Primera salida y preparación",
+   "texto": "Alonso Quijano enloquece debido a su obsesión por la literatura caballeresca. Decide armarse caballero a sí mismo en una venta que toma por castillo, nombra a su viejo caballo Rocinante e imagina a una labradora vecina, Dulcinea del Toboso, como la dama de sus pensamientos. Sale solo a los caminos, pero tras varios encontronazos y palizas con arrieros y mercaderes, un vecino lo encuentra y lo devuelve a su casa sobre un mulo."
+  },
+  {
+   "titulo": "Segunda salida con Sancho Panza",
+   "texto": "Para su segunda aventura, Don Quijote convence al labrador Sancho Panza con la promesa de gobernar una isla. En esta etapa ocurren episodios muy conocidos como la lucha contra los molinos de viento, el enfrentamiento con frailes y vascos, y múltiples reflexiones entre el amo idealista y el escudero pragmático. Sus amigos del pueblo, el cura y el barbero, intentan rescatarlo quemando sus libros y buscando la forma de engañarlo para hacerlo regresar."
+  },
+  {
+   "titulo": "El engaño de los duques",
+   "texto": "En la tercera parte, los protagonistas viajan hacia Zaragoza. Durante el camino descubren que ya existe un libro publicado sobre sus primeras aventuras, lo que añade un divertido juego de metaliteratura. Unos duques adinerados los reciben en su palacio y, habiendo leído la primera parte, les gastan bromas elaboradas y crueles para divertirse a su costa, incluyendo un falso vuelo en un caballo de madera y el esperado gobierno de Sancho sobre una ínsula."
+  },
+  {
+   "titulo": "Desenlace y vuelta a la cordura",
+   "texto": "Tras abandonar el palacio de los duques, Don Quijote llega a Barcelona, donde un compatriota disfraza al caballero de la Blanca Luna y lo derrota en duelo, imponiéndole como castigo dejar las armas y volver a su pueblo durante un año. El hidalgo regresa deprimido, cae enfermo en cama con fiebre alta y, tras un profundo sueño, recupera la razón por completo, reniega de los libros de caballerías y muere rodeado del afecto de los suyos."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Don Quijote",
+   "texto": "Alonso Quijano es un hidalgo empobrecido que pierde la razón por leer demasiada ficción. Es idealista, valiente y busca hacer el bien, aunque su desconexión con la realidad causa problemas. Al final de la obra recupera la cordura, lo que marca su derrota vital pero su paz espiritual."
+  },
+  {
+   "nombre": "Sancho Panza",
+   "texto": "Vecino de Don Quijote, es un labrador sencillo, bonachón y realista. Acepta ser escudero por interés material, pero termina contagiado por el cariño y la lealtad hacia su amo. A lo largo de la historia evoluciona, adquiriendo mayor elocuencia y sabiduría práctica."
+  },
+  {
+   "nombre": "Dulcinea del Toboso",
+   "texto": "Es la dama idealizada por Don Quijote, inspirada en una campesina real llamada Aldonza Lorenzo, aunque ella nunca aparece físicamente en la novela. Representa el motor moral del protagonista, quien le dedica todas sus hazañas y pensamientos para mantenerse firme en su misión."
+  },
+  {
+   "nombre": "El cura y el barbero",
+   "texto": "Amigos del pueblo de Don Quijote que representan la voz de la cordura y la autoridad local. Intentan protegerlo quemando su biblioteca al principio y organizando estratagemas elaboradas para sacarle de los caminos y devolverlo a su hogar por su propio bien."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "Locura versus cordura",
+   "texto": "La novela explora los límites entre la salud mental y la enajenación. Mientras la sociedad considera loco a Don Quijote por actuar según sus ideales, su locura a menudo encierra una crítica profunda a la hipocresía del mundo real, planteando quién está más cuerdo, si el que sueña con un mundo mejor o el que se pliega a la rutina sin cuestionarla."
+  },
+  {
+   "tema": "Literatura dentro de la literatura",
+   "texto": "Cervantes utiliza la técnica de la metaficción, haciendo que los personajes hablen de libros, lean la primera parte de su propia historia dentro de la segunda parte y critiquen las novelas de caballerías. Esto rompe la cuarta pared y convierte la obra en una reflexión sobre el arte de narrar y el valor de la ficción."
+  },
+  {
+   "tema": "Idealismo y pragmatismo",
+   "texto": "La relación entre Don Quijote y Sancho Panza encarna el eterno conflicto humano entre los grandes ideales y las necesidades materiales. El amo busca la gloria y la justicia poética, mientras el escudero busca comida, descanso y seguridad. Ambos polos se complementan y transforman mutuamente a lo largo del viaje."
+  },
+  {
+   "tema": "La libertad humana",
+   "texto": "La libertad es un valor supremo en toda la novela, defendido tanto por Don Quijote al liberar a galeotes como por los numerosos relatos secundarios de personajes que luchan por elegir su propio destino, casarse por amor o expresar su identidad frente a las estrictas normas sociales de la época."
+  }
+ ],
+ "contexto": "Miguel de Cervantes escribió esta obra en el Siglo de Oro español, una época de esplendor artístico pero de profunda crisis económica y política en el imperio. La sociedad estaba marcada por la Contrarreforma católica, el peso del honor y la rigidez estamental. Cervantes, que vivió una vida llena de dificultades, cautiverios y fracasos económicos, parodia las novelas de caballerías que ya pasaban de moda. La obra importa porque inaugura la novela moderna al mezclar múltiples puntos de vista, personajes psicológicamente complejos y un lenguaje realista alejado de los discursos elevados tradicionales.",
+ "estilo": "La obra utiliza un narrador complejo que a veces finge traducir un manuscrito árabe, creando un efecto de distancia irónica. Combina el registro culto con el habla popular de los campesinos a través de los refranes de Sancho. La estructura incluye la interpolación de novelas cortas y relatos secundarios dentro del argumento principal. Destaca por el uso constante del diálogo, la ironía, el humor y la técnica del contrapunto entre los dos protagonistas.",
+ "psico": "Desde la psicología basada en la evidencia, la obra aborda cómo las creencias influyen en la percepción de la realidad, un proceso similar al sesgo de confirmación donde buscamos datos que validen nuestras ideas. También ilustra el concepto de apoyo social y vínculo seguro a través de la relación de apego que se forma entre el amo y el escudero. La locura de Don Quijote puede interpretarse como un mecanismo de afrontamiento ante una vida gris y frustrante, refugiándose en un propósito vital dotado de sentido.",
+ "examen": [
+  [
+   "¿Por qué pierde el juicio Alonso Quijano?",
+   "Alonso Quijano pierde el juicio debido a su lectura excesiva y obsesiva de libros de caballerías, lo que le hace creer que todo lo narrado en ellos es histórico y real, decidiendo convertirse en un caballero andante."
+  ],
+  [
+   "¿Cuál es el principal objetivo de Sancho Panza al acompañar a Don Quijote?",
+   "Sancho Panza acompaña a Don Quijote principalmente por interés material, motivado por la promesa constante de su amo de que le otorgará el gobierno de una ínsula conquistada en sus aventuras."
+  ],
+  [
+   "¿Qué papel juegan los duques en la segunda parte de la novela?",
+   "Los duques actúan como antagonistas indirectos que, tras haber leído la primera parte del libro, manipulan a los protagonistas con bromas pesadas y elaboradas para divertirse a costa de la ingenuidad de Don Quijote y Sancho."
+  ],
+  [
+   "¿Cómo se produce el final de la vida de Don Quijote?",
+   "Don Quijote regresa a su hogar tras ser derrotado en Barcelona por el Caballero de la Blanca Luna. Cae enfermo, recupera la plena cordura, reniega de los libros de caballerías y muere pacíficamente como Alonso Quijano."
+  ],
+  [
+   "¿Qué es la metaficción y cómo se aplica en esta obra?",
+   "La metaficción es la técnica literaria donde la obra reflexiona sobre su propio proceso de creación. En Don Quijote se aplica cuando los personajes de la segunda parte comentan y leen el libro impreso que narra sus propias aventuras anteriores."
+  ],
+  [
+   "¿Qué contraste psicológico y social representan el amo y el escudero?",
+   "Representan la dualidad entre el idealismo utópico y el pragmatismo terrenal. Don Quijote busca transformar el mundo según valores morales absolutos, mientras Sancho atiende a la supervivencia básica, el humor y la prudencia cotidiana."
+  ]
+ ],
+ "actividades": [
+  "Redacta un diálogo actual entre Don Quijote y Sancho Panza donde discutan sobre el uso excesivo de los teléfonos móviles.",
+  "Elige una aventura famosa de la novela y reescríbela desde el punto de vista de Sancho Panza.",
+  "Investiga qué era una novela de caballerías en el siglo XVI y explica por qué Cervantes decidió parodiarlas.",
+  "Analiza cómo cambia la relación entre los dos protagonistas desde la primera salida hasta el lecho de muerte."
+ ],
+ "hoja": [
+  "¿Consideras que la locura de Don Quijote es una forma de protesta contra un mundo aburrido e injusto? Justifica tu respuesta.",
+  "¿De qué manera evoluciona Sancho Panza a lo largo de los viajes y qué aprende de su amo?",
+  "Explica por qué la relación entre Don Quijote y Dulcinea es un ejemplo de amor idealizado y qué diferencias tiene con el afecto real.",
+  "¿Qué opinas del comportamiento de los duques al engañar a los protagonistas para divertirse?",
+  "¿Por qué crees que Don Quijote recupera la cordura justo antes de morir y qué significado tiene ese final?",
+  "Compara cómo se tratan los temas de la justicia y la libertad en la novela con la sociedad actual."
+ ],
+ "faq": [
+  [
+   "¿Cuál es el argumento principal de Don Quijote de la Mancha?",
+   "Narra las peripecias de un hidalgo enloquecido por leer novelas de caballerías que sale a los caminos como caballero andante, acompañado por su vecino Sancho Panza, para defender la justicia y vivir grandes aventuras imaginarias."
+  ],
+  [
+   "¿Cuántas partes tiene la obra y cuándo se publicaron?",
+   "La novela tiene dos partes claramente diferenciadas. La primera parte se publicó en el año 1605 y la segunda parte se publicó diez años después, en 1615."
+  ],
+  [
+   "¿Quiénes son los personajes principales?",
+   "Los dos personajes principales son Don Quijote, el caballero idealista guiado por la fantasía, y Sancho Panza, su fiel escudero realista y terrenal."
+  ],
+  [
+   "¿Cómo termina el libro de Don Quijote?",
+   "El libro termina con el regreso del protagonista a su hogar tras ser derrotado en Barcelona. Recupera la razón, repudia los libros de caballerías, asume su verdadera identidad como Alonso Quijano y muere pacíficamente."
+  ]
+ ],
+ "t": "Don Quijote de la Mancha",
+ "t_en": "Don Quixote",
+ "a": "Miguel de Cervantes",
+ "paises": [
+  "España",
+  "Latinoamérica",
+  "cualquier país"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "ESO",
+  "Secundaria"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-30"
+}

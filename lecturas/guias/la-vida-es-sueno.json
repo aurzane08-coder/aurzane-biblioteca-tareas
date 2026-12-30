@@ -1,0 +1,141 @@
+{
+ "anio": "1636",
+ "genero": "Teatro (drama filosófico)",
+ "movimiento": "Barroco (Siglo de Oro)",
+ "breve": "El rey Basilio de Polonia encierra a su hijo Segismundo en una torre oculta porque un horóscopo predijo que sería un tirano cruel. Años después, arrepentido y con dudas, Basilio decide poner a prueba la profecía: droga al príncipe y lo traslada dormido al palacio imperial. Al despertar con poder absoluto y enterarse del engaño, Segismundo reacciona con violencia desmedida contra los cortesanos y su padre. Convencido de que el destino era inevitable, Basilio vuelve a encerrarlo y Clotaldo le hace creer que todo fue un sueño. Mientras tanto, Rosaura llega a Polonia disfrazada de varón para recuperar su honra frente al duque Astolfo. El pueblo se rebela contra la sucesión extranjera y libera a Segismundo. Esta vez, el príncipe reflexiona sobre la fragilidad de la realidad y decide dominar sus impulsos violentos. Tras vencer a su padre en batalla, se arrodilla ante él, perdona a todos y actúa con justicia.",
+ "partes": [
+  {
+   "titulo": "Jornada primera: El hallazgo en la torre",
+   "texto": "Rosaura llega a Polonia vestida de hombre acompañada por su criado Clarín en busca de Astolfo, quien la deshonró. En medio de un paraje agreste descubren una torre donde yace encadenado Segismundo, lamentando la privación de su libertad. Clotaldo, alcaide de la prisión y padre secreto de Rosaura, los detiene pero reconoce la espada de la joven. Mientras tanto, en la corte, el rey Basilio revela públicamente a sus sobrinos Astolfo y Estrella la existencia de Segismundo y su plan para comprobar si las estrellas decían la verdad o si el joven puede vencer su supuesto destino tiránico."
+  },
+  {
+   "titulo": "Jornada segunda: El experimento en palacio",
+   "texto": "Segismundo es narcotizado y transportado a la corte, donde despierta rodeado de lujos y servidumbre. Cuando Clotaldo y Basilio le explican su verdadera identidad, el príncipe se enfurece por los años de cautiverio injusto. Incapaz de contener su ira y falto de habilidades sociales, arroja a un criado por la ventana, amenaza a Clotaldo y desafía duramente al rey. Basilio confirma sus temores y ordena volver a dormir al joven para devolverlo a la torre. Al despertar encadenado, Clotaldo le convence de que su experiencia palaciega no fue más que una ilusión onírica."
+  },
+  {
+   "titulo": "Jornada tercera: La rebelión del pueblo",
+   "texto": "El pueblo y el ejército de Polonia se enteran de la existencia del legítimo heredero y se niegan a aceptar a Astolfo, príncipe extranjero, como futuro monarca. Los soldados asaltan la torre y liberan a Segismundo para proclamarlo rey. Aunque al principio duda y teme volver a despertar decepcionado, Segismundo comprende que las glorias del mundo son pasajeras y que debe obrar bien incluso en sueños. Acepta liderar la insurrección contra las tropas leales a su padre, decidido a gobernar con prudencia y templanza moral."
+  },
+  {
+   "titulo": "Jornada tercera: La victoria de la prudencia",
+   "texto": "Se desata la batalla final y los rebeldes vencen a las fuerzas reales. Basilio huye y, viéndose acorralado, se rinde esperando la muerte a manos de su hijo para cumplir la profecía. Sin embargo, Segismundo demuestra haber dominado sus pasiones: se postra respetuoso a los pies de su progenitor y le entrega el mando. Conmovido, Basilio le cede la corona. Segismundo repara el honor de Rosaura casándola con Astolfo, decide desposar a Estrella y castiga al soldado traidor, demostrando ser un gobernante sabio y justo."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Segismundo",
+   "texto": "Príncipe de Polonia. Empieza como un ser salvaje e impulsivo, atormentado por su encierro y su falta de libertad. Al comprender la fugacidad de la vida y el valor de la virtud, aprende a regular sus emociones y se transforma en un gobernante sabio, generoso y prudente."
+  },
+  {
+   "nombre": "Basilio",
+   "texto": "Rey de Polonia y padre de Segismundo. Es un hombre sabio, obsesionado con la astrología y el control del futuro. Pasa de ser un padre frío e injusto a reconocer su error y someterse con humildad ante la madurez inesperada de su hijo."
+  },
+  {
+   "nombre": "Rosaura",
+   "texto": "Dama noble que viaja a Polonia disfrazada de varón para vengar el agravio que Astolfo cometió contra su honor. Es valiente, decidida y perseverante. Su destino se entrelaza con el de Segismundo, a quien inspira compasión y respeto moral."
+  },
+  {
+   "nombre": "Clotaldo",
+   "texto": "Noble leal al rey y tutor carcelero de Segismundo, además de padre oculto de Rosaura. Es un hombre dividido constantemente entre el deber político hacia su señor y sus obligaciones familiares y afectivas, manteniéndose siempre fiel a sus principios de honor."
+  },
+  {
+   "nombre": "Astolfo",
+   "texto": "Duque de Moscovia y sobrino de Basilio. Es ambicioso y cortés en las apariencias, pero moralmente cuestionable por haber abandonado a Rosaura para aspirar a la corona de Polonia casándose con Estrella. Al final acepta reparar su falta."
+  },
+  {
+   "nombre": "Clarín",
+   "texto": "Criado gracioso de Rosaura. Representa la figura del bufón ingenioso, miedoso y oportunista que busca sobrevivir a toda costa. Su muerte accidental en la batalla final demuestra trágicamente que nadie puede escapar de su destino intentando esconderse."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El libre albedrío frente al destino",
+   "texto": "La obra debate si los seres humanos están condenados por las profecías o si poseen la capacidad de elegir su conducta. Calderón demuestra que la voluntad personal y la razón pueden sobreponerse a las inclinaciones naturales y a cualquier designio astrológico adverso."
+  },
+  {
+   "tema": "La vida como sueño e ilusión",
+   "texto": "Se reflexiona sobre la naturaleza transitoria y engañosa de la existencia terrenal. El poder, la riqueza y el placer son efímeros como los sueños; por tanto, el ser humano debe actuar con rectitud moral pensando en valores trascendentes más allá de las apariencias."
+  },
+  {
+   "tema": "La legitimidad del poder y el buen gobierno",
+   "texto": "A través del contraste entre la tiranía inicial de Basilio y el aprendizaje de Segismundo, el drama analiza cómo debe comportarse un monarca cristiano. La verdadera autoridad no nace de la imposición ni del miedo, sino de la justicia, la templanza y el perdón."
+  },
+  {
+   "tema": "El honor y las convenciones sociales",
+   "texto": "La trama secundaria de Rosaura expone el rígido código de honra barroco. La recuperación de la dignidad personal exige el cumplimiento de la palabra dada o el duelo, articulando las relaciones interpersonales y la justicia en la sociedad de la época."
+  }
+ ],
+ "contexto": "Pedro Calderón de la Barca escribe esta obra en pleno auge del Barroco español, durante el reinado de Felipe IV. Es un momento de profunda crisis política, económica y militar en el Imperio hispánico, lo que genera un clima cultural marcado por el desengaño, el pesimismo y la obsesión por la muerte y las apariencias. En el plano teológico e intelectual, la Contrarreforma católica defendía con fuerza el libre albedrío frente al determinismo protestante. Calderón plasma estas tensiones universales en un drama donde el ser humano debe vencer sus impulsos para hallar el orden y la salvación moral.",
+ "estilo": "Es una comedia filosófica escrita en verso, empleando gran variedad de estrofas como el romance, la décima y la silva. Calderón utiliza un lenguaje culto y conceptista, cargado de antítesis, paradojas, metáforas brillantes y paralelismos retóricos. La estructura dramática está calculada al milímetro, entrelazando la intriga principal de Segismundo con la secundaria de Rosaura, y combinando monólogos líricos de gran densidad reflexiva con escenas dinámicas de acción palaciega y bélica.",
+ "psico": "Desde la psicología moderna, la obra ilustra con precisión el impacto del aislamiento temprano severo en el desarrollo emocional y social: Segismundo carece de autocontrol inicial porque nunca aprendió pautas de regulación afectiva ni empatía en sociedad. Su posterior maduración ejemplifica la plasticidad conductual y la reestructuración cognitiva. Al reinterpretar su vivencia palaciega y tomar distancia crítica de sus impulsos, el protagonista desarrolla funciones ejecutivas superiores: frena la reactividad agresiva, anticipa consecuencias a largo plazo y elige voluntariamente la cooperación y el perdón por encima de la venganza impulsiva.",
+ "examen": [
+  [
+   "¿Por qué encierra el rey Basilio a su hijo Segismundo en una torre oculta?",
+   "Basilio recurre a la astrología antes de nacer el príncipe y los astros pronostican que Segismundo será un tirano despiadado que humillará a su padre y destrozará el reino. Para evitar que la profecía se cumpla, el monarca decide aislarlo desde su nacimiento."
+  ],
+  [
+   "¿Cómo reacciona Segismundo cuando despierta por primera vez en el palacio real?",
+   "Al verse libre, con poder absoluto y enterarse de la traición de su padre, Segismundo reacciona con cólera desmedida. Trata con violencia a los cortesanos, asesina a un criado arrojándolo por la ventana y amenaza a su tutor y al rey, confirmando temporalmente los temores de Basilio."
+  ],
+  [
+   "¿Qué papel cumple Rosaura en la trama de la obra?",
+   "Rosaura protagoniza la trama secundaria del honor, pues busca que Astolfo cumpla su promesa de matrimonio. Su presencia actúa como detonante de la acción en la torre y como estímulo ético para Segismundo, a quien inspira respeto, belleza y motivación para obrar rectamente."
+  ],
+  [
+   "¿Cuál es el significado de la famosa frase que compara la vida con un sueño?",
+   "Expresa la visión barroca del desengaño: las experiencias terrenales, el poder y las riquezas son fugaces e inestables, igual que las ilusiones nocturnas. Como la realidad sensible puede desvanecerse en cualquier instante, el ser humano debe elegir siempre el bien moral, pues las buenas obras perduran."
+  ],
+  [
+   "¿Por qué decide Segismundo perdonar a su padre en la batalla final?",
+   "Segismundo comprende que no puede corregir una injusticia cometiendo otra peor y que la violencia solo alimenta el desorden. Al postrarse ante su padre, demuestra que ha vencido a su propio orgullo, superando el destino anunciado y ganando la verdadera autoridad moral mediante la prudencia y el respeto filial."
+  ],
+  [
+   "¿Qué sentido tiene la muerte de Clarín en la última jornada?",
+   "Clarín intenta esconderse entre unas rocas para no participar en la batalla y salvar la vida, pero una bala perdida lo alcanza mortalmente. Su muerte subraya la moraleja barroca de que el ser humano no puede eludir la muerte ni el destino mediante la cobardía o el engaño."
+  ]
+ ],
+ "actividades": [
+  "Organizar un debate en clase sobre si nuestras decisiones están determinadas por el entorno familiar y genético o si predomina el libre albedrío, usando a Segismundo como ejemplo.",
+  "Escribir un monólogo breve y actual donde un estudiante reflexione sobre la confusión entre la realidad cotidiana y la vida proyectada en las redes sociales.",
+  "Representar en parejas el diálogo tenso entre Segismundo y el rey Basilio en el palacio, adaptando los argumentos al lenguaje contemporáneo.",
+  "Diseñar un esquema visual que muestre cómo se entrelazan la trama política de Segismundo y la búsqueda personal de honor de Rosaura a lo largo de las tres jornadas."
+ ],
+ "hoja": [
+  "¿Crees que el aislamiento que sufrió Segismundo justifica sus reacciones violentas cuando despierta en palacio, o consideras que debía haber actuado de otra forma?",
+  "¿Hasta qué punto nuestras decisiones diarias son completamente libres o están condicionadas por las expectativas y prejuicios de nuestras familias?",
+  "¿Qué paralelismos encuentras entre la metáfora de la vida como un sueño y nuestra interacción con entornos digitales o identidades virtuales hoy en día?",
+  "¿Actuó el rey Basilio como un gobernante responsable que protegía a su pueblo o como un padre cobarde y egoísta? Justifica tu respuesta.",
+  "¿Por qué crees que Segismundo castiga al soldado rebelde que lo liberó de la torre a pesar de que gracias a él consiguió el trono?",
+  "¿Qué emociones crees que siente Rosaura al verse obligada a vestir como hombre para defender su dignidad en una sociedad machista?"
+ ],
+ "faq": [
+  [
+   "¿Cuál es el resumen de La vida es sueño por jornadas?",
+   "En la primera jornada se descubre a Segismundo encadenado y Basilio explica su profecía. En la segunda, el príncipe despierta en palacio, reacciona violentamente y es devuelto a la prisión creyendo que soñó. En la tercera, el pueblo lo libera, derrota a su padre y decide gobernar con clemencia y virtud."
+  ],
+  [
+   "¿Cuáles son los personajes principales y secundarios de la obra?",
+   "Los protagonistas indiscutibles son Segismundo y el rey Basilio, junto a Rosaura, quien articula la subtrama del honor. Como personajes secundarios de gran relevancia destacan Clotaldo, servidor leal y carcelero; los pretendientes Astolfo y Estrella; y Clarín, el criado gracioso que aporta notas de humor y contraste."
+  ],
+  [
+   "¿Qué mensaje o moraleja transmite La vida es sueño para jóvenes?",
+   "Enseña que las personas no están condenadas por sus circunstancias ni por las etiquetas de los demás. Con esfuerzo, autorreflexión y autocontrol, cualquiera puede dominar sus impulsos destructivos, superar la adversidad y tomar decisiones justas, recordando que obrar bien siempre tiene un valor perdurable."
+  ],
+  [
+   "¿Por qué se titula La vida es sueño?",
+   "El título sintetiza la duda filosófica sobre los límites entre la ilusión y la vigilia. Segismundo comprueba que los placeres y grandezas mundanas son pasajeros como los sueños; por ello, concluye que la única certeza duradera es actuar con bondad, ya sea despierto o dormido."
+  ]
+ ],
+ "t": "La vida es sueño",
+ "t_en": "Life is a Dream",
+ "a": "Pedro Calderón de la Barca",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "ESO"
+ ],
+ "nota": 9.5,
+ "fecha": "2026-12-30"
+}

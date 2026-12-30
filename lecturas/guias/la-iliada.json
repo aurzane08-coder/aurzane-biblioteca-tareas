@@ -1,0 +1,138 @@
+{
+ "anio": "",
+ "genero": "poesía",
+ "movimiento": "Literatura de la antigua Grecia",
+ "breve": "La obra narra un episodio clave del décimo y último año del asedio de la ciudad de Troya por parte de los aqueos. Todo comienza cuando el líder griego Agamenón ofende al gran guerrero Aquiles, quien decide retirarse del combate junto con sus tropas, dejando a su bando en una situación muy vulnerable. Sin la presencia de Aquiles, los troyanos, liderados por el valiente Héctor, avanzan con fuerza y ponen contra las cuerdas a los griegos. La tragedia se intensifica cuando Patroclo, amigo íntimo de Aquiles, decide ponerse la armadura de este para frenar al enemigo, pero muere a manos de Héctor. Este doloroso suceso provoca que Aquiles regrese al campo de batalla impulsado por una sed incontenible de venganza. Tras un brutal enfrentamiento, Aquiles mata a Héctor y ultraja su cuerpo, aunque finalmente accede a entregárselo al rey Príamo para que reciba un entierro digno.",
+ "partes": [
+  {
+   "titulo": "La cólera de Aquiles",
+   "texto": "El relato arranca en el campamento aqueo con una fuerte discusión entre Agamenón y Aquiles debido a la captura de dos cautivas. Agamenón arrebata a Briseida a Aquiles, lo que provoca que este se retire de la lucha y pida a su madre divina que castigue a los griegos. Los combates comienzan y los troyanos ganan terreno."
+  },
+  {
+   "titulo": "Los éxitos troyanos",
+   "texto": "Bajo el liderazgo de Héctor, el ejército troyano avanza con contundencia y llega hasta las mismas naves de los griegos, amenazando con incendiarlas. La situación es desesperada para los aqueos, ya que ni siquiera los mejores guerreros logran frenar el empuje de Héctor y la ayuda que los dioses prestan a los troyanos en el campo de batalla."
+  },
+  {
+   "titulo": "La muerte de Patroclo",
+   "texto": "Ante el inminente desastre, Patroclo suplica a Aquiles que le preste su armadura para infundir miedo en los troyanos. Aquiles acepta. Patroclo entra en combate con gran éxito, pero el dios Apolo interviene y Héctor lo mata sin piedad, despojándolo de la valiosa armadura que llevaba puesta."
+  },
+  {
+   "titulo": "El regreso de Aquiles y el final",
+   "texto": "La muerte de su amigo sume a Aquiles en un dolor profundo y furioso. Recibe nuevas armas forjadas por Hefesto y regresa a la guerra dispuesto a arrasar con todo. Mata a Héctor en un duelo singular, arrastra su cadáver y, al final, recibe al anciano rey Príamo, quien le conmueve pidiéndole el cuerpo de su hijo."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Aquiles",
+   "texto": "Es el mejor guerrero de los aqueos, hijo de una diosa y un mortal. Se caracteriza por su orgullo herido y una ira destructiva. Su evolución va desde el aislamiento por orgullo hasta el dolor extremo y, finalmente, a una breve muestra de empatía cuando cede ante el rey Príamo."
+  },
+  {
+   "nombre": "Héctor",
+   "texto": "Príncipe troyano y principal defensor de su ciudad. Es un esposo y padre ejemplar, además de un héroe valiente y noble. No cambia negativamente; mantiene su sentido del deber hasta el final, enfrentándose a su destino a pesar del miedo que siente ante la furia desatada de Aquiles."
+  },
+  {
+   "nombre": "Agamenón",
+   "texto": "Rey de Micenas y líder supremo de la expedición griega. Es autoritario, soberbio y ambicioso, lo que genera constantes conflictos con sus propios aliados. Su incapacidad para gestionar su ego es el detonante principal de todas las desgracias que sufren los griegos durante el conflicto."
+  },
+  {
+   "nombre": "Príamo",
+   "texto": "Rey anciano de Troya, respetado por su sabiduría y piedad. Su evolución se observa en el momento en que arriesga su vida al cruzar las líneas enemigas para suplicar de rodillas a Aquiles, demostrando un amor inmenso por su hijo Héctor que logra ablandar el corazón del héroe griego."
+  },
+  {
+   "nombre": "Patroclo",
+   "texto": "Gran amigo y compañero de Aquiles. Es un personaje noble y compasivo que se duele por las pérdidas de su bando. Su decisión de intervenir en la guerra marca el punto de inflexión que obliga a Aquiles a volver a la lucha, pagando su valentía con la propia vida."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La cólera y sus consecuencias",
+   "texto": "La ira es el motor central de la obra. Comienza con el enfado de Agamenón y continúa con la furia homicida de Aquiles. El texto muestra cómo el orgullo desmedido y la incapacidad de gestionar la rabia destruyen tanto al individuo como a quienes le rodean."
+  },
+  {
+   "tema": "El destino y la mortalidad",
+   "texto": "Los personajes viven bajo la sombra de un destino inexorable marcado por los dioses. Saben que van a morir jóvenes o que su ciudad va a ser destruida. La aceptación de la muerte inminente define el valor y la dignidad de los héroes en el campo de batalla."
+  },
+  {
+   "tema": "El honor y la gloria",
+   "texto": "Para los hombres de este tiempo, el honor se mide por los éxitos en la batalla y los botines conseguidos. La búsqueda de una fama eterna que perdure tras la muerte justifica el sufrimiento, el esfuerzo físico y la exposición voluntaria a los peligros más extremos de la guerra."
+  },
+  {
+   "tema": "La crueldad y el dolor de la guerra",
+   "texto": "Aunque se glorifica la valentía, la narración no oculta el horror, el sufrimiento de las familias, la pérdida de vidas jóvenes y el llanto de viudas y huérfanos. La guerra se muestra como una fuerza devastadora que afecta por igual a vencedores y vencidos."
+  }
+ ],
+ "contexto": "La obra se sitúa en los inicios de la literatura occidental y se atribuye tradicionalmente a Homero, un aedo o poeta oral de la antigua Grecia. En aquella época, estos cantos no se leían en libros, sino que se recitaban de memoria en banquetes y festividades ante un público que ya conocía las historias mitológicas. Para entender la obra hoy, es fundamental comprender que reflejan los valores de una sociedad guerrera donde el prestigio y la lealtad al clan familiar y militar lo eran absolutamente todo, y donde los dioses intervenían constantemente en la vida cotidiana de los humanos.",
+ "estilo": "Está escrita en verso, empleando un ritmo constante conocido como hexámetro dactílico. El narrador es omnisciente y adopta una postura de aparente neutralidad, aunque muestra simpatía por ambos bandos. Utiliza abundantes epítetos recurrentes, es decir, adjetivos fijos para los personajes y lugares, y comparaciones muy extensas que relacionan las acciones de los héroes con elementos de la naturaleza para ayudar al público a visualizar las escenas.",
+ "psico": "Desde la psicología basada en la evidencia, la obra es un profundo estudio sobre la regulación emocional y el duelo. La ira de Aquiles ilustra cómo el resentimiento no procesado puede llevar a la desconexión social y a la autodestrucción. Asimismo, la evolución hacia el perdón final con Príamo demuestra que la empatía y la vulnerabilidad compartida son los únicos caminos reales para sanar el trauma y superar un dolor tan intenso como la pérdida de un ser querido.",
+ "examen": [
+  [
+   "¿Por qué se retira Aquiles del combate?",
+   "Se retira porque el líder griego, Agamenón, le arrebata injustamente a su esclava Briseida como compensación por otra pérdida. Esto ofende profundamente el orgullo y el honor de Aquiles, quien decide abandonar la lucha junto con sus soldados."
+  ],
+  [
+   "¿Qué papel juega Patroclo en el desenlace?",
+   "Patroclo es el catalizador de la trama final. Al ver la derrota griega, pide la armadura de Aquiles para infundir miedo al enemigo. Su muerte a manos de Héctor enfurece tanto a Aquiles que este regresa a la guerra y mata a Héctor."
+  ],
+  [
+   "¿Cómo se reconcilian Aquiles y Príamo?",
+   "Príamo entra de noche y a escondidas en el campamento griego, llega hasta Aquiles, le besa las manos y le pide el cuerpo de su hijo Héctor, recordándole a su propio padre. Aquiles se conmueve, empatiza con su dolor y le entrega el cadáver."
+  ],
+  [
+   "¿Qué valores defendían los héroes en esta época?",
+   "Los valores principales eran el honor, el valor físico en el combate, la gloria personal y la lealtad a los compañeros. La muerte en batalla con honores era preferible a una vida larga pero sin reconocimiento social."
+  ],
+  [
+   "¿Cómo influyen los dioses en el desarrollo de la guerra?",
+   "Los dioses participan activamente apoyando a uno u otro bando según sus preferencias personales. Salvan a ciertos guerreros de una muerte segura, curan heridas y manipulan la voluntad de los mortales, simbolizando las fuerzas externas que no se pueden controlar."
+  ],
+  [
+   "¿Por qué se considera una tragedia sobre la ira?",
+   "Porque toda la estructura gira en torno a cómo una emoción descontrolada, primero en Agamenón y luego en Aquiles, ciega a los líderes, provoca muertes innecesarias y destruye la paz mental de los protagonistas antes de que logren la reconciliación."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta desde el punto de vista de Héctor dirigida a su esposa Andrómaca antes de salir a su último combate.",
+  "Compara en un cuadro las motivaciones de Aquiles y de Héctor al entrar en la guerra.",
+  "Investiga qué era un aedo y explica cómo se transmitían estas historias antes de ser escritas.",
+  "Analiza el papel de los dioses como representación de los impulsos psicológicos humanos."
+ ],
+ "hoja": [
+  "¿Crees que el orgullo de Aquiles justifica el sufrimiento de sus propios compañeros en el campo de batalla? Justifica tu respuesta.",
+  "Analiza la evolución psicológica de Aquiles desde el inicio de su enfado hasta el encuentro con el rey Príamo.",
+  "¿De qué manera refleja la obra el dolor de las familias que sufren las consecuencias de los conflictos bélicos?",
+  "Explica el significado del destino en la mentalidad de los personajes griegos y cómo afecta a sus decisiones.",
+  "Compara la figura heroica de Héctor con la de Aquiles en cuanto a su sentido del deber y madurez emocional.",
+  "Reflexiona sobre si los conflictos actuales comparten similitudes con las motivaciones de honor y orgullo que se muestran en el texto."
+ ],
+ "faq": [
+  [
+   "resumen de la ilíada",
+   "La obra narra el enfado de Aquiles, el avance de los troyanos bajo el mando de Héctor, la muerte de Patroclo y la venganza final de Aquiles, quien mata a Héctor y finalmente devuelve su cadáver a su padre Príamo para ser enterrado."
+  ],
+  [
+   "la ilíada personajes",
+   "Los personajes principales son Aquiles, el mejor guerrero griego; Héctor, el defensor troyano; Agamenón, el líder soberbio; Patroclo, amigo de Aquiles; y el anciano rey Príamo, que protagoniza el emotivo cierre de la historia."
+  ],
+  [
+   "resumen de la ilíada y la odisea",
+   "Son los dos grandes poemas épicos atribuidos a Homero. La obra sobre Troya se centra en una guerra brutal y el orgullo de los héroes, mientras que la otra narra el largo y difícil viaje de regreso a casa de Odiseo tras finalizar el conflicto."
+  ],
+  [
+   "resumen de la ilíada en 10 líneas",
+   "El relato ocurre en el décimo año de la guerra de Troya. Agamenón ofende a Aquiles, quien se retira de la lucha. Los troyanos avanzan y Héctor mata a Patroclo, amigo de Aquiles. Cegado por el dolor, Aquiles regresa, mata a Héctor y arrastra su cuerpo. Finalmente, el rey Príamo suplica a Aquiles y este le entrega el cadáver de su hijo para darle sepultura."
+  ]
+ ],
+ "t": "La Ilíada",
+ "t_en": "Iliad",
+ "a": "Homero",
+ "paises": [
+  "España",
+  "Latinoamérica"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "Preparatoria y bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-30"
+}
