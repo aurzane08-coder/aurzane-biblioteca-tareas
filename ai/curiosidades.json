@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-43cf64ed74",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué olvidar parte de lo que estudias mejora tu memoria?",
+  "dato": "Intentar recordar algo sin mirar los apuntes refuerza las conexiones neuronales más que releerlo varias veces.",
+  "resumen": "Intentar recordar algo sin mirar los apuntes refuerza las conexiones neuronales más que releerlo varias veces. Es el efecto de recuperación. Según Roediger y Karpicke en 2006, someter al cerebro al esfuerzo de buscar información en la memoria consolida el aprendizaje a largo plazo de forma mucho más eficaz que la simple repetición.",
+  "fuente": "Roediger y Karpicke, 2006",
+  "hashtags": [
+   "psicologia",
+   "aprendizajeelectivo",
+   "curiosidades",
+   "estudiarmejor"
+  ],
+  "fuente_id": "tema-364-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Roediger y Karpicke, 2006",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-30",
+  "fecha": "2026-12-30",
+  "auto": true,
+  "verificacion": "El texto describe con precisión el efecto de recuperación (testing effect) demostrado por Roediger y Karpicke sin caer en exageraciones."
+ },
+ {
   "id": "cur-167420cc4a",
   "tipo": "curiosidad",
   "titulo": "¿Por qué sigues sin disfrutar las cosas?",
