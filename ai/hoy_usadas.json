@@ -52,38 +52,10 @@
   "fw-6b1b1fad29",
   "fw-db72b97940",
   "fw-ea2e48448f",
-  "fw-3b24fc389a"
+  "fw-3b24fc389a",
+  "fw-829a0fdf7a"
  ],
  "dias": {
-  "2026-11-30": {
-   "fecha": "2026-11-30",
-   "frase": {
-    "texto": "Hay dolores que matan: pero los hay más crueles, los que nos dejan la vida sin permitirnos jamás gozar de ellas.",
-    "autor": "Antonie L. Apollinarie Fée",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-596da3c219",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿Tu móvil sabe si tienes depresión?",
-    "texto": "La forma en que usas tus dispositivos digitales ayuda a estudiar la depresión de forma continua en tu día a día. Un estudio revisó cómo ciertas interacciones online pueden reflejar cambios de comportamiento asociados a la depresión. Esto abre nuevas vías para comprender mejor la salud mental en entornos naturales.",
-    "fuente": "Journal of Medical Internet Research",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13735187/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración cuadrada (box breathing) guiada",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-cuadrada/"
-   },
-   "test": {
-    "titulo": "Test de ansiedad GAD-7 gratis y online",
-    "url": "https://mind.aurzane.com/test-de-ansiedad/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/2148072.mp3",
-    "credito": "«Missing The Heat», Sevennotes (Jamendo), CC BY"
-   }
-  },
   "2026-12-01": {
    "fecha": "2026-12-01",
    "frase": {
@@ -952,6 +924,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/2305147.mp3",
     "credito": "«MKHLSDRV — Dream on», MKHLSDRV (Jamendo), CC BY-SA"
+   }
+  },
+  "2026-12-31": {
+   "fecha": "2026-12-31",
+   "frase": {
+    "texto": "Buscamos la felicidad, pero sin saber dónde, como los borrachos buscan su casa, sabiendo que tienen una.",
+    "autor": "Voltaire",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-829a0fdf7a",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Sobrecarga laboral en sanidad?",
+    "texto": "Las exigencias excesivas en el trabajo sanitario aumentan significativamente el agotamiento y las conductas de retirada. Una revisión sistemática y metaanálisis analizó cómo la sobrecarga laboral y mental afecta al personal sanitario. Los resultados muestran una conexión clara entre estas demandas, el agotamiento profesional y las conductas de distanciamiento del puesto.",
+    "fuente": "Healthcare, 2024",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13704590/"
+   },
+   "ejercicio": {
+    "titulo": "Respiración cuadrada (box breathing) guiada",
+    "url": "https://mind.aurzane.com/ejercicios/respiracion-cuadrada/"
+   },
+   "test": {
+    "titulo": "Test de autocompasión gratis (escala de Kristin Neff)",
+    "url": "https://mind.aurzane.com/test-de-autocompasion/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/38769.mp3",
+    "credito": "«Bobine», Fadièse (Jamendo), CC BY-SA"
    }
   }
  }

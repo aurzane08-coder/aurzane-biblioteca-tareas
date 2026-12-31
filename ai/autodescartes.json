@@ -1,5 +1,38 @@
 [
  {
+  "fecha": "2026-12-31",
+  "id": "pmc-PMC13629808",
+  "tipo": "estudio",
+  "titulo": "Racial discrimination, racial trauma, and complex post-traumatic stress disorder: the role of emotion dysregulation as a mediating factor in Black, African, and",
+  "url": "https://europepmc.org/article/PMC/PMC13629808",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13629808.1/PMC13629808.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "pmc-PMC13757883",
+  "tipo": "estudio",
+  "titulo": "Measurement invariance of the Clinician Administered PTSD Scale for DSM-5 between trauma-exposed non-Western refugee patients and Dutch patients seeking treatme",
+  "url": "https://europepmc.org/article/PMC/PMC13757883",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13629808.1/PMC13629808.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "ia-the-sovereign-intj-ledger-concise",
+  "tipo": "libro",
+  "titulo": "The Sovereign INTJ Ledger Concise",
+  "url": "https://archive.org/details/the-sovereign-intj-ledger-concise",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/the-sovereign-intj-ledger-concise/The_Sovereign_INTJ_Ledger_Concise.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-30",
   "id": "ia-the-sovereign-intj-ledger-personal",
   "tipo": "libro",
@@ -3210,39 +3243,6 @@
   "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-protocolo-deteccion-implicita-violencia-genero-mujeres/protocolo-dete"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-desarrollo-relaciones-sociales-primera-infancia-poblacion",
-  "tipo": "libro",
-  "titulo": "Desarrollo de las relaciones sociales en la primera infancia con población vulnerable",
-  "url": "https://archive.org/details/aurzane-bib-desarrollo-relaciones-sociales-primera-infancia-poblacion",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-cuerpo-salud-comida-aspectos-socioculturales-nutricion/cuerpo-salud-c"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-psicologia-educacional",
-  "tipo": "libro",
-  "titulo": "Psicología Educacional",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-educacional",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 17 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-educacional/psicologia-educacional.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-sexualidad",
-  "tipo": "libro",
-  "titulo": "La sexualidad",
-  "url": "https://archive.org/details/aurzane-bib-sexualidad",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 15 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-sexualidad/sexualidad.pdf"
   ]
  }
 ]
