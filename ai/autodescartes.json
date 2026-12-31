@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2026-12-31",
+  "id": "ia-scribble-art-vol.-10",
+  "tipo": "libro",
+  "titulo": "SCRIBBLE ART VOL. 10",
+  "url": "https://archive.org/details/scribble-art-vol.-10",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 11 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/scribble-art-vol.-10/SCRIBBLE%20ART%20VOL.10.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-31",
   "id": "pmc-PMC13629808",
   "tipo": "estudio",
   "titulo": "Racial discrimination, racial trauma, and complex post-traumatic stress disorder: the role of emotion dysregulation as a mediating factor in Black, African, and",
@@ -3232,17 +3243,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer/habilida"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-realidad-como-misterio-elogio-asombro-admiracion",
-  "tipo": "libro",
-  "titulo": "La realidad como misterio : elogio del asombro, la admiración, la búsqueda y la creatividad",
-  "url": "https://archive.org/details/aurzane-bib-realidad-como-misterio-elogio-asombro-admiracion",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-protocolo-deteccion-implicita-violencia-genero-mujeres/protocolo-dete"
   ]
  }
 ]
