@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-6792cc2078",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué crees que tenías razón desde el principio?",
+  "dato": "Tendemos a recordar nuestras predicciones como acertadas una vez que conocemos el resultado.",
+  "resumen": "Tendemos a recordar nuestras predicciones como acertadas una vez que conocemos el resultado. Este fenómeno se llama sesgo de retrospectiva. Al saber el desenlace, nuestro cerebro reescribe el recuerdo para convencernos de que el éxito era completamente previsible.",
+  "fuente": "Baruch Fischhoff, 1975",
+  "hashtags": [
+   "psicologia",
+   "sesgoscognitivos",
+   "aurzane",
+   "curiosidades"
+  ],
+  "fuente_id": "tema-365-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Baruch Fischhoff, 1975",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2026-12-31",
+  "fecha": "2026-12-31",
+  "auto": true,
+  "verificacion": "Describe con precisión científica el sesgo de retrospectiva y atribuye correctamente la investigación seminal a Baruch Fischhoff (1975)."
+ },
+ {
   "id": "cur-3f581a2734",
   "tipo": "curiosidad",
   "titulo": "¿Un buen jefe protege la salud mental en residencias?",
