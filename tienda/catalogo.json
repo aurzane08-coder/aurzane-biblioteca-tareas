@@ -1,5 +1,84 @@
 [
  {
+  "id": "cuentos-completos-anton-chejov",
+  "titulo": "Cuentos completos",
+  "autor": "Antón Chéjov",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-12-31",
+  "isbn": "9788483932308",
+  "portada": "https://covers.openlibrary.org/b/id/13478203-M.jpg?default=false",
+  "anio": "2017",
+  "editorial": "PÁGINAS DE ESPUMA",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una lectura clásica y reflexiva ideal para regalar y disfrutar durante las largas tardes de diciembre.",
+  "tendencia_fecha": "2026-12-31",
+  "porque": "Este libro es para quienes disfrutan de la literatura profunda que retrata la condición humana y la vida cotidiana con sensibilidad. Aporta una mirada compasiva y realista sobre las pequeñas alegrías y tristezas de personajes inolvidables."
+ },
+ {
+  "id": "la-utilidad-de-lo-inutil-nuccio-ordine",
+  "titulo": "La utilidad de lo inútil",
+  "autor": "Nuccio Ordine",
+  "temas": [
+   "ensayo",
+   "bienestar"
+  ],
+  "origen": "tendencia",
+  "fecha": "2026-11-14",
+  "isbn": "9788415689928",
+  "portada": "https://covers.openlibrary.org/b/id/8088582-M.jpg?default=false",
+  "anio": "2013",
+  "editorial": "Acantilado",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Un ensayo humanista fundamental muy buscado por el debate sobre la reducción de la jornada laboral.",
+  "tendencia_fecha": "2026-12-31",
+  "porque": "Esta obra es para quienes defienden el valor de la cultura, la literatura y el saber más allá del beneficio económico. Aporta una reflexión profunda y necesaria sobre cómo los saberes aparentemente inútiles son indispensables para el espíritu humano."
+ },
+ {
+  "id": "el-poder-del-ahora-eckhart-tolle",
+  "titulo": "El poder del ahora",
+  "autor": "Eckhart Tolle",
+  "temas": [
+   "estres",
+   "bienestar"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9788484454663",
+  "portada": "https://covers.openlibrary.org/b/id/12335770-M.jpg",
+  "anio": "2013",
+  "editorial": "Gaia Ediciones",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es para lectores que buscan liberarse de la ansiedad y el exceso de pensamiento sobre el pasado o el futuro. Aporta una guía espiritual orientada a centrar la conciencia en el momento presente para hallar paz interior.",
+  "tendencia": "Un clásico atemporal perfecto para buscar la paz mental ante el estrés de las compras navideñas.",
+  "tendencia_fecha": "2026-12-31"
+ },
+ {
+  "id": "una-breve-historia-de-casi-todo-bill-bryson",
+  "titulo": "Una breve historia de casi todo",
+  "autor": "Bill Bryson",
+  "temas": [
+   "ciencia",
+   "ensayo"
+  ],
+  "origen": "crecer",
+  "fecha": "2026-11-09",
+  "isbn": "9788427223493",
+  "portada": "https://covers.openlibrary.org/b/id/14058009-M.jpg",
+  "anio": "2021",
+  "editorial": "Molino",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Va dirigido a cualquier lector curioso que quiera entender la ciencia y el universo de forma amena y divertida. Aporta un recorrido fascinante por los grandes descubrimientos científicos contado con cercanía y sentido del humor.",
+  "tendencia": "El libro de divulgación por excelencia, un acierto seguro para regalar en cualquier lista de Navidad.",
+  "tendencia_fecha": "2026-12-31"
+ },
+ {
   "id": "el-arte-de-la-prudencia-baltasar-gracian",
   "titulo": "El arte de la prudencia",
   "autor": "Baltasar Gracián",
@@ -1659,26 +1738,6 @@
   "porque": "Este libro es para cualquier curioso que quiera viajar por el cosmos sin necesidad de matemáticas complejas. Aporta una comprensión visual y cercana de los misterios de la física moderna, desde los agujeros negros hasta el origen del universo."
  },
  {
-  "id": "la-utilidad-de-lo-inutil-nuccio-ordine",
-  "titulo": "La utilidad de lo inútil",
-  "autor": "Nuccio Ordine",
-  "temas": [
-   "ensayo",
-   "bienestar"
-  ],
-  "origen": "tendencia",
-  "fecha": "2026-11-14",
-  "isbn": "9788415689928",
-  "portada": "https://covers.openlibrary.org/b/id/8088582-M.jpg?default=false",
-  "anio": "2013",
-  "editorial": "Acantilado",
-  "idioma": "",
-  "resumen": "",
-  "tendencia": "Un ensayo breve perfecto para desacelerar el ritmo frenético del mes de noviembre.",
-  "tendencia_fecha": "2026-11-14",
-  "porque": "Esta obra es para quienes defienden el valor de la cultura, la literatura y el saber más allá del beneficio económico. Aporta una reflexión profunda y necesaria sobre cómo los saberes aparentemente inútiles son indispensables para el espíritu humano."
- },
- {
   "id": "la-naranja-mecanica-anthony-burgess",
   "titulo": "La naranja mecánica",
   "autor": "Anthony Burgess",
@@ -2916,24 +2975,6 @@
   "porque": "Es para quienes atraviesan momentos difíciles de salud o estrés y buscan apoyarse en la práctica de la atención plena. Aporta recursos basados en la meditación para afrontar el dolor y la incertidumbre con mayor calma."
  },
  {
-  "id": "el-poder-del-ahora-eckhart-tolle",
-  "titulo": "El poder del ahora",
-  "autor": "Eckhart Tolle",
-  "temas": [
-   "estres",
-   "bienestar"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9788484454663",
-  "portada": "https://covers.openlibrary.org/b/id/12335770-M.jpg",
-  "anio": "2013",
-  "editorial": "Gaia Ediciones",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es para lectores que buscan liberarse de la ansiedad y el exceso de pensamiento sobre el pasado o el futuro. Aporta una guía espiritual orientada a centrar la conciencia en el momento presente para hallar paz interior."
- },
- {
   "id": "sentirse-bien-david-d-burns",
   "titulo": "Sentirse bien",
   "autor": "David D. Burns",
@@ -3143,24 +3184,6 @@
   "idioma": "",
   "resumen": "",
   "porque": "Es una lectura perfecta para mentes curiosas interesadas en la relación entre el cerebro, la razón y los sentimientos. Aporta una perspectiva neurocientífica que demuestra cómo las emociones son indispensables para tomar buenas decisiones."
- },
- {
-  "id": "una-breve-historia-de-casi-todo-bill-bryson",
-  "titulo": "Una breve historia de casi todo",
-  "autor": "Bill Bryson",
-  "temas": [
-   "ciencia",
-   "ensayo"
-  ],
-  "origen": "crecer",
-  "fecha": "2026-11-09",
-  "isbn": "9788427223493",
-  "portada": "https://covers.openlibrary.org/b/id/14058009-M.jpg",
-  "anio": "2021",
-  "editorial": "Molino",
-  "idioma": "",
-  "resumen": "",
-  "porque": "Va dirigido a cualquier lector curioso que quiera entender la ciencia y el universo de forma amena y divertida. Aporta un recorrido fascinante por los grandes descubrimientos científicos contado con cercanía y sentido del humor."
  },
  {
   "id": "educar-en-el-asombro-catherine-l-ecuyer",
