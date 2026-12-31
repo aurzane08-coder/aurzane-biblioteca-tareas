@@ -19548,6 +19548,106 @@
    "alta": "2026-10-26"
   },
   {
+   "id": "lectura-cuentos-completos-anton-chejov",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/cuentos-completos-anton-chejov/",
+   "titulo": "Cuentos completos",
+   "autor": "Antón Chéjov",
+   "ganchos": [
+    "Libro recomendado: Cuentos completos",
+    "Cuentos completos, de Antón Chéjov",
+    "¿Qué leer este mes? Cuentos completos"
+   ],
+   "texto": "Este libro es para quienes disfrutan de la literatura profunda que retrata la condición humana y la vida cotidiana con sensibilidad.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-12-31"
+  },
+  {
+   "id": "lectura-la-utilidad-de-lo-inutil-nuccio-ordine",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/la-utilidad-de-lo-inutil-nuccio-ordine/",
+   "titulo": "La utilidad de lo inútil",
+   "autor": "Nuccio Ordine",
+   "ganchos": [
+    "Libro recomendado: La utilidad de lo inútil",
+    "La utilidad de lo inútil, de Nuccio Ordine",
+    "¿Qué leer este mes? La utilidad de lo inútil"
+   ],
+   "texto": "Esta obra es para quienes defienden el valor de la cultura, la literatura y el saber más allá del beneficio económico.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-14"
+  },
+  {
+   "id": "lectura-el-poder-del-ahora-eckhart-tolle",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/el-poder-del-ahora-eckhart-tolle/",
+   "titulo": "El poder del ahora",
+   "autor": "Eckhart Tolle",
+   "ganchos": [
+    "Libro recomendado: El poder del ahora",
+    "El poder del ahora, de Eckhart Tolle",
+    "¿Qué leer este mes? El poder del ahora"
+   ],
+   "texto": "Es para lectores que buscan liberarse de la ansiedad y el exceso de pensamiento sobre el pasado o el futuro. Aporta una guía espiritual orientada a centrar la conciencia en el momento presente para hallar paz interior.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
+   "id": "lectura-una-breve-historia-de-casi-todo-bill-bryson",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "tienda",
+   "url": "https://aurzane.com/libros/una-breve-historia-de-casi-todo-bill-bryson/",
+   "titulo": "Una breve historia de casi todo",
+   "autor": "Bill Bryson",
+   "ganchos": [
+    "Libro recomendado: Una breve historia de casi todo",
+    "Una breve historia de casi todo, de Bill Bryson",
+    "¿Qué leer este mes? Una breve historia de casi todo"
+   ],
+   "texto": "Va dirigido a cualquier lector curioso que quiera entender la ciencia y el universo de forma amena y divertida. Aporta un recorrido fascinante por los grandes descubrimientos científicos contado con cercanía y sentido del humor.",
+   "hashtags": [
+    "LibrosRecomendados",
+    "QueLeer",
+    "Lectura",
+    "Libros"
+   ],
+   "aviso": "Contiene enlace de afiliado.",
+   "img": null,
+   "emoji": "📚",
+   "alta": "2026-11-09"
+  },
+  {
    "id": "lectura-el-arte-de-la-prudencia-baltasar-gracian",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -21398,31 +21498,6 @@
    "alta": "2026-11-14"
   },
   {
-   "id": "lectura-la-utilidad-de-lo-inutil-nuccio-ordine",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/la-utilidad-de-lo-inutil-nuccio-ordine/",
-   "titulo": "La utilidad de lo inútil",
-   "autor": "Nuccio Ordine",
-   "ganchos": [
-    "Libro recomendado: La utilidad de lo inútil",
-    "La utilidad de lo inútil, de Nuccio Ordine",
-    "¿Qué leer este mes? La utilidad de lo inútil"
-   ],
-   "texto": "Esta obra es para quienes defienden el valor de la cultura, la literatura y el saber más allá del beneficio económico.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-14"
-  },
-  {
    "id": "lectura-la-naranja-mecanica-anthony-burgess",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23073,31 +23148,6 @@
    "alta": "2026-11-09"
   },
   {
-   "id": "lectura-el-poder-del-ahora-eckhart-tolle",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/el-poder-del-ahora-eckhart-tolle/",
-   "titulo": "El poder del ahora",
-   "autor": "Eckhart Tolle",
-   "ganchos": [
-    "Libro recomendado: El poder del ahora",
-    "El poder del ahora, de Eckhart Tolle",
-    "¿Qué leer este mes? El poder del ahora"
-   ],
-   "texto": "Es para lectores que buscan liberarse de la ansiedad y el exceso de pensamiento sobre el pasado o el futuro. Aporta una guía espiritual orientada a centrar la conciencia en el momento presente para hallar paz interior.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
    "id": "lectura-sentirse-bien-david-d-burns",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -23386,31 +23436,6 @@
     "¿Qué leer este mes? El error de Descartes"
    ],
    "texto": "Es una lectura perfecta para mentes curiosas interesadas en la relación entre el cerebro, la razón y los sentimientos.",
-   "hashtags": [
-    "LibrosRecomendados",
-    "QueLeer",
-    "Lectura",
-    "Libros"
-   ],
-   "aviso": "Contiene enlace de afiliado.",
-   "img": null,
-   "emoji": "📚",
-   "alta": "2026-11-09"
-  },
-  {
-   "id": "lectura-una-breve-historia-de-casi-todo-bill-bryson",
-   "tipo": "lectura",
-   "mundo": "aurzane",
-   "origen": "tienda",
-   "url": "https://aurzane.com/libros/una-breve-historia-de-casi-todo-bill-bryson/",
-   "titulo": "Una breve historia de casi todo",
-   "autor": "Bill Bryson",
-   "ganchos": [
-    "Libro recomendado: Una breve historia de casi todo",
-    "Una breve historia de casi todo, de Bill Bryson",
-    "¿Qué leer este mes? Una breve historia de casi todo"
-   ],
-   "texto": "Va dirigido a cualquier lector curioso que quiera entender la ciencia y el universo de forma amena y divertida. Aporta un recorrido fascinante por los grandes descubrimientos científicos contado con cercanía y sentido del humor.",
    "hashtags": [
     "LibrosRecomendados",
     "QueLeer",
