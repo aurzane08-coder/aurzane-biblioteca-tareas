@@ -1,16 +1,16 @@
 # Informe de marketing
 
-Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2026-12-31. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
-| telegram | 266 | 95 |
-| bluesky | 176 | 999 |
-| mastodon | 175 | 962 |
-| instagram | 242 | 0 |
-| facebook | 241 | 344 |
+| telegram | 267 | 95 |
+| bluesky | 177 | 1008 |
+| mastodon | 176 | 973 |
+| instagram | 243 | 0 |
+| facebook | 242 | 346 |
 | threads | 0 | 0 |
-| pinterest | 117 | 2 |
+| pinterest | 118 | 2 |
 
 ## Productos con más clics
 
@@ -29,15 +29,15 @@ Actualizado: 2026-12-30. Clics de personas (sin bots ni vistas previas) que entr
 | calc-pau | 28 |
 | curso-metod | 26 |
 | calc-embarazo | 26 |
+| ovp | 25 |
 | calc-reforma | 25 |
 | test-autoestima | 24 |
-| ovp | 24 |
 | test-satisfaccion | 24 |
 | frase-8e70072e | 19 |
 | frase-fe3fa4a3 | 18 |
 | test-bienestar | 18 |
+| test-depresion | 18 |
 | crea-l05-02 | 17 |
-| test-depresion | 17 |
 | frase-30698848 | 16 |
 | nc-enfermeria | 16 |
 | promo-mind | 16 |
