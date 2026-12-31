@@ -1,0 +1,140 @@
+{
+ "anio": "1619",
+ "genero": "teatro",
+ "movimiento": "Barroco",
+ "breve": "La historia se desarrolla en el pueblo cordobés de Fuenteovejuna, que sufre los abusos del comendador Fernán Gómez de Guzmán. Este noble tiraniza a los vasallos y pretende a Laurencia, una joven del lugar. Tras romper la boda entre Laurencia y Frondoso, el comendador acosa a la muchacha, lo que provoca la desesperación de los habitantes. Hartos de tanta injusticia, los vecinos se rebelan asaltan la fortaleza y matan al tirano. Cuando los Reyes Católicos mandan a un juez para investigar el crimen y castigar a los culpables, todo el pueblo responde al unísono con la misma frase indicando que Fuenteovejuna lo mató. Finalmente, los reyes perdonan a los vecinos al comprobar la crueldad del noble y la obra termina celebrando la justicia real y la unión del pueblo.",
+ "partes": [
+  {
+   "titulo": "Acto primero",
+   "texto": "Se presenta la tiranía del comendador Fernán Gómez en Fuenteovejuna, quien muestra su desprecio hacia los habitantes y abusa de su poder político. Por otro lado, se establece el romance entre Laurencia y Frondoso, mientras el comendador intenta sin éxito doblegar la voluntad de la joven mediante la fuerza y el acoso constante, sembrando el descontento general."
+  },
+  {
+   "titulo": "Acto segundo",
+   "texto": "La tensión en el pueblo aumenta considerablemente debido a las continuas tropelías del noble. Durante una disputa, Frondoso defiende a Laurencia apuntando al comendador con su propia ballesta, lo que obliga al joven a huir al monte para salvar su vida. Paralelamente, se prepara la boda entre Laurencia y Frondoso con la esperanza de encontrar paz."
+  },
+  {
+   "titulo": "Acto tercero",
+   "texto": "El día de la boda, el comendador irrumpe en la ceremonia, secuestra a Frondoso y maltrata a Laurencia. La joven logra escapar y llega al conceje donde anima a todos los vecinos a rebelarse contra el tirano. El pueblo entero toma las armas, asalta la casa solariega y ajusticia al comendador tras una revuelta colectiva."
+  },
+  {
+   "titulo": "Desenlace",
+   "texto": "Un juez enviado por los Reyes Católicos llega al pueblo para interrogar a los vecinos bajo tortura y descubrir al asesino. Sin embargo, ante cualquier pregunta sobre quién mató al comendador, todos responden con idéntica voz que fue Fuenteovejuna. Los reyes escuchan la verdad sobre los abusos del noble, perdonan al pueblo y lo incorporan a la corona."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Laurencia",
+   "texto": "Es una campesina valiente, honrada y decidida. Al principio rechaza las pretensiones del comendador con firmeza. Tras sufrir el asalto y la agresión, su papel cambia radicalmente al convertirse en el motor de la revuelta popular, movilizando a los hombres del pueblo mediante un discurso lleno de dignidad y coraje."
+  },
+  {
+   "nombre": "Frondoso",
+   "texto": "Un joven labrador noble de sentimientos puros y profundamente enamorado de Laurencia. Se enfrenta al comendador sin dudar para proteger a su amada. Aunque su actitud inicial es defensiva, demuestra una gran lealtad y valentía durante toda la obra hasta lograr casarse con Laurencia."
+  },
+  {
+   "nombre": "Fernán Gómez de Guzmán",
+   "texto": "Es el comendador mayor de la orden de Calatrava, el antagonista principal. Encarna el abuso de poder, la soberbia y la tiranía feudal. No evoluciona psicológicamente, manteniendo su actitud despótica y caprichosa hasta el momento de su muerte a manos del pueblo sublevado."
+  },
+  {
+   "nombre": "Esteban",
+   "texto": "Alcalde del pueblo y padre de Laurencia. Es un hombre respetable y prudente que intenta defender los derechos de sus vecinos por la vía legal. Su sufrimiento personal al ver vejada a su hija le lleva a sumarse finalmente a la resistencia armada del pueblo."
+  },
+  {
+   "nombre": "Mengado",
+   "texto": "Un labrador bonachón y algo cobarde que aporta el toque de humor en las conversaciones iniciales sobre el amor. A pesar de su miedo inicial, participa en la defensa de la comunidad, mostrando que incluso las personas más sencillas pueden unirse frente a la opresión extrema."
+  },
+  {
+   "nombre": "Los Reyes Católicos (Don Fernando y Doña Isabel)",
+   "texto": "Representan la autoridad suprema, la justicia justa y la consolidación del Estado moderno. Aparecen al final para restablecer el orden legítimo, escuchar al pueblo y perdonarlo, simbolizando la alianza entre la monarquía y los vasallos frente a los abusos de la nobleza feudal."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El abuso de poder y la tiranía",
+   "texto": "La obra expone cómo el poder desmedido corrompe a quienes lo ostentan, en este caso el comendador, quien utiliza su estatus nobiliario para pisotear los derechos, la honra y la libertad de los campesinos indefensos, generando un clima insostenible de opresión que justifica moralmente la posterior rebelión popular."
+  },
+  {
+   "tema": "La justicia colectiva y la solidaridad",
+   "texto": "Ante la ausencia de protección por parte de las instituciones locales, los habitantes de Fuenteovejuna entienden que su única salvación reside en la unión. La venganza y la defensa de la honra dejan de ser individuales para convertirse en un acto coral donde la responsabilidad del crimen es asumida por absolutamente todos."
+  },
+  {
+   "tema": "El honor campesino",
+   "texto": "En la época barroca se creía que el honor era un privilegio exclusivo de la nobleza. Lope de Vega rompe este esquema clásico al demostrar que los campesinos humildes también poseen una dignidad y un código moral tan legítimo y valioso como el de los grandes señores feudales."
+  },
+  {
+   "tema": "El papel de la monarquía",
+   "texto": "Los Reyes Católicos actúan como la instancia superior que corrige los abusos de la nobleza intermedia. La obra refleja la transición política hacia un Estado centralizado donde el rey es el protector último del pueblo llano frente a los desmanes de los señores locales."
+  }
+ ],
+ "contexto": "Lope de Vega escribió esta obra en el siglo XVII, durante el Siglo de Oro español, un periodo de esplendor cultural pero también de crisis política y social. La sociedad se organizaba en estamentos muy rígidos donde la nobleza feudal conservaba privilegios abusivos sobre los campesinos. Lope se inspiró en un suceso histórico real ocurrido en 1476 en un pueblo cordobés para componer este drama. Entender este contexto es fundamental porque la obra refleja las tensiones entre el poder de los señores locales y la autoridad centralizadora de los Reyes Católicos, un tema de gran actualidad en la España de la época.",
+ "estilo": "La obra está escrita en verso, combinando diferentes estrofas según la tensión dramática y los personajes. Utiliza un lenguaje accesible pero lleno de recursos poéticos como metáforas, paralelismos y antítesis. La estructura externa se divide en tres actos, el modelo clásico del teatro barroco español creado por el propio Lope de Vega. Predomina la acción dinámica, los diálogos vivos y la tensión constante, alternando escenas cómicas con momentos de gran intensidad dramática y trágica.",
+ "psico": "Desde la psicología social, Fuenteovejuna ilustra conceptos fundamentales como la presión de grupo, la conformidad y la desindividuación. Cuando un grupo sufre un trauma compartido y una opresión prolongada, se activa el sentido de identidad colectiva, lo que reduce el miedo individual y facilita la acción coordinada. La respuesta unánime ante el juez demuestra cómo la cohesión grupal puede proteger a sus miembros frente a la autoridad. Además, muestra cómo la violencia institucional genera necesariamente respuestas de autodefensa emocional y física en las comunidades.",
+ "examen": [
+  [
+   "¿Quién es el antagonista principal de la obra y qué representa?",
+   "El antagonista es el comendador Fernán Gómez de Guzmán. Representa el abuso de poder, la tiranía feudal y la pérdida de valores morales, utilizando su estatus nobiliario para vejar a los campesinos y acosar a Laurencia sin respetar ninguna ley ni norma social."
+  ],
+  [
+   "¿Por qué se rebelan los habitantes de Fuenteovejuna?",
+   "Los vecinos se rebelan hartos de los constantes abusos, la prepotencia y las agresiones del comendador. El punto de inflexión ocurre cuando el noble irrumpe en la boda de Laurencia y Frondoso, secuestra al joven y ultraja a la muchacha, empujando al pueblo a la autodefensa."
+  ],
+  [
+   "¿Cómo responde el pueblo ante las torturas del juez enviado por los reyes?",
+   "Ante las torturas para averiguar quién mató al comendador, todos los habitantes responden con una sola voz que fue Fuenteovejuna. Ninguno delata a nadie, demostrando una absoluta solidaridad y resistencia colectiva frente al interrogatorio judicial."
+  ],
+  [
+   "¿Cuál es el papel de los Reyes Católicos al final de la obra?",
+   "Los Reyes Católicos actúan como garantes de la justicia suprema. Al escuchar la verdad sobre los crímenes del comendador y la respuesta unánime del pueblo, deciden perdonar a los vecinos y anexionar la localidad directamente a la corona."
+  ],
+  [
+   "¿Qué importancia tiene el personaje de Laurencia en el desarrollo del argumento?",
+   "Laurencia es clave porque su evolución marca el paso de la sumisión a la rebeldía. Tras sufrir la agresión del comendador, su discurso apasionado ante el concejo despierta la conciencia de los hombres y logra convencer a todo el pueblo para tomar las armas."
+  ],
+  [
+   "¿Qué ruptura social importante plantea Lope de Vega respecto al honor?",
+   "Lope de Vega rompe con la tradición literaria anterior al demostrar que el honor no es un privilegio exclusivo de la nobleza. En la obra se defiende que los campesinos humildes también poseen dignidad, honra y la capacidad moral de defender sus derechos."
+  ]
+ ],
+ "actividades": [
+  "Escribe un breve monólogo imitando los argumentos con los que Laurencia convence al pueblo para rebelarse.",
+  "Realiza un debate en clase sobre si la violencia colectiva estuvo justificada en este caso concreto.",
+  "Dibuja un esquema que relacione a los personajes principales según sus alianzas y conflictos.",
+  "Busca información sobre el hecho histórico real de 1476 en el que se inspiró Lope de Vega."
+ ],
+ "hoja": [
+  "¿Crees que hoy en día existen situaciones similares de abuso de poder donde sea necesario actuar en grupo?",
+  "Analiza cómo cambia la actitud del padre de Laurencia a lo largo de la obra.",
+  "Valora la decisión del pueblo de asumir colectivamente la culpa ante el juez real.",
+  "¿Qué opinas de la intervención final de los Reyes Católicos para solucionar el conflicto?",
+  "Explica con tus palabras por qué se considera que esta obra defiende la justicia social.",
+  "Reflexiona sobre el papel de las mujeres en la obra, especialmente el contraste entre el principio y el final."
+ ],
+ "faq": [
+  [
+   "resumen de fuenteovejuna",
+   "Fuenteovejuna es una obra de teatro donde los habitantes de un pueblo, cansados de los abusos de su señor feudal, se rebelan unidos, lo ajustician y, tras ser interrogados por la justicia real, responden al unísono que el pueblo entero cometió el acto."
+  ],
+  [
+   "fuenteovejuna personajes",
+   "Los personajes principales incluyen a Laurencia y Frondoso, los jóvenes enamorados; el comendador Fernán Gómez, el tirano opresor; el alcalde Esteban; y los Reyes Católicos, quienes representan la justicia final que perdona al pueblo."
+  ],
+  [
+   "resumen breve de fuenteovejuna",
+   "Un pueblo oprimido por los abusos de un noble tirano decide unirse para acabar con su vida. Ante la investigación judicial posterior, todos los vecinos responden que fue el pueblo entero quien lo mató, logrando el perdón de los reyes."
+  ],
+  [
+   "fuenteovejuna personajes principales y secundarios",
+   "Los principales son Laurencia, Frondoso y el comendador. Entre los secundarios destacan el alcalde Esteban, Mengado, el juez de los reyes y los monarcas católicos, quienes intervienen para restablecer el orden y la justicia."
+  ]
+ ],
+ "t": "Fuenteovejuna",
+ "t_en": "Fuenteovejuna",
+ "a": "Lope de Vega",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "ESO"
+ ],
+ "nota": 9.5,
+ "fecha": "2026-12-31"
+}

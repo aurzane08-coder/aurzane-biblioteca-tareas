@@ -1,0 +1,132 @@
+{
+ "anio": "1939",
+ "genero": "novela",
+ "movimiento": "Realismo social norteamericano",
+ "breve": "La novela narra el drama de la familia Joad, obligada a abandonar sus tierras en Oklahoma debido a una gran sequía y a la crisis económica. Junto a miles de temporeros, viajan en un viejo camión hacia California con la esperanza de encontrar trabajo y un futuro digno en las plantaciones de fruta. Sin embargo, al llegar descubren una realidad muy distinta, marcada por la extrema pobreza, la hostilidad de los terratenientes y la explotación laboral. A lo largo del duro camino, sufren la pérdida de varios miembros de la familia y el desgaste físico y emocional. Finalmente, en medio de unas inundaciones devastadoras, Rose of Sharon, una de las hijas, da a luz a un bebé que nace muerto, pero ofrece su propia leche para salvar de la inanición a un hombre hambriento, cerrando la historia con un poderoso gesto de solidaridad humana.",
+ "partes": [
+  {
+   "titulo": "El éxodo desde Oklahoma",
+   "texto": "La historia comienza con la descripción de la sequía y el polvo que arruinan los campos de Oklahoma, obligando a los agricultores a marchar. Tom Joad regresa a casa tras salir de prisión y encuentra a su familia preparando el viaje hacia California tras perder su granja por culpa de los bancos."
+  },
+  {
+   "titulo": "El viaje por la Ruta 66",
+   "texto": "La familia Joad emprende el largo y penoso viaje a bordo de un viejo camión Hudson adaptado. Durante la travesía por la mítica Ruta 66, conviven con las dificultades económicas, averías mecánicas constantes y el dolor de dejar atrás su hogar. Por el camino mueren los abuelos, y algunos miembros deciden abandonar el grupo."
+  },
+  {
+   "titulo": "La llegada a California",
+   "texto": "Al llegar al destino, los Joad descubren que la promesa de trabajo y bienestar era una trampa para atraer mano de obra barata y bajar los salarios. Viven en campamentos provisionales insalubres, conocidos como Hoovervilles, donde sufren la persecución policial y el desprecio de los lugareños, que los llaman despectivamente okies."
+  },
+  {
+   "titulo": "Los campamentos y el final",
+   "texto": "Tras una etapa en un campamento gestionado por el gobierno donde reina la dignidad, la familia debe huir de nuevo por falta de trabajo fijo. Se refugian en un vagón de tren abandonado para recoger algodón bajo la lluvia. Las inundaciones destruyen su refugio, obligándoles a un último desplazamiento lleno de dolor y empatía extrema."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Tom Joad",
+   "texto": "Es el protagonista principal, un hombre duro que acaba de salir de la cárcel por homicidio imprudente. Al principio solo busca sobrevivir y cumplir su condena en paz, pero el viaje y la injusticia social transforman su conciencia, convirtiéndolo en un líder solidario que lucha por los derechos de los trabajadores."
+  },
+  {
+   "nombre": "Ma Joad",
+   "texto": "Es el auténtico pilar emocional y práctico de la familia. Mantiene a todos unidos frente a la adversidad y la desintegración del clan. A lo largo de la historia evoluciona desde una perspectiva centrada únicamente en su núcleo familiar hasta abrazar una visión comunitaria y compasiva hacia todos los desamparados."
+  },
+  {
+   "nombre": "Jim Casy",
+   "texto": "Antiguo predicador que ha perdido la fe tradicional y busca una nueva espiritualidad basada en la unidad colectiva y el amor al ser humano. Ejerce como mentor moral de Tom Joad y su sacrificio final inspira el despertar político y social del protagonista."
+  },
+  {
+   "nombre": "Rose of Sharon",
+   "texto": "La hija mayor, que comienza la novela embarazada, joven, caprichosa y centrada en sus propias expectativas. Las penurias del viaje, la ausencia de su marido y la pérdida de su hijo la maduran de golpe, culminando en un acto final de profundo altruismo."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La dignidad humana frente a la deshumanización",
+   "texto": "La obra muestra cómo la pobreza extrema, el sistema capitalista salvaje y la maquinaria industrial intentan reducir a las personas a meras piezas de intercambio. A pesar de ello, los personajes luchan por mantener su orgullo, su decencia y su humanidad intactas en las peores circunstancias posibles."
+  },
+  {
+   "tema": "La solidaridad colectiva y el altruismo",
+   "texto": "El individualismo de la supervivencia fracasa de manera sistemática. Steinbeck defiende que la salvación y el progreso de los seres humanos dependen exclusivamente de la cooperación mutua, el apoyo entre los oprimidos y el paso del yo al nosotros."
+  },
+  {
+   "tema": "La injusticia social y la explotación",
+   "texto": "El libro expone la crueldad de un sistema económico que antepone el beneficio empresarial a la vida de las personas. Los grandes terratenientes y los bancos manipulan los precios y usan la violencia policial para mantener a los temporeros en la miseria."
+  },
+  {
+   "tema": "La relación del ser humano con la tierra",
+   "texto": "La tierra no es solo una propiedad comercial, sino una fuente de identidad y vida. Quienes la trabajan y la cuidan establecen un vínculo visceral con ella, de modo que su expulsión equivale a una mutilación espiritual y cultural."
+  }
+ ],
+ "contexto": "John Steinbeck escribió esta obra en plena Gran Depresión, tras visitar los campamentos de temporeros en California. La combinación de la sequía ecológica del Dust Bowl y el colapso financiero creó una crisis humanitaria sin precedentes en Estados Unidos. Para entender la novela es fundamental conocer este trasfondo histórico, ya que funciona tanto como una denuncia política directa como un fresco sociológico sobre el sufrimiento de la clase trabajadora rural norteamericana.",
+ "estilo": "La novela combina capítulos narrativos centrados en la familia Joad con capítulos intercalados de carácter ensayístico y panorámico que describen la situación general de la época. El narrador es omnisciente. El lenguaje mezcla el registro coloquial y realista de los campesinos con un tono bíblico y lírico en los momentos de mayor intensidad dramática.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra con precisión cómo el trauma colectivo y el estrés crónico por escasez afectan a la salud mental, erosionando los vínculos familiares y generando desesperanza aprendida. Sin embargo, también demuestra la eficacia de la resiliencia comunitaria y el apoyo social como factores protectores fundamentales. Ayudar a los demás actúa como un antídoto psicológico contra el trauma y la marginación.",
+ "examen": [
+  [
+   "¿Qué papel desempeña Jim Casy en la evolución ideológica de Tom Joad?",
+   "Jim Casy aporta una visión filosófica y colectiva que sustituye la religión tradicional. Sus ideas sobre la unidad humana y el sacrificio inspiran a Tom para pasar de una actitud individualista de supervivencia a un compromiso activo con la lucha social de los trabajadores."
+  ],
+  [
+   "Explica la importancia de Ma Joad como figura de autoridad en la familia.",
+   "Ma Joad asume el liderazgo cuando el padre pierde capacidad de acción. Su objetivo principal es evitar que la familia se desintegre. Representa la resiliencia matriarcal y su evolución refleja el paso de proteger solo a los suyos a cuidar de toda la comunidad."
+  ],
+  [
+   "¿Cómo utiliza Steinbeck los interludios entre capítulos en la estructura de la obra?",
+   "Los interludios alternan la historia particular de la familia Joad con una perspectiva general y sociológica de la crisis. Esto permite al lector contextualizar el drama individual dentro de un fenómeno histórico y económico masivo, ampliando el alcance de la denuncia."
+  ],
+  [
+   "Analiza el significado simbólico del final de la novela con Rose of Sharon.",
+   "El final con Rose of Sharon ofreciendo su leche a un hombre hambriento simboliza la superación del dolor individual mediante el altruismo extremo. Transforma la tragedia de la pérdida en un renacimiento colectivo y en la afirmación última de la solidaridad humana."
+  ],
+  [
+   "¿De qué manera se refleja la deshumanización en el trato hacia los temporeros?",
+   "Los temporeros son llamados okies y tratados como mercancía barata por los terratenientes y la policía. El sistema económico los despoja de sus derechos básicos, reduciéndolos a herramientas de trabajo desechables que no merecen compasión ni salarios dignos."
+  ],
+  [
+   "¿Por qué el viaje por la Ruta 66 funciona como un rito de paso para la familia Joad?",
+   "El viaje destruye el modo de vida tradicional de la familia y los somete a pruebas extremas, como la muerte de los abuelos y la escasez. Este trayecto físico por la Ruta 66 simboliza la pérdida de la inocencia y la dolorosa transición hacia una nueva conciencia social."
+  ]
+ ],
+ "actividades": [
+  "Redacta un diario de viaje desde la perspectiva de uno de los hijos durante la travesía por la Ruta 66.",
+  "Debatiendo en clase, analiza si el final de la novela ofrece esperanza real o muestra una tragedia sin salida.",
+  "Compara la situación de los temporeros en la novela con la de los migrantes agrícolas en la actualidad.",
+  "Investiga qué fue el fenómeno ecológico conocido como el Dust Bowl y cómo afectó a la economía de la época."
+ ],
+ "hoja": [
+  "¿De qué manera la pérdida de la propiedad de la tierra afecta a la identidad psicológica de los personajes masculinos en la novela?",
+  "Analiza cómo evoluciona el concepto de familia a lo largo del trayecto desde Oklahoma hasta California.",
+  "¿Qué función cumple la religión en la obra a través de los personajes de Casy y de la madre de Tom?",
+  "Discute si el sacrificio final de Rose of Sharon es un acto de esperanza o una muestra desesperada de supervivencia.",
+  "¿Cómo utiliza el autor el contraste entre naturaleza y tecnología para criticar el sistema económico?",
+  "Explica por qué el título de la obra, tomado de un himno patriótico, resulta irónico y adecuado al mismo tiempo."
+ ],
+ "faq": [
+  [
+   "¿De qué trata Las uvas de la ira?",
+   "La novela narra el viaje de la familia Joad, obligada a dejar su granja en Oklahoma debido a la sequía y la crisis, para buscar trabajo y una vida digna en las plantaciones de California, donde sufren una dura explotación."
+  ],
+  [
+   "¿Cuál es el significado del final de Las uvas de la ira?",
+   "El final muestra a Rose of Sharon amamantando a un hombre hambriento tras perder a su propio hijo. Simboliza la solidaridad extrema, la superación del dolor personal y la necesidad de ayuda mutua entre los desamparados."
+  ],
+  [
+   "¿Quiénes son los personajes principales de Las uvas de la ira?",
+   "Los personajes principales son Tom Joad, el protagonista que evoluciona hacia la conciencia social; Ma Joad, el pilar familiar; el exreverendo Jim Casy; y Rose of Sharon, la hija mayor."
+  ],
+  [
+   "¿Qué mensaje principal transmite John Steinbeck en esta obra?",
+   "Steinbeck transmite que la salvación humana ante las crisis y la injusticia social no se logra mediante el egoísmo individual, sino a través de la unión, la empatía y la solidaridad colectiva de la clase trabajadora."
+  ]
+ ],
+ "t": "Las uvas de la ira",
+ "t_en": "The Grapes of Wrath",
+ "a": "John Steinbeck",
+ "paises": [
+  "Bachillerato Internacional (IB)"
+ ],
+ "cursos": [
+  "Literature"
+ ],
+ "nota": 10,
+ "fecha": "2026-12-31"
+}
