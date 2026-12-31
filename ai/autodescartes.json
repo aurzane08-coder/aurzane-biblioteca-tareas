@@ -1,6 +1,37 @@
 [
  {
   "fecha": "2026-12-31",
+  "id": "oa-W7255080141",
+  "tipo": "libro",
+  "titulo": "Surplus Reality between Death and Creativity: An Eternalist Perspective",
+  "url": "https://doi.org/10.1017/9781009865012",
+  "motivo": "La IA le dio 1/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13926153.1/PMC13926153.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "oa-W7254875693",
+  "tipo": "libro",
+  "titulo": "Fast Fashion and the Ideology of Desire",
+  "url": "https://philarchive.org/rec/NIAFFA",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": []
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "ia-cris463",
+  "tipo": "libro",
+  "titulo": "Effect of Mindfulness Training on Quality of Sleep and Psychological Well-Being Among Athletes: A Review",
+  "url": "https://archive.org/details/cris463",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 5 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/cris463/cris463.pdf"
+  ]
+ },
+ {
+  "fecha": "2026-12-31",
   "id": "ia-scribble-art-vol.-10",
   "tipo": "libro",
   "titulo": "SCRIBBLE ART VOL. 10",
@@ -3210,39 +3241,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 48 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-modalidades-intervencion-apoyo-familias/modalidades-intervencion-apoy"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-creatividad-mindfulness",
-  "tipo": "libro",
-  "titulo": "Creatividad y Mindfulness",
-  "url": "https://archive.org/details/aurzane-bib-creatividad-mindfulness",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 19 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-creatividad-mindfulness/creatividad-mindfulness.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019",
-  "tipo": "libro",
-  "titulo": "Psicología comunitaria y problemas sociales, febrero 2019",
-  "url": "https://archive.org/details/aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 42 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-psicologia-comunitaria-problemas-sociales-febrero-2019/psicologia-com"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer",
-  "tipo": "libro",
-  "titulo": "Habilidades directivas, liderazgo y formación de portavoces, febrero 2021",
-  "url": "https://archive.org/details/aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 34 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-habilidades-directivas-liderazgo-formacion-portavoces-febrer/habilida"
   ]
  }
 ]
