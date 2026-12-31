@@ -278,5 +278,82 @@
   "voz": "Achernar",
   "seg": 7.5,
   "tempo": 0.9
+ },
+ "d7f6d597a733": {
+  "texto": "Dite algo amable, como lo dirías a un buen amigo: que pueda tratarme con cariño, que pueda darme lo que necesito.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.0,
+  "tempo": 0.9
+ },
+ "5ba3664a7665": {
+  "texto": "Respira despacio con la mano en el pecho. Quédate unos segundos aquí.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.4,
+  "tempo": 0.9
+ },
+ "114076703f55": {
+  "texto": "Vamos a empezar. Sigue mi voz.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 2.5,
+  "tempo": 0.9
+ },
+ "ca5dd48b4e39": {
+  "texto": "Busca una postura cómoda, sentado/a o tumbado/a. Cierra los ojos si te apetece y haz un par de respiraciones profundas.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.6,
+  "tempo": 0.9
+ },
+ "9da7ec03b83f": {
+  "texto": "Cierra los puños con fuerza. Nota la tensión en las manos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.0,
+  "tempo": 0.9
+ },
+ "b0328600b5f7": {
+  "texto": "Ahora suelta de golpe y deja las manos relajadas. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.2,
+  "tempo": 0.9
+ },
+ "f25b21923e45": {
+  "texto": "Dobla los codos y aprieta los bíceps. Nota la tensión en los brazos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.0,
+  "tempo": 0.9
+ },
+ "572f180ad092": {
+  "texto": "Ahora suelta de golpe y deja los brazos relajados. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.3,
+  "tempo": 0.9
+ },
+ "2ca8281b2197": {
+  "texto": "Levanta las cejas todo lo que puedas. Nota la tensión en la frente.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 4.9,
+  "tempo": 0.9
+ },
+ "0e2b05ac73f6": {
+  "texto": "Ahora suelta de golpe y deja la frente relajada. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.5,
+  "tempo": 0.9
+ },
+ "186a3e31c2f5": {
+  "texto": "Aprieta los ojos y frunce la cara. Nota la tensión en los ojos y la cara.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.0,
+  "tempo": 0.9
  }
 }
