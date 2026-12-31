@@ -1,35 +1,29 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "conectado": true,
  "periodo": [
-  "2026-11-30",
-  "2026-12-27"
+  "2026-12-01",
+  "2026-12-28"
  ],
- "clics": 52,
- "impresiones": 9527,
+ "clics": 51,
+ "impresiones": 9598,
  "consultas": [
   [
    "volar sobre el pantano",
    0,
-   289,
+   274,
    10.3
   ],
   [
    "presupuesto reforma",
    1,
-   175,
-   50.4
-  ],
-  [
-   "marianela pdf",
-   0,
-   167,
-   9.3
+   174,
+   50.2
   ],
   [
    "influencia la psicología de la persuasión",
    3,
-   155,
+   150,
    10.4
   ],
   [
@@ -41,50 +35,56 @@
   [
    "presupuesto reformas",
    0,
-   135,
-   51.6
+   134,
+   51.7
   ],
   [
    "romancero gitano pdf",
    0,
-   133,
+   134,
    10.0
+  ],
+  [
+   "marianela pdf",
+   0,
+   133,
+   9.5
   ],
   [
    "los dones de la imperfeccion",
    0,
-   121,
+   118,
    11.3
   ],
   [
    "presupuesto de reforma",
    0,
    113,
-   57.8
+   57.4
   ],
   [
    "el niño explosivo",
    0,
-   85,
-   9.6
-  ],
-  [
-   "razones para seguir viviendo",
-   0,
-   77,
-   10.9
+   84,
+   9.7
   ],
   [
    "macbeth resumo",
    0,
-   71,
-   3.9
+   78,
+   4.6
   ],
   [
    "presupuesto de reforma online",
    0,
-   71,
-   54.0
+   74,
+   53.5
+  ],
+  [
+   "razones para seguir viviendo",
+   0,
+   72,
+   11.0
   ],
   [
    "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
@@ -93,88 +93,64 @@
    10.6
   ],
   [
-   "el arbol de la ciencia pdf completo",
-   1,
-   65,
-   9.2
-  ],
-  [
    "reformas presupuesto",
    0,
    60,
    41.1
   ],
   [
-   "azul ruben dario pdf",
-   0,
-   58,
-   7.3
-  ],
-  [
    "el hombre que confundió a su mujer con un sombrero",
    0,
-   56,
+   54,
    11.3
   ],
   [
-   "mejor la ausencia",
+   "el arbol de la ciencia pdf completo",
    0,
-   53,
-   11.8
-  ],
-  [
-   "volar sobre el pantano resumen",
-   0,
-   53,
-   9.5
+   52,
+   9.4
   ],
   [
    "presupuesto reforma casa",
    0,
+   50,
+   53.3
+  ],
+  [
+   "volar sobre el pantano resumen",
+   0,
+   50,
+   9.6
+  ],
+  [
+   "mejor la ausencia",
+   0,
    49,
-   53.2
+   12.1
   ],
   [
    "volar sobre el pantano de que trata",
    0,
    48,
-   8.2
-  ],
-  [
-   "el cerebro emocional",
-   0,
-   47,
-   12.1
+   8.1
   ],
   [
    "recuerda que vas a morir",
    0,
-   47,
-   10.4
-  ],
-  [
-   "paula isabel allende de que trata",
-   0,
    46,
-   8.8
+   10.7
   ],
   [
    "el cerebro nuestra historia",
    0,
    45,
-   8.2
+   8.3
   ],
   [
-   "el cerebro y el mito del yo",
+   "porque creemos en mierdas",
    0,
    45,
-   11.9
-  ],
-  [
-   "presupuesto reforma online",
-   0,
-   45,
-   42.7
+   9.8
   ],
   [
    "presupuesto reforma piso",
@@ -187,62 +163,80 @@
    0,
    45,
    42.6
+  ],
+  [
+   "el cerebro emocional",
+   0,
+   44,
+   12.2
+  ],
+  [
+   "paula isabel allende de que trata",
+   0,
+   44,
+   8.9
+  ],
+  [
+   "el cerebro y el mito del yo",
+   0,
+   42,
+   12.0
+  ],
+  [
+   "presupuesto reforma online",
+   0,
+   40,
+   38.9
   ]
  ],
  "paginas": [
   [
    "https://aurzane.com/biblioteca/libro/ref-influencia.html",
    4,
-   255,
+   250,
    10.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-club-5-manana.html",
    3,
-   67,
+   74,
    9.4
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/psicologia-del-pensamiento.html",
+   3,
+   40,
+   6.6
   ],
   [
    "https://build.aurzane.com/calculadora-reforma/",
    1,
-   1580,
-   46.6
-  ],
-  [
-   "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
-   2,
-   92,
-   9.5
+   1552,
+   46.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-creacion-yo.html",
    2,
-   44,
-   10.3
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/psicologia-del-pensamiento.html",
-   2,
-   39,
-   6.8
+   42,
+   11.0
   ],
   [
    "https://aurzane.com/biblioteca/libro/marianela.html",
    1,
-   254,
-   9.3
+   217,
+   9.4
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-paula.html",
    1,
-   182,
+   179,
    10.1
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mejor-ausencia.html",
    1,
-   116,
-   10.8
+   106,
+   10.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/manejo-emociones-adolescencia.html",
@@ -253,80 +247,80 @@
   [
    "https://aurzane.com/biblioteca/pdf/romancero-gitano.pdf",
    1,
-   80,
+   82,
    8.7
+  ],
+  [
+   "https://aurzane.com/biblioteca/recientes/ia-el-arbol-de-la-ciencia/",
+   1,
+   78,
+   9.6
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-cerebro-emocional.html",
    1,
-   71,
-   11.7
+   65,
+   11.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-permiso-para-sentir.html",
    1,
-   66,
-   10.5
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/la-tia-tula.html",
-   1,
-   62,
-   8.9
+   61,
+   10.7
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-mindset.html",
    1,
-   56,
-   11.8
+   60,
+   11.5
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-sexualidad",
    1,
-   48,
-   7.5
+   50,
+   7.6
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-tareas-duelo.html",
    1,
-   42,
-   7.5
+   43,
+   7.6
   ],
   [
    "https://aurzane.com/biblioteca/leer.html?libro=ref-mente-inquieta",
    1,
-   34,
-   10.4
+   32,
+   10.6
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-libro-mi-madre.html",
    1,
-   32,
-   10.2
-  ],
-  [
-   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
-   1,
    31,
-   8.7
+   10.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/niebla.html",
    1,
+   29,
+   17.7
+  ],
+  [
+   "https://aurzane.com/biblioteca/libro/abel-sanchez.html",
+   1,
    27,
-   16.7
+   8.9
   ],
   [
    "https://aurzane.com/biblioteca/libro/la-de-bringas.html",
    1,
-   24,
-   6.2
+   23,
+   6.3
   ],
   [
    "https://aurzane.com/biblioteca/pdf/poesias-completas-machado.pdf",
    1,
-   20,
-   38.7
+   17,
+   40.6
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-muerte-intima.html",
@@ -338,13 +332,19 @@
    "https://aurzane.com/biblioteca/libro/ref-brujula-navegantes.html",
    1,
    15,
-   12.0
+   13.8
   ],
   [
    "https://aurzane.com/biblioteca/libro/terapia-pareja-principios-basicos-e-intervencion.html",
    1,
    15,
    11.7
+  ],
+  [
+   "https://aurzane.com/en/reading-guides/no-one-writes-to-the-colonel/",
+   1,
+   15,
+   7.3
   ],
   [
    "https://aurzane.com/biblioteca/libro/ref-sabiduria-emociones.html",
@@ -365,243 +365,248 @@
    9.4
   ],
   [
-   "https://aurzane.com/en/reading-guides/no-one-writes-to-the-colonel/",
+   "https://aurzane.com/biblioteca/libro/ref-abrazame-fuerte.html",
    1,
-   12,
-   7.1
+   11,
+   10.2
   ]
  ],
  "paises": [
   [
    "ESP",
-   122,
-   9827,
+   128,
+   9680,
    16.8
   ],
   [
    "MEX",
-   56,
-   2969,
+   60,
+   2963,
    10.9
   ],
   [
    "USA",
    10,
-   2425,
-   19.1
+   2517,
+   20.3
   ],
   [
    "PER",
-   31,
-   1701,
-   10.2
+   30,
+   1691,
+   10.3
   ],
   [
    "ARG",
-   19,
-   1369,
-   11.7
+   17,
+   1351,
+   11.6
   ],
   [
    "COL",
    22,
-   1204,
-   11.6
+   1247,
+   11.7
   ],
   [
    "CHL",
    14,
-   923,
-   11.3
+   955,
+   11.5
   ],
   [
    "ECU",
-   21,
-   815,
-   8.8
+   23,
+   824,
+   8.7
   ],
   [
    "VEN",
    16,
-   585,
-   9.6
+   584,
+   9.4
   ],
   [
    "BRA",
    5,
-   548,
-   15.4
+   508,
+   15.3
   ],
   [
    "BOL",
-   8,
-   385,
-   9.8
+   7,
+   361,
+   9.5
   ],
   [
    "DOM",
    4,
-   350,
-   8.4
+   342,
+   8.5
   ],
   [
    "GBR",
    1,
-   266,
-   22.7
+   282,
+   22.6
   ],
   [
    "URY",
-   6,
-   262,
-   8.9
+   7,
+   272,
+   8.5
   ],
   [
    "CRI",
-   4,
-   206,
+   5,
+   212,
    8.9
   ],
   [
    "GTM",
    5,
-   204,
-   9.0
+   206,
+   9.1
   ],
   [
    "CAN",
    1,
-   186,
-   18.2
+   193,
+   19.2
   ],
   [
    "ITA",
-   3,
-   177,
-   10.2
+   2,
+   178,
+   10.3
   ],
   [
    "RUS",
    1,
-   174,
-   8.3
+   163,
+   8.5
   ],
   [
    "DEU",
-   3,
-   157,
-   9.2
-  ],
-  [
-   "PRY",
-   2,
-   155,
-   9.7
-  ],
-  [
-   "FRA",
-   2,
-   148,
-   9.7
-  ],
-  [
-   "PAN",
-   2,
-   145,
-   8.2
-  ],
-  [
-   "CUB",
-   9,
-   141,
-   9.3
+   4,
+   161,
+   8.7
   ],
   [
    "IND",
    1,
-   138,
-   15.3
+   156,
+   14.6
+  ],
+  [
+   "PRY",
+   1,
+   151,
+   9.1
+  ],
+  [
+   "FRA",
+   3,
+   145,
+   10.3
+  ],
+  [
+   "PAN",
+   2,
+   141,
+   8.4
+  ],
+  [
+   "CUB",
+   9,
+   140,
+   9.4
   ],
   [
    "SLV",
    3,
-   135,
-   10.0
+   136,
+   10.1
   ],
   [
    "HND",
    3,
-   116,
-   9.6
-  ],
-  [
-   "PRI",
-   6,
-   111,
-   7.9
+   120,
+   9.4
   ],
   [
    "SGP",
    1,
-   104,
+   112,
    5.9
+  ],
+  [
+   "PRI",
+   6,
+   108,
+   7.9
   ],
   [
    "AUS",
    1,
-   93,
-   31.9
+   104,
+   33.1
   ]
  ],
  "canales": {
   "web": {
-   "clics": 404,
-   "impresiones": 28017,
+   "clics": 415,
+   "impresiones": 28055,
    "secciones": [
     [
      "aurzane.com/biblioteca",
-     392,
-     23552
+     400,
+     23247
     ],
     [
      "aurzane.com/en",
-     5,
-     1677
+     7,
+     1996
     ],
     [
      "aurzane.com/",
      4,
-     62
+     63
     ],
     [
      "build.aurzane.com/calculadora-reforma",
      2,
-     1713
+     1685
     ],
     [
      "aurzane.com/ir",
      1,
-     245
+     250
+    ],
+    [
+     "aurzane.com/libros",
+     1,
+     178
     ],
     [
      "nexus.aurzane.com/universidades",
      0,
-     276
-    ],
-    [
-     "aurzane.com/libros",
-     0,
-     177
+     249
     ],
     [
      "aurzane.com/articulos",
      0,
-     81
+     88
+    ],
+    [
+     "learn.aurzane.com/ingles",
+     0,
+     82
     ],
     [
      "build.aurzane.com/calculadora-sueldo-neto",
      0,
-     73
+     74
     ],
     [
      "learn.aurzane.com/",
@@ -611,12 +616,7 @@
     [
      "aurzane.com/frases",
      0,
-     25
-    ],
-    [
-     "learn.aurzane.com/ingles",
-     0,
-     23
+     30
     ],
     [
      "aurzane.com/temas",
@@ -637,17 +637,17 @@
   },
   "image": {
    "clics": 0,
-   "impresiones": 542,
+   "impresiones": 538,
    "secciones": [
     [
      "aurzane.com/biblioteca",
      0,
-     521
+     516
     ],
     [
      "aurzane.com/libros",
      0,
-     7
+     8
     ],
     [
      "aurzane.com/temas",
@@ -884,6 +884,16 @@
  ],
  "temas_nuevos": [
   [
+   "2026-12-31",
+   "la regenta pdf",
+   "Guía de La Regenta: resumen y análisis para Bachillerato y EBAU"
+  ],
+  [
+   "2026-12-31",
+   "mejor la ausencia",
+   "Cuando es mejor la ausencia: cómo poner límites y soltar vínculos"
+  ],
+  [
    "2026-12-30",
    "mindset la actitud del éxito",
    "Mindset y éxito académico en estudiantes de secundaria y universidad"
@@ -922,16 +932,6 @@
    "2026-12-29",
    "el camino de las lagrimas jorge bucay",
    "El camino de las lágrimas: guía de duelo en Costa Rica"
-  ],
-  [
-   "2026-12-29",
-   "el cuerpo lleva la cuenta",
-   "El cuerpo lleva la cuenta: claves de sanación en Costa Rica"
-  ],
-  [
-   "2026-12-29",
-   "habilidades para el manejo de emociones en la adolescencia temprana (ease)",
-   "Manejo de emociones en la adolescencia: guía para colegios en Colombia"
   ]
  ]
 }

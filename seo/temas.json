@@ -1,27 +1,5 @@
 [
  {
-  "consulta": "el camino de las lagrimas",
-  "titulo": "Cómo superar el duelo y la pérdida: guía psicológica en Honduras",
-  "mundo": "live",
-  "test": "resiliencia",
-  "oferta": "libros",
-  "pais": "HND",
-  "pais_nombre": "Honduras",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-07"
- },
- {
-  "consulta": "oral roberts university carreras",
-  "titulo": "Cómo elegir carrera universitaria en Honduras con éxito",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "HND",
-  "pais_nombre": "Honduras",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-07"
- },
- {
   "consulta": "kilgore college",
   "titulo": "Kilgore College: Oferta académica, admisión y vida en el campus",
   "mundo": "nexus",
@@ -1866,5 +1844,19 @@
   "pais_nombre": "El Salvador",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2026-12-30"
+ },
+ {
+  "consulta": "mejor la ausencia",
+  "titulo": "Cuando es mejor la ausencia: cómo poner límites y soltar vínculos",
+  "mundo": "mind",
+  "test": "bienestar",
+  "fecha": "2026-12-31"
+ },
+ {
+  "consulta": "la regenta pdf",
+  "titulo": "Guía de La Regenta: resumen y análisis para Bachillerato y EBAU",
+  "mundo": "learn",
+  "test": "",
+  "fecha": "2026-12-31"
  }
 ]
