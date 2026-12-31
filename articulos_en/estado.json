@@ -366,5 +366,29 @@
   "huella": "a62399a94741392e",
   "fecha": "2026-12-31",
   "nota": 10
+ },
+ "aprendizaje-autodirigido-en-adultos-metaanalisis": {
+  "titulo": "Do adults learn better when they direct their own process? The 2025 meta-analysis in medical education",
+  "resumen": "A meta-analysis pooling 14 studies with nearly 1,800 medical students found that self-directed learning produces better knowledge outcomes than traditional lecture-based teaching, although the size of the benefit varies widely from one study to another.",
+  "categoria": "Adult learning",
+  "huella": "9eeac752f8229e30",
+  "fecha": "2026-12-31",
+  "nota": 10
+ },
+ "apps-de-idiomas-eficacia": {
+  "titulo": "Learn a language using just an app? The evidence says it is possible",
+  "resumen": "Efficacy studies with university students show that completing certain sections of a language app can produce a level of fluency comparable to several semesters of in-person classes.",
+  "categoria": "Education",
+  "huella": "f439e9d4320e31f1",
+  "fecha": "2026-12-31",
+  "nota": 10
+ },
+ "tutores-inteligentes-vs-humanos": {
+  "titulo": "An artificial intelligence tutor nearly matches a human tutor",
+  "resumen": "A meta-analysis of 107 comparisons involving more than 14,000 students found that intelligent tutoring systems outperform traditional classes, showing no significant difference compared to a one-on-one human tutor.",
+  "categoria": "Education",
+  "huella": "8c2b292fc04af922",
+  "fecha": "2026-12-31",
+  "nota": 10
  }
 }
