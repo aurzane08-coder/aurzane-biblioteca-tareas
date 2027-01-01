@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2027-01-01",
+  "id": "oa-W7255426445",
+  "tipo": "libro",
+  "titulo": "The Language of Resilience",
+  "url": "https://doi.org/10.3726/b24192",
+  "motivo": "No tiene un PDF libre que se pueda descargar",
+  "probados": [
+   "200 text/html; charset=\" https://www.peterlang.com/library_access/1489729.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
   "id": "pmc-PMC13916584",
   "tipo": "estudio",
   "titulo": "Cognitive Screening Before Psychotherapy for Chronic Pain: A Clinical Perspective",
@@ -3230,17 +3241,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical/repercusiones-n"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando",
-  "tipo": "libro",
-  "titulo": "Taller. Desarrollando mis competencias emocionales. Caminando hacia la resiliencia",
-  "url": "https://archive.org/details/aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando/taller-de"
   ]
  }
 ]
