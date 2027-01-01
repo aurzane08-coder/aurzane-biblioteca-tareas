@@ -1,5 +1,43 @@
 [
  {
+  "id": "la-paciente-silenciosa-alex-michaelides",
+  "titulo": "La paciente silenciosa",
+  "autor": "Alex Michaelides",
+  "temas": [
+   "novela"
+  ],
+  "origen": "tendencia",
+  "fecha": "2027-01-01",
+  "isbn": "9788420435503",
+  "portada": "https://covers.openlibrary.org/b/id/9407338-M.jpg?default=false",
+  "anio": "2018",
+  "editorial": "",
+  "idioma": "spa",
+  "resumen": "",
+  "tendencia": "Intriga psicológica perfecta para este mes de misterio y frío.",
+  "tendencia_fecha": "2027-01-01",
+  "porque": "Es para quienes disfrutan de los thrillers psicológicos absorbentes con un fuerte componente de misterio judicial. Aporta una trama intrigante sobre la obsesión de un terapeuta por descubrir por qué una pintora famosa dejó de hablar tras asesinar a su esposo."
+ },
+ {
+  "id": "el-poder-de-los-habitos-charles-duhigg",
+  "titulo": "El poder de los hábitos",
+  "autor": "Charles Duhigg",
+  "temas": [
+   "habitos"
+  ],
+  "origen": "semilla",
+  "fecha": "2026-11-09",
+  "isbn": "9789501532845",
+  "portada": "https://covers.openlibrary.org/b/id/15102653-M.jpg",
+  "anio": "2023",
+  "editorial": "VERGARA",
+  "idioma": "spa",
+  "resumen": "",
+  "porque": "Es para lectores curiosos por entender por qué hacemos lo que hacemos en la rutina diaria. Aporta una explicación basada en la ciencia sobre cómo operan los hábitos en las personas, las empresas y las sociedades.",
+  "tendencia": "El libro ideal para cumplir los propósitos de año nuevo este enero.",
+  "tendencia_fecha": "2027-01-01"
+ },
+ {
   "id": "cuentos-completos-anton-chejov",
   "titulo": "Cuentos completos",
   "autor": "Antón Chéjov",
@@ -3044,23 +3082,6 @@
   "idioma": "",
   "resumen": "",
   "porque": "Es para personas que quieren entrenar su mente para ver el lado positivo de la vida de forma realista. Aporta un método optimista y accesible para fortalecer la salud mental frente a la adversidad."
- },
- {
-  "id": "el-poder-de-los-habitos-charles-duhigg",
-  "titulo": "El poder de los hábitos",
-  "autor": "Charles Duhigg",
-  "temas": [
-   "habitos"
-  ],
-  "origen": "semilla",
-  "fecha": "2026-11-09",
-  "isbn": "9789501532845",
-  "portada": "https://covers.openlibrary.org/b/id/15102653-M.jpg",
-  "anio": "2023",
-  "editorial": "VERGARA",
-  "idioma": "spa",
-  "resumen": "",
-  "porque": "Es para lectores curiosos por entender por qué hacemos lo que hacemos en la rutina diaria. Aporta una explicación basada en la ciencia sobre cómo operan los hábitos en las personas, las empresas y las sociedades."
  },
  {
   "id": "los-7-habitos-de-la-gente-altamente-efectiva-stephen-r-covey",
