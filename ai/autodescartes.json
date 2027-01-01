@@ -1,6 +1,39 @@
 [
  {
   "fecha": "2027-01-01",
+  "id": "pmc-PMC13931101",
+  "tipo": "estudio",
+  "titulo": "Application of family resilience interventions in older patients with stroke: a scoping review",
+  "url": "https://europepmc.org/article/PMC/PMC13931101",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13931101.1/PMC13931101.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "pmc-PMC13927050",
+  "tipo": "estudio",
+  "titulo": "Autopoietic breakdown as autopoiesis: burnout as a functional structure of self-referential systems",
+  "url": "https://europepmc.org/article/PMC/PMC13927050",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13931101.1/PMC13931101.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "pmc-PMC13930851",
+  "tipo": "estudio",
+  "titulo": "More than exercise: social identity and loneliness as hypothesized pathways linking group-based sport to quality of life in older adults",
+  "url": "https://europepmc.org/article/PMC/PMC13930851",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13931101.1/PMC13931101.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-01",
   "id": "oa-W7255426445",
   "tipo": "libro",
   "titulo": "The Language of Resilience",
@@ -3208,39 +3241,6 @@
   "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-mente-menor-delincuente-casos-psicologia-forense/mente-menor-delincue"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-version-colombiana-escala-inico-feaps-evaluacion",
-  "tipo": "libro",
-  "titulo": "Versión colombiana de la Escala INICO-FEAPS para la evaluación de la calidad de vida en personas con discapacidad intelectual",
-  "url": "https://archive.org/details/aurzane-bib-version-colombiana-escala-inico-feaps-evaluacion",
-  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mente-menor-delincuente-casos-psicologia-forense/mente-menor-delincue"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-escenas-educacion-social",
-  "tipo": "libro",
-  "titulo": "Escenas de educación social",
-  "url": "https://archive.org/details/aurzane-bib-escenas-educacion-social",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo/The%20Haunted%20%201st"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical",
-  "tipo": "libro",
-  "titulo": "Repercusiones neuronales y cognitivas de la formación musical",
-  "url": "https://archive.org/details/aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 28 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-repercusiones-neuronales-cognitivas-formacion-musical/repercusiones-n"
   ]
  }
 ]
