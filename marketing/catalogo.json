@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31",
+ "generado": "2027-01-01",
  "productos": [
   {
    "id": "test-personalidad",
@@ -24093,6 +24093,31 @@
    "alta": "2026-12-29"
   },
   {
+   "id": "guia-cartas-marruecas",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/cartas-marruecas/",
+   "titulo": "Cartas marruecas",
+   "autor": "José Cadalso",
+   "ganchos": [
+    "Cartas marruecas: resumen y personajes",
+    "¿Te mandaron leer Cartas marruecas?",
+    "Cartas marruecas, de José Cadalso: guía de lectura"
+   ],
+   "texto": "Cartas marruecas narra el intercambio epistolar entre Gazel, un joven marroquí que viaja por España, su maestro y amigo Ben Beley, que se ha quedado en África, y Nuño Núñez, un español culto y reflexivo que acompaña al…",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
+  },
+  {
    "id": "guia-cien-anos-de-soledad",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -24591,6 +24616,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-22"
+  },
+  {
+   "id": "guia-el-camino-de-sizwe-bansi",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-camino-de-sizwe-bansi/",
+   "titulo": "El camino de Sizwe Bansi",
+   "autor": "Athol Fugard",
+   "ganchos": [
+    "El camino de Sizwe Bansi: resumen y personajes",
+    "¿Te mandaron leer El camino de Sizwe Bansi?",
+    "El camino de Sizwe Bansi, de Athol Fugard: guía de lectura"
+   ],
+   "texto": "La obra comienza en un estudio fotográfico en Port Elizabeth, donde un hombre negro llamado Sizwe Bansi posa para una foto dirigida a su familia en el campo.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
   },
   {
    "id": "guia-el-camino",
@@ -25193,6 +25243,31 @@
    "alta": "2026-12-21"
   },
   {
+   "id": "guia-el-pobre-cristo-de-bomba",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/el-pobre-cristo-de-bomba/",
+   "titulo": "El pobre Cristo de Bomba",
+   "autor": "Mongo Beti",
+   "ganchos": [
+    "El pobre Cristo de Bomba: resumen y personajes",
+    "¿Te mandaron leer El pobre Cristo de Bomba?",
+    "El pobre Cristo de Bomba, de Mongo Beti: guía de lectura"
+   ],
+   "texto": "La novela relata la expedición del padre Drumont por la región rural de Tala, en el Camerún colonial, a través del diario de Denis, su joven y devoto criado.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
+  },
+  {
    "id": "guia-el-precio-de-la-novia",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -25666,6 +25741,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-23"
+  },
+  {
+   "id": "guia-kika-superbruja-y-el-libro-de-hechizos",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/kika-superbruja-y-el-libro-de-hechizos/",
+   "titulo": "Kika Superbruja y el libro de hechizos",
+   "autor": "Knister",
+   "ganchos": [
+    "Kika Superbruja y el libro de hechizos: resumen y personajes",
+    "¿Te mandaron leer Kika Superbruja y el libro de hechizos?",
+    "Kika Superbruja y el libro de hechizos, de Knister: guía de lectura"
+   ],
+   "texto": "La historia comienza cuando una niña normal llamada Kika encuentra de repente un libro de magia muy antiguo junto a su cama. Este extraño objeto pertenece a un brujo llamado Elvir.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
   },
   {
    "id": "guia-la-casa-de-los-espiritus",
@@ -26268,6 +26368,31 @@
    "alta": "2026-12-22"
   },
   {
+   "id": "guia-los-girasoles-ciegos",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/los-girasoles-ciegos/",
+   "titulo": "Los girasoles ciegos",
+   "autor": "Alberto Méndez",
+   "ganchos": [
+    "Los girasoles ciegos: resumen y personajes",
+    "¿Te mandaron leer Los girasoles ciegos?",
+    "Los girasoles ciegos, de Alberto Méndez: guía de lectura"
+   ],
+   "texto": "Los girasoles ciegos es una obra formada por cuatro relatos entrelazados que transcurren durante la posguerra española.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
+  },
+  {
    "id": "guia-los-juegos-del-hambre",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -26816,6 +26941,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-28"
+  },
+  {
+   "id": "guia-novelas-ejemplares",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/novelas-ejemplares/",
+   "titulo": "Novelas ejemplares",
+   "autor": "Miguel de Cervantes",
+   "ganchos": [
+    "Novelas ejemplares: resumen y personajes",
+    "¿Te mandaron leer Novelas ejemplares?",
+    "Novelas ejemplares, de Miguel de Cervantes: guía de lectura"
+   ],
+   "texto": "Las Novelas ejemplares son un conjunto de doce narraciones breves publicadas por Miguel de Cervantes con la intención de ofrecer un entretenimiento honesto y provechoso.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
   },
   {
    "id": "guia-orgullo-y-prejuicio",
@@ -27441,6 +27591,31 @@
    "emoji": "📘",
    "img": null,
    "alta": "2026-12-28"
+  },
+  {
+   "id": "guia-vida-y-epoca-de-michael-k",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/vida-y-epoca-de-michael-k/",
+   "titulo": "Vida y época de Michael K.",
+   "autor": "J. M. Coetzee",
+   "ganchos": [
+    "Vida y época de Michael K.: resumen y personajes",
+    "¿Te mandaron leer Vida y época de Michael K.?",
+    "Vida y época de Michael K., de J. M. Coetzee: guía de lectura"
+   ],
+   "texto": "Michael K es un hombre con labio leporino que trabaja como jardinero en Ciudad del Cabo en una época de extrema violencia y toque de queda. Cuando su madre enferma, decide llevarla de regreso al campo donde ella nació.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-01"
   },
   {
    "id": "guia-warma-kuyay",
@@ -60956,6 +61131,87 @@
    "emoji": "",
    "foto_q": "misty lake morning",
    "alta": "2026-12-30"
+  },
+  {
+   "id": "cur-ca67883627",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué repasas mentalmente antes de dormir?",
+   "ganchos": [
+    "¿Por qué repasas mentalmente antes de dormir?",
+    "¿Por qué repasas mentalmente antes de dormir? 🧠",
+    "Tu cerebro sigue estudiando mientras duermes gracias a la reactivación de memoria."
+   ],
+   "texto": "Tu cerebro sigue estudiando mientras duermes gracias a la reactivación de memoria. Durante el sueño de ondas lentas, el hipocampo reproduce la información aprendida y la transfiere a la corteza cerebral para consolidarla a largo plazo. Así, el cerebro procesa y archiva los datos del día mientras descansamos.\n\nFuente: Stickgold, 2005",
+   "hashtags": [
+    "psicologia",
+    "su",
+    "neurociencia",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tu cerebro sigue estudiando mientras duermes gracias a la reactivación de memoria.",
+   "alta": "2027-01-01"
+  },
+  {
+   "id": "cur-baaf5cf969",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13926153/",
+   "titulo": "¿El ejercicio alivia la depresión?",
+   "ganchos": [
+    "¿El ejercicio alivia la depresión?",
+    "¿El ejercicio alivia la depresión? 🧠",
+    "Moverse cambia tu biología y eso ayuda a reducir los síntomas depresivos."
+   ],
+   "texto": "Moverse cambia tu biología y eso ayuda a reducir los síntomas depresivos. Hacer ejercicio activa respuestas biológicas en el cuerpo que están directamente conectadas con la mejora del ánimo. Investigar estos cambios ayuda a entender mejor cómo funciona este proceso.\n\nFuente: Frontiers in Psychiatry",
+   "hashtags": [
+    "psicologia",
+    "aurzane",
+    "depresion",
+    "ejercicio",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Moverse cambia tu biología y eso ayuda a reducir los síntomas depresivos.",
+   "alta": "2027-01-01"
+  },
+  {
+   "id": "cur-3489d013c7",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13577292/",
+   "titulo": "¿El trauma en jóvenes se supera a largo plazo?",
+   "ganchos": [
+    "¿El trauma en jóvenes se supera a largo plazo?",
+    "¿El trauma en jóvenes se supera a largo plazo? 🧠",
+    "Los efectos de la terapia de exposición prolongada en adolescentes se mantienen hasta cinc"
+   ],
+   "texto": "Los efectos de la terapia de exposición prolongada en adolescentes se mantienen hasta cinco años después. Un estudio científico analizó a jóvenes diagnosticados con estrés postraumático tratados por personal no especialista. Los resultados mostraron que las mejoras obtenidas se conservan de forma estable cinco años después de terminar la intervención.\n\nFuente: European Journal of Psychotraumatology",
+   "hashtags": [
+    "psicologia",
+    "divulgacion",
+    "aurzane",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Los efectos de la terapia de exposición prolongada en adolescentes se mantienen hasta cinco años después.",
+   "alta": "2027-01-01"
   },
   {
    "id": "cur-6792cc2078",
