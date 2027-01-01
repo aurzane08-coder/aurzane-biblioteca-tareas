@@ -355,5 +355,96 @@
   "voz": "Achernar",
   "seg": 6.0,
   "tempo": 0.9
+ },
+ "15d99b37a64f": {
+  "texto": "Ahora suelta de golpe y deja los ojos y la cara relajados. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.4,
+  "tempo": 0.9
+ },
+ "8bbe48afae28": {
+  "texto": "Aprieta los dientes sin hacerte daño. Nota la tensión en la mandíbula.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 6.2,
+  "tempo": 0.9
+ },
+ "f3c554c72c73": {
+  "texto": "Ahora suelta de golpe y deja la mandíbula relajada. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.6,
+  "tempo": 0.9
+ },
+ "29f0757387fc": {
+  "texto": "Lleva la barbilla hacia el pecho. Nota la tensión en el cuello.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 4.6,
+  "tempo": 0.9
+ },
+ "0873ebc82db9": {
+  "texto": "Ahora suelta de golpe y deja el cuello relajado. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.7,
+  "tempo": 0.9
+ },
+ "a0c64718e7d2": {
+  "texto": "Sube los hombros hacia las orejas. Nota la tensión en los hombros.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.5,
+  "tempo": 0.9
+ },
+ "9de285ab0a62": {
+  "texto": "Ahora suelta de golpe y deja los hombros relajados. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.6,
+  "tempo": 0.9
+ },
+ "1ba35de61160": {
+  "texto": "Junta los omóplatos hacia atrás. Nota la tensión en la espalda.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 4.9,
+  "tempo": 0.9
+ },
+ "61ba05749f24": {
+  "texto": "Ahora suelta de golpe y deja la espalda relajada. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.9,
+  "tempo": 0.9
+ },
+ "260209a50128": {
+  "texto": "Endurece la tripa como si fueran a empujarte. Nota la tensión en el abdomen.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.5,
+  "tempo": 0.9
+ },
+ "2418cf992278": {
+  "texto": "Ahora suelta de golpe y deja el abdomen relajado. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.4,
+  "tempo": 0.9
+ },
+ "e7b224144ae6": {
+  "texto": "Estira las piernas y aprieta los muslos. Nota la tensión en las piernas.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.7,
+  "tempo": 0.9
+ },
+ "e91c42fb50dc": {
+  "texto": "Ahora suelta de golpe y deja las piernas relajadas. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 8.1,
+  "tempo": 0.9
  }
 }
