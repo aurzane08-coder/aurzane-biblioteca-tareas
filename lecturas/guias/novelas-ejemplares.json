@@ -1,0 +1,137 @@
+{
+ "anio": "1613",
+ "genero": "novela",
+ "movimiento": "Barroco / Siglo de Oro",
+ "breve": "Las Novelas ejemplares son un conjunto de doce narraciones breves publicadas por Miguel de Cervantes con la intención de ofrecer un entretenimiento honesto y provechoso. La obra se divide en relatos de tipo idealista, que abordan el amor puro, los raptos y los reencuentros tras múltiples peripecias, y relatos de tipo realista, que muestran la picaresca, los bajos fondos y la vida urbana de la España de la época. En La gitanilla, Preciosa resulta ser de noble cuna tras vivir con los gitanos. En Rinconete y Cortadillo, dos jóvenes se adaptan a la picaresca sevillana. Otras historias abordan los celos, la locura o la honra. En el desenlace de estas tramas, los personajes suelen hallar una resolución justa a sus conflictos, donde la virtud es recompensada y la maldad o el engaño quedan al descubierto, cerrando cada relato con una enseñanza moral clara para el lector.",
+ "partes": [
+  {
+   "titulo": "Prólogo del autor",
+   "texto": "Cervantes se dirige al lector en un texto preliminar famoso donde afirma ser el primero en escribir novelas originales en castellano, ya que las anteriores eran traducciones. Explica el sentido del título al asegurar que de todas ellas se puede sacar algún ejemplo provechoso, mezclando la diversión con la enseñanza moral, y se muestra orgulloso de su creación literaria."
+  },
+  {
+   "titulo": "Novelas idealistas",
+   "texto": "Este bloque incluye relatos como La gitanilla, El amante liberal o La española inglesa. En estas historias predominan las aventuras lejanas, los enredos amorosos complejos, los raptos, los piratas y los reconocimientos finales de identidad. Los protagonistas suelen ser jóvenes virtuosos que sufren pruebas muy duras antes de casarse, manteniendo siempre su honor intacto a pesar de las adversidades."
+  },
+  {
+   "titulo": "Novelas realistas",
+   "texto": "Aquí se agrupan obras como Rinconete y Cortadillo, El celoso extremeño o El coloquio de los perros. Cervantes abandona el tono caballeresco para retratar con agudeza el hampa, la hipocresía social, la justicia corrupta y las costumbres de ciudades como Sevilla o Valladolid. Los personajes se mueven por intereses más terrenales y la crítica social es mucho más evidente."
+  },
+  {
+   "titulo": "Desenlace y moraleja",
+   "texto": "Todas las novelas concluyen cerrando los conflictos principales, ya sea mediante el descubrimiento de la verdadera identidad de los protagonistas, el perdón o el castigo a los transgresores. El objetivo final es dejar en el lector una sensación de orden restablecido, demostrando que la prudencia, la paciencia y la rectitud moral son siempre los caminos más acertados ante los reveses de la vida."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Preciosa",
+   "texto": "Protagonista de La gitanilla. Es una joven extremadamente bella, inteligente y honesta que vive con los gitanos. Su evolución muestra cómo la virtud y el talento pueden triunfar en cualquier entorno social, culminando con el descubrimiento de que pertenece a la nobleza, lo que permite su matrimonio con un noble."
+  },
+  {
+   "nombre": "Rinconete",
+   "texto": "Joven inteligente y espabilado que huye de su casa en el relato Rinconete y Cortadillo. Al llegar a Sevilla, se une al mundo de la delincuencia organizada. Aprende rápido las normas del hampa, reflejando una pérdida de inocencia y una gran capacidad de adaptación al medio."
+  },
+  {
+   "nombre": "Cortadillo",
+   "texto": "Compañero de fatigas de Rinconete. Comparte su origen humilde y su disposición para la picardía. Su paso por la cofradía de ladrones dirigida por Monipodio evidencia cómo los jóvenes vulnerables son absorbidos por la corrupción social de la época."
+  },
+  {
+   "nombre": "Carriazo y Avendaño",
+   "texto": "Protagonistas de La ilustre fregona. Son dos jóvenes de buena familia que deciden abandonar sus estudios universitarios para vivir la vida de los pícaros por pura curiosidad. Su paso por una posada de Toledo les hace madurar, comprender la realidad del trabajo duro y regresar finalmente a sus obligaciones sociales."
+  },
+  {
+   "nombre": "El licenciado Vidriera",
+   "texto": "Tomás Rodaja sufre una locura tras ingerir un filtro amoroso y se cree hecho de vidrio. Este delirio le vuelve frágil pero extraordinariamente agudo y sincero en sus juicios sobre la sociedad. Al curarse de su locura, la sociedad le rechaza por decir la verdad, sufriendo un cambio trágico de aceptación."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El amor y la virtud",
+   "texto": "El amor es el motor principal de las novelas idealistas. Cervantes explora cómo los sentimientos nobles, la paciencia y la fidelidad permiten superar pruebas extremas. La virtud femenina y el honor masculino se presentan como valores innegociables que guían las decisiones de los protagonistas hacia un final feliz y moralmente ejemplar."
+  },
+  {
+   "tema": "La picaresca y la marginalidad",
+   "texto": "En las novelas realistas se expone la cara B de la sociedad española del Siglo de Oro. Ladrones, rufianes, mendigos y falsos hidalgos pueblan las páginas de los relatos. Cervantes analiza con ironía y realismo cómo la pobreza y la falta de oportunidades empujan a los individuos hacia la delincuencia y la corrupción."
+  },
+  {
+   "tema": "La locura y la identidad",
+   "texto": "La transformación psicológica y la pérdida de la razón son temas recurrentes, especialmente en El licenciado Vidriera o en El casamiento engañoso. Cervantes utiliza la locura como un recurso narrativo para cuestionar las convenciones sociales, permitiendo que personajes apartados de la norma digan verdades incómodas que los cuerdos ocultan."
+  },
+  {
+   "tema": "La justicia y la moralidad",
+   "texto": "La obra cuestiona constantemente el funcionamiento de las instituciones y la moralidad pública. A través de descripciones detalladas de cofradías de delincuentes o juicios severos, Cervantes muestra la distancia entre la ley escrita y la realidad humana, proponiendo siempre un orden ético superior basado en el discernimiento personal."
+  }
+ ],
+ "contexto": "Miguel de Cervantes escribió las Novelas ejemplares a principios del siglo XVII, en plena época del Barroco español. España vivía una época de profundos contrastes: la decadencia económica y política del Imperio convivía con un esplendor cultural único conocido como el Siglo de Oro. La sociedad estaba muy jerarquizada, marcada por la obsesión por la limpieza de sangre, el honor y las apariencias. Las ciudades crecían con bolsas de pobreza y delincuencia. Para entender la obra, es vital saber que Cervantes adapta la novela breve italiana al gusto español, introduciendo una doble perspectiva moral y realista que retrata con agudeza las luces y sombras de su tiempo.",
+ "estilo": "Cervantes utiliza un narrador en tercera persona omnisciente en la mayoría de los relatos, aunque a veces recurre a testigos o autobiografías. La estructura de cada novela es cerrada y ágil, pensada para mantener la atención del lector. El lenguaje destaca por su naturalidad, claridad y riqueza léxica, huyendo del exceso artificioso. Emplea el diálogo vivo, la ironía sutil y un gran dominio del registro coloquial cuando retrata a personajes marginales, demostrando una enorme versatilidad estilística.",
+ "psico": "Desde la psicología basada en la evidencia, las novelas de Cervantes permiten analizar cómo el entorno social moldea la conducta y la identidad, un concepto clave en el aprendizaje social. Vemos mecanismos de defensa como la racionalización o la negación en personajes que se autoengañan con el honor o el amor romántico. Además, el estudio de la locura en la obra refleja cómo las etiquetas sociales afectan a la salud mental y cómo la validación externa condiciona la autoestima y el bienestar emocional de los individuos.",
+ "examen": [
+  [
+   "¿Qué diferencia principal existe entre las novelas idealistas y las realistas dentro de las Novelas ejemplares?",
+   "Las novelas idealistas presentan tramas de amor cortés, raptos, aventuras lejanas y finales felices basados en el reencuentro y el honor, como en La gitanilla. Las novelas realistas, en cambio, retratan los bajos fondos, la picaresca y las costumbres urbanas de la España de la época con un tono más crítico e irónico, como en Rinconete y Cortadillo."
+  ],
+  [
+   "¿Qué pretende Cervantes con el prólogo de la obra?",
+   "Cervantes se presenta como el primer autor en escribir novelas originales en castellano. Explica que el título de ejemplares se debe a que todas ellas esconden una enseñanza moral o un ejemplo provechoso, logrando combinar el entretenimiento del lector con la instrucción ética."
+  ],
+  [
+   "¿Cómo es el protagonista de El licenciado Vidriera y qué le ocurre?",
+   "Tomás Rodaja es un joven estudiante brillante que, tras consumir un filtro amoroso que le administran sin su consentimiento, enloquece y cree que su cuerpo es de vidrio. Esta locura le otorga una agudeza mental extraordinaria para criticar los defectos de la sociedad hasta que recupera la razón."
+  ],
+  [
+   "¿Qué temas sociales destacan en Rinconete y Cortadillo?",
+   "Destacan la delincuencia organizada, la marginalidad urbana en la Sevilla del Siglo de Oro y la corrupción de la justicia. Cervantes muestra cómo dos jóvenes se adaptan con rapidez a una cofradía de ladrones dirigida por Monipodio, imitando las estructuras de la sociedad honrada."
+  ],
+  [
+   "¿Por qué se consideran importantes las Novelas ejemplares en la historia de la literatura?",
+   "Porque supusieron la invención de la novela moderna y corta en lengua castellana. Cervantes demostró que era posible crear relatos independientes de gran calidad literaria, alejados de las novelas de caballerías fantásticas y más cercanos a la observación psicológica y social de la realidad."
+  ],
+  [
+   "¿Cuál es el desenlace habitual en las novelas idealistas de Cervantes?",
+   "Suelen terminar con el reconocimiento de la verdadera identidad de los protagonistas mediante pruebas o indicios, la resolución favorable de los enredos amorosos y el matrimonio de los jóvenes tras superar numerosas pruebas que demuestran su virtud y constancia."
+  ]
+ ],
+ "actividades": [
+  "Redacta un breve ensayo comparando la vida de los pícaros en Rinconete y Cortadillo con la situación de la delincuencia juvenil en la actualidad.",
+  "Imagina que eres un periodista del siglo XVII y escribe una noticia sobre el caso del licenciado Vidriera para un diario de la época.",
+  "Diseña un cartel publicitario moderno para animar a los jóvenes de tu instituto a leer las Novelas ejemplares de Cervantes.",
+  "Realiza un debate en clase sobre si los finales felices de las novelas idealistas de Cervantes son demasiado predecibles o necesarios."
+ ],
+ "hoja": [
+  "¿Qué aspectos de la sociedad actual crees que reflejan la misma hipocresía que Cervantes criticaba en las Novelas ejemplares?",
+  "Analiza cómo influye el entorno familiar y social en las decisiones que toman Rinconete y Cortadillo al llegar a Sevilla.",
+  "¿Consideras que el concepto de honor que defienden los personajes de las novelas idealistas sigue teniendo algún sentido hoy en día? Justifica tu respuesta.",
+  "Explica con tus propias palabras qué mensaje psicológico y moral transmite la locura temporal del personaje en El licenciado Vidriera.",
+  "¿Qué novela de la colección te ha llamado más la atención y por qué motivo personal o literario?",
+  "Valora la importancia de que un autor busque entretener y enseñar al mismo tiempo a través de la literatura."
+ ],
+ "faq": [
+  [
+   "resumen de novelas ejemplares",
+   "Las Novelas ejemplares son doce relatos breves escritos por Miguel de Cervantes que se dividen en dos grupos: las de carácter idealista, centradas en amores y aventuras con finales felices, y las de carácter realista, que retratan con ironía los bajos fondos y la picaresca de la sociedad española del siglo XVII."
+  ],
+  [
+   "resumen novelas ejemplares rinconete y cortadillo",
+   "Dos jóvenes pícaros, Rincón y Cortado, huyen de sus hogares y llegan a Sevilla. Allí ingresan en una cofradía de delincuentes dirigida por el hampa local, reflejando con gran realismo y crítica social el funcionamiento del mundo criminal de la época."
+  ],
+  [
+   "resumen de la gitanilla novelas ejemplares",
+   "Preciosa es una joven gitana de gran belleza y talento que enamora a un noble disimulado bajo la identidad de un gitano. Tras múltiples pruebas y aventuras, se descubre que Preciosa es en realidad de alta cuna, lo que permite su matrimonio con el caballero."
+  ],
+  [
+   "novelas ejemplares personajes principales",
+   "Entre los personajes más destacados figuran Preciosa, la astuta gitana; los jóvenes pícaros Rinconete y Cortadillo; los estudiantes convertidos en falsos fregones Carriazo y Avendaño; y el desdichado licenciado Vidriera, cuya locura le permite expresar duras verdades sobre la sociedad."
+  ]
+ ],
+ "t": "Novelas ejemplares",
+ "t_en": "Exemplary Novels",
+ "a": "Miguel de Cervantes",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato",
+  "ESO"
+ ],
+ "nota": 10,
+ "fecha": "2027-01-01"
+}

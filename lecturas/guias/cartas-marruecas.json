@@ -1,0 +1,132 @@
+{
+ "anio": "1789",
+ "genero": "Novela epistolar",
+ "movimiento": "Ilustración",
+ "breve": "Cartas marruecas narra el intercambio epistolar entre Gazel, un joven marroquí que viaja por España, su maestro y amigo Ben Beley, que se ha quedado en África, y Nuño Núñez, un español culto y reflexivo que acompaña al extranjero. A través de noventa cartas, los tres personajes analizan la realidad española del siglo dieciocho. Gazel observa con curiosidad y extrañeza las costumbres, las virtudes y los defectos del país. Nuño aporta una visión crítica pero constructiva, lamentando la decadencia nacional y defendiendo la necesidad de reformas educativas y sociales. Ben Beley aconseja desde la distancia con una perspectiva moral y filosófica. Al final, tras un recorrido de aprendizaje y maduración, Gazel asimila la complejidad de la sociedad española, entendiendo que conviven en ella el peso de la tradición y el anhelo de modernidad, y se prepara para regresar a su hogar con una mente mucho más abierta.",
+ "partes": [
+  {
+   "titulo": "Planteamiento y llegada",
+   "texto": "Las primeras cartas introducen el viaje de Gazel a España y establecen la relación epistolar con su anciano maestro Ben Beley. Desde el inicio, se plantea el propósito del intercambio: observar con objetividad y sin prejuicios las costumbres, leyes y estilo de vida de un país europeo tan diferente al norte de África, destacando el contraste cultural."
+  },
+  {
+   "titulo": "El encuentro con Nuño Núñez",
+   "texto": "Aparece la figura clave de Nuño Núñez, un español descontento con los vicios de su propia patria pero profundamente patriota. A través de las conversaciones entre Gazel y Nuño, se debaten temas fundamentales como la educación, el concepto del honor, la falsa hidalguía y la inutilidad de ciertas modas extranjeras que corrompen las buenas costumbres."
+  },
+  {
+   "titulo": "Crítica de costumbres y sociedad",
+   "texto": "Un bloque central de cartas se dedica a analizar aspectos concretos de la vida cotidiana en España. Se reflexiona sobre el papel de la mujer, la pereza social, el lujo excesivo, la ciencia, el teatro y la literatura de la época. Los tres corresponsales contrastan la teoría ilustrada con la cruda realidad de un país anclado en el pasado."
+  },
+  {
+   "titulo": "Conclusión y madurez",
+   "texto": "En las últimas cartas, el tono se vuelve más reflexivo y maduro. Gazel recopila todo lo aprendido tras su periplo por tierras españolas. El libro cierra con una síntesis de las enseñanzas obtenidas, destacando que el conocimiento del otro ayuda a conocerse a uno mismo, preparando el terreno para la despedida y el retorno definitivo."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Gazel",
+   "texto": "Joven marroquí de noble cuna que viaja por España en misión diplomática y de estudio. Es curioso, respetuoso y analítico. Al principio se muestra extrañado por lo que ve, pero evoluciona desarrollando un pensamiento crítico propio, libre de prejuicios, gracias a la guía de sus dos mentores."
+  },
+  {
+   "nombre": "Ben Beley",
+   "texto": "Anciano sabio y maestro de Gazel que permanece en Marruecos. Representa la prudencia, la experiencia y la moral tradicional. A través de sus respuestas, aconseja al joven y aporta una perspectiva filosófica universal, recordando siempre la importancia de la virtud y la moderación."
+  },
+  {
+   "nombre": "Nuño Núñez",
+   "texto": "Español culto, desengañado del mundo pero de gran corazón. Amigo y guía de Gazel en la península. Simboliza al intelectual ilustrado que sufre por el atraso de su patria, criticando con dureza los defectos nacionales pero confiando en la posibilidad de un renacimiento cultural."
+  },
+  {
+   "nombre": "Los personajes secundarios",
+   "texto": "Diversos tipos españoles que aparecen en las cartas para ejemplificar virtudes o vicios concretos, como el cortesano vanidoso, el falso sabio o el patriota ciego. No evolucionan, sino que sirven como herramientas didácticas para que los protagonistas reflexionen sobre la condición humana."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "El patriotismo crítico",
+   "texto": "La obra defiende un amor sincero a la patria que no oculta sus defectos, sino que los señala con valentía para corregirlos. Nuño y Gazel demuestran que el verdadero patriota es aquel que desea la mejora educativa, moral y económica de su país frente al orgullo ciego e infundado."
+  },
+  {
+   "tema": "El choque cultural y la relatividad",
+   "texto": "A través de los ojos de un extranjero, se muestra cómo lo que parece extraño o absurdo en una cultura puede tener lógica en otra. Este relativismo cultural fomenta la tolerancia y obliga al lector a cuestionar sus propias normas sociales incuestionables."
+  },
+  {
+   "tema": "La educación y el progreso",
+   "texto": "Los autores de la Ilustración consideraban que la ignorancia era la raíz de todos los males. Cartas marruecas insiste en la necesidad urgente de reformar los estudios, fomentar la ciencia útil y desterrar la pereza intelectual para lograr el avance de la sociedad."
+  },
+  {
+   "tema": "La falsa apariencia frente a la virtud real",
+   "texto": "Se critica con dureza la obsesión por el qué dirán, los títulos vacíos, el lujo desmedido y el honor mal entendido. La obra contrapone estas vanidades superficiales con los valores sólidos del esfuerzo, la modestia y la autenticidad personal."
+  }
+ ],
+ "contexto": "José Cadalso escribió esta obra en el siglo dieciocho, en plena época de la Ilustración en España. Los intelectuales de entonces, conocidos como ilustrados, intentaron sacar al país del atraso cultural y científico mediante la razón y la crítica constructiva. Cadalso fue militar y escritor, una figura clave del prerromanticismo y el reformismo ilustrado. Contextualizar Cartas marruecas es fundamental porque utiliza la técnica del falso punto de vista extranjero, un recurso muy típico del dieciocho europeo para burlar la censura y analizar los problemas nacionales con aparente distancia.",
+ "estilo": "La obra emplea la estructura epistolar, es decir, un formato de cartas enviadas entre los personajes. Esto permite ofrecer múltiples puntos de vista sobre un mismo asunto sin que haya un narrador omnisciente tradicional. El lenguaje es claro, sobrio y elegante, propio de la prosa ilustrada, huyendo de los barroquismos exagerados. Cadalso utiliza la ironía, la reflexión moral y el ensayo disfrazado de narración para conectar con la inteligencia del lector.",
+ "psico": "Desde la psicología basada en la evidencia, Cartas marruecas ilustra el concepto del sesgo de confirmación y la disonancia cognitiva. Cuando Gazel se enfrenta a una cultura distinta a la suya, su mente experimenta un conflicto entre sus creencias previas y la nueva realidad observada. La obra muestra cómo el pensamiento crítico y la exposición a perspectivas diversas ayudan a reducir los prejuicios, fomentando la flexibilidad cognitiva y la empatía intercultural, herramientas emocionales esenciales para la maduración personal.",
+ "examen": [
+  [
+   "¿Qué género literario y formato presenta Cartas marruecas?",
+   "Es una novela epistolar compuesta por noventa cartas intercambiadas entre tres personajes principales: el marroquí Gazel, su maestro Ben Beley y el español Nuño Núñez. Este formato permite combinar la reflexión ensayística con la narración de experiencias de viaje."
+  ],
+  [
+   "¿Quién es Nuño Núñez y qué papel desempeña en la obra?",
+   "Nuño Núñez es un español culto y reflexivo que acompaña a Gazel en su estancia. Representa la voz crítica de la propia España, lamentando la decadencia del país, criticando los vicios sociales y defendiendo la necesidad de reformas ilustradas."
+  ],
+  [
+   "¿Cuál es el propósito principal del autor al utilizar a un extranjero como protagonista?",
+   "Cadalso utiliza la mirada de Gazel para aplicar el recurso del extrañamiento. Al observar las costumbres españolas desde fuera, se pueden criticar los defectos nacionales con mayor objetividad y sortear con más facilidad la censura de la época."
+  ],
+  [
+   "Explica el concepto de patriotismo que defiende José Cadalso.",
+   "Cadalso defiende un patriotismo crítico y constructivo. Considera que amar a la patria no consiste en alabar ciegamente todo lo que en ella se hace, sino en reconocer sus errores y trabajar mediante la educación y la razón para mejorarla."
+  ],
+  [
+   "¿Qué críticas principales se hacen a la sociedad española del siglo dieciocho?",
+   "Se critica la pereza social, la falsa hidalguía, la obsesión por las apariencias, el desprecio hacia el trabajo útil y la falta de apoyo a la ciencia y la educación, males que frenaban el progreso del país según los ilustrados."
+  ],
+  [
+   "¿Cómo evoluciona el personaje de Gazel a lo largo de las cartas?",
+   "Gazel pasa de ser un joven extranjero lleno de asombro inicial a convertirse en un observador maduro. Gracias a los consejos de Ben Beley y a las charlas con Nuño, aprende a comprender la complejidad de una cultura diferente sin perder su identidad."
+  ]
+ ],
+ "actividades": [
+  "Redacta una carta simulando ser un extranjero que visita tu ciudad actual, destacando aquello que te llama más la atención.",
+  "Compara en un breve párrafo la visión que tiene Nuño Núñez de España con la que muestra Gazel.",
+  "Busca un anuncio actual que critique el exceso de apariencia y relaciónalo con los temas de la obra.",
+  "Debate en clase si los defectos sociales que criticaba Cadalso en el siglo dieciocho siguen vigentes hoy en día."
+ ],
+ "hoja": [
+  "¿Crees que hoy en día es necesario mirar nuestra propia cultura desde fuera para valorarla o criticarla con justicia?",
+  "¿Qué opinas de la idea de que el verdadero patriotismo consiste en señalar los errores del propio país para mejorarlo?",
+  "¿De qué manera crees que los prejuicios culturales afectan a nuestra convivencia diaria con personas de otros países?",
+  "¿Qué valor le das a la educación como motor de cambio social, tal como defendían los ilustrados en la obra?",
+  "¿Te parece que la obsesión por las apariencias y el lujo sigue presente en los jóvenes de hoy?",
+  "Si pudieras escribirle una carta a un amigo extranjero sobre cómo es España hoy, ¿qué aspecto destacarías primero y por qué?"
+ ],
+ "faq": [
+  [
+   "resumen de cartas marruecas",
+   "Cartas marruecas es una obra epistolar de José Cadalso donde un joven marroquí llamado Gazel, su maestro Ben Beley y el español Nuño Núñez intercambian cartas analizando críticamente la sociedad, la cultura y los defectos de la España del siglo dieciocho."
+  ],
+  [
+   "cartas marruecas personajes principales",
+   "Los personajes principales son Gazel, un joven marroquí curioso que viaja por España; Ben Beley, su sabio maestro que le aconseja desde África; y Nuño Núñez, un intelectual español desengañado que ayuda a Gazel a comprender la realidad nacional."
+  ],
+  [
+   "cartas marruecas analisis",
+   "El análisis de la obra revela una crítica profunda de la España ilustrada mediante el recurso del extranjero. Cadalso utiliza el género epistolar para debatir sobre educación, patriotismo crítico, falsas apariencias y la necesidad urgente de reformas sociales."
+  ],
+  [
+   "cartas marruecas jose cadalso analisis",
+   "José Cadalso refleja en esta obra su mentalidad ilustrada y reformista. A través de la perspectiva de Gazel y Nuño, el autor expone los males de su época con ironía y rigor moral, buscando despertar la conciencia crítica del lector español."
+  ]
+ ],
+ "t": "Cartas marruecas",
+ "t_en": "Moroccan Letters",
+ "a": "José Cadalso",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "ESO y Bachillerato"
+ ],
+ "nota": 10,
+ "fecha": "2027-01-01"
+}

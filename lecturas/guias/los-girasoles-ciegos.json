@@ -1,0 +1,136 @@
+{
+ "anio": "2004",
+ "genero": "novela",
+ "movimiento": "literatura española contemporánea",
+ "breve": "Los girasoles ciegos es una obra formada por cuatro relatos entrelazados que transcurren durante la posguerra española. El primer relato narra la historia de un joven poeta nacionalista hecho prisionero que decide no fusilar a un bando contrario por compasión, lo que marca su destino trágico. El segundo se centra en un diácono que se esconde tras una falsa vocación y acosa obsesivamente a una mujer cuyo marido está huido. El tercero muestra la angustiosa clandestinidad de un hombre que vive emparedado en su propio piso para evitar la represión franquista. El cuarto y último relata la huida hacia la frontera de una joven embarazada junto a su profesor, enfrentándose al hambre y la desesperanza. Todas las historias culminan en finales marcados por la muerte, el silencio y la derrota moral de una sociedad rota.",
+ "partes": [
+  {
+   "titulo": "Primera derrota",
+   "texto": "Este relato se titula el manuscrito de El Escorial y se sitúa en los últimos compases del conflicto bélico. Un joven falangista llamado Carlos es hecho prisionero por los republicanos. Durante su cautiverio, rechaza una orden de ejecución por piedad y empatía hacia el condenado. Tras la victoria del bando franquista, sus propios compañeros lo consideran un traidor y lo condenan a muerte, evidenciando la crueldad ciega del régimen."
+  },
+  {
+   "titulo": "Segunda derrota",
+   "texto": "Lleva por título los centenos bajo el mar. Un antiguo profesor convertido en diácono sufre una crisis de fe y una obsesión enfermiza por Elena, una mujer cuyo marido republicano se esconde de las autoridades. El religioso utiliza su posición para chantajearla emocionalmente, buscando poseerla mientras la asfixia con su falsa bondad y su fanatismo religioso."
+  },
+  {
+   "titulo": "Tercera derrota",
+   "texto": "Se titula el monólogo de los madreselvas y es el núcleo central del libro. Un matrimonio y su hijo pequeño viven aterrados porque el padre, un destacado militante republicano, se oculta en un hueco secreto detrás de un armario dentro de su propia casa para no ser fusilado. El paso de los años, el hambre y el miedo constante destruyen la convivencia familiar y provocan un final devastador."
+  },
+  {
+   "titulo": "Cuarta derrota",
+   "texto": "Se titula los girasoles ciegos y da nombre al volumen. Cuenta la peripecia de una joven estudiante embarazada que huye a pie hacia la frontera francesa junto a su profesor. En el camino sufren las penalidades extremas de la miseria, la enfermedad y la persecución constante, simbolizando la pérdida absoluta de futuro para toda una generación de vencidos."
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Carlos Central",
+   "texto": "Es un joven falangista culto y lleno de ideales que cae prisionero. Su evolución muestra el choque entre la humanidad y el fanatismo político. Al negarse a matar por compasión, cambia su lealtad ciega por la dignidad personal, lo que provoca su ejecución a manos de su propio bando."
+  },
+  {
+   "nombre": "Salvador",
+   "texto": "Un diácono que esconde sus frustraciones y su deseo reprimido bajo una apariencia de piedad. Es un personaje oscuro y manipulador que representa la alianza entre el poder político y la Iglesia durante la posguerra, destruyendo psicológicamente a Elena por puro egoísmo."
+  },
+  {
+   "nombre": "Ricardo",
+   "texto": "Es el padre de familia que vive emparedado en su casa. Representa la derrota física y psicológica del bando republicano. Su encierro prolongado le lleva a la locura y a la desconexión total del mundo exterior, cambiando su esperanza inicial por una profunda desesperanza."
+  },
+  {
+   "nombre": "Elena",
+   "texto": "Mujer de Ricardo, madre protectora y atrapada en una situación límite. Su evolución refleja el desgaste extremo, el miedo y la culpa por intentar sobrevivir y proteger a su hijo en un entorno hostil donde cualquier paso en falso significa la muerte."
+  },
+  {
+   "nombre": "Lote",
+   "texto": "Una joven valiente y decidida que emprende la huida hacia la frontera con su profesor. Representa la juventud que se niega a doblegarse, aunque su trayectoria culmina en la tragedia ante la imposibilidad de escapar de la miseria y el destino adverso."
+  }
+ ],
+ "temas": [
+  {
+   "tema": "La derrota y la memoria histórica",
+   "texto": "El libro examina las consecuencias humanas de la guerra civil no desde el heroísmo militar, sino desde el sufrimiento de los perdedores. La memoria se convierte en un deber moral para rescatar del olvido a quienes sufrieron la represión, la clandestinidad y el silencio impuesto por el régimen franquista."
+  },
+  {
+   "tema": "El fanatismo y la violencia ideológica",
+   "texto": "Méndez muestra cómo el dogmatismo destruye la empatía y corrompe a las personas. Tanto en el bando vencedor como en el vencido, la ideología ciega a los individuos y justifica la crueldad, el abuso de poder y la eliminación del diferente en nombre de causas superiores."
+  },
+  {
+   "tema": "La culpa, el miedo y el encierro",
+   "texto": "El miedo es un personaje más en las historias. El encierro físico de los personajes refleja su claustrofobia emocional. La culpa por sobrevivir, por no haber actuado a tiempo o por ceder a la debilidad genera traumas profundos que paralizan y destruyen los vínculos familiares."
+  },
+  {
+   "tema": "La dignidad frente a la deshumanización",
+   "texto": "A pesar de la tragedia omnipresente, los personajes buscan mantener destellos de humanidad, amor y compasión. La obra plantea que, incluso en las circunstancias más degradantes, el ser humano conserva la capacidad de elegir sus valores morales, aunque el precio sea la propia vida."
+  }
+ ],
+ "contexto": "Alberto Méndez escribió esta obra al final de su vida, publicándola poco antes de morir. Hijo de un exiliado republicano, creció marcado por el trauma de la guerra civil y la dictadura franquista. Los girasoles ciegos se inscribe en la corriente de recuperación de la memoria histórica que floreció en España a principios del siglo XXI. La obra importa porque ofrece una mirada poliédrica y profundamente humana, huyendo de maniqueismos simples para mostrar el dolor transversal de una sociedad traumatizada por el odio y el silencio.",
+ "estilo": "La novela destaca por su estructura simétrica en cuatro relatos independientes pero unidos por el tema de la derrota. Utiliza un narrador que combina la tercera persona objetiva con el monólogo interior, permitiendo acceder al dolor íntimo de los personajes. El lenguaje es sobrio, preciso y de una gran intensidad lírica. Alberto Méndez evita el tono panfletario y opta por una prosa contenida donde los silencios y lo no dicho tienen tanta importancia como los hechos narrados.",
+ "psico": "Desde la psicología basada en la evidencia, la obra ilustra con precisión los efectos del trauma complejo y el estrés postraumático crónico en situaciones de amenaza vital prolongada. El encierro de Ricardo genera desregulación emocional, pérdida de identidad y disociación. Asimismo, el acoso de Salvador ejemplifica la racionalización del abuso mediante coacciones psicológicas y abuso de autoridad moral. El libro demuestra cómo el miedo sostenido destruye el tejido cognitivo y afectivo de las familias, generando culpa de superviviente y secuelas intergeneracionales.",
+ "examen": [
+  [
+   "¿Por qué se titula la obra Los girasoles ciegos?",
+   "El título alude metafóricamente a la actitud de las personas durante la posguerra que, como los girasoles que buscan la luz, intentaban encontrar la libertad y la esperanza, pero vivían en una sociedad oscura y totalitaria que les impedía ver la realidad, dejándoles ciegos ante la tragedia."
+  ],
+  [
+   "Explica el conflicto moral del personaje de Carlos en el primer relato.",
+   "Carlos es un joven falangista hecho prisionero que decide no cumplir una orden de fusilamiento por piedad hacia el reo. Su conflicto radica en la disyuntiva entre la lealtad ciega a su bando ideológico y su propia humanidad, pagando su compasión con la condena a muerte de los suyos."
+  ],
+  [
+   "¿Qué simboliza el escondite de Ricardo en la tercera derrota?",
+   "El hueco secreto tras el armario simboliza la clandestinidad extrema, la pérdida de libertad y la deshumanización. Al vivir emparedado en su propio hogar, Ricardo deja de existir socialmente y su presencia se convierte en una carga angustiosa que destruye la convivencia familiar."
+  ],
+  [
+   "¿Cómo se refleja la relación entre Iglesia y poder en la segunda derrota?",
+   "Se refleja a través de la figura del diácono Salvador, quien utiliza su estatus religioso y moral para manipular y acosar a Elena. La obra muestra la connivencia y el uso del dogma para ejercer control sobre los ciudadanos más vulnerables durante la posguerra."
+  ],
+  [
+   "¿Qué función narrativa cumple la estructura en cuatro relatos independientes?",
+   "Permite ofrecer una visión coral y poliédrica de la posguerra española. Al abordar la derrota desde diferentes perspectivas sociales y morales, el autor evita un punto de vista único y profundiza en el dolor transversal que afectó a toda la sociedad española."
+  ],
+  [
+   "¿Qué papel juega la esperanza en el desenlace general de la obra?",
+   "La esperanza aparece de forma muy frágil y siempre truncada por la tragedia. Los personajes anhelan un futuro mejor, pero la crudeza del régimen y las circunstancias los abocan a finales marcados por la muerte, subrayando la magnitud de la derrota colectiva."
+  ]
+ ],
+ "actividades": [
+  "Debatid en clase si la compasión mostrada por Carlos en el primer relato justifica su traición según las reglas de la guerra.",
+  "Escribid una breve reflexión personal imaginando cómo se sentiría vivir escondido en una habitación durante años sin poder salir.",
+  "Analizad el paralelismo entre el título de cada relato y el concepto de derrota que se expone en ellos.",
+  "Comparad la actitud de Salvador con la de otros personajes opresores de la literatura española contemporánea."
+ ],
+ "hoja": [
+  "¿Crees que el miedo es capaz de destruir el amor y la convivencia en una familia, como ocurre en la tercera derrota? Justifica tu respuesta.",
+  "Analiza el papel de la mujer en la posguerra española a partir de las vivencias del personaje de Elena en la obra.",
+  "¿Qué opinas de la decisión de Carlos en el primer relato? ¿Habrías actuado igual en su lugar?",
+  "Explica qué relación encuentras entre el fanatismo ideológico que retrata el libro y situaciones de intolerancia en el mundo actual.",
+  "¿De qué manera el silencio impuesto por la dictadura afectó a la salud mental de los personajes según lo leído?",
+  "Valora el final de la obra: ¿te parece un cierre coherente con el tono de los relatos anteriores o resulta excesivamente trágico?"
+ ],
+ "faq": [
+  [
+   "De qué trata Los girasoles ciegos de Alberto Méndez",
+   "La obra narra cuatro historias entrelazadas ambientadas en la posguerra española que muestran el sufrimiento, la represión, el miedo y la derrota moral tanto de los vencidos como de los vencedores a través de un enfoque profundamente humano y trágico."
+  ],
+  [
+   "Cómo es el resumen por partes de Los girasoles ciegos",
+   "Se divide en cuatro relatos titulados de forma independiente. El primero narra el caso de un joven falangista compasivo; el segundo el acoso de un diácono a una mujer; el tercero la vida de un hombre emparedado en su casa; y el cuarto la huida desesperada de una joven embarazada."
+  ],
+  [
+   "Qué pasó en la tercera derrota de Los girasoles ciegos",
+   "En la tercera derrota, titulada El monólogo de los madreselvas, un hombre republicano vive escondido en un hueco secreto dentro de su propia casa para evitar ser fusilado, lo que provoca la destrucción psicológica y la angustia extrema de toda su familia."
+  ],
+  [
+   "Quiénes son los personajes principales de Los girasoles ciegos",
+   "Los personajes principales varían en cada relato, destacando Carlos Central, el diácono Salvador, el matrimonio formado por Ricardo y Elena, y la joven Lote, todos marcados por las consecuencias psicológicas y trágicas de la posguerra."
+  ]
+ ],
+ "t": "Los girasoles ciegos",
+ "t_en": "The Blind Sunflowers",
+ "a": "Alberto Méndez",
+ "paises": [
+  "España"
+ ],
+ "cursos": [
+  "Bachillerato"
+ ],
+ "nota": 9,
+ "fecha": "2027-01-01"
+}
