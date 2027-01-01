@@ -1,62 +1,5 @@
 [
  {
-  "consulta": "kilgore college",
-  "titulo": "Kilgore College: Oferta académica, admisión y vida en el campus",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "catawba college",
-  "titulo": "Catawba College: Carreras, becas y proceso de admisión",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "daly college",
-  "titulo": "Daly College: Oferta educativa, requisitos y programas de estudio",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "eureka college",
-  "titulo": "Eureka College: Historia, carreras y guía de admisión universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "midland university",
-  "titulo": "Midland University: Programas académicos y orientación universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "carreras universitarias en guatemala",
-  "titulo": "Cómo elegir carrera universitaria en Guatemala sin equivocarte",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "universidad guatemala",
-  "titulo": "Exámenes de admisión en la universidad en Guatemala: Guía y claves",
-  "mundo": "learn",
-  "test": "autoeficacia",
-  "oferta": "test",
-  "pais": "GTM",
-  "pais_nombre": "Guatemala",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-08"
- },
- {
   "consulta": "dass 21",
   "titulo": "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión",
   "mundo": "mind",
@@ -1858,5 +1801,78 @@
   "mundo": "learn",
   "test": "",
   "fecha": "2026-12-31"
+ },
+ {
+  "consulta": "el cerebro y el mito del yo",
+  "titulo": "El cerebro y el mito del yo: ¿ilusión o realidad de la consciencia?",
+  "mundo": "mind",
+  "test": "personalidad",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "el arbol de la ciencia pdf completo",
+  "titulo": "El árbol de la ciencia: guía de lectura, resumen y análisis en España",
+  "mundo": "learn",
+  "test": "",
+  "oferta": "libros",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "habilidades para el manejo de emociones en la adolescencia temprana ease",
+  "titulo": "Manejo de emociones en la adolescencia: guía práctica para España",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "ESP",
+  "pais_nombre": "España",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al 024 (España, gratis, 24 horas). ",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "azul ruben dario pdf",
+  "titulo": "Azul... de Rubén Darío: guía de lectura y análisis para estudiantes en Nicaragua",
+  "mundo": "learn",
+  "test": "",
+  "oferta": "libros",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "libro de superacion personal",
+  "titulo": "Mejores libros de superación personal y hábitos recomendados en Nicaragua",
+  "mundo": "mind",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "NIC",
+  "pais_nombre": "Nicaragua",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "influencia la psicología de la persuasión",
+  "titulo": "Psicología de la persuasión en Bolivia: cómo aplicarla sin caer en manipulación",
+  "mundo": "mind",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "mindset la actitud del éxito",
+  "titulo": "Mindset y éxito académico en Bolivia: claves para superar la frustración",
+  "mundo": "learn",
+  "test": "autoestima",
+  "oferta": "test",
+  "pais": "BOL",
+  "pais_nombre": "Bolivia",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-01"
  }
 ]
