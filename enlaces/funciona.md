@@ -1,6 +1,6 @@
-# ¿Funciona? Revisión en navegador real (29/12/2026)
+# ¿Funciona? Revisión en navegador real (01/01/2027)
 
-Páginas abiertas: 168. Fallos distintos: 1 bloqueantes, 1 importantes.
+Páginas abiertas: 171. Fallos distintos: 1 bloqueantes, 1 importantes.
 
 ## Bloqueantes
 
