@@ -1,5 +1,62 @@
 [
  {
+  "id": "cur-ca67883627",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué repasas mentalmente antes de dormir?",
+  "dato": "Tu cerebro sigue estudiando mientras duermes gracias a la reactivación de memoria.",
+  "resumen": "Tu cerebro sigue estudiando mientras duermes gracias a la reactivación de memoria. Durante el sueño de ondas lentas, el hipocampo reproduce la información aprendida y la transfiere a la corteza cerebral para consolidarla a largo plazo. Así, el cerebro procesa y archiva los datos del día mientras descansamos.",
+  "fuente": "Stickgold, 2005",
+  "hashtags": [
+   "psicologia",
+   "su",
+   "neurociencia",
+   "aurzane"
+  ],
+  "fuente_id": "tema-1-0",
+  "url": "https://mind.aurzane.com/",
+  "fecha": "2027-01-01",
+  "auto": true,
+  "verificacion": "El dato y la explicación describen con precisión científica el proceso de consolidación de la memoria durante el sueño de ondas lentas."
+ },
+ {
+  "id": "cur-baaf5cf969",
+  "tipo": "curiosidad",
+  "titulo": "¿El ejercicio alivia la depresión?",
+  "dato": "Moverse cambia tu biología y eso ayuda a reducir los síntomas depresivos.",
+  "resumen": "Moverse cambia tu biología y eso ayuda a reducir los síntomas depresivos. Hacer ejercicio activa respuestas biológicas en el cuerpo que están directamente conectadas con la mejora del ánimo. Investigar estos cambios ayuda a entender mejor cómo funciona este proceso.",
+  "fuente": "Frontiers in Psychiatry",
+  "hashtags": [
+   "psicologia",
+   "aurzane",
+   "depresion",
+   "ejercicio"
+  ],
+  "fuente_id": "pmc-PMC13926153",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13926153/",
+  "fecha": "2027-01-01",
+  "auto": true,
+  "verificacion": "Existe amplio consenso científico de que el ejercicio induce cambios neurobiológicos que ayudan a mitigar los síntomas depresivos sin exagerar su alcance."
+ },
+ {
+  "id": "cur-3489d013c7",
+  "tipo": "curiosidad",
+  "titulo": "¿El trauma en jóvenes se supera a largo plazo?",
+  "dato": "Los efectos de la terapia de exposición prolongada en adolescentes se mantienen hasta cinco años después.",
+  "resumen": "Los efectos de la terapia de exposición prolongada en adolescentes se mantienen hasta cinco años después. Un estudio científico analizó a jóvenes diagnosticados con estrés postraumático tratados por personal no especialista. Los resultados mostraron que las mejoras obtenidas se conservan de forma estable cinco años después de terminar la intervención.",
+  "fuente": "European Journal of Psychotraumatology",
+  "hashtags": [
+   "psicologia",
+   "divulgacion",
+   "aurzane",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13577292",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13577292/",
+  "fecha": "2027-01-01",
+  "auto": true,
+  "verificacion": "La afirmación está respaldada por literatura científica y describe con precisión los hallazgos sin exageraciones."
+ },
+ {
   "id": "cur-6792cc2078",
   "tipo": "curiosidad",
   "titulo": "¿Por qué crees que tenías razón desde el principio?",

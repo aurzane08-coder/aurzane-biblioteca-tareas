@@ -1,5 +1,16 @@
 [
  {
+  "fecha": "2027-01-01",
+  "id": "pmc-PMC13916584",
+  "tipo": "estudio",
+  "titulo": "Cognitive Screening Before Psychotherapy for Chronic Pain: A Clinical Perspective",
+  "url": "https://europepmc.org/article/PMC/PMC13916584",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13577292.1/PMC13577292.1.pdf"
+  ]
+ },
+ {
   "fecha": "2026-12-31",
   "id": "oa-W7255080141",
   "tipo": "libro",
@@ -3230,17 +3241,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 49 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-taller-desarrollando-mis-competencias-emocionales-caminando/taller-de"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-modalidades-intervencion-apoyo-familias",
-  "tipo": "libro",
-  "titulo": "Modalidades de intervención y apoyo a las familias",
-  "url": "https://archive.org/details/aurzane-bib-modalidades-intervencion-apoyo-familias",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 48 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-modalidades-intervencion-apoyo-familias/modalidades-intervencion-apoy"
   ]
  }
 ]

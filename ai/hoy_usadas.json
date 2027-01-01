@@ -53,38 +53,10 @@
   "fw-db72b97940",
   "fw-ea2e48448f",
   "fw-3b24fc389a",
-  "fw-829a0fdf7a"
+  "fw-829a0fdf7a",
+  "fw-dc5eb53acd"
  ],
  "dias": {
-  "2026-12-01": {
-   "fecha": "2026-12-01",
-   "frase": {
-    "texto": "La confianza sirve en las conversaciones más que el ingenio.",
-    "autor": "François de La Rochefoucauld",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-f0559979fc",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿La música reduce la ansiedad?",
-    "texto": "Una revisión científica analizó el efecto de la música en la ansiedad aguda de estudiantes de enfermería. El estudio evaluó intervenciones basadas en música para medir la ansiedad en contextos académicos y clínicos. Estos resultados ayudan a comprender mejor el manejo del estrés en estudiantes.",
-    "fuente": "Frontiers in Public Health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13746330/"
-   },
-   "ejercicio": {
-    "titulo": "Respiración 4-7-8 guiada para dormir y calmar la ansiedad",
-    "url": "https://mind.aurzane.com/ejercicios/respiracion-4-7-8/"
-   },
-   "test": {
-    "titulo": "Test de burnout gratis",
-    "url": "https://mind.aurzane.com/test-de-burnout/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/215753.mp3",
-    "credito": "«House in My Head», Josh Woodward (Jamendo), CC BY"
-   }
-  },
   "2026-12-02": {
    "fecha": "2026-12-02",
    "frase": {
@@ -953,6 +925,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/38769.mp3",
     "credito": "«Bobine», Fadièse (Jamendo), CC BY-SA"
+   }
+  },
+  "2027-01-01": {
+   "fecha": "2027-01-01",
+   "frase": {
+    "texto": "Los hombres de tristeza profunda se delatan cuando son felices: tienen una manera de aferrar la felicidad como si quisieran estrangularla y ahogarla, por celos, - ¡ay, demasiado bien saben que se les escapa!",
+    "autor": "Friedrich Nietzsche",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-dc5eb53acd",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Sabías esto de la perimenopausia?",
+    "texto": "Entre el 35 y el 36 por ciento de las mujeres experimentan depresión durante la transición a la perimenopausia. Esta etapa hormonal actúa como una ventana de vulnerabilidad psicológica. Los síntomas suelen incluir inestabilidad en el estado de ánimo, irritabilidad, ansiedad y quejas cognitivas.",
+    "fuente": "Archives of women's mental health",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13877673/"
+   },
+   "ejercicio": {
+    "titulo": "Relajación muscular progresiva de Jacobson guiada (8 min)",
+    "url": "https://mind.aurzane.com/ejercicios/relajacion-muscular-progresiva/"
+   },
+   "test": {
+    "titulo": "Test de depresión PHQ-9 gratis y online",
+    "url": "https://mind.aurzane.com/test-de-depresion/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/962283.mp3",
+    "credito": "«Variatio 16 a 1 Clav. Ouverture - Goldberg Variations BWV 988», Kimiko Ishizaka (Jamendo), CC BY"
    }
   }
  }

@@ -1,5 +1,30 @@
 [
  {
+  "id": "pmc-PMC13577292",
+  "tipo": "estudio",
+  "titulo": "Five-year outcomes in a randomised controlled trial of prolonged exposure therapy and supportive counselling for post-traumatic stress disorder in adolescents: a task-shifted intervention",
+  "autores": "Rossouw J, Yadin E, Alexander D y otros",
+  "anio": "2026",
+  "editorial": "European journal of psychotraumatology",
+  "doi": "10.1080/20008066.2026.2721926",
+  "url": "https://europepmc.org/article/PMC/PMC13577292",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.1080/20008066.2026.2721926"
+  ],
+  "lic": "cc-by-nc",
+  "idioma": "es",
+  "tema": "estudio:es",
+  "resumen": "Background Cognitive-behavioural therapies with a trauma focus are effective in reducing posttraumatic stress disorder and other psychological distress in adolescents. Long-term follow-up data on adolescents treated for PTSD remain scarce, with few studies extending beyond 12 months after treatment completion. Objective To evaluate the maintenance of treatment gains in a comparative study of effectiveness of PE-A and SC up to 60 months post-treatment. Method Sixty-three adolescents diagnosed with PTSD were randomly assigned to either treatment, provided by newly trained and supervised non-specialist health workers. The primary outcome measure was PTSD symptom severity, as independently assessed on the Child PTSD Symptom Scale (CPSS). We report on the 60-month post-treatment follow-up, building on post-treatment, 3-month, 6-month, 12-month and 24-month post-treatment data that have been p",
+  "motivo": "Artículo en acceso abierto publicado en European journal of psychotraumatology hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13577292.1/PMC13577292.1.pdf",
+  "paginas": 13,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13577292.jpg",
+  "publicado": "2027-01-01",
+  "nota": 8,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13926153",
   "tipo": "estudio",
   "titulo": "Biological responses to exercise in depression: links to symptom improvement and implications for treatment monitoring",
@@ -9428,25 +9453,6 @@
   "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7204769197.jpg",
   "pdf_origen": "http://sedici.unlp.edu.ar/bitstream/handle/10915/198057/Documento_completo.pdf?sequence=1",
   "paginas": 143,
-  "publicado": "2026-11-02"
- },
- {
-  "id": "oa-W7222967332",
-  "tipo": "libro",
-  "titulo": "Criterios para el diseño de programas de formación en Atención Primaria sobre Salud Mental y prevención del Suicidio en infancia y adolescencia",
-  "autores": "",
-  "anio": 2026,
-  "editorial": "Instituto Aragonés de Ciencias de la Salud (IACS) eBooks",
-  "url": "https://doi.org/10.46994/ets_51",
-  "pdf": "https://doi.org/10.46994/ets_51",
-  "lic": "cc-by-nc-sa",
-  "idioma": "es",
-  "tema": "Suicide and Self-Harm Studies",
-  "resumen": "Zaragoza, por la colaboración prestada en la revisión del cuestionario utilizado para el grupo de discusión de este trabajo. IntroducciónLa adolescencia constituye una etapa clave en la formación de hábitos sociales y emocionales esenciales para el bienestar mental, estrechamente relacionada con los determinantes sociales de la salud mental.A nivel global, la depresión, la ansiedad y los trastornos del comportamiento se encuentran entre las principales causas de enfermedad y discapacidad en los adolescentes siendo el suicidio la tercera causa de defunción en las personas de 15 a 29 años 1 .El suicidio constituye un importante problema de salud pública y representa una de las principales causas de mortalidad prematura en el mundo.De acuerdo con datos recientes de la Organización Mundial de la Salud (OMS), cada año más de 720.000 personas fallecen por suicidio, y muchas más realizan intent",
-  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-SA, de una editorial académica.",
-  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7222967332.jpg",
-  "pdf_origen": "https://doi.org/10.46994/ets_51",
-  "paginas": 116,
   "publicado": "2026-11-02"
  }
 ]
