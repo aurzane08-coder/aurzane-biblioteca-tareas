@@ -1,5 +1,24 @@
 [
  {
+  "id": "el-humor-de-mi-vida-paz-padilla",
+  "titulo": "El humor de mi vida",
+  "autor": "Paz Padilla",
+  "temas": [
+   "duelo"
+  ],
+  "origen": "tendencia",
+  "fecha": "2027-01-02",
+  "isbn": "9788491396208",
+  "portada": "https://covers.openlibrary.org/b/id/10863619-M.jpg?default=false",
+  "anio": "2021",
+  "editorial": "HarperCollins",
+  "idioma": "",
+  "resumen": "",
+  "tendencia": "Una obra cercana y vitalista para afrontar los momentos difíciles con una perspectiva diferente.",
+  "tendencia_fecha": "2027-01-02",
+  "porque": "Este libro es para quienes afrontan la pérdida de un ser querido y buscan una nueva forma de transitar el duelo. Aporta una mirada valiente y optimista que demuestra cómo el amor y el humor ayudan a sanar."
+ },
+ {
   "id": "la-paciente-silenciosa-alex-michaelides",
   "titulo": "La paciente silenciosa",
   "autor": "Alex Michaelides",
@@ -2087,6 +2106,23 @@
   "tendencia": "Un clásico infaltable para regalar y disfrutar en los hogares conforme se acerca el invierno.",
   "tendencia_fecha": "2026-11-09",
   "porque": "Este libro es para cualquier persona que quiera disfrutar de la cocina casera y tradicional con recetas accesibles y explicadas con cercanía. Aporta el estilo inconfundible de Karlos Arguiñano para hacer fáciles platos sabrosos del día a día."
+ },
+ {
+  "id": "resiliencia-boris-cyrulnik",
+  "titulo": "Resiliencia",
+  "autor": "Boris Cyrulnik",
+  "temas": [
+   "resiliencia"
+  ],
+  "origen": "crecer",
+  "fecha": "2027-01-02",
+  "isbn": "9788497843522",
+  "portada": "https://covers.openlibrary.org/b/id/12343049-M.jpg?default=false",
+  "anio": "2009",
+  "editorial": "GEDISA",
+  "idioma": "",
+  "resumen": "",
+  "porque": "Este libro es para cualquier persona que haya atravesado experiencias traumáticas y necesite reconstruir su historia vital. Aporta explicaciones claras sobre cómo el cerebro y los vínculos afectivos permiten superar la adversidad."
  },
  {
   "id": "lo-que-de-verdad-importa-borja-vilaseca",
