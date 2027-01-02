@@ -26343,6 +26343,31 @@
    "alta": "2026-12-31"
   },
   {
+   "id": "guia-lazarillo-de-tormes",
+   "tipo": "lectura",
+   "mundo": "aurzane",
+   "origen": "lecturas",
+   "url": "https://aurzane.com/biblioteca/lecturas/lazarillo-de-tormes/",
+   "titulo": "Lazarillo de Tormes",
+   "autor": "Anónimo",
+   "ganchos": [
+    "Lazarillo de Tormes: resumen y personajes",
+    "¿Te mandaron leer Lazarillo de Tormes?",
+    "Lazarillo de Tormes, de Anónimo: guía de lectura"
+   ],
+   "texto": "La obra narra la vida de Lázaro, un chico de origen muy humilde que nace junto al río Tormes. Tras quedar huérfano de padre y con una madre que no puede mantenerlo, comienza a servir a distintos amos para sobrevivir.",
+   "hashtags": [
+    "LecturasEscolares",
+    "Resumen",
+    "Literatura",
+    "Libros"
+   ],
+   "aviso": "",
+   "emoji": "📘",
+   "img": null,
+   "alta": "2027-01-02"
+  },
+  {
    "id": "guia-llora-la-querida-patria",
    "tipo": "lectura",
    "mundo": "aurzane",
@@ -61156,6 +61181,33 @@
    "emoji": "",
    "foto_q": "misty lake morning",
    "alta": "2026-12-30"
+  },
+  {
+   "id": "cur-66e025929c",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://mind.aurzane.com/",
+   "titulo": "¿Por qué nos distraemos tanto?",
+   "ganchos": [
+    "¿Por qué nos distraemos tanto?",
+    "¿Por qué nos distraemos tanto? 🧠",
+    "Tu mente divaga casi la mitad del día sin que te des cuenta."
+   ],
+   "texto": "Tu mente divaga casi la mitad del día sin que te des cuenta. Un estudio de Killingsworth y Gilbert de la Universidad de Harvard de 2010 demostró que pasamos cerca del 47 por ciento del tiempo pensando en algo diferente a lo que estamos haciendo. Esta red neuronal por defecto es una función natural del cerebro.\n\nFuente: Killingsworth y Gilbert, 2010",
+   "hashtags": [
+    "psicologia",
+    "atencion",
+    "cerebro",
+    "aurzane",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Tu mente divaga casi la mitad del día sin que te des cuenta.",
+   "alta": "2027-01-02"
   },
   {
    "id": "cur-feca2efda3",
