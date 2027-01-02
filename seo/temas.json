@@ -1,84 +1,5 @@
 [
  {
-  "consulta": "dass 21",
-  "titulo": "Test DASS-21 en Nicaragua: mide tu ansiedad, estrés y depresión",
-  "mundo": "mind",
-  "test": "ansiedad",
-  "oferta": "test",
-  "pais": "NIC",
-  "pais_nombre": "Nicaragua",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "lista de carreras universitarias en puerto rico",
-  "titulo": "Lista de carreras universitarias en Puerto Rico: cómo elegir carrera",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PRI",
-  "pais_nombre": "Puerto Rico",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "carreras tecnicas universitarias puerto rico",
-  "titulo": "Carreras técnicas universitarias en Puerto Rico: guía y opciones",
-  "mundo": "nexus",
-  "test": "autoeficacia",
-  "oferta": "test",
-  "pais": "PRI",
-  "pais_nombre": "Puerto Rico",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-08"
- },
- {
-  "consulta": "el talento de los adolescentes",
-  "titulo": "Cómo descubrir y potenciar el talento en los adolescentes",
-  "mundo": "learn",
-  "test": "vocacional",
-  "fecha": "2026-12-09"
- },
- {
-  "consulta": "amsterdam universidad",
-  "titulo": "Estudiar en la Universidad de Ámsterdam: oferta y admisiones",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-09"
- },
- {
-  "consulta": "ibero carreras",
-  "titulo": "Carreras en la Ibero: cómo elegir tu oferta académica",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-09"
- },
- {
-  "consulta": "foothill college",
-  "titulo": "Guía para estudiar en Foothill College: programas y admisiones",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-09"
- },
- {
-  "consulta": "fairfield university",
-  "titulo": "Fairfield University: carreras, admisiones y vida universitaria",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "fecha": "2026-12-09"
- },
- {
-  "consulta": "orientacion vocacional en paraguay",
-  "titulo": "Test de orientación vocacional en Paraguay: ¿Qué carrera estudiar?",
-  "mundo": "nexus",
-  "test": "vocacional",
-  "oferta": "universidades",
-  "pais": "PRY",
-  "pais_nombre": "Paraguay",
-  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
-  "fecha": "2026-12-09"
- },
- {
   "consulta": "estres y ansiedad en estudiantes",
   "titulo": "Cómo superar el estrés y la ansiedad por los exámenes en Paraguay",
   "mundo": "mind",
@@ -1874,5 +1795,92 @@
   "pais_nombre": "Bolivia",
   "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
   "fecha": "2027-01-01"
+ },
+ {
+  "consulta": "animal farm summary",
+  "titulo": "Resumen y análisis psicológico de Rebelión en la granja",
+  "mundo": "learn",
+  "test": "",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "la ciudad de las bestias",
+  "titulo": "La ciudad de las bestias: Guía de lectura y análisis",
+  "mundo": "learn",
+  "test": "",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "maneras de amar",
+  "titulo": "Maneras de amar: Tipos de apego y relaciones sanas",
+  "mundo": "mind",
+  "test": "autoestima",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "las tareas del duelo",
+  "titulo": "Cómo afrontar el duelo: Fases y apoyo psicológico en Uruguay",
+  "mundo": "mind",
+  "test": "depresion",
+  "oferta": "libros",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "los dones de la imperfección",
+  "titulo": "Autoestima y aceptación: Superar el perfeccionismo en Uruguay",
+  "mundo": "live",
+  "test": "autoestima",
+  "oferta": "test",
+  "pais": "URY",
+  "pais_nombre": "Uruguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "etica del psicologo libro",
+  "titulo": "Ética del psicólogo en Guatemala: dilemas y códigos clave",
+  "mundo": "mind",
+  "test": "autoeficacia",
+  "oferta": "libros",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "psicología de la personalidad libro pdf",
+  "titulo": "Psicología de la personalidad en Guatemala: teorías y enfoque",
+  "mundo": "learn",
+  "test": "personalidad",
+  "oferta": "test",
+  "pais": "GTM",
+  "pais_nombre": "Guatemala",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "habitos atomicos",
+  "titulo": "Cómo aplicar Hábitos Atómicos para estudiar en Paraguay",
+  "mundo": "learn",
+  "test": "habitos",
+  "oferta": "libros",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
+ },
+ {
+  "consulta": "el poder del ahora",
+  "titulo": "El poder del ahora: guía de mindfulness para vivir en Paraguay",
+  "mundo": "mind",
+  "test": "ansiedad",
+  "oferta": "test",
+  "pais": "PRY",
+  "pais_nombre": "Paraguay",
+  "crisis": "Si el tema toca malestar intenso, añade que se puede llamar al número de emergencias del país. ",
+  "fecha": "2027-01-02"
  }
 ]

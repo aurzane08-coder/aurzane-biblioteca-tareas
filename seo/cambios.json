@@ -297,9 +297,9 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 456,
+   "impresiones": 446,
    "ctr": 0.0,
    "posicion": 9.9
   }
@@ -360,11 +360,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 1,
-   "impresiones": 64,
-   "ctr": 0.0156,
-   "posicion": 11.8
+   "impresiones": 60,
+   "ctr": 0.0167,
+   "posicion": 11.9
   }
  },
  {
@@ -392,10 +392,10 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
-   "clics": 1,
-   "impresiones": 175,
-   "ctr": 0.0057,
+   "fecha": "2027-01-02",
+   "clics": 0,
+   "impresiones": 168,
+   "ctr": 0.0,
    "posicion": 10.6
   }
  },
@@ -421,11 +421,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 66,
    "ctr": 0.0,
-   "posicion": 8.9
+   "posicion": 8.8
   }
  },
  {
@@ -453,11 +453,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 15,
+   "impresiones": 14,
    "ctr": 0.0,
-   "posicion": 11.1
+   "posicion": 11.3
   }
  },
  {
@@ -517,11 +517,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 181,
+   "impresiones": 156,
    "ctr": 0.0,
-   "posicion": 9.5
+   "posicion": 9.2
   }
  },
  {
@@ -549,7 +549,7 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 6,
    "ctr": 0.0,
@@ -581,11 +581,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 34,
+   "impresiones": 30,
    "ctr": 0.0,
-   "posicion": 9.7
+   "posicion": 9.8
   }
  },
  {
@@ -1198,7 +1198,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 3,
    "ctr": 0.0,
@@ -2288,7 +2288,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0.0,
@@ -2742,7 +2742,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 3,
    "ctr": 0.0,
@@ -2925,7 +2925,7 @@
   ],
   "via": "univ",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0.0,
@@ -3743,9 +3743,9 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 64,
+   "impresiones": 65,
    "ctr": 0.0,
    "posicion": 10.8
   }
@@ -4448,11 +4448,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 18,
+   "impresiones": 15,
    "ctr": 0.0,
-   "posicion": 8.9
+   "posicion": 9.1
   }
  },
  {
@@ -4543,11 +4543,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 102,
+   "impresiones": 95,
    "ctr": 0.0,
-   "posicion": 10.4
+   "posicion": 10.5
   }
  },
  {
@@ -4635,11 +4635,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 2,
-   "impresiones": 40,
-   "ctr": 0.05,
-   "posicion": 10.9
+   "impresiones": 34,
+   "ctr": 0.0588,
+   "posicion": 11.3
   }
  },
  {
@@ -4695,11 +4695,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 88,
+   "impresiones": 76,
    "ctr": 0.0,
-   "posicion": 9.7
+   "posicion": 8.9
   }
  },
  {
@@ -4892,10 +4892,10 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 1,
-   "impresiones": 92,
-   "ctr": 0.0109,
+   "impresiones": 88,
+   "ctr": 0.0114,
    "posicion": 10.8
   }
  },
@@ -5091,11 +5091,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 4,
-   "impresiones": 244,
-   "ctr": 0.0164,
-   "posicion": 10.8
+   "impresiones": 226,
+   "ctr": 0.0177,
+   "posicion": 10.9
   }
  },
  {
@@ -5259,11 +5259,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 1,
-   "impresiones": 92,
-   "ctr": 0.0109,
-   "posicion": 9.9
+   "impresiones": 65,
+   "ctr": 0.0154,
+   "posicion": 10.1
   }
  },
  {
@@ -5290,11 +5290,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 47,
+   "impresiones": 43,
    "ctr": 0.0,
-   "posicion": 12.1
+   "posicion": 12.3
   }
  },
  {
@@ -5322,9 +5322,9 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 97,
+   "impresiones": 96,
    "ctr": 0.0,
    "posicion": 10.6
   }
@@ -5354,11 +5354,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 76,
+   "impresiones": 72,
    "ctr": 0.0,
-   "posicion": 10.6
+   "posicion": 10.7
   }
  },
  {
@@ -5411,11 +5411,11 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 0,
-   "impresiones": 25,
+   "impresiones": 27,
    "ctr": 0.0,
-   "posicion": 9.0
+   "posicion": 9.1
   }
  },
  {
@@ -5443,7 +5443,7 @@
   ],
   "via": "servidor",
   "ahora": {
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "clics": 1,
    "impresiones": 59,
    "ctr": 0.0169,
@@ -5839,6 +5839,81 @@
    "libro paula de isabel allende resumen",
    "isabel allende paula de que trata",
    "de que trata paula de isabel allende"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2027-01-02",
+  "url": "https://aurzane.com/en/reading-guides/the-story-of-a-shipwrecked-sailor/",
+  "antes": {
+   "titulo": "The Story of a Shipwrecked Sailor: summary, characters and analysis",
+   "desc": "The work narrates the true experience of Luis Alejandro Velasco, a Colombian sailor who fell into the sea from the destroyer Caldas. For ten days,… Plot summary by part, characters, themes and exam questions.",
+   "clics": 0,
+   "impresiones": 53,
+   "ctr": 0.0,
+   "posicion": 8.7
+  },
+  "despues": {
+   "titulo": "Luis Alejandro Velasco: resumen y análisis",
+   "desc": "Descubre el resumen, los personajes y el análisis de la obra sobre Luis Alejandro Velasco y su naufragio. Todo lo que buscas para tus estudios."
+  },
+  "motivo": "El nuevo título prioriza el nombre más buscado y la descripción encaja perfectamente en el rango de caracteres, resolviendo la intención informativa sin usar elementos prohibidos.",
+  "consultas": [
+   "luis alejandro velasco",
+   "the story of a shipwrecked sailor",
+   "luis alejandro velasco raft",
+   "story of a shipwrecked sailor",
+   "the story of shipwrecked sailor"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2027-01-02",
+  "url": "https://aurzane.com/biblioteca/libro/ref-inteligencia-emocional.html",
+  "antes": {
+   "titulo": "Inteligencia emocional: resumen e ideas clave",
+   "desc": "Resumen de Inteligencia emocional, de Daniel Goleman: qué es, sus componentes, por qué importa tanto como el CI y preguntas frecuentes.",
+   "clics": 0,
+   "impresiones": 58,
+   "ctr": 0.0,
+   "posicion": 12.3
+  },
+  "despues": {
+   "titulo": "Resumen de Inteligencia Emocional de Daniel Goleman",
+   "desc": "Lee el resumen completo de Inteligencia Emocional de Daniel Goleman. Descubre qué es, sus componentes clave y preguntas frecuentes en Aurzane."
+  },
+  "motivo": "Se ajusta exactamente a la intención de búsqueda principal optimizando el CTR sin superar los límites de caracteres ni usar elementos prohibidos.",
+  "consultas": [
+   "resumen de la inteligencia emocional de daniel goleman",
+   "la inteligencia emocional daniel goleman resumen",
+   "inteligencia emocional resumen daniel goleman",
+   "inteligencia emocional daniel goleman resumen",
+   "daniel goleman inteligencia emocional resumen"
+  ],
+  "via": "servidor"
+ },
+ {
+  "fecha": "2027-01-02",
+  "url": "https://aurzane.com/biblioteca/libro/ref-mindset.html",
+  "antes": {
+   "titulo": "Mindset. La actitud del éxito: resumen e ideas clave",
+   "desc": "Resumen de Mindset. La actitud del éxito, de Carol Dweck: mentalidad fija y mentalidad de crecimiento, ejemplos e ideas clave.",
+   "clics": 0,
+   "impresiones": 57,
+   "ctr": 0.0,
+   "posicion": 10.7
+  },
+  "despues": {
+   "titulo": "Mindset: resumen y claves de Carol Dweck | Aurzane",
+   "desc": "Descubre el resumen de Mindset, la actitud del éxito de Carol Dweck. Entiende la diferencia entre la mentalidad fija y la de crecimiento en español."
+  },
+  "motivo": "Se optimiza el título incluyendo términos exactos de búsqueda y la marca, y se amplía la descripción integrando palabras clave como Carol Dweck y mentalidad fija para aumentar el CTR.",
+  "consultas": [
+   "mindset la actitud del éxito",
+   "mindset: la actitud del éxito",
+   "mindset español",
+   "mindset libro",
+   "que es mindset"
   ],
   "via": "servidor"
  }
