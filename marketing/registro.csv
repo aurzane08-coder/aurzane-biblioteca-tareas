@@ -2326,3 +2326,7 @@
 2027-01-02,1,mastodon,test-personalidad,ok,https://mastodon.social/@auzane/117891414318190102
 2027-01-02,1,instagram,test-ansiedad,ok,18128284427599001
 2027-01-02,1,facebook,calc-calorias,ok,1880223033286840
+2027-01-02,5,instagram,cur-1fa24f438e,error,vídeo sin generar y sin sustituto
+2027-01-02,5,facebook,cur-2e0043ea13,error,vídeo sin generar y sin sustituto
+2027-01-02,5,youtube,frase-bdb3674c,error,vídeo sin generar y sin sustituto
+2027-01-02,5,telegram,frase-be664b53,error,vídeo sin generar y sin sustituto
