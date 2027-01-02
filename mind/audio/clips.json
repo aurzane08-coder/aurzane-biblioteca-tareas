@@ -446,5 +446,89 @@
   "voz": "Achernar",
   "seg": 8.1,
   "tempo": 0.9
+ },
+ "900a194d06f9": {
+  "texto": "Estira las puntas de los pies hacia ti. Nota la tensión en los pies.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 5.9,
+  "tempo": 0.9
+ },
+ "c4b4499473d6": {
+  "texto": "Ahora suelta de golpe y deja los pies relajados. Fíjate en la diferencia entre tensión y relajación.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 9.1,
+  "tempo": 0.9
+ },
+ "c28c639ed10a": {
+  "texto": "Recorre todo tu cuerpo y suelta cualquier tensión que quede. Respira despacio.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.7,
+  "tempo": 0.9
+ },
+ "06404649b846": {
+  "texto": "Mueve poco a poco los dedos de las manos y de los pies. Cuando quieras, abre los ojos.",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 7.8,
+  "tempo": 0.9
+ },
+ "c0aba86b5903": {
+  "texto": "Inhala por la nariz",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 1.8,
+  "tempo": 0.9
+ },
+ "dd69de522843": {
+  "texto": "Mantén el aire",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 1.3,
+  "tempo": 0.9
+ },
+ "a1c29a975ca6": {
+  "texto": "Suelta por la boca",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 1.5,
+  "tempo": 0.9
+ },
+ "cb23f51f3665": {
+  "texto": "Inhala por la izquierda",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 2.2,
+  "tempo": 0.9
+ },
+ "1133d44fc753": {
+  "texto": "Exhala por la derecha",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 1.8,
+  "tempo": 0.9
+ },
+ "237aeecbae26": {
+  "texto": "Inhala por la derecha",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 1.7,
+  "tempo": 0.9
+ },
+ "b9f33aa0ab8e": {
+  "texto": "Exhala por la izquierda",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 2.0,
+  "tempo": 0.9
+ },
+ "94499bb4e9d7": {
+  "texto": "Mantén",
+  "motor": "gemini",
+  "voz": "Achernar",
+  "seg": 0.9,
+  "tempo": 0.9
  }
 }
