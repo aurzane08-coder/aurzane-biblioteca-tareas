@@ -1,5 +1,43 @@
 [
  {
+  "id": "cur-feca2efda3",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué el dolor físico y la depresión van de la mano?",
+  "dato": "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estudios recientes.",
+  "resumen": "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estudios recientes. Esta revisión analiza cómo las señales del BDNF y su receptor cambian en distintas zonas del cerebro y de la médula espinal tras una lesión nerviosa. Este proceso molecular ayuda a entender por qué los problemas sensoriales y los afectivos suelen aparecer juntos.",
+  "fuente": "The Journal of international medical research",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "neurociencia",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13917955",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13917955/",
+  "fecha": "2027-01-02",
+  "auto": true,
+  "verificacion": "La conexión molecular entre BDNF, dolor neuropático y depresión está respaldada por literatura neurobiológica actual."
+ },
+ {
+  "id": "cur-128944050e",
+  "tipo": "curiosidad",
+  "titulo": "¿Y si la depresión fuera un fallo eléctrico?",
+  "dato": "El glutamato, el principal acelerador de las neuronas, está alterado en la depresión, la esquizofrenia y las adicciones.",
+  "resumen": "El glutamato, el principal acelerador de las neuronas, está alterado en la depresión, la esquizofrenia y las adicciones. Este neurotransmisor regula la plasticidad cerebral y la cognición. Su desregulación provoca un desequilibrio que afecta a cómo procesamos la información y las emociones.",
+  "fuente": "Actas Españolas de Psiquiatría",
+  "hashtags": [
+   "aurzane",
+   "psicologia",
+   "neurociencia",
+   "saludmental"
+  ],
+  "fuente_id": "pmc-PMC13916053",
+  "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13916053/",
+  "fecha": "2027-01-02",
+  "auto": true,
+  "verificacion": "El dato es científicamente preciso y está respaldado por la literatura neuropsiquiátrica, aunque el gancho usa una metáfora simplificada."
+ },
+ {
   "id": "cur-ca67883627",
   "tipo": "curiosidad",
   "titulo": "¿Por qué repasas mentalmente antes de dormir?",

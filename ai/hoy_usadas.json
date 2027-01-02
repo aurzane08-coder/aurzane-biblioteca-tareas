@@ -54,38 +54,10 @@
   "fw-ea2e48448f",
   "fw-3b24fc389a",
   "fw-829a0fdf7a",
-  "fw-dc5eb53acd"
+  "fw-dc5eb53acd",
+  "fw-41655d534c"
  ],
  "dias": {
-  "2026-12-02": {
-   "fecha": "2026-12-02",
-   "frase": {
-    "texto": "Poquito a poco hila la vieja el copo.",
-    "autor": "Refrán",
-    "obra": "",
-    "url": "https://aurzane.com/frases/#fw-206c09583c",
-    "fuente": "Proverbia.net"
-   },
-   "curiosidad": {
-    "titulo": "¿El cerebro cambia tras sufrir maltrato?",
-    "texto": "La terapia centrada en la persona ayuda a recuperar la resiliencia alterando bases neurobiológicas. Un estudio analiza cómo este enfoque de apoyo tiene efectos profundos a nivel cerebral. Facilita la recuperación de respuestas de supervivencia y fomenta la resiliencia en supervivientes.",
-    "fuente": "Frontiers in Public Health",
-    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13748345/"
-   },
-   "ejercicio": {
-    "titulo": "Escaneo corporal (body scan) guiado de 7 minutos",
-    "url": "https://mind.aurzane.com/ejercicios/escaneo-corporal/"
-   },
-   "test": {
-    "titulo": "Test de autoestima de Rosenberg gratis y online",
-    "url": "https://mind.aurzane.com/test-de-autoestima/"
-   },
-   "mas_frases": true,
-   "musica": {
-    "url": "https://aurzane.com/marketing/musica/2246739.mp3",
-    "credito": "«MKHLSDRV — A Light Breeze», MKHLSDRV (Jamendo), CC BY-SA"
-   }
-  },
   "2026-12-03": {
    "fecha": "2026-12-03",
    "frase": {
@@ -954,6 +926,35 @@
    "musica": {
     "url": "https://aurzane.com/marketing/musica/962283.mp3",
     "credito": "«Variatio 16 a 1 Clav. Ouverture - Goldberg Variations BWV 988», Kimiko Ishizaka (Jamendo), CC BY"
+   }
+  },
+  "2027-01-02": {
+   "fecha": "2027-01-02",
+   "frase": {
+    "texto": "Un amigo es una persona con la que se puede pensar en voz alta.",
+    "autor": "Emerson",
+    "obra": "",
+    "url": "https://aurzane.com/frases/#fw-41655d534c",
+    "fuente": "Proverbia.net"
+   },
+   "curiosidad": {
+    "titulo": "¿Por qué el dolor físico y la depresión van de la mano?",
+    "texto": "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estudios recientes. Esta revisión analiza cómo las señales del BDNF y su receptor cambian en distintas zonas del cerebro y de la médula espinal tras una lesión nerviosa. Este proceso molecular ayuda a entender por qué los problemas sensoriales y los afectivos suelen aparecer juntos.",
+    "fuente": "The Journal of international medical research",
+    "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13917955/"
+   },
+   "ejercicio": {
+    "titulo": "Meditación guiada de 5 minutos",
+    "url": "https://mind.aurzane.com/ejercicios/atencion-a-la-respiracion/"
+   },
+   "test": {
+    "titulo": "Test de soledad gratis",
+    "url": "https://mind.aurzane.com/test-de-soledad/"
+   },
+   "mas_frases": true,
+   "musica": {
+    "url": "https://aurzane.com/marketing/musica/875005.mp3",
+    "credito": "«look up», This Public Life (Jamendo), CC BY-SA"
    }
   }
  }

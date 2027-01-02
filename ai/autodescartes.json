@@ -1,5 +1,60 @@
 [
  {
+  "fecha": "2027-01-02",
+  "id": "pmc-PMC13916269",
+  "tipo": "estudio",
+  "titulo": "Acupuncture and related acupoint-based interventions for cancer-related depression: a structured narrative evidence synthesis and a hypothesis-generating brain-",
+  "url": "https://europepmc.org/article/PMC/PMC13916269",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917955.1/PMC13917955.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "pmc-PMC13926154",
+  "tipo": "estudio",
+  "titulo": "Radiant whole-body hyperthermia for depression: a narrative review with a focus on water-filtered infrared A",
+  "url": "https://europepmc.org/article/PMC/PMC13926154",
+  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13917955.1/PMC13917955.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "pmc-PMC13915579",
+  "tipo": "estudio",
+  "titulo": "Depression literacy and illness perception in the eastern mediterranean region: a scoping review",
+  "url": "https://europepmc.org/article/PMC/PMC13915579",
+  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13916053.1/PMC13916053.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "pmc-PMC13917827",
+  "tipo": "estudio",
+  "titulo": "Five-tone (five-element) music therapy in Traditional Chinese Medicine and anxiety symptoms in adults: psychological perspectives and evidence limitations",
+  "url": "https://europepmc.org/article/PMC/PMC13917827",
+  "motivo": "La IA le dio 4/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13916053.1/PMC13916053.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "pmc-PMC13671081",
+  "tipo": "estudio",
+  "titulo": "Latent dimension of comorbidities and depression in older adults: a cross-sectional study using National Health Survey data, Brazil, 2019]",
+  "url": "https://europepmc.org/article/PMC/PMC13671081",
+  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13916053.1/PMC13916053.1.pdf"
+  ]
+ },
+ {
   "fecha": "2027-01-01",
   "id": "pmc-PMC13931101",
   "tipo": "estudio",
@@ -3188,59 +3243,6 @@
   "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-aprendizaje-basado-juegos/aprendizaje-basado-juegos.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva",
-  "tipo": "libro",
-  "titulo": "Educación y diversidad: Aportes de la psicología para una docencia inclusiva",
-  "url": "https://archive.org/details/aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 22 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-educacion-diversidad-aportes-psicologia-docencia-inclusiva/educacion-"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-guia-intervenciones-eficaces-personas-demencia-moderada",
-  "tipo": "libro",
-  "titulo": "Guia intervenciones eficaces en personas con demencia moderada a grave que viven en residencias",
-  "url": "https://archive.org/details/aurzane-bib-guia-intervenciones-eficaces-personas-demencia-moderada",
-  "motivo": "No tiene un PDF libre que se pueda descargar",
-  "probados": []
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo",
-  "tipo": "libro",
-  "titulo": "The Haunted 1st Edition By Rumoro Yatzu Hugo [Readable Word]",
-  "url": "https://archive.org/details/rumoroyatzuhugo-the-haunted-1st-edition-by-rumoroyatzuhugo",
-  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-manual-neurodivergencias-adaptaciones-razonables-guia-educac/manual-n"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-infancia-bajo-amenazade-muerte-ninos-situacion",
-  "tipo": "libro",
-  "titulo": "Una infancia bajo amenazade muerte : los niños en situación de calle en las grandes urbes Colombianas",
-  "url": "https://archive.org/details/aurzane-bib-infancia-bajo-amenazade-muerte-ninos-situacion",
-  "motivo": "La IA le dio 6/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-efectos-psicosociales-victimas-directas-terrorismo-estado/efectos-psi"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-competencia-emocional-alumnado-magisterio-materiales-formaci",
-  "tipo": "libro",
-  "titulo": "Competencia emocional del alumnado de Magisterio: Materiales para la formación inicial desde el practicum. Experiencias de su puesta en práctica",
-  "url": "https://archive.org/details/aurzane-bib-competencia-emocional-alumnado-magisterio-materiales-formaci",
-  "motivo": "La IA le dio 5/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-mente-menor-delincuente-casos-psicologia-forense/mente-menor-delincue"
   ]
  }
 ]

@@ -1,5 +1,57 @@
 [
  {
+  "id": "pmc-PMC13916053",
+  "tipo": "estudio",
+  "titulo": "Glutamatergic Dysregulation in Depression, Schizophrenia, and Addiction: Mechanisms and Therapeutic Strategies",
+  "autores": "Shi W, Bai J",
+  "anio": "2026",
+  "editorial": "Actas espanolas de psiquiatria",
+  "doi": "10.62641/aep.2307",
+  "url": "https://europepmc.org/article/PMC/PMC13916053",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.62641/aep.2307"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Glutamate, the principal excitatory neurotransmitter in the brain, plays a central role in neurotransmission, synaptic plasticity, and cognitive function. Dysregulation of glutamatergic signaling is implicated in depression, schizophrenia (SCZ), and addiction. N-methyl-Daspartate receptor/α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid receptor (NMDAR/AMPAR) abnormalities and neuroinflammation disrupt synaptic plasticity in depression. NMDARs hypofunction and cortical excitation-inhibition imbalance are involved in SCZ. Therapeutic strategies targeting the glutamate system, including receptor modulation, glial function restoration, and inflammation control, offer promising avenues for treatment. However, their successful clinical application will require overcoming key obstacles such as disease heterogeneity, the lack of reliable biomarkers for these diseases, and stage-specific pat",
+  "motivo": "Revisión científica en acceso abierto publicado en Actas espanolas de psiquiatria hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13916053.1/PMC13916053.1.pdf",
+  "paginas": 21,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13916053.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13916053.pdf",
+  "publicado": "2027-01-02",
+  "nota": 8,
+  "auto": true
+ },
+ {
+  "id": "pmc-PMC13917955",
+  "tipo": "estudio",
+  "titulo": "Spatiotemporal remodeling of BDNF/TrkB signaling in neuropathic pain-depression comorbidity: Mechanisms and therapeutic implications",
+  "autores": "Nie T, Tang Q, Li H y otros",
+  "anio": "2026",
+  "editorial": "The Journal of international medical research",
+  "doi": "10.1177/03000605261512807",
+  "url": "https://europepmc.org/article/PMC/PMC13917955",
+  "pdf": "",
+  "pdfs": [
+   "https://doi.org/10.1177/03000605261512807"
+  ],
+  "lic": "cc-by",
+  "idioma": "en",
+  "tema": "estudio:en",
+  "resumen": "Neuropathic pain frequently coexists with depression; however, the molecular mechanisms linking sensory and affective dysfunction remain incompletely understood. This narrative review evaluates brain-derived neurotrophic factor (BDNF)/tropomyosin receptor kinase B (TrkB) signaling as a candidate mechanistic interface, with an emphasis on its region- and stage-dependent regulation. PubMed/MEDLINE was searched from database inception through 30 June 2026 to identify relevant English-language preclinical, mechanistic, and human studies. Preclinical evidence supports enhanced brain-derived neurotrophic factor/tropomyosin receptor kinase B-related signaling in the spinal dorsal horn after nerve injury; in this region, microglial brain-derived neurotrophic factor release, tropomyosin receptor kinase B activation, and potassium-chloride cotransporter 2 downregulation contribute to neuronal disi",
+  "motivo": "Revisión científica en acceso abierto publicado en The Journal of international medical research hace poco.",
+  "pdf_origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13917955.1/PMC13917955.1.pdf",
+  "paginas": 16,
+  "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13917955.jpg",
+  "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13917955.pdf",
+  "publicado": "2027-01-02",
+  "nota": 7,
+  "auto": true
+ },
+ {
   "id": "pmc-PMC13577292",
   "tipo": "estudio",
   "titulo": "Five-year outcomes in a randomised controlled trial of prolonged exposure therapy and supportive counselling for post-traumatic stress disorder in adolescents: a task-shifted intervention",
@@ -9408,51 +9460,6 @@
   "paginas": 25,
   "portada": "https://aurzane.com/biblioteca/recientes/portadas/pmc-PMC13710501.jpg",
   "pdf_local": "https://aurzane.com/biblioteca/recientes/pdf/pmc-PMC13710501.pdf",
-  "publicado": "2026-11-02"
- },
- {
-  "id": "oa-W7213484712",
-  "tipo": "libro",
-  "titulo": "La metáfora en la creación científica como inteligencia natural y comunicativa y el nexo matemática-realidad",
-  "url": "https://hdl.handle.net/2133/33972",
-  "autores": "Humberto Manuel Magnasco",
-  "anio": 2026,
-  "editorial": "National University of Rosario",
-  "doi": "",
-  "pdf": "https://rephip.unr.edu.ar/bitstreams/b86489ac-37d3-467b-8db9-d0b3eb1e3541/download",
-  "pdfs": [
-   "https://rephip.unr.edu.ar/bitstreams/b86489ac-37d3-467b-8db9-d0b3eb1e3541/download"
-  ],
-  "landings": [
-   "https://hdl.handle.net/2133/33972"
-  ],
-  "lic": "cc-by-nc-sa",
-  "idioma": "es",
-  "tema": "Language, Metaphor, and Cognition",
-  "resumen": "Analizo aquí la incidencia de la metáfora en el pensamiento de las mentes más brillantes que sentaron las bases de la ciencia moderna y contemporánea. Su presencia inocultable nos susurra que el pensamiento parece regirse por procesos metafóricos. De modo interdisciplinario fundamentamos aquí esta presencia un tanto oculta latiendo bajo los modelos lógico matemáticos. Este latido metafórico recuperado, por un lado sugiere un proceso de inteligencia natural y por otro aporta fecundidad y vivacidad cognoscitiva a lo que usualmente es ofrecido en los libros de ciencia como reconstrucción artificial lógico-matemática. Concomitantemente, la metáfora como “inteligencia natural” plantea una distinción sustantiva respecto de la IA (en su estado actual), mientras que su revestimiento matemático por parte de la ciencia problematiza el nexo matemática-realidad. Ofrezco aquí parte de las reflexiones",
-  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-SA, de Repositorio Hipermedial UNR (Universidad Nacional de Rosario).",
-  "pdf_origen": "https://rephip.unr.edu.ar/bitstreams/b86489ac-37d3-467b-8db9-d0b3eb1e3541/download",
-  "paginas": 741,
-  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7213484712.jpg",
-  "publicado": "2026-11-02"
- },
- {
-  "id": "oa-W7204769197",
-  "tipo": "libro",
-  "titulo": "Ciudades que suenan, memorias que vibran",
-  "autores": "Verónika Diaz Abrahan, Verónica Alejandra Cannarozzo",
-  "anio": 2026,
-  "editorial": "Universidad Nacional de La Plata (UNLP) eBooks",
-  "url": "https://doi.org/10.35537/10915/198057",
-  "pdf": "http://sedici.unlp.edu.ar/bitstream/handle/10915/198057/Documento_completo.pdf?sequence=1",
-  "lic": "cc-by-nc-sa",
-  "idioma": "es",
-  "tema": "Sound Studies and Aurality",
-  "resumen": "El libro es el resultado del ciclo de actividades “Una Ciudad que Suena”, organizado por la catedra Libre Musicoterapia y el instituto IPCSH-CENPAT y realizado en abril de 2025. En el marco de este ciclo se llevó a cabo una jornada virtual de alcance latinoamericano, que contó con expositoras/es de Argentina, Chile, Uruguay y Colombia, quienes problematizaron los usos sociales y políticos de la música y el sonido en distintos contextos urbanos y culturales. Los trabajos presentados durante la jornada fueron posteriormente compilados en el libro que aquí se presenta.",
-  "motivo": "Libro de psicología en acceso abierto con licencia CC-BY-NC-SA, de una editorial académica.",
-  "portada": "https://aurzane.com/biblioteca/recientes/portadas/oa-W7204769197.jpg",
-  "pdf_origen": "http://sedici.unlp.edu.ar/bitstream/handle/10915/198057/Documento_completo.pdf?sequence=1",
-  "paginas": 143,
   "publicado": "2026-11-02"
  }
 ]

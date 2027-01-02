@@ -37,7 +37,7 @@
  ],
  "ed:Frontiers in psychiatry": [
   13,
-  13
+  14
  ],
  "ed:Advances in rheumatology (London, England)": [
   0,
@@ -49,7 +49,7 @@
  ],
  "ed:Frontiers in psychology": [
   15,
-  13
+  14
  ],
  "ed:Frontiers in sleep": [
   0,
@@ -60,7 +60,7 @@
   4
  ],
  "ed:Actas espanolas de psiquiatria": [
-  0,
+  1,
   4
  ],
  "ed:Nursing in critical care": [
@@ -188,7 +188,7 @@
   0
  ],
  "estudio:en": [
-  92,
+  94,
   29
  ],
  "ed:Frontiers in dental medicine": [
@@ -196,7 +196,7 @@
   1
  ],
  "tipo:estudio": [
-  129,
+  131,
   33
  ],
  "ed:Stress biology": [
@@ -565,7 +565,7 @@
  ],
  "ed:Frontiers in oncology": [
   0,
-  1
+  2
  ],
  "Child Abuse and Trauma": [
   1,
@@ -1506,5 +1506,17 @@
  "ed:Frontiers in sociology": [
   0,
   1
+ ],
+ "ed:Epidemiologia e servicos de saude : revista do Sistema Unico de Saude do Brasil": [
+  0,
+  1
+ ],
+ "ed:Public health reviews": [
+  0,
+  1
+ ],
+ "ed:The Journal of international medical research": [
+  1,
+  0
  ]
 }
