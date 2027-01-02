@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2027-01-02",
+  "id": "pmc-PMC13932467",
+  "tipo": "estudio",
+  "titulo": "Narrative-based interventions for depression: a bibliometric analysis of five research traditions, 1991–2026",
+  "url": "https://europepmc.org/article/PMC/PMC13932467",
+  "motivo": "La IA le dio 3/10: no encaja en la biblioteca",
+  "probados": [
+   "200 binary/octet-stream https://pmc-oa-opendata.s3.amazonaws.com/PMC13932467.1/PMC13932467.1.pdf"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
   "id": "ia-btt-q1-2027-cbt-dbt-act-returning-caseload-clinician-pack",
   "tipo": "libro",
   "titulo": "Q1 2027 CBT, DBT & ACT Returning-Caseload Clinician Worksheet & Documentation Pack",
@@ -3232,17 +3243,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/el-bautizo-de-las-brujas_202611/EL%20BAUTIZO%20DE%20LAS%20BRUJAS.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-Don-a-erundina_202611",
-  "tipo": "libro",
-  "titulo": "DOÑ A ERUNDINA",
-  "url": "https://archive.org/details/Don-a-erundina_202611",
-  "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-tdah-hablar-cuerpo/tdah-hablar-cuerpo.pdf"
   ]
  }
 ]
