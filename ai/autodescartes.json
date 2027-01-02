@@ -1,6 +1,17 @@
 [
  {
   "fecha": "2027-01-02",
+  "id": "ia-btt-q1-2027-cbt-dbt-act-returning-caseload-clinician-pack",
+  "tipo": "libro",
+  "titulo": "Q1 2027 CBT, DBT & ACT Returning-Caseload Clinician Worksheet & Documentation Pack",
+  "url": "https://archive.org/details/btt-q1-2027-cbt-dbt-act-returning-caseload-clinician-pack",
+  "motivo": "Dice ser un libro pero el PDF solo tiene 6 páginas (es un capítulo, artículo o resumen)",
+  "probados": [
+   "200 application/pdf https://archive.org/download/btt-q1-2027-cbt-dbt-act-returning-caseload-clinician-pack/Q1-2027-CBT-DBT-ACT-Ret"
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
   "id": "pmc-PMC13916269",
   "tipo": "estudio",
   "titulo": "Acupuncture and related acupoint-based interventions for cancer-related depression: a structured narrative evidence synthesis and a hypothesis-generating brain-",
@@ -3232,17 +3243,6 @@
   "motivo": "La IA le dio 2/10: no encaja en la biblioteca",
   "probados": [
    "200 application/pdf https://archive.org/download/aurzane-bib-tdah-hablar-cuerpo/tdah-hablar-cuerpo.pdf"
-  ]
- },
- {
-  "fecha": "2026-11-29",
-  "id": "ia-aurzane-bib-aprendizaje-basado-juegos",
-  "tipo": "libro",
-  "titulo": "Aprendizaje basado en juegos",
-  "url": "https://archive.org/details/aurzane-bib-aprendizaje-basado-juegos",
-  "motivo": "Dice ser un libro pero el PDF solo tiene 20 páginas (es un capítulo, artículo o resumen)",
-  "probados": [
-   "200 application/pdf https://archive.org/download/aurzane-bib-aprendizaje-basado-juegos/aprendizaje-basado-juegos.pdf"
   ]
  }
 ]

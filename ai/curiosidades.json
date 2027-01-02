@@ -1,5 +1,30 @@
 [
  {
+  "id": "cur-66e025929c",
+  "tipo": "curiosidad",
+  "titulo": "¿Por qué nos distraemos tanto?",
+  "dato": "Tu mente divaga casi la mitad del día sin que te des cuenta.",
+  "resumen": "Tu mente divaga casi la mitad del día sin que te des cuenta. Un estudio de Killingsworth y Gilbert de la Universidad de Harvard de 2010 demostró que pasamos cerca del 47 por ciento del tiempo pensando en algo diferente a lo que estamos haciendo. Esta red neuronal por defecto es una función natural del cerebro.",
+  "fuente": "Killingsworth y Gilbert, 2010",
+  "hashtags": [
+   "psicologia",
+   "atencion",
+   "cerebro",
+   "aurzane"
+  ],
+  "fuente_id": "tema-2-0",
+  "url": "https://mind.aurzane.com/",
+  "portada": "",
+  "tema": "curiosidad",
+  "idioma": "es",
+  "autores": "Killingsworth y Gilbert, 2010",
+  "motivo": "Guion escrito por Gemini a partir de un tema de psicología. Revisa que el dato sea correcto antes de aprobar.",
+  "verificada": "2027-01-02",
+  "fecha": "2027-01-02",
+  "auto": true,
+  "verificacion": "El dato del 47% y la autoría del estudio de Harvard de Killingsworth y Gilbert (2010) sobre la divagación mental son completamente exactos y están bien contextualizados."
+ },
+ {
   "id": "cur-feca2efda3",
   "tipo": "curiosidad",
   "titulo": "¿Por qué el dolor físico y la depresión van de la mano?",
