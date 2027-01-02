@@ -2321,3 +2321,8 @@
 2027-01-01,4,facebook,cur-16151400db,error,vídeo sin generar y sin sustituto
 2027-01-01,4,youtube,frase-60508af8,error,vídeo sin generar y sin sustituto
 2027-01-01,4,telegram,cur-aba991e027,error,vídeo sin generar y sin sustituto
+2027-01-02,1,telegram,test-autocompasion,ok,373
+2027-01-02,1,bluesky,test-bienestar,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n64dsazwrk2i
+2027-01-02,1,mastodon,test-personalidad,ok,https://mastodon.social/@auzane/117891414318190102
+2027-01-02,1,instagram,test-ansiedad,ok,18128284427599001
+2027-01-02,1,facebook,calc-calorias,ok,1880223033286840
