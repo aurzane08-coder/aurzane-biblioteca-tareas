@@ -1,14 +1,14 @@
 {
  "huellas": {
   "lecturas.css": "f806d6290d6e848c",
-  "index.html": "0cdba1a0908ae454",
+  "index.html": "6350cf7ecc20db11",
   "1984/index.html": "e39ec45db6d5901d",
   "aura/index.html": "64c036eb72bd6e65",
   "crimen-y-castigo/index.html": "9dc61f9bc885db50",
   "frankenstein/index.html": "a9ff125c2795f66a",
   "la-odisea/index.html": "721065eb1e1480a8",
   "rebelion-en-la-granja/index.html": "620386e421ec4cb8",
-  "sitemap.xml": "06ecbc386d0c3f60",
+  "sitemap.xml": "06b9fa3095071b03",
   "cien-anos-de-soledad/index.html": "a7e5774b7fd9dbd0",
   "el-perfume/index.html": "2e81fe9d9261f84e",
   "la-casa-de-los-espiritus/index.html": "d8457aac3b47d8e2",
@@ -21,7 +21,7 @@
   "hamlet/index.html": "7d08fdb958faf40c",
   "maria/index.html": "83a0f92b629649da",
   "momo/index.html": "1932d74b085fe4e6",
-  "en/index.html": "6d1c2e4346e6d73b",
+  "en/index.html": "b0e0e17ba4368015",
   "en/1984/index.html": "9f40a32c69745bf2",
   "en/aura/index.html": "3a42d11a36933cad",
   "en/cien-anos-de-soledad/index.html": "3de650cc5bbeeb6e",
@@ -267,7 +267,7 @@
   "en/story-of-a-staircase/index.html": "1a60d748b7b3b4da",
   "en/bohemian-lights/index.html": "f32316f2439a59ee",
   "en/requiem-for-a-spanish-peasant/index.html": "a8920fdcc8f723a7",
-  "alicia-en-el-pais-de-las-maravillas/index.html": "d84d703648ceca47",
+  "alicia-en-el-pais-de-las-maravillas/index.html": "f02f566d2d149eee",
   "el-gran-gatsby/index.html": "dcfd9f4eee5f129f",
   "el-gran-gigante-bonachon/index.html": "f2905741c959110f",
   "el-grufalo/index.html": "5a37b22dc8f62049",
@@ -279,7 +279,7 @@
   "la-tregua/index.html": "1db6e0b24d8acc43",
   "las-uvas-de-la-ira/index.html": "536c6f65f6176bd9",
   "retrato-del-artista-adolescente/index.html": "1f66548e91e8d570",
-  "en/alice-s-adventures-in-wonderland/index.html": "421816e9b5adb7e4",
+  "en/alice-s-adventures-in-wonderland/index.html": "82b501e54c1155c6",
   "en/don-quixote/index.html": "efc24c0357cfa16b",
   "en/the-great-gatsby/index.html": "04d526d4a237a149",
   "en/the-bfg/index.html": "e02aa8b6839f0a8a",
@@ -309,9 +309,11 @@
   "en/lilly-the-witch-and-the-magic-book/index.html": "8bc3173870e8056f",
   "en/the-blind-sunflowers/index.html": "f611ab8decef6078",
   "en/exemplary-novels/index.html": "f7459be51d6ba8b0",
-  "en/life-times-of-michael-k/index.html": "6596053ddde8ca05"
+  "en/life-times-of-michael-k/index.html": "6596053ddde8ca05",
+  "lazarillo-de-tormes/index.html": "9f09f254316b61fd",
+  "en/lazarillo-de-tormes/index.html": "9f7695c5afd7f48f"
  },
- "publicadas": 153,
+ "publicadas": 154,
  "portada_es": {
   "1984": true,
   "aura": false,
@@ -443,9 +445,10 @@
   "kika-superbruja-y-el-libro-de-hechizos": true,
   "los-girasoles-ciegos": true,
   "novelas-ejemplares": true,
-  "vida-y-epoca-de-michael-k": true
+  "vida-y-epoca-de-michael-k": true,
+  "lazarillo-de-tormes": true
  },
- "publicadas_en": 150,
+ "publicadas_en": 151,
  "sin_portada": {
   "el-nino-con-el-pijama-de-rayas": "2026-12-21",
   "el-guardian-entre-el-centeno": "2026-12-22",
