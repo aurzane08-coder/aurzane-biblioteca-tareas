@@ -2334,3 +2334,9 @@
 2027-01-02,5,facebook,cur-2e0043ea13,ok,2132216007433063
 2027-01-02,5,youtube,frase-bdb3674c,ok,https://youtu.be/-BRj7YfSJ5M
 2027-01-02,5,telegram,frase-be664b53,ok,374
+2027-01-02,3,telegram,frase-576fd8cc,error,400 {"ok":false "error_code":400 "description":"Bad Request: IMAGE_PROCESS_FAILED"}
+2027-01-02,3,bluesky,frase-693efa18,ok,at://did:plc:6ovoiudj7dkxgrzd2zkyn77y/app.bsky.feed.post/3n64rakeu6w23
+2027-01-02,3,mastodon,frase-76c0656e,error,422 {"error":"Validation failed: File content type is invalid  File is invalid"}
+2027-01-02,3,instagram,frase-d67500a4,ok,18162612121541601
+2027-01-02,3,facebook,frase-2ebf1cce,ok,1676100146948973
+2027-01-02,3,pinterest,frase-db9083d5,feed,
