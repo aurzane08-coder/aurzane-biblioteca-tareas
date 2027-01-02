@@ -1,12 +1,12 @@
 # Informe de marketing
 
-Actualizado: 2027-01-01. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
+Actualizado: 2027-01-02. Clics de personas (sin bots ni vistas previas) que entraron por los enlaces de las publicaciones.
 
 | Red | Publicaciones | Clics |
 |---|---|---|
 | telegram | 276 | 95 |
 | bluesky | 183 | 1042 |
-| mastodon | 182 | 1009 |
+| mastodon | 182 | 1016 |
 | instagram | 252 | 0 |
 | facebook | 251 | 367 |
 | threads | 0 | 0 |
@@ -38,6 +38,6 @@ Actualizado: 2027-01-01. Clics de personas (sin bots ni vistas previas) que entr
 | test-bienestar | 19 |
 | frase-fe3fa4a3 | 18 |
 | crea-l05-02 | 17 |
+| nc-enfermeria | 17 |
+| frase-ee9880ea | 17 |
 | frase-30698848 | 16 |
-| nc-enfermeria | 16 |
-| promo-mind | 16 |

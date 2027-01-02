@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "productos": [
   {
    "id": "test-personalidad",
@@ -61156,6 +61156,60 @@
    "emoji": "",
    "foto_q": "misty lake morning",
    "alta": "2026-12-30"
+  },
+  {
+   "id": "cur-feca2efda3",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13917955/",
+   "titulo": "¿Por qué el dolor físico y la depresión van de la mano?",
+   "ganchos": [
+    "¿Por qué el dolor físico y la depresión van de la mano?",
+    "¿Por qué el dolor físico y la depresión van de la mano? 🧠",
+    "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estud"
+   ],
+   "texto": "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estudios recientes. Esta revisión analiza cómo las señales del BDNF y su receptor cambian en distintas zonas del cerebro y de la médula espinal tras una lesión nerviosa. Este proceso molecular ayuda a entender por qué los problemas sensoriales y los afectivos suelen aparecer juntos.\n\nFuente: The Journal of international medical research",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "neurociencia",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "Una proteína cerebral llamada BDNF conecta el dolor neuropático y la depresión según estudios recientes.",
+   "alta": "2027-01-02"
+  },
+  {
+   "id": "cur-128944050e",
+   "tipo": "curiosidad",
+   "mundo": "mind",
+   "origen": "curiosidades",
+   "url": "https://aurzane.com/biblioteca/recientes/pmc-PMC13916053/",
+   "titulo": "¿Y si la depresión fuera un fallo eléctrico?",
+   "ganchos": [
+    "¿Y si la depresión fuera un fallo eléctrico?",
+    "¿Y si la depresión fuera un fallo eléctrico? 🧠",
+    "El glutamato, el principal acelerador de las neuronas, está alterado en la depresión, la e"
+   ],
+   "texto": "El glutamato, el principal acelerador de las neuronas, está alterado en la depresión, la esquizofrenia y las adicciones. Este neurotransmisor regula la plasticidad cerebral y la cognición. Su desregulación provoca un desequilibrio que afecta a cómo procesamos la información y las emociones.\n\nFuente: Actas Españolas de Psiquiatría",
+   "hashtags": [
+    "aurzane",
+    "psicologia",
+    "neurociencia",
+    "saludmental",
+    "Psicología",
+    "Curiosidades"
+   ],
+   "aviso": "",
+   "img": null,
+   "emoji": "🧠",
+   "dato": "El glutamato, el principal acelerador de las neuronas, está alterado en la depresión, la esquizofrenia y las adicciones.",
+   "alta": "2027-01-02"
   },
   {
    "id": "cur-ca67883627",

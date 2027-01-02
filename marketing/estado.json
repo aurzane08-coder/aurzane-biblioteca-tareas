@@ -1,42 +1,5 @@
 {
  "calendario": {
-  "2026-11-02": {
-   "1": {
-    "telegram": "curso-metod",
-    "bluesky": "calc-sueldo",
-    "mastodon": "test-sueno",
-    "facebook": "test-autoestima",
-    "instagram": "calc-reforma",
-    "threads": "test-satisfaccion",
-    "x": "test-bienestar"
-   },
-   "2": {
-    "telegram": "crea-l05-01",
-    "bluesky": "crea-l05-04",
-    "mastodon": "crea-l05-03",
-    "facebook": "crea-l06-14",
-    "instagram": "crea-l06-03",
-    "threads": "crea-l05-02",
-    "x": "crea-l06-02",
-    "pinterest": "crea-l07-04"
-   },
-   "3": {
-    "telegram": "frase-8ddc6e9a",
-    "bluesky": "frase-c5f24133",
-    "mastodon": "frase-b424a195",
-    "facebook": "frase-fee27969",
-    "instagram": "frase-9b2daa33",
-    "threads": "frase-89686e7c",
-    "pinterest": "frase-71831c29"
-   },
-   "4": {
-    "instagram": "frase-1a4c614c",
-    "facebook": "frase-7c565d26",
-    "youtube": "frase-2144e317",
-    "tiktok": "calc-pau",
-    "telegram": "test-autoestima"
-   }
-  },
   "2026-11-03": {
    "1": {
     "telegram": "calc-embarazo",
@@ -3673,6 +3636,57 @@
    "9": {
     "tiktok": "frase-55d92cf0",
     "youtube": "frase-85833a6f"
+   }
+  },
+  "2027-01-15": {
+   "1": {
+    "telegram": "curso-metod",
+    "bluesky": "calc-pau",
+    "mastodon": "test-autoestima",
+    "instagram": "test-depresion",
+    "facebook": "curso-neuro",
+    "threads": "calc-embarazo"
+   },
+   "2": {
+    "telegram": "crea-l07-01",
+    "bluesky": "crea-l06-01",
+    "mastodon": "crea-l05-03",
+    "instagram": "crea-l07-14",
+    "facebook": "crea-l05-11",
+    "threads": "crea-l06-16",
+    "pinterest": "crea-l06-14"
+   },
+   "3": {
+    "telegram": "frase-89686e7c",
+    "bluesky": "frase-1562bc77",
+    "mastodon": "frase-e6d89e60",
+    "instagram": "frase-30698848",
+    "facebook": "frase-6d32afc7",
+    "threads": "frase-558e0153",
+    "pinterest": "frase-2be32cbe"
+   },
+   "4": {
+    "instagram": "cur-3f581a2734",
+    "facebook": "cur-ca67883627",
+    "youtube": "frase-e9c6ecf2",
+    "telegram": "cur-085de0b577"
+   },
+   "5": {
+    "instagram": "cur-7fd8123814",
+    "facebook": "cur-feca2efda3",
+    "youtube": "frase-8565dbe4",
+    "telegram": "cur-3489d013c7"
+   },
+   "6": {
+    "youtube": "frase-81ee5f9c"
+   },
+   "7": {
+    "tiktok": "frase-0787b851",
+    "youtube": "frase-83ba99ef"
+   },
+   "9": {
+    "tiktok": "frase-3c8877ab",
+    "youtube": "frase-4576bfab"
    }
   }
  },
